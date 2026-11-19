@@ -63,8 +63,9 @@ experiment records
   C46, ~9 new rows); H132/H141 wait for H100. Set lane `scratch/w19/lane.sh` (queue `scratch/w19/sets-queue.txt`, log `scratch/w19/sets-build.out`).
 - Mine: C50 MF (H128/H144) proved, `MultiplierPartial.lean` built; its tests and 12 rows build in the lane
   `scratch/mf/queue.txt` → `scratch/mf/build.out` (settle lines `scratch/mf/settle-mf.tsv`). RL (H127/H147): C54 proved in Lean by me (`Rigid`, `LiftFibre` in ℕ, `RigidLift` with one tracked fibre per cycle);
-  16 rows in `RigidRows/Part01–13` (slices of 2,000 nodes, ≈ 6 h of kernel; same lane); N6009, N6012, N27273, N27277
-  planned at 2.5–5.5·10⁶ nodes (end list); N12473 and 7 more found no pair within 3·10⁶; N10825 needs RL2.
+  16 rows in `RigidRows/Part01–13` (slices of 2,000 nodes, ≈ 6 h of kernel; same lane); the other 12 are being planned
+  with cap 3·10⁶ (`scratch/mf/rl_plan2.tsv`: so far N35517 at 9.7·10⁵; N6009, N6012, N27273, N27277, N27278 at
+  2.5–5.5·10⁶ → end list; N12473 none within the cap); N10825 needs RL2.
   MF rows: Parts 01–02 built; 03–06 regenerated with 15k-node slices after 7–9 GB kills; queued. H140 (S1–S3) waits for Tan Thm 3.4 beyond u = 2 (join has u = 2 only).
 - Thawed 13:12: the I25 lattice checks (`scratch/p17/a7/`), the Lean builds of N40420B42.Part01 and N60164.Part06.
 
