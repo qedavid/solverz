@@ -69,8 +69,12 @@ folder `scratch/ideator/2026-11-06-core-{none,exists}.md`):
   carries over: on any Z_p² quotient (175 more rows, 160 through Z_7²), through hyperplanes of Z_p^r (48), on Z_p² × Z_m (69,
   unchecked). It is strong where p is large (p(p − 1)/2 conditions mod p) and weak at p = 3, 5 alone; Z_{p^a} × Z_p gave
   nothing. The cost moves to listing the line vectors (multipliers, lattices for p ≥ 11).
-- Open 2026-11-10: 6,044 rows; class C 2,095 (the arithmetic core), B1–B3 2,153 (cut orbit searches), D1–D3 1,340,
-  A 232, unclassified 224.
+- Open 2026-11-19: 5,566 rows. The rounds of 2026-11-15/17 (outside this worktree; hand-over `scratch/handover/` in the main
+  folder) decide about 3,087 of them in exploration: 2,615 `none` by rules and engines (the channel join on Tan's Thm 3.4, the
+  ant round's character-value lists and spectral decision, lattice closing of the mod-q branch tree, block classification,
+  complement positivity, Ma towers, I25's quotient split), 416 sets, 56 tomography rows; 2,631 stay undecided. Most of the
+  decided rules are classical in idea (Tan's channels, the Iiams–Liebler–Smith sieve, Turyn, Lander, Arasu–Ma); what is new is
+  their SDS form, the exhaustive searches as certificates and the Lean. None of it counts until Lean checks it row by row.
 
 **So a Solution must.** Per row: a set Lean checks, or a rule's Lean theorem plus its
 Lean check for that row; and, before it is proposed, a check against the known
