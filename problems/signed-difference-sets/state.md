@@ -1,5 +1,21 @@
 # State
 
+**PAUSED (the user, 2026-11-19 23:13).** Every agent, build lane, runner and the heartbeat cron are stopped; no lake/lean
+process is left. To resume:
+- Lanes: restart `sh scratch/w19/lane.sh scratch/mf/queue.txt scratch/mf/build.out` (2 workers) and the same for
+  `scratch/w19/sets-queue.txt` / `sets-build.out` (2 workers); the interrupted modules are back at the head of both queues.
+- Agent runners (killed mid-queue, rerun after checking their progress files): join `scratch/w19/join/` (ChannelJoinRows
+  Part02–03, JoinCosetRows Part30S04, Part31S00…), ant `scratch/w19/ant/robust.sh` (CycRows Part15…, A4Rows Part02c–e…),
+  lat `scratch/w19/lat/chain.sh` (QuotSplitRows.Part01).
+- Agents, all finished or paused at a clean point; progress files `scratch/w19/<owner>-progress.md`:
+  f3 (a08f510fd436b2ce5): FibreBlock built; FibreRules fix unbuilt; FibreData, FibreCount, Tests, FibreRows/{Blocking,Mass,Count}
+  written, never compiled; next: build FibreRules, then Blocking first to measure the bracket cost.
+  tower (a693e72c22cff444b): `SelfConjValue.lean` written, uncompiled; route character-free in the kernel; next: compile it,
+  then `ImageSearch.lean`, `solver/imagerows.py`, measure on N16153 and N18749. Covers ~20 rows only (H141 13, H100 7).
+  lat (ab624e958bb8c80b5): finished 22:40, report not yet recorded (QuotSplit, needs C55 with R57).
+- Then: the root and settle round, recreate the hourly heartbeat, give free slots to H129, H126, H133, H135, H125.
+- Generated Lean parts (~260 untracked files) wait on disk for their builds; stray result files moved to `scratch/stray-results/`.
+
 **Focus (the user, 2026-11-19).** Record and check in Lean what the rounds decided in exploration: the baseline for the paper P2.
 Backlog: the hand-over (main folder `problems/signed-difference-sets/scratch/handover/`: `summary.md`, `inventory.md`/`.tsv`, items
 H1–H271, rows in `rows/H<n>.tsv`); about 3,087 open rows decided in exploration (2,615 none, 416 sets + N7891, 56 tomography rows the
@@ -55,7 +71,7 @@ Tan's Thm 3.4 for u ≥ 3, 336 H139 rows, weeks; the order-2 join for |U| ≥ 4,
 - Throughput tonight is bound by free RAM, not by slots: with both sessions' agents, 6–10 GB stay free, so 2–3 Lean jobs run
   at once and the watchdog kills a build when free RAM drops under 4 GB (MFRows Part03, SetRows Part02, JoinCosetRows Part08).
 
-**Running (2026-11-19, from 13:17; heartbeat cron 7a985b68 hourly at :23, session-only).**
+**Running (2026-11-19, from 13:17; paused 23:13, see PAUSED above).**
 - Lean agents (briefs `scratch/w19/<name>-brief.md`, shared rules `scratch/w19/common.md`, progress `scratch/w19/<name>-progress.md`,
   settle lines `scratch/w19/settle-<name>.tsv`): A `join` finished 22:50 (C53 Tan Thm 3.4 at u = 2 and the |U| = 2 join; 40 rows, 39 settled, N6802 next root; its
   runners build ChannelJoinRows Part01–03 and JoinCosetRows Part30–39, ~15 h: settle lines as they build), G `tower`
