@@ -56,7 +56,9 @@ experiment records
   memory: end list; H124 S8, H122 M2 not started). Resume a stopped one by SendMessage.
 - The orchestrator's refuter round 2 (second session): main folder `scratch/parallel/round2/state.md`.
 - Reviews recorded today: R51–R56 (round 1 and the rounds' checks), R57 (H89, I25), R58 (H88, S1–S3 joins), R59 (H91, MF),
-  R60 (H92, RL/RL2). Set lane `scratch/w19/lane.sh` (queue `scratch/w19/sets-queue.txt`, log `scratch/w19/sets-build.out`).
+  R60 (H92, RL/RL2), R61 (H90, O3's tower), R62 (H95, F3's block program), R63 (H99, I24's Ma tower).
+  Unblocked for the next free Lean agent, by value: H131/H148 (F3 block program, 23 rows), H135/H156 (Ma tower beyond C46,
+  ~9 new rows); H132/H141 wait for H100. Set lane `scratch/w19/lane.sh` (queue `scratch/w19/sets-queue.txt`, log `scratch/w19/sets-build.out`).
 - Mine: C50 MF (H128/H144) proved, `MultiplierPartial.lean` built; its tests and 12 rows build in the lane
   `scratch/mf/queue.txt` → `scratch/mf/build.out` (settle lines `scratch/mf/settle-mf.tsv`). RL (H127/H147) started by me: `Rigid.lean` (the lemma), `LiftFibre.lean` (the coset search with fibre
   residuals), `RigidLift.lean` (rows), `solver/rigidrows.py` (plan → `scratch/mf/rl_plan.tsv`); compiling. If an agent frees
