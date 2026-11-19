@@ -24,53 +24,95 @@ namespace SignedDifferenceSets
 
 open CosetSearch OrbitSearch LiftFibre LiftSearch
 
-/-- The fibre search on `Grp hs` with fibres over `Grp ds` (`qIdx`). -/
-def fibRow (hs ds : List ℕ) (c k : ℕ) (lam : ℤ) (t : ℕ) (s : ℤ) (tgt : List ℤ) : Bool :=
-  onGrp hs fun v add => fibCheck v ds.prod add (qIdx hs ds) c k lam t s tgt
+/-- The position of `x` in `js`, `js.length` when absent. -/
+def posIn : List ℕ → ℕ → ℕ
+  | [], _ => 0
+  | j :: js, x => if x = j then 0 else posIn js x + 1
 
-/-- The split search's top: labels checked, targets of length `|Grp ds|`, at most `M` nodes `d`
-levels down. -/
-def fibTop (hs ds : List ℕ) (c k : ℕ) (lam : ℤ) (t : ℕ) (s : ℤ) (tgt : List ℤ) (d M : ℕ) :
+theorem posIn_eq_iff : ∀ {js : List ℕ}, js.Nodup → ∀ {i : ℕ} (hi : i < js.length) (x : ℕ),
+    posIn js x = i ↔ x = js[i]
+  | [], _, _, hi, _ => absurd hi (by simp)
+  | j :: js, _, 0, _, x => by
+    change (if x = j then 0 else posIn js x + 1) = 0 ↔ x = j
+    by_cases h : x = j
+    · rw [ite_eq_left h]
+      exact iff_of_true rfl h
+    · rw [ite_eq_right h]
+      exact iff_of_false (Nat.add_one_ne_zero _) h
+  | j :: js, hnd, i + 1, hi, x => by
+    have hnd' := List.nodup_cons.1 hnd
+    have hi' : i < js.length := by simpa using hi
+    have ih := posIn_eq_iff hnd'.2 hi' x
+    change (if x = j then 0 else posIn js x + 1) = i + 1 ↔ x = js[i]
+    by_cases h : x = j
+    · rw [ite_eq_left h]
+      have hne : x ≠ js[i] := fun hx => hnd'.1 (by rw [← h, hx]; exact List.getElem_mem _)
+      exact iff_of_false (fun h0 => Nat.add_one_ne_zero i h0.symm) hne
+    · rw [ite_eq_right h, Nat.add_right_cancel_iff]
+      exact ih
+
+/-- The fibre search on `Grp hs` tracking the fibres `js` of `Grp hs → Grp ds` (`qIdx`; a number
+in an untracked fibre maps past the end). -/
+def fibRow (hs ds js : List ℕ) (c k : ℕ) (lam : ℤ) (t : ℕ) (s : ℤ) (tgt : List ℤ) : Bool :=
+  nodupB js && js.all (fun j => Nat.blt j ds.prod) &&
+    onGrp hs fun v add =>
+      fibCheck v js.length add (fun y => posIn js (qIdx hs ds y)) c k lam t s tgt
+
+/-- The split search's top: the fibres checked, labels checked, targets of length `|js|`, at most
+`M` nodes `d` levels down. -/
+def fibTop (hs ds js : List ℕ) (c k : ℕ) (lam : ℤ) (t : ℕ) (s : ℤ) (tgt : List ℤ) (d M : ℕ) :
     Bool :=
-  onGrp hs fun v add => cycLabelsOK v add t && Nat.beq tgt.length ds.prod &&
-    decide ((fibNodes v ds.prod add (qIdx hs ds) c k lam t s tgt d).length ≤ M)
+  nodupB js && js.all (fun j => Nat.blt j ds.prod) &&
+    onGrp hs fun v add => cycLabelsOK v add t && Nat.beq tgt.length js.length &&
+      decide ((fibNodes v js.length add (fun y => posIn js (qIdx hs ds y)) c k lam t s tgt
+        d).length ≤ M)
 
 /-- The split search's nodes `a, …, b − 1`, `d` levels down, all pass. -/
-def fibSlice (hs ds : List ℕ) (c k : ℕ) (lam : ℤ) (t : ℕ) (s : ℤ) (tgt : List ℤ)
+def fibSlice (hs ds js : List ℕ) (c k : ℕ) (lam : ℤ) (t : ℕ) (s : ℤ) (tgt : List ℤ)
     (d a b : ℕ) : Bool :=
-  onGrp hs fun v add => LiftFibre.sliceAll (fibNodes v ds.prod add (qIdx hs ds) c k lam t s tgt d)
+  onGrp hs fun v add => LiftFibre.sliceAll
+    (fibNodes v js.length add (fun y => posIn js (qIdx hs ds y)) c k lam t s tgt d)
     (fibRun v add c k lam t s) a b
 
 /-- The fibre search from its top and slices `[0, c₁), [c₁, c₂), …` of the nodes `d` levels
 down. -/
-theorem fibRow_of_slices {hs ds : List ℕ} {c k : ℕ} {lam : ℤ} {t : ℕ} {s : ℤ} {tgt : List ℤ}
-    {d : ℕ} (cuts : List ℕ) (htop : fibTop hs ds c k lam t s tgt d (lastCut 0 cuts) = true)
-    (hsl : SlicesPass (fibSlice hs ds c k lam t s tgt d) (0 :: cuts)) :
-    fibRow hs ds c k lam t s tgt = true := by
+theorem fibRow_of_slices {hs ds js : List ℕ} {c k : ℕ} {lam : ℤ} {t : ℕ} {s : ℤ}
+    {tgt : List ℤ} {d : ℕ} (cuts : List ℕ)
+    (htop : fibTop hs ds js c k lam t s tgt d (lastCut 0 cuts) = true)
+    (hsl : SlicesPass (fibSlice hs ds js c k lam t s tgt d) (0 :: cuts)) :
+    fibRow hs ds js c k lam t s tgt = true := by
+  simp only [fibTop, Bool.and_eq_true] at htop
+  obtain ⟨⟨hnd, hall⟩, htop⟩ := htop
   obtain ⟨hh, htop⟩ := onGrp_spec htop
   simp only [Bool.and_eq_true, Nat.beq_eq, decide_eq_true_eq] at htop
-  have e : fibSlice hs ds c k lam t s tgt d = fun a b =>
-      LiftFibre.sliceAll (fibNodes (@Indexed.size (Grp hs) _ (Grp.indexed hs hh)) ds.prod
-          (@Indexed.addIdx (Grp hs) _ (Grp.indexed hs hh)) (qIdx hs ds) c k lam t s tgt d)
+  have e : fibSlice hs ds js c k lam t s tgt d = fun a b =>
+      LiftFibre.sliceAll (fibNodes (@Indexed.size (Grp hs) _ (Grp.indexed hs hh)) js.length
+          (@Indexed.addIdx (Grp hs) _ (Grp.indexed hs hh)) (fun y => posIn js (qIdx hs ds y))
+          c k lam t s tgt d)
         (fibRun (@Indexed.size (Grp hs) _ (Grp.indexed hs hh))
           (@Indexed.addIdx (Grp hs) _ (Grp.indexed hs hh)) c k lam t s) a b := by
     funext a b
     simp only [fibSlice, onGrp, dite_eq_left hh]
   rw [e] at hsl
-  simp only [fibRow, onGrp, dite_eq_left hh]
+  simp only [fibRow, hnd, hall, Bool.true_and, onGrp, dite_eq_left hh]
   exact fibCheck_of_nodes htop.1.1 htop.1.2 fun n hn =>
     LiftFibre.all_of_sliceAll cuts 0 hsl htop.2 n (by rwa [List.drop_zero])
 
 /-- No `a` on `Grp hs` fixed by `t` meets C3's demands (fibres `c`), has `Σ a = s` and fibre sums
 `tgt` over `Grp ds` when `fibRow` holds. -/
-theorem false_of_fibRow {hs ds : List ℕ} (hde : Dvds ds hs) (hd : ∀ x ∈ ds, 0 < x)
-    {c k : ℕ} {lam : ℤ} {t : ℕ} {s : ℤ} {tgt : List ℤ}
-    (h : fibRow hs ds c k lam t s tgt = true) [Fintype (Grp hs)] {a : Grp hs → ℤ}
-    (hdm : Demands c k lam a) (hm : (k : ℤ) ≤ ∑ x, maxMarked c (a x))
+theorem false_of_fibRow {hs ds js : List ℕ} (hde : Dvds ds hs) (hd : ∀ x ∈ ds, 0 < x)
+    {c k : ℕ} {lam : ℤ} {t : ℕ} {s : ℤ} {tgt : List ℤ} {g : ℕ → ℤ}
+    (h : fibRow hs ds js c k lam t s tgt = true) (htgt : tgt = js.map g) [Fintype (Grp hs)]
+    {a : Grp hs → ℤ} (hdm : Demands c k lam a) (hm : (k : ℤ) ≤ ∑ x, maxMarked c (a x))
     (ht : ∀ x, a (t • x) = a x) (hsum : ∑ x, a x = s)
     (hY : ∀ y : Grp ds, ∑ x ∈ Finset.univ.filter (fun x => quot hs ds hde x = y), a x =
-      tgt.getD (@Indexed.equiv _ _ (Grp.indexed ds hd) y : ℕ) 0) : False := by
+      g (@Indexed.equiv _ _ (Grp.indexed ds hd) y : ℕ)) : False := by
   classical
+  simp only [fibRow, Bool.and_eq_true] at h
+  obtain ⟨⟨hnd, hall⟩, h⟩ := h
+  have hnd' := nodup_of_nodupB js hnd
+  have hlt : ∀ j ∈ js, j < ds.prod := fun j hj => by
+    simpa using List.all_eq_true.1 hall j hj
   obtain ⟨hh, hchk⟩ := onGrp_spec h
   let _ : Indexed (Grp hs) := Grp.indexed hs hh
   let _ : Indexed (Grp ds) := Grp.indexed ds hd
@@ -114,18 +156,19 @@ theorem false_of_fibRow {hs ds : List ℕ} (hde : Dvds ds hs) (hd : ∀ x ∈ ds
       ← sum_equiv (G := Grp hs) fun y => f y * f (Indexed.addIdx (Grp hs) y (Indexed.equiv gH))]
     refine Finset.sum_congr rfl fun x _ => ?_
     rw [← Indexed.equiv_add, hfe, hfe]
-  · rw [← sum_equiv (G := Grp hs) (fun i => if qIdx hs ds i = j then f i else 0)]
-    simp only [hfe, qIdx_spec hs ds hde hh hd]
-    have hj' : j < Indexed.size (Grp ds) := by rw [size_grp]; exact hj
-    set y0 : Grp ds := Indexed.equiv.symm ⟨j, hj'⟩
-    have hj0 : j = (Indexed.equiv y0 : ℕ) := by simp [y0]
-    rw [hj0, ← hY y0, Finset.sum_filter]
+  · rw [← sum_equiv (G := Grp hs) (fun i => if posIn js (qIdx hs ds i) = j then f i else 0)]
+    simp only [posIn_eq_iff hnd' hj, hfe, qIdx_spec hs ds hde hh hd]
+    have hj' : js[j] < Indexed.size (Grp ds) := by
+      rw [size_grp]; exact hlt _ (List.getElem_mem _)
+    set y0 : Grp ds := Indexed.equiv.symm ⟨js[j], hj'⟩
+    have hj0 : js[j] = (Indexed.equiv y0 : ℕ) := by simp [y0]
+    rw [htgt, List.getD_eq_getElem _ 0 (by simpa using hj), List.getElem_map, hj0, ← hY y0,
+      Finset.sum_filter]
     refine Finset.sum_congr rfl fun x _ => ?_
     by_cases hq : quot hs ds hde x = y0 <;> simp [hq, Fin.val_inj]
 
-/-- `b + e` at `h0` and `b` elsewhere, on `0, …, N − 1`. -/
-def rigidTgt (N : ℕ) (b e : ℤ) (h0 : ℕ) : List ℤ :=
-  (List.range N).map fun j => if j = h0 then b + e else b
+/-- The rigid image's value at `j`: `b + e` at `h0`, `b` elsewhere. -/
+def rigidG (b e : ℤ) (h0 j : ℕ) : ℤ := if j = h0 then b + e else b
 
 /-- The jobs `(h0, b, e)` cover the rigid lift: for each sign `ε` with `N ∣ s − ε q` and each fixed
 point `h0` of `x ↦ t x` on `Grp ds` (`N = |Grp ds|`), the job `(h0, (s − ε q) / N, ε q)`. -/
@@ -134,26 +177,28 @@ def rigidCover (ds : List ℕ) (q t : ℕ) (s : ℤ) (jobs : List (ℕ × ℤ ×
     !((s - ε * q) % N == 0) || (List.range N).all fun h0 =>
       !(mulIdx addH h0 t t == h0) || jobs.contains (h0, (s - ε * q) / N, ε * q)
 
-/-- The fibre search of each job `(h0, b, e)`: targets `b + e` at `h0` and `b` elsewhere. -/
-def JobsPass (hs ds : List ℕ) (ct k : ℕ) (lam : ℤ) (t : ℕ) (s : ℤ) :
+/-- The fibre search of each job `(h0, b, e)` on the tracked fibres `js`: targets `rigidG`. -/
+def JobsPass (hs ds js : List ℕ) (ct k : ℕ) (lam : ℤ) (t : ℕ) (s : ℤ) :
     List (ℕ × ℤ × ℤ) → Prop
   | [] => True
-  | (h0, b, e) :: js => fibRow hs ds ct k lam t s (rigidTgt ds.prod b e h0) = true ∧
-      JobsPass hs ds ct k lam t s js
+  | (h0, b, e) :: rest => fibRow hs ds js ct k lam t s (js.map (rigidG b e h0)) = true ∧
+      JobsPass hs ds js ct k lam t s rest
 
-theorem JobsPass.cons {hs ds : List ℕ} {ct k : ℕ} {lam : ℤ} {t : ℕ} {s : ℤ} {h0 : ℕ} {b e : ℤ}
-    {js : List (ℕ × ℤ × ℤ)} (h : fibRow hs ds ct k lam t s (rigidTgt ds.prod b e h0) = true)
-    (h' : JobsPass hs ds ct k lam t s js) : JobsPass hs ds ct k lam t s ((h0, b, e) :: js) :=
+theorem JobsPass.cons {hs ds js : List ℕ} {ct k : ℕ} {lam : ℤ} {t : ℕ} {s : ℤ} {h0 : ℕ}
+    {b e : ℤ} {rest : List (ℕ × ℤ × ℤ)}
+    (h : fibRow hs ds js ct k lam t s (js.map (rigidG b e h0)) = true)
+    (h' : JobsPass hs ds js ct k lam t s rest) :
+    JobsPass hs ds js ct k lam t s ((h0, b, e) :: rest) :=
   ⟨h, h'⟩
 
-theorem JobsPass.nil {hs ds : List ℕ} {ct k : ℕ} {lam : ℤ} {t : ℕ} {s : ℤ} :
-    JobsPass hs ds ct k lam t s [] := trivial
+theorem JobsPass.nil {hs ds js : List ℕ} {ct k : ℕ} {lam : ℤ} {t : ℕ} {s : ℤ} :
+    JobsPass hs ds js ct k lam t s [] := trivial
 
-theorem JobsPass.mem {hs ds : List ℕ} {ct k : ℕ} {lam : ℤ} {t : ℕ} {s : ℤ} :
-    ∀ {js : List (ℕ × ℤ × ℤ)}, JobsPass hs ds ct k lam t s js → ∀ {h0 : ℕ} {b e : ℤ},
-      (h0, b, e) ∈ js → fibRow hs ds ct k lam t s (rigidTgt ds.prod b e h0) = true
+theorem JobsPass.mem {hs ds js : List ℕ} {ct k : ℕ} {lam : ℤ} {t : ℕ} {s : ℤ} :
+    ∀ {jobs : List (ℕ × ℤ × ℤ)}, JobsPass hs ds js ct k lam t s jobs → ∀ {h0 : ℕ} {b e : ℤ},
+      (h0, b, e) ∈ jobs → fibRow hs ds js ct k lam t s (js.map (rigidG b e h0)) = true
   | [], _, _, _, _, hm => by simp at hm
-  | (h0', b', e') :: js, h, h0, b, e, hm => by
+  | (h0', b', e') :: rest, h, h0, b, e, hm => by
     rcases List.mem_cons.1 hm with he | hm
     · simp only [Prod.mk.injEq] at he
       obtain ⟨rfl, rfl, rfl⟩ := he
@@ -182,8 +227,8 @@ instance (ms hs ds : List ℕ) (c ct k : ℕ) (lam : ℤ) (q t : ℕ) (s : ℤ) 
 /-- An RL row has no SDS: the coset sums on `Grp ds` are rigid, the fixed translate on `Grp hs`
 has them (translated) as fibre sums, and every job (`rigidCover`, `JobsPass`) is empty. -/
 theorem not_hasSDS_of_rigidRow {ms hs ds : List ℕ} {c ct k : ℕ} {lam : ℤ} {q t : ℕ} {s : ℤ}
-    {jobs : List (ℕ × ℤ × ℤ)} (h : RigidRow ms hs ds c ct k lam q t s)
-    (hc : rigidCover ds q t s jobs = true) (hj : JobsPass hs ds ct k lam t s jobs)
+    {js : List ℕ} {jobs : List (ℕ × ℤ × ℤ)} (h : RigidRow ms hs ds c ct k lam q t s)
+    (hc : rigidCover ds q t s jobs = true) (hj : JobsPass hs ds js ct k lam t s jobs)
     (inst : Fintype (Grp ms)) : ¬ @HasSDS (Grp ms) _ inst k lam := by
   rintro ⟨D₀, hD₀⟩
   obtain ⟨hhv, hde, hhs, hprod, hprodt, hn, hq0, hN1, hcop, htH, hpf, hsc, hs0, hss⟩ := h
@@ -290,8 +335,8 @@ theorem not_hasSDS_of_rigidRow {ms hs ds : List ℕ} {c ct k : ℕ} {lam : ℤ} 
     have hbY : (s - ε * q) / (ds.prod : ℤ) = bY := by
       rw [← hsY, hsY2, add_sub_cancel_right, Int.mul_ediv_cancel_left _ hNpos.ne']
     -- the job for `ε` and `h'`
-    have hjob : fibRow hs ds ct k lam t s
-        (rigidTgt ds.prod bY (ε * q) (Indexed.equiv h' : ℕ)) = true := by
+    have hjob : fibRow hs ds js ct k lam t s
+        (js.map (rigidG bY (ε * q) (Indexed.equiv h' : ℕ))) = true := by
       rw [hsize] at hjobs
       have hε' : ε ∈ [(1 : ℤ), -1] := by rcases hε with rfl | rfl <;> simp
       have h1 := List.all_eq_true.1 hjobs ε hε'
@@ -317,14 +362,13 @@ theorem not_hasSDS_of_rigidRow {ms hs ds : List ℕ} {c ct k : ℕ} {lam : ℤ} 
       have := marked_le_card φ D x
       rw [hfibt] at this
       exact_mod_cast this
-    refine false_of_fibRow hde hd hjob (a := a') (hdem.translate bt) ?_ hfix ?_ fun y => ?_
+    refine false_of_fibRow hde hd hjob rfl (a := a') (hdem.translate bt) ?_ hfix ?_ fun y => ?_
     · rw [Fintype.sum_equiv (Equiv.addRight bt) (fun x => maxMarked ct (a' x))
         (fun u => maxMarked ct (contract φ D u)) fun _ => rfl]
       exact hmm
     · rw [← hsum]
       exact Fintype.sum_equiv (Equiv.addRight bt) _ _ fun _ => rfl
-    · rw [hfib, hYx, rigidTgt, List.getD_eq_getElem _ 0 (by
-        simpa [hsize] using (Indexed.equiv y).isLt), List.getElem_map, List.getElem_range]
+    · rw [hfib, hYx, rigidG]
       by_cases hy : y = h'
       · subst hy
         rw [ite_eq_left hh0, ite_eq_left rfl]

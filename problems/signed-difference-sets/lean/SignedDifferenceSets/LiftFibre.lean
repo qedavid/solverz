@@ -6,12 +6,14 @@ public import SignedDifferenceSets.CosetSearch
 # The coset search with prescribed fibre sums (RL's lift, hand-over H127)
 
 `fibSearch` is `CosetSearch.valSearch` with one more state: for each fibre `j` (a coset of the
-kernel of `H̃ → H`) the residual `res j` (the target minus the sum so far) and the count `cnt j` of
-its elements not yet assigned. Each class of `x ↦ t x` on `H̃` comes with its incidence row (its
-elements per fibre); a value `x` updates `res ← res − inc·x`, `cnt ← cnt − inc`, and is cut when
-some `|res j| > C · cnt j` (the rest cannot reach the target). Soundness (`fibSearch_sound`): along
-a true choice `τ` the residual is the remaining classes' contribution (`contrib`), which never
-fails the cut, so `τ` reaches a leaf and is killed there as in `valSearch`.
+kernel of `H̃ → H`) the shifted residual `res j` (the target minus the sum so far, plus `C` times
+the count left) and the count `cnt j` of its elements not yet assigned, both in ℕ. Each class of
+`x ↦ t x` on `H̃` comes with its incidence row `a` (its elements per fibre); a shifted value
+`u = x + C` is cut unless `a u ≤ res` and `res − a u ≤ 2C (cnt − a)` in every fibre (the rest can
+still reach the target), and updates `res ← res − a u`, `cnt ← cnt − a`: `Nat` arithmetic called
+directly, as in `valSearch`. Soundness (`fibSearch_sound`): along a true choice the shifted
+residual is the remaining classes' `Σ a u` (`contrib`), which never fails the cut, so the choice
+reaches a leaf and is killed there as in `valSearch`.
 -/
 
 @[expose] public section
@@ -22,21 +24,21 @@ namespace LiftFibre
 
 open CosetSearch OrbitSearch
 
-/-! ### Lists of residuals and counts -/
+/-! ### Lists of shifted residuals and counts -/
 
-/-- `l − a·x`, entry by entry. -/
-def subMul : List ℤ → List ℕ → ℤ → List ℤ
-  | r :: rs, c :: cs, x => (r - c * x) :: subMul rs cs x
-  | _, _, _ => []
+/-- `l − a u`, entry by entry. -/
+def subMul (u : ℕ) : List ℕ → List ℕ → List ℕ
+  | r :: rs, c :: cs => Nat.sub r (Nat.mul c u) :: subMul u rs cs
+  | _, _ => []
 
-/-- `l + a·x`, entry by entry. -/
-def addMul : List ℤ → List ℕ → ℤ → List ℤ
-  | r :: rs, c :: cs, x => (r + c * x) :: addMul rs cs x
-  | _, _, _ => []
+/-- `l + a u`, entry by entry. -/
+def addMul (u : ℕ) : List ℕ → List ℕ → List ℕ
+  | r :: rs, c :: cs => (r + c * u) :: addMul u rs cs
+  | _, _ => []
 
 /-- `l − a`, entry by entry. -/
 def subNat : List ℕ → List ℕ → List ℕ
-  | r :: rs, c :: cs => (r - c) :: subNat rs cs
+  | r :: rs, c :: cs => Nat.sub r c :: subNat rs cs
   | _, _ => []
 
 /-- `l + a`, entry by entry. -/
@@ -44,34 +46,42 @@ def addNat : List ℕ → List ℕ → List ℕ
   | r :: rs, c :: cs => (r + c) :: addNat rs cs
   | _, _ => []
 
-/-- Every residual is within `C` times its count. -/
-def fibOK (C : ℕ) : List ℤ → List ℕ → Bool
-  | r :: rs, c :: cs => decide (|r| ≤ ((C * c : ℕ) : ℤ)) && fibOK C rs cs
-  | _, _ => true
+/-- The cut for the shifted value `u` on a class with incidence row `a`: in every fibre
+`a u ≤ r` and `r − a u ≤ 2C (cnt − a)`. -/
+def fibOK (C u : ℕ) : List ℕ → List ℕ → List ℕ → Bool
+  | r :: rs, c :: cs, a :: as => Nat.ble (Nat.mul a u) r &&
+      Nat.ble (Nat.sub r (Nat.mul a u)) (Nat.mul (Nat.mul 2 C) (Nat.sub c a)) && fibOK C u rs cs as
+  | _, _, _ => true
 
-theorem subMul_addMul : ∀ (l : List ℤ) (a : List ℕ) (x : ℤ), l.length = a.length →
-    subMul (addMul l a x) a x = l
-  | [], [], _, _ => rfl
-  | r :: rs, c :: cs, x, h => by
-    simp only [addMul, subMul, add_sub_cancel_right,
-      subMul_addMul rs cs x (by simpa using h)]
-  | [], _ :: _, _, h => by simp at h
-  | _ :: _, [], _, h => by simp at h
+/-- Every shifted residual is at most `2C` times its count. -/
+def Fits (C : ℕ) : List ℕ → List ℕ → Prop
+  | r :: rs, c :: cs => r ≤ 2 * C * c ∧ Fits C rs cs
+  | _, _ => True
+
+theorem subMul_addMul (u : ℕ) : ∀ (l a : List ℕ), l.length = a.length →
+    subMul u (addMul u l a) a = l
+  | [], [], _ => rfl
+  | r :: rs, c :: cs, h => by
+    simp only [addMul, subMul, Nat.sub_eq, Nat.mul_eq, Nat.add_sub_cancel,
+      subMul_addMul u rs cs (by simpa using h)]
+  | [], _ :: _, h => by simp at h
+  | _ :: _, [], h => by simp at h
 
 theorem subNat_addNat : ∀ (l a : List ℕ), l.length = a.length → subNat (addNat l a) a = l
   | [], [], _ => rfl
   | r :: rs, c :: cs, h => by
-    simp only [addNat, subNat, Nat.add_sub_cancel, subNat_addNat rs cs (by simpa using h)]
+    simp only [addNat, subNat, Nat.sub_eq, Nat.add_sub_cancel,
+      subNat_addNat rs cs (by simpa using h)]
   | [], _ :: _, h => by simp at h
   | _ :: _, [], h => by simp at h
 
-theorem length_addMul : ∀ (l : List ℤ) (a : List ℕ) (x : ℤ), l.length = a.length →
-    (addMul l a x).length = l.length
-  | [], [], _, _ => rfl
-  | _ :: rs, _ :: cs, x, h => by
-    simp only [addMul, List.length_cons, length_addMul rs cs x (by simpa using h)]
-  | [], _ :: _, _, h => by simp at h
-  | _ :: _, [], _, h => by simp at h
+theorem length_addMul (u : ℕ) : ∀ (l a : List ℕ), l.length = a.length →
+    (addMul u l a).length = l.length
+  | [], [], _ => rfl
+  | _ :: rs, _ :: cs, h => by
+    simp only [addMul, List.length_cons, length_addMul u rs cs (by simpa using h)]
+  | [], _ :: _, h => by simp at h
+  | _ :: _, [], h => by simp at h
 
 theorem length_addNat : ∀ (l a : List ℕ), l.length = a.length → (addNat l a).length = l.length
   | [], [], _ => rfl
@@ -80,30 +90,39 @@ theorem length_addNat : ∀ (l a : List ℕ), l.length = a.length → (addNat l 
   | [], _ :: _, h => by simp at h
   | _ :: _, [], h => by simp at h
 
-theorem fibOK_addMul {C : ℕ} {x : ℤ} (hx : |x| ≤ C) : ∀ (l : List ℤ) (m a : List ℕ),
-    l.length = m.length → m.length = a.length → fibOK C l m = true →
-    fibOK C (addMul l a x) (addNat m a) = true
+/-- Adding a class with a value `u ≤ 2C` to fitting residuals passes the cut. -/
+theorem fibOK_addMul {C u : ℕ} (hu : u ≤ 2 * C) : ∀ (l m a : List ℕ),
+    l.length = m.length → m.length = a.length → Fits C l m →
+    fibOK C u (addMul u l a) (addNat m a) a = true
   | [], [], [], _, _, _ => rfl
   | r :: rs, c :: cs, d :: ds, h1, h2, h => by
-    simp only [addMul, addNat, fibOK, Bool.and_eq_true, decide_eq_true_eq] at h ⊢
-    refine ⟨?_, fibOK_addMul hx rs cs ds (by simpa using h1) (by simpa using h2) h.2⟩
-    have hd : |(d : ℤ) * x| ≤ C * d := by
-      rw [abs_mul, Nat.abs_cast, mul_comm]
-      exact mul_le_mul_of_nonneg_right hx (Nat.cast_nonneg _)
-    push_cast at h ⊢
-    calc |r + d * x| ≤ |r| + |(d : ℤ) * x| := abs_add_le _ _
-      _ ≤ C * c + C * d := add_le_add h.1 hd
-      _ = C * (c + d) := by ring
+    simp only [addMul, addNat, fibOK, Bool.and_eq_true, Nat.ble_eq, Nat.mul_eq, Nat.sub_eq]
+    refine ⟨⟨Nat.le_add_left _ _, ?_⟩,
+      fibOK_addMul hu rs cs ds (by simpa using h1) (by simpa using h2) h.2⟩
+    rw [Nat.add_sub_cancel, Nat.add_sub_cancel]
+    exact h.1
   | [], [], _ :: _, _, h2, _ => by simp at h2
   | [], _ :: _, _, h1, _, _ => by simp at h1
   | _ :: _, [], _, h1, _, _ => by simp at h1
   | _ :: _, _ :: _, [], _, h2, _ => by simp at h2
 
+/-- Adding a class with a value `u ≤ 2C` keeps the residuals fitting. -/
+theorem Fits_addMul {C u : ℕ} (hu : u ≤ 2 * C) : ∀ (l m a : List ℕ), Fits C l m →
+    Fits C (addMul u l a) (addNat m a)
+  | r :: rs, c :: cs, d :: ds, h => by
+    refine ⟨?_, Fits_addMul hu rs cs ds h.2⟩
+    have := Nat.mul_le_mul_left d hu
+    have h1 := h.1
+    nlinarith
+  | [], _, a, _ => by cases a <;> simp [addMul, Fits]
+  | _ :: _, [], a, _ => by cases a <;> simp [addMul, addNat, Fits]
+  | _ :: _, _ :: _, [], _ => by simp [addMul, addNat, Fits]
+
 /-! ### The remaining classes' contribution -/
 
-/-- `base + Σ inc·τ(root)` over the classes `cls` with incidence rows `incs`. -/
-def contrib (τ : ℕ → ℤ) (base : List ℤ) : List (ℕ × ℕ) → List (List ℕ) → List ℤ
-  | (r, _) :: cls, a :: incs => addMul (contrib τ base cls incs) a (τ r)
+/-- `base + Σ inc·shift(τ root)` over the classes `cls` with incidence rows `incs`. -/
+def contrib (τ : ℕ → ℤ) (C : ℕ) (base : List ℕ) : List (ℕ × ℕ) → List (List ℕ) → List ℕ
+  | (r, _) :: cls, a :: incs => addMul (shiftVal C (τ r)) (contrib τ C base cls incs) a
   | _, _ => base
 
 /-- `base + Σ inc` over the classes. -/
@@ -111,11 +130,11 @@ def cntSum (base : List ℕ) : List (ℕ × ℕ) → List (List ℕ) → List �
   | _ :: cls, a :: incs => addNat (cntSum base cls incs) a
   | _, _ => base
 
-theorem length_contrib (τ : ℕ → ℤ) (base : List ℤ) (N : ℕ) (hb : base.length = N) :
+theorem length_contrib (τ : ℕ → ℤ) (C : ℕ) (base : List ℕ) (N : ℕ) (hb : base.length = N) :
     ∀ (cls : List (ℕ × ℕ)) (incs : List (List ℕ)), (∀ a ∈ incs, a.length = N) →
-      (contrib τ base cls incs).length = N
+      (contrib τ C base cls incs).length = N
   | (r, _) :: cls, a :: incs, h => by
-    have ih := length_contrib τ base N hb cls incs fun b hb => h b (List.mem_cons_of_mem _ hb)
+    have ih := length_contrib τ C base N hb cls incs fun b hb => h b (List.mem_cons_of_mem _ hb)
     simp only [contrib]
     rw [length_addMul _ _ _ (by rw [ih, h a List.mem_cons_self]), ih]
   | [], _, _ => hb
@@ -131,42 +150,33 @@ theorem length_cntSum (base : List ℕ) (N : ℕ) (hb : base.length = N) :
   | [], _, _ => hb
   | _ :: _, [], _ => hb
 
-/-- A zero base fits every count. -/
-theorem fibOK_zero (C : ℕ) : ∀ (m : List ℕ), fibOK C (m.map fun _ => 0) m = true
-  | [] => rfl
-  | c :: cs => by
-    simp only [List.map_cons, fibOK, abs_zero, Bool.and_eq_true, decide_eq_true_eq]
-    exact ⟨Nat.cast_nonneg _, fibOK_zero C cs⟩
+theorem Fits_replicate (C N : ℕ) : Fits C (List.replicate N 0) (List.replicate N 0) := by
+  induction N with
+  | zero => trivial
+  | succ N ih => exact ⟨Nat.zero_le _, ih⟩
 
 /-- The contribution of classes with values in `[−C, C]` fits the counts. -/
-theorem fibOK_contrib {C : ℕ} (τ : ℕ → ℤ) {base : List ℤ} {basec : List ℕ} {N : ℕ}
-    (hb : base.length = N) (hbc : basec.length = N) (h0 : fibOK C base basec = true) :
-    ∀ (cls : List (ℕ × ℕ)) (incs : List (List ℕ)), (∀ a ∈ incs, a.length = N) →
-      (∀ cz ∈ cls, |τ cz.1| ≤ C) → fibOK C (contrib τ base cls incs) (cntSum basec cls incs) = true
-  | (r, z) :: cls, a :: incs, h, hc => by
-    have hl := fun b hb => h b (List.mem_cons_of_mem a hb)
-    have ih := fibOK_contrib τ hb hbc h0 cls incs hl fun cz hcz =>
-      hc cz (List.mem_cons_of_mem _ hcz)
+theorem Fits_contrib {C : ℕ} (τ : ℕ → ℤ) (N : ℕ) :
+    ∀ (cls : List (ℕ × ℕ)) (incs : List (List ℕ)), (∀ cz ∈ cls, |τ cz.1| ≤ C) →
+      Fits C (contrib τ C (List.replicate N 0) cls incs) (cntSum (List.replicate N 0) cls incs)
+  | (r, z) :: cls, a :: incs, hc => by
     simp only [contrib, cntSum]
-    exact fibOK_addMul (hc (r, z) List.mem_cons_self) _ _ _
-      (by rw [length_contrib τ base N hb cls incs hl, length_cntSum basec N hbc cls incs hl])
-      (by rw [length_cntSum basec N hbc cls incs hl, h a List.mem_cons_self]) ih
-  | [], _, _, _ => h0
-  | _ :: _, [], _, _ => h0
+    exact Fits_addMul (shiftVal_le (hc (r, z) List.mem_cons_self)) _ _ _
+      (Fits_contrib τ N cls incs fun cz hcz => hc cz (List.mem_cons_of_mem _ hcz))
+  | [], _, _ => Fits_replicate C N
+  | _ :: _, [], _ => Fits_replicate C N
 
 /-! ### The search -/
 
-/-- `valSearch` with fibre residuals `res` and counts `cnt`: the classes `cls` (root, size) come
-with their incidence rows `incs`; a value is cut when `keepN` fails or some residual is out of
-reach. -/
+/-- `valSearch` with shifted fibre residuals `res` and counts `cnt`: the classes `cls` (root,
+size) come with their incidence rows `incs`; a value is cut when `keepN` or `fibOK` fails. -/
 def fibSearch (Ws : List (List (List ℕ))) (C QN k ST : ℕ) (T : ℤ) :
-    List (ℕ × ℕ) → List (List ℕ) → List ℤ → List ℕ → ℕ → List ℕ → ℕ → ℕ → ℕ → ℕ → Bool
+    List (ℕ × ℕ) → List (List ℕ) → List ℕ → List ℕ → ℕ → List ℕ → ℕ → ℕ → ℕ → ℕ → Bool
   | [], _, _, _, _, pre, su, sq, ab, mm =>
     !CosetSearch.leafOK QN k ST su sq ab mm || leafKilledN Ws T C pre.reverse
   | (_, z) :: cls, a :: incs, res, cnt, rem, pre, su, sq, ab, mm =>
-    allNat (fun u => !keepN C QN ST z rem su sq u ||
-        !fibOK C (subMul res a ((u : ℤ) - C)) (subNat cnt a) ||
-        fibSearch Ws C QN k ST T cls incs (subMul res a ((u : ℤ) - C)) (subNat cnt a)
+    allNat (fun u => !keepN C QN ST z rem su sq u || !fibOK C u res cnt a ||
+        fibSearch Ws C QN k ST T cls incs (subMul u res a) (subNat cnt a)
           (Nat.sub rem z) (u :: pre) (Nat.add su (Nat.mul z u))
           (Nat.add sq (Nat.mul z (Nat.mul (ndist C u) (ndist C u))))
           (Nat.add ab (Nat.mul z (ndist C u))) (Nat.add mm (Nat.mul z (mmN C u))))
@@ -174,24 +184,24 @@ def fibSearch (Ws : List (List (List ℕ))) (C QN k ST : ℕ) (T : ℤ) :
   | _ :: _, [], _, _, _, _, _, _, _, _ => false
 
 theorem fibSearch_cons (Ws : List (List (List ℕ))) (C QN k ST : ℕ) (T : ℤ) (r z : ℕ)
-    (cls : List (ℕ × ℕ)) (a : List ℕ) (incs : List (List ℕ)) (res : List ℤ) (cnt : List ℕ)
+    (cls : List (ℕ × ℕ)) (a : List ℕ) (incs : List (List ℕ)) (res cnt : List ℕ)
     (rem : ℕ) (pre : List ℕ) (su sq ab mm : ℕ) :
     fibSearch Ws C QN k ST T ((r, z) :: cls) (a :: incs) res cnt rem pre su sq ab mm =
-      allNat (fun u => !keepN C QN ST z rem su sq u ||
-          !fibOK C (subMul res a ((u : ℤ) - C)) (subNat cnt a) ||
-          fibSearch Ws C QN k ST T cls incs (subMul res a ((u : ℤ) - C)) (subNat cnt a)
+      allNat (fun u => !keepN C QN ST z rem su sq u || !fibOK C u res cnt a ||
+          fibSearch Ws C QN k ST T cls incs (subMul u res a) (subNat cnt a)
             (rem - z) (u :: pre) (su + z * u) (sq + z * (ndist C u * ndist C u))
             (ab + z * ndist C u) (mm + z * mmN C u))
         (spanN C ST z rem su).1 (spanN C ST z rem su).2 := rfl
 
-/-- `fibSearch` is sound: a choice `τ` on the classes that meets the demands, with the residuals
-its remaining contribution, is killed at some shift. -/
+/-- `fibSearch` is sound: a choice `τ` on the classes that meets the demands, with the shifted
+residuals its remaining contribution, is killed at some shift. -/
 theorem fibSearch_sound {Ws : List (List (List ℕ))} {C QN k ST : ℕ} {T : ℤ} (τ : ℕ → ℤ) {N : ℕ} :
-    ∀ (cls : List (ℕ × ℕ)) (incs : List (List ℕ)) (res : List ℤ) (cnt : List ℕ) (rem : ℕ)
+    ∀ (cls : List (ℕ × ℕ)) (incs : List (List ℕ)) (res cnt : List ℕ) (rem : ℕ)
       (pre : List ℕ) (su sq ab mm : ℕ),
       fibSearch Ws C QN k ST T cls incs res cnt rem pre su sq ab mm = true →
       incs.length = cls.length → (∀ a ∈ incs, a.length = N) →
-      res = contrib τ (List.replicate N 0) cls incs → cnt = cntSum (List.replicate N 0) cls incs →
+      res = contrib τ C (List.replicate N 0) cls incs →
+      cnt = cntSum (List.replicate N 0) cls incs →
       rem = wsumN (fun _ => 1) cls → (∀ cz ∈ cls, |τ cz.1| ≤ C) →
       su + wsumN (fun r => shiftVal C (τ r)) cls = ST →
       sq + wsumN (fun r => (τ r).natAbs * (τ r).natAbs) cls = QN →
@@ -244,23 +254,21 @@ theorem fibSearch_sound {Ws : List (List (List ℕ))} {C QN k ST : ℕ} {T : ℤ
         dsimp only
         exact ⟨h1, by omega⟩
     -- the residuals along `τ`
-    have hv : ((shiftVal C (τ r) : ℕ) : ℤ) - C = τ r := by rw [natCast_shiftVal hc.1]; ring
-    have hlc := length_contrib τ (List.replicate N 0) N (by simp) cls incs hN'
+    have hlc := length_contrib τ C (List.replicate N 0) N (by simp) cls incs hN'
     have hlcn := length_cntSum (List.replicate N 0) N (by simp) cls incs hN'
-    have hres' : subMul res a (τ r) = contrib τ (List.replicate N 0) cls incs := by
+    have hres' : subMul (shiftVal C (τ r)) res a = contrib τ C (List.replicate N 0) cls incs := by
       rw [hres]
       exact subMul_addMul _ _ _ (by rw [hlc, haN])
     have hcnt' : subNat cnt a = cntSum (List.replicate N 0) cls incs := by
       rw [hcnt]
       exact subNat_addNat _ _ (by rw [hlcn, haN])
-    have hfib : fibOK C (subMul res a (τ r)) (subNat cnt a) = true := by
-      rw [hres', hcnt']
-      refine fibOK_contrib τ (by simp) (by simp) ?_ cls incs hN' hc.2
-      have := fibOK_zero C (List.replicate N 0)
-      rwa [List.map_replicate] at this
+    have hfib : fibOK C (shiftVal C (τ r)) res cnt a = true := by
+      rw [hres, hcnt]
+      exact fibOK_addMul hu2 _ _ _ (by rw [hlc, hlcn]) (by rw [hlcn, haN])
+        (Fits_contrib τ N cls incs hc.2)
     simp only [fibSearch_cons, allNat_iff] at h
     have hx := h _ hspan.1 hspan.2
-    rw [hkeep, hv, hfib, Bool.not_true, Bool.false_or, Bool.false_or] at hx
+    simp only [hkeep, hfib, Bool.not_true, Bool.false_or] at hx
     have ih := fibSearch_sound τ cls incs _ _ _ _ _ _ _ _ hx hlen' hN' hres' hcnt' hR hc.2
       (by omega) (by rw [hnd]; omega) (by rw [hnd]; omega) (by rw [hnd]; omega) (by omega)
     simpa only [List.reverse_cons, List.append_assoc, List.singleton_append, List.map_cons]
@@ -270,30 +278,78 @@ theorem fibSearch_sound {Ws : List (List (List ℕ))} {C QN k ST : ℕ} {T : ℤ
 
 /-! ### Fibre sums on the numbers -/
 
-theorem getD_addMul : ∀ (l : List ℤ) (a : List ℕ) (x : ℤ) (j : ℕ), l.length = a.length →
-    (addMul l a x).getD j 0 = l.getD j 0 + (a.getD j 0 : ℤ) * x
-  | [], [], _, _, _ => by simp [addMul]
-  | _ :: _, _ :: _, _, 0, _ => by simp [addMul]
-  | _ :: rs, _ :: cs, x, j + 1, h => by
+theorem getD_addMul (u : ℕ) : ∀ (l a : List ℕ) (j : ℕ), l.length = a.length →
+    (addMul u l a).getD j 0 = l.getD j 0 + a.getD j 0 * u
+  | [], [], _, _ => by simp [addMul]
+  | _ :: _, _ :: _, 0, _ => by simp [addMul]
+  | _ :: rs, _ :: cs, j + 1, h => by
     simp only [addMul, List.getD_cons_succ]
-    exact getD_addMul rs cs x j (by simpa using h)
-  | [], _ :: _, _, _, h => by simp at h
-  | _ :: _, [], _, _, h => by simp at h
+    exact getD_addMul u rs cs j (by simpa using h)
+  | [], _ :: _, _, h => by simp at h
+  | _ :: _, [], _, h => by simp at h
 
-/-- An entry of the contribution: the incidence-weighted sum of the values. -/
-theorem getD_contrib (τ : ℕ → ℤ) (N : ℕ) :
+theorem getD_addNat : ∀ (l a : List ℕ) (j : ℕ), l.length = a.length →
+    (addNat l a).getD j 0 = l.getD j 0 + a.getD j 0
+  | [], [], _, _ => by simp [addNat]
+  | _ :: _, _ :: _, 0, _ => by simp [addNat]
+  | _ :: rs, _ :: cs, j + 1, h => by
+    simp only [addNat, List.getD_cons_succ]
+    exact getD_addNat rs cs j (by simpa using h)
+  | [], _ :: _, _, h => by simp at h
+  | _ :: _, [], _, h => by simp at h
+
+/-- An entry of the contribution: the incidence-weighted sum of the shifted values. -/
+theorem getD_contrib (τ : ℕ → ℤ) (C N : ℕ) :
     ∀ (cls : List (ℕ × ℕ)) (incs : List (List ℕ)), incs.length = cls.length →
       (∀ a ∈ incs, a.length = N) → ∀ j,
-      (contrib τ (List.replicate N 0) cls incs).getD j 0 =
-        ((cls.zip incs).map fun p => (p.2.getD j 0 : ℤ) * τ p.1.1).sum
+      (contrib τ C (List.replicate N 0) cls incs).getD j 0 =
+        ((cls.zip incs).map fun p => p.2.getD j 0 * shiftVal C (τ p.1.1)).sum
   | [], [], _, _, j => by simp [contrib]
   | (r, z) :: cls, a :: incs, hl, hN, j => by
     have hN' : ∀ b ∈ incs, b.length = N := fun b hb => hN b (List.mem_cons_of_mem _ hb)
     simp only [contrib, List.zip_cons_cons, List.map_cons, List.sum_cons]
-    rw [getD_addMul _ _ _ _ (by rw [length_contrib τ _ N (by simp) cls incs hN',
-      hN a List.mem_cons_self]), getD_contrib τ N cls incs (by simpa using hl) hN' j, add_comm]
+    rw [getD_addMul _ _ _ _ (by rw [length_contrib τ C _ N (by simp) cls incs hN',
+      hN a List.mem_cons_self]), getD_contrib τ C N cls incs (by simpa using hl) hN' j, add_comm]
   | [], _ :: _, hl, _, _ => by simp at hl
   | _ :: _, [], hl, _, _ => by simp at hl
+
+/-- An entry of the counts: the incidence sum. -/
+theorem getD_cntSum (N : ℕ) :
+    ∀ (cls : List (ℕ × ℕ)) (incs : List (List ℕ)), incs.length = cls.length →
+      (∀ a ∈ incs, a.length = N) → ∀ j,
+      (cntSum (List.replicate N 0) cls incs).getD j 0 =
+        ((cls.zip incs).map fun p => p.2.getD j 0).sum
+  | [], [], _, _, j => by simp [cntSum]
+  | (r, z) :: cls, a :: incs, hl, hN, j => by
+    have hN' : ∀ b ∈ incs, b.length = N := fun b hb => hN b (List.mem_cons_of_mem _ hb)
+    simp only [cntSum, List.zip_cons_cons, List.map_cons, List.sum_cons]
+    rw [getD_addNat _ _ _ (by rw [length_cntSum _ N (by simp) cls incs hN',
+      hN a List.mem_cons_self]), getD_cntSum N cls incs (by simpa using hl) hN' j, add_comm]
+  | [], _ :: _, hl, _, _ => by simp at hl
+  | _ :: _, [], hl, _, _ => by simp at hl
+
+/-- The shifted targets `t + C c`, in ℕ. -/
+def shiftTgt (C : ℕ) : List ℤ → List ℕ → List ℕ
+  | t :: ts, c :: cs => (t + (C : ℤ) * c).toNat :: shiftTgt C ts cs
+  | _, _ => []
+
+theorem length_shiftTgt (C : ℕ) : ∀ (ts : List ℤ) (cs : List ℕ), ts.length = cs.length →
+    (shiftTgt C ts cs).length = ts.length
+  | [], [], _ => rfl
+  | _ :: ts, _ :: cs, h => by
+    simp only [shiftTgt, List.length_cons, length_shiftTgt C ts cs (by simpa using h)]
+  | [], _ :: _, h => by simp at h
+  | _ :: _, [], h => by simp at h
+
+theorem getD_shiftTgt (C : ℕ) : ∀ (ts : List ℤ) (cs : List ℕ) (j : ℕ), ts.length = cs.length →
+    ((shiftTgt C ts cs).getD j 0 : ℕ) = (ts.getD j 0 + (C : ℤ) * cs.getD j 0).toNat
+  | [], [], _, _ => by simp [shiftTgt]
+  | _ :: _, _ :: _, 0, _ => by simp [shiftTgt]
+  | _ :: ts, _ :: cs, j + 1, h => by
+    simp only [shiftTgt, List.getD_cons_succ]
+    exact getD_shiftTgt C ts cs j (by simpa using h)
+  | [], _ :: _, _, h => by simp at h
+  | _ :: _, [], _, h => by simp at h
 
 /-- With checked labels, a fibre's sum is the classes' incidence-weighted sum. -/
 theorem sum_fibre_range {v : ℕ} {lab dist q : ℕ → ℕ} {f : ℕ → ℤ}
@@ -334,15 +390,28 @@ def fibCheck (v N : ℕ) (add : ℕ → ℕ → ℕ) (q : ℕ → ℕ) (c k : �
     (tgt : List ℤ) : Bool :=
   cycLabelsOK v add t && Nat.beq tgt.length N &&
     fibSearch (shiftWs v add t) c (k + lam * (c - 1)).toNat k (s + c * v).toNat (lam * c)
-      (sortedCls v add t) (incRows v N add q t) tgt
+      (sortedCls v add t) (incRows v N add q t)
+      (shiftTgt c tgt (cntSum (List.replicate N 0) (sortedCls v add t) (incRows v N add q t)))
       (cntSum (List.replicate N 0) (sortedCls v add t) (incRows v N add q t))
       (wsumN (fun _ => 1) (sortedCls v add t)) [] 0 0 0 0
 
-theorem sum_zip_map_self {α β : Type} (F : α × β → ℤ) (g : α → β) :
+theorem sum_zip_map_self {α β M : Type} [AddCommMonoid M] (F : α × β → M) (g : α → β) :
     ∀ cls : List α, ((cls.zip (cls.map g)).map F).sum = (cls.map fun cz => F (cz, g cz)).sum
   | [] => rfl
   | a :: cls => by
     simp only [List.map_cons, List.zip_cons_cons, List.sum_cons, sum_zip_map_self F g cls]
+
+/-- The shifted values' weighted sum, cast to ℤ: `Σ g (x + C) = Σ g x + C Σ g`. -/
+theorem sum_shift_cast {C : ℕ} (f : ℕ → ℤ) (g : ℕ × ℕ → ℕ) :
+    ∀ L : List (ℕ × ℕ), (∀ cz ∈ L, |f cz.1| ≤ C) →
+      (((L.map fun cz => g cz * shiftVal C (f cz.1)).sum : ℕ) : ℤ) =
+        (L.map fun cz => (g cz : ℤ) * f cz.1).sum + (C : ℤ) * ((L.map g).sum : ℕ)
+  | [], _ => by simp
+  | cz :: L, h => by
+    have ih := sum_shift_cast f g L fun c hc => h c (List.mem_cons_of_mem _ hc)
+    simp only [List.map_cons, List.sum_cons, Nat.cast_add, Nat.cast_mul, ih,
+      natCast_shiftVal (h cz List.mem_cons_self)]
+    ring
 
 /-- `fibCheck` is `true` only if no `f` on `0, …, v − 1` fixed by `t` meets the demands of
 `cosetCheck` and has fibre sums `tgt` (`Σ_{q y = j} f y = tgt j` for `j < N`). -/
@@ -415,16 +484,27 @@ theorem fibCheck_sound {v N : ℕ} {add : ℕ → ℕ → ℕ} {q : ℕ → ℕ}
     obtain ⟨cz, _, rfl⟩ := ha
     simp
   have hilen : (incRows v N add q t).length = (sortedCls v add t).length := by simp [incRows]
-  have hres : tgt = contrib f (List.replicate N 0) (sortedCls v add t) (incRows v N add q t) := by
-    apply List.ext_getElem (by rw [hlen, length_contrib f _ N (by simp) _ _ hrows])
+  have hclen : (cntSum (List.replicate N 0) (sortedCls v add t) (incRows v N add q t)).length = N :=
+    length_cntSum _ N (by simp) _ _ hrows
+  have hres : shiftTgt c tgt (cntSum (List.replicate N 0) (sortedCls v add t)
+      (incRows v N add q t)) = contrib f c (List.replicate N 0) (sortedCls v add t)
+      (incRows v N add q t) := by
+    apply List.ext_getElem (by rw [length_shiftTgt _ _ _ (by rw [hlen, hclen]), hlen,
+      length_contrib f c _ N (by simp) _ _ hrows])
     intro j h1 h2
-    have hjN : j < N := hlen ▸ h1
+    have hjN : j < N := by rw [length_shiftTgt _ _ _ (by rw [hlen, hclen]), hlen] at h1; exact h1
+    have hrow (cz : ℕ × ℕ) : ((List.range N).map fun j' =>
+        countTo (fun y => cycLab v add t y == cz.1 && q y == j') v).getD j 0 =
+        countTo (fun y => cycLab v add t y == cz.1 && q y == j) v := by
+      rw [List.getD_eq_getElem _ 0 (by simpa using hjN), List.getElem_map, List.getElem_range]
     rw [← List.getD_eq_getElem _ 0 h1, ← List.getD_eq_getElem _ 0 h2,
-      getD_contrib f N _ _ hilen hrows j, ← hfib j hjN, sum_fibre_range (q := q) hlab j]
+      getD_shiftTgt c _ _ j (by rw [hlen, hclen]), getD_contrib f c N _ _ hilen hrows j,
+      getD_cntSum N _ _ hilen hrows j, ← hfib j hjN, sum_fibre_range (q := q) hlab j]
     simp only [incRows]
-    rw [sum_zip_map_self, ((hperm.map _).sum_eq).symm]
-    refine congrArg List.sum (List.map_congr_left fun cz _ => ?_)
-    rw [List.getD_eq_getElem _ 0 (by simpa using hjN), List.getElem_map, List.getElem_range]
+    rw [sum_zip_map_self, sum_zip_map_self, ((hperm.map _).sum_eq).symm]
+    simp only [hrow]
+    rw [← sum_shift_cast f (fun cz => countTo (fun y => cycLab v add t y == cz.1 && q y == j) v)
+      _ hb', Int.toNat_natCast]
   have hk := fibSearch_sound f _ _ _ _ _ [] 0 0 0 0 hv hilen hrows hres rfl rfl hb'
     (by rw [zero_add, hsu]) (by rw [zero_add, hsq]) (by rw [zero_add]; exact_mod_cast ha)
     (by rw [zero_add]; omega) (by rw [zero_add]; exact_mod_cast hmm)
@@ -456,8 +536,8 @@ structure FNode where
   cls : List (ℕ × ℕ)
   /-- Their incidence rows. -/
   incs : List (List ℕ)
-  /-- The fibre residuals. -/
-  res : List ℤ
+  /-- The shifted fibre residuals. -/
+  res : List ℕ
   /-- The fibres' counts left. -/
   cnt : List ℕ
   /-- The classes' total size. -/
@@ -479,7 +559,7 @@ def FNode.run (Ws : List (List (List ℕ))) (C QN k ST : ℕ) (T : ℤ) (n : FNo
 
 /-- The nodes `d` levels below `fibSearch`'s node that it does not cut, in the order it visits
 them; a node with classes but no incidence rows (where `fibSearch` fails) is kept. -/
-def fibFrontier (C QN ST : ℕ) : ℕ → List (ℕ × ℕ) → List (List ℕ) → List ℤ → List ℕ → ℕ →
+def fibFrontier (C QN ST : ℕ) : ℕ → List (ℕ × ℕ) → List (List ℕ) → List ℕ → List ℕ → ℕ →
     List ℕ → ℕ → ℕ → ℕ → ℕ → List FNode
   | 0, cls, incs, res, cnt, rem, pre, su, sq, ab, mm =>
     [⟨cls, incs, res, cnt, rem, pre, su, sq, ab, mm⟩]
@@ -488,9 +568,8 @@ def fibFrontier (C QN ST : ℕ) : ℕ → List (ℕ × ℕ) → List (List ℕ) 
   | _ + 1, c :: cls, [], res, cnt, rem, pre, su, sq, ab, mm =>
     [⟨c :: cls, [], res, cnt, rem, pre, su, sq, ab, mm⟩]
   | d + 1, (_, z) :: cls, a :: incs, res, cnt, rem, pre, su, sq, ab, mm =>
-    flatNat (fun u => if keepN C QN ST z rem su sq u &&
-          fibOK C (subMul res a ((u : ℤ) - C)) (subNat cnt a) then
-        fibFrontier C QN ST d cls incs (subMul res a ((u : ℤ) - C)) (subNat cnt a) (rem - z)
+    flatNat (fun u => if keepN C QN ST z rem su sq u && fibOK C u res cnt a then
+        fibFrontier C QN ST d cls incs (subMul u res a) (subNat cnt a) (rem - z)
           (u :: pre) (su + z * u) (sq + z * (ndist C u * ndist C u)) (ab + z * ndist C u)
           (mm + z * mmN C u)
       else [])
@@ -498,7 +577,7 @@ def fibFrontier (C QN ST : ℕ) : ℕ → List (ℕ × ℕ) → List (List ℕ) 
 
 /-- `fibSearch` holds at a node when it holds at every node of its frontier. -/
 theorem fibSearch_of_frontier {Ws : List (List (List ℕ))} {C QN k ST : ℕ} {T : ℤ} :
-    ∀ (d : ℕ) (cls : List (ℕ × ℕ)) (incs : List (List ℕ)) (res : List ℤ) (cnt : List ℕ)
+    ∀ (d : ℕ) (cls : List (ℕ × ℕ)) (incs : List (List ℕ)) (res cnt : List ℕ)
       (rem : ℕ) (pre : List ℕ) (su sq ab mm : ℕ),
       (∀ n ∈ fibFrontier C QN ST d cls incs res cnt rem pre su sq ab mm,
         n.run Ws C QN k ST T = true) →
@@ -511,7 +590,7 @@ theorem fibSearch_of_frontier {Ws : List (List (List ℕ))} {C QN k ST : ℕ} {T
     intro u h1 h2
     cases hk : keepN C QN ST z rem su sq u
     · rfl
-    · cases hf : fibOK C (subMul res a ((u : ℤ) - C)) (subNat cnt a)
+    · cases hf : fibOK C u res cnt a
       · simp
       · simp only [Bool.not_true, Bool.false_or]
         refine fibSearch_of_frontier d cls incs _ _ _ _ _ _ _ _ fun n hn => h n ?_
@@ -541,7 +620,8 @@ theorem all_of_sliceAll {P : List FNode} {run : FNode → Bool} :
 def fibNodes (v N : ℕ) (add : ℕ → ℕ → ℕ) (q : ℕ → ℕ) (c k : ℕ) (lam : ℤ) (t : ℕ) (s : ℤ)
     (tgt : List ℤ) (d : ℕ) : List FNode :=
   fibFrontier c (k + lam * (c - 1)).toNat (s + c * v).toNat d (sortedCls v add t)
-    (incRows v N add q t) tgt
+    (incRows v N add q t)
+    (shiftTgt c tgt (cntSum (List.replicate N 0) (sortedCls v add t) (incRows v N add q t)))
     (cntSum (List.replicate N 0) (sortedCls v add t) (incRows v N add q t))
     (wsumN (fun _ => 1) (sortedCls v add t)) [] 0 0 0 0
 

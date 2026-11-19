@@ -22,8 +22,8 @@ from orbitrows import generator
 ROOT = Path(__file__).resolve().parent.parent
 OUT_DIR = ROOT / "lean" / "SignedDifferenceSets" / "RigidRows"
 KEY = re.compile(r"SDS\((\d+),(\d+),(-?\d+),\[([\d,]+)\]\)")
-DECL_CAP = 15_000   # nodes per declaration (the coset search's ~4 GB per slice)
-PART_CAP = 300_000  # nodes per part file
+DECL_CAP = 2_000   # nodes per declaration (~0.4 MB and ~10 ms per node over the 3.6 GB import)
+PART_CAP = 60_000  # nodes per part file (~10 min of kernel)
 LONG_CAP = 3_000_000  # rows above this go to the long list
 
 
@@ -39,12 +39,12 @@ def selfconj_on(p, ds):
 class FibSearch(Search):
     """`LiftFibre.fibSearch` node for node on Grp hs with fibres over Grp ds and targets `tgt`."""
 
-    def __init__(self, hs, ds, ct, k, lam, t, s, tgt):
+    def __init__(self, hs, ds, ct, k, lam, t, s, tgt, js):
         super().__init__(hs, ct, k, lam, t, s)
-        v, N = math.prod(hs), math.prod(ds)
+        v = math.prod(hs)
         lab, _, _ = cycles(hs, t)
         q = [number([a % d for a, d in zip(digits(y, hs), ds)], ds) for y in range(v)]
-        self.incs = [[sum(1 for y in range(v) if lab[y] == r and q[y] == j) for j in range(N)] for r, _ in self.cls]
+        self.incs = [[sum(1 for y in range(v) if lab[y] == r and q[y] == j) for j in js] for r, _ in self.cls]
         self.tgt = list(tgt)
 
     def root(self):
@@ -124,8 +124,23 @@ class FibSearch(Search):
         return ok, st[0]
 
 
+def orbit_reps(ds, t):
+    """One fibre per cycle of x ↦ t x on Grp ds (its smallest number), increasing: the tracked fibres."""
+    N = math.prod(ds)
+    seen, reps = [False] * N, []
+    for x in range(N):
+        if seen[x]:
+            continue
+        reps.append(x)
+        y = x
+        while not seen[y]:
+            seen[y] = True
+            y = number([a * t % d for a, d in zip(digits(y, ds), ds)], ds)
+    return reps
+
+
 def jobs(row, hs, ds):
-    """The certificate's jobs (sign, b, fixed point) for the pair, as `rigidJobs` enumerates them."""
+    """The certificate's jobs (sign, b, fixed point, targets on the tracked fibres), as `rigidCover` needs."""
     v, k, lam, ms = row
     n, q = k - lam, math.isqrt(k - lam)
     N = math.prod(ds)
@@ -139,7 +154,7 @@ def jobs(row, hs, ds):
         for h0 in range(N):
             if number([a * t % d for a, d in zip(digits(h0, ds), ds)], ds) != h0:
                 continue
-            out.append((eps, b, h0, [b + eps * q if j == h0 else b for j in range(N)]))
+            out.append((eps, b, h0, [b + eps * q if j == h0 else b for j in orbit_reps(ds, t)]))
     return t, s, out
 
 
@@ -178,7 +193,7 @@ def plan(rows_path, cap):
             total, ok = 0, True
             for eps, b, h0, tgt in js:
                 try:
-                    good, nodes = FibSearch(hs, ds, ct, k, lam, t, s, tgt).run_fib(cap)
+                    good, nodes = FibSearch(hs, ds, ct, k, lam, t, s, tgt, orbit_reps(ds, t)).run_fib(cap)
                 except OverflowError:
                     good, nodes = False, cap
                 total += nodes
@@ -248,12 +263,13 @@ def write(plan_path, first, long_path):
             name = rid.lower()
             v = math.prod(ms)
             _, _, js = jobs((v, k, lam, ms), hs, ds)
-            data = f"{lean_list(hs)} {lean_list(ds)} {ct} {k} {lean_int(lam)} {t} {s}"
+            js_l = lean_list(orbit_reps(ds, t))
+            data = f"{lean_list(hs)} {lean_list(ds)} {js_l} {ct} {k} {lean_int(lam)} {t} {s}"
             jl, proofs = [], []
             for j, (eps, b, h0, tgt) in enumerate(js):
-                tg = f"(rigidTgt {lean_list(ds)}.prod {lean_int(b)} {lean_int(eps * q)} {h0})"
+                tg = f"({js_l}.map (rigidG {lean_int(b)} {lean_int(eps * q)} {h0}))"
                 jl.append(f"({h0}, {lean_int(b)}, {lean_int(eps * q)})")
-                S = FibSearch(hs, ds, ct, k, lam, t, s, tgt)
+                S = FibSearch(hs, ds, ct, k, lam, t, s, tgt, orbit_reps(ds, t))
                 ok, nodes = S.run_node(S.root(), 10 ** 9)
                 assert ok, (rid, j)
                 if nodes <= DECL_CAP:
@@ -278,7 +294,7 @@ def write(plan_path, first, long_path):
             body.append(f"{wrap(f'/-- {doc}. -/', '', '')}\n"
                         f"theorem {name}_not_hasSDS : ¬ HasSDS ({grp}) {k} {lean_int(lam)} :=\n"
                         f"  not_hasSDS_of_rigidRow (ms := {lean_list(ms)}) (hs := {lean_list(hs)}) (ds := {lean_list(ds)})\n"
-                        f"    (c := {c}) (ct := {ct}) (q := {q}) (t := {t}) (s := {s})\n"
+                        f"    (c := {c}) (ct := {ct}) (q := {q}) (t := {t}) (s := {s}) (js := {js_l})\n"
                         f"{wrap(f'(jobs := {jobs_txt})', '    ', '      ')}\n"
                         f"    (by decide +kernel) (by decide +kernel)\n"
                         f"{wrap(f'({chain})', '    ', '      ')} _\n")

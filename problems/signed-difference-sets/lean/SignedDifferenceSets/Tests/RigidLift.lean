@@ -26,10 +26,19 @@ example : rigidCover [10] 3 3 7 [(0, 1, -3), (5, 1, -3)] = true := by decide +ke
 /-- A missing fixed point is refused. -/
 example : rigidCover [10] 3 3 7 [(0, 1, -3)] = false := by decide +kernel
 
-/-- The job at `0` is empty. -/
-example : fibRow [20] [10] 1 11 2 3 7 (rigidTgt [10].prod 1 (-3) 0) = true := by decide +kernel
+/-- The job at `0` is empty (tracking one fibre per orbit of `x ↦ 3x` on `ZMod 10`). -/
+example :
+    fibRow [20] [10] [0, 5, 1, 2] 1 11 2 3 7 ([0, 5, 1, 2].map (rigidG 1 (-3) 0)) = true := by
+  decide +kernel
 
 /-- The job at `5` finds N31's lift: no kill. -/
-example : fibRow [20] [10] 1 11 2 3 7 (rigidTgt [10].prod 1 (-3) 5) = false := by decide +kernel
+example :
+    fibRow [20] [10] [0, 5, 1, 2] 1 11 2 3 7 ([0, 5, 1, 2].map (rigidG 1 (-3) 5)) = false := by
+  decide +kernel
+
+/-- Tracking every fibre gives the same verdicts. -/
+example : fibRow [20] [10] (List.range 10) 1 11 2 3 7 ((List.range 10).map (rigidG 1 (-3) 0)) =
+    true := by
+  decide +kernel
 
 end SignedDifferenceSets.Tests.RigidLift
