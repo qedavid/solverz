@@ -41,7 +41,9 @@ P8 (H60); C19x's E10/E11-only rows (H59); v = 256 set checks that run long; any 
 **Running (2026-11-19, from 13:17; heartbeat cron 7a985b68 hourly at :23, session-only).**
 - Lean agents (briefs `scratch/w19/<name>-brief.md`, shared rules `scratch/w19/common.md`, progress `scratch/w19/<name>-progress.md`,
   settle lines `scratch/w19/settle-<name>.tsv`): A `join` (a46373692b5d2b29c: H138, H119, H139), B `ant` (ace1dcc06fd69e4ef: H134,
-  H117, H118, H137), C `tc` (ab094c03bef054b3b: H123, H120, H121, H124, H122, then H114). Resume a stopped one by SendMessage.
+  H117, H118, H137), D `lat` (ab624e958bb8c80b5, from 16:02: H116 C24 on quotients + H114 the verified lattice enumerator, for
+  I25's rows). C `tc` finished (C48 complement positivity 65 rows, C49 H2 5 rows; `packSearch` built but its rows exceed kernel
+  memory: end list; H124 S8, H122 M2 not started). Resume a stopped one by SendMessage.
 - The orchestrator's refuter round 2 (second session): main folder `scratch/parallel/round2/state.md`.
 - Reviews recorded today: R51–R56 (round 1 and the rounds' checks), R57 (H89, I25). Unblocked: H116 (C24 on quotients; the next
   free Lean agent), H9. Set lane `scratch/w19/lane.sh` (queue `scratch/w19/sets-queue.txt`, log `scratch/w19/sets-build.out`).
