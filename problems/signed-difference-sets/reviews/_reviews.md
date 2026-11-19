@@ -53,3 +53,5 @@ The refuter's reports that statuses here rest on, oldest first.
 | [R48](R48.md) | C42; KleinTomographyRows (67 rows) | SURVIVES | 2026-11-10 |
 | [R49](R49.md) | C43; TomographyFlatRows (41 built); C41's 62 rows after R47 | SURVIVES (C43's wording: two errors) | 2026-11-10 |
 | [R50](R50.md) | C44, C45; TomographySquareRows (15), TwistSelfConjRows (2), TomographyLast rows (2 built) | SURVIVES | 2026-11-11 |
+| [R51](R51.md) | C46; MaCosetCountRows (77 rows) | SURVIVES (claim text: p^(2b) ∣ n; credit Arasu–Ma 2001 Thm 3.1) | 2026-11-16 |
+| [R52](R52.md) | C47; ModQSplitRows (3 rows) | SURVIVES (scope: 3 rows, not 11; C24 is Lander 1983 Thm 2.12) | 2026-11-16 |
