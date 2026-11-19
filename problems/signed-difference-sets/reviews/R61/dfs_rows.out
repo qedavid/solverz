@@ -1,0 +1,12 @@
+N44369 SDS(400,169,48,[2,2,10,10]) [2, 2, 10] NO-IMAGE nodes=11437229 time=302.2
+N44719 SDS(400,291,170,[2,2,10,10]) [2, 2, 10] NO-IMAGE nodes=11437229 time=304.9
+Q=[2, 2, 10, 10] q=400 w=1 n=100 mu=272 s=330 ptot=351 classes=111 subgroups=535 lists={2: 2, 5: 10, 10: 10}
+RESULT N44979 SDS(400,372,272,[2,2,10,10]) Q=[2,2,10,10] TIMEOUT nodes=30658560 sols=0 time=1800.0 complete=False
+Q=[3, 3, 3, 3] q=81 w=3 n=43 mu=6 s=23 ptot=34 classes=40 subgroups=211 lists={3: 12}
+RESULT N14422 SDS(243,45,2,[3,3,3,3,3]) Q=[3,3,3,3] TIMEOUT nodes=32002048 sols=0 time=1200.1 complete=False
+Q=[3, 3, 9] q=81 w=1 n=19 mu=1 s=10 ptot=15 classes=22 subgroups=49 lists={3: 12, 9: 144}
+Q=[2, 2, 10, 10] q=400 w=1 n=100 mu=272 s=330 ptot=351 classes=111 subgroups=535 lists={2: 2, 5: 10, 10: 10}
+RESULT N44979 SDS(400,372,272,[2,2,10,10]) Q=[2,2,10,10] TIMEOUT nodes=48443392 sols=0 time=3600.3 complete=False
+Q=[3, 3, 9] q=81 w=1 n=19 mu=1 s=10 ptot=15 classes=22 subgroups=49 lists={3: 12, 9: 144}
+RESULT N1228 SDS(81,20,1,[3,3,9]) Q=[3,3,9] TIMEOUT nodes=146575360 sols=0 time=3600.1 complete=False
+CHAIN2-DONE
