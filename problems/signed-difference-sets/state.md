@@ -38,7 +38,8 @@ P8 (H60); C19x's E10/E11-only rows (H59); v = 256 set checks that run long; any 
 search > 3·10⁶ nodes, `scratch/mf/long.tsv`) and N45481 (needs the lower bound and exact correlations in one point-mass search); RL's `RigidRows` Parts 08–17
 (8 rows, 1.2–3.7 h of kernel each, built as slice modules: `scratch/mf/queue.txt` order) and its rows N6009, N6012,
 N27273, N27277, N27278 (2.5–5.5·10⁶ nodes, `scratch/mf/rl_long2.tsv`);
-experiment records
+the join's long list (`scratch/w19/join-progress.md`: 21 H138 rows at 10.7M–384M units, 6 single-channel rows, N3405/N3407;
+Tan's Thm 3.4 for u ≥ 3, 336 H139 rows, weeks; the order-2 join for |U| ≥ 4, 71 rows, designed, not built); experiment records
 (H177–H184) and engine staging (H185–H191); housekeeping (H4, H46, H255–H257); C3x; `understanding.md` rewrite (H176).
 
 **For the user.** (findings outside the backlog; nothing pursued)
@@ -56,7 +57,10 @@ experiment records
 
 **Running (2026-11-19, from 13:17; heartbeat cron 7a985b68 hourly at :23, session-only).**
 - Lean agents (briefs `scratch/w19/<name>-brief.md`, shared rules `scratch/w19/common.md`, progress `scratch/w19/<name>-progress.md`,
-  settle lines `scratch/w19/settle-<name>.tsv`): A `join` (a46373692b5d2b29c: H138, H119, H139), B `ant` finished 21:10 (C51 Kronecker descent, C52 cyclic search; 55 rows, 47 settled 20:05; its runners still
+  settle lines `scratch/w19/settle-<name>.tsv`): A `join` finished 22:50 (C53 Tan Thm 3.4 at u = 2 and the |U| = 2 join; 40 rows, 39 settled, N6802 next root; its
+  runners build ChannelJoinRows Part01–03 and JoinCosetRows Part30–39, ~15 h: settle lines as they build), G `tower`
+  (a693e72c22cff444b, from 22:55: H132 the self-conjugate value model, H141 O3's quotient-image kills; brief
+  `scratch/w19/h132-brief.md`), B `ant` finished 21:10 (C51 Kronecker descent, C52 cyclic search; 55 rows, 47 settled 20:05; its runners still
   build A4Rows Part02/05 chains and 21 CycRows rows: settle with each root), F `f3` (a08f510fd436b2ce5, from 21:15:
   H130/H151 F3's rules B/M1/Z2, H131/H148 the block-program kills; brief `scratch/w19/f3-brief.md`), D `lat` (ab624e958bb8c80b5, from 16:02: H116 C24 on quotients + H114 the verified lattice enumerator, for
   I25's rows). C `tc` finished (C48 complement positivity 65 rows, C49 H2 5 rows; `packSearch` built but its rows exceed kernel
