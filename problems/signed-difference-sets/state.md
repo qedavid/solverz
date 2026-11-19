@@ -32,7 +32,8 @@ merge missed), 2,631 undecided (not ours). Table 92.11% settled (none 64,748, ex
 
 **Long jobs and busywork (at the end, or when no Wave A–D build waits).** A7 CosetRows' remaining parts (H1, ~12 h); OrbitRows
 Part86–137 (H2) and P3's halved rows (H3); I25's A7 parts 02–24 and N44080/N44099 (H9, ~30 h + 2 × 12 h); the 10M-node rows (H7);
-P8 (H60); C19x's E10/E11-only rows (H59); v = 256 set checks that run long; any row above ~10 min of kernel; C47's N49202 (10 of 16 parts left) and N26085 (31 of 32 parts left; restart
+P8 (H60); C19x's E10/E11-only rows (H59); v = 256 set checks that run long; any row above ~10 min of kernel; `packSearch` rows (H121/H142: a part of 8 rows needs 9.5 GB; split per subtree first); H124 S8
+(agent C: weeks of theory) and H122 M2 (~150 lines; N15130 at 2.2·10⁹ nodes is out of reach); C47's N49202 (10 of 16 parts left) and N26085 (31 of 32 parts left; restart
 `sh scratch/c15x/chain_run_<id>.sh <id> <16|32>`); experiment records
 (H177–H184) and engine staging (H185–H191); housekeeping (H4, H46, H255–H257); C3x; `understanding.md` rewrite (H176).
 
