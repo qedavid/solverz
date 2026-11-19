@@ -1,0 +1,51 @@
+OPENKILL N373 SDS(50,37,12,[5,10]) Z2 tau=10,d=1: special [15, 17] plain [10, 12, 14, 16]; tau=15,d=-1: special [10, 12, 14, 16] plain [15, 17]
+OPENKILL N1042 SDS(75,58,33,[5,15]) Z2 tau=15,d=1: special [20] plain [15, 17]
+OPENKILL N1054 SDS(75,65,40,[5,15]) Z2 tau=20,d=-1: special [15, 17] plain [20]
+OPENKILL N2069 SDS(100,81,56,[10,10]) Z2 tau=20,d=-1: special [15, 17] plain [20]
+OPENKILL N2450 SDS(108,99,18,[3,3,12]) Z2 tau=9,d=1: special [18] plain [9, 15, 21]
+OPENKILL N2451 SDS(108,99,18,[3,6,6]) Z2 tau=9,d=1: special [18] plain [9, 15, 21]
+OPENKILL N5292 SDS(150,129,104,[5,30]) M1 mass 5 = m on 1-D, mu = 4
+OPENKILL N5292 SDS(150,129,104,[5,30]) Z2 tau=20,d=1: special [25] plain [20]
+OPENKILL N8538 SDS(189,153,72,[3,3,21]) Z2 tau=18,d=-1: special [9, 15, 21] plain [18]
+OPENKILL N11457 SDS(216,165,84,[3,6,12]) Z2 tau=18,d=-1: special [9, 15, 21] plain [18]
+OPENKILL N11459 SDS(216,165,84,[6,6,6]) Z2 tau=18,d=-1: special [9, 15, 21] plain [18]
+OPENKILL N11547 SDS(216,189,108,[3,6,12]) Z2 tau=18,d=1: special [27] plain [18]
+OPENKILL N11549 SDS(216,189,108,[6,6,6]) Z2 tau=18,d=1: special [27] plain [18]
+OPENKILL N15522 SDS(245,217,168,[7,35]) Z2 tau=42,d=-1: special [35, 37, 39, 41, 43] plain [42]
+OPENKILL N19345 SDS(270,189,108,[3,3,30]) Z2 tau=18,d=-1: special [9, 15, 21] plain [18]
+OPENKILL N19378 SDS(270,213,132,[3,3,30]) Z2 tau=18,d=1: special [27] plain [18]
+OPENKILL N41270 SDS(384,372,308,[2,2,4,24]) M1 mass 8 = m on 1-D, mu = 4
+OPENKILL N41272 SDS(384,372,308,[2,4,4,12]) M1 mass 8 = m on 1-D, mu = 4
+OPENKILL N41274 SDS(384,372,308,[2,8,24]) M1 mass 8 = m on 1-D, mu = 4
+OPENKILL N41276 SDS(384,372,308,[4,4,24]) M1 mass 8 = m on 1-D, mu = 4
+OPENKILL N42920 SDS(392,349,300,[2,14,14]) M1 mass 7 = m on 1-D, mu = 6
+OPENKILL N42920 SDS(392,349,300,[2,14,14]) Z2 tau=42,d=1: special [49] plain [42]
+OPENKILL N42922 SDS(392,349,300,[7,56]) M1 mass 7 = m on 1-D, mu = 6
+OPENKILL N42922 SDS(392,349,300,[7,56]) Z2 tau=42,d=1: special [49] plain [42]
+OPENKILL N42923 SDS(392,349,300,[14,28]) M1 mass 7 = m on 1-D, mu = 6
+OPENKILL N42923 SDS(392,349,300,[14,28]) Z2 tau=42,d=1: special [49] plain [42]
+OPENKILL N45732 SDS(405,88,7,[3,3,45]) B p=3: 5 fibres need a point of an Omega_1 with 4 points (rank 2)
+OPENKILL N45734 SDS(405,88,7,[9,45]) B p=3: 5 fibres need a point of an Omega_1 with 4 points (rank 2)
+OPENKILL N45747 SDS(405,97,16,[3,3,45]) B p=3: 5 fibres need a point of an Omega_1 with 4 points (rank 2)
+OPENKILL N45749 SDS(405,97,16,[9,45]) B p=3: 5 fibres need a point of an Omega_1 with 4 points (rank 2)
+OPENKILL N46342 SDS(405,340,259,[3,3,45]) B p=3: 5 fibres need a point of an Omega_1 with 4 points (rank 2)
+OPENKILL N46344 SDS(405,340,259,[9,45]) B p=3: 5 fibres need a point of an Omega_1 with 4 points (rank 2)
+OPENKILL N67177 SDS(486,481,400,[3,3,3,3,6]) Z2 tau=216,d=1: special [225, 227, 229, 231, 233, 235, 237, 239] plain [216, 218, 220, 222, 224, 226, 228, 230, 232, 234, 236, 238]; tau=225,d=-1: specia
+OPENKILL N67178 SDS(486,481,400,[3,3,3,18]) Z2 tau=216,d=1: special [225, 227, 229, 231, 233, 235, 237, 239] plain [216, 218, 220, 222, 224, 226, 228, 230, 232, 234, 236, 238]; tau=225,d=-1: specia
+OPENKILL N67180 SDS(486,481,400,[3,9,18]) Z2 tau=216,d=1: special [225, 227, 229, 231, 233, 235, 237, 239] plain [216, 218, 220, 222, 224, 226, 228, 230, 232, 234, 236, 238]; tau=225,d=-1: specia
+(('exists', 'B', 'pass'), 69)
+(('exists', 'M1', 'pass'), 69)
+(('exists', 'Z2', 'pass'), 69)
+(('none', 'B', 'kill'), 1063)
+(('none', 'B', 'pass'), 513)
+(('none', 'M1', 'kill'), 203)
+(('none', 'M1', 'pass'), 1373)
+(('none', 'Z2', 'kill'), 412)
+(('none', 'Z2', 'pass'), 1164)
+(('open', 'B', 'kill'), 6)
+(('open', 'B', 'pass'), 358)
+(('open', 'M1', 'kill'), 8)
+(('open', 'M1', 'pass'), 356)
+(('open', 'Z2', 'kill'), 21)
+(('open', 'Z2', 'pass'), 343)
+time 18
