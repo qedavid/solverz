@@ -1,12 +1,43 @@
 # State
 
-**Focus.** Settle what is proved (the user, 2026-11-10, via the peer session): the row certificates for the tomography kills (I23: about 370 rows in exploration; C40–C42 and the flats in Lean), the C36 chain, the root build, settle. Then the open items of Groups 2 and 3 (P16's edge, P17, C15x, C4x, P19, C3x at m = 10, E5/C18x) before any further tomography extension. Plan of 2026-11-09: `scratch/inventory/final-plan.md` (IDs of `scratch/inventory/inventory.md`). Search mode only when the user says so. Table 91.97% settled (none 64,652, exists 229, open 5,662); Solutions Z1–Z33 (`solutions.md`), corrections in `corrections.md`.
+**Focus (the user, 2026-11-19).** Record and check in Lean what the rounds decided in exploration: the baseline for the paper P2.
+Backlog: the hand-over (main folder `problems/signed-difference-sets/scratch/handover/`: `summary.md`, `inventory.md`/`.tsv`, items
+H1–H271, rows in `rows/H<n>.tsv`); about 3,087 open rows decided in exploration (2,615 none, 416 sets + N7891, 56 tomography rows the
+merge missed), 2,631 undecided (not ours). Table 91.97% settled (none 64,652, exists 229, open 5,662). Unsupervised overnight from
+13:12: never stop until everything below has finished.
 
-**Frozen (the user, 2026-11-11 18:09):** 48 compute processes are suspended at the OS level, not stopped (`scratch/freeze.ps1`, PIDs in `scratch/frozen-pids.txt`): the C36 chain and the N40420/N56207 rebuild, the agents' Lean builds, chains and Python/Rust runs, the watchdogs and slot scripts. To continue: `powershell.exe -NoProfile -ExecutionPolicy Bypass -File scratch/freeze.ps1 thaw` (from the problem folder), C15x reported and finished (2026-11-12, C47: second engines agree on all 11 rows; three rows' builds left, restart `sh scratch/c15x/chain_run_<id>.sh`, notes `scratch/c15x/notes.md`). No agent is running. I25's A7 helper reported and finished at the freeze; its frozen jobs (Part03's build, `indep_lat_fast` on 35 problems) continue on thaw, results in `scratch/p17/a7/`, next steps in `scratch/p17/a7-progress.md` ("State at the pause"). Jobs under `timeout 3600` (three `indep_lat` runs) may be killed on thaw if their hour has passed; rerun them from the notes. If the session restarts, the agents are gone; successors continue from their notes. 2026-11-12 21:03: Claude Code's low-memory guard (free RAM 3.5 GB) stopped the C36 chain driver and the N40420/N56207 rebuild driver (10 shells of the frozen set); the frozen Lean build of N40420 survives but has no driver: after the thaw restart the chain from `scratch/c34/todo.txt` (plus N40420, N56207) with `xargs -P 2 -I{} sh scratch/c34/tree.sh {}`. 38 frozen processes remain (4.2 GB).
+**Rules of this backlog (the user, 2026-11-19).**
+- NO NEW IDEATORS, no new exploration. Anything new found along the way goes to "For the user" below and is not pursued.
+- Lean is the check: no second engines (H103–H113 dropped). Settle only through Lean, a Review and a claim.
+- Refuters run in a second session (`scratch/parallel/round2/` in the main folder: README, `state.md`, reports `H<n>/report.md`;
+  queue H88, H89, H90, H91, H92, H95, H99, H100, H94, H93, H97, H96+H192, H98, H6). Lean on a rule whose report is pending waits for it.
+  Each report is recorded here as a Review.
+- Biggest and most valuable first; work rule by rule (Review → claim → Lean theorem → rows → root → settle → credit), one root
+  build every 3–4 hours, queued with priority (`sh scratch/lean-slot.sh root researcher`).
+- Resources: me 3 agents (Lean work), 12 GB and 9 threads for my agents and all my Lean jobs (`lean-slot.sh` MAXJOBS=3; about 4 GB
+  and 3 threads per agent); the second session 2 agents, 8 GB, 4 threads, no Lean. Before starting anything over 1 GB, check free
+  RAM and what is running; never start a 4 GB process when only 4 GB is free. Everything below normal priority.
+- Not ours: check 5 (H102, H81), the 2,631 undecided rows and their leads (H228–H249, H265, H17, H266), the paper, the literature.
 
-**No new agents (the user, 2026-11-11 16:10):** start no agent until the user says so; the three running ones finish. Builds, axioms and settling go on.
+**Waves.**
+- A (now): settle what is built: C46 (77 rows; fix line 3 to p^(2b) ∣ n, H212/H213; Review from `parallel/1-c46`), C41's 6 built rows
+  (H20), C47 (3 rows; scope fix H214; Review from `parallel/2-c47`; its chains), the C36 chain and C34's N4195, N19445 (H5); the
+  set lane (H161: 416 sets + N7891, v = 256 last); record the finished reviews (H77–H80, H82–H87).
+- B (three Lean agents): H119 Tan Thm 3.4 for SDS channels + the join (H138, H139: 532 rows; Reviews H79, H87); H117 + H118 the ant
+  round's Kronecker descent and A3 decision (H137: 832 rows; Review H80); H114 the lattice-point enumerator for the I25, ant and
+  tomography lists (search-round rows wait for check 5). Then H116 C24 on quotients (after H89's report).
+- C (between): reviewed small theorems: H120/H121 complement positivity and packSearch, H124 S8, H134 M = 23, H122 M2, H123 H2; H12.
+- D (as reports arrive): H125–H133, H135, H115 (search rows after check 5), H21/H251 (tomography rows without certificates).
+- Recording per rule as it settles: its claim and idea (H162–H176), its credit (H197–H214), the generator committed with its rows.
 
-**Rules.**
+**Long jobs and busywork (at the end, or when no Wave A–D build waits).** A7 CosetRows' remaining parts (H1, ~12 h); OrbitRows
+Part86–137 (H2) and P3's halved rows (H3); I25's A7 parts 02–24 and N44080/N44099 (H9, ~30 h + 2 × 12 h); the 10M-node rows (H7);
+P8 (H60); C19x's E10/E11-only rows (H59); v = 256 set checks that run long; any row above ~10 min of kernel; experiment records
+(H177–H184) and engine staging (H185–H191); housekeeping (H4, H46, H255–H257); C3x; `understanding.md` rewrite (H176).
+
+**For the user.** (findings outside the backlog; nothing pursued)
+
+**Rules (older, still valid where not replaced above).**
 - **NO NEW IDEATORS.** A request for one goes with its reason under "Needs the user"; the user decides.
 - Ideas that come up as a by-product of the work go into `ideas/` with a kill test; work them only if they fit the plan's work, otherwise list them for the user.
 - Two modes. Research mode (default): the research plan below. Search mode: only when the user says so; then stop research and Lean work, run the search list below in its order with the PC's full power, wait, record each result (experiment, objects, statuses), and go on down the list until the user switches back.
@@ -15,7 +46,7 @@
 
 **Done in Lean (built, `--wfail`, in the library root).** Verified claims: C1–C3, C5, C7–C11, C13–C17, C19–C23, C25–C28 (`claims/_claims.md`); C18 proved (n ≥ 2). Searches checked by the kernel: I5's orbit search (`OrbitSearch.lean`, `OrbitSearchWitt.lean`, in slices `OrbitSearchSplit.lean`), A7's coset search (`CosetSearch.lean`, `CosetSearchSelfConj.lean`, `CosetSearchCongr.lean`), C28's vector search (`EvenContraction.lean`), I16's lift search (`LiftSearch.lean`); each has a Review (`solutions.md`).
 
-**Next step.** Research plan, in this order.
+**The plan of 2026-11-09 (superseded by the hand-over backlog above; kept for its pointers).**
 
 Group 1, settle what is already proved:
 | ID | What | Rows |
