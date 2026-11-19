@@ -62,3 +62,4 @@ The refuter's reports that statuses here rest on, oldest first.
 | [R57](R57.md) | I25 (162 open rows) | SURVIVES (all 162 NONE by an independent engine, 143 exact; x_modq_split FLAWED as a tool: false NONE on invalid tasks, no kill affected; 19 rows float-only) | 2026-11-19 |
 | [R58](R58.md) | the structure round's S1–S3 joins (236 rows; hand-over H88) | SURVIVES (0 failing rows; 52 rows with \|U\| ≤ 16 recomputed independently; no S3 row recomputed) | 2026-11-19 |
 | [R59](R59.md) | F2's partial multiplier theorem MF and the norm test (64 rows; hand-over H91) | SURVIVES (20 rows decided end to end; 44 UNCLEAR: the post-MF lattice closing) | 2026-11-19 |
+| [R60](R60.md) | O2's rigidity lemma RL/RL2 (29 rows; hand-over H92) | SURVIVES (all 29 rows killed again by an independent exact engine; O2's two-engine agreement FLAWED, closed by this run) | 2026-11-19 |
