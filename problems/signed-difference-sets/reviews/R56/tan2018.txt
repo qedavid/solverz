@@ -1,0 +1,1925 @@
+arXiv:1610.01914v4 [math.CO] 2 Mar 2018          Group Invariant Weighing Matrices
+
+                                                                          Ming Ming Tan
+                                                      School of Computer Science and Engineering,
+                                                       Nanyang Technological University, Singapore
+
+                                                                           July 16, 2018
+
+                                                                                            Abstract
+
+                                                      We investigate the existence problem of group invariant matrices using
+                                                 algebraic approaches. We extend the usual concept of multipliers to group
+                                                 rings with cyclotomic integers as coefficients. This concept is combined
+                                                 with the field descent method and rational idempotents to develop new
+                                                 non-existence results.
+
+                                         2010 Mathematics Subject Classification: 05B10, 05B20
+                                         Keywords: weighing matrices, circulant matrices, multipliers, Weil
+                                         numbers, field descent
+
+                                         1 Introduction
+
+                                         A weighing matrix M = W (v, n) is a square matrix of order v with entries
+                                         0, �1, and satisfying
+
+                                                                                    M M T = nI,
+
+                                         for some positive integer n, where I is the identity matrix. The integer n is
+                                         called the weight of the matrix. The most important question in the study of
+                                         weighing matrices is: For what values of v and n, does there exist a W (v, n)?
+                                         For the special case where v = n, the weighing matrix is an Hadamard matrix.
+                                         Hadamard matrices have been studied intensively, see [36] for an overview. For
+                                         a survey of weighing matrices, see [20]. See [32, 24, 22, 15, 14, 37, 18, 31, 41, 16]
+                                         for further references.
+
+                                             For our studies, we only focus on weighing matrices which are invariant under
+                                         a group operation. Let G be a group of order v. A matrix M = (mf,h)f,hG
+                                         indexed with the elements of G is said to be G-invariant if mfk,hk = mf,h for
+                                         all f, h, k  G. Notice that a group invariant matrix can be identified solely by
+                                         its first row.
+
+                                                                                            1
+    If G is a cyclic group, then a G-invariant weighing matrix is circulant. Cir-
+culant weighing matrices have been studied much more intensively compared
+to other group invariant weighing matrices. We denote a circulant weighing
+matrix by CW (v, n).
+
+    In the present paper, we prove the non-existence of infinite families of group
+invariant weighing matrices. Our algebraic approaches mainly consist of the
+"F-bound", generalized multiplier theorems, analysis of cyclotomic integers of
+prescribed absolute value and rational idempotents. In particular, we solve 19
+open cases of circulant weighing matrices of order less than 200. We append
+the most updated version of Strassler's table concerning the existence status of
+circulant weighing matrices of order at most 200 and weight at most 100; see
+Table 3. Detailed references for each case are provided as well. In addition, we
+solve some open cases in the table of group invariant weighing matrices of [4],
+where the group is abelian but non-cyclic. Summary of these results are shown
+in Table 4. In this paper, all previously known results are labeled as "Result
+xyz".
+
+    This paper generalizes some of the results of the author's thesis [39] to
+abelian groups. Previously, these results were shown only for cyclic groups.
+
+2 Preliminaries
+
+Let G be a finite abelian group and u be a primitive u-th root of unity. The
+cyclotomic group ring Z[u][G], is a ring that consists of elements of the form
+
+                 X = Xgg
+
+                          gG
+
+with Xg  Z[u]. We call Xg the cyclotomic coefficient of g in X.
+
+    A group homomorphism G  H is always assumed to be extended to a
+group ring homomorphism Z[u][G]  Z[u][H] by linearity. Similarly, given a
+character  of G, we define (X) = gG Xg(g).
+
+    Let t be an integer coprime to u|G| and t  Gal(Q(u)/Q) be the automor-
+phism defined by ut = ut . We define
+
+                 X (t) =      Xgt gt.
+
+                          gG
+
+Note that X(-1) = gG Xgg-1, where the bar denotes complex conjugation.
+An element �uegX for some g  G and e  Z is called a translate of X. We
+
+say that X, Y  Z[u] are equivalent if there are   Gal(Q(u)/Q) and a root
+
+of unity  with Y = X.
+
+                          2
+    Note that when u = 1, the coefficient ring is the ring of integer. Given D =
+   gG agg  Z[G], we call the set of group elements with non-zero coefficients
+in D the support of D, written as
+
+                                 supp(D) = {g  G : ag = 0} .
+
+For a subset S of G, we will also use the same symbol S to denote the corre-
+sponding group ring element gS g.
+
+    We can identify a G-invariant matrix M = (mf,h) with the group ring ele-
+ment D = gG m1,gg of Z[G]. Note that M T is identified with D(-1) in Z[G]
+under this correspondence. Hence, a G-invariant weighing matrix of order v and
+weight n is equivalent to an element D of Z[G] with coefficients 0, �1 only and
+satisfies
+
+                                           DD(-1) = n.
+
+This is the formulation we will use in the rest of our paper. Note that a weighing
+matrix D = gG agg has weight n = gG a2g. The weight must be a square,
+as n is also equal to | gG ag|2.
+
+    A weighing matrix D  Z[G] is said to be proper if Dg / Z[H] for all
+g  G and all proper subgroup H of G. In this paper, we consider only proper
+group invariant weighing matrices. We call two weighing matrices D, E  Z[G]
+equivalent if there are g  G and t  Z with gcd(t, |G|) = 1 such that E =
+�D(t)g.
+
+    Consider the natural projection from G to H. The image of a weighing
+matrix under this projection is called integer weighing matrix. An integer
+weighing matrix is denoted by IWa(v, n), where a is a positive integer. It is de-
+fined the same way as weighing matrix W (v, n), but with the entries not confined
+to {0, �1} but to {0, �1, �2, . . . , �a} instead. We denote an integer circulant
+weighing matrix by ICWa(v, n). Note that we remove the subscript a when
+a = 1.
+
+    In this paper, we let Cv denote the cyclic group of order v. For a divisor u
+of v, we always view Cu as a subgroup of Cv. The identity element of a group
+is denoted by 1. For a prime p and integer x, let x(p) be the p-free part of x,
+i.e., x = x(p)pa where x(p) is coprime to p. For relatively prime integers t and
+s, we denote the multiplicative order of t modulo s by ords(t). In addition, we
+denote the number of distinct prime divisors of an integer u by (u) and the
+Euler totient function by .
+
+    The following is a standard result, see [12, VI, Lem. 3.5].
+
+Result 2.1 (Inversion Formula). Let G be an abelian group and G^ be the group
+
+                                                   3
+of complex characters of G. Let D = gG agg  Z[G]. Then
+
+               ag  =   1       (Dg-1)
+                      |G|
+                           G^
+
+for all g  G.
+
+The following result is a consequence of Result 2.1.
+
+Result 2.2. Let G be an abelian group of order v. Suppose D  Z[G] has
+coefficients in {0, �1, . . . , �a} for some integer a. Then D is a G-invariant
+IWa(v, n) if and only if (D)(D) = n for all   G^.
+
+    The following is a result by Kronecker [13, Section 2.3, Thm. 2].
+
+Result 2.3 (Kronecker). An algebraic integer all of whose conjugates have ab-
+solute values equal to 1 is a root of unity.
+
+Definition 2.4. Let p be a prime and v be a positive integer. If there is an
+integer j with pj  -1 mod v(p), then p is called self-conjugate modulo v. A
+composite integer n is called self-conjugate modulo v if every prime divisor of n
+has this property.
+
+The reader may refer to [39, Re. 1.3.7] for the proof of the following result.
+
+Result 2.5. Let q and p be distinct primes where q is odd and ordq(p) is even.
+If |X|2 = pf for X  Z[qc ] and some positive integers c, f , then f is even.
+
+Result 2.6 (Turyn [40]). Assume that X  Z[v] satisfies
+
+                   XX  0 mod t2b
+
+where b, t are positive integers, and t is self-conjugate modulo v. Then
+
+                   X  0 mod tb.
+
+Result 2.7 (Ma [29]). Let p be a prime and let G be a finite abelian group
+with a cyclic Sylow p-subgroup. If Y  Z[G] satisfies (Y )  0 mod pa for all
+non-trivial characters  of G, then there exist X1, X2  Z[G] such that
+
+                                        Y = paX1 + P X2,
+
+where P is the unique subgroup of order p of G.
+
+    An element X of Z[v] can be expressed uniquely in terms of an integral
+basis of Q(v) over Q. Note that throughout this paper, we use the integral
+basis B as defined in the following result. See [33, Lem. 2.4] for a proof.
+
+                           4
+Result 2.8. Let u =   (u)  qiai  be  the  prime  power  decomposition  of  u.  Then
+                      i=1
+
+                 (u)                                                   
+
+                        ki li                               qiai-1      
+                                                                       1
+     B  =              qi qiai  : 0  ki    qi - 2, 0  li            -
+
+            i=1                                                        
+
+is an integral basis of Q(u) over Q. Suppose X  Z[u] has the form:
+
+                                                                       u-1
+
+                                           X = bj uj ,
+
+                                                                       j=0
+
+where b0, . . . , bu-1 are integers with |bj|  C for some constant C. Then, if we
+express X in terms of the integral basis B, we will have
+
+                                           X = cxx
+
+                                                                        xB
+
+where the integers cx satisfy |cx|  2(u)C for all x  B.
+
+    The reader may refer to the proof of the following corollary in [39, Cor.
+1.3.14].
+Corollary 2.9. Let X  Z[2c ] such that |X|2 = n. Let B = 1, 2c , . . . , 22cc-1-1 .
+Write X = xB cxx, where cx is an integer for each x  B. Then, |cx|  n
+for each x  B.
+
+    The following notations and definitions are required in order to use the field
+descent method [33]. For a prime p and a positive integer t, let p(t) be defined
+by pp(t)||t, i.e., pp(t) is the highest power of p dividing t. By D(t) we denote
+the set of prime divisors of t.
+
+Definition 2.10. Let v, n be integers greater than 1. For q  D(n), let
+
+        �q =              pD(v)\{q} p        if v is odd or q = 2,
+                      4 pD(v)\{2,q} p             otherwise.
+
+Set
+
+     b(2, v, n)  =       max         2(q2 - 1) + 2(ord�q (q)) - 1      and
+
+                      qD(n)\{2}
+
+     b(r, v, n)  =       max         r(qr-1 - 1) + r(ord�q (q))
+
+                      qD(n)\{r}
+
+for primes r > 2 with the convention that b(2, v, n) = 2 if D(n) = {2} and
+b(r, v, n) = 1 if D(n) = {r}. We define
+
+                                                          
+
+                     F (v, n) = gcd v,              pb(p,v,n) .
+
+                                             pD(v)
+
+                                          5
+Note that we define an empty product as 1.
+
+The following result was proved in [34, Thm. 2.2.8].
+
+Result 2.11. Assume XX = n for X  Z[v] where n and v are positive
+integers. Then
+
+                                         X vj  Z[F (v,n)]
+
+for some integer j.
+
+We use the following important consequence of Result 2.11.
+
+Result 2.12 (F-bound). Let X  Z[v] be of the form
+
+                                      v-1
+
+                             X = aivi
+
+                                       i=0
+
+with |ai|  C for some constant C and assume that n = XX is an integer.
+
+Then                           C2F  (v,  n)2
+                               (F   (v,  n))
+                          n                    .
+
+3 Multiplier Theorems
+
+Multipliers were first introduced for the studies of difference sets. Arasu and
+Seberry [11] were the first to notice its applications to the studies of circulant
+weighing matrices. Arasu and Ma [9] extended the concept of multipliers from
+integer group rings to cyclotomic group rings, which helps to tackle cases where
+gcd(v, n) > 1. However, their result only covers cyclic groups. We will generalize
+their result to abelian groups and give a simpler proof.
+
+Definition 3.1. Let X  Z[u][G] where G is an abelian group and u is a
+positive integer. An integer t with gcd(t, u|G|) = 1 is called a multiplier of X
+if
+
+                                          X (t) = �uegX
+
+for some g  G and e  Z.
+
+    The following classical multiplier theorem is due to McFarland, see [30, Thm.
+9.1].
+
+Result 3.2 (McFarland). Let G be a finite abelian group of order v and exponent
+e. Let D  Z[G] such that
+
+                                       DD(-1)  n mod G
+
+where gcd(v, n) = 1. Let
+
+                          n = p1e1 � � � pses
+
+                               6
+where the pi's are distinct primes. Let t be an integer with gcd(v, t) = 1 and
+suppose there are integers f1, � � � fs such that
+
+                  t  pf11  . . .  psfs mod e.
+
+Then t is a multiplier of D. Furthermore, D has a translate D = Dg, g  G,
+
+such that
+                                            D(t) = D.
+
+    In the following, we present a partial generalization of Theorem 3.3 in [9].
+Note that it contains McFarland's result as a special case. We need the following
+lemma.
+
+Lemma 3.3. Let X  Z[u][G] where G is an abelian group and u is a positive
+integer. If XX(-1) = 1, then X = �ueg for some g  G and e  Z.
+
+Proof. Write X = gG Xgg with Xg  Z[u]. From XX(-1) = 1 we get
+
+                       |Xg|2 = 1.
+
+                  gG
+
+This implies            
+
+                  
+
+                  |Xg|2 =  |Xg|2 = 1 = 1
+
+              gG    gG
+
+for all   Gal(Q(u)/Q). Hence |Xg|  1 for all g  G and   Gal(Q(u)/Q).
+Now Result 2.3 implies that there is g  G such that Xg = �ue, for some integer
+e and Xk = 0 for all k = g.
+
+Theorem 3.4 (Generalized Multiplier Theorem). Let X  Z[u][G] where G is
+
+an abelian group and u is a positive integer. Let v = lcm(u, exp(G)). Suppose
+
+that
+
+                  X X (-1) = n,                (1)
+
+where n is a positive integer with gcd(n, |G|) = 1. Suppose t is an integer that
+fixes all prime ideals of n in Z(v). Then t is a multiplier of X.
+
+Proof. Write F = X(t)X(-1). Let  be any character of G. Then |(X)|2 = n
+by (1). Note that (X(t)) = (X)t . Since t fixes all prime ideals above n in
+Q(v), we conclude that Z[v](X(t)) and Z[v](X) have the same prime ideal
+factorization. Since (X)(X)  0 ( mod n), we conclude (F ) = (X(t))(X) 
+0 (mod n). Since (n, |G|) = 1, Result 2.1 implies F  0 (mod n), say F = nE
+with E  Z[u][G]. Then |(E)|2 = 1 for all characters  of G. Hence
+EE(-1) = 1 by Result 2.1 and thus E = �ueg for some integer e and g  G by
+Lemma 3.3.
+
+                    7
+We conclude
+
+                    �uegnX = EnX = F X = X(t)X(-1)X = X(t)n.
+
+This implies X(t) = �uegX.
+
+Corollary 3.5. Let X  Z[u][G] where G is an abelian group and u is a
+positive integer. Let v = lcm(u, exp(G)). Suppose t is a multiplier of X and
+X(t) = �uegX for some g  G and integer e.
+
+(a) If gcd(t - 1, u) = 1, then there is a translate Y of X where Y (t) = �gY .
+
+(b) If gcd(t - 1, exp(G)) = 1, then there is a translate Y of X where Y (t) =
+     �ueY .
+
+(c) If gcd(t - 1, v) = 1, then there is a translate Y of X where Y (t) = �Y.
+
+Proof. If gcd(t - 1, u) = 1, let Y = uf X, where f is an integer such that
+(1 - t)f  e mod u, then we get Y (t) = �gY . If gcd(t - 1, exp(G)) = 1, let
+Y = hX where h  G satisfies ht-1 = g-1, then we get Y (t) = �ueY . If
+gcd(t - 1, v) = 1, let Y = uf hX, then we get Y (t) = �Y.
+
+Corollary 3.6. Let p be an odd prime and u be a positive integer coprime to
+p. Let V be an abelian p-group of exponent pd. Let X  Z[u][V ] such that
+XX = k2 for some positive integer k coprime to p. Suppose t is a multiplier of
+X where t  1 mod u. Then we can replace X by a translate so that X(t) = X.
+
+Proof. Since t-1  0 mod u and gcd(u, p) = 1, we deduce that gcd(t-1, p) = 1.
+It follows from Corollary 3.5 that we may assume X(t) = zX where z = ue
+for some   {�1} and integer e. For a group element g in V , let Xg be the
+cyclotomic coefficient of g in X. Then Xg(t) = zXgt . Note that t  1 mod u
+implies Xg(t) = Xg. We conclude
+
+             Xg = zXgt .  (2)
+
+In particular, when g = 1, we have X1 = zX1. This implies either z = 1 or
+X1 = 0. Let  be the trivial character of V . Then (X) = gV Xg. Consider
+the sequence of orbits under the map g  gt on V , sorted in non-decreasing
+order of the orbit size. Let si denote the size of the i-th orbit. Then (2) implies
+
+                      (X) = X1 + Yi(1 + z + z2 + . . . + zsi-1)
+
+                                                          i>1
+
+where Yi is the cyclotomic coefficient of an element gi in X, where gi belongs
+to the i-th orbit. In the following, we show that z is a w-th root of unity. Let
+
+             8
+s = ordpd (t) and w = ordp(t). Using (2), we have
+
+                                      Xg = zsXgts = zsXg
+
+for all g  V . This implies either zs = 1 or Xg = 0 for all g  V . The latter
+is impossible, as otherwise X = 0. Hence, zs = 1. Since s is divisible by w
+and gcd(p, 2u) = 1, we deduce zw = 1. As a result, for any i > 1, since si is
+a multiple of w, we have 1 + z + z2 + . . . + zsi-1 = 0 if z is not equal to 1.
+Consequently, (X) = 0. This cannot be true because (X)(X) = k2. Hence,
+z = 1.
+
+4 Results
+
+We divide our non-existence results on group invariant weighing matrices into
+three subsections based on the different approaches employed: the field descent
+method, the generalized multiplier theorems, and the rational idempotent/Weil
+number approach.
+
+4.1 Field Descent Method
+
+In the following, we apply the F-bound stated as Result 2.12 to give an upper
+bound on the weight of a group invariant weighing matrix.
+
+Corollary 4.1. Let G be an abelian group of order v. Let w be the exponent of
+G and let h = v/w. If D is a G-invariant IWa(v, n), then
+
+                       n        a2h2F (w, n)2  .
+                                 (F (w, n))
+
+Proof. Let H be a subgroup of G of order h such that G/H is cyclic. Write
+
+G = Cw � H and let g be a generator of Cw. Write D =         w-1        hH ai,hgih,
+                                                             i=0
+
+where |ai,h|  a. Let  be a character of G of order w which is trivial on H.
+
+Then (D) =  w-1  biui  where  |bi|    ah.  By  Result  2.2,  |(D)|2  =  n.  Now  the
+            i=0
+
+assertion is proved using the F-bound (Result 2.12).
+
+    This result alone is enough to rule out some infinite families of group invari-
+ant weighing matrices. In particular, we settle the following open cases from
+Strassler's table and the table of group invariant weighing matrices in [4].
+
+Theorem 4.2. CW (v, n) do not exist for all parameters (v, n) listed in Table
+1. In the table, c, d, e and f are any non-negative integers. In addition, let
+v, w and n be as listed in Table 2. Then G-invariant IW (v, n) does not exist
+for any abelian group G where its order is v and its exponent is divisible by w.
+Note that the last column of the Table 1 shows the particular values of v and n
+
+                                      9
+which correspond to some previously open cases in Strassler's table. The second
+column of Table 1 showcases the F -value for each case.
+
+              Table 1: CW (v, n)s in violation of Corollary 4.1
+
+                   CW (v, n)                     F (v, n)  CW (v, n)
+                   (2c, 72e+2)                   24        (128, 49)
+                   (3.7d, 22e+6)                           (147, 64)
+                   (3c13d, 32f+4)                3.7       (117, 81)
+                   (2c5d, 22e+252f+2)                      (160, 100)
+                   (2c11d, 22e+252f+2)           3.13      (176, 100)
+                   (2c3d, 22e+252f+2)            22.5      (192, 100)
+                                                 22.11
+                                                 23.3
+
+              Table 2: IW (v, n)s in violation of Corollary 4.1
+
+                                   IW (v, n)     w
+                                   (2c, 22e+6)   2c-1
+                                   (3c, 72e+2)   3c-1
+
+    Next we utilize another important concept of the field descent method: the
+decomposition of group ring elements into two parts, one part corresponding to
+the subfield given by the field descent and a second part corresponding to the
+kernel of a map from the integral group ring to a group ring with cyclotomic
+integers as coefficients. See [28, Thm. A] for the details. The following non-
+existence result relies upon such a decomposition.
+
+Theorem 4.3. Let a, b, e, w be positive integers where w is odd and let p be
+an odd prime with gcd(p, w) = 1. Suppose that gcd(p - 1, w) = 1 or that ords(p)
+is even for every prime divisor s of gcd(p - 1, w). If a proper ICWa(pbw, p2e)
+exists, then p  4a and an ICW2a(w, p2e) exists.
+
+Proof. Write v = pbw and let D be an ICWa(v, p2e). Let t be a primitive root
+mod p and let  be generator of Cpb . Since gcd(pb, F (pbw, p2e)) = p, by [28,
+Thm. 3.4], there is h  Cv such that
+
+                                   p-1     (-1)g  i pb-1ti + Y Cp
+
+                   Dh = Dw                                                                (3)
+
+                                   i=1
+
+where Dw  Z[Cw],   {0, 1}, Y  Z[Cv], and g is an element of Cw of order
+dividing p - 1.
+
+We first show  = 0. Suppose  = 1. Let  be character of Cv with
+
+(pb-1 ) = p which is trivial on Cw. Then (Dh) = (Dw)                          p-1  (-1)i  pti  .
+                                                                              i=1
+              p-1         pti
+Note that |   i=1  (-1)i       |2  =p  by  [23,  Prop.  8.2.2,  p.  92].  As  |(D)|2  = p2e,
+
+we conclude |(Dw)|2 = p2e-1, which is impossible, as (Dw) is an integer. This
+
+proves  = 0.
+
+                                           10
+Next, we show g = 1. Suppose g = 1. As the order of g divides p - 1, there
+
+is a prime divisor s of gcd(p - 1, w) which divides the order of g. Furthermore,
+
+ords(p) is even by assumption. Let  be a character of Cv with  (pb-1 ) = p
+
+and  (g) = s such that the order of  is pbsm, for some positive integer m.
+
+Then  (Dh) =  (Dw)  p-1  si pti  by  (3),  as    =  0.  Note  that  |  p-1  si pti |2  =  p
+                    i=1                                                i=1
+
+by [23, Prop. 8.2.2, p. 92]. As | (D)|2 = p2e, we conclude | (Dw)|2 = p2e-1.
+
+Note that  (Dw)  Z[sm ] and ords(p) is even by assumption. Hence 2e - 1 is
+even by Result 2.5, a contradiction. This shows g = 1.
+
+As g = 1 and  = 0, we get
+
+       Dh = Dw(Cp - 1) + Y (Cp) = -Dw + Cp(Y + Dw)                                     (4)
+
+from (3). Suppose that k  Cw has coefficient c1 in Dw with |c1| > 2a. As
+Dh is an ICWa(v, p2e), this implies that k has a coefficient c2 in Cp(Y + Dw)
+with |c2| > a. But then the coefficient c3 of kpb-1 in Dh satisfies |c3| > a
+by (4). This contradicts the assumption that D is an ICWa(v, p2e). Hence all
+coefficients of Dw are at most 2a in absolute value. Let  : Z[Cv]  Z[pb ]Z[Cw]
+be the homomorphism defined by (k) = k for k  Cw and () = pb . Then
+(Dh) = -Dw by (4). As (Dh)(Dh)(-1) = p2e, this implies that Dw is an
+ICW2a(w, p2e).
+
+    It remains to show p  4a. Suppose p > 4a. As D is proper by assumption,
+
+we have D = -Dw. Write Dh = kCv dkk and Dw = kCv ekk, where
+ek = 0 if k  Cw. Note that
+
+                           dk2 =           e2k = p2e.                                  (5)
+
+                    kCv              kCv
+
+Suppose the coefficient of z  Cv in Cp(Y + Dw) is c. This implies that the
+coefficient of each element of Cpz in Cp(Y + Dw) is equal to c. By (4), we have
+dk = -ek + c for all k  Cpz. Furthermore, as Dw  Z[Cw], there is x  Cpz
+such that ek = 0 for all k  Cpz, k = x. Thus
+
+              dk2 = (-ex + c)2 + (p - 1)c2 = pc2 - 2cex + ex2 .
+
+       kCp z
+
+Hence
+
+             (dk2 - ek2 ) = (pc2 - 2cex + ex2 ) - ex2 = pc2 - 2cex.                    (6)
+
+       kCpz
+
+We have |ex|  2a, as Dw is an ICW2a(w, p2e). As p > 4a by assumption, we
+have |2ex| < p. Note that the parabola f (t) = pt2 - 2tex attains its minimum
+
+for t = ex/p and we have |ex/p| < 1. As c is an integer, we conclude
+
+       pc2 - 2cex  min{f (0), f (-1), f (1)} = min{0, p � 2ex} = 0
+
+                                     11
+with equality if and only if c = 0. Hence
+
+       (dk2 - e2k)  0                      (7)
+
+kCp z
+
+by (6) with equality if and only if c = 0.
+
+    As D is proper by assumption, we have Dh = Dw. Hence there is z  Cv such
+that the coefficient of z in Cp(Y +Dw) is nonzero. Hence kCv dk2 > kCv ek2
+by (7), which contradicts (5). Thus p  4a.
+
+    As a consequence, we have the following result. A weaker version of this
+corollary is contained in [8, Thm. 3.1].
+
+Corollary 4.4. Let b, e, w be positive integers where w is odd and let p > 3
+be a prime. Suppose that gcd(p - 1, w) = 1 or ords(p) is even for every prime
+divisor s of gcd(p - 1, w). Then there is no proper CW (pbw, p2e).
+
+    The following corollary shows the non-existence of CW (105, 81), which was
+previously an open case in Strassler's table.
+
+Corollary 4.5. There is no CW (3a5b7c, 32e) for non-negative integers a, b, c
+and e > 1.
+
+Proof. Let v = 5b7c and n = 32e. By Theorem 4.3, it is sufficient to show that
+ICW2(v, n) does not exist. Suppose a proper ICW2(v, n) exists, denoted by E.
+By the F-bound (Result 2.12), we deduce that v is a multiple of 35 and n = 81.
+By McFarland's result, we have that 3 is a multiplier and we may assume that
+
+E(3) = E.                                  (8)
+
+Consider the set of orbits under the map g  g3 on Cv. Equation (8) implies
+that elements in the same orbit share a common coefficient in E. There is one
+orbit of size 1, and for each pair of 1  i  b, 1  j  c, there is one orbit
+of size ord5i (3) = 4.5i-1, one orbit of size ord7j (3) = 6.7j-1 and two orbits
+of size ord5i7j (3) = 12.5i-17j-1. Since the support of E does not exceed 81,
+elements in orbits of size greater than 81 should have coefficients 0 in E. Since
+E is proper by assumption, we conclude that b  2 and c  1. If v = 527, then
+the support of E must contain exactly one orbit of elements of order 175. The
+size of this orbit is 60. By considering the natural projection  : C175  C35,
+we see that the support of (E) will contain 12 elements, each with coefficient
+5. Then the sum of the squares of the coefficients in (E) will exceed 81. This
+gives a contradiction because the image (E) is also an integer weighing matrix
+with weight 81. So, v = 35. We sort the orbits in non-decreasing order of the
+orbit size and let ci denote the coefficient of gi in E, where gi is an element in
+the i-th orbit. By replacing E with -E if necessary, we may assume that the
+
+       12
+sum of the coefficients in E is 9. We derive the following equations using the
+relations between the weight and the coefficients of E:
+
+                       9 = c1 + 4c2 + 6c3 + 12c4 + 12c5,        (9)
+
+                       81 = c21 + 4c22 + 6c32 + 12c24 + 12c25.  (10)
+
+It can be verified that there is no solution to (9) and (10) with |ci|  2 for all i.
+This gives a contradiction.
+
+4.2 Generalized Multiplier Method
+
+In this section, we present a collection of non-existence results derived using
+the generalized multiplier theorems presented in Section 3. These non-existence
+results correspond to some previously open cases in Strassler's table and in [4].
+
+Theorem 4.6. Let a, d, k, u be positive integers and let p be an odd prime. Let
+G be an abelian group of exponent upd. If the following conditions hold, then
+there is no G-invariant IWa(|G|, k2).
+
+(a) u, p and k are pairwise coprime.
+
+(b) k > a and k is self-conjugate modulo u.
+
+(c) There is an integer t coprime to upd such that t fixes all prime ideal divisors
+     of k in Z[upd ] and satisfying ordp(t) > k + a.
+
+Proof. Write G = U � V where V is the Sylow p-subgroup of G. Assume there
+exists a G-invariant IWa(|G|, k2), denoted by E. Let  be the natural projection
+of G to U . Then (E) is also an integer weighing matrix of weight k2.
+
+By conditions (a) and (b), we can use Result 2.1 and Result 2.6 to show that
+
+(E) = k, up to equivalence. By condition (c), we can use Result 3.2 to show
+
+that t is a multiplier of E. Hence, we may replace E by a translate and assume
+
+that
+
+                       (E) = k,                                 (11)
+
+and
+
+                       E(t) = E.                                (12)
+
+For each g  G, let ag denote the coefficient of g in E. Then (11) implies that
+
+                            ag = k,                             (13)
+
+                       gV
+
+and (12) implies that
+
+                       ag = agt
+
+                                      13
+for all g  V . Consider the sequence of orbits under the map g  gt on V ,
+sorted in non-decreasing order of the orbit size. Let si denote the size of the
+i-th orbit, and ci denote the coefficient of gi in E, where gi is an element in the
+i-th orbit. Then (13) becomes
+
+                                   cisi = k.
+
+Note that if si > 1, then si is a multiple of w := ordp(t). Hence, there is an
+integer M such that
+
+                                           c1 + wM = k.
+
+Note that |c1|  a by definition and k > a by assumption. We deduce M is
+non-zero and thus w divides k - c1. That is
+
+                    w  |k - c1|  k + a.
+
+This contradicts the original assumption where w > k + a. Hence, no G- invari-
+ant IWa(|G|, k2) exists.
+
+    The following result is a direct consequence of Theorem 4.6. We use this
+result to rule out some previously open cases.
+
+Corollary 4.7. Let a, d, m, n, u be positive integers, and let p, q, r be distinct
+primes where p is odd. Let
+
+w = gcd                      ordp(q)       ,           ordp(r)       .
+                    gcd(ordu(q), ordp(q))     gcd(ordu(r), ordp(r))
+
+Let H be an abelian group of exponent upd. Let G be an abelian group such that
+G/N is isomorphic to H, where N is a subgroup of G of order a. If the following
+conditions hold, then there is no G-invariant IW (a|H|, k2), where k = rmqn.
+
+(a) u, p, q and r are pairwise coprime.
+
+(b) k is self-conjugate modulo u.
+
+(c) a < k < w - a.
+
+Proof. Let t to be an integer such that t  1 mod u and ordp(t) = w. Then the
+assertion follows directly from Theorem 4.6.
+
+Corollary 4.8. Let k be a product of powers of 2 and 5 and c  0. Then there
+is no CW (2c79d, k2) for any d  1, k > 25 and 2c < k < 39 - 2c.
+
+Corollary 4.9. Let d  1, p, k, c and e be as listed in the following. Let
+G be an abelian group of order 2c+epd and exponent 2cpd. Then there is no
+G-invariant IW (|G|, k2).
+
+                                   14
+1. p = 11, k = 3, 0  c  2 and e = 0.
+
+2. p = 19, k = 5, 0  c  1 and e = 1.
+
+3. p = 23, k = 3, 0  c  2 and e = 2, or k = 9, 0  c  2 and e = 0, or
+    k = 6, c = 0 and e = 1.
+
+    The following theorem extends Theorem 4.6 to the cases of IWa(v, n) where
+v and n are not coprime.
+
+Theorem 4.10. Let a, u, d, k be positive integers and p be odd prime. Let G
+be an abelian group of order upd and exponent upd. If the following conditions
+hold, then there is no G-invariant IWa(upd, k2).
+
+(a) gcd(u, p) = gcd(p, k) = 1.
+
+(b) There exists an integer t such that
+
+(i) t fixes all prime ideal divisors of k in Z[upd ],
+(ii) t  1 mod u,
+
+(iii) Let w = ordp(t). Either k is self-conjugate modulo u and 2(u)a < k <
+
+w - 2(u)a or ua < k < w .
+                   (u)          2 (u)
+
+Proof. Write G = U � V where V is the Sylow p-subgroup of G. Assume there
+exists a G-invariant IWa(|G|, k2), denoted by E. Let  be a character of U of
+
+order u. Define a homomorphism  : Z[G]  Z[u][V ], such that (h) = (h) for
+
+all h  U and (g) = g for all g  V . Let X = (E). Then X = gV Xgg is in
+Z[u][V ] and XX = k2. By Theorem 3.4 and Corollary 3.6, we have Xt = X and
+
+hence Xg = Xgt . Let  be the trivial character of V . Then (X) = gV Xg
+and (X)(X) = k2. Consider the sequence of orbits under the map g  gt on
+
+V . Note that the size of a non-trivial orbit is divisible by w. We derive
+
+                                (X) = X1 + wY                         (14)
+
+for some Y  Z[u].
+
+We use the integral basis B of Q(u) over Q as defined in Result 2.8.
+
+Claim 1: (a) Write X1 =  u-1    biui .   Then  |bi|  a.
+                         i=0
+
+(b) Write X1 = xB cxx. Then |cx|  2(u)a for all x  B.
+
+Claim 1(a) is true because X1 = (E  U ) and each coefficient of E is bounded
+
+by a in absolute value. Claim 1(b) follows from Claim 1(a) and Result 2.8.
+
+Claim 2: If k is self-conjugate modulo u then (X) = k.
+By conditions (i) and (ii), one can use Result 2.6 and Result 2.3 to show that
+(E) = k, up to equivalence. Hence, we may replace X by a translate so that
+(X) = k is satisfied as well.
+
+                                        15
+Claim 3: Y = 0.
+Suppose Y = 0. Then X1 = (X) from (14). By Claim 1(a) and using the
+F-bound (Result 2.12), we have k  ua . Thus, by assumption, k is self-
+
+                                                                             (u)
+
+conjugate modulo u and k > 2(u)a. Then it follows from Claim 2 that (X) = k.
+Hence, X1 = k. Now we view X1 in terms of the integral basis B as shown in
+Claim 1(b). It follows from the uniqueness of a basis representation that c1 = k.
+Subsequently, by Claim 1(b), k  2(u)a. This gives a contradiction and hence,
+Y = 0.
+
+    Up to now, we have shown that (X) - X1 is a non-zero element in Z[u]
+which is divisible by w. By [21, Chapter 4, Thm. 2.1], we have |X1|  k. Hence
+
+   (|(X) - X1|2)  4k2(u) where the sum runs over Gal(Q(u)/Q). But this
+sum is divisible by w2, so k  w . Hence, by assumption, k is self-conjugate
+
+                                                        2 (u)
+
+modulo u and k < w - 2(u)a. Recall that this implies (X) = k, see Claim
+2. Expressing all terms of (X) in their basis representations, we deduce that
+k - c1 is divisible by w. Note that k - c1 = 0, for otherwise Y = 0. This implies
+w  |k - c1|  k + 2(u)a. That is, k  w - 2(u)a. This gives a contradiction.
+Hence, no G-invariant IWa(upd, k2) exists.
+
+    The following result is a direct consequence of Theorem 4.10. It rules out
+some infinite families of circulant weighing matrices which include two previ-
+ously open cases CW (138, 36) and CW (184, 64).
+
+Corollary 4.11. Let a, c, d, d, m, n be positive integers. Let p, q and r be
+distinct primes where p and q are odd. Let
+
+                        w = gcd    ordp(q),           ordp(r)         .
+                                             gcd(ordqc (r), ordp(r))
+
+Let H be an abelian group of order qcpd and exponent qcpd. Let G be an abelian
+
+group and N is a subgroup of G of order a such that G/N is isomorphic to H.
+
+If  ordq (r)  is  even  and  2a <  k  <  w - 2a  or  aqc       <k  <   w ,    then  there  is
+
+                                                        (qc )         2 (qc)
+
+no G-invariant IW (aqcpd, k2) where k = rmqn.
+
+Corollary 4.12. Let b  {0, 1}. Then CW (2b3c23d, 36) and CW (2c23d, 64) do
+not exist for any c, d  1.
+
+    For v = 2cpd and k = 2m3n, we derive the following stronger version of
+Theorem 4.10. Specifically, we remove the self-conjugacy assumption stated in
+b(iii) of Theorem 4.10. Note that if n  1, then k is not self-conjugate modulo
+2c if c  3. We need the following lemma, see [39, Thm. 3.3.15].
+
+Lemma 4.13. Let m and n be positive integers and k = 2m3n. Let Y  Z[8]
+such that |Y |2 = k2. Let B = {1, 8, 82, 83}. Then there is a root of unity 
+such that Y  = xB dxx satisfies the following:
+
+                                             16
+   1. If m > 0, then there exists x  B such that |dx| > 2.
+   2. If m = 0 and n  2, then either Y  = �k or |dx| > 2 for all x  B.
+Theorem 4.14. Let m, n, c, d be positive integers, and p > 3 be prime. Define
+
+                       w = gcd           ordp(3)    (3))  ,  ordp  (2)  .
+                                gcd(ordp(3), ord2c
+
+Let k = 2m3n such that k < w-2 and n  2 if m = 0. Let G be an abelian group
+of order 2cpd and exponent 2cpd. Then there is no G-invariant IW (2cpd, k2).
+
+Proof. Let t be an integer such that t  1 mod 2c and ordp(t) = w. Then t
+fixes all prime ideal divisors of k in Z[2cpd ]. Following the same notations and
+the same arguement as in Theorem 4.10, we arrive at the following equation,
+
+                                (X) = X1 + wY.
+
+for some Y  Z[2c ]. Note that (X)  Z[2c ] and (X)(X) = k2. Using
+Definition 2.10, we see that F (2c, k2) divides 8 and hence by Result 2.11, we
+
+may replace X by a translate so that (X)  Z[8]. Let B be the integral
+basis of Q[2c ] over Q as defined in Result 2.8. Write X1 = xB cxx and M =
+
+   xB Mxx where cx and Mx are integers. We have (X) = xB(cx + wMx)x.
+Let dx = cx + wMx for each x  B. By Lemma 4.13 and by replacing X with a
+
+suitable translate, we deduce that there is an x such that |dx| > 2. By definition,
+
+|cx|  2. Hence, for this x, Mx is non-zero and w divides the non-zero element
+
+dx - cx. By Corollary 2.9, |dx|  k. Thus, w  |dx| + |cx|  k + 2. But by
+assumption, w > k + 2. Hence, no G-invariant IW (2cpd, k2) exists.
+
+    Theorem 4.14 is used to rule out the following infinite families of circulant
+weighing matrices which include the open case CW (184, 36).
+
+Corollary 4.15. There is no CW (2c23d, 36) for any c  1 and d  1.
+
+    All previous theorems show that, for some parameters v and k, if k falls into
+a bound, then IW (v, k) can not exist. The upper bound is determined by the
+order of a multiplier of IW (v, k). The following deals with a special case of
+infinite families of circulant weighing matrices which further improve the upper
+bound.
+
+Theorem 4.16. Let a, u, d, k be positive integers and p be odd prime congruent
+to 3 mod 4. If the following conditions hold, then there is no ICWa(upd, k2).
+
+(a) gcd(u, p) = gcd(p, k) = 1.
+
+(b) k > 2(u)a.
+
+(c)  If  d > 1,  then  p>  2(k+2(u) a)  + 2(u)+1a,  else  p > 2(u)+1a + 1.
+                                 p-1
+
+                                        17
+(d) k is self-conjugate modulo u.
+
+(e) There exists an integer t such that
+
+(i) t fixes all prime ideal divisors of k in Z[upd ].
+
+(ii) t  1 mod u.
+
+(iii)  ordp(t) =   p-1  .
+                     2
+
+(iv)   t p-1    1 mod p2          if  d > 1.
+            2
+
+(f) For each integer M that satisfies 1  |M |  2(u)+1a and                                k  -  M  p-1  
+                                                                                                     2
+
+2(u)a, we have M (4k - M p) is coprime with u and is square free.
+
+Proof. Assume there exists an ICWa(upd, k2), denoted by E. Let  be the
+
+trivial character of Cpd . We can show that there exists X  Z[u][Cpd ] such
+that XX = k2, X(t) = X and (X) = k. Consider the sequence of orbits
+D0, D2, . . . , D2d under the map g  gt on Cpd , sorted in non-decreasing order
+of the orbit size. Then (X) can be expressed as
+
+                                                        2d
+
+                                        (X) = Yi|Di|
+
+                                                       i=0
+
+where Yi  Z[u]. Since (X) = k, by comparing the coefficients on both side of
+
+the equations in their basis representations, and using conditions (b) and (c),
+
+one can show that
+
+                                      k = Y0 + w(Y1 + Y2)                                          (15)
+
+where Y0 and Y1 + Y2 are integers. Furthermore, Y1 + Y2 satisfies the conditions
+of M in (f). Hence, we let M = Y1 + Y2. Let  be a character of Cpd of order pd.
+
+Using the  )ev=al-ua1+ti2on-po,f  G(Dau2s)s=su-m1s-2(s-epe  [23,  Thm.     1,  p. 75]),   we  can deduce
+that (D1                                                    and   (Di)     =   0 for all  i   3. Then
+
+               (E) = Y0 + Y1            -1 + -p             + Y2           -1 - -p        .
+                                              2                                  2
+
+A direct computation shows that
+
+                                                    1       2        p
+                                                    2                4
+               (E)(E) =                    c1,0  -     M          +     (Y1   -  Y2)2.
+
+Substituting (E)(E) = k2, we deduce
+
+                                           4                            1      2
+                                           p                            2
+                   (Y1  -         Y2)2  =        k2 -       c1,0  -        M      .
+
+                                                    18
+In view of (15), we obtain
+
+                     (Y1 - Y2)2 = M (4k - pM ).
+
+Since M (4k - pM ) is coprime with u and is square free by assumption, we
+conclude that M (4k-pM ) is unramified over Q[u]. In other words, M (4k-pM )
+is not a square but (Y1 - Y2)2 is a square. Hence, they cannot be equal, a
+contradiction.
+
+    In the following, we present some applications of Theorem 4.16 to rule out
+some previously open cases. In particular, we settle the cases CW (112, 64),
+CW (133, 100), CW (184, 81) and CW (190, 100) which were previously open in
+Strassler's table.
+
+Corollary 4.17. CW (v, k2) do not exist for the following v and k.
+
+1. When k = 8, v = 2cp, c  1 and p = 7, 19.
+
+2. When k = 9, v = 2b3cpd, b  {0, 1}, c  1, d  1 and p = 23, 47, 59, 71, 83.
+
+3. When k = 10, v = 2b5cpd, b  {0, 1}, c  1, d  1 and p = 19, 23, 47, 59, 79, 83.
+
+4. When k = 10, v = 7bpd, b  {0, 1}, d  1, and p = 19, 23.
+
+Corollary 4.18. Let G be an abelian group of order 2c+111d and exponent 2c11d
+where d  1 and 0  c  2. Then there is no G-invariant IW (2c+111d, 36).
+
+    We can further modify the conditions in Theorem 4.16 to rule out the fol-
+lowing infinite families of circulant weighing matrices, which includes the open
+case CW (184, 81).
+
+Corollary 4.19. There is no CW (2c23d, 81) for any c  0 and d  1.
+
+Proof. Let t be an integer such that t  3ord2c (3) mod 2c23d. Then all the
+conditions in Theorem 4.16 are satisfied except that 9 is not self-conjugate
+modulo 2c. Let  and X be as defined in Theorem 4.16. If we can show that
+(X) = 9 up to multiplication with a root of unity, then the assertion follows
+from Theorem 4.16.
+
+Let B, cx, dx and Mx be as defined in the proof of Theorem 4.14. We see
+
+that for each x  B,
+
+                            cx + 11Mx = dx.                         (16)
+
+Note that by Corollary 2.9, |dx|  9 for all x  B. By Lemma 4.13, we have
+either |d1| = 9 and |dx| = 0 for all x = 1 or 2 < |dx| < 9 for all x  B. By
+definition, |cx|  2 for all x  B. In view of (16), we deduce that |d1| = 9 and
+dx = 0 for all x = 1. That is, (X) = �9.
+
+                            19
+    In the following, we use a multiplier thorem to find all solutions of ICW2(77, 100),
+and subsequently rule out the open case CW (154, 100) from Strassler's table.
+
+Theorem 4.20. Let E = ICW2(77, 100). Let  and  be elements in C77 of
+order 7 and 11, respectively. Then
+
+                           E = �(2D1(- + 1) + D2( - 1))g
+
+where D1 =  +3 +4 +5 +9, D2 = 2 +6 +7 +8 +10,  = +2 +4,
+and  is an automorphism of C77 and g  C77.
+
+Proof. Define a homomorphism  : Z[C77]  Z[7][C11], such that () = 7
+and () = . Let X = (E). It is straightforward to show that 9 is a multiplier
+and hence we can assume X(9) = X. Consequently, we can write
+
+            X=                   mi,j iDj ,        -4  mi,j  4 for all i, j,              (17)
+
+                        i{0,1}
+                       j{0,1,2}
+
+where 0 = 7 + 72 + 74, 1 = 73 + 75 + 76, and D0 = 1.
+
+    Let  be the trivial character of C11. Note that (X) = 0(m0,0 + 5m0,1 +
+5m0,2) + 1(m1,0 + 5m1,1 + 5m1,2)  Z[7], and
+
+                                     (X)(X) = 100.                                        (18)
+
+Since 5 is self-conjugate modulo 7, by Result 2.6, we have (X)  0 mod 5 and
+hence,
+
+                                 0m0,0 + 1m1,0  0 mod 5.
+
+Since m0,0 and m1,0 are restricted to {0, �1, . . . , �4}, we must have m0,0 =
+m1,0 = 0. Solving equation (18), we get
+
+          (m0,1 + m0,2, m1,1 + m1,2)  {�(1, 2), �(2, 1), �(2, 2)} .                       (19)
+
+                                                                                     
+                                                                                -1+ -11
+Let     be  a character          of  C11  of  order  11  such  that  (D1)    =         2  and
+
+(D2) =  -1-       -11  .  Then,
+               2
+
+                                     -11
+                                     2
+          (X) = �Y +                      (0(m0,1    -  m0,2)  +  1(m1,1  -  m1,2))
+
+where Y     0     + 1,    1  + 1, 1  . Using the solutions in (19) to solve (X)(X) =
+            2             2
+
+100, we have X is equivalent to one of the following:
+
+                  X  {4D1 - 2D2, 2D1(-0 + 1) + D2(0 - 1)} .
+
+Using [25, Thm. 2.2], we can deduce that Ker() = {  Z|Z  Z[C11]} .
+
+                                              20
+    Suppose X = 4D1 - 2D2. Then E = 4D1 - 2D2 +  Z for some Z  Z[C11].
+Since the coefficients of E lie between -2 and 2, we can rewrite E as follows:
+
+                 E = (4 - 2  )D1 - 2D2 +  Z,
+
+where Z  Z[C11] such that supp(Z)  D2  {1}. Let  be the natural homo-
+morphism from C77 to C11. We compute W = (E) = -10D1 - 2D2 + 7Z.
+Since W W (-1) = 100,
+
+             10                            (coeff. of h in W )2 = 500.
+
+100 = (coeff. of i in W )2 
+
+            i=0                hsupp(D1 )
+
+A contradiction. So, X = 2D1(-0 + 1) + D2(0 - 1) and hence
+
+                                                                                          10
+
+                 E = 2D1(- + 1) + D2( - 1) +  bii
+
+                                                                                         i=0
+
+where bi are integers. Again, since the coefficients of E lie between -2 and 2,
+we deduce that
+
+   b0  {0, �1, �2}, b1 = b3 = b4 = b5 = b9 = 0, and bi  {0, �1} for all i  S
+                                                                                                   (20)
+
+where S = {2, 6, 7, 8, 10}. We compute W = (E) = -4D1+2D2+7 i{0}S bii .
+Again, since W W (-1) = 100, we get
+
+                        10
+
+                 100 =       (coeff. of i in W )2
+
+                        i=0
+
+                 = 80 +             (coeff. of i in W )2
+
+                             i{0}S
+
+This gives
+
+                 20 =          (coeff. of i in W )2
+
+                        i{0}S
+
+                        = (7b0)2 + (7bi + 2)2.
+
+                                                iS
+
+By (20), we get bi = 0 for all i  {0}  S. Thus,
+
+                 E = 2D1(- + 1) + D2( - 1).
+
+Using Theorem 4.20, we rule out the existence of CW (154, 100). This
+                                              21
+can be proved by showing that the ICW2(77, 100) can not be lifted to give
+CW (154, 100). We omit the proof here. The reader may refer to [39, Thm.
+3.3.19].
+
+Theorem 4.21. There is no CW (154, 100).
+
+4.3 Weil numbers
+
+In this subsection, we utilize rational idempotents, algebraic number theory,
+and computer programs such as Magma and PARI to rule out the existence of
+CW (60, 36), CW (120, 36) and CW (155, 36). We exclude most of the details in
+the proof. The reader may refer to [39, Section 3.3.3] for the details.
+
+Theorem 4.22. Let S = CW (60, 36) and  be a character of C60 of order 60.
+Then (S) is equivalent to 1 or 2 as defined in the following:
+
+       1 = -36105 - 26104 + 6101 + 26100 + 690 + 4680 + 2660 + 5650 + 2640
+                  -4620 - 60 - 4,
+
+       2 = -6105 + 6104 - 36101 - 6100 - 3690 - 2680 - 660 + 5650 - 640
+                  +2620 + 360.
+
+Proof. Note that (S) satisfies (S)(S) = 36. Using computer assistance, we
+obtain all Weil number solutions X  Z[60] to the modulus equation XX = 36.
+We have X is equivalent to one of the following: 1, 2, 2(6105 - 26101 - 2690 +
+260 + 2), 3(6104 + 6100 + 2680 + 660 + 640 - 2620 - 2) or 6. So, if X is not equivalent
+to 1 or 2, then X is either divisble by 2 or is divisible by 3.
+
+    Suppose (S) divisible by 3. By Result 2.7,
+
+                                        S = 3X1 + C3X2
+
+for some X1, X2 in Z[C60]. But this means that the coefficients of S are constant
+modulo 3 on each coset of C3. Since S has coefficients 0, �1 only, this shows
+that, in fact, that the coefficients of S are constant on each coset of C3. Thus
+S = C3Z for some Z  Z[C60]. But  (S) = 0 for all character  of C60 which is
+trivial on C3. This contradicts SS = 36. Hence, (S) is not divisible by 3.
+
+    Now, suppose (S) is divisible by 2. By Result 2.7,
+
+                                        S = 2X1 + C2X2
+
+for some X1, X2 in Z[C60]. Let g be the element of order 2 in C60 and let
+ : C60  C60/ g be the natural epimorphism. By [35, Lem. 6.2],
+
+                                   S = (1 - g)X + (1 + g)Y
+
+                                                  22
+with X, Y in Z[C60] and (Y ) is a CW (30, 9). But CW (30, 9) does not exist,
+see [3]. Hence, (S) is not divisible by 2.
+
+Theorem 4.23. There is no CW (60, 36).
+
+Proof. Suppose S is a CW (60, 36). Let U = (S) where  is the natural homo-
+morphism from C60 to C12. Then S can be expressed as
+
+                             S  =  1  C5U  +  1  (5  -  C5)V,                              (21)
+                                   5          5
+
+where
+
+V  =   5   C12  +  10  (2C2  -  C4)C3  +   15   C4  (3  -  C3  )  +  20  (2  -  C2  )(C3)
+       12          12                      12                         6
+                                30                                   60
+                             +  12    (2C2  -   C4)(3   -  C3)    +   6  (2  -  C2)(3  -   C3)
+
+with w  Z[Cw]. Let w be a character of C60 of order w and let Xw = w(w).
+
+We have Xw  Z[w] and XwXw = 36. Suppose we know all such solutions Xw,
+
+we can determine w and hence enumerate all possibilities of V in (21). In
+
+the following, we shall characterize all solutions of Xw up to equivalence. From
+
+Theorem 4.22, X60 is equivalent to 1 or 2. With computer assistance, we
+deduce that X30 is equivalent to 3(1 - 230 - 320 + 330 - 2340 + 350 - 370) or
+6, X20 is equivalent to 2(2 - 2230 + 250 - 2270) or 6, and X15 is equivalent to
+3(1 - 215 - 125 + 135 - 2145 + 155 - 175) or 6. Since 6 is self-conjugate modulo
+to both 5 and 10, Result 2.6 implies that X5 and X10 are equivalent to 6.
+
+    In view of (21), we have (5 - C5)V is in Z[C60]. However, by direct analysis
+of all possible combinations of Xw in V , we find that (5 - C5)V is not integral.
+Hence, S can not be CW (60, 36).
+
+    We remark that a different argument using intensive computer searches was
+presented in [17], which yields the same conclusion.
+
+    The argument in Theorem 4.23 can be extended to get all ICW2(60, 36).
+With computer assistance, we classified all ICW2(60, 36) up to equivalence. We
+also found all solutions of XX = 36 for X  Z[120] using computer. There are
+24 of these solutions, up to equivalence. We use these ICW2(60, 36) and Weil
+numbers solutions to show that no CW (120, 36) exists. The reader may refer
+to [39, Thm. 3.3.26] for the details.
+
+Theorem 4.24. There is no CW (120, 36).
+
+Theorem 4.25. There is no CW (155, 36).
+
+Proof. Suppose D is a CW (155, 36). Let w be a character of C155 of order
+w. Since 2 is self-conjugate modulo 5, we have 5(D)  0 mod 2. With the
+
+                                            23
+help of computer, we deduce that the only solution of X  Z[31] satisfying
+XX = 36 is equivalent to 6. Hence, 31(D)  0 mod 2. Furthermore, with
+computer assistance, we deduce that there are only two non-equivalent solutions
+of X  Z[155] satisfying XX = 36. Both of the solutions are divisible by 2.
+Hence, 155(D)  0 mod 2 as well. Since w(D)  0 mod 2 for all divisors w of
+155, by Result 2.1, we must have all the coefficients of D divisible by 2. But
+this violates the definition of D being CW (155, 36). Contradiction.
+
+Acknowledgment I am grateful to my advisor, Bernhard Schmidt for his
+helpful comments and discussions. Furthermore, I would like to thank the
+anonymous referees for their useful suggestions. I would also like to thank Ar-
+tacho et al. [1, Remark 4.4 and 4.5], for pointing out the errors in the updated
+Strassler's table (Table 3) in an earlier version of this paper.
+
+References
+
+ [1] Artacho, F. J. A., Campoy, R., Kotsireas, I. and Tam, M. K. A feasi-
+      bility approach for constructing combinatorial designs of circulant type.
+      arXiv:1711.02502. [24]
+
+ [2] Arasu, K. T. and Dillon, J. F. Perfect ternary arrays. Difference sets,
+      sequences and their correlation properties. Springer, Dordrecht, 1-15, 1999.
+      [33, 35]
+
+ [3] M. H. Ang, K. T. Arasu, S. Lun Ma, and Y. Strassler. Study of proper
+      circulant weighing matrices with weight 9. Discrete Math., 308(13):2802�
+      2809, 2008. [23, 28]
+
+ [4] K. Arasu and J. R. Hollon. Group developed weighing matrices. Aus-
+      tralasian Journal of Combinatorics, 55:205�233, 2013. [2, 9, 13, 28]
+
+ [5] K. T. Arasu, K. Bayes, and A. Nabavi. Nonexistence of two circulant
+      weighing matrices of weight 81. Transactions on Combinatorics, 4(3):43�
+      52, 2015. [28, 31, 32]
+
+ [6] K. T. Arasu, K. H. Leung, S. L. Ma, A. Nabavi, and D. K. Ray-Chaudhuri.
+      Circulant weighing matrices of weight 22t. Des. Codes Cryptogr., 41(1):111�
+      123, 2006. [28]
+
+ [7] K. T. Arasu, K. H. Leung, S. L. Ma, A. Nabavi, and D. K. Ray-Chaudhuri.
+      Determination of all possible orders of weight 16 circulant weighing matri-
+      ces. Finite Fields Appl., 12(4):498�538, 2006. [28]
+
+ [8] K. T. Arasu and S. L. Ma. Some new results on circulant weighing matrices.
+      J. Algebraic Combin., 14(2):91�101, 2001. [12]
+
+                                                  24
+ [9] K. T. Arasu and S. L. Ma. Nonexistence of CW (110, 100). Des. Codes
+      Cryptogr., 62(3):273�278, 2012. [6, 7, 28, 32]
+
+[10] K. T. Arasu and A. Nabavi. Nonexistence of CW(154, 36) and CW(170, 64).
+      Discrete Math., 311(8-9):769�779, 2011. [28, 34]
+
+[11] K. T. Arasu and J. Seberry. Circulant weighing designs. J. Combin. Des.,
+      4(6):439�447, 1996. [6]
+
+[12] T. Beth, D. Jungnickel, and H. Lenz. Design theory. Vol. I, volume 69 of
+      Encyclopedia of Mathematics and its Applications. Cambridge University
+      Press, Cambridge, second edition, 1999. [3]
+
+[13] A. I. Borevich and I. R. Shafarevich. Number theory. Translated from the
+      Russian by Newcomb Greenleaf. Pure and Applied Mathematics, Vol. 20.
+      Academic Press, New York-London, 1966. [4]
+
+[14] R. Craigen. The structure of weighing matrices having large weights. Des.
+      Codes Cryptogr., 5(3):199�216, 1995. [1]
+
+[15] R. Craigen and H. Kharaghani. Hadamard matrices from weighing matrices
+      via signed groups. Des. Codes Cryptogr., 12(1):49�58, 1997. [1]
+
+[16] W. de Launey. On the nonexistence of generalized weighing matrices. Ars
+      Com., 21:117�132, 1984. [1]
+
+[17] D. Dokovic and I. Kotsireas. There is no circulant weighing matrix of order
+      60 and weight 36. http://arxiv.org/abs/1406.1399. [23]
+
+[18] P. Eades and R. M. Hain. On circulant weighing matrices. Ars Combina-
+      toria, 2:265�284, 1976. [1, 28]
+
+[19] L. Epstein. The classification of circulant weighing matrices of weight 16
+      and odd order. diploma thesis, Bar-Ilan University, 1998. [28]
+
+[20] A. V. Geramita and J. S. Wallis. Orthogonal designs. III. Weighing matri-
+      ces. Utilitas Math., 6:209�236, 1974. [1]
+
+[21] D. Gorenstein. Finite groups. Chelsea Publishing Co., New York, second
+      edition, 1980. [16]
+
+[22] M. Gysin and J. Seberry. On the weighing matrices of order 4n and weight
+      4n - 2 and 2n - 1. Australas. J. Combin., 12:157�174, 1995. [1]
+
+[23] K. Ireland and M. Rosen. A classical introduction to modern number theory,
+      volume 84 of Graduate Texts in Mathematics. Springer-Verlag, New York,
+      second edition, 1990. [10, 11, 18]
+
+                                                  25
+[24] C. Koukouvinos and J. Seberry. Weighing matrices and their applications.
+      J. Statist. Plann. Inference, 62(1):91�101, 1997. [1]
+
+[25] T. Y. Lam and K. H. Leung. On vanishing sums of roots of unity. J.
+      Algebra, 224(1):91�109, 2000. [20]
+
+[26] K. H. Leung and S. L. Ma. Proper circulant weighing matrices of weight
+      p2. Preprint. [28, 30, 31, 32, 33, 34, 35]
+
+[27] K. H. Leung and S. L. Ma. Proper circulant weighing matrices of weight
+      25. Preprint, 2011. [28, 32, 33, 34, 35]
+
+[28] K. H. Leung and B. Schmidt. The field descent method. Des. Codes
+      Cryptogr., 36(2):171�188, 2005. [10]
+
+[29] S. L. Ma. Polynomial addition sets. Ph. d thesis, Univerisity of Hong Kong,
+      1985. [4]
+
+[30] R. L. McFarland. On multipliers of abelian difference sets. ProQuest LLC,
+      Ann Arbor, MI, 1970. Thesis (Ph.D.)�The Ohio State University. [6]
+
+[31] R. C. Mullin. A note on balanced weighing matrices. In Combinatorial
+      mathematics, III (Proc. Third Australian Conf., Univ. Queensland, St. Lu-
+      cia, 1974), pages 28�41. Lecture Notes in Math., Vol. 452. Springer, Berlin,
+      1975. [1]
+
+[32] H. Ohmori. Classification of weighing matrices of order 13 and weight 9.
+      Discrete Math., 116(1-3):55�78, 1993. [1]
+
+[33] B. Schmidt. Cyclotomic integers and finite geometry. J. Amer. Math. Soc.,
+      12(4):929�952, 1999. [4, 5]
+
+[34] B. Schmidt. Characters and cyclotomic fields in finite geometry, volume
+      1797 of Lecture Notes in Mathematics. Springer-Verlag, Berlin, 2002. [6]
+
+[35] B. Schmidt and K. W. Smith. Circulant weighing matrices whose order
+      and weight are products of powers of 2 and 3. J. Combin. Theory Ser. A,
+      120(1):275�287, 2013. [22, 28, 30, 33, 35]
+
+[36] J. Seberry and M. Yamada. Hadamard matrices, sequences, and block
+      designs. In Contemporary design theory, Wiley-Intersci. Ser. Discrete Math.
+      Optim., pages 431�560. Wiley, New York, 1992. [1]
+
+[37] R. G. Stanton and R. C. Mullin. On the nonexistence of a class of circu-
+      lant balanced weighting matrices. SIAM Journal on Applied Mathematics,
+      30(1):pp. 98�102, 1976. [1]
+
+                                                  26
+[38] Y. Strassler. The classification of circulant weighing matrices of weight 9.
+      diploma thesis, Bar-Ilan University, 1998. [28]
+
+[39] M. M. Tan. Relative Difference Sets and Circulant Weighing Matrices. Phd
+      thesis, Nanyang Technological University, 2014. [2, 4, 5, 16, 22, 23]
+
+[40] R. J. Turyn. Character sums and difference sets. Pacific J. Math., 15:319�
+      346, 1965. [4]
+
+[41] J. S. Wallis and A. L. Whiteman. Some results on weighing matrices. Bull.
+      Austral. Math. Soc., 12(3):433�447, 1975. [1]
+
+[42] V. Yorgov. On the existance of certain circulant weighing matrices. J.
+      Combin. Math. Combin. Comput., 86:73�85, 2013. [28, 32, 33, 34, 35]
+
+                                                  27
+A Updated Strassler's table
+
+Here, we provide the most updated version of Strassler's table, see Table 3.
+We incorporated all latest results known so far, see [9, 10, 27, 26, 35, 42, 5].
+Previously open cases that we have settled in this paper are labeled with "N".
+Those are CW (v, n) for the following pairs of (v, n): (60, 36), (120, 36), (138, 36),
+(155, 36), (184, 36), (128, 49), (112, 64), (147, 64), (184, 64), (105, 81), (117, 81),
+(184, 81), (133, 100), (154, 100), (158, 100), (160, 100), (176, 100), (190, 100), and
+(192, 100). In the table, we also indicate which cases of CW (v, n) with n > 25
+that can be proved to be non-existent by the results presented in this paper. All
+CW (v, n)s with n  25 have been completely classified, see [3, 19, 6, 7, 18, 38].
+We use the following labels: (A) for Theorem 4.2, (B) for Theorem 4.6, (C) for
+Theorem 4.10, (D) for Theorem 4.14, (E) for Theorem 4.16, (F) for Theorem
+4.21, (G) for Theorem 4.3 (H) for Theorem 4.23, (I) for Theorem 4.24, (J) for
+Theorem 4.25.
+
+    In addition, we solved some open cases in the table of group invariant weigh-
+ing matrices of [4], where the group is abelian but non-cyclic. Table 4 summa-
+rizes our results. Note that an abelian group G = Cv1 � Cv2 � . . . � Cvr is
+represented by [v1, v2, . . . , vr] in the table.
+
+                                                  28
+   Table 3: Updated Strassler's table of circulant weighing matrices
+
+s  1  2  3  4  5  6   7  8  9                                         10
+
+v
+
+1  Y�    �  �  �  �   �  �  �                                         �
+
+2  Y�    �  �  �  �   �  �  �                                         �
+
+3  Y�    �  �  �  �   �  �  �                                         �
+
+4  YY�      �  �  �   �  �  �                                         �
+
+5  Y�    �  �  �  �   �  �  �                                         �
+
+6  YY�      �  �  �   �  �  �                                         �
+
+7  YY�      �  �  �   �  �  �                                         �
+
+8  YY�      �  �  �   �  �  �                                         �
+
+9  Y�    �  �  �  �   �  �  �                                         �
+
+10 Y Y �    �  �  �   �  �  �                                         �
+
+11 Y �   �  �  �  �   �  �  �                                         �
+
+12 Y Y �    �  �  �   �  �  �                                         �
+
+13 Y �   Y�    �  �   �  �  �                                         �
+
+14 Y Y �    �  �  �   �  �  �                                         �
+
+15 Y �   �  �  �  �   �  �  �                                         �
+
+16 Y Y �    �  �  �   �  �  �                                         �
+
+17 Y �   �  �  �  �   �  �  �                                         �
+
+18 Y Y �    �  �  �   �  �  �                                         �
+
+19 Y �   �  �  �  �   �  �  �                                         �
+
+20 Y Y �    �  �  �   �  �  �                                         �
+
+21 Y Y �    Y�    �   �  �  �                                         �
+
+22 Y Y �    �  �  �   �  �  �                                         �
+
+23 Y �   �  �  �  �   �  �  �                                         �
+
+24 Y Y Y �     �  �   �  �  �                                         �
+
+25 Y �   �  �  �  �   �  �  �                                         �
+
+26 Y Y Y �     �  �   �  �  �                                         �
+
+27 Y �   �  �  �  �   �  �  �                                         �
+
+28 Y Y �    Y�    �   �  �  �                                         �
+
+29 Y �   �  �  �  �   �  �  �                                         �
+
+30 Y Y �    �  �  �   �  �  �                                         �
+
+Existence (Y), nonexistence (�), nonexistence found by computer (*), nonexis-
+tence shown in this paper (N), and open cases (?) for CW (v, s2)
+
+                  29
+               Table 3 (continued)
+
+s  1  2  3  4  5  6      7          8  9  10
+
+v
+
+31 Y �   �  YY    �      �          �  �  �
+
+32 Y Y �    �  *  �      �          �  �  �
+
+33 Y �   �  �  Y  �      �          �  �  �
+
+34 Y Y �    �  �  �      �          �  �  �
+
+35 Y Y �    �  �  �      �          �  �  �
+
+36 Y Y �    �  �  �      �          �  �  �
+
+37 Y �   �  �  �  � (F)  �          �  �  �
+
+38 Y Y �    �  �  � (F)  �          �  �  �
+
+39 Y �   Y�    �  �      �          �  �  �
+
+40 Y Y �    �  *  �      �          �  �  �
+
+41 Y �   �  �  �  �      �          �  �  �
+
+42 Y Y �    Y�    �      �          �  �  �
+
+43 Y �   �  �  �  � (F)  �          �  �  �
+
+44 Y Y �    �  �  � (E)  �          �  �  �
+
+45 Y �   �  �  �  �      �          �  �  �
+
+46 Y Y �    �  �  � (F)  �          �  �  �
+
+47 Y �   �  �  �  � (F)  �          �  �  �
+
+48 Y Y Y �     *  Y [35] �          �  �  �
+
+49 Y Y �    �  �  �      � [26]     �  �  �
+
+50 Y Y �    �  �  �      �          �  �  �
+
+51 Y �   �  �  �  �      � (C)      �  �  �
+
+52 Y Y Y �     �  Y      � (C)      �  �  �
+
+53 Y �   �  �  �  � (F)  � (C)      �  �  �
+
+54 Y Y �    �  �  �      * (A)      �  �  �
+
+55 Y �   �  �  �  � (E)  � (C)      �  �  �
+
+56 Y Y �    Y�    �      � [26]     �  �  �
+
+57 Y �   �  �  �  � (C)  Y          �  �  �
+
+58 Y Y �    �  �  � (F)  �          �  �  �
+
+59 Y �   �  �  �  � (F)  � (C)      �  �  �
+
+60 Y Y �    �  �  N (H) �           �  �  �
+
+Existence (Y), nonexistence (�), nonexistence found by computer (*), nonexis-
+tence shown in this paper (N), and open cases (?) for CW (v, s2)
+
+                  30
+               Table 3 (continued)
+
+s  1  2  3  4  5  6      7          8      9      10
+
+v                 � (F)
+                  �
+61 Y �   �  �  �  �      � (C)      �      �      �
+                  �
+62 Y Y �    YY    �      � (C)      �      �      �
+                  � (E)
+63 Y Y �    Y�    � (F)  N [26] (A) �      �      �
+                  �
+64 Y Y �    �  *  � (C)  * (A)      �      �      �
+                  *
+65 Y �   Y�    �  � (F)  � (C)      � (C)  �      �
+                  �
+66 Y Y �    �  Y  �      �          �      �      �
+                  � (F)
+67 Y �   �  �  �  �      � (C)      � (F)  �      �
+                  � (F)
+68 Y Y �    �  �  �      � (C)      �      �      �
+                  Y
+69 Y �   �  �  �  � (F)  � (C)      � (C)  �      �
+                  �
+70 Y Y �    Y�    �      � [26]     �      �      �
+                  �
+71 Y �   �  �  Y  � (F)  � (C)      � (F)  �      �
+                  �
+72 Y Y Y �     �  �      *          �      �      �
+                  � (F)
+73 Y �   �  �  �  � (C)  � (C)      Y      �      �
+                  � (E)
+74 Y Y �    �  �  � (F)  � (C)      � (F)  �      �
+                  �
+75 Y �   �  �  �         �          �      �      �
+                         *
+76 Y Y �    �  �         � [26]     � (F)  �      �
+                         � (C)
+77 Y Y �    �  �         � (C)      �      �      �
+                         *
+78 Y Y Y �     �                    � (C)  �      �
+                         �
+79 Y �   �  �  �         � (C)      � (F)  �      �
+                         � (C)
+80 Y Y �    �  *         � [26]     �      �      �
+                         � (C)
+81 Y �   �  �  �                    �      � (B)  �
+                         �
+82 Y Y �    �  �         Y          � (F)  �      �
+                         � (C)
+83 Y �   �  �  �         � (C)      � (F)  � (F)  �
+                         *
+84 Y Y �    Y�                      Y      �      �
+
+85 Y �   �  �  �                    �      � (C)  �
+
+86 Y Y �    �  �                    � (F)  � (F)  �
+
+87 Y �   �  �  �                    � (C)  � (C)  �
+
+88 Y Y �    �  *                    � [5] (E) �   �
+
+89 Y �   �  �  �                    � (F)  � (F)  �
+
+90 Y Y �    �  �                    *      �      �
+
+Existence (Y), nonexistence (�), nonexistence found by computer (*), nonexis-
+tence shown in this paper (N), and open cases (?) for CW (v, s2)
+
+                  31
+                Table 3 (continued)
+
+s  1   2  3  4  5  6          7       8          9      10
+
+v                             � [26]
+                              � (C)
+91 Y   YY    �  �  Y          � (C)   �          Y      �
+92 Y   Y�          � (F)      � (C)   � (F)      � (C)  �
+93 Y         �  �             *                  � (C)  �
+94 Y               �          *       �          � (F)  �
+95 Y   �  �  YY    � (F)      � (C)   � (F)      � (C)  �
+96 Y               � (C)      � [26]  � (C)             �
+97 Y   Y�    �  �  Y                             �      �
+98 Y               � (F)      �       �          � (F)  �
+99 Y   �  �  �  �                     � (F)             �
+100 Y              �          �                  �      �
+101 Y  YY    �  *  � (E)      � (C)   �                 � (C)
+102 Y                         � (C)   � [5] (C)  �      �
+103 Y  �  �  �  �             � (C)                     � (C)
+104 Y                         � (C)   �          �      �
+105 Y  Y�    Y�               � [26]  � (F)      � (F)  �
+106 Y                         � (C)              � (C)  � (C)
+107 Y  �  �  �  Y             � (C)   �          � (F)  � (C)
+108 Y                                 � (F)      ?      �
+109 Y  Y�    �  �  �          �       � (F)      N (B)  �
+110 Y              � (F)      � (C)              � (F)  � [9]
+111 Y  �  �  �  �             � (C)   �          � (F)  � (C)
+112 Y                                 � (F)             ?
+113 Y  Y�    �  �  �          �       � (F)      �      � (C)
+114 Y              � (F)      � [26]             � (F)  � (E)
+115 Y  �  �  �  �  Y          � (C)   �          ?      � (E)
+116 Y              ?          Y       � (F)      � (C)  �
+117 Y  YY    �  �  � (F)      � (C)   � (E)             �
+118 Y              � (F)      ?       � (C)      �      � (C)
+119 Y  Y�    Y�                       N (E)      � (F)  � (E)
+120 Y  Y�                     �       � (F)      � (C)  ?
+             �  �             � (C)   � (C)      � (C)
+                              � [26]  � (C)      � (F)
+       �  �  �  �             ?       � (F)      N (A)
+                                      � (C)      � (F)
+       Y�    �  �  �                  � (F)      � (C)
+                                      � (E)
+       �  �  �  �  � (F)                         �
+                                      �
+       Y�    �  � [27] � (E)
+
+       �  �  �  �  � (C)
+
+       Y�    Y � [42] ?
+
+       �  �  �  �  � (F)
+
+       Y�    �  �  � (E)
+
+       �  �  �  �  � (C)
+
+       Y�    �  �  � (F)
+
+       �  Y  �  � [42] ?
+
+       Y�    �  �  � (F)
+
+       Y�    �  �  �
+
+       YY    �  � [27] N (I)
+
+Existence (Y), nonexistence (�), nonexistence found by computer (*), nonexis-
+tence shown in this paper (N), and open cases (?) for CW (v, s2)
+
+                   32
+               Table 3 (continued)
+
+s  1  2  3  4  5  6      7          8      9      10
+
+v                                                 �
+                                                  � (C)
+121 Y �  �  �  �  �      � (C)      � (C)  Y      � (C)
+                                                  Y
+122 Y Y �   �  �  � (F)  � (C)      � (F)  �      �
+                                                  �
+123 Y �  �  �  �  �      � (C)      � (C)  �      �
+                                                  �
+124 Y Y �   YY    �      � (C)      Y      � (F)  � (C)
+                                                  �
+125 Y �  �  �  �  �      �          �      � (B)  � (C)
+                                                  Y
+126 Y Y �   Y�    �      N [26] (A) Y[2]   �      N (E)
+                                                  � (C)
+127 Y �  �  �  �  �      � (C)      Y      � (F)  �
+                                                  �
+128 Y Y �   �  �  �      N (A)      �[35]  �      � (C)
+                                                  � (E)
+129 Y �  �  �  �  � (C)  �          � (C)  � (C)  � (C)
+                                                  �
+130 Y Y Y �    �  Y      � (C)      � (C)  ?      � (C)
+                                                  Y
+131 Y �  �  �  �  � (F)  � (C)      � (F)  � (F)  �
+                                                  �
+132 Y Y �   �  Y  � (E)  �          �      ?      �
+                                                  �
+133 Y Y �   �  � [42] �  � [26]     � (C)  � (C)  �
+                                                  � (C)
+134 Y Y �   �  �  � (F)  � (C)      � (F)  � (F)  � (C)
+                                                  �
+135 Y �  �  �  �  �      �          �      � (B)
+
+136 Y Y �   �  �  �      � (C)      �      � (C)
+
+137 Y �  �  �  �  � (F)  � (C)      � (F)  � (F)
+
+138 Y Y �   �  �  N (D) � (C)       � (C)  � (E)
+
+139 Y �  �  �  �  � (F)  � (C)      � (F)  � (F)
+
+140 Y Y �   Y�    ?      � [26]     ?      �
+
+141 Y �  �  �  �  � (C)  � (C)      � (C)  � (C)
+
+142 Y Y �   �  Y  � (F)  � (C)      � (F)  � (F)
+
+143 Y �  Y�    �  ?      � (C)      � (C)  ?
+
+144 Y Y Y �    � [27] Y [35] ?      �      �
+
+145 Y �  �  �  �  � (C)  �          � (C)  � (C)
+
+146 Y Y �   �  �  �      � (C)      Y      � (F)
+
+147 Y Y �   Y�    �      � [26]     N (A) � (B)
+
+148 Y Y �   �  �  � (F)  � [42] (C) � (F)  � (C)
+
+149 Y �  �  �  �  � (F)  � (C)      � (F)  � (F)
+
+150 Y Y �   �  �  �      �          �      �
+
+Existence (Y), nonexistence (�), nonexistence found by computer (*), nonexis-
+tence shown in this paper (N), and open cases (?) for CW (v, s2)
+
+                  33
+               Table 3 (continued)
+
+s  1  2  3  4  5  6          7       8      9      10
+
+v                                    � (F)  � (F)  � (C)
+                                     � (F)  � (C)  � (E)
+151 Y �  �  �  �  �          � (C)          � (D)
+                                     �      ?      �
+152 Y Y �   �  � [42] � (F)  ?              � (C)  N (G)
+                                     �      ?      ?
+153 Y �  �  �  �  �          �              � (F)  ?
+                                     �      � (F)  � (C)
+154 Y Y �   Y�    � [10]     � [26]         � (C)  N (C)
+                                     �      ?      � (C)
+155 Y �  �  YY    N (J) � (C)        � (F)  � (C)  N (A)
+                                     � (F)         � (E)
+156 Y Y Y �    � [27] Y      � (C)   � (C)  �
+                                            � (F)  �
+157 Y �  �  �  �  � (F)      � (C)   �             � (C)
+                                            �      � (C)
+158 Y Y     �  �  � (F)      � (C)   �             ?
+                                            �      � (C)
+159 Y �  �  �  �  � (C)      � (C)   �      � (F)  � (C)
+                                     � (F)  � (F)
+160 Y Y �   �  � [27] �      ?       � (F)         �
+                                            �
+161 Y Y �   �  �  �          � [26]  �             �
+                                     � (F)  �
+162 Y Y �   �  �  �          � [42]  � (F)  � (C)  �
+                                     Y      � (D)
+163 Y �  �  �  �  � (F)      � (C)   � (F)  � (F)  �
+                                            � (F)
+164 Y Y �   �  �  �          � (C)   �      � (C)  �
+                                     � (C)  � (B)  � (C)
+165 Y �  �  �  Y  �          � [42]  � (F)
+                                     � (F)  �      �
+166 Y Y �   �  �  � (F)      � (C)   � (C)  � (C)  � (E)
+                                     � (E)  � (F)  N (A)
+167 Y �  �  �  �  � (F)      � (C)   � (E)  � (F)  � (C)
+                                     � (C)
+168 Y Y Y Y �     Y          � [26]  � (F)  �      �
+                                     � (F)         � (C)
+169 Y �  Y�    �  �          � (C)   ?
+                                                   �
+170 Y Y �   �  �  �          � (C)
+
+171 Y �  �  �  � [42] �      Y
+
+172 Y Y �   �  �  � (C)      �
+
+173 Y �  �  �  �  � (F)      � (C)
+
+174 Y Y �   �  �  � (D)      Y
+
+175 Y Y �   �  �  �          � [26]
+
+176 Y Y �   �  �  �          � (C)
+
+177 Y �  �  �  �  � (C)      � (C)
+
+178 Y Y �   �  �  � (F)      � (C)
+
+179 Y �  �  �  �  � (F)      � (C)
+
+180 Y Y �   �  �  ?          �
+
+Existence (Y), nonexistence (�), nonexistence found by computer (*), nonexis-
+tence shown in this paper (N), and open cases (?) for CW (v, s2)
+
+                  34
+               Table 3 (continued)
+
+s  1  2  3  4              5      6      7            8      9         10
+
+v
+
+181 Y �  �  �              �      � (F)  � (C)        � (F)  � (F)     � (C)
+
+182 Y Y Y Y �                     Y      � [26]       ?      Y         ?
+
+183 Y �  �  �              �      � (C)  � (C)        � (C)  �         � (C)
+
+184 Y Y �   �              �      N (F) � (C)         N (D) N (E) � (E)
+
+185 Y �  �  �              �      � (C)  � (C)        � (C)  � (C)     � (C)
+
+186 Y Y �   YY                    �      � (C)        Y      � (C)     Y
+
+187 Y �  �  �              �      � (E)  � (C)        � (C)  �         �
+
+188 Y Y �   �              �      � (F)  � (C)        � (F)  � (F)     � (C)
+
+189 Y Y �   Y�                    �      N [26] (A) �        � (B)     �
+
+190 Y Y �   �              � [27] � (C)  � [42]       � (C)  � (C)     N (E)
+
+191 Y �  �  �              �      � (F)  � (C)        � (F)  � (F)     � (C)
+
+192 Y Y Y �                � [27] Y [35] ?            �      �[35]     N (A)
+
+193 Y �  �  �              �      � (F)  � (C)        � (F)  � (F)     � (C)
+
+194 Y Y �   �              �      � (F)  � (C)        � (F)  � (F)     � (C)
+
+195 Y �  Y�                �      ?      � (C)        � (C)  ?         ?
+
+196 Y Y �   Y�                    �      � [26]       ?      �         �
+
+197 Y �  �  �              �      � (F)  � (C)        � (F)  � (F)     � (C)
+
+198 Y Y �   �              Y      � (E)  � [42]       �      ?         Y[2]
+
+199 Y �  �  �              �      � (F)  � (C)        � (F)  � (F)     � (C)
+
+200 Y Y �   �              �      �      �            �      �         �
+
+Existence (Y), nonexistence (�), nonexistence found by computer (*), nonexis-
+tence shown in this paper (N), and open cases (?) for CW (v, s2)
+
+   Table 4: Non-existence of G-invariant Weighing Matrices W (|G|, n)
+
+                 G            n Non-existence Proof
+
+             [2, 2, 11]       9       Corollary 4.9
+            [2, 2, 2, 11]
+             [2, 2, 23]       9       Corollary 4.9
+             [2, 4, 11]
+             [2, 2, 19]       9       Corollary 4.9
+             [2, 2, 11]
+             [2, 2, 23]       9       Corollary 4.9
+             [2, 4, 11]
+                              25      Corollary 4.9
+               [3, 27]
+               [2, 32]        36      Corollary 4.18
+             [2, 2, 23]
+                              36      Corollary 4.9
+
+                              36      Corollary 4.18
+
+                              49      Theorem 4.2
+
+                              64      Theorem 4.2
+
+                              81      Corollary 4.9
+
+                                  35
+

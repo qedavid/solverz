@@ -1,0 +1,124 @@
+    // 3. per contraction: fibres and the column DFS
+    let ncl = avail.len();
+    let nvid: Vec<usize> = avail.iter().map(|&i| maps[i].len()).collect();
+    // support cap of a fibre with sum s: k - sum over the other columns of |c(h')|, maximised over contractions
+    let mut kmaxs: HashMap<i64, i64> = HashMap::new();
+    for c in &clist { let tot: i64 = c.iter().map(|x| x.abs()).sum(); for &sv in c { let km = cx.k - (tot - sv.abs()); let e = kmaxs.entry(sv).or_insert(i64::MIN); if km > *e { *e = km; } } }
+    let mut fcache: HashMap<i64, Fibres> = HashMap::new();
+    let mut lazy: HashSet<i64> = HashSet::new();
+    let mut fidx: HashMap<i64, Vec<Vec<Vec<u32>>>> = HashMap::new();
+    let mut fib_sizes = vec![];
+    let mut svals: Vec<(i64, i64)> = kmaxs.iter().map(|(&a, &b)| (a, b)).collect(); svals.sort();
+    for &(sv, km) in &svals {
+        match fibres(&cx, sv, &clsref, km, fcap / 4, None) {
+            Some(f) => { fib_sizes.push(format!("{}:{}", sv, f.f.len()));
+                let mut ix: Vec<Vec<Vec<u32>>> = (0..ncl).map(|a| vec![vec![]; nvid[a]]).collect();
+                for fi in 0..f.f.len() { for a in 0..ncl { ix[a][f.vid[fi][a] as usize].push(fi as u32); } }
+                fidx.insert(sv, ix);
+                fcache.insert(sv, f); }
+            None => { if cx.timeout() { info.push(format!("fibres {}", fib_sizes.join(","))); out("undecided", "timeout building fibres", &info); return; }
+                fib_sizes.push(format!("{}:lazy", sv)); lazy.insert(sv); }
+        }
+    }
+    struct J<'a> { cx: &'a Ctx, c: &'a [i64], fc: &'a HashMap<i64, Fibres>, fidx: &'a HashMap<i64, Vec<Vec<Vec<u32>>>>,
+        lazy: &'a HashSet<i64>, cls: &'a [(&'a Class, &'a Cyc, &'a HashMap<Vec<i64>, u32>)], fcap: usize, lazy_gen: u64, lazy_max: usize,
+        ent: Vec<&'a Vec<Vec<u32>>>, nvid: &'a [usize], pick: Vec<(usize, Vec<i8>)>, nodes: u64, nsol: u64, all: bool, nosym: bool, word: String, partial: bool, cut: bool, why: String, bad: u64 }
+    fn canon_min(f: &[i8], cx: &Ctx) -> bool {
+        // is f the lexicographically smallest of its U-translates  x -> f(x + y)?
+        let nu = cx.ug.size;
+        for y in 1..nu { let mut lt = std::cmp::Ordering::Equal;
+            for x in 0..nu { let a = f[cx.ug.add(x, y)]; let b = f[x]; if a != b { lt = a.cmp(&b); break; } }
+            if lt == std::cmp::Ordering::Less { return false; } }
+        true
+    }
+    fn dfs(j: &mut J, alive: &Vec<Vec<u32>>, remaining: &Vec<usize>, supp: i64) {
+        if j.cut || (!j.all && j.nsol > 0) { return; }
+        j.nodes += 1;
+        if j.nodes & 0xff == 0 && j.cx.timeout() { j.cut = true; j.why = "join timeout".into(); return; }
+        let depth = j.pick.len();
+        if remaining.is_empty() {
+            let nv = j.c.len();
+            let mut d = vec![vec![0i8; j.cx.ug.size]; nv];
+            for (h, f) in &j.pick { d[*h] = f.clone(); }
+            if j.partial { j.nsol += 1; return; }
+            if exact_sds(j.cx, &d) { j.nsol += 1; if j.word.is_empty() { j.word = to_word(j.cx, &d); } } else { j.bad += 1; }
+            return;
+        }
+        let ncl = alive.len();
+        let mut best: Option<(usize, usize, usize)> = None;   // (estimate, position in remaining, class)
+        let mut flags_all: Vec<Vec<Vec<bool>>> = Vec::with_capacity(remaining.len());
+        for (pos, &h) in remaining.iter().enumerate() {
+            let sv = j.c[h]; let is_lazy = j.lazy.contains(&sv);
+            let mut flags: Vec<Vec<bool>> = Vec::with_capacity(ncl);
+            let mut est_min = (usize::MAX, 0usize);
+            for a in 0..ncl {
+                let mut fl = vec![false; j.nvid[a]]; let mut est = 0usize;
+                for &e in &alive[a] { let id = j.ent[a][e as usize][h] as usize; if !fl[id] { fl[id] = true; if !is_lazy { est += j.fidx[&sv][a][id].len(); } } }
+                if !is_lazy && est < est_min.0 { est_min = (est, a); }
+                flags.push(fl);
+            }
+            if !is_lazy && est_min.0 == 0 { return; }
+            let est = if is_lazy { usize::MAX / 2 } else { est_min.0 };
+            if best.map_or(true, |b| est < b.0) { best = Some((est, pos, est_min.1)); }
+            flags_all.push(flags);
+        }
+        let (_, pos, a0) = best.unwrap();
+        let h = remaining[pos];
+        let rest: Vec<usize> = remaining.iter().cloned().filter(|&x| x != h).collect();
+        let rest_min: i64 = rest.iter().map(|&x| j.c[x].abs()).sum();
+        let flags = &flags_all[pos];
+        let sv = j.c[h];
+        let owned: Fibres;
+        let mut cand_idx: Vec<u32> = vec![];
+        let fb: &Fibres = if j.lazy.contains(&sv) {
+            j.lazy_gen += 1;
+            match fibres(j.cx, sv, j.cls, j.cx.k - supp - rest_min, j.fcap, Some(flags)) {
+                Some(f) => { owned = f; j.lazy_max = j.lazy_max.max(owned.f.len()); cand_idx = (0..owned.f.len() as u32).collect(); &owned }
+                None => { j.cut = true; j.why = format!("lazy fibre set for s={} too large or timeout", sv); return; }
+            }
+        } else {
+            let ix = &j.fidx[&sv];
+            for id in 0..j.nvid[a0] { if flags[a0][id] { cand_idx.extend_from_slice(&ix[a0][id]); } }
+            cand_idx.sort();
+            &j.fc[&sv]
+        };
+        for &fi in &cand_idx {
+            let fi = fi as usize;
+            let fsz: i64 = fb.f[fi].iter().map(|&x| (x as i64).abs()).sum();
+            if supp + fsz + rest_min > j.cx.k { continue; }
+            if (0..ncl).any(|a| !flags[a][fb.vid[fi][a] as usize]) { continue; }
+            if depth == 0 && !j.nosym && !canon_min(&fb.f[fi], j.cx) { continue; }
+            let mut nal: Vec<Vec<u32>> = Vec::with_capacity(ncl);
+            let mut ok = true;
+            for a in 0..ncl {
+                let id = fb.vid[fi][a];
+                let na: Vec<u32> = alive[a].iter().cloned().filter(|&e| j.ent[a][e as usize][h] == id).collect();
+                if na.is_empty() { ok = false; break; }
+                nal.push(na);
+            }
+            if !ok { continue; }
+            j.pick.push((h, fb.f[fi].clone()));
+            dfs(j, &nal, &rest, supp + fsz);
+            j.pick.pop();
+            if j.cut || (!j.all && j.nsol > 0) { return; }
+        }
+    }
+    let mut nsol = 0u64; let mut nodes = 0u64; let mut first_word = String::new(); let mut lazy_gen = 0u64; let mut lazy_max = 0usize;
+    let entrefs: Vec<&Vec<Vec<u32>>> = avail.iter().map(|&i| &ent[i]).collect();
+    let _ = nu;
+    for c in &clist {
+        let alive0: Vec<Vec<u32>> = avail.iter().map(|&i| (0..ent[i].len() as u32).collect()).collect();
+        let mut jj = J { cx: &cx, c, fc: &fcache, fidx: &fidx, lazy: &lazy, cls: &clsref, fcap, lazy_gen: 0, lazy_max: 0,
+            ent: entrefs.clone(), nvid: &nvid, pick: vec![], nodes: 0, nsol: 0, all, nosym, word: String::new(), partial, cut: false, why: String::new(), bad: 0 };
+        dfs(&mut jj, &alive0, &(0..nv).collect(), 0);
+        nodes += jj.nodes; nsol += jj.nsol; lazy_gen += jj.lazy_gen; lazy_max = lazy_max.max(jj.lazy_max);
+        if jj.bad > 0 { info.push(format!("ASSERT: {} join leaves failed the exact SDS check", jj.bad)); }
+        if first_word.is_empty() && !jj.word.is_empty() { first_word = jj.word.clone(); }
+        if jj.cut { info.push(format!("fibres {} nodes {} lazy {}/{}", fib_sizes.join(","), nodes, lazy_gen, lazy_max)); out("undecided", &jj.why, &info); return; }
+        if nsol > 0 && !all { break; }
+    }
+    info.push(format!("fibres {} nodes {} lazy {}/{} sols {}", fib_sizes.join(","), nodes, lazy_gen, lazy_max, nsol));
+    if nsol == 0 { out("none", if partial { "partial join empty" } else { "join empty" }, &info); }
+    else if partial { out("undecided", "partial join not empty", &info); }
+    else { info.push(format!("set {}", first_word)); out("exists", "set found, exact check passed", &info); }
+}

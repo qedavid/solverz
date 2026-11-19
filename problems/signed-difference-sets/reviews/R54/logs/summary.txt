@@ -1,0 +1,58 @@
+== lines by kind and verdict
+   ('a1row', 'EQUAL') 23
+   ('a4list', 'EQUAL') 14
+   ('latmin', 'EQUAL') 14
+   ('latmin', 'not') 4
+   ('list', 'EQUAL') 1030
+   ('list', 'not') 3
+   ('row', 'EQUAL') 295
+   ('row', 'not') 35
+   ('set', 'EQUAL') 59
+   ('spot', 'EQUAL') 53
+   ('spot', 'not') 1
+   ('variant', 'EQUAL') 30
+== any DIFFERENT / SHORTER: 0
+== lists by rank after descent (universe / full list equal / full not compared / spot equal / latmin equal)
+   1-2        universe  548 | full equal  543 | full not compared   1 | spot equal   0 | latmin equal   0 | any check  543 | DIFFERENT 0
+   3-4        universe  272 | full equal  248 | full not compared   0 | spot equal   0 | latmin equal   0 | any check  248 | DIFFERENT 0
+   5-8        universe  192 | full equal  173 | full not compared   0 | spot equal   3 | latmin equal   2 | any check  173 | DIFFERENT 0
+   9-16       universe   87 | full equal   61 | full not compared   0 | spot equal  22 | latmin equal   4 | any check   72 | DIFFERENT 0
+   17-44      universe   56 | full equal    5 | full not compared   2 | spot equal  28 | latmin equal   8 | any check   34 | DIFFERENT 0
+   >44        universe    3 | full equal    0 | full not compared   0 | spot equal   0 | latmin equal   0 | any check    0 | DIFFERENT 0
+   M<=24      universe  409 | full equal  409 | full not compared   0 | spot equal   3 | latmin equal   4 | any check  409 | DIFFERENT 0
+   M>24       universe  749 | full equal  621 | full not compared   3 | spot equal  50 | latmin equal  10 | any check  661 | DIFFERENT 0
+   ramified   universe  749 | full equal  642 | full not compared   2 | spot equal  41 | latmin equal   6 | any check  675 | DIFFERENT 0
+   unramified universe  409 | full equal  388 | full not compared   1 | spot equal  12 | latmin equal   8 | any check  395 | DIFFERENT 0
+   split      universe  927 | full equal  799 | full not compared   3 | spot equal  53 | latmin equal  14 | any check  839 | DIFFERENT 0
+   no split   universe  231 | full equal  231 | full not compared   0 | spot equal   0 | latmin equal   0 | any check  231 | DIFFERENT 0
+   phi<=200   universe 1065 | full equal 1025 | full not compared   2 | spot equal  53 | latmin equal  13 | any check 1064 | DIFFERENT 0
+   phi>200    universe   93 | full equal    5 | full not compared   1 | spot equal   0 | latmin equal   1 | any check    6 | DIFFERENT 0
+   all        universe 1158 | full equal 1030 | full not compared   3 | spot equal  53 | latmin equal  14 | any check 1070 | DIFFERENT 0
+   elements in the lists compared in full: 3407064 ; empty lists among them: 16
+   largest M compared in full: 490 ; largest phi: 276 ; largest rank: 26
+   full not compared: [('(408,100)', '41208', 'timeout'), ('(91,100)', '1638', 'timeout'), ('(299,208)', '2990', 'timeout')]
+== spot lines
+   {'lists': 53, 'ideals': 220, 'equal': 220, 'different': 0, 'timeout': 0, 'solutions': 34386, 'closure fails': 0, 'target did not finish': 1}
+   ranks: [(8, 3), (14, 5), (16, 17), (18, 1), (20, 6), (22, 1), (24, 6), (32, 8), (36, 5), (40, 1)]
+== latmin lines
+   {'lists': 18, 'lattices': 2295, 'equal': 2295, 'different': 0, 'my cap': 0, 'target cut': 3724, 'vectors': 13330}
+   ranks: [(8, 2), (10, 2), (12, 1), (14, 1), (16, 1), (18, 1), (20, 1), (22, 1), (24, 1), (26, 1), (32, 1), (36, 1), (40, 1), (44, 1), (52, 1), (60, 1)]
+== rows by idea group
+   A1 new                 {'tried': 49, 'none (equal)': 22, 'set (DIFFERENT)': 0, 'not decided': 27}
+   A1+A3 new              {'tried': 59, 'none (equal)': 55, 'set (DIFFERENT)': 0, 'not decided': 4}
+   A1+A3+A4 new           {'tried': 1, 'none (equal)': 1, 'set (DIFFERENT)': 0, 'not decided': 0, 'A4 part confirmed': 1}
+   A2 new                 {'tried': 8, 'none (equal)': 6, 'set (DIFFERENT)': 0, 'not decided': 2}
+   A2+A3 new              {'tried': 17, 'none (equal)': 15, 'set (DIFFERENT)': 0, 'not decided': 2}
+   A2+A3+A4 new           {'tried': 3, 'none (equal)': 3, 'set (DIFFERENT)': 0, 'not decided': 0, 'A4 part confirmed': 3}
+   A2+A4 new              {'tried': 1, 'none (equal)': 1, 'set (DIFFERENT)': 0, 'not decided': 0, 'A4 part confirmed': 1}
+   A3 (join had it)       {'tried': 88, 'none (equal)': 88, 'set (DIFFERENT)': 0, 'not decided': 0}
+   A3 new                 {'tried': 58, 'none (equal)': 58, 'set (DIFFERENT)': 0, 'not decided': 0}
+   A3+A4 new              {'tried': 2, 'none (equal)': 2, 'set (DIFFERENT)': 0, 'not decided': 0, 'A4 part confirmed': 2}
+   A4 new                 {'tried': 37, 'none (equal)': 37, 'set (DIFFERENT)': 0, 'not decided': 0}
+   total {'tried': 323, 'none (equal)': 288, 'set (DIFFERENT)': 0, 'not decided': 35, 'A4 part confirmed': 7}
+   distinct rows decided none by me: 288 ; of them new against the join: 200
+== a1row lines
+   {'rows': 23, 'target none again': 23, 'lattices': 226, 'equal': 223, 'different': 0, 'timeout': 3, 'maxrank': 36, 'target: join empty': 10, 'target: no channel': 9, 'target: no contraction': 4}
+== variant lines
+   {'lists': 30, 'descent, no primes equal': 30, 'no descent, primes equal': 30, 'no descent, no primes equal': 1, 'no descent, no primes timeout': 29}
+== sets: 59 valid 59 new 36

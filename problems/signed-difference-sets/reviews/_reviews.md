@@ -55,3 +55,7 @@ The refuter's reports that statuses here rest on, oldest first.
 | [R50](R50.md) | C44, C45; TomographySquareRows (15), TwistSelfConjRows (2), TomographyLast rows (2 built) | SURVIVES | 2026-11-11 |
 | [R51](R51.md) | C46; MaCosetCountRows (77 rows) | SURVIVES (claim text: p^(2b) ∣ n; credit Arasu–Ma 2001 Thm 3.1) | 2026-11-16 |
 | [R52](R52.md) | C47; ModQSplitRows (3 rows) | SURVIVES (scope: 3 rows, not 11; C24 is Lander 1983 Thm 2.12) | 2026-11-16 |
+| [R53](R53.md) | the join (532 open rows: 494 none, 38 sets) | SURVIVES (478 of 494 none confirmed, 38 sets valid, 0 disagreements; Thm 3.4 not in Lean) | 2026-11-16 |
+| [R54](R54.md) | the ant round (775 open rows) | SURVIVES (0 disagreements: 1,030 lists, 288 rows, 59 sets; A1/A2-only rows thin) | 2026-11-16 |
+| [R55](R55.md) | complement positivity (71 rows), M2 (30), H2 (5), S8 (50); second engines for transfer A/B/C | SURVIVES (all four theorems; no disagreement) | 2026-11-18 |
+| [R56](R56.md) | the channel route (T1399; 441 join rows rest on it) | SURVIVES (validated on SDS channels) | 2026-11-16 |
