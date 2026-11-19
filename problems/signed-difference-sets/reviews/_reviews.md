@@ -59,3 +59,4 @@ The refuter's reports that statuses here rest on, oldest first.
 | [R54](R54.md) | the ant round (775 open rows) | SURVIVES (0 disagreements: 1,030 lists, 288 rows, 59 sets; A1/A2-only rows thin) | 2026-11-16 |
 | [R55](R55.md) | complement positivity (71 rows), M2 (30), H2 (5), S8 (50); second engines for transfer A/B/C | SURVIVES (all four theorems; no disagreement) | 2026-11-18 |
 | [R56](R56.md) | the channel route (T1399; 441 join rows rest on it) | SURVIVES (validated on SDS channels) | 2026-11-16 |
+| [R57](R57.md) | I25 (162 open rows) | SURVIVES (all 162 NONE by an independent engine, 143 exact; x_modq_split FLAWED as a tool: false NONE on invalid tasks, no kill affected; 19 rows float-only) | 2026-11-19 |
