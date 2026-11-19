@@ -60,3 +60,5 @@ The refuter's reports that statuses here rest on, oldest first.
 | [R55](R55.md) | complement positivity (71 rows), M2 (30), H2 (5), S8 (50); second engines for transfer A/B/C | SURVIVES (all four theorems; no disagreement) | 2026-11-18 |
 | [R56](R56.md) | the channel route (T1399; 441 join rows rest on it) | SURVIVES (validated on SDS channels) | 2026-11-16 |
 | [R57](R57.md) | I25 (162 open rows) | SURVIVES (all 162 NONE by an independent engine, 143 exact; x_modq_split FLAWED as a tool: false NONE on invalid tasks, no kill affected; 19 rows float-only) | 2026-11-19 |
+| [R58](R58.md) | the structure round's S1–S3 joins (236 rows; hand-over H88) | SURVIVES (0 failing rows; 52 rows with \|U\| ≤ 16 recomputed independently; no S3 row recomputed) | 2026-11-19 |
+| [R59](R59.md) | F2's partial multiplier theorem MF and the norm test (64 rows; hand-over H91) | SURVIVES (20 rows decided end to end; 44 UNCLEAR: the post-MF lattice closing) | 2026-11-19 |
