@@ -756,14 +756,14 @@ N754,"SDS(64,58,22,[4,16])",Open@e3bf810,none,C14; BoxRows part01,SignedDifferen
 N755,"SDS(64,58,22,[8,8])",Open@e3bf810,none,C14; BoxRows part01,SignedDifferenceSets.BoxRows.part01_not_hasSDS,Z10
 N756,"SDS(64,58,22,[64])",Open@e3bf810,none,C26 (parity of the halved coset sums); DescentRows chunk 1,SignedDifferenceSets.descentRows1_not_hasSDS,Z29
 N757,"SDS(64,58,42,[2,2,2,2,2,2])",Open@e3bf810,none,C43 (tomography through the hyperplanes of a Z_p^r quotient); TomographyFlatRows,SignedDifferenceSets.TomographyFlatRows.N757.not_hasSDS,
-N758,"SDS(64,58,42,[2,2,2,2,4])",Open@e3bf810,open,,,
+N758,"SDS(64,58,42,[2,2,2,2,4])",Open@e3bf810,none,C43 (tomography through the hyperplanes of a Z_p^r quotient); TomographyFlatRows,SignedDifferenceSets.TomographyFlatRows.N758.not_hasSDS,
 N759,"SDS(64,58,42,[2,2,2,8])",Open@e3bf810,open,,,
 N760,"SDS(64,58,42,[2,2,4,4])",Open@e3bf810,open,,,
-N761,"SDS(64,58,42,[2,2,16])",Open@e3bf810,open,,,
+N761,"SDS(64,58,42,[2,2,16])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N761.not_hasSDS,
 N762,"SDS(64,58,42,[2,4,8])",Open@e3bf810,open,,,
 N763,"SDS(64,58,42,[2,32])",Open@e3bf810,none,C28; EvenRows,SignedDifferenceSets.EvenRows.n763_not_hasSDS,Z32
 N764,"SDS(64,58,42,[4,4,4])",Open@e3bf810,open,,,
-N765,"SDS(64,58,42,[4,16])",Open@e3bf810,open,,,
+N765,"SDS(64,58,42,[4,16])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N765.not_hasSDS,
 N766,"SDS(64,58,42,[8,8])",Open@e3bf810,open,,,
 N767,"SDS(64,58,42,[64])",Open@e3bf810,none,C21; MaRows part01,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01,Z24
 N768,"SDS(64,63,6,[2,2,2,2,2,2])",Open@e3bf810,none,He-Wu Thm 3.2: n=57; p=3; m=2; j=1,,
@@ -1601,7 +1601,7 @@ N1599,"SDS(90,79,18,[3,30])",Open@e3bf810,none,He-Wu Thm 3.2: n=61; p=61; m=2; j
 N1600,"SDS(90,79,18,[90])",Open@e3bf810,none,He-Wu Thm 3.2: n=61; p=61; m=2; j=1,,
 N1601,"SDS(90,80,64,[3,30])",Open@e3bf810,none,C14; BoxRows part01,SignedDifferenceSets.BoxRows.part01_not_hasSDS,Z10
 N1602,"SDS(90,80,64,[90])",Open@e3bf810,none,C14; BoxRows part01,SignedDifferenceSets.BoxRows.part01_not_hasSDS,Z10
-N1603,"SDS(90,84,48,[3,30])",Open@e3bf810,open,,,
+N1603,"SDS(90,84,48,[3,30])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N1603.not_hasSDS,
 N1604,"SDS(90,84,48,[90])",Open@e3bf810,none,C21; MaRows part01,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01,Z24
 N1605,"SDS(90,85,4,[3,30])",Open@e3bf810,none,C20; EisensteinCharsRows 1,SignedDifferenceSets.eisensteinCharsRows1_not_hasSDS,Z19
 N1606,"SDS(90,85,4,[90])",Open@e3bf810,none,C21; MaRows part01,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01,Z24
@@ -2999,7 +2999,7 @@ N2997,"SDS(120,53,4,[2,2,30])",Open@e3bf810,none,C5; SelfConjugacyRows part01,Si
 N2998,"SDS(120,53,4,[2,60])",Open@e3bf810,none,C13; SelfConjugacyRows part01,SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS,Z9
 N2999,"SDS(120,53,4,[120])",Open@e3bf810,open,,,
 N3000,"SDS(120,60,24,[2,2,30])",Open@e3bf810,none,C13; SelfConjugacyRows part01,SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS,Z9
-N3001,"SDS(120,60,24,[2,60])",Open@e3bf810,open,,,
+N3001,"SDS(120,60,24,[2,60])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N3001.not_hasSDS,
 N3002,"SDS(120,60,24,[120])",Open@e3bf810,open,,,
 N3003,"SDS(120,67,18,[2,2,30])",Open@e3bf810,none,C5; SelfConjugacyRows part01,SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS,Z8
 N3004,"SDS(120,67,18,[2,60])",Open@e3bf810,none,C14; BoxRows part01,SignedDifferenceSets.BoxRows.part01_not_hasSDS,Z10
@@ -3011,7 +3011,7 @@ N3009,"SDS(120,72,8,[2,2,30])",Open@e3bf810,open,,,
 N3010,"SDS(120,72,8,[2,60])",Open@e3bf810,open,,,
 N3011,"SDS(120,72,8,[120])",Open@e3bf810,none,C21; MaRows part01,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01,Z24
 N3012,"SDS(120,72,36,[2,2,30])",Open@e3bf810,none,C13; SelfConjugacyRows part01,SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS,Z9
-N3013,"SDS(120,72,36,[2,60])",Open@e3bf810,open,,,
+N3013,"SDS(120,72,36,[2,60])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N3013.not_hasSDS,
 N3014,"SDS(120,72,36,[120])",Open@e3bf810,open,,,
 N3015,"SDS(120,86,2,[2,2,30])",Open@e3bf810,none,He-Wu Thm 3.2: n=84; p=3; m=2; j=1,,
 N3016,"SDS(120,86,2,[2,60])",Open@e3bf810,none,He-Wu Thm 3.2: n=84; p=3; m=2; j=1,,
@@ -3364,7 +3364,7 @@ N3362,"SDS(125,113,52,[5,5,5])",Open@e3bf810,none,C41 (line tomography on a Z_p 
 N3363,"SDS(125,113,52,[5,25])",Open@e3bf810,none,C41 (line tomography on a Z_p × Z_p quotient); TomographyQuotRows,SignedDifferenceSets.TomographyQuotRows.N3363.not_hasSDS,
 N3364,"SDS(125,113,52,[125])",No@e3bf810,none,Gordon: Orbit Exhaust,,
 N3365,"SDS(125,113,88,[5,5,5])",Open@e3bf810,open,,,
-N3366,"SDS(125,113,88,[5,25])",Open@e3bf810,open,,,
+N3366,"SDS(125,113,88,[5,25])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N3366.not_hasSDS,
 N3367,"SDS(125,113,88,[125])",Open@e3bf810,none,C21; MaRows part01,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01,Z24
 N3368,"SDS(125,121,20,[5,5,5])",Open@e3bf810,none,C8; ParityRows,SignedDifferenceSets.ParityRows.parityRows_not_hasSDS,Z11
 N3369,"SDS(125,121,20,[5,25])",Open@e3bf810,none,C8; ParityRows,SignedDifferenceSets.ParityRows.parityRows_not_hasSDS,Z11
@@ -3813,13 +3813,13 @@ N3811,"SDS(128,124,60,[2,2,2,2,8])",Open@e3bf810,open,,,
 N3812,"SDS(128,124,60,[2,2,2,4,4])",Open@e3bf810,open,,,
 N3813,"SDS(128,124,60,[2,2,2,16])",Open@e3bf810,open,,,
 N3814,"SDS(128,124,60,[2,2,4,8])",Open@e3bf810,open,,,
-N3815,"SDS(128,124,60,[2,2,32])",Open@e3bf810,open,,,
+N3815,"SDS(128,124,60,[2,2,32])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N3815.not_hasSDS,
 N3816,"SDS(128,124,60,[2,4,4,4])",Open@e3bf810,open,,,
 N3817,"SDS(128,124,60,[2,4,16])",Open@e3bf810,open,,,
 N3818,"SDS(128,124,60,[2,8,8])",Open@e3bf810,open,,,
 N3819,"SDS(128,124,60,[2,64])",Open@e3bf810,none,C21; MaRows part01,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01,Z24
 N3820,"SDS(128,124,60,[4,4,8])",Open@e3bf810,open,,,
-N3821,"SDS(128,124,60,[4,32])",Open@e3bf810,open,,,
+N3821,"SDS(128,124,60,[4,32])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N3821.not_hasSDS,
 N3822,"SDS(128,124,60,[8,16])",Open@e3bf810,open,,,
 N3823,"SDS(128,124,60,[128])",Open@e3bf810,none,C21; MaRows part01,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01,Z24
 N3824,"SDS(129,16,1,[129])",Open@e3bf810,none,He-Wu Thm 3.2: n=15; p=3; m=43; j=21,,
@@ -4241,7 +4241,7 @@ N4239,"SDS(135,127,3,[3,3,15])",Open@e3bf810,open,,,
 N4240,"SDS(135,127,3,[3,45])",Open@e3bf810,open,,,
 N4241,"SDS(135,127,3,[135])",Open@e3bf810,none,C27; UnramifiedRows,SignedDifferenceSets.unramifiedRows1_not_hasSDS,Z30
 N4242,"SDS(135,127,91,[3,3,15])",Open@e3bf810,open,,,
-N4243,"SDS(135,127,91,[3,45])",Open@e3bf810,open,,,
+N4243,"SDS(135,127,91,[3,45])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N4243.not_hasSDS,
 N4244,"SDS(135,127,91,[135])",Open@e3bf810,none,C21; MaRows part01,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01,Z24
 N4245,"SDS(135,129,20,[3,3,15])",Open@e3bf810,none,He-Wu Thm 3.2: n=109; p=109; m=5; j=1,,
 N4246,"SDS(135,129,20,[3,45])",Open@e3bf810,none,He-Wu Thm 3.2: n=109; p=109; m=5; j=1,,
@@ -4857,14 +4857,14 @@ N4855,"SDS(144,126,26,[6,24])",Open@e3bf810,none,C14; BoxRows part01,SignedDiffe
 N4856,"SDS(144,126,26,[12,12])",Open@e3bf810,none,C14; BoxRows part01,SignedDifferenceSets.BoxRows.part01_not_hasSDS,Z10
 N4857,"SDS(144,126,26,[144])",Open@e3bf810,none,C26 (parity of the halved coset sums); DescentRows chunk 1,SignedDifferenceSets.descentRows1_not_hasSDS,Z29
 N4858,"SDS(144,126,90,[2,2,2,18])",Open@e3bf810,none,C21; MaRows part01,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01,Z24
-N4859,"SDS(144,126,90,[2,2,6,6])",Open@e3bf810,open,,,
+N4859,"SDS(144,126,90,[2,2,6,6])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N4859.not_hasSDS,
 N4860,"SDS(144,126,90,[2,2,36])",Open@e3bf810,none,C21; MaRows part01,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01,Z24
-N4861,"SDS(144,126,90,[2,6,12])",Open@e3bf810,open,,,
+N4861,"SDS(144,126,90,[2,6,12])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N4861.not_hasSDS,
 N4862,"SDS(144,126,90,[2,72])",Open@e3bf810,none,C34 (divided contraction below a Ma quotient); MaDividedRows,SignedDifferenceSets.MaDividedRows.N4862.not_hasSDS,
 N4863,"SDS(144,126,90,[3,48])",Open@e3bf810,none,C26 (parity of the halved coset sums); DescentRows chunk 1,SignedDifferenceSets.descentRows1_not_hasSDS,Z29
 N4864,"SDS(144,126,90,[4,36])",Open@e3bf810,none,C21; MaRows part01,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01,Z24
 N4865,"SDS(144,126,90,[6,24])",Open@e3bf810,open,,,
-N4866,"SDS(144,126,90,[12,12])",Open@e3bf810,open,,,
+N4866,"SDS(144,126,90,[12,12])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N4866.not_hasSDS,
 N4867,"SDS(144,126,90,[144])",Open@e3bf810,none,C26 (parity of the halved coset sums); DescentRows chunk 1,SignedDifferenceSets.descentRows1_not_hasSDS,Z29
 N4868,"SDS(144,130,18,[2,2,2,18])",Open@e3bf810,none,He-Wu Thm 3.2: n=112; p=7; m=2; j=1,,
 N4869,"SDS(144,130,18,[2,2,6,6])",Open@e3bf810,none,He-Wu Thm 3.2: n=112; p=7; m=2; j=1,,
@@ -5087,7 +5087,7 @@ N5085,"SDS(147,130,9,[7,21])",Open@e3bf810,none,C41 (line tomography on a Z_p ×
 N5086,"SDS(147,130,9,[147])",No@e3bf810,none,Gordon: Orbit Exhaust,,
 N5087,"SDS(147,130,79,[7,21])",Open@e3bf810,none,He-Wu Thm 3.2: n=51; p=3; m=7; j=3,,
 N5088,"SDS(147,130,79,[147])",Open@e3bf810,none,He-Wu Thm 3.2: n=51; p=3; m=7; j=3,,
-N5089,"SDS(147,134,7,[7,21])",Open@e3bf810,open,,,
+N5089,"SDS(147,134,7,[7,21])",Open@e3bf810,none,C41 (line tomography on a Z_p × Z_p quotient); TomographyQuotRows,SignedDifferenceSets.TomographyQuotRows.N5089.not_hasSDS,
 N5090,"SDS(147,134,7,[147])",Open@e3bf810,none,C27; UnramifiedRows,SignedDifferenceSets.unramifiedRows1_not_hasSDS,Z30
 N5091,"SDS(147,134,85,[7,21])",Open@e3bf810,none,C44 (line tomography when n = p²); TomographySquareRows,SignedDifferenceSets.TomographySquareRows.N5091.not_hasSDS,
 N5092,"SDS(147,134,85,[147])",Open@e3bf810,none,C21; MaRows part01,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01,Z24
@@ -6742,7 +6742,7 @@ N6740,"SDS(169,112,18,[13,13])",Open@e3bf810,none,He-Wu Thm 3.2: n=94; p=2; m=13
 N6741,"SDS(169,112,18,[169])",Open@e3bf810,none,He-Wu Thm 3.2: n=94; p=2; m=13; j=6,,
 N6742,"SDS(169,120,7,[13,13])",Open@e3bf810,none,C41 (line tomography on a Z_p × Z_p quotient); TomographyQuotRows,SignedDifferenceSets.TomographyQuotRows.N6742.not_hasSDS,
 N6743,"SDS(169,120,7,[169])",No@e3bf810,none,Gordon: Orbit Exhaust,,
-N6744,"SDS(169,120,13,[13,13])",Open@e3bf810,open,,,
+N6744,"SDS(169,120,13,[13,13])",Open@e3bf810,none,C41 (line tomography on a Z_p × Z_p quotient); TomographyQuotRows,SignedDifferenceSets.TomographyQuotRows.N6744.not_hasSDS,
 N6745,"SDS(169,120,13,[169])",No@e3bf810,none,Gordon: Orbit Exhaust,,
 N6746,"SDS(169,121,1,[13,13])",Open@e3bf810,none,He-Wu Thm 3.2: n=120; p=2; m=13; j=6,,
 N6747,"SDS(169,121,1,[169])",Open@e3bf810,none,He-Wu Thm 3.2: n=120; p=2; m=13; j=6,,
@@ -6827,7 +6827,7 @@ N6825,"SDS(170,153,72,[170])",No@e3bf810,none,Gordon: Orbit Exhaust,,
 N6826,"SDS(170,155,134,[170])",Open@e3bf810,none,He-Wu Thm 3.2: n=21; p=3; m=2; j=1,,
 N6827,"SDS(170,157,36,[170])",Open@e3bf810,none,C5; SelfConjugacyRows part02,SignedDifferenceSets.SelfConjugacyRows.part02_not_hasSDS,Z8
 N6828,"SDS(170,159,10,[170])",No@e3bf810,none,Gordon: Orbit Exhaust,,
-N6829,"SDS(170,160,96,[170])",Open@e3bf810,open,,,
+N6829,"SDS(170,160,96,[170])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N6829.not_hasSDS,
 N6830,"SDS(170,165,4,[170])",Open@e3bf810,none,He-Wu Thm 3.2: n=161; p=7; m=2; j=1,,
 N6831,"SDS(170,166,90,[170])",Open@e3bf810,none,He-Wu Thm 3.2: n=76; p=19; m=2; j=1,,
 N6832,"SDS(170,168,28,[170])",Open@e3bf810,none,He-Wu Thm 3.2: n=140; p=5; m=2; j=1,,
@@ -9041,7 +9041,7 @@ N9039,"SDS(192,180,36,[2,2,2,24])",Open@e3bf810,none,C7; MarkedCountsRows part01
 N9040,"SDS(192,180,36,[2,2,4,12])",Open@e3bf810,none,C7; MarkedCountsRows part01,SignedDifferenceSets.MarkedCountsRows.part01_not_hasSDS,Z16
 N9041,"SDS(192,180,36,[2,2,48])",Open@e3bf810,open,,,
 N9042,"SDS(192,180,36,[2,4,24])",Open@e3bf810,none,C7; MarkedCountsRows part01,SignedDifferenceSets.MarkedCountsRows.part01_not_hasSDS,Z16
-N9043,"SDS(192,180,36,[2,96])",Open@e3bf810,open,,,
+N9043,"SDS(192,180,36,[2,96])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N9043.not_hasSDS,
 N9044,"SDS(192,180,36,[4,4,12])",Open@e3bf810,none,C7; MarkedCountsRows part01,SignedDifferenceSets.MarkedCountsRows.part01_not_hasSDS,Z16
 N9045,"SDS(192,180,36,[4,48])",Open@e3bf810,open,,,
 N9046,"SDS(192,180,36,[8,24])",Open@e3bf810,open,,,
@@ -9050,11 +9050,11 @@ N9048,"SDS(192,184,120,[2,2,2,2,2,6])",Open@e3bf810,open,,,
 N9049,"SDS(192,184,120,[2,2,2,2,12])",Open@e3bf810,open,,,
 N9050,"SDS(192,184,120,[2,2,2,24])",Open@e3bf810,open,,,
 N9051,"SDS(192,184,120,[2,2,4,12])",Open@e3bf810,open,,,
-N9052,"SDS(192,184,120,[2,2,48])",Open@e3bf810,open,,,
+N9052,"SDS(192,184,120,[2,2,48])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N9052.not_hasSDS,
 N9053,"SDS(192,184,120,[2,4,24])",Open@e3bf810,open,,,
 N9054,"SDS(192,184,120,[2,96])",Open@e3bf810,none,C21; MaRows part02,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02,Z24
 N9055,"SDS(192,184,120,[4,4,12])",Open@e3bf810,open,,,
-N9056,"SDS(192,184,120,[4,48])",Open@e3bf810,open,,,
+N9056,"SDS(192,184,120,[4,48])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N9056.not_hasSDS,
 N9057,"SDS(192,184,120,[8,24])",Open@e3bf810,open,,,
 N9058,"SDS(192,184,120,[192])",Open@e3bf810,none,C21; MaRows part02,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02,Z24
 N9059,"SDS(193,33,1,[193])",No@e3bf810,none,Gordon: Orbit Exhaust,,
@@ -9288,8 +9288,8 @@ N9286,"SDS(196,79,14,[7,28])",Open@e3bf810,none,He-Wu Thm 3.2: n=65; p=5; m=2; j
 N9287,"SDS(196,79,14,[14,14])",Open@e3bf810,none,He-Wu Thm 3.2: n=65; p=5; m=2; j=1,,
 N9288,"SDS(196,79,14,[196])",Open@e3bf810,none,He-Wu Thm 3.2: n=65; p=5; m=2; j=1,,
 N9289,"SDS(196,79,30,[2,98])",Open@e3bf810,none,C21; MaRows part02,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02,Z24
-N9290,"SDS(196,79,30,[7,28])",Open@e3bf810,open,,,
-N9291,"SDS(196,79,30,[14,14])",Open@e3bf810,open,,,
+N9290,"SDS(196,79,30,[7,28])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N9290.not_hasSDS,
+N9291,"SDS(196,79,30,[14,14])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N9291.not_hasSDS,
 N9292,"SDS(196,79,30,[196])",Open@e3bf810,none,C21; MaRows part02,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02,Z24
 N9293,"SDS(196,81,24,[2,98])",Open@e3bf810,none,He-Wu Thm 3.2: n=57; p=3; m=2; j=1,,
 N9294,"SDS(196,81,24,[7,28])",Open@e3bf810,none,He-Wu Thm 3.2: n=57; p=3; m=2; j=1,,
@@ -10663,7 +10663,7 @@ N10661,"SDS(208,169,16,[4,52])",Open@e3bf810,none,He-Wu Thm 3.2: n=153; p=17; m=
 N10662,"SDS(208,169,16,[208])",Open@e3bf810,none,He-Wu Thm 3.2: n=153; p=17; m=2; j=1,,
 N10663,"SDS(208,184,40,[2,2,2,26])",Open@e3bf810,open,,,
 N10664,"SDS(208,184,40,[2,2,52])",Open@e3bf810,open,,,
-N10665,"SDS(208,184,40,[2,104])",Open@e3bf810,open,,,
+N10665,"SDS(208,184,40,[2,104])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N10665.not_hasSDS,
 N10666,"SDS(208,184,40,[4,52])",Open@e3bf810,open,,,
 N10667,"SDS(208,184,40,[208])",Open@e3bf810,none,C21; MaRows part02,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02,Z24
 N10668,"SDS(208,187,34,[2,2,2,26])",Open@e3bf810,none,He-Wu Thm 3.2: n=153; p=17; m=2; j=1,,
@@ -14211,7 +14211,7 @@ N14209,"SDS(240,213,92,[2,120])",Open@e3bf810,none,C13; SelfConjugacyRows part03
 N14210,"SDS(240,213,92,[4,60])",Open@e3bf810,none,C5; SelfConjugacyRows part03,SignedDifferenceSets.SelfConjugacyRows.part03_not_hasSDS,Z8
 N14211,"SDS(240,213,92,[240])",Open@e3bf810,none,C13; SelfConjugacyRows part03,SignedDifferenceSets.SelfConjugacyRows.part03_not_hasSDS,Z9
 N14212,"SDS(240,216,72,[2,2,2,30])",Open@e3bf810,none,C13; SelfConjugacyRows part03,SignedDifferenceSets.SelfConjugacyRows.part03_not_hasSDS,Z9
-N14213,"SDS(240,216,72,[2,2,60])",Open@e3bf810,open,,,
+N14213,"SDS(240,216,72,[2,2,60])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N14213.not_hasSDS,
 N14214,"SDS(240,216,72,[2,120])",Open@e3bf810,open,,,
 N14215,"SDS(240,216,72,[4,60])",Open@e3bf810,open,,,
 N14216,"SDS(240,216,72,[240])",Open@e3bf810,open,,,
@@ -14222,8 +14222,8 @@ N14220,"SDS(240,218,22,[4,60])",Open@e3bf810,open,,,
 N14221,"SDS(240,218,22,[240])",Open@e3bf810,none,C26 (parity of the halved coset sums); DescentRows chunk 2,SignedDifferenceSets.descentRows2_not_hasSDS,Z29
 N14222,"SDS(240,220,120,[2,2,2,30])",Open@e3bf810,none,C13; SelfConjugacyRows part03,SignedDifferenceSets.SelfConjugacyRows.part03_not_hasSDS,Z9
 N14223,"SDS(240,220,120,[2,2,60])",Open@e3bf810,none,C13; SelfConjugacyRows part03,SignedDifferenceSets.SelfConjugacyRows.part03_not_hasSDS,Z9
-N14224,"SDS(240,220,120,[2,120])",Open@e3bf810,open,,,
-N14225,"SDS(240,220,120,[4,60])",Open@e3bf810,open,,,
+N14224,"SDS(240,220,120,[2,120])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N14224.not_hasSDS,
+N14225,"SDS(240,220,120,[4,60])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N14225.not_hasSDS,
 N14226,"SDS(240,220,120,[240])",Open@e3bf810,open,,,
 N14227,"SDS(240,226,30,[2,2,2,30])",Open@e3bf810,none,C5; SelfConjugacyRows part03,SignedDifferenceSets.SelfConjugacyRows.part03_not_hasSDS,Z8
 N14228,"SDS(240,226,30,[2,2,60])",Open@e3bf810,none,C13; SelfConjugacyRows part03,SignedDifferenceSets.SelfConjugacyRows.part03_not_hasSDS,Z9
@@ -15432,7 +15432,7 @@ N15430,"SDS(245,141,25,[7,35])",Open@e3bf810,none,He-Wu Thm 3.2: n=116; p=29; m=
 N15431,"SDS(245,141,25,[245])",Open@e3bf810,none,He-Wu Thm 3.2: n=116; p=29; m=5; j=1,,
 N15432,"SDS(245,144,49,[7,35])",Open@e3bf810,none,He-Wu Thm 3.2: n=95; p=5; m=7; j=3,,
 N15433,"SDS(245,144,49,[245])",Open@e3bf810,none,He-Wu Thm 3.2: n=95; p=5; m=7; j=3,,
-N15434,"SDS(245,144,73,[7,35])",Open@e3bf810,open,,,
+N15434,"SDS(245,144,73,[7,35])",Open@e3bf810,none,C41 (line tomography on a Z_p × Z_p quotient); TomographyQuotRows,SignedDifferenceSets.TomographyQuotRows.N15434.not_hasSDS,
 N15435,"SDS(245,144,73,[245])",Open@e3bf810,none,C27; UnramifiedRows,SignedDifferenceSets.unramifiedRows1_not_hasSDS,Z30
 N15436,"SDS(245,149,5,[7,35])",Open@e3bf810,open,,,
 N15437,"SDS(245,149,5,[245])",Open@e3bf810,none,C27; UnramifiedRows,SignedDifferenceSets.unramifiedRows1_not_hasSDS,Z30
@@ -16151,7 +16151,7 @@ N16149,"SDS(250,244,80,[5,5,10])",Open@e3bf810,none,He-Wu Thm 3.2: n=164; p=41; 
 N16150,"SDS(250,244,80,[5,50])",Open@e3bf810,none,He-Wu Thm 3.2: n=164; p=41; m=2; j=1,,
 N16151,"SDS(250,244,80,[250])",Open@e3bf810,none,He-Wu Thm 3.2: n=164; p=41; m=2; j=1,,
 N16152,"SDS(250,244,144,[5,5,10])",Open@e3bf810,open,,,
-N16153,"SDS(250,244,144,[5,50])",Open@e3bf810,open,,,
+N16153,"SDS(250,244,144,[5,50])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N16153.not_hasSDS,
 N16154,"SDS(250,244,144,[250])",Open@e3bf810,none,C21; MaRows part02,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02,Z24
 N16155,"SDS(250,247,98,[5,5,10])",Open@e3bf810,none,He-Wu Thm 3.2: n=149; p=149; m=2; j=1,,
 N16156,"SDS(250,247,98,[5,50])",Open@e3bf810,none,He-Wu Thm 3.2: n=149; p=149; m=2; j=1,,
@@ -17649,7 +17649,7 @@ N17647,"SDS(256,220,156,[2,2,2,32])",Open@e3bf810,open,,,
 N17648,"SDS(256,220,156,[2,2,4,4,4])",Open@e3bf810,open,,,
 N17649,"SDS(256,220,156,[2,2,4,16])",Open@e3bf810,open,,,
 N17650,"SDS(256,220,156,[2,2,8,8])",Open@e3bf810,open,,,
-N17651,"SDS(256,220,156,[2,2,64])",Open@e3bf810,open,,,
+N17651,"SDS(256,220,156,[2,2,64])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N17651.not_hasSDS,
 N17652,"SDS(256,220,156,[2,4,4,8])",Open@e3bf810,open,,,
 N17653,"SDS(256,220,156,[2,4,32])",Open@e3bf810,open,,,
 N17654,"SDS(256,220,156,[2,8,16])",Open@e3bf810,open,,,
@@ -17657,7 +17657,7 @@ N17655,"SDS(256,220,156,[2,128])",Open@e3bf810,none,C21; MaRows part03,SignedDif
 N17656,"SDS(256,220,156,[4,4,4,4])",Open@e3bf810,open,,,
 N17657,"SDS(256,220,156,[4,4,16])",Open@e3bf810,open,,,
 N17658,"SDS(256,220,156,[4,8,8])",Open@e3bf810,open,,,
-N17659,"SDS(256,220,156,[4,64])",Open@e3bf810,open,,,
+N17659,"SDS(256,220,156,[4,64])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N17659.not_hasSDS,
 N17660,"SDS(256,220,156,[8,32])",Open@e3bf810,open,,,
 N17661,"SDS(256,220,156,[16,16])",Open@e3bf810,open,,,
 N17662,"SDS(256,220,156,[256])",Open@e3bf810,none,C21; MaRows part03,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03,Z24
@@ -17821,20 +17821,20 @@ N17819,"SDS(256,246,182,[2,2,2,2,2,8])",Open@e3bf810,open,,,
 N17820,"SDS(256,246,182,[2,2,2,2,4,4])",Open@e3bf810,open,,,
 N17821,"SDS(256,246,182,[2,2,2,2,16])",Open@e3bf810,open,,,
 N17822,"SDS(256,246,182,[2,2,2,4,8])",Open@e3bf810,open,,,
-N17823,"SDS(256,246,182,[2,2,2,32])",Open@e3bf810,open,,,
+N17823,"SDS(256,246,182,[2,2,2,32])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N17823.not_hasSDS,
 N17824,"SDS(256,246,182,[2,2,4,4,4])",Open@e3bf810,open,,,
 N17825,"SDS(256,246,182,[2,2,4,16])",Open@e3bf810,open,,,
 N17826,"SDS(256,246,182,[2,2,8,8])",Open@e3bf810,open,,,
 N17827,"SDS(256,246,182,[2,2,64])",Open@e3bf810,none,C36 (divided contraction two levels below a Ma quotient); MaDivided2Rows,SignedDifferenceSets.MaDivided2Rows.N17827.not_hasSDS,
 N17828,"SDS(256,246,182,[2,4,4,8])",Open@e3bf810,open,,,
-N17829,"SDS(256,246,182,[2,4,32])",Open@e3bf810,open,,,
+N17829,"SDS(256,246,182,[2,4,32])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N17829.not_hasSDS,
 N17830,"SDS(256,246,182,[2,8,16])",Open@e3bf810,open,,,
 N17831,"SDS(256,246,182,[2,128])",Open@e3bf810,none,C21; MaRows part03,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03,Z24
 N17832,"SDS(256,246,182,[4,4,4,4])",Open@e3bf810,open,,,
 N17833,"SDS(256,246,182,[4,4,16])",Open@e3bf810,open,,,
 N17834,"SDS(256,246,182,[4,8,8])",Open@e3bf810,open,,,
 N17835,"SDS(256,246,182,[4,64])",Open@e3bf810,none,C36 (divided contraction two levels below a Ma quotient); MaDivided2Rows,SignedDifferenceSets.MaDivided2Rows.N17835.not_hasSDS,
-N17836,"SDS(256,246,182,[8,32])",Open@e3bf810,open,,,
+N17836,"SDS(256,246,182,[8,32])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N17836.not_hasSDS,
 N17837,"SDS(256,246,182,[16,16])",Open@e3bf810,open,,,
 N17838,"SDS(256,246,182,[256])",Open@e3bf810,none,C21; MaRows part03,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03,Z24
 N17839,"SDS(257,33,1,[257])",No@e3bf810,none,Gordon: Orbit Exhaust,,
@@ -22230,14 +22230,14 @@ N22228,"SDS(288,228,84,[2,2,2,2,18])",Open@e3bf810,none,C21; MaRows part03,Signe
 N22229,"SDS(288,228,84,[2,2,2,6,6])",Open@e3bf810,open,,,
 N22230,"SDS(288,228,84,[2,2,2,36])",Open@e3bf810,none,C21; MaRows part03,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03,Z24
 N22231,"SDS(288,228,84,[2,2,6,12])",Open@e3bf810,open,,,
-N22232,"SDS(288,228,84,[2,2,72])",Open@e3bf810,open,,,
+N22232,"SDS(288,228,84,[2,2,72])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N22232.not_hasSDS,
 N22233,"SDS(288,228,84,[2,4,36])",Open@e3bf810,none,C21; MaRows part03,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03,Z24
 N22234,"SDS(288,228,84,[2,6,24])",Open@e3bf810,open,,,
 N22235,"SDS(288,228,84,[2,12,12])",Open@e3bf810,open,,,
-N22236,"SDS(288,228,84,[2,144])",Open@e3bf810,open,,,
+N22236,"SDS(288,228,84,[2,144])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N22236.not_hasSDS,
 N22237,"SDS(288,228,84,[3,96])",Open@e3bf810,none,C21; MaRows part03,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03,Z24
-N22238,"SDS(288,228,84,[4,72])",Open@e3bf810,open,,,
-N22239,"SDS(288,228,84,[6,48])",Open@e3bf810,open,,,
+N22238,"SDS(288,228,84,[4,72])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N22238.not_hasSDS,
+N22239,"SDS(288,228,84,[6,48])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N22239.not_hasSDS,
 N22240,"SDS(288,228,84,[12,24])",Open@e3bf810,open,,,
 N22241,"SDS(288,228,84,[288])",Open@e3bf810,none,C21; MaRows part03,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03,Z24
 N22242,"SDS(288,238,174,[2,2,2,2,18])",Open@e3bf810,none,C17; RealCharsRows,SignedDifferenceSets.realCharsRows_not_hasSDS,Z17
@@ -22349,7 +22349,7 @@ N22347,"SDS(288,256,112,[2,12,12])",Open@e3bf810,open,,,
 N22348,"SDS(288,256,112,[2,144])",Open@e3bf810,none,"C33 (Ma's lemma at its edge, p ∤ λc); MaEdgeRows",SignedDifferenceSets.MaEdgeRows.n22348_not_hasSDS,
 N22349,"SDS(288,256,112,[3,96])",Open@e3bf810,none,C21; MaRows part03,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03,Z24
 N22350,"SDS(288,256,112,[4,72])",Open@e3bf810,none,"C33 (Ma's lemma at its edge, p ∤ λc); MaEdgeRows",SignedDifferenceSets.MaEdgeRows.n22350_not_hasSDS,
-N22351,"SDS(288,256,112,[6,48])",Open@e3bf810,open,,,
+N22351,"SDS(288,256,112,[6,48])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N22351.not_hasSDS,
 N22352,"SDS(288,256,112,[12,24])",Open@e3bf810,open,,,
 N22353,"SDS(288,256,112,[288])",Open@e3bf810,none,C21; MaRows part03,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03,Z24
 N22354,"SDS(288,266,10,[2,2,2,2,18])",Open@e3bf810,none,C17; RealCharsRows,SignedDifferenceSets.realCharsRows_not_hasSDS,Z17
@@ -27449,7 +27449,7 @@ N27447,"SDS(320,236,92,[2,2,2,40])",Open@e3bf810,none,C14; BoxRows part02,Signed
 N27448,"SDS(320,236,92,[2,2,4,20])",Open@e3bf810,none,C14; BoxRows part02,SignedDifferenceSets.BoxRows.part02_not_hasSDS,Z10
 N27449,"SDS(320,236,92,[2,2,80])",Open@e3bf810,open,,,
 N27450,"SDS(320,236,92,[2,4,40])",Open@e3bf810,open,,,
-N27451,"SDS(320,236,92,[2,160])",Open@e3bf810,open,,,
+N27451,"SDS(320,236,92,[2,160])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N27451.not_hasSDS,
 N27452,"SDS(320,236,92,[4,4,20])",Open@e3bf810,open,,,
 N27453,"SDS(320,236,92,[4,80])",Open@e3bf810,open,,,
 N27454,"SDS(320,236,92,[8,40])",Open@e3bf810,open,,,
@@ -27592,7 +27592,7 @@ N27590,"SDS(320,284,140,[2,2,2,40])",Open@e3bf810,none,C13; SelfConjugacyRows pa
 N27591,"SDS(320,284,140,[2,2,4,20])",Open@e3bf810,none,C13; SelfConjugacyRows part05,SignedDifferenceSets.SelfConjugacyRows.part05_not_hasSDS,Z9
 N27592,"SDS(320,284,140,[2,2,80])",Open@e3bf810,open,,,
 N27593,"SDS(320,284,140,[2,4,40])",Open@e3bf810,open,,,
-N27594,"SDS(320,284,140,[2,160])",Open@e3bf810,open,,,
+N27594,"SDS(320,284,140,[2,160])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N27594.not_hasSDS,
 N27595,"SDS(320,284,140,[4,4,20])",Open@e3bf810,open,,,
 N27596,"SDS(320,284,140,[4,80])",Open@e3bf810,open,,,
 N27597,"SDS(320,284,140,[8,40])",Open@e3bf810,open,,,
@@ -28776,12 +28776,12 @@ N28774,"SDS(324,321,96,[324])",Open@e3bf810,none,C5; SelfConjugacyRows part05,Si
 N28775,"SDS(324,321,240,[2,162])",Open@e3bf810,none,C21; MaRows part03,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03,Z24
 N28776,"SDS(324,321,240,[3,3,3,12])",Open@e3bf810,open,,,
 N28777,"SDS(324,321,240,[3,3,6,6])",Open@e3bf810,open,,,
-N28778,"SDS(324,321,240,[3,3,36])",Open@e3bf810,open,,,
-N28779,"SDS(324,321,240,[3,6,18])",Open@e3bf810,open,,,
+N28778,"SDS(324,321,240,[3,3,36])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N28778.not_hasSDS,
+N28779,"SDS(324,321,240,[3,6,18])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N28779.not_hasSDS,
 N28780,"SDS(324,321,240,[3,108])",Open@e3bf810,none,C21; MaRows part03,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03,Z24
 N28781,"SDS(324,321,240,[6,54])",Open@e3bf810,none,C21; MaRows part03,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03,Z24
-N28782,"SDS(324,321,240,[9,36])",Open@e3bf810,open,,,
-N28783,"SDS(324,321,240,[18,18])",Open@e3bf810,open,,,
+N28782,"SDS(324,321,240,[9,36])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N28782.not_hasSDS,
+N28783,"SDS(324,321,240,[18,18])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N28783.not_hasSDS,
 N28784,"SDS(324,321,240,[324])",Open@e3bf810,none,C21; MaRows part03,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03,Z24
 N28785,"SDS(325,28,2,[5,65])",Open@e3bf810,none,He-Wu Thm 3.2: n=26; p=2; m=5; j=2,,
 N28786,"SDS(325,28,2,[325])",Open@e3bf810,none,He-Wu Thm 3.2: n=26; p=2; m=5; j=2,,
@@ -31744,7 +31744,7 @@ N31742,"SDS(343,76,4,[7,7,7])",Open@e3bf810,none,C5; SelfConjugacyRows part06,Si
 N31743,"SDS(343,76,4,[7,49])",Open@e3bf810,none,C5; SelfConjugacyRows part06,SignedDifferenceSets.SelfConjugacyRows.part06_not_hasSDS,Z8
 N31744,"SDS(343,76,4,[343])",Open@e3bf810,none,C5; SelfConjugacyRows part06,SignedDifferenceSets.SelfConjugacyRows.part06_not_hasSDS,Z8
 N31745,"SDS(343,82,11,[7,7,7])",Open@e3bf810,none,C41 (line tomography on a Z_p × Z_p quotient); TomographyQuotRows,SignedDifferenceSets.TomographyQuotRows.N31745.not_hasSDS,
-N31746,"SDS(343,82,11,[7,49])",Open@e3bf810,open,,,
+N31746,"SDS(343,82,11,[7,49])",Open@e3bf810,none,C41 (line tomography on a Z_p × Z_p quotient); TomographyQuotRows,SignedDifferenceSets.TomographyQuotRows.N31746.not_hasSDS,
 N31747,"SDS(343,82,11,[343])",Open@e3bf810,none,C27; UnramifiedRows,SignedDifferenceSets.unramifiedRows2_not_hasSDS,Z30
 N31748,"SDS(343,85,18,[7,7,7])",Open@e3bf810,none,C41 (line tomography on a Z_p × Z_p quotient); TomographyQuotRows,SignedDifferenceSets.TomographyQuotRows.N31748.not_hasSDS,
 N31749,"SDS(343,85,18,[7,49])",Open@e3bf810,none,C41 (line tomography on a Z_p × Z_p quotient); TomographyQuotRows,SignedDifferenceSets.TomographyQuotRows.N31749.not_hasSDS,
@@ -31776,7 +31776,7 @@ N31774,"SDS(343,118,39,[343])",Open@e3bf810,none,C27; UnramifiedRows,SignedDiffe
 N31775,"SDS(343,121,12,[7,7,7])",Open@e3bf810,none,C41 (line tomography on a Z_p × Z_p quotient); TomographyQuotRows,SignedDifferenceSets.TomographyQuotRows.N31775.not_hasSDS,
 N31776,"SDS(343,121,12,[7,49])",Open@e3bf810,none,"A7 (C10, C16); CosetRows Part01",SignedDifferenceSets.CosetRows.n31776_not_hasSDS,Z28
 N31777,"SDS(343,121,12,[343])",Open@e3bf810,none,E10/E11; C15; OrbitSearch,SignedDifferenceSets.OrbitRows.n31777_not_hasSDS,Z15
-N31778,"SDS(343,130,3,[7,7,7])",Open@e3bf810,open,,,
+N31778,"SDS(343,130,3,[7,7,7])",Open@e3bf810,none,C41 (line tomography on a Z_p × Z_p quotient); TomographyQuotRows,SignedDifferenceSets.TomographyQuotRows.N31778.not_hasSDS,
 N31779,"SDS(343,130,3,[7,49])",Open@e3bf810,open,,,
 N31780,"SDS(343,130,3,[343])",Open@e3bf810,none,E10/E11; C15; OrbitSearch,SignedDifferenceSets.OrbitRows.n31780_not_hasSDS,Z15
 N31781,"SDS(343,130,35,[7,7,7])",Open@e3bf810,none,He-Wu Thm 3.2: n=95; p=5; m=7; j=3,,
@@ -32140,7 +32140,7 @@ N32138,"SDS(343,313,108,[7,7,7])",Open@e3bf810,none,He-Wu Thm 3.2: n=205; p=5; m
 N32139,"SDS(343,313,108,[7,49])",Open@e3bf810,none,He-Wu Thm 3.2: n=205; p=5; m=7; j=3,,
 N32140,"SDS(343,313,108,[343])",Open@e3bf810,none,He-Wu Thm 3.2: n=205; p=5; m=7; j=3,,
 N32141,"SDS(343,313,264,[7,7,7])",Open@e3bf810,open,,,
-N32142,"SDS(343,313,264,[7,49])",Open@e3bf810,open,,,
+N32142,"SDS(343,313,264,[7,49])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N32142.not_hasSDS,
 N32143,"SDS(343,313,264,[343])",Open@e3bf810,none,C21; MaRows part04,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part04,Z24
 N32144,"SDS(343,315,5,[7,7,7])",Open@e3bf810,none,He-Wu Thm 3.2: n=310; p=5; m=7; j=3,,
 N32145,"SDS(343,315,5,[7,49])",Open@e3bf810,none,He-Wu Thm 3.2: n=310; p=5; m=7; j=3,,
@@ -33261,7 +33261,7 @@ N33259,"SDS(350,335,26,[5,70])",Open@e3bf810,none,He-Wu Thm 3.2: n=309; p=3; m=2
 N33260,"SDS(350,335,26,[350])",Open@e3bf810,none,He-Wu Thm 3.2: n=309; p=3; m=2; j=1,,
 N33261,"SDS(350,337,56,[5,70])",Open@e3bf810,none,He-Wu Thm 3.2: n=281; p=281; m=2; j=1,,
 N33262,"SDS(350,337,56,[350])",Open@e3bf810,none,He-Wu Thm 3.2: n=281; p=281; m=2; j=1,,
-N33263,"SDS(350,340,240,[5,70])",Open@e3bf810,open,,,
+N33263,"SDS(350,340,240,[5,70])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N33263.not_hasSDS,
 N33264,"SDS(350,340,240,[350])",Open@e3bf810,none,C21; MaRows part04,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part04,Z24
 N33265,"SDS(350,344,8,[5,70])",Open@e3bf810,none,He-Wu Thm 3.2: n=336; p=3; m=2; j=1,,
 N33266,"SDS(350,344,8,[350])",Open@e3bf810,none,He-Wu Thm 3.2: n=336; p=3; m=2; j=1,,
@@ -35472,7 +35472,7 @@ N35470,"SDS(360,283,114,[6,60])",Open@e3bf810,none,C13; SelfConjugacyRows part06
 N35471,"SDS(360,283,114,[360])",Open@e3bf810,open,,,
 N35472,"SDS(360,288,144,[2,2,90])",Open@e3bf810,none,C21; MaRows part04,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part04,Z24
 N35473,"SDS(360,288,144,[2,6,30])",Open@e3bf810,open,,,
-N35474,"SDS(360,288,144,[2,180])",Open@e3bf810,open,,,
+N35474,"SDS(360,288,144,[2,180])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N35474.not_hasSDS,
 N35475,"SDS(360,288,144,[3,120])",Open@e3bf810,open,,,
 N35476,"SDS(360,288,144,[6,60])",Open@e3bf810,open,,,
 N35477,"SDS(360,288,144,[360])",Open@e3bf810,open,,,
@@ -36043,7 +36043,7 @@ N36041,"SDS(363,178,19,[11,33])",Open@e3bf810,none,He-Wu Thm 3.2: n=159; p=53; m
 N36042,"SDS(363,178,19,[363])",Open@e3bf810,none,He-Wu Thm 3.2: n=159; p=53; m=3; j=1,,
 N36043,"SDS(363,180,72,[11,33])",Open@e3bf810,none,C13; SelfConjugacyRows part07,SignedDifferenceSets.SelfConjugacyRows.part07_not_hasSDS,Z9
 N36044,"SDS(363,180,72,[363])",Open@e3bf810,none,C13; SelfConjugacyRows part07,SignedDifferenceSets.SelfConjugacyRows.part07_not_hasSDS,Z9
-N36045,"SDS(363,182,89,[11,33])",Open@e3bf810,open,,,
+N36045,"SDS(363,182,89,[11,33])",Open@e3bf810,none,C41 (line tomography on a Z_p × Z_p quotient); TomographyQuotRows,SignedDifferenceSets.TomographyQuotRows.N36045.not_hasSDS,
 N36046,"SDS(363,182,89,[363])",Open@e3bf810,open,,,
 N36047,"SDS(363,184,60,[11,33])",Open@e3bf810,none,C13; SelfConjugacyRows part07,SignedDifferenceSets.SelfConjugacyRows.part07_not_hasSDS,Z9
 N36048,"SDS(363,184,60,[363])",Open@e3bf810,none,C13; SelfConjugacyRows part07,SignedDifferenceSets.SelfConjugacyRows.part07_not_hasSDS,Z9
@@ -36065,7 +36065,7 @@ N36063,"SDS(363,194,13,[11,33])",Open@e3bf810,none,E10/E11; C15; OrbitSearch,Sig
 N36064,"SDS(363,194,13,[363])",Open@e3bf810,none,E10/E11; C15; OrbitSearch,SignedDifferenceSets.OrbitRows.n36064_not_hasSDS,Z15
 N36065,"SDS(363,195,15,[11,33])",Open@e3bf810,none,He-Wu Thm 3.2: n=180; p=5; m=3; j=1,,
 N36066,"SDS(363,195,15,[363])",Open@e3bf810,none,He-Wu Thm 3.2: n=180; p=5; m=3; j=1,,
-N36067,"SDS(363,197,86,[11,33])",Open@e3bf810,open,,,
+N36067,"SDS(363,197,86,[11,33])",Open@e3bf810,none,C41 (line tomography on a Z_p × Z_p quotient); TomographyQuotRows,SignedDifferenceSets.TomographyQuotRows.N36067.not_hasSDS,
 N36068,"SDS(363,197,86,[363])",Open@e3bf810,open,,,
 N36069,"SDS(363,197,94,[11,33])",Open@e3bf810,none,C41 (line tomography on a Z_p × Z_p quotient); TomographyQuotRows,SignedDifferenceSets.TomographyQuotRows.N36069.not_hasSDS,
 N36070,"SDS(363,197,94,[363])",Open@e3bf810,none,E10/E11; C15; OrbitSearch,SignedDifferenceSets.OrbitRows.n36070_not_hasSDS,Z15
@@ -36073,7 +36073,7 @@ N36071,"SDS(363,201,44,[11,33])",Open@e3bf810,none,E10/E11; C15; OrbitSearch,Sig
 N36072,"SDS(363,201,44,[363])",Open@e3bf810,none,E10/E11; C15; OrbitSearch,SignedDifferenceSets.OrbitRows.n36072_not_hasSDS,Z15
 N36073,"SDS(363,206,85,[11,33])",Open@e3bf810,open,,,
 N36074,"SDS(363,206,85,[363])",Open@e3bf810,none,C21; MaRows part04,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part04,Z24
-N36075,"SDS(363,206,95,[11,33])",Open@e3bf810,open,,,
+N36075,"SDS(363,206,95,[11,33])",Open@e3bf810,none,C41 (line tomography on a Z_p × Z_p quotient); TomographyQuotRows,SignedDifferenceSets.TomographyQuotRows.N36075.not_hasSDS,
 N36076,"SDS(363,206,95,[363])",Open@e3bf810,open,,,
 N36077,"SDS(363,208,18,[11,33])",Open@e3bf810,none,He-Wu Thm 3.2: n=190; p=2; m=3; j=1,,
 N36078,"SDS(363,208,18,[363])",Open@e3bf810,none,He-Wu Thm 3.2: n=190; p=2; m=3; j=1,,
@@ -36243,7 +36243,7 @@ N36241,"SDS(363,325,78,[11,33])",Open@e3bf810,none,He-Wu Thm 3.2: n=247; p=13; m
 N36242,"SDS(363,325,78,[363])",Open@e3bf810,none,He-Wu Thm 3.2: n=247; p=13; m=11; j=5,,
 N36243,"SDS(363,325,102,[11,33])",Open@e3bf810,none,E10/E11; C15; OrbitSearch,SignedDifferenceSets.OrbitRows.n36243_not_hasSDS,Z15
 N36244,"SDS(363,325,102,[363])",Open@e3bf810,none,E10/E11; C15; OrbitSearch,SignedDifferenceSets.OrbitRows.n36244_not_hasSDS,Z15
-N36245,"SDS(363,326,35,[11,33])",Open@e3bf810,open,,,
+N36245,"SDS(363,326,35,[11,33])",Open@e3bf810,none,C41 (line tomography on a Z_p × Z_p quotient); TomographyQuotRows,SignedDifferenceSets.TomographyQuotRows.N36245.not_hasSDS,
 N36246,"SDS(363,326,35,[363])",Open@e3bf810,open,,,
 N36247,"SDS(363,326,169,[11,33])",Open@e3bf810,none,E10/E11; C15; OrbitSearch,SignedDifferenceSets.OrbitRows.n36247_not_hasSDS,Z15
 N36248,"SDS(363,326,169,[363])",Open@e3bf810,none,E10/E11; C15; OrbitSearch,SignedDifferenceSets.OrbitRows.n36248_not_hasSDS,Z15
@@ -36251,7 +36251,7 @@ N36249,"SDS(363,328,6,[11,33])",Open@e3bf810,none,He-Wu Thm 3.2: n=322; p=2; m=3
 N36250,"SDS(363,328,6,[363])",Open@e3bf810,none,He-Wu Thm 3.2: n=322; p=2; m=3; j=1,,
 N36251,"SDS(363,328,268,[11,33])",Open@e3bf810,none,He-Wu Thm 3.2: n=60; p=5; m=3; j=1,,
 N36252,"SDS(363,328,268,[363])",Open@e3bf810,none,He-Wu Thm 3.2: n=60; p=5; m=3; j=1,,
-N36253,"SDS(363,329,20,[11,33])",Open@e3bf810,open,,,
+N36253,"SDS(363,329,20,[11,33])",Open@e3bf810,none,C41 (line tomography on a Z_p × Z_p quotient); TomographyQuotRows,SignedDifferenceSets.TomographyQuotRows.N36253.not_hasSDS,
 N36254,"SDS(363,329,20,[363])",Open@e3bf810,open,,,
 N36255,"SDS(363,329,208,[11,33])",Open@e3bf810,none,C44 (line tomography when n = p²); TomographySquareRows,SignedDifferenceSets.TomographySquareRows.N36255.not_hasSDS,
 N36256,"SDS(363,329,208,[363])",Open@e3bf810,none,C21; MaRows part04,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part04,Z24
@@ -39420,7 +39420,7 @@ N39418,"SDS(378,354,30,[3,3,42])",Open@e3bf810,open,,,
 N39419,"SDS(378,354,30,[3,126])",Open@e3bf810,none,C21; MaRows part04,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part04,Z24
 N39420,"SDS(378,354,30,[378])",Open@e3bf810,none,C21; MaRows part04,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part04,Z24
 N39421,"SDS(378,354,210,[3,3,42])",Open@e3bf810,open,,,
-N39422,"SDS(378,354,210,[3,126])",Open@e3bf810,open,,,
+N39422,"SDS(378,354,210,[3,126])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N39422.not_hasSDS,
 N39423,"SDS(378,354,210,[378])",Open@e3bf810,none,C21; MaRows part04,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part04,Z24
 N39424,"SDS(378,355,22,[3,3,42])",Open@e3bf810,none,He-Wu Thm 3.2: n=333; p=37; m=2; j=1,,
 N39425,"SDS(378,355,22,[3,126])",Open@e3bf810,none,He-Wu Thm 3.2: n=333; p=37; m=2; j=1,,
@@ -41115,16 +41115,16 @@ N41113,"SDS(384,339,242,[8,48])",Open@e3bf810,none,He-Wu Thm 3.2: n=97; p=97; m=
 N41114,"SDS(384,339,242,[384])",Open@e3bf810,none,He-Wu Thm 3.2: n=97; p=97; m=2; j=1,,
 N41115,"SDS(384,342,198,[2,2,2,2,2,2,6])",Open@e3bf810,none,C13; SelfConjugacyRows part07,SignedDifferenceSets.SelfConjugacyRows.part07_not_hasSDS,Z9
 N41116,"SDS(384,342,198,[2,2,2,2,2,12])",Open@e3bf810,none,C13; SelfConjugacyRows part07,SignedDifferenceSets.SelfConjugacyRows.part07_not_hasSDS,Z9
-N41117,"SDS(384,342,198,[2,2,2,2,24])",Open@e3bf810,open,,,
+N41117,"SDS(384,342,198,[2,2,2,2,24])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N41117.not_hasSDS,
 N41118,"SDS(384,342,198,[2,2,2,4,12])",Open@e3bf810,none,C13; SelfConjugacyRows part07,SignedDifferenceSets.SelfConjugacyRows.part07_not_hasSDS,Z9
 N41119,"SDS(384,342,198,[2,2,2,48])",Open@e3bf810,open,,,
-N41120,"SDS(384,342,198,[2,2,4,24])",Open@e3bf810,open,,,
+N41120,"SDS(384,342,198,[2,2,4,24])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N41120.not_hasSDS,
 N41121,"SDS(384,342,198,[2,2,96])",Open@e3bf810,open,,,
 N41122,"SDS(384,342,198,[2,4,4,12])",Open@e3bf810,none,C13; SelfConjugacyRows part07,SignedDifferenceSets.SelfConjugacyRows.part07_not_hasSDS,Z9
 N41123,"SDS(384,342,198,[2,4,48])",Open@e3bf810,open,,,
 N41124,"SDS(384,342,198,[2,8,24])",Open@e3bf810,open,,,
 N41125,"SDS(384,342,198,[2,192])",Open@e3bf810,none,"C39 (value counts of the divided vector, level 2); MaCountRows",SignedDifferenceSets.MaCountRows.N41125.not_hasSDS,
-N41126,"SDS(384,342,198,[4,4,24])",Open@e3bf810,open,,,
+N41126,"SDS(384,342,198,[4,4,24])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N41126.not_hasSDS,
 N41127,"SDS(384,342,198,[4,96])",Open@e3bf810,open,,,
 N41128,"SDS(384,342,198,[8,48])",Open@e3bf810,open,,,
 N41129,"SDS(384,342,198,[384])",Open@e3bf810,none,C21; MaRows part04,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part04,Z24
@@ -41267,16 +41267,16 @@ N41265,"SDS(384,372,308,[2,2,2,2,2,2,6])",Open@e3bf810,open,,,
 N41266,"SDS(384,372,308,[2,2,2,2,2,12])",Open@e3bf810,open,,,
 N41267,"SDS(384,372,308,[2,2,2,2,24])",Open@e3bf810,open,,,
 N41268,"SDS(384,372,308,[2,2,2,4,12])",Open@e3bf810,open,,,
-N41269,"SDS(384,372,308,[2,2,2,48])",Open@e3bf810,open,,,
+N41269,"SDS(384,372,308,[2,2,2,48])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N41269.not_hasSDS,
 N41270,"SDS(384,372,308,[2,2,4,24])",Open@e3bf810,open,,,
 N41271,"SDS(384,372,308,[2,2,96])",Open@e3bf810,none,C36 (divided contraction two levels below a Ma quotient); MaDivided2Rows,SignedDifferenceSets.MaDivided2Rows.N41271.not_hasSDS,
 N41272,"SDS(384,372,308,[2,4,4,12])",Open@e3bf810,open,,,
-N41273,"SDS(384,372,308,[2,4,48])",Open@e3bf810,open,,,
+N41273,"SDS(384,372,308,[2,4,48])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N41273.not_hasSDS,
 N41274,"SDS(384,372,308,[2,8,24])",Open@e3bf810,open,,,
 N41275,"SDS(384,372,308,[2,192])",Open@e3bf810,none,C21; MaRows part04,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part04,Z24
 N41276,"SDS(384,372,308,[4,4,24])",Open@e3bf810,open,,,
 N41277,"SDS(384,372,308,[4,96])",Open@e3bf810,none,C36 (divided contraction two levels below a Ma quotient); MaDivided2Rows,SignedDifferenceSets.MaDivided2Rows.N41277.not_hasSDS,
-N41278,"SDS(384,372,308,[8,48])",Open@e3bf810,open,,,
+N41278,"SDS(384,372,308,[8,48])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N41278.not_hasSDS,
 N41279,"SDS(384,372,308,[384])",Open@e3bf810,none,C21; MaRows part04,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part04,Z24
 N41280,"SDS(384,373,36,[2,2,2,2,2,2,6])",Open@e3bf810,none,He-Wu Thm 3.2: n=337; p=337; m=2; j=1,,
 N41281,"SDS(384,373,36,[2,2,2,2,2,12])",Open@e3bf810,none,He-Wu Thm 3.2: n=337; p=337; m=2; j=1,,
@@ -41299,13 +41299,13 @@ N41297,"SDS(384,378,234,[2,2,2,2,24])",Open@e3bf810,none,C7; MarkedCountsRows pa
 N41298,"SDS(384,378,234,[2,2,2,4,12])",Open@e3bf810,none,C13; SelfConjugacyRows part08,SignedDifferenceSets.SelfConjugacyRows.part08_not_hasSDS,Z9
 N41299,"SDS(384,378,234,[2,2,2,48])",Open@e3bf810,none,C7; MarkedCountsRows part02,SignedDifferenceSets.MarkedCountsRows.part02_not_hasSDS,Z16
 N41300,"SDS(384,378,234,[2,2,4,24])",Open@e3bf810,none,C7; MarkedCountsRows part02,SignedDifferenceSets.MarkedCountsRows.part02_not_hasSDS,Z16
-N41301,"SDS(384,378,234,[2,2,96])",Open@e3bf810,open,,,
+N41301,"SDS(384,378,234,[2,2,96])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N41301.not_hasSDS,
 N41302,"SDS(384,378,234,[2,4,4,12])",Open@e3bf810,none,C13; SelfConjugacyRows part08,SignedDifferenceSets.SelfConjugacyRows.part08_not_hasSDS,Z9
 N41303,"SDS(384,378,234,[2,4,48])",Open@e3bf810,none,C7; MarkedCountsRows part02,SignedDifferenceSets.MarkedCountsRows.part02_not_hasSDS,Z16
 N41304,"SDS(384,378,234,[2,8,24])",Open@e3bf810,none,C7; MarkedCountsRows part02,SignedDifferenceSets.MarkedCountsRows.part02_not_hasSDS,Z16
 N41305,"SDS(384,378,234,[2,192])",Open@e3bf810,none,"C39 (value counts of the divided vector, level 2); MaCountRows",SignedDifferenceSets.MaCountRows.N41305.not_hasSDS,
 N41306,"SDS(384,378,234,[4,4,24])",Open@e3bf810,none,C7; MarkedCountsRows part02,SignedDifferenceSets.MarkedCountsRows.part02_not_hasSDS,Z16
-N41307,"SDS(384,378,234,[4,96])",Open@e3bf810,open,,,
+N41307,"SDS(384,378,234,[4,96])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N41307.not_hasSDS,
 N41308,"SDS(384,378,234,[8,48])",Open@e3bf810,open,,,
 N41309,"SDS(384,378,234,[384])",Open@e3bf810,none,C21; MaRows part04,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part04,Z24
 N41310,"SDS(385,57,1,[385])",Open@e3bf810,none,He-Wu Thm 3.2: n=56; p=2; m=5; j=2,,
@@ -42281,7 +42281,7 @@ N42279,"SDS(390,125,4,[390])",Open@e3bf810,none,"A7 (C10, C10 (I13)); CosetRows 
 N42280,"SDS(390,133,28,[390])",Open@e3bf810,none,He-Wu Thm 3.2: n=105; p=3; m=2; j=1,,
 N42281,"SDS(390,137,8,[390])",Open@e3bf810,none,He-Wu Thm 3.2: n=129; p=3; m=2; j=1,,
 N42282,"SDS(390,141,20,[390])",Open@e3bf810,none,"A7 (C10, C10 (I13)); CosetRows Part40",SignedDifferenceSets.CosetRows.n42282_not_hasSDS,Z28
-N42283,"SDS(390,150,50,[390])",Open@e3bf810,open,,,
+N42283,"SDS(390,150,50,[390])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N42283.not_hasSDS,
 N42284,"SDS(390,157,36,[390])",Open@e3bf810,none,"A7 (C10, C10 (I13)); CosetRows Part40",SignedDifferenceSets.CosetRows.n42284_not_hasSDS,Z28
 N42285,"SDS(390,166,6,[390])",Open@e3bf810,none,He-Wu Thm 3.2: n=160; p=2; m=3; j=1,,
 N42286,"SDS(390,176,16,[390])",Open@e3bf810,none,He-Wu Thm 3.2: n=160; p=2; m=3; j=1,,
@@ -42302,7 +42302,7 @@ N42300,"SDS(390,245,116,[390])",Open@e3bf810,none,He-Wu Thm 3.2: n=129; p=3; m=2
 N42301,"SDS(390,246,2,[390])",Open@e3bf810,none,He-Wu Thm 3.2: n=244; p=61; m=2; j=1,,
 N42302,"SDS(390,247,66,[390])",Open@e3bf810,none,He-Wu Thm 3.2: n=181; p=181; m=2; j=1,,
 N42303,"SDS(390,252,8,[390])",Open@e3bf810,none,He-Wu Thm 3.2: n=244; p=61; m=2; j=1,,
-N42304,"SDS(390,260,160,[390])",Open@e3bf810,open,,,
+N42304,"SDS(390,260,160,[390])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N42304.not_hasSDS,
 N42305,"SDS(390,267,6,[390])",Open@e3bf810,none,He-Wu Thm 3.2: n=261; p=29; m=2; j=1,,
 N42306,"SDS(390,268,24,[390])",Open@e3bf810,none,He-Wu Thm 3.2: n=244; p=61; m=2; j=1,,
 N42307,"SDS(390,270,126,[390])",Open@e3bf810,none,C13; SelfConjugacyRows part08,SignedDifferenceSets.SelfConjugacyRows.part08_not_hasSDS,Z9
@@ -44860,8 +44860,8 @@ N44858,"SDS(400,340,240,[2,2,2,50])",Open@e3bf810,none,C21; MaRows part05,Signed
 N44859,"SDS(400,340,240,[2,2,10,10])",Open@e3bf810,open,,,
 N44860,"SDS(400,340,240,[2,2,100])",Open@e3bf810,none,C21; MaRows part05,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05,Z24
 N44861,"SDS(400,340,240,[2,10,20])",Open@e3bf810,open,,,
-N44862,"SDS(400,340,240,[2,200])",Open@e3bf810,open,,,
-N44863,"SDS(400,340,240,[4,100])",Open@e3bf810,open,,,
+N44862,"SDS(400,340,240,[2,200])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N44862.not_hasSDS,
+N44863,"SDS(400,340,240,[4,100])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N44863.not_hasSDS,
 N44864,"SDS(400,340,240,[5,80])",Open@e3bf810,none,C26 (halved row off the table); HalfRows Part13,SignedDifferenceSets.HalfRows.n44864_not_hasSDS,Z29
 N44865,"SDS(400,340,240,[10,40])",Open@e3bf810,open,,,
 N44866,"SDS(400,340,240,[20,20])",Open@e3bf810,open,,,
@@ -44977,7 +44977,7 @@ N44975,"SDS(400,372,116,[10,40])",Open@e3bf810,none,C14; BoxRows part02,SignedDi
 N44976,"SDS(400,372,116,[20,20])",Open@e3bf810,none,C14; BoxRows part02,SignedDifferenceSets.BoxRows.part02_not_hasSDS,Z10
 N44977,"SDS(400,372,116,[400])",Open@e3bf810,none,C14; BoxRows part02,SignedDifferenceSets.BoxRows.part02_not_hasSDS,Z10
 N44978,"SDS(400,372,272,[2,2,2,50])",Open@e3bf810,none,C21; MaRows part05,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05,Z24
-N44979,"SDS(400,372,272,[2,2,10,10])",Open@e3bf810,open,,,
+N44979,"SDS(400,372,272,[2,2,10,10])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N44979.not_hasSDS,
 N44980,"SDS(400,372,272,[2,2,100])",Open@e3bf810,none,C21; MaRows part05,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05,Z24
 N44981,"SDS(400,372,272,[2,10,20])",Open@e3bf810,open,,,
 N44982,"SDS(400,372,272,[2,200])",Open@e3bf810,none,"C33 (Ma's lemma at its edge, p ∤ λc); MaEdgeRows",SignedDifferenceSets.MaEdgeRows.n44982_not_hasSDS,
@@ -48846,10 +48846,10 @@ N48844,"SDS(416,396,72,[4,104])",Open@e3bf810,open,,,
 N48845,"SDS(416,396,72,[416])",Open@e3bf810,none,C35 (field descent along a chain); FieldDescentChainRows,SignedDifferenceSets.fieldDescentChainRows_not_hasSDS,
 N48846,"SDS(416,396,252,[2,2,2,2,26])",Open@e3bf810,open,,,
 N48847,"SDS(416,396,252,[2,2,2,52])",Open@e3bf810,open,,,
-N48848,"SDS(416,396,252,[2,2,104])",Open@e3bf810,open,,,
+N48848,"SDS(416,396,252,[2,2,104])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N48848.not_hasSDS,
 N48849,"SDS(416,396,252,[2,4,52])",Open@e3bf810,open,,,
 N48850,"SDS(416,396,252,[2,208])",Open@e3bf810,none,"C39 (value counts of the divided vector, level 2); MaCountRows",SignedDifferenceSets.MaCountRows.N48850.not_hasSDS,
-N48851,"SDS(416,396,252,[4,104])",Open@e3bf810,open,,,
+N48851,"SDS(416,396,252,[4,104])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N48851.not_hasSDS,
 N48852,"SDS(416,396,252,[416])",Open@e3bf810,none,C21; MaRows part05,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05,Z24
 N48853,"SDS(416,401,8,[2,2,2,2,26])",Open@e3bf810,none,He-Wu Thm 3.2: n=393; p=3; m=2; j=1,,
 N48854,"SDS(416,401,8,[2,2,2,52])",Open@e3bf810,none,He-Wu Thm 3.2: n=393; p=3; m=2; j=1,,
@@ -52954,19 +52954,19 @@ N52952,"SDS(432,418,222,[6,72])",Open@e3bf810,open,,,
 N52953,"SDS(432,418,222,[12,36])",Open@e3bf810,open,,,
 N52954,"SDS(432,418,222,[432])",Open@e3bf810,none,C26 (parity of the halved coset sums); DescentRows chunk 4,SignedDifferenceSets.descentRows4_not_hasSDS,Z29
 N52955,"SDS(432,424,280,[2,2,2,54])",Open@e3bf810,none,C21; MaRows part05,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05,Z24
-N52956,"SDS(432,424,280,[2,2,6,18])",Open@e3bf810,open,,,
+N52956,"SDS(432,424,280,[2,2,6,18])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N52956.not_hasSDS,
 N52957,"SDS(432,424,280,[2,2,108])",Open@e3bf810,none,C21; MaRows part05,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05,Z24
 N52958,"SDS(432,424,280,[2,6,6,6])",Open@e3bf810,open,,,
-N52959,"SDS(432,424,280,[2,6,36])",Open@e3bf810,open,,,
+N52959,"SDS(432,424,280,[2,6,36])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N52959.not_hasSDS,
 N52960,"SDS(432,424,280,[2,216])",Open@e3bf810,none,"C33 (Ma's lemma at its edge, p ∤ λc); MaEdgeRows",SignedDifferenceSets.MaEdgeRows.n52960_not_hasSDS,
 N52961,"SDS(432,424,280,[3,3,48])",Open@e3bf810,none,C21; MaRows part05,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05,Z24
 N52962,"SDS(432,424,280,[3,6,24])",Open@e3bf810,none,"C39 (value counts of the divided vector, level 2); MaCountRows",SignedDifferenceSets.MaCountRows.N52962.not_hasSDS,
-N52963,"SDS(432,424,280,[3,12,12])",Open@e3bf810,open,,,
+N52963,"SDS(432,424,280,[3,12,12])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N52963.not_hasSDS,
 N52964,"SDS(432,424,280,[3,144])",Open@e3bf810,none,C21; MaRows part05,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05,Z24
 N52965,"SDS(432,424,280,[4,108])",Open@e3bf810,none,C21; MaRows part05,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05,Z24
-N52966,"SDS(432,424,280,[6,6,12])",Open@e3bf810,open,,,
+N52966,"SDS(432,424,280,[6,6,12])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N52966.not_hasSDS,
 N52967,"SDS(432,424,280,[6,72])",Open@e3bf810,none,"C39 (value counts of the divided vector, level 2); MaCountRows",SignedDifferenceSets.MaCountRows.N52967.not_hasSDS,
-N52968,"SDS(432,424,280,[12,36])",Open@e3bf810,open,,,
+N52968,"SDS(432,424,280,[12,36])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N52968.not_hasSDS,
 N52969,"SDS(432,424,280,[432])",Open@e3bf810,none,C21; MaRows part05,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05,Z24
 N52970,"SDS(433,36,2,[433])",Open@e3bf810,none,He-Wu Thm 3.2: n=34; p=2; m=433; j=36,,
 N52971,"SDS(433,49,5,[433])",Open@e3bf810,none,He-Wu Thm 3.2: n=44; p=11; m=433; j=108,,
@@ -56751,7 +56751,7 @@ N56749,"SDS(448,334,190,[2,2,2,56])",Open@e3bf810,none,C13; SelfConjugacyRows pa
 N56750,"SDS(448,334,190,[2,2,4,28])",Open@e3bf810,none,C5; SelfConjugacyRows part10,SignedDifferenceSets.SelfConjugacyRows.part10_not_hasSDS,Z8
 N56751,"SDS(448,334,190,[2,2,112])",Open@e3bf810,none,C13; SelfConjugacyRows part10,SignedDifferenceSets.SelfConjugacyRows.part10_not_hasSDS,Z9
 N56752,"SDS(448,334,190,[2,4,56])",Open@e3bf810,none,C13; SelfConjugacyRows part10,SignedDifferenceSets.SelfConjugacyRows.part10_not_hasSDS,Z9
-N56753,"SDS(448,334,190,[2,224])",Open@e3bf810,open,,,
+N56753,"SDS(448,334,190,[2,224])",Open@e3bf810,none,C36 (divided contraction two levels below a Ma quotient); MaDivided2Rows,SignedDifferenceSets.MaDivided2Rows.N56753.not_hasSDS,
 N56754,"SDS(448,334,190,[4,4,28])",Open@e3bf810,none,C5; SelfConjugacyRows part10,SignedDifferenceSets.SelfConjugacyRows.part10_not_hasSDS,Z8
 N56755,"SDS(448,334,190,[4,112])",Open@e3bf810,none,C13; SelfConjugacyRows part10,SignedDifferenceSets.SelfConjugacyRows.part10_not_hasSDS,Z9
 N56756,"SDS(448,334,190,[8,56])",Open@e3bf810,none,C13; SelfConjugacyRows part10,SignedDifferenceSets.SelfConjugacyRows.part10_not_hasSDS,Z9
@@ -56861,7 +56861,7 @@ N56859,"SDS(448,378,234,[2,2,2,56])",Open@e3bf810,none,C13; SelfConjugacyRows pa
 N56860,"SDS(448,378,234,[2,2,4,28])",Open@e3bf810,none,C5; SelfConjugacyRows part10,SignedDifferenceSets.SelfConjugacyRows.part10_not_hasSDS,Z8
 N56861,"SDS(448,378,234,[2,2,112])",Open@e3bf810,none,C14; BoxRows part03,SignedDifferenceSets.BoxRows.part03_not_hasSDS,Z10
 N56862,"SDS(448,378,234,[2,4,56])",Open@e3bf810,none,C13; SelfConjugacyRows part10,SignedDifferenceSets.SelfConjugacyRows.part10_not_hasSDS,Z9
-N56863,"SDS(448,378,234,[2,224])",Open@e3bf810,open,,,
+N56863,"SDS(448,378,234,[2,224])",Open@e3bf810,none,C36 (divided contraction two levels below a Ma quotient); MaDivided2Rows,SignedDifferenceSets.MaDivided2Rows.N56863.not_hasSDS,
 N56864,"SDS(448,378,234,[4,4,28])",Open@e3bf810,none,C5; SelfConjugacyRows part10,SignedDifferenceSets.SelfConjugacyRows.part10_not_hasSDS,Z8
 N56865,"SDS(448,378,234,[4,112])",Open@e3bf810,none,C14; BoxRows part03,SignedDifferenceSets.BoxRows.part03_not_hasSDS,Z10
 N56866,"SDS(448,378,234,[8,56])",Open@e3bf810,none,C14; BoxRows part03,SignedDifferenceSets.BoxRows.part03_not_hasSDS,Z10
@@ -56938,7 +56938,7 @@ N56936,"SDS(448,402,2,[2,2,2,56])",Open@e3bf810,none,C13; SelfConjugacyRows part
 N56937,"SDS(448,402,2,[2,2,4,28])",Open@e3bf810,none,C13; SelfConjugacyRows part10,SignedDifferenceSets.SelfConjugacyRows.part10_not_hasSDS,Z9
 N56938,"SDS(448,402,2,[2,2,112])",Open@e3bf810,open,,,
 N56939,"SDS(448,402,2,[2,4,56])",Open@e3bf810,open,,,
-N56940,"SDS(448,402,2,[2,224])",Open@e3bf810,open,,,
+N56940,"SDS(448,402,2,[2,224])",Open@e3bf810,none,C36 (divided contraction two levels below a Ma quotient); MaDivided2Rows,SignedDifferenceSets.MaDivided2Rows.N56940.not_hasSDS,
 N56941,"SDS(448,402,2,[4,4,28])",Open@e3bf810,open,,,
 N56942,"SDS(448,402,2,[4,112])",Open@e3bf810,open,,,
 N56943,"SDS(448,402,2,[8,56])",Open@e3bf810,open,,,
@@ -57026,7 +57026,7 @@ N57024,"SDS(448,418,18,[2,2,2,56])",Open@e3bf810,none,C14; BoxRows part03,Signed
 N57025,"SDS(448,418,18,[2,2,4,28])",Open@e3bf810,none,C14; BoxRows part03,SignedDifferenceSets.BoxRows.part03_not_hasSDS,Z10
 N57026,"SDS(448,418,18,[2,2,112])",Open@e3bf810,open,,,
 N57027,"SDS(448,418,18,[2,4,56])",Open@e3bf810,open,,,
-N57028,"SDS(448,418,18,[2,224])",Open@e3bf810,open,,,
+N57028,"SDS(448,418,18,[2,224])",Open@e3bf810,none,C36 (divided contraction two levels below a Ma quotient); MaDivided2Rows,SignedDifferenceSets.MaDivided2Rows.N57028.not_hasSDS,
 N57029,"SDS(448,418,18,[4,4,28])",Open@e3bf810,open,,,
 N57030,"SDS(448,418,18,[4,112])",Open@e3bf810,open,,,
 N57031,"SDS(448,418,18,[8,56])",Open@e3bf810,open,,,
@@ -57125,7 +57125,7 @@ N57123,"SDS(448,438,38,[2,2,2,56])",Open@e3bf810,none,C14; BoxRows part03,Signed
 N57124,"SDS(448,438,38,[2,2,4,28])",Open@e3bf810,none,C14; BoxRows part03,SignedDifferenceSets.BoxRows.part03_not_hasSDS,Z10
 N57125,"SDS(448,438,38,[2,2,112])",Open@e3bf810,open,,,
 N57126,"SDS(448,438,38,[2,4,56])",Open@e3bf810,open,,,
-N57127,"SDS(448,438,38,[2,224])",Open@e3bf810,open,,,
+N57127,"SDS(448,438,38,[2,224])",Open@e3bf810,none,C36 (divided contraction two levels below a Ma quotient); MaDivided2Rows,SignedDifferenceSets.MaDivided2Rows.N57127.not_hasSDS,
 N57128,"SDS(448,438,38,[4,4,28])",Open@e3bf810,open,,,
 N57129,"SDS(448,438,38,[4,112])",Open@e3bf810,open,,,
 N57130,"SDS(448,438,38,[8,56])",Open@e3bf810,open,,,
@@ -57634,8 +57634,8 @@ N57632,"SDS(450,403,54,[5,90])",Open@e3bf810,none,He-Wu Thm 3.2: n=349; p=349; m
 N57633,"SDS(450,403,54,[15,30])",Open@e3bf810,none,He-Wu Thm 3.2: n=349; p=349; m=2; j=1,,
 N57634,"SDS(450,403,54,[450])",Open@e3bf810,none,He-Wu Thm 3.2: n=349; p=349; m=2; j=1,,
 N57635,"SDS(450,404,304,[3,150])",Open@e3bf810,none,C21; MaRows part06,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part06,Z24
-N57636,"SDS(450,404,304,[5,90])",Open@e3bf810,open,,,
-N57637,"SDS(450,404,304,[15,30])",Open@e3bf810,open,,,
+N57636,"SDS(450,404,304,[5,90])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N57636.not_hasSDS,
+N57637,"SDS(450,404,304,[15,30])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N57637.not_hasSDS,
 N57638,"SDS(450,404,304,[450])",Open@e3bf810,none,C21; MaRows part06,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part06,Z24
 N57639,"SDS(450,405,180,[3,150])",Open@e3bf810,none,C21; MaRows part06,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part06,Z24
 N57640,"SDS(450,405,180,[5,90])",Open@e3bf810,none,C21; MaRows part06,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part06,Z24
@@ -59746,7 +59746,7 @@ N59744,"SDS(459,403,27,[3,3,51])",Open@e3bf810,none,He-Wu Thm 3.2: n=376; p=2; m
 N59745,"SDS(459,403,27,[3,153])",Open@e3bf810,none,He-Wu Thm 3.2: n=376; p=2; m=3; j=1,,
 N59746,"SDS(459,403,27,[459])",Open@e3bf810,none,He-Wu Thm 3.2: n=376; p=2; m=3; j=1,,
 N59747,"SDS(459,403,259,[3,3,51])",Open@e3bf810,open,,,
-N59748,"SDS(459,403,259,[3,153])",Open@e3bf810,open,,,
+N59748,"SDS(459,403,259,[3,153])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N59748.not_hasSDS,
 N59749,"SDS(459,403,259,[459])",Open@e3bf810,none,C21; MaRows part06,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part06,Z24
 N59750,"SDS(459,405,18,[3,3,51])",Open@e3bf810,none,He-Wu Thm 3.2: n=387; p=43; m=17; j=4,,
 N59751,"SDS(459,405,18,[3,153])",Open@e3bf810,none,He-Wu Thm 3.2: n=387; p=43; m=17; j=4,,
@@ -64647,7 +64647,7 @@ N64645,"SDS(480,180,36,[2,2,120])",Open@e3bf810,open,,,
 N64646,"SDS(480,180,36,[2,4,60])",Open@e3bf810,open,,,
 N64647,"SDS(480,180,36,[2,240])",Open@e3bf810,open,,,
 N64648,"SDS(480,180,36,[4,120])",Open@e3bf810,open,,,
-N64649,"SDS(480,180,36,[480])",Open@e3bf810,open,,,
+N64649,"SDS(480,180,36,[480])",Open@e3bf810,none,C36 (divided contraction two levels below a Ma quotient); MaDivided2Rows,SignedDifferenceSets.MaDivided2Rows.N64649.not_hasSDS,
 N64650,"SDS(480,181,12,[2,2,2,2,30])",Open@e3bf810,none,C5; SelfConjugacyRows part12,SignedDifferenceSets.SelfConjugacyRows.part12_not_hasSDS,Z8
 N64651,"SDS(480,181,12,[2,2,2,60])",Open@e3bf810,none,C5; SelfConjugacyRows part12,SignedDifferenceSets.SelfConjugacyRows.part12_not_hasSDS,Z8
 N64652,"SDS(480,181,12,[2,2,120])",Open@e3bf810,none,C13; SelfConjugacyRows part12,SignedDifferenceSets.SelfConjugacyRows.part12_not_hasSDS,Z9
@@ -64726,12 +64726,12 @@ N64724,"SDS(480,251,10,[2,240])",Open@e3bf810,none,He-Wu Thm 3.2: n=241; p=241; 
 N64725,"SDS(480,251,10,[4,120])",Open@e3bf810,none,He-Wu Thm 3.2: n=241; p=241; m=2; j=1,,
 N64726,"SDS(480,251,10,[480])",Open@e3bf810,none,He-Wu Thm 3.2: n=241; p=241; m=2; j=1,,
 N64727,"SDS(480,252,108,[2,2,2,2,30])",Open@e3bf810,none,C13; SelfConjugacyRows part12,SignedDifferenceSets.SelfConjugacyRows.part12_not_hasSDS,Z9
-N64728,"SDS(480,252,108,[2,2,2,60])",Open@e3bf810,open,,,
+N64728,"SDS(480,252,108,[2,2,2,60])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N64728.not_hasSDS,
 N64729,"SDS(480,252,108,[2,2,120])",Open@e3bf810,open,,,
 N64730,"SDS(480,252,108,[2,4,60])",Open@e3bf810,open,,,
 N64731,"SDS(480,252,108,[2,240])",Open@e3bf810,open,,,
 N64732,"SDS(480,252,108,[4,120])",Open@e3bf810,open,,,
-N64733,"SDS(480,252,108,[480])",Open@e3bf810,open,,,
+N64733,"SDS(480,252,108,[480])",Open@e3bf810,none,C36 (divided contraction two levels below a Ma quotient); MaDivided2Rows,SignedDifferenceSets.MaDivided2Rows.N64733.not_hasSDS,
 N64734,"SDS(480,257,16,[2,2,2,2,30])",Open@e3bf810,none,He-Wu Thm 3.2: n=241; p=241; m=2; j=1,,
 N64735,"SDS(480,257,16,[2,2,2,60])",Open@e3bf810,none,He-Wu Thm 3.2: n=241; p=241; m=2; j=1,,
 N64736,"SDS(480,257,16,[2,2,120])",Open@e3bf810,none,He-Wu Thm 3.2: n=241; p=241; m=2; j=1,,
@@ -64782,12 +64782,12 @@ N64780,"SDS(480,275,74,[2,240])",Open@e3bf810,none,He-Wu Thm 3.2: n=201; p=3; m=
 N64781,"SDS(480,275,74,[4,120])",Open@e3bf810,none,He-Wu Thm 3.2: n=201; p=3; m=2; j=1,,
 N64782,"SDS(480,275,74,[480])",Open@e3bf810,none,He-Wu Thm 3.2: n=201; p=3; m=2; j=1,,
 N64783,"SDS(480,276,132,[2,2,2,2,30])",Open@e3bf810,none,C13; SelfConjugacyRows part12,SignedDifferenceSets.SelfConjugacyRows.part12_not_hasSDS,Z9
-N64784,"SDS(480,276,132,[2,2,2,60])",Open@e3bf810,open,,,
+N64784,"SDS(480,276,132,[2,2,2,60])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N64784.not_hasSDS,
 N64785,"SDS(480,276,132,[2,2,120])",Open@e3bf810,open,,,
 N64786,"SDS(480,276,132,[2,4,60])",Open@e3bf810,open,,,
 N64787,"SDS(480,276,132,[2,240])",Open@e3bf810,open,,,
 N64788,"SDS(480,276,132,[4,120])",Open@e3bf810,open,,,
-N64789,"SDS(480,276,132,[480])",Open@e3bf810,open,,,
+N64789,"SDS(480,276,132,[480])",Open@e3bf810,none,C36 (divided contraction two levels below a Ma quotient); MaDivided2Rows,SignedDifferenceSets.MaDivided2Rows.N64789.not_hasSDS,
 N64790,"SDS(480,277,28,[2,2,2,2,30])",Open@e3bf810,none,He-Wu Thm 3.2: n=249; p=3; m=2; j=1,,
 N64791,"SDS(480,277,28,[2,2,2,60])",Open@e3bf810,none,He-Wu Thm 3.2: n=249; p=3; m=2; j=1,,
 N64792,"SDS(480,277,28,[2,2,120])",Open@e3bf810,none,He-Wu Thm 3.2: n=249; p=3; m=2; j=1,,
@@ -65130,7 +65130,7 @@ N65128,"SDS(480,432,288,[2,2,120])",Open@e3bf810,open,,,
 N65129,"SDS(480,432,288,[2,4,60])",Open@e3bf810,open,,,
 N65130,"SDS(480,432,288,[2,240])",Open@e3bf810,open,,,
 N65131,"SDS(480,432,288,[4,120])",Open@e3bf810,open,,,
-N65132,"SDS(480,432,288,[480])",Open@e3bf810,open,,,
+N65132,"SDS(480,432,288,[480])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N65132.not_hasSDS,
 N65133,"SDS(480,436,16,[2,2,2,2,30])",Open@e3bf810,none,He-Wu Thm 3.2: n=420; p=3; m=2; j=1,,
 N65134,"SDS(480,436,16,[2,2,2,60])",Open@e3bf810,none,He-Wu Thm 3.2: n=420; p=3; m=2; j=1,,
 N65135,"SDS(480,436,16,[2,2,120])",Open@e3bf810,none,He-Wu Thm 3.2: n=420; p=3; m=2; j=1,,
@@ -65814,8 +65814,8 @@ N65812,"SDS(484,193,16,[11,44])",Open@e3bf810,none,He-Wu Thm 3.2: n=177; p=3; m=
 N65813,"SDS(484,193,16,[22,22])",Open@e3bf810,none,He-Wu Thm 3.2: n=177; p=3; m=2; j=1,,
 N65814,"SDS(484,193,16,[484])",Open@e3bf810,none,He-Wu Thm 3.2: n=177; p=3; m=2; j=1,,
 N65815,"SDS(484,193,72,[2,242])",Open@e3bf810,none,C21; MaRows part06,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part06,Z24
-N65816,"SDS(484,193,72,[11,44])",Open@e3bf810,open,,,
-N65817,"SDS(484,193,72,[22,22])",Open@e3bf810,open,,,
+N65816,"SDS(484,193,72,[11,44])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N65816.not_hasSDS,
+N65817,"SDS(484,193,72,[22,22])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N65817.not_hasSDS,
 N65818,"SDS(484,193,72,[484])",Open@e3bf810,none,C21; MaRows part06,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part06,Z24
 N65819,"SDS(484,210,58,[2,242])",Open@e3bf810,none,He-Wu Thm 3.2: n=152; p=2; m=11; j=5,,
 N65820,"SDS(484,210,58,[11,44])",Open@e3bf810,none,He-Wu Thm 3.2: n=152; p=2; m=11; j=5,,
@@ -65830,8 +65830,8 @@ N65828,"SDS(484,211,26,[11,44])",Open@e3bf810,none,He-Wu Thm 3.2: n=185; p=5; m=
 N65829,"SDS(484,211,26,[22,22])",Open@e3bf810,none,He-Wu Thm 3.2: n=185; p=5; m=2; j=1,,
 N65830,"SDS(484,211,26,[484])",Open@e3bf810,none,He-Wu Thm 3.2: n=185; p=5; m=2; j=1,,
 N65831,"SDS(484,211,90,[2,242])",Open@e3bf810,none,C21; MaRows part06,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part06,Z24
-N65832,"SDS(484,211,90,[11,44])",Open@e3bf810,open,,,
-N65833,"SDS(484,211,90,[22,22])",Open@e3bf810,open,,,
+N65832,"SDS(484,211,90,[11,44])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N65832.not_hasSDS,
+N65833,"SDS(484,211,90,[22,22])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N65833.not_hasSDS,
 N65834,"SDS(484,211,90,[484])",Open@e3bf810,none,C21; MaRows part06,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part06,Z24
 N65835,"SDS(484,219,34,[2,242])",Open@e3bf810,none,He-Wu Thm 3.2: n=185; p=5; m=2; j=1,,
 N65836,"SDS(484,219,34,[11,44])",Open@e3bf810,none,He-Wu Thm 3.2: n=185; p=5; m=2; j=1,,
@@ -65870,8 +65870,8 @@ N65868,"SDS(484,277,108,[11,44])",Open@e3bf810,none,C5; SelfConjugacyRows part12
 N65869,"SDS(484,277,108,[22,22])",Open@e3bf810,none,C5; SelfConjugacyRows part12,SignedDifferenceSets.SelfConjugacyRows.part12_not_hasSDS,Z8
 N65870,"SDS(484,277,108,[484])",Open@e3bf810,none,C5; SelfConjugacyRows part12,SignedDifferenceSets.SelfConjugacyRows.part12_not_hasSDS,Z8
 N65871,"SDS(484,277,156,[2,242])",Open@e3bf810,none,C21; MaRows part06,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part06,Z24
-N65872,"SDS(484,277,156,[11,44])",Open@e3bf810,open,,,
-N65873,"SDS(484,277,156,[22,22])",Open@e3bf810,open,,,
+N65872,"SDS(484,277,156,[11,44])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N65872.not_hasSDS,
+N65873,"SDS(484,277,156,[22,22])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N65873.not_hasSDS,
 N65874,"SDS(484,277,156,[484])",Open@e3bf810,none,C21; MaRows part06,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part06,Z24
 N65875,"SDS(484,280,40,[2,242])",Open@e3bf810,none,He-Wu Thm 3.2: n=240; p=3; m=2; j=1,,
 N65876,"SDS(484,280,40,[11,44])",Open@e3bf810,none,He-Wu Thm 3.2: n=240; p=3; m=2; j=1,,
@@ -67177,10 +67177,10 @@ N67175,"SDS(486,481,40,[9,54])",Open@e3bf810,open,,,
 N67176,"SDS(486,481,40,[486])",Open@e3bf810,none,C21; MaRows part06,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part06,Z24
 N67177,"SDS(486,481,400,[3,3,3,3,6])",Open@e3bf810,open,,,
 N67178,"SDS(486,481,400,[3,3,3,18])",Open@e3bf810,open,,,
-N67179,"SDS(486,481,400,[3,3,54])",Open@e3bf810,open,,,
+N67179,"SDS(486,481,400,[3,3,54])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N67179.not_hasSDS,
 N67180,"SDS(486,481,400,[3,9,18])",Open@e3bf810,open,,,
 N67181,"SDS(486,481,400,[3,162])",Open@e3bf810,none,C21; MaRows part06,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part06,Z24
-N67182,"SDS(486,481,400,[9,54])",Open@e3bf810,open,,,
+N67182,"SDS(486,481,400,[9,54])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N67182.not_hasSDS,
 N67183,"SDS(486,481,400,[486])",Open@e3bf810,none,C21; MaRows part06,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part06,Z24
 N67184,"SDS(486,484,60,[3,3,3,3,6])",Open@e3bf810,none,He-Wu Thm 3.2: n=424; p=2; m=3; j=1,,
 N67185,"SDS(486,484,60,[3,3,3,18])",Open@e3bf810,none,He-Wu Thm 3.2: n=424; p=2; m=3; j=1,,
