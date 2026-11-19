@@ -40,6 +40,13 @@ experiment records
 (H177–H184) and engine staging (H185–H191); housekeeping (H4, H46, H255–H257); C3x; `understanding.md` rewrite (H176).
 
 **For the user.** (findings outside the backlog; nothing pursued)
+- The refuters' notes for the user collect in the main folder's `scratch/parallel/round2/state.md` (its last section): e.g.
+  H88's possible hand proof for 12 S1 rows, H89's single certificate for N44080/N44099, H91's extended Mann test at w = 2 and
+  Arasu–Xiang 1995 to read for MF's credit, H92's stronger lift test (k ≤ Σ cap(Ỹ)).
+- MF on N45481 needs one point-mass search with the lower bound and exact correlations together (each alone leaves a nontrivial
+  S); N3079 needs the norm test in Lean. Both outside tonight's plan.
+- Throughput tonight is bound by free RAM, not by slots: with both sessions' agents, 6–10 GB stay free, so 2–3 Lean jobs run
+  at once and the watchdog kills a build when free RAM drops under 4 GB (MFRows Part03, SetRows Part02, JoinCosetRows Part08).
 
 **Running (2026-11-19, from 13:17; heartbeat cron 7a985b68 hourly at :23, session-only).**
 - Lean agents (briefs `scratch/w19/<name>-brief.md`, shared rules `scratch/w19/common.md`, progress `scratch/w19/<name>-progress.md`,
@@ -51,8 +58,9 @@ experiment records
 - Reviews recorded today: R51–R56 (round 1 and the rounds' checks), R57 (H89, I25), R58 (H88, S1–S3 joins), R59 (H91, MF),
   R60 (H92, RL/RL2). Set lane `scratch/w19/lane.sh` (queue `scratch/w19/sets-queue.txt`, log `scratch/w19/sets-build.out`).
 - Mine: C50 MF (H128/H144) proved, `MultiplierPartial.lean` built; its tests and 12 rows build in the lane
-  `scratch/mf/queue.txt` → `scratch/mf/build.out` (settle lines `scratch/mf/settle-mf.tsv`). Next free Lean agent: E `rl`
-  (H127/H147, brief `scratch/w19/rl-brief.md`). H140 (S1–S3) waits for Tan Thm 3.4 beyond u = 2 (join has u = 2 only).
+  `scratch/mf/queue.txt` → `scratch/mf/build.out` (settle lines `scratch/mf/settle-mf.tsv`). RL (H127/H147) started by me: `Rigid.lean` (the lemma), `LiftFibre.lean` (the coset search with fibre
+  residuals), `RigidLift.lean` (rows), `solver/rigidrows.py` (plan → `scratch/mf/rl_plan.tsv`); compiling. If an agent frees
+  first, it takes RL from there (brief `scratch/w19/rl-brief.md`). H140 (S1–S3) waits for Tan Thm 3.4 beyond u = 2 (join has u = 2 only).
 - Thawed 13:12: the I25 lattice checks (`scratch/p17/a7/`), the Lean builds of N40420B42.Part01 and N60164.Part06.
 
 **Rules (older, still valid where not replaced above).**
