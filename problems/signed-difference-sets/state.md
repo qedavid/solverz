@@ -40,6 +40,8 @@ experiment records
 (H177–H184) and engine staging (H185–H191); housekeeping (H4, H46, H255–H257); C3x; `understanding.md` rewrite (H176).
 
 **For the user.** (findings outside the backlog; nothing pursued)
+- The ant agent: the ramified coset search (C51) is a general rule, rows outside H137 not explored; the family
+  v = 3p, n = p (and complements) dies uniformly under the cyclic search, a closed-form lemma may settle it.
 - The refuters' notes for the user collect in the main folder's `scratch/parallel/round2/state.md` (its last section): e.g.
   H88's possible hand proof for 12 S1 rows, H89's single certificate for N44080/N44099, H91's extended Mann test at w = 2 and
   Arasu–Xiang 1995 to read for MF's credit, H92's stronger lift test (k ≤ Σ cap(Ỹ)).
@@ -50,8 +52,9 @@ experiment records
 
 **Running (2026-11-19, from 13:17; heartbeat cron 7a985b68 hourly at :23, session-only).**
 - Lean agents (briefs `scratch/w19/<name>-brief.md`, shared rules `scratch/w19/common.md`, progress `scratch/w19/<name>-progress.md`,
-  settle lines `scratch/w19/settle-<name>.tsv`): A `join` (a46373692b5d2b29c: H138, H119, H139), B `ant` (ace1dcc06fd69e4ef: H134,
-  H117, H118, H137), D `lat` (ab624e958bb8c80b5, from 16:02: H116 C24 on quotients + H114 the verified lattice enumerator, for
+  settle lines `scratch/w19/settle-<name>.tsv`): A `join` (a46373692b5d2b29c: H138, H119, H139), B `ant` finished 21:10 (C51 Kronecker descent, C52 cyclic search; 55 rows, 47 settled 20:05; its runners still
+  build A4Rows Part02/05 chains and 21 CycRows rows: settle with each root), F `f3` (a08f510fd436b2ce5, from 21:15:
+  H130/H151 F3's rules B/M1/Z2, H131/H148 the block-program kills; brief `scratch/w19/f3-brief.md`), D `lat` (ab624e958bb8c80b5, from 16:02: H116 C24 on quotients + H114 the verified lattice enumerator, for
   I25's rows). C `tc` finished (C48 complement positivity 65 rows, C49 H2 5 rows; `packSearch` built but its rows exceed kernel
   memory: end list; H124 S8, H122 M2 not started). Resume a stopped one by SendMessage.
 - The orchestrator's refuter round 2 (second session): main folder `scratch/parallel/round2/state.md`.
