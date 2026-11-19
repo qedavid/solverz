@@ -60,9 +60,8 @@ experiment records
   Unblocked for the next free Lean agent, by value: H131/H148 (F3 block program, 23 rows), H135/H156 (Ma tower beyond C46,
   ~9 new rows); H132/H141 wait for H100. Set lane `scratch/w19/lane.sh` (queue `scratch/w19/sets-queue.txt`, log `scratch/w19/sets-build.out`).
 - Mine: C50 MF (H128/H144) proved, `MultiplierPartial.lean` built; its tests and 12 rows build in the lane
-  `scratch/mf/queue.txt` → `scratch/mf/build.out` (settle lines `scratch/mf/settle-mf.tsv`). RL (H127/H147) started by me: `Rigid.lean` (the lemma), `LiftFibre.lean` (the coset search with fibre
-  residuals), `RigidLift.lean` (rows), `solver/rigidrows.py` (plan → `scratch/mf/rl_plan.tsv`); compiling. If an agent frees
-  first, it takes RL from there (brief `scratch/w19/rl-brief.md`). H140 (S1–S3) waits for Tan Thm 3.4 beyond u = 2 (join has u = 2 only).
+  `scratch/mf/queue.txt` → `scratch/mf/build.out` (settle lines `scratch/mf/settle-mf.tsv`). RL (H127/H147): C54 proved in Lean by me (`Rigid`, `LiftFibre`, `RigidLift`); 16 rows in `RigidRows/Part01–09`
+  (same lane), 12 more planned with cap 3·10⁶ (`scratch/mf/rl_plan2.tsv`); N10825 needs RL2. H140 (S1–S3) waits for Tan Thm 3.4 beyond u = 2 (join has u = 2 only).
 - Thawed 13:12: the I25 lattice checks (`scratch/p17/a7/`), the Lean builds of N40420B42.Part01 and N60164.Part06.
 
 **Rules (older, still valid where not replaced above).**
