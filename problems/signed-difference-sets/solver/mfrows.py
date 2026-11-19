@@ -16,6 +16,7 @@ import sys
 from pathlib import Path
 
 import a7rows
+import slicemods
 from a7rows import Search, cost, lean_int, lean_list, split, wrap
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -242,6 +243,7 @@ set_option Elab.async false
 end SignedDifferenceSets.MFRows
 """
         path.write_text(text, encoding="utf-8", newline="\n")
+        slicemods.split(path)
         for g in part:
             settle.append(f"{g['nid']}\tnone\tC50 (MF: the partial multiplier theorem on a quotient, F2; Review R59); "
                           f"checked in Lean, MFRows Part{num:02d}\tSignedDifferenceSets.MFRows."

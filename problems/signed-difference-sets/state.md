@@ -35,7 +35,9 @@ Part86–137 (H2) and P3's halved rows (H3); I25's A7 parts 02–24 and N44080/N
 P8 (H60); C19x's E10/E11-only rows (H59); v = 256 set checks that run long; any row above ~10 min of kernel; `packSearch` rows (H121/H142: a part of 8 rows needs 9.5 GB; split per subtree first); H124 S8
 (agent C: weeks of theory) and H122 M2 (~150 lines; N15130 at 2.2·10⁹ nodes is out of reach); C47's N49202 (10 of 16 parts left) and N26085 (31 of 32 parts left; restart
 `sh scratch/c15x/chain_run_<id>.sh <id> <16|32>`); C50's long rows (N11613, N21482, N21489, N39823, N39838, N51500: coset
-search > 3·10⁶ nodes, `scratch/mf/long.tsv`) and N45481 (needs the lower bound and exact correlations in one point-mass search);
+search > 3·10⁶ nodes, `scratch/mf/long.tsv`) and N45481 (needs the lower bound and exact correlations in one point-mass search); RL's `RigidRows` Parts 08–17
+(8 rows, 1.2–3.7 h of kernel each, built as slice modules: `scratch/mf/queue.txt` order) and its rows N6009, N6012,
+N27273, N27277, N27278 (2.5–5.5·10⁶ nodes, `scratch/mf/rl_long2.tsv`);
 experiment records
 (H177–H184) and engine staging (H185–H191); housekeeping (H4, H46, H255–H257); C3x; `understanding.md` rewrite (H176).
 

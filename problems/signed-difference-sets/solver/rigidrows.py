@@ -15,6 +15,7 @@ import re
 import sys
 from pathlib import Path
 
+import slicemods
 from a7rows import (Search, cycles, digits, insertion_sort, keep_n, lean_int, lean_list, mm_n,
                     ndist, number, span_n, wrap)
 from orbitrows import generator
@@ -308,6 +309,7 @@ def write(plan_path, first, long_path):
                 "open LiftFibre\n\nset_option maxRecDepth 100000\n\n-- one kernel check at a time\n"
                 "set_option Elab.async false\n\n" + "\n".join(body) + "\nend SignedDifferenceSets.RigidRows\n")
         path.write_text(text, encoding="utf-8", newline="\n")
+        slicemods.split(path)
         print(f"Part{num:02d}: {len(part)} rows")
     (ROOT / "scratch" / "mf" / "settle-rl.tsv").write_text("".join(x + "\n" for x in settle), encoding="utf-8",
                                                           newline="\n")
