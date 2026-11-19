@@ -1,6 +1,7 @@
 # Journal
 
 ## 2026-11-19
+- 16:16 Settled 224 rows (`scratch/settle/batch5-safe.tsv`): 163 `exists` by the rounds' sets (objects O108–O524, Lean `SetRows`, `solver/setrows.py`; each set checked exactly in Python and by `checkSet` in the kernel), 61 `none` by C48 (complement positivity, `ComplementRows`) and C49 (H2, `TwoTorsionRows`), [R55](reviews/R55.md); 9 more rows already `none` gain C48's evidence. Root build `--wfail` 16:06; axioms standard. C48, C49 verified. Table 92.43% (none 64,809, exists 392, open 5,342)
 - 13:28 Settled 96 rows none (`scratch/settle/batch4-safe.tsv`): C46 77 (`MaCosetCountRows`, [R51](reviews/R51.md)), C41 10, C36 8, C43 1 (N758). Root build `--wfail` 13:22 with MaCosetCounts, its six parts and tests and the rows built since; axioms standard (C46's 78 theorems; `scratch/settle/axioms4.out`). C46 verified. Table 92.11% (none 64,748, exists 229, open 5,566)
 
 ## 2026-11-11
