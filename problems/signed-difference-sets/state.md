@@ -37,6 +37,13 @@ P8 (H60); C19x's E10/E11-only rows (H59); v = 256 set checks that run long; any 
 
 **For the user.** (findings outside the backlog; nothing pursued)
 
+**Running (2026-11-19, from 13:17; heartbeat cron 7a985b68 hourly at :23, session-only).**
+- Lean agents (briefs `scratch/w19/<name>-brief.md`, shared rules `scratch/w19/common.md`, progress `scratch/w19/<name>-progress.md`,
+  settle lines `scratch/w19/settle-<name>.tsv`): A `join` (a46373692b5d2b29c: H138, H119, H139), B `ant` (ace1dcc06fd69e4ef: H134,
+  H117, H118, H137), C `tc` (ab094c03bef054b3b: H123, H120, H121, H124, H122, then H114). Resume a stopped one by SendMessage.
+- The orchestrator's refuter round 2 (second session): main folder `scratch/parallel/round2/state.md`.
+- Thawed 13:12: the I25 lattice checks (`scratch/p17/a7/`), the Lean builds of N40420B42.Part01 and N60164.Part06.
+
 **Rules (older, still valid where not replaced above).**
 - **NO NEW IDEATORS.** A request for one goes with its reason under "Needs the user"; the user decides.
 - Ideas that come up as a by-product of the work go into `ideas/` with a kill test; work them only if they fit the plan's work, otherwise list them for the user.
