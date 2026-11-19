@@ -34,7 +34,9 @@ merge missed), 2,631 undecided (not ours). Table 92.43% settled (none 64,809, ex
 Part86–137 (H2) and P3's halved rows (H3); I25's A7 parts 02–24 and N44080/N44099 (H9, ~30 h + 2 × 12 h); the 10M-node rows (H7);
 P8 (H60); C19x's E10/E11-only rows (H59); v = 256 set checks that run long; any row above ~10 min of kernel; `packSearch` rows (H121/H142: a part of 8 rows needs 9.5 GB; split per subtree first); H124 S8
 (agent C: weeks of theory) and H122 M2 (~150 lines; N15130 at 2.2·10⁹ nodes is out of reach); C47's N49202 (10 of 16 parts left) and N26085 (31 of 32 parts left; restart
-`sh scratch/c15x/chain_run_<id>.sh <id> <16|32>`); experiment records
+`sh scratch/c15x/chain_run_<id>.sh <id> <16|32>`); C50's long rows (N11613, N21482, N21489, N39823, N39838, N51500: coset
+search > 3·10⁶ nodes, `scratch/mf/long.tsv`) and N45481 (needs the lower bound and exact correlations in one point-mass search);
+experiment records
 (H177–H184) and engine staging (H185–H191); housekeeping (H4, H46, H255–H257); C3x; `understanding.md` rewrite (H176).
 
 **For the user.** (findings outside the backlog; nothing pursued)
@@ -46,8 +48,11 @@ P8 (H60); C19x's E10/E11-only rows (H59); v = 256 set checks that run long; any 
   I25's rows). C `tc` finished (C48 complement positivity 65 rows, C49 H2 5 rows; `packSearch` built but its rows exceed kernel
   memory: end list; H124 S8, H122 M2 not started). Resume a stopped one by SendMessage.
 - The orchestrator's refuter round 2 (second session): main folder `scratch/parallel/round2/state.md`.
-- Reviews recorded today: R51–R56 (round 1 and the rounds' checks), R57 (H89, I25). Unblocked: H116 (C24 on quotients; the next
-  free Lean agent), H9. Set lane `scratch/w19/lane.sh` (queue `scratch/w19/sets-queue.txt`, log `scratch/w19/sets-build.out`).
+- Reviews recorded today: R51–R56 (round 1 and the rounds' checks), R57 (H89, I25), R58 (H88, S1–S3 joins), R59 (H91, MF),
+  R60 (H92, RL/RL2). Set lane `scratch/w19/lane.sh` (queue `scratch/w19/sets-queue.txt`, log `scratch/w19/sets-build.out`).
+- Mine: C50 MF (H128/H144) proved, `MultiplierPartial.lean` built; its tests and 12 rows build in the lane
+  `scratch/mf/queue.txt` → `scratch/mf/build.out` (settle lines `scratch/mf/settle-mf.tsv`). Next free Lean agent: E `rl`
+  (H127/H147, brief `scratch/w19/rl-brief.md`). H140 (S1–S3) waits for Tan Thm 3.4 beyond u = 2 (join has u = 2 only).
 - Thawed 13:12: the I25 lattice checks (`scratch/p17/a7/`), the Lean builds of N40420B42.Part01 and N60164.Part06.
 
 **Rules (older, still valid where not replaced above).**
