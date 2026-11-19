@@ -3,7 +3,7 @@
 **Focus (the user, 2026-11-19).** Record and check in Lean what the rounds decided in exploration: the baseline for the paper P2.
 Backlog: the hand-over (main folder `problems/signed-difference-sets/scratch/handover/`: `summary.md`, `inventory.md`/`.tsv`, items
 H1–H271, rows in `rows/H<n>.tsv`); about 3,087 open rows decided in exploration (2,615 none, 416 sets + N7891, 56 tomography rows the
-merge missed), 2,631 undecided (not ours). Table 92.64% settled (none 64,899, exists 452, open 5,192; 2026-11-19 20:05). Unsupervised overnight from
+merge missed), 2,631 undecided (not ours). Table 92.76% settled (none 64,919, exists 518, open 5,106; 2026-11-19 22:21). Unsupervised overnight from
 13:12: never stop until everything below has finished.
 
 **Rules of this backlog (the user, 2026-11-19).**

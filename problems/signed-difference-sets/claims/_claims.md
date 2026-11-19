@@ -50,8 +50,8 @@
 | [C47](C47.md) | The mod-q split with exact relations: per branch, relations exact over ℤ force the orbit vector constant | C9, C24 | verified | `not_hasSDS_of_modQ` | — |
 | [C48](C48.md) | Complement positivity: Σ(1 − D)(1 − D′) = v − 2σ + λ, involution parity, pair and coset bounds | C3 | verified | `CompRow.not_hasSDS` | — |
 | [C49](C49.md) | No (256, 246, 182) SDS on a group of 2-rank ≥ 4 | C3 | verified | `TwoTorsion.not_hasSDS` | — |
-| [C50](C50.md) | MF: the partial multiplier theorem on a quotient (n₁ ∣ n, a point-mass certificate for S) | C3, C9, C10 | proved | `not_hasSDS_of_mfRow` | — |
+| [C50](C50.md) | MF: the partial multiplier theorem on a quotient (n₁ ∣ n, a point-mass certificate for S) | C3, C9, C10 | verified | `not_hasSDS_of_mfRow` | — |
 | [C51](C51.md) | Kronecker descent: multiplier-fixed coset sums on a ramified prime quotient | C3, C10, C27 | verified | `not_hasSDS_of_rcosetRow` | — |
 | [C52](C52.md) | The spectral decision on a cyclic group (A3) as a kernel search, level by level | C3, C7, C51 | verified | `not_hasSDS_of_cycSearch` | — |
 | [C53](C53.md) | Channels of order 2 (Tan 2018 Thm 3.4, u = 2): rows with no channel | C3, C9, C10 | verified | `not_hasSDS_of_twistRow` | — |
-| [C54](C54.md) | RL: the image on a self-conjugate quotient with n = q² is rigid, b + εq[h]; its lift has no vector with those fibre sums | C3, C5, C9, C10, C23 | proved | `not_hasSDS_of_rigidRow` | — |
+| [C54](C54.md) | RL: the image on a self-conjugate quotient with n = q² is rigid, b + εq[h]; its lift has no vector with those fibre sums | C3, C5, C9, C10, C23 | verified | `not_hasSDS_of_rigidRow` | — |
