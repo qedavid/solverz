@@ -42,6 +42,8 @@ experiment records
 (H177–H184) and engine staging (H185–H191); housekeeping (H4, H46, H255–H257); C3x; `understanding.md` rewrite (H176).
 
 **For the user.** (findings outside the backlog; nothing pursued)
+- R66 (H97): W2 (Wilbrink at p = 2) also kills 8 open rows outside its 9 (not pursued). R67 (H192): the N63320
+  table correction is supported (Gordon's set lives on C₅ × C₉₅); a correction for the user to approve.
 - The ant agent: the ramified coset search (C51) is a general rule, rows outside H137 not explored; the family
   v = 3p, n = p (and complements) dies uniformly under the cyclic search, a closed-form lemma may settle it.
 - The refuters' notes for the user collect in the main folder's `scratch/parallel/round2/state.md` (its last section): e.g.
@@ -62,10 +64,10 @@ experiment records
 - The orchestrator's refuter round 2 (second session): main folder `scratch/parallel/round2/state.md`.
 - Reviews recorded today: R51–R56 (round 1 and the rounds' checks), R57 (H89, I25), R58 (H88, S1–S3 joins), R59 (H91, MF),
   R60 (H92, RL/RL2), R61 (H90, O3's tower), R62 (H95, F3's block program), R63 (H99, I24's Ma tower), R64 (H94, F3's rules B/M1/Z2),
-  R65 (H93, F1's Theorem G).
+  R65 (H93, F1's Theorem G), R66 (H97, W2 and PZ), R67 (H96/H192, F4's index-q reduction).
   Unblocked for the next free Lean agent, by value: H131/H148 (F3 block program, 23 rows; needs F3's rigidity theorem),
-  H130/H151 (F3's rules B/M1/Z2, 16 rows), H129/H149 (Theorem G and inertia descent, 14 rows), H135/H156 (Ma tower beyond
-  C46, ~9 new rows); H132/H141 wait for H100. Set lane `scratch/w19/lane.sh` (queue `scratch/w19/sets-queue.txt`, log `scratch/w19/sets-build.out`).
+  H129/H149 (Theorem G and inertia descent, 14 rows), H126/H153 (W2 and PZ, 9 rows), H133/H152 (index-q reduction,
+  8 rows), H135/H156 (Ma tower beyond C46, ~9 new rows); H132/H141 wait for H100. (H130/H131 are with agent F.) Set lane `scratch/w19/lane.sh` (queue `scratch/w19/sets-queue.txt`, log `scratch/w19/sets-build.out`).
 - Mine: C50 MF (H128/H144) proved, `MultiplierPartial.lean` built; its tests and 12 rows build in the lane
   `scratch/mf/queue.txt` → `scratch/mf/build.out` (settle lines `scratch/mf/settle-mf.tsv`). RL (H127/H147): C54 proved in Lean by me (`Rigid`, `LiftFibre` in ℕ, `RigidLift` with one tracked fibre per cycle);
   16 rows in `RigidRows/Part01–13` (slices of 2,000 nodes, ≈ 6 h of kernel; same lane); the other 12 are being planned
