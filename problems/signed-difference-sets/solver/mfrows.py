@@ -15,12 +15,14 @@ import re
 import sys
 from pathlib import Path
 
+import a7rows
 from a7rows import Search, cost, lean_int, lean_list, split, wrap
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT_DIR = ROOT / "lean" / "SignedDifferenceSets" / "MFRows"
 KEY = re.compile(r"SDS\((\d+),(\d+),(-?\d+),\[([\d,]+)\]\)")
-NODE_CAP = 45_000      # node equivalents per declaration (a7rows.py)
+NODE_CAP = 15_000      # node equivalents per declaration (45k peaked 7–9 GB on Z221; 15k ~4 GB)
+a7rows.NODE_CAP = NODE_CAP
 PART_CAP = 600_000     # node equivalents per part file
 LONG_CAP = 3_000_000   # rows above this go to the long list
 # id: MF quotient ds and search quotient es (aligned with the key's factors), n₁, t, t'
@@ -232,6 +234,9 @@ public import SignedDifferenceSets.MultiplierPartial
 namespace SignedDifferenceSets.MFRows
 
 set_option maxRecDepth 100000
+
+-- one kernel check at a time
+set_option Elab.async false
 
 {body}
 end SignedDifferenceSets.MFRows

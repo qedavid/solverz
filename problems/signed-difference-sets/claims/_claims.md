@@ -47,7 +47,10 @@
 | [C44](C44.md) | Line tomography when n = p²: line contractions constant mod p, so p ∣ q + 1 is needed (s = pq) | C41, C3 | verified | `not_hasSDS_sq`, `not_hasSDS_grp_sq` | — |
 | [C45](C45.md) | The Z_2-twist of a self-conjugate quotient: N1575 (90, 18, 2) and N1593 (90, 72, 8) | C5, C3, C42 | verified | `not_hasSDS_90_18_2`, `not_hasSDS_90_72_8` | — |
 | [C46](C46.md) | Coset-type counts on a Ma quotient: per-coset defects sum to (p − 1)n; an LP Farkas certificate kills | C21, C3, C1 | verified | `IsSDS.false_of_cosetWeights`, `MaCosetCert.not_hasSDS` | — |
-| [C47](C47.md) | The mod-q split with exact relations: per branch, relations exact over ℤ force the orbit vector constant | C9, C24 | proved | `not_hasSDS_of_modQ` | — |
+| [C47](C47.md) | The mod-q split with exact relations: per branch, relations exact over ℤ force the orbit vector constant | C9, C24 | verified | `not_hasSDS_of_modQ` | — |
 | [C48](C48.md) | Complement positivity: Σ(1 − D)(1 − D′) = v − 2σ + λ, involution parity, pair and coset bounds | C3 | verified | `CompRow.not_hasSDS` | — |
 | [C49](C49.md) | No (256, 246, 182) SDS on a group of 2-rank ≥ 4 | C3 | verified | `TwoTorsion.not_hasSDS` | — |
 | [C50](C50.md) | MF: the partial multiplier theorem on a quotient (n₁ ∣ n, a point-mass certificate for S) | C3, C9, C10 | proved | `not_hasSDS_of_mfRow` | — |
+| [C51](C51.md) | Kronecker descent: multiplier-fixed coset sums on a ramified prime quotient | C3, C10, C27 | verified | `not_hasSDS_of_rcosetRow` | — |
+| [C52](C52.md) | The spectral decision on a cyclic group (A3) as a kernel search, level by level | C3, C7, C51 | verified | `not_hasSDS_of_cycSearch` | — |
+| [C53](C53.md) | Channels of order 2 (Tan 2018 Thm 3.4, u = 2): rows with no channel | C3, C9, C10 | verified | `not_hasSDS_of_twistRow` | — |
