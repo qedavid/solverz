@@ -62,3 +62,4 @@
 | [C59](C59.md) | Wilbrink at p = 2: n ≡ 2 (mod 4), gcd(v, n) = 1 and 2 a multiplier force k = (v ± 1)/2 | C9 | verified | `IsSDS.wilbrink_two` | — |
 | [C60](C60.md) | Planar zeros: a planar zero set with an order-3 multiplier action and 3 ∤ d repeats a difference | C8, C9 | verified | `IsSDS.false_of_planarZeros` | — |
 | [C61](C61.md) | F3's block program on a quotient: the congruence mod 2^(a+2) leaves classes of order ≤ 4, and no exact cover of the fibres | C3, C57 | proved | `not_hasSDS_of_quot`, `not_hasSDS_of_quotRes` | — |
+| [C62](C62.md) | The mod-q split on multiplier orbits, closed by an integer lattice enumeration | C9, C24, C47, C55 | proved | `not_hasSDS_of_orbLat` | — |
