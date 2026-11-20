@@ -60,7 +60,7 @@ Tan's Thm 3.4 for u ≥ 3, 336 H139 rows, weeks; the order-2 join for |U| ≥ 4,
 **Running (2026-11-20, resumed 12:20).**
 - Lean agents (briefs `scratch/w19/<name>-brief.md`, shared rules `scratch/w19/common.md`, progress `scratch/w19/<name>-progress.md`,
   settle lines `scratch/w19/settle-<name>.tsv`):
-  F `f3` (a08f510fd436b2ce5, resumed 12:20: H130/H151 F3's rules; `FibreBlock` built, `FibreRules` and the row files next),
+  J `f3b` (from 14:55: H148 F3's block-program quotient rows and N38249; brief `scratch/w19/f3b-brief.md`); F `f3` finished 14:50 (C57 verified, 13 rows settled),
   G `tower` (a693e72c22cff444b, resumed 12:20: the self-conjugate value model, ~20 rows of H141/H100; `SelfConjValue.lean`
   next; the other ~68 rows need certified value lists: for the user), I `orb` (from 14:36: H136 the search round's lattice closing on multiplier orbits, ~840 rows; brief `scratch/w19/orb-brief.md`).
   H `thg` finished 14:30: C56 verified, 45 rows settled; long list N44187, N36167, N4042 (`scratch/w19/thg-progress.md`).

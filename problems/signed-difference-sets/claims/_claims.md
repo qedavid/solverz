@@ -57,3 +57,4 @@
 | [C54](C54.md) | RL: the image on a self-conjugate quotient with n = q² is rigid, b + εq[h]; its lift has no vector with those fibre sums | C3, C5, C9, C10, C23 | verified | `not_hasSDS_of_rigidRow` | — |
 | [C55](C55.md) | The mod-q split on a quotient (C24 from the demands), each branch closed by a verified Fincke–Pohst enumeration | C3, C24 | verified | `not_hasSDS_of_quot` | — |
 | [C56](C56.md) | The inertia rule at a = 1: no integer function on Z_(pe) with autocorrelation p·[g = 0] + μ | C3, C51 | verified | `not_hasSDS_of_inertiaRow` | — |
+| [C57](C57.md) | F3's block structure from Ma's divisibility (one fibre, one coset, one sign) and its rules B, M1, Z2 | C3, C5, C48 | verified | `false_of_blocking`, `false_of_mass`, `false_of_count3` | — |

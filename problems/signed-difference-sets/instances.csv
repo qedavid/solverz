@@ -11455,9 +11455,9 @@ N11453,"SDS(216,165,84,[2,2,54])",Open@e3bf810,none,C21; MaRows part02,SignedDif
 N11454,"SDS(216,165,84,[2,6,18])",Open@e3bf810,none,C21; MaRows part02,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02,Z24
 N11455,"SDS(216,165,84,[2,108])",Open@e3bf810,none,C21; MaRows part02,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02,Z24
 N11456,"SDS(216,165,84,[3,3,24])",Open@e3bf810,open,,,
-N11457,"SDS(216,165,84,[3,6,12])",Open@e3bf810,open,,,
+N11457,"SDS(216,165,84,[3,6,12])",Open@e3bf810,none,"F3 rule Z2 rows by class count on U = Z3^3: Parseval per fibre, eta = 1 and 27 | 18 + 9N on plain fibres, zero-free special fibre owns none; 13 classes > |V| + 2 (FibreCount.false_of_count3)",SignedDifferenceSets.FibreRows.Count.N11457.not_hasSDS,
 N11458,"SDS(216,165,84,[3,72])",Open@e3bf810,open,,,
-N11459,"SDS(216,165,84,[6,6,6])",Open@e3bf810,open,,,
+N11459,"SDS(216,165,84,[6,6,6])",Open@e3bf810,none,"F3 rule Z2 rows by class count on U = Z3^3: Parseval per fibre, eta = 1 and 27 | 18 + 9N on plain fibres, zero-free special fibre owns none; 13 classes > |V| + 2 (FibreCount.false_of_count3)",SignedDifferenceSets.FibreRows.Count.N11459.not_hasSDS,
 N11460,"SDS(216,165,84,[6,36])",Open@e3bf810,none,C21; MaRows part02,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02,Z24
 N11461,"SDS(216,165,84,[216])",Open@e3bf810,none,C21; MaRows part02,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02,Z24
 N11462,"SDS(216,169,24,[2,2,54])",Open@e3bf810,none,He-Wu Thm 3.2: n=145; p=5; m=2; j=1,,
@@ -19343,7 +19343,7 @@ N19341,"SDS(270,182,38,[270])",Open@e3bf810,none,C21; MaRows part03,SignedDiffer
 N19342,"SDS(270,185,16,[3,3,30])",Open@e3bf810,open,,,
 N19343,"SDS(270,185,16,[3,90])",Open@e3bf810,open,,,
 N19344,"SDS(270,185,16,[270])",Open@e3bf810,none,C27; UnramifiedRows,SignedDifferenceSets.unramifiedRows2_not_hasSDS,Z30
-N19345,"SDS(270,189,108,[3,3,30])",Open@e3bf810,open,,,
+N19345,"SDS(270,189,108,[3,3,30])",Open@e3bf810,none,"F3 rule Z2 rows by class count on U = Z3^3: Parseval per fibre, eta = 1 and 27 | 18 + 9N on plain fibres, zero-free special fibre owns none; 13 classes > |V| + 2 (FibreCount.false_of_count3)",SignedDifferenceSets.FibreRows.Count.N19345.not_hasSDS,
 N19346,"SDS(270,189,108,[3,90])",Open@e3bf810,none,C21; MaRows part03,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03,Z24
 N19347,"SDS(270,189,108,[270])",Open@e3bf810,none,C21; MaRows part03,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03,Z24
 N19348,"SDS(270,191,2,[3,3,30])",Open@e3bf810,none,He-Wu Thm 3.2: n=189; p=3; m=2; j=1,,
@@ -41268,13 +41268,13 @@ N41266,"SDS(384,372,308,[2,2,2,2,2,12])",Open@e3bf810,none,C48 (complement posit
 N41267,"SDS(384,372,308,[2,2,2,2,24])",Open@e3bf810,none,C48 (complement positivity); ComplementRows,SignedDifferenceSets.ComplementRows.N41267.not_hasSDS,
 N41268,"SDS(384,372,308,[2,2,2,4,12])",Open@e3bf810,none,C48 (complement positivity); ComplementRows,SignedDifferenceSets.ComplementRows.N41268.not_hasSDS,
 N41269,"SDS(384,372,308,[2,2,2,48])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N41269.not_hasSDS,
-N41270,"SDS(384,372,308,[2,2,4,24])",Open@e3bf810,open,,,
+N41270,"SDS(384,372,308,[2,2,4,24])",Open@e3bf810,none,"F3 rule M1: block lemma on all cyclic quotients of U (|U| = 128), exact inversion; the special fibre of 1 - D (mass 8) is constant on its support and closed under its differences, so a difference has weight >= 8 > mu = 4 (FibreData.not_hasSDS_of_mass)",SignedDifferenceSets.FibreRows.Mass.N41270.not_hasSDS,
 N41271,"SDS(384,372,308,[2,2,96])",Open@e3bf810,none,C36 (divided contraction two levels below a Ma quotient); MaDivided2Rows,SignedDifferenceSets.MaDivided2Rows.N41271.not_hasSDS,
-N41272,"SDS(384,372,308,[2,4,4,12])",Open@e3bf810,open,,,
+N41272,"SDS(384,372,308,[2,4,4,12])",Open@e3bf810,none,"F3 rule M1: block lemma on all cyclic quotients of U (|U| = 128), exact inversion; the special fibre of 1 - D (mass 8) is constant on its support and closed under its differences, so a difference has weight >= 8 > mu = 4 (FibreData.not_hasSDS_of_mass)",SignedDifferenceSets.FibreRows.Mass.N41272.not_hasSDS,
 N41273,"SDS(384,372,308,[2,4,48])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N41273.not_hasSDS,
 N41274,"SDS(384,372,308,[2,8,24])",Open@e3bf810,open,,,
 N41275,"SDS(384,372,308,[2,192])",Open@e3bf810,none,C21; MaRows part04,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part04,Z24
-N41276,"SDS(384,372,308,[4,4,24])",Open@e3bf810,open,,,
+N41276,"SDS(384,372,308,[4,4,24])",Open@e3bf810,none,"F3 rule M1: block lemma on all cyclic quotients of U (|U| = 128), exact inversion; the special fibre of 1 - D (mass 8) is constant on its support and closed under its differences, so a difference has weight >= 8 > mu = 4 (FibreData.not_hasSDS_of_mass)",SignedDifferenceSets.FibreRows.Mass.N41276.not_hasSDS,
 N41277,"SDS(384,372,308,[4,96])",Open@e3bf810,none,C36 (divided contraction two levels below a Ma quotient); MaDivided2Rows,SignedDifferenceSets.MaDivided2Rows.N41277.not_hasSDS,
 N41278,"SDS(384,372,308,[8,48])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N41278.not_hasSDS,
 N41279,"SDS(384,372,308,[384])",Open@e3bf810,none,C21; MaRows part04,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part04,Z24
@@ -45730,9 +45730,9 @@ N45728,"SDS(405,85,9,[3,135])",Open@e3bf810,none,He-Wu Thm 3.2: n=76; p=19; m=5;
 N45729,"SDS(405,85,9,[9,45])",Open@e3bf810,none,He-Wu Thm 3.2: n=76; p=19; m=5; j=1,,
 N45730,"SDS(405,85,9,[405])",Open@e3bf810,none,He-Wu Thm 3.2: n=76; p=19; m=5; j=1,,
 N45731,"SDS(405,88,7,[3,3,3,15])",Open@e3bf810,open,,,
-N45732,"SDS(405,88,7,[3,3,45])",Open@e3bf810,open,,,
+N45732,"SDS(405,88,7,[3,3,45])",Open@e3bf810,none,"F3 rule B: block lemma on the 7 classes of Q = Z3 x Z9, inversion mod 27, 5 fibres own 4 order-3 classes (FibreData.not_hasSDS_of_blocking)",SignedDifferenceSets.FibreRows.Blocking.N45732.not_hasSDS,
 N45733,"SDS(405,88,7,[3,135])",Open@e3bf810,none,C21; MaRows part05,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05,Z24
-N45734,"SDS(405,88,7,[9,45])",Open@e3bf810,open,,,
+N45734,"SDS(405,88,7,[9,45])",Open@e3bf810,none,"F3 rule B: block lemma on the 7 classes of Q = Z3 x Z9, inversion mod 27, 5 fibres own 4 order-3 classes (FibreData.not_hasSDS_of_blocking)",SignedDifferenceSets.FibreRows.Blocking.N45734.not_hasSDS,
 N45735,"SDS(405,88,7,[405])",Open@e3bf810,none,C21; MaRows part05,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05,Z24
 N45736,"SDS(405,92,2,[3,3,3,15])",Open@e3bf810,none,He-Wu Thm 3.2: n=90; p=2; m=3; j=1,,
 N45737,"SDS(405,92,2,[3,3,45])",Open@e3bf810,none,He-Wu Thm 3.2: n=90; p=2; m=3; j=1,,
@@ -45745,9 +45745,9 @@ N45743,"SDS(405,96,5,[3,135])",Open@e3bf810,none,He-Wu Thm 3.2: n=91; p=7; m=5; 
 N45744,"SDS(405,96,5,[9,45])",Open@e3bf810,none,He-Wu Thm 3.2: n=91; p=7; m=5; j=2,,
 N45745,"SDS(405,96,5,[405])",Open@e3bf810,none,He-Wu Thm 3.2: n=91; p=7; m=5; j=2,,
 N45746,"SDS(405,97,16,[3,3,3,15])",Open@e3bf810,open,,,
-N45747,"SDS(405,97,16,[3,3,45])",Open@e3bf810,open,,,
+N45747,"SDS(405,97,16,[3,3,45])",Open@e3bf810,none,"F3 rule B: block lemma on the 7 classes of Q = Z3 x Z9, inversion mod 27, 5 fibres own 4 order-3 classes (FibreData.not_hasSDS_of_blocking)",SignedDifferenceSets.FibreRows.Blocking.N45747.not_hasSDS,
 N45748,"SDS(405,97,16,[3,135])",Open@e3bf810,none,C21; MaRows part05,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05,Z24
-N45749,"SDS(405,97,16,[9,45])",Open@e3bf810,open,,,
+N45749,"SDS(405,97,16,[9,45])",Open@e3bf810,none,"F3 rule B: block lemma on the 7 classes of Q = Z3 x Z9, inversion mod 27, 5 fibres own 4 order-3 classes (FibreData.not_hasSDS_of_blocking)",SignedDifferenceSets.FibreRows.Blocking.N45749.not_hasSDS,
 N45750,"SDS(405,97,16,[405])",Open@e3bf810,none,C21; MaRows part05,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05,Z24
 N45751,"SDS(405,105,24,[3,3,3,15])",Open@e3bf810,open,,,
 N45752,"SDS(405,105,24,[3,3,45])",Open@e3bf810,open,,,
@@ -67175,10 +67175,10 @@ N67173,"SDS(486,481,40,[3,9,18])",Open@e3bf810,open,,,
 N67174,"SDS(486,481,40,[3,162])",Open@e3bf810,none,C35 (field descent along a chain); FieldDescentChainRows,SignedDifferenceSets.fieldDescentChainRows_not_hasSDS,
 N67175,"SDS(486,481,40,[9,54])",Open@e3bf810,open,,,
 N67176,"SDS(486,481,40,[486])",Open@e3bf810,none,C21; MaRows part06,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part06,Z24
-N67177,"SDS(486,481,400,[3,3,3,3,6])",Open@e3bf810,open,,,
-N67178,"SDS(486,481,400,[3,3,3,18])",Open@e3bf810,open,,,
+N67177,"SDS(486,481,400,[3,3,3,3,6])",Open@e3bf810,none,"F3 rule Z2 by parity on U of order 243: block lemma, exact inversion, Parseval puts z_A in {0,2,4}; zero parity of prim and the bracket at a - b (FibreParity.false_of_parity243)",SignedDifferenceSets.FibreRows.Parity.N67177.not_hasSDS,
+N67178,"SDS(486,481,400,[3,3,3,18])",Open@e3bf810,none,"F3 rule Z2 by parity on U of order 243: block lemma, exact inversion, Parseval puts z_A in {0,2,4}; zero parity of prim and the bracket at a - b (FibreParity.false_of_parity243)",SignedDifferenceSets.FibreRows.Parity.N67178.not_hasSDS,
 N67179,"SDS(486,481,400,[3,3,54])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N67179.not_hasSDS,
-N67180,"SDS(486,481,400,[3,9,18])",Open@e3bf810,open,,,
+N67180,"SDS(486,481,400,[3,9,18])",Open@e3bf810,none,"F3 rule Z2 by parity on U of order 243: block lemma, exact inversion, Parseval puts z_A in {0,2,4}; zero parity of prim and the bracket at a - b (FibreParity.false_of_parity243)",SignedDifferenceSets.FibreRows.Parity.N67180.not_hasSDS,
 N67181,"SDS(486,481,400,[3,162])",Open@e3bf810,none,C21; MaRows part06,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part06,Z24
 N67182,"SDS(486,481,400,[9,54])",Open@e3bf810,none,C46 (coset-type counts on a Ma quotient); MaCosetCountRows,SignedDifferenceSets.MaCosetCountRows.N67182.not_hasSDS,
 N67183,"SDS(486,481,400,[486])",Open@e3bf810,none,C21; MaRows part06,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part06,Z24
