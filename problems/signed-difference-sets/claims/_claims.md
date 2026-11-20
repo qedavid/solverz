@@ -55,4 +55,4 @@
 | [C52](C52.md) | The spectral decision on a cyclic group (A3) as a kernel search, level by level | C3, C7, C51 | verified | `not_hasSDS_of_cycSearch` | — |
 | [C53](C53.md) | Channels of order 2 (Tan 2018 Thm 3.4, u = 2): rows with no channel | C3, C9, C10 | verified | `not_hasSDS_of_twistRow` | — |
 | [C54](C54.md) | RL: the image on a self-conjugate quotient with n = q² is rigid, b + εq[h]; its lift has no vector with those fibre sums | C3, C5, C9, C10, C23 | verified | `not_hasSDS_of_rigidRow` | — |
-| [C55](C55.md) | The mod-q split on a quotient (C24 from the demands), each branch closed by a verified Fincke–Pohst enumeration | C3, C24 | proved | `not_hasSDS_of_quot` | — |
+| [C55](C55.md) | The mod-q split on a quotient (C24 from the demands), each branch closed by a verified Fincke–Pohst enumeration | C3, C24 | verified | `not_hasSDS_of_quot` | — |

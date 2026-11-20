@@ -1,5 +1,9 @@
 # Journal
 
+## 2026-11-20
+
+- 13:54 Root build `--wfail` clean (27 modules added: C53's ChannelJoin and Part04, C55's QuotSplit, Fincke, tests and Part26, 10 set parts, JoinCosetRows Part30 slices, MFRows Part03 slices); axioms standard on 32 rows; settled 32: 30 sets `exists` (SetRows), N3025 `none` (C55, now verified), N6802 `none` (C53). Table 92.81%. `Tests.ChannelJoin` left out of the root: stale, its last build failed (`ring`).
+
 ## 2026-11-19
 - 22:54 Settled N20961 none by C38 ([R70](reviews/R70.md) SURVIVES; in the root since 2026-11-10; axioms standard). Table 92.76%
 - 22:21 Settled 86 rows (`scratch/w19/round2213-safe.tsv`): 66 `exists` by the rounds' sets (`SetRows`), 20 `none`: C50 8 (MF, `MFRows` Part01–02), C52 6 (`CycRows`), C54 4 (RL, `RigidRows` Part01), C10 2 (`A4Rows`). Root build `--wfail` 22:13 with 48 modules added (C54's Rigid, LiftFibre, RigidLift and tests, MF's tests and parts, the ant agent's chains, 22 set modules); axioms standard on all 86 (planted control caught). C50 and C54 verified. Table 92.76% (none 64,919, exists 518, open 5,106)
