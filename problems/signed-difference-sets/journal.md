@@ -2,6 +2,7 @@
 
 ## 2026-11-20
 
+- 17:50 C55: QuotSplitRows Part28 in the root (17:39), axioms standard; 15 rows settled `none`. Table 92.98%.
 - 17:45 C59 (W2) and C60 (planar zeros, agent K) verified: root build `--wfail` 17:39, axioms standard; settled 26: 14 by C59, 3 by C60 and 9 from the lanes. Table 92.95%.
 - 17:30 C55: QuotSplitRows Part01 in the root (16:56), axioms standard; 14 rows settled `none`. Table 92.92%.
 - 17:25 C58 (the self-conjugate value model, agent G) verified: root build `--wfail` 16:56, axioms standard; settled N18749 (C58) and N11930 (C50, MFRows Part03). Table 92.90%.
