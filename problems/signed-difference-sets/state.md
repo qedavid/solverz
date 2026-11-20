@@ -60,7 +60,7 @@ Tan's Thm 3.4 for u ≥ 3, 336 H139 rows, weeks; the order-2 join for |U| ≥ 4,
 **Running (2026-11-20, resumed 12:20).**
 - Lean agents (briefs `scratch/w19/<name>-brief.md`, shared rules `scratch/w19/common.md`, progress `scratch/w19/<name>-progress.md`,
   settle lines `scratch/w19/settle-<name>.tsv`):
-  J `f3b` (from 14:55: H148 F3's block-program quotient rows and N38249; brief `scratch/w19/f3b-brief.md`); F `f3` finished 14:50 (C57 verified, 13 rows settled),
+  J `f3b` (from 14:55; reported 17:55: C61 proved, N27087 and N27091 ready, 15 rows building in its chain `scratch/w19/f3b/chain.sh`, then `AxF3bFinal.lean` and `f3b/settle.py Part01 Part02 Part03 Part06`; long list N8843, N8847, N41239, N9050; N38249 not started); next slot after J: H135 Ma tower (R63: 9 rows, n′ = 1 rows tiny with the one-outlier lemma); F `f3` finished 14:50 (C57 verified, 13 rows settled),
   L `oz` (from 17:40: H125 the one-zero rule, then H133 the index-q reduction; brief `scratch/w19/oz-brief.md`). K `w2` finished 17:30: C59, C60 verified, 17 rows settled. G `tower` finished 16:35: C58 verified, N18749 settled; 12 rows need a leaner kernel layout (`scratch/w19/tower-progress.md`).
   H `thg` finished 14:30: C56 verified, 45 rows settled; long list N44187, N36167, N4042 (`scratch/w19/thg-progress.md`).
   Finished: A `join` (C53; 40 rows), B `ant` (C51/C52; 55 rows), C `tc` (C48/C49), D `lat` (stopped 06:2x: Fincke,
