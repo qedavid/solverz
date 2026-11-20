@@ -63,3 +63,4 @@
 | [C60](C60.md) | Planar zeros: a planar zero set with an order-3 multiplier action and 3 ∤ d repeats a difference | C8, C9 | verified | `IsSDS.false_of_planarZeros` | — |
 | [C61](C61.md) | F3's block program on a quotient: the congruence mod 2^(a+2) leaves classes of order ≤ 4, and no exact cover of the fibres | C3, C57 | verified | `not_hasSDS_of_quot`, `not_hasSDS_of_quotRes` | — |
 | [C62](C62.md) | The mod-q split on multiplier orbits, closed by an integer lattice enumeration | C9, C24, C47, C55 | verified | `not_hasSDS_of_orbLat` | — |
+| [C63](C63.md) | I24's Ma tower as value lists: no admissible coset sums up ZMod (p^m) × K | C5, C7, C21, C46 | proved | `MaTowerCert.not_hasSDS` | — |
