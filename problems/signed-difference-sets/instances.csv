@@ -3277,7 +3277,7 @@ N3275,"SDS(125,69,13,[5,5,5])",Open@e3bf810,none,He-Wu Thm 3.2: n=56; p=2; m=5; 
 N3276,"SDS(125,69,13,[5,25])",Open@e3bf810,none,He-Wu Thm 3.2: n=56; p=2; m=5; j=2,,
 N3277,"SDS(125,69,13,[125])",Open@e3bf810,none,He-Wu Thm 3.2: n=56; p=2; m=5; j=2,,
 N3278,"SDS(125,72,1,[5,5,5])",Open@e3bf810,open,,,
-N3279,"SDS(125,72,1,[5,25])",Open@e3bf810,open,,,
+N3279,"SDS(125,72,1,[5,25])",Open@e3bf810,none,"I25 mod-71 split on the quotient ZMod 25 (C3, C24 on H), every branch closed by a verified Fincke-Pohst enumeration (QuotSplit); lean/SignedDifferenceSets/QuotSplitRows/Part01.lean",SignedDifferenceSets.QuotSplitRows.Part01.n3279_not_hasSDS,
 N3280,"SDS(125,72,1,[125])",No@e3bf810,none,Gordon: Orbit Exhaust,,
 N3281,"SDS(125,72,18,[5,5,5])",Open@e3bf810,none,He-Wu Thm 3.2: n=54; p=2; m=5; j=2,,
 N3282,"SDS(125,72,18,[5,25])",Open@e3bf810,none,He-Wu Thm 3.2: n=54; p=2; m=5; j=2,,
@@ -5026,7 +5026,7 @@ N5024,"SDS(147,82,33,[147])",Open@e3bf810,none,C21; MaRows part01,SignedDifferen
 N5025,"SDS(147,82,39,[7,21])",Open@e3bf810,none,C41 (line tomography on a Z_p × Z_p quotient); TomographyQuotRows,SignedDifferenceSets.TomographyQuotRows.N5025.not_hasSDS,
 N5026,"SDS(147,82,39,[147])",Open@e3bf810,none,C27; UnramifiedRows,SignedDifferenceSets.unramifiedRows1_not_hasSDS,Z30
 N5027,"SDS(147,85,6,[7,21])",Open@e3bf810,none,C41 (line tomography on a Z_p × Z_p quotient); TomographyQuotRows,SignedDifferenceSets.TomographyQuotRows.N5027.not_hasSDS,
-N5028,"SDS(147,85,6,[147])",Open@e3bf810,open,,,
+N5028,"SDS(147,85,6,[147])",Open@e3bf810,none,"I25 mod-79 split on the quotient ZMod 21 (C3, C24 on H), every branch closed by a verified Fincke-Pohst enumeration (QuotSplit); lean/SignedDifferenceSets/QuotSplitRows/Part01.lean",SignedDifferenceSets.QuotSplitRows.Part01.n5028_not_hasSDS,
 N5029,"SDS(147,89,32,[7,21])",Open@e3bf810,none,He-Wu Thm 3.2: n=57; p=3; m=7; j=3,,
 N5030,"SDS(147,89,32,[147])",Open@e3bf810,none,He-Wu Thm 3.2: n=57; p=3; m=7; j=3,,
 N5031,"SDS(147,89,40,[7,21])",Open@e3bf810,open,,,
@@ -8425,8 +8425,8 @@ N8423,"SDS(189,72,9,[189])",Open@e3bf810,none,C21; MaRows part02,SignedDifferenc
 N8424,"SDS(189,72,14,[3,3,21])",Open@e3bf810,none,He-Wu Thm 3.2: n=58; p=2; m=3; j=1,,
 N8425,"SDS(189,72,14,[3,63])",Open@e3bf810,none,He-Wu Thm 3.2: n=58; p=2; m=3; j=1,,
 N8426,"SDS(189,72,14,[189])",Open@e3bf810,none,He-Wu Thm 3.2: n=58; p=2; m=3; j=1,,
-N8427,"SDS(189,84,5,[3,3,21])",Open@e3bf810,open,,,
-N8428,"SDS(189,84,5,[3,63])",Open@e3bf810,open,,,
+N8427,"SDS(189,84,5,[3,3,21])",Open@e3bf810,none,"I25 mod-79 split on the quotient ZMod 21 (C3, C24 on H), every branch closed by a verified Fincke-Pohst enumeration (QuotSplit); lean/SignedDifferenceSets/QuotSplitRows/Part01.lean",SignedDifferenceSets.QuotSplitRows.Part01.n8427_not_hasSDS,
+N8428,"SDS(189,84,5,[3,63])",Open@e3bf810,none,"I25 mod-79 split on the quotient ZMod 21 (C3, C24 on H), every branch closed by a verified Fincke-Pohst enumeration (QuotSplit); lean/SignedDifferenceSets/QuotSplitRows/Part01.lean",SignedDifferenceSets.QuotSplitRows.Part01.n8428_not_hasSDS,
 N8429,"SDS(189,84,5,[189])",No@e3bf810,none,Gordon: Orbit Exhaust,,
 N8430,"SDS(189,84,20,[3,3,21])",Open@e3bf810,none,C14; BoxRows part01,SignedDifferenceSets.BoxRows.part01_not_hasSDS,Z10
 N8431,"SDS(189,84,20,[3,63])",Open@e3bf810,none,C14; BoxRows part01,SignedDifferenceSets.BoxRows.part01_not_hasSDS,Z10
@@ -38365,7 +38365,7 @@ N38363,"SDS(375,179,29,[5,5,15])",Open@e3bf810,none,He-Wu Thm 3.2: n=150; p=2; m
 N38364,"SDS(375,179,29,[5,75])",Open@e3bf810,none,He-Wu Thm 3.2: n=150; p=2; m=3; j=1,,
 N38365,"SDS(375,179,29,[375])",Open@e3bf810,none,He-Wu Thm 3.2: n=150; p=2; m=3; j=1,,
 N38366,"SDS(375,185,4,[5,5,15])",Open@e3bf810,open,,,
-N38367,"SDS(375,185,4,[5,75])",Open@e3bf810,open,,,
+N38367,"SDS(375,185,4,[5,75])",Open@e3bf810,none,"I25 mod-181 split on the quotient ZMod 25 (C3, C24 on H), every branch closed by a verified Fincke-Pohst enumeration (QuotSplit); lean/SignedDifferenceSets/QuotSplitRows/Part01.lean",SignedDifferenceSets.QuotSplitRows.Part01.n38367_not_hasSDS,
 N38368,"SDS(375,185,4,[375])",Open@e3bf810,none,C27; UnramifiedRows,SignedDifferenceSets.unramifiedRows3_not_hasSDS,Z30
 N38369,"SDS(375,185,44,[5,5,15])",Open@e3bf810,none,He-Wu Thm 3.2: n=141; p=3; m=5; j=2,,
 N38370,"SDS(375,185,44,[5,75])",Open@e3bf810,none,He-Wu Thm 3.2: n=141; p=3; m=5; j=2,,
@@ -38476,7 +38476,7 @@ N38474,"SDS(375,242,11,[5,5,15])",Open@e3bf810,none,He-Wu Thm 3.2: n=231; p=3; m
 N38475,"SDS(375,242,11,[5,75])",Open@e3bf810,none,He-Wu Thm 3.2: n=231; p=3; m=5; j=2,,
 N38476,"SDS(375,242,11,[375])",Open@e3bf810,none,He-Wu Thm 3.2: n=231; p=3; m=5; j=2,,
 N38477,"SDS(375,246,5,[5,5,15])",Open@e3bf810,open,,,
-N38478,"SDS(375,246,5,[5,75])",Open@e3bf810,open,,,
+N38478,"SDS(375,246,5,[5,75])",Open@e3bf810,none,"I25 mod-241 split on the quotient ZMod 25 (C3, C24 on H), every branch closed by a verified Fincke-Pohst enumeration (QuotSplit); lean/SignedDifferenceSets/QuotSplitRows/Part01.lean",SignedDifferenceSets.QuotSplitRows.Part01.n38478_not_hasSDS,
 N38479,"SDS(375,246,5,[375])",Open@e3bf810,none,C27; UnramifiedRows,SignedDifferenceSets.unramifiedRows3_not_hasSDS,Z30
 N38480,"SDS(375,246,21,[5,5,15])",Open@e3bf810,none,C21; MaRows part04,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part04,Z24
 N38481,"SDS(375,246,21,[5,75])",Open@e3bf810,none,C21; MaRows part04,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part04,Z24
@@ -46011,7 +46011,7 @@ N46009,"SDS(405,245,31,[9,45])",Open@e3bf810,none,He-Wu Thm 3.2: n=214; p=2; m=3
 N46010,"SDS(405,245,31,[405])",Open@e3bf810,none,He-Wu Thm 3.2: n=214; p=2; m=3; j=1,,
 N46011,"SDS(405,249,8,[3,3,3,15])",Open@e3bf810,open,,,
 N46012,"SDS(405,249,8,[3,3,45])",Open@e3bf810,open,,,
-N46013,"SDS(405,249,8,[3,135])",Open@e3bf810,open,,,
+N46013,"SDS(405,249,8,[3,135])",Open@e3bf810,none,"I25 mod-241 split on the quotient ZMod 27 (C3, C24 on H), every branch closed by a verified Fincke-Pohst enumeration (QuotSplit); lean/SignedDifferenceSets/QuotSplitRows/Part01.lean",SignedDifferenceSets.QuotSplitRows.Part01.n46013_not_hasSDS,
 N46014,"SDS(405,249,8,[9,45])",Open@e3bf810,open,,,
 N46015,"SDS(405,249,8,[405])",Open@e3bf810,none,C27; UnramifiedRows,SignedDifferenceSets.unramifiedRows4_not_hasSDS,Z30
 N46016,"SDS(405,249,50,[3,3,3,15])",Open@e3bf810,none,He-Wu Thm 3.2: n=199; p=199; m=5; j=1,,
@@ -46039,10 +46039,10 @@ N46037,"SDS(405,260,35,[3,3,45])",Open@e3bf810,none,C13; SelfConjugacyRows part0
 N46038,"SDS(405,260,35,[3,135])",Open@e3bf810,none,C13; SelfConjugacyRows part08,SignedDifferenceSets.SelfConjugacyRows.part08_not_hasSDS,Z9
 N46039,"SDS(405,260,35,[9,45])",Open@e3bf810,none,C13; SelfConjugacyRows part08,SignedDifferenceSets.SelfConjugacyRows.part08_not_hasSDS,Z9
 N46040,"SDS(405,260,35,[405])",Open@e3bf810,none,C13; SelfConjugacyRows part08,SignedDifferenceSets.SelfConjugacyRows.part08_not_hasSDS,Z9
-N46041,"SDS(405,272,1,[3,3,3,15])",Open@e3bf810,open,,,
-N46042,"SDS(405,272,1,[3,3,45])",Open@e3bf810,open,,,
-N46043,"SDS(405,272,1,[3,135])",Open@e3bf810,open,,,
-N46044,"SDS(405,272,1,[9,45])",Open@e3bf810,open,,,
+N46041,"SDS(405,272,1,[3,3,3,15])",Open@e3bf810,none,"I25 mod-271 split on the quotient ZMod 15 (C3, C24 on H), every branch closed by a verified Fincke-Pohst enumeration (QuotSplit); lean/SignedDifferenceSets/QuotSplitRows/Part01.lean",SignedDifferenceSets.QuotSplitRows.Part01.n46041_not_hasSDS,
+N46042,"SDS(405,272,1,[3,3,45])",Open@e3bf810,none,"I25 mod-271 split on the quotient ZMod 15 (C3, C24 on H), every branch closed by a verified Fincke-Pohst enumeration (QuotSplit); lean/SignedDifferenceSets/QuotSplitRows/Part01.lean",SignedDifferenceSets.QuotSplitRows.Part01.n46042_not_hasSDS,
+N46043,"SDS(405,272,1,[3,135])",Open@e3bf810,none,"I25 mod-271 split on the quotient ZMod 15 (C3, C24 on H), every branch closed by a verified Fincke-Pohst enumeration (QuotSplit); lean/SignedDifferenceSets/QuotSplitRows/Part01.lean",SignedDifferenceSets.QuotSplitRows.Part01.n46043_not_hasSDS,
+N46044,"SDS(405,272,1,[9,45])",Open@e3bf810,none,"I25 mod-271 split on the quotient ZMod 15 (C3, C24 on H), every branch closed by a verified Fincke-Pohst enumeration (QuotSplit); lean/SignedDifferenceSets/QuotSplitRows/Part01.lean",SignedDifferenceSets.QuotSplitRows.Part01.n46044_not_hasSDS,
 N46045,"SDS(405,272,1,[405])",Open@e3bf810,none,C27; UnramifiedRows,SignedDifferenceSets.unramifiedRows4_not_hasSDS,Z30
 N46046,"SDS(405,272,76,[3,3,3,15])",Open@e3bf810,open,,,
 N46047,"SDS(405,272,76,[3,3,45])",Open@e3bf810,open,,,
@@ -54430,10 +54430,10 @@ N54428,"SDS(441,80,8,[3,147])",Open@e3bf810,none,He-Wu Thm 3.2: n=72; p=2; m=3; 
 N54429,"SDS(441,80,8,[7,63])",Open@e3bf810,none,He-Wu Thm 3.2: n=72; p=2; m=3; j=1,,
 N54430,"SDS(441,80,8,[21,21])",Open@e3bf810,none,He-Wu Thm 3.2: n=72; p=2; m=3; j=1,,
 N54431,"SDS(441,80,8,[441])",Open@e3bf810,none,He-Wu Thm 3.2: n=72; p=2; m=3; j=1,,
-N54432,"SDS(441,81,2,[3,147])",Open@e3bf810,open,,,
+N54432,"SDS(441,81,2,[3,147])",Open@e3bf810,none,"I25 mod-79 split on the quotient ZMod 21 (C3, C24 on H), every branch closed by a verified Fincke-Pohst enumeration (QuotSplit); lean/SignedDifferenceSets/QuotSplitRows/Part01.lean",SignedDifferenceSets.QuotSplitRows.Part01.n54432_not_hasSDS,
 N54433,"SDS(441,81,2,[7,63])",Open@e3bf810,none,C41 (line tomography on a Z_p × Z_p quotient); TomographyQuotRows,SignedDifferenceSets.TomographyQuotRows.N54433.not_hasSDS,
 N54434,"SDS(441,81,2,[21,21])",Open@e3bf810,none,C41 (line tomography on a Z_p × Z_p quotient); TomographyQuotRows,SignedDifferenceSets.TomographyQuotRows.N54434.not_hasSDS,
-N54435,"SDS(441,81,2,[441])",Open@e3bf810,open,,,
+N54435,"SDS(441,81,2,[441])",Open@e3bf810,none,"I25 mod-79 split on the quotient ZMod 21 (C3, C24 on H), every branch closed by a verified Fincke-Pohst enumeration (QuotSplit); lean/SignedDifferenceSets/QuotSplitRows/Part01.lean",SignedDifferenceSets.QuotSplitRows.Part01.n54435_not_hasSDS,
 N54436,"SDS(441,81,14,[3,147])",Open@e3bf810,open,,,
 N54437,"SDS(441,81,14,[7,63])",Open@e3bf810,none,C41 (line tomography on a Z_p × Z_p quotient); TomographyQuotRows,SignedDifferenceSets.TomographyQuotRows.N54437.not_hasSDS,
 N54438,"SDS(441,81,14,[21,21])",Open@e3bf810,none,C41 (line tomography on a Z_p × Z_p quotient); TomographyQuotRows,SignedDifferenceSets.TomographyQuotRows.N54438.not_hasSDS,
@@ -61186,7 +61186,7 @@ N61184,"SDS(465,209,13,[465])",Open@e3bf810,open,,,
 N61185,"SDS(465,209,19,[465])",Open@e3bf810,none,He-Wu Thm 3.2: n=190; p=2; m=3; j=1,,
 N61186,"SDS(465,209,40,[465])",Open@e3bf810,none,C14; BoxRows part03,SignedDifferenceSets.BoxRows.part03_not_hasSDS,Z10
 N61187,"SDS(465,209,50,[465])",Open@e3bf810,none,He-Wu Thm 3.2: n=159; p=3; m=5; j=2,,
-N61188,"SDS(465,212,1,[465])",Open@e3bf810,open,,,
+N61188,"SDS(465,212,1,[465])",Open@e3bf810,none,"I25 mod-211 split on the quotient ZMod 15 (C3, C24 on H), every branch closed by a verified Fincke-Pohst enumeration (QuotSplit); lean/SignedDifferenceSets/QuotSplitRows/Part01.lean",SignedDifferenceSets.QuotSplitRows.Part01.n61188_not_hasSDS,
 N61189,"SDS(465,212,17,[465])",Open@e3bf810,none,He-Wu Thm 3.2: n=195; p=3; m=5; j=2,,
 N61190,"SDS(465,212,43,[465])",Open@e3bf810,none,E10/E11; I13 (C9 for every n); OrbitSearchWitt Part53,SignedDifferenceSets.OrbitRows.n61190_not_hasSDS,Z27
 N61191,"SDS(465,212,91,[465])",Open@e3bf810,none,C5; SelfConjugacyRows part11,SignedDifferenceSets.SelfConjugacyRows.part11_not_hasSDS,Z8
