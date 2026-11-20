@@ -12,7 +12,10 @@ process is left. To resume:
   written, never compiled; next: build FibreRules, then Blocking first to measure the bracket cost.
   tower (a693e72c22cff444b): `SelfConjValue.lean` written, uncompiled; route character-free in the kernel; next: compile it,
   then `ImageSearch.lean`, `solver/imagerows.py`, measure on N16153 and N18749. Covers ~20 rows only (H141 13, H100 7).
-  lat (ab624e958bb8c80b5): finished 22:40, report not yet recorded (QuotSplit, needs C55 with R57).
+  lat (ab624e958bb8c80b5): stopped 2026-11-20 06:2x (its runner had restarted at 23:13; every build in it was killed by
+  the low-RAM watchdog, nothing built after 20:47). Built: Fincke, QuotSplit, Tests/QuotSplit, QuotSplitRows/Part26 (N3025,
+  axioms not yet run). Generated, unbuilt: Part01 (14 rows, linter fix only), Part27–30 (51 rows). Long list 69 rows
+  (`scratch/w19/lat/long.tsv`). Resume commands in `scratch/w19/lat-progress.md`; report needs C55 with R57.
 - Then: the root and settle round, recreate the hourly heartbeat, give free slots to H129, H126, H133, H135, H125.
 - Generated Lean parts (~260 untracked files) wait on disk for their builds; stray result files moved to `scratch/stray-results/`.
 
