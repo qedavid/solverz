@@ -1,23 +1,6 @@
 # State
 
-**PAUSED (the user, 2026-11-19 23:13).** Every agent, build lane, runner and the heartbeat cron are stopped; no lake/lean
-process is left. To resume:
-- Lanes: restart `sh scratch/w19/lane.sh scratch/mf/queue.txt scratch/mf/build.out` (2 workers) and the same for
-  `scratch/w19/sets-queue.txt` / `sets-build.out` (2 workers); the interrupted modules are back at the head of both queues.
-- Agent runners (killed mid-queue, rerun after checking their progress files): join `scratch/w19/join/` (ChannelJoinRows
-  Part02–03, JoinCosetRows Part30S04, Part31S00…), ant `scratch/w19/ant/robust.sh` (CycRows Part15…, A4Rows Part02c–e…),
-  lat `scratch/w19/lat/chain.sh` (QuotSplitRows.Part01).
-- Agents, all finished or paused at a clean point; progress files `scratch/w19/<owner>-progress.md`:
-  f3 (a08f510fd436b2ce5): FibreBlock built; FibreRules fix unbuilt; FibreData, FibreCount, Tests, FibreRows/{Blocking,Mass,Count}
-  written, never compiled; next: build FibreRules, then Blocking first to measure the bracket cost.
-  tower (a693e72c22cff444b): `SelfConjValue.lean` written, uncompiled; route character-free in the kernel; next: compile it,
-  then `ImageSearch.lean`, `solver/imagerows.py`, measure on N16153 and N18749. Covers ~20 rows only (H141 13, H100 7).
-  lat (ab624e958bb8c80b5): stopped 2026-11-20 06:2x (its runner had restarted at 23:13; every build in it was killed by
-  the low-RAM watchdog, nothing built after 20:47). Built: Fincke, QuotSplit, Tests/QuotSplit, QuotSplitRows/Part26 (N3025,
-  axioms not yet run). Generated, unbuilt: Part01 (14 rows, linter fix only), Part27–30 (51 rows). Long list 69 rows
-  (`scratch/w19/lat/long.tsv`). Resume commands in `scratch/w19/lat-progress.md`; report needs C55 with R57.
-- Then: the root and settle round, recreate the hourly heartbeat, give free slots to H129, H126, H133, H135, H125.
-- Generated Lean parts (~260 untracked files) wait on disk for their builds; stray result files moved to `scratch/stray-results/`.
+**Resumed (the user, 2026-11-20 12:20)** after a pause from 2026-11-19 23:13 (lat's runner kept retrying until 06:21; the watchdog killed each build, nothing changed). Heartbeat cron 21959921 hourly at :23 (session-only).
 
 **Focus (the user, 2026-11-19).** Record and check in Lean what the rounds decided in exploration: the baseline for the paper P2.
 Backlog: the hand-over (main folder `problems/signed-difference-sets/scratch/handover/`: `summary.md`, `inventory.md`/`.tsv`, items
@@ -74,16 +57,21 @@ Tan's Thm 3.4 for u ≥ 3, 336 H139 rows, weeks; the order-2 join for |U| ≥ 4,
 - Throughput tonight is bound by free RAM, not by slots: with both sessions' agents, 6–10 GB stay free, so 2–3 Lean jobs run
   at once and the watchdog kills a build when free RAM drops under 4 GB (MFRows Part03, SetRows Part02, JoinCosetRows Part08).
 
-**Running (2026-11-19, from 13:17; paused 23:13, see PAUSED above).**
+**Running (2026-11-20, resumed 12:20).**
 - Lean agents (briefs `scratch/w19/<name>-brief.md`, shared rules `scratch/w19/common.md`, progress `scratch/w19/<name>-progress.md`,
-  settle lines `scratch/w19/settle-<name>.tsv`): A `join` finished 22:50 (C53 Tan Thm 3.4 at u = 2 and the |U| = 2 join; 40 rows, 39 settled, N6802 next root; its
-  runners build ChannelJoinRows Part01–03 and JoinCosetRows Part30–39, ~15 h: settle lines as they build), G `tower`
-  (a693e72c22cff444b, from 22:55: H132 the self-conjugate value model, H141 O3's quotient-image kills; brief
-  `scratch/w19/h132-brief.md`), B `ant` finished 21:10 (C51 Kronecker descent, C52 cyclic search; 55 rows, 47 settled 20:05; its runners still
-  build A4Rows Part02/05 chains and 21 CycRows rows: settle with each root), F `f3` (a08f510fd436b2ce5, from 21:15:
-  H130/H151 F3's rules B/M1/Z2, H131/H148 the block-program kills; brief `scratch/w19/f3-brief.md`), D `lat` (ab624e958bb8c80b5, from 16:02: H116 C24 on quotients + H114 the verified lattice enumerator, for
-  I25's rows). C `tc` finished (C48 complement positivity 65 rows, C49 H2 5 rows; `packSearch` built but its rows exceed kernel
-  memory: end list; H124 S8, H122 M2 not started). Resume a stopped one by SendMessage.
+  settle lines `scratch/w19/settle-<name>.tsv`):
+  F `f3` (a08f510fd436b2ce5, resumed 12:20: H130/H151 F3's rules; `FibreBlock` built, `FibreRules` and the row files next),
+  G `tower` (a693e72c22cff444b, resumed 12:20: the self-conjugate value model, ~20 rows of H141/H100; `SelfConjValue.lean`
+  next; the other ~68 rows need certified value lists: for the user), H `thg` (from 12:22: H129/H149 Theorem G and the
+  inertia descent, 14 rows; brief `scratch/w19/thg-brief.md`).
+  Finished: A `join` (C53; 40 rows), B `ant` (C51/C52; 55 rows), C `tc` (C48/C49), D `lat` (stopped 06:2x: Fincke,
+  QuotSplit, Tests/QuotSplit and QuotSplitRows Part26 (N3025) built; needs claim C55 with R57; long list 69 rows in
+  `scratch/w19/lat/long.tsv`).
+- Runners (all through lean-slot): MF/RL lane (1 worker) `scratch/mf/queue.txt` → `scratch/mf/build.out`; set lane (1 worker)
+  `scratch/w19/sets-queue.txt` → `scratch/w19/sets-build.out`; lat `scratch/w19/lat/buildall.sh Part01 Part27 Part28 Part30
+  Part29` → `scratch/w19/lat/buildall-resume.log`; join `runparts.sh runner2.log` (ChannelJoinRows Part02, 03, 01); ant
+  `robust.sh` CycRows chains → `robust-CycRows.out` and A4Rows Part02 chain → `robust-A4Rows.out`. Waiting: join's
+  JoinCosetRows Part30–39 (`runparts.sh runner3.log 4 JoinCosetRows Part30 … Part39`, ~15 h). Next root and settle round ~15:00.
 - The orchestrator's refuter round 2 (second session): main folder `scratch/parallel/round2/state.md`.
 - Reviews recorded today: R51–R56 (round 1 and the rounds' checks), R57 (H89, I25), R58 (H88, S1–S3 joins), R59 (H91, MF),
   R60 (H92, RL/RL2), R61 (H90, O3's tower), R62 (H95, F3's block program), R63 (H99, I24's Ma tower), R64 (H94, F3's rules B/M1/Z2),
