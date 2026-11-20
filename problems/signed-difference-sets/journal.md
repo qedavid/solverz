@@ -2,6 +2,7 @@
 
 ## 2026-11-20
 
+- 14:41 C56 (the inertia rule at a = 1, agent H) verified: root build `--wfail` 14:38, axioms standard; settled 48: 45 `none` (InertiaRows: H149's 11 and 34 more) and 3 sets. Table 92.88%.
 - 13:54 Root build `--wfail` clean (27 modules added: C53's ChannelJoin and Part04, C55's QuotSplit, Fincke, tests and Part26, 10 set parts, JoinCosetRows Part30 slices, MFRows Part03 slices); axioms standard on 32 rows; settled 32: 30 sets `exists` (SetRows), N3025 `none` (C55, now verified), N6802 `none` (C53). Table 92.81%. `Tests.ChannelJoin` left out of the root: stale, its last build failed (`ring`).
 
 ## 2026-11-19

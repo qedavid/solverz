@@ -339,6 +339,13 @@ public import SignedDifferenceSets.TomographyRows.N3074
 public import SignedDifferenceSets.TomographyRows.N3104
 public import SignedDifferenceSets.Tests.Tomography
 public import SignedDifferenceSets.VectorSearchTree
+public import SignedDifferenceSets.A4Rows.Part02
+public import SignedDifferenceSets.MFRows.Part03.S03
+public import SignedDifferenceSets.InertiaDescent
+public import SignedDifferenceSets.Tests.InertiaDescent
+public import SignedDifferenceSets.InertiaRows.Part01
+public import SignedDifferenceSets.InertiaRows.Part02
+public import SignedDifferenceSets.SetRows.Big.Part66
 public import SignedDifferenceSets.ChannelJoin
 public import SignedDifferenceSets.ChannelJoinRows.Part04
 public import SignedDifferenceSets.A4Rows.Part05
