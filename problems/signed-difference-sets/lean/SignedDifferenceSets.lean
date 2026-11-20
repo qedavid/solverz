@@ -339,6 +339,16 @@ public import SignedDifferenceSets.TomographyRows.N3074
 public import SignedDifferenceSets.TomographyRows.N3104
 public import SignedDifferenceSets.Tests.Tomography
 public import SignedDifferenceSets.VectorSearchTree
+public import SignedDifferenceSets.MFRows.Part03
+public import SignedDifferenceSets.MFRows.Part03.S04
+public import SignedDifferenceSets.MFRows.Part04.S01
+public import SignedDifferenceSets.MFRows.Part04.S02
+public import SignedDifferenceSets.MFRows.Part04.S03
+public import SignedDifferenceSets.SelfConjValue
+public import SignedDifferenceSets.ImageSearch
+public import SignedDifferenceSets.Tests.ImageSearch
+public import SignedDifferenceSets.ImageRows.N18749
+public import SignedDifferenceSets.QuotSplitRows.Part01
 public import SignedDifferenceSets.FibreBlock
 public import SignedDifferenceSets.FibreRules
 public import SignedDifferenceSets.FibreData
