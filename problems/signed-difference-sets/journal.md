@@ -2,6 +2,7 @@
 
 ## 2026-11-20
 
+- 19:50 C61: FibreQuotRows Part02–03 in the root (19:35), axioms standard; 9 rows settled `none`. Table 93.19%.
 - 19:45 Root build `--wfail` 19:35 (16 modules); axioms standard on 30 rows; settled 30 (C62 OrbitLatticeRows Part04–05, MF, RL, sets). Table 93.18%. C63 (I24's Ma tower, agent M) proved; its rows next round.
 - 18:55 C62 (the mod-q split on multiplier orbits, agent I) verified: root build `--wfail` 18:44, axioms standard; 24 rows settled `none` (OrbitLatticeRows Part01–03). Table 93.14%.
 - 18:50 Root build `--wfail` 18:42 with 41 more modules (40 old A7 CosetRows parts, built but never imported); axioms standard on 91 rows; settled 91: 51 by A7 (C10, CosetRows: H1), 14 by C55 (Part29), 2 by C61 (now verified), 24 sets. Table 93.10%.
