@@ -2,6 +2,7 @@
 
 ## 2026-11-20
 
+- 18:50 Root build `--wfail` 18:42 with 41 more modules (40 old A7 CosetRows parts, built but never imported); axioms standard on 91 rows; settled 91: 51 by A7 (C10, CosetRows: H1), 14 by C55 (Part29), 2 by C61 (now verified), 24 sets. Table 93.10%.
 - 17:50 C55: QuotSplitRows Part28 in the root (17:39), axioms standard; 15 rows settled `none`. Table 92.98%.
 - 17:45 C59 (W2) and C60 (planar zeros, agent K) verified: root build `--wfail` 17:39, axioms standard; settled 26: 14 by C59, 3 by C60 and 9 from the lanes. Table 92.95%.
 - 17:30 C55: QuotSplitRows Part01 in the root (16:56), axioms standard; 14 rows settled `none`. Table 92.92%.
