@@ -3470,11 +3470,11 @@ N3468,"SDS(127,88,12,[127])",Open@e3bf810,open,,,
 N3469,"SDS(127,88,26,[127])",Open@e3bf810,none,E10/E11; C15; OrbitSearch,SignedDifferenceSets.OrbitRows.n3469_not_hasSDS,Z15
 N3470,"SDS(127,88,36,[127])",Open@e3bf810,none,E10/E11; I13 (C9 for every n); OrbitSearchWitt Part54,SignedDifferenceSets.OrbitRows.n3470_not_hasSDS,Z27
 N3471,"SDS(127,88,58,[127])",Open@e3bf810,none,He-Wu Thm 3.2: n=30; p=3; m=127; j=63,,
-N3472,"SDS(127,91,9,[127])",Open@e3bf810,open,,,
+N3472,"SDS(127,91,9,[127])",Open@e3bf810,none,"Wilbrink at p = 2 (W2Row, WilbrinkTwoRows/Part01)",SignedDifferenceSets.WilbrinkTwoRows.N3472.not_hasSDS,
 N3473,"SDS(127,99,1,[127])",Open@e3bf810,none,C5; SelfConjugacyRows part01,SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS,Z8
-N3474,"SDS(127,99,5,[127])",Open@e3bf810,open,,,
+N3474,"SDS(127,99,5,[127])",Open@e3bf810,none,"Wilbrink at p = 2 (W2Row, WilbrinkTwoRows/Part01)",SignedDifferenceSets.WilbrinkTwoRows.N3474.not_hasSDS,
 N3475,"SDS(127,99,25,[127])",Open@e3bf810,none,"C50 (MF: the partial multiplier theorem on a quotient, F2; Review R59); checked in Lean, MFRows Part01",SignedDifferenceSets.MFRows.n3475_not_hasSDS,
-N3476,"SDS(127,99,37,[127])",Open@e3bf810,open,,,
+N3476,"SDS(127,99,37,[127])",Open@e3bf810,none,"Wilbrink at p = 2 (W2Row, WilbrinkTwoRows/Part01)",SignedDifferenceSets.WilbrinkTwoRows.N3476.not_hasSDS,
 N3477,"SDS(127,100,16,[127])",Open@e3bf810,none,He-Wu Thm 3.2: n=84; p=3; m=127; j=63,,
 N3478,"SDS(127,100,50,[127])",Open@e3bf810,none,C5; SelfConjugacyRows part01,SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS,Z8
 N3479,"SDS(127,106,3,[127])",No@e3bf810,none,Gordon: Orbit Exhaust,,
@@ -5330,7 +5330,7 @@ N5328,"SDS(151,79,35,[151])",Open@e3bf810,none,E10/E11; I13 (C9 for every n); Or
 N5329,"SDS(151,79,39,[151])",Open@e3bf810,none,E10/E11; I13 (C9 for every n); OrbitSearchWitt Part49,SignedDifferenceSets.OrbitRows.n5329_not_hasSDS,Z27
 N5330,"SDS(151,84,34,[151])",Open@e3bf810,none,E10/E11; I13 (C9 for every n); OrbitSearchWitt Part49,SignedDifferenceSets.OrbitRows.n5330_not_hasSDS,Z27
 N5331,"SDS(151,84,40,[151])",Open@e3bf810,none,E10/E11; I13 (C9 for every n); OrbitSearchWitt Part49,SignedDifferenceSets.OrbitRows.n5331_not_hasSDS,Z27
-N5332,"SDS(151,91,5,[151])",Open@e3bf810,open,,,
+N5332,"SDS(151,91,5,[151])",Open@e3bf810,none,"Wilbrink at p = 2 (W2Row, WilbrinkTwoRows/Part01)",SignedDifferenceSets.WilbrinkTwoRows.N5332.not_hasSDS,
 N5333,"SDS(151,91,33,[151])",Open@e3bf810,open,,,
 N5334,"SDS(151,91,41,[151])",Open@e3bf810,none,E10/E11; I13 (C9 for every n); OrbitSearchWitt Part49,SignedDifferenceSets.OrbitRows.n5334_not_hasSDS,Z27
 N5335,"SDS(151,94,9,[151])",Open@e3bf810,none,E10/E11; C15; OrbitSearch,SignedDifferenceSets.OrbitRows.n5335_not_hasSDS,Z15
@@ -28135,19 +28135,19 @@ N28133,"SDS(324,87,6,[18,18])",Open@e3bf810,exists,"O471 (set found in the 2026-
 N28134,"SDS(324,87,6,[324])",Open@e3bf810,none,C21; MaRows part03,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03,Z24
 N28135,"SDS(324,93,12,[2,162])",Open@e3bf810,none,C21; MaRows part03,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03,Z24
 N28136,"SDS(324,93,12,[3,3,3,12])",Open@e3bf810,exists,"O472 (set found in the 2026-11-15/17 rounds: O1); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N28136.hasSDS,
-N28137,"SDS(324,93,12,[3,3,6,6])",Open@e3bf810,open,,,
+N28137,"SDS(324,93,12,[3,3,6,6])",Open@e3bf810,exists,"O473 (set found in the 2026-11-15/17 rounds: O1); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N28137.hasSDS,
 N28138,"SDS(324,93,12,[3,3,36])",Open@e3bf810,open,,,
 N28139,"SDS(324,93,12,[3,6,18])",Open@e3bf810,open,,,
 N28140,"SDS(324,93,12,[3,108])",Open@e3bf810,none,C21; MaRows part03,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03,Z24
 N28141,"SDS(324,93,12,[6,54])",Open@e3bf810,none,C21; MaRows part03,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03,Z24
-N28142,"SDS(324,93,12,[9,36])",Open@e3bf810,open,,,
-N28143,"SDS(324,93,12,[18,18])",Open@e3bf810,open,,,
+N28142,"SDS(324,93,12,[9,36])",Open@e3bf810,exists,"O474 (set found in the 2026-11-15/17 rounds: F3); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N28142.hasSDS,
+N28143,"SDS(324,93,12,[18,18])",Open@e3bf810,exists,"O475 (set found in the 2026-11-15/17 rounds: F3); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N28143.hasSDS,
 N28144,"SDS(324,93,12,[324])",Open@e3bf810,none,C21; MaRows part03,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03,Z24
 N28145,"SDS(324,101,20,[2,162])",Open@e3bf810,none,C21; MaRows part03,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03,Z24
-N28146,"SDS(324,101,20,[3,3,3,12])",Open@e3bf810,open,,,
-N28147,"SDS(324,101,20,[3,3,6,6])",Open@e3bf810,open,,,
-N28148,"SDS(324,101,20,[3,3,36])",Open@e3bf810,open,,,
-N28149,"SDS(324,101,20,[3,6,18])",Open@e3bf810,open,,,
+N28146,"SDS(324,101,20,[3,3,3,12])",Open@e3bf810,exists,"O476 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N28146.hasSDS,
+N28147,"SDS(324,101,20,[3,3,6,6])",Open@e3bf810,exists,"O477 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N28147.hasSDS,
+N28148,"SDS(324,101,20,[3,3,36])",Open@e3bf810,exists,"O478 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N28148.hasSDS,
+N28149,"SDS(324,101,20,[3,6,18])",Open@e3bf810,exists,"O479 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N28149.hasSDS,
 N28150,"SDS(324,101,20,[3,108])",Open@e3bf810,none,C21; MaRows part03,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03,Z24
 N28151,"SDS(324,101,20,[6,54])",Open@e3bf810,none,C21; MaRows part03,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03,Z24
 N28152,"SDS(324,101,20,[9,36])",Open@e3bf810,open,,,
@@ -28164,8 +28164,8 @@ N28162,"SDS(324,102,14,[9,36])",Open@e3bf810,none,He-Wu Thm 3.2: n=88; p=2; m=3;
 N28163,"SDS(324,102,14,[18,18])",Open@e3bf810,none,He-Wu Thm 3.2: n=88; p=2; m=3; j=1,,
 N28164,"SDS(324,102,14,[324])",Open@e3bf810,none,He-Wu Thm 3.2: n=88; p=2; m=3; j=1,,
 N28165,"SDS(324,111,30,[2,162])",Open@e3bf810,none,C21; MaRows part03,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03,Z24
-N28166,"SDS(324,111,30,[3,3,3,12])",Open@e3bf810,open,,,
-N28167,"SDS(324,111,30,[3,3,6,6])",Open@e3bf810,open,,,
+N28166,"SDS(324,111,30,[3,3,3,12])",Open@e3bf810,exists,"O480 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N28166.hasSDS,
+N28167,"SDS(324,111,30,[3,3,6,6])",Open@e3bf810,exists,"O481 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N28167.hasSDS,
 N28168,"SDS(324,111,30,[3,3,36])",Open@e3bf810,open,,,
 N28169,"SDS(324,111,30,[3,6,18])",Open@e3bf810,open,,,
 N28170,"SDS(324,111,30,[3,108])",Open@e3bf810,none,C21; MaRows part03,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03,Z24
@@ -31863,8 +31863,8 @@ N31861,"SDS(343,180,88,[343])",Open@e3bf810,none,E10/E11; I13 (C9 for every n); 
 N31862,"SDS(343,187,1,[7,7,7])",Open@e3bf810,none,He-Wu Thm 3.2: n=186; p=3; m=7; j=3,,
 N31863,"SDS(343,187,1,[7,49])",Open@e3bf810,none,He-Wu Thm 3.2: n=186; p=3; m=7; j=3,,
 N31864,"SDS(343,187,1,[343])",Open@e3bf810,none,He-Wu Thm 3.2: n=186; p=3; m=7; j=3,,
-N31865,"SDS(343,187,81,[7,7,7])",Open@e3bf810,open,,,
-N31866,"SDS(343,187,81,[7,49])",Open@e3bf810,open,,,
+N31865,"SDS(343,187,81,[7,7,7])",Open@e3bf810,none,"Wilbrink at p = 2 (W2Row, WilbrinkTwoRows/Part01)",SignedDifferenceSets.WilbrinkTwoRows.N31865.not_hasSDS,
+N31866,"SDS(343,187,81,[7,49])",Open@e3bf810,none,"Wilbrink at p = 2 (W2Row, WilbrinkTwoRows/Part01)",SignedDifferenceSets.WilbrinkTwoRows.N31866.not_hasSDS,
 N31867,"SDS(343,187,81,[343])",Open@e3bf810,none,E10/E11; C15; OrbitSearch,SignedDifferenceSets.OrbitRows.n31867_not_hasSDS,Z15
 N31868,"SDS(343,187,89,[7,7,7])",Open@e3bf810,open,,,
 N31869,"SDS(343,187,89,[7,49])",Open@e3bf810,open,,,
@@ -31875,8 +31875,8 @@ N31873,"SDS(343,190,67,[343])",Open@e3bf810,none,He-Wu Thm 3.2: n=123; p=3; m=7;
 N31874,"SDS(343,196,80,[7,7,7])",Open@e3bf810,open,,,
 N31875,"SDS(343,196,80,[7,49])",Open@e3bf810,open,,,
 N31876,"SDS(343,196,80,[343])",Open@e3bf810,none,C27; UnramifiedRows,SignedDifferenceSets.unramifiedRows2_not_hasSDS,Z30
-N31877,"SDS(343,196,90,[7,7,7])",Open@e3bf810,open,,,
-N31878,"SDS(343,196,90,[7,49])",Open@e3bf810,open,,,
+N31877,"SDS(343,196,90,[7,7,7])",Open@e3bf810,none,"Wilbrink at p = 2 (W2Row, WilbrinkTwoRows/Part01)",SignedDifferenceSets.WilbrinkTwoRows.N31877.not_hasSDS,
+N31878,"SDS(343,196,90,[7,49])",Open@e3bf810,none,"Wilbrink at p = 2 (W2Row, WilbrinkTwoRows/Part01)",SignedDifferenceSets.WilbrinkTwoRows.N31878.not_hasSDS,
 N31879,"SDS(343,196,90,[343])",Open@e3bf810,none,E10/E11; C15; OrbitSearch,SignedDifferenceSets.OrbitRows.n31879_not_hasSDS,Z15
 N31880,"SDS(343,199,3,[7,7,7])",Open@e3bf810,exists,I19 (X1); O66,SignedDifferenceSets.Answer.N31880.hasSDS,
 N31881,"SDS(343,199,3,[7,49])",Open@e3bf810,open,,,
@@ -31974,7 +31974,7 @@ N31972,"SDS(343,234,121,[343])",Open@e3bf810,none,C27; UnramifiedRows,SignedDiff
 N31973,"SDS(343,235,45,[7,7,7])",Open@e3bf810,none,He-Wu Thm 3.2: n=190; p=5; m=7; j=3,,
 N31974,"SDS(343,235,45,[7,49])",Open@e3bf810,none,He-Wu Thm 3.2: n=190; p=5; m=7; j=3,,
 N31975,"SDS(343,235,45,[343])",Open@e3bf810,none,He-Wu Thm 3.2: n=190; p=5; m=7; j=3,,
-N31976,"SDS(343,235,77,[7,7,7])",Open@e3bf810,open,,,
+N31976,"SDS(343,235,77,[7,7,7])",Open@e3bf810,none,"Wilbrink at p = 2 (W2Row, WilbrinkTwoRows/Part01)",SignedDifferenceSets.WilbrinkTwoRows.N31976.not_hasSDS,
 N31977,"SDS(343,235,77,[7,49])",Open@e3bf810,open,,,
 N31978,"SDS(343,235,77,[343])",Open@e3bf810,none,C27; UnramifiedRows,SignedDifferenceSets.unramifiedRows2_not_hasSDS,Z30
 N31979,"SDS(343,235,93,[7,7,7])",Open@e3bf810,open,,,
@@ -32007,7 +32007,7 @@ N32005,"SDS(343,252,12,[343])",Open@e3bf810,none,He-Wu Thm 3.2: n=240; p=3; m=7;
 N32006,"SDS(343,252,76,[7,7,7])",Open@e3bf810,open,,,
 N32007,"SDS(343,252,76,[7,49])",Open@e3bf810,open,,,
 N32008,"SDS(343,252,76,[343])",Open@e3bf810,none,E10/E11; I13 (C9 for every n); OrbitSearchWitt Part44,SignedDifferenceSets.OrbitRows.n32008_not_hasSDS,Z27
-N32009,"SDS(343,252,94,[7,7,7])",Open@e3bf810,open,,,
+N32009,"SDS(343,252,94,[7,7,7])",Open@e3bf810,none,"Wilbrink at p = 2 (W2Row, WilbrinkTwoRows/Part01)",SignedDifferenceSets.WilbrinkTwoRows.N32009.not_hasSDS,
 N32010,"SDS(343,252,94,[7,49])",Open@e3bf810,open,,,
 N32011,"SDS(343,252,94,[343])",Open@e3bf810,none,C27; UnramifiedRows,SignedDifferenceSets.unramifiedRows3_not_hasSDS,Z30
 N32012,"SDS(343,253,14,[7,7,7])",Open@e3bf810,open,,,
@@ -32091,8 +32091,8 @@ N32089,"SDS(343,289,240,[343])",Open@e3bf810,none,C21; MaRows part04,SignedDiffe
 N32090,"SDS(343,292,32,[7,7,7])",Open@e3bf810,none,He-Wu Thm 3.2: n=260; p=5; m=7; j=3,,
 N32091,"SDS(343,292,32,[7,49])",Open@e3bf810,none,He-Wu Thm 3.2: n=260; p=5; m=7; j=3,,
 N32092,"SDS(343,292,32,[343])",Open@e3bf810,none,He-Wu Thm 3.2: n=260; p=5; m=7; j=3,,
-N32093,"SDS(343,292,74,[7,7,7])",Open@e3bf810,open,,,
-N32094,"SDS(343,292,74,[7,49])",Open@e3bf810,open,,,
+N32093,"SDS(343,292,74,[7,7,7])",Open@e3bf810,none,"Wilbrink at p = 2 (W2Row, WilbrinkTwoRows/Part01)",SignedDifferenceSets.WilbrinkTwoRows.N32093.not_hasSDS,
+N32094,"SDS(343,292,74,[7,49])",Open@e3bf810,none,"Wilbrink at p = 2 (W2Row, WilbrinkTwoRows/Part01)",SignedDifferenceSets.WilbrinkTwoRows.N32094.not_hasSDS,
 N32095,"SDS(343,292,74,[343])",Open@e3bf810,none,E10/E11; C15; OrbitSearch,SignedDifferenceSets.OrbitRows.n32095_not_hasSDS,Z15
 N32096,"SDS(343,292,96,[7,7,7])",Open@e3bf810,open,,,
 N32097,"SDS(343,292,96,[7,49])",Open@e3bf810,open,,,
@@ -32148,7 +32148,7 @@ N32146,"SDS(343,315,5,[343])",Open@e3bf810,none,He-Wu Thm 3.2: n=310; p=5; m=7; 
 N32147,"SDS(343,315,13,[7,7,7])",Open@e3bf810,none,C41 (line tomography on a Z_p × Z_p quotient); TomographyQuotRows,SignedDifferenceSets.TomographyQuotRows.N32147.not_hasSDS,
 N32148,"SDS(343,315,13,[7,49])",Open@e3bf810,none,"A7 (C10, C16); CosetRows Part01",SignedDifferenceSets.CosetRows.n32148_not_hasSDS,Z28
 N32149,"SDS(343,315,13,[343])",Open@e3bf810,none,E10/E11; C15; OrbitSearch,SignedDifferenceSets.OrbitRows.n32149_not_hasSDS,Z15
-N32150,"SDS(343,315,73,[7,7,7])",Open@e3bf810,open,,,
+N32150,"SDS(343,315,73,[7,7,7])",Open@e3bf810,none,"Wilbrink at p = 2 (W2Row, WilbrinkTwoRows/Part01)",SignedDifferenceSets.WilbrinkTwoRows.N32150.not_hasSDS,
 N32151,"SDS(343,315,73,[7,49])",Open@e3bf810,none,"A7 (C10, C10 (I13)); CosetRows Part40",SignedDifferenceSets.CosetRows.n32151_not_hasSDS,Z28
 N32152,"SDS(343,315,73,[343])",Open@e3bf810,none,E10/E11; I13 (C9 for every n); OrbitSearchWitt Part44,SignedDifferenceSets.OrbitRows.n32152_not_hasSDS,Z27
 N32153,"SDS(343,315,97,[7,7,7])",Open@e3bf810,none,C41 (line tomography on a Z_p × Z_p quotient); TomographyQuotRows,SignedDifferenceSets.TomographyQuotRows.N32153.not_hasSDS,
@@ -32166,10 +32166,10 @@ N32164,"SDS(343,324,26,[343])",Open@e3bf810,none,E10/E11; C15; OrbitSearch,Signe
 N32165,"SDS(343,324,50,[7,7,7])",Open@e3bf810,none,C41 (line tomography on a Z_p × Z_p quotient); TomographyQuotRows,SignedDifferenceSets.TomographyQuotRows.N32165.not_hasSDS,
 N32166,"SDS(343,324,50,[7,49])",Open@e3bf810,none,"A7 (C10, C16); CosetRows Part01",SignedDifferenceSets.CosetRows.n32166_not_hasSDS,Z28
 N32167,"SDS(343,324,50,[343])",Open@e3bf810,none,E10/E11; C15; OrbitSearch,SignedDifferenceSets.OrbitRows.n32167_not_hasSDS,Z15
-N32168,"SDS(343,324,128,[7,7,7])",Open@e3bf810,open,,,
-N32169,"SDS(343,324,128,[7,49])",Open@e3bf810,open,,,
+N32168,"SDS(343,324,128,[7,7,7])",Open@e3bf810,none,"planar zeros (PZRow, PlanarZerosRows/Part01)",SignedDifferenceSets.PlanarZerosRows.N32168.not_hasSDS,
+N32169,"SDS(343,324,128,[7,49])",Open@e3bf810,none,"planar zeros (PZRow, PlanarZerosRows/Part01)",SignedDifferenceSets.PlanarZerosRows.N32169.not_hasSDS,
 N32170,"SDS(343,324,128,[343])",Open@e3bf810,none,C21; MaRows part04,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part04,Z24
-N32171,"SDS(343,324,176,[7,7,7])",Open@e3bf810,open,,,
+N32171,"SDS(343,324,176,[7,7,7])",Open@e3bf810,none,"planar zeros (PZRow, PlanarZerosRows/Part01)",SignedDifferenceSets.PlanarZerosRows.N32171.not_hasSDS,
 N32172,"SDS(343,324,176,[7,49])",Open@e3bf810,none,"A7 (C10, C10 (I13)); CosetRows Part40",SignedDifferenceSets.CosetRows.n32172_not_hasSDS,Z28
 N32173,"SDS(343,324,176,[343])",Open@e3bf810,none,E10/E11; I13 (C9 for every n); OrbitSearchWitt Part44,SignedDifferenceSets.OrbitRows.n32173_not_hasSDS,Z27
 N32174,"SDS(343,328,44,[7,7,7])",Open@e3bf810,none,C8; ParityRows,SignedDifferenceSets.ParityRows.parityRows_not_hasSDS,Z11
@@ -51665,7 +51665,7 @@ N51663,"SDS(431,251,113,[431])",Open@e3bf810,none,E10/E11; C15; OrbitSearch,Sign
 N51664,"SDS(431,255,79,[431])",Open@e3bf810,none,E10/E11; I13 (C9 for every n); OrbitSearchWitt Part48,SignedDifferenceSets.OrbitRows.n51664_not_hasSDS,Z27
 N51665,"SDS(431,255,139,[431])",Open@e3bf810,none,E10/E11; I13 (C9 for every n); OrbitSearchWitt Part49,SignedDifferenceSets.OrbitRows.n51665_not_hasSDS,Z27
 N51666,"SDS(431,256,56,[431])",Open@e3bf810,none,E10/E11; I13 (C9 for every n); OrbitSearchWitt Part49,SignedDifferenceSets.OrbitRows.n51666_not_hasSDS,Z27
-N51667,"SDS(431,259,17,[431])",Open@e3bf810,open,,,
+N51667,"SDS(431,259,17,[431])",Open@e3bf810,none,"Wilbrink at p = 2 (W2Row, WilbrinkTwoRows/Part01)",SignedDifferenceSets.WilbrinkTwoRows.N51667.not_hasSDS,
 N51668,"SDS(431,259,69,[431])",Open@e3bf810,none,E10/E11; C15; OrbitSearch,SignedDifferenceSets.OrbitRows.n51668_not_hasSDS,Z15
 N51669,"SDS(431,259,153,[431])",Open@e3bf810,none,E10/E11; C15; OrbitSearch,SignedDifferenceSets.OrbitRows.n51669_not_hasSDS,Z15
 N51670,"SDS(431,264,34,[431])",Open@e3bf810,none,E10/E11; C15; OrbitSearch,SignedDifferenceSets.OrbitRows.n51670_not_hasSDS,Z15

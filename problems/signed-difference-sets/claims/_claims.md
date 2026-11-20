@@ -59,3 +59,5 @@
 | [C56](C56.md) | The inertia rule at a = 1: no integer function on Z_(pe) with autocorrelation p·[g = 0] + μ | C3, C51 | verified | `not_hasSDS_of_inertiaRow` | — |
 | [C57](C57.md) | F3's block structure from Ma's divisibility (one fibre, one coset, one sign) and its rules B, M1, Z2 | C3, C5, C48 | verified | `false_of_blocking`, `false_of_mass`, `false_of_count3` | — |
 | [C58](C58.md) | The self-conjugate value model: the coset sums have no image on a quotient (a sign and a point per class) | C3, C5, C51 | verified | `not_hasSDS_of_imageSearch` | — |
+| [C59](C59.md) | Wilbrink at p = 2: n ≡ 2 (mod 4), gcd(v, n) = 1 and 2 a multiplier force k = (v ± 1)/2 | C9 | verified | `IsSDS.wilbrink_two` | — |
+| [C60](C60.md) | Planar zeros: a planar zero set with an order-3 multiplier action and 3 ∤ d repeats a difference | C8, C9 | verified | `IsSDS.false_of_planarZeros` | — |

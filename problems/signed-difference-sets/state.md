@@ -61,7 +61,7 @@ Tan's Thm 3.4 for u ≥ 3, 336 H139 rows, weeks; the order-2 join for |U| ≥ 4,
 - Lean agents (briefs `scratch/w19/<name>-brief.md`, shared rules `scratch/w19/common.md`, progress `scratch/w19/<name>-progress.md`,
   settle lines `scratch/w19/settle-<name>.tsv`):
   J `f3b` (from 14:55: H148 F3's block-program quotient rows and N38249; brief `scratch/w19/f3b-brief.md`); F `f3` finished 14:50 (C57 verified, 13 rows settled),
-  K `w2` (from 16:45: H126 W2 and PZ, 14 rows; brief `scratch/w19/w2-brief.md`). G `tower` finished 16:35: C58 verified, N18749 settled; 12 rows need a leaner kernel layout (`scratch/w19/tower-progress.md`).
+  L `oz` (from 17:40: H125 the one-zero rule, then H133 the index-q reduction; brief `scratch/w19/oz-brief.md`). K `w2` finished 17:30: C59, C60 verified, 17 rows settled. G `tower` finished 16:35: C58 verified, N18749 settled; 12 rows need a leaner kernel layout (`scratch/w19/tower-progress.md`).
   H `thg` finished 14:30: C56 verified, 45 rows settled; long list N44187, N36167, N4042 (`scratch/w19/thg-progress.md`).
   Finished: A `join` (C53; 40 rows), B `ant` (C51/C52; 55 rows), C `tc` (C48/C49), D `lat` (stopped 06:2x: Fincke,
   QuotSplit, Tests/QuotSplit and QuotSplitRows Part26 (N3025) built; needs claim C55 with R57; long list 69 rows in
