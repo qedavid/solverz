@@ -67,3 +67,4 @@
 | [C64](C64.md) | S8 on Z_q² × V: per fibre k_c = Δ_c² + (q − 1)(a_c + b_c), so k = q² + |V|t² ± 2t | C3, C57 | verified | `LineBlocks.not_hasSDS_data` | — |
 | [C65](C65.md) | G2's fixed-fibre squeeze: a multiplier from the defect on G, then Walsh–Parseval on the fixed fibre | C3, C5, C9, C50 | verified | `G2Cert.not_hasSDS` | — |
 | [C66](C66.md) | The fixed-subgroup congruences: D restricted to Fix(t) has weight ≡ k, sum ≡ ±s, autocorrelations ≡ λ mod the orbit gcd | C1, C9 | proved | `FixedSub.not_hasSDS_of_fixedSubRow` | — |
+| [C67](C67.md) | Orbit fibres on the rigid image: squares and weights per multiplier class leave no admissible coset data | C3, C9, C54 | verified | `OrbitFibres.not_hasSDS_of_row` | — |
