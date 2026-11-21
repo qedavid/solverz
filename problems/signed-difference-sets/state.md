@@ -2,6 +2,8 @@
 
 **Resumed (the user, 2026-11-20 12:20)** after a pause from 2026-11-19 23:13 (lat's runner kept retrying until 06:21; the watchdog killed each build, nothing changed). Heartbeat cron 21959921 hourly at :23 (session-only).
 
+**HOLD (the user, 2026-11-21 ~03:00): nothing restarts until the user decides.** The PC froze 2026-11-20 ~20:24 until a hard reset at 01:40 (no events logged; likely memory exhaustion after the margins were lowered: RESERVE 3 GB, watchdog 1.5/0.6 GB, `lake env` checks outside the watchdog). Commits up to 529cb18 are safe; agents L (`oz`) and N (`lay`) were cut off (resumable). Family report (agent `fam`): `scratch/w19/fam/families.md`: the 2,173 decided-open rows fall into ~10 families (L1+L3+L5 499, L2+L4+L10 362, G2 292, G6+G7+G9 260, G4+G5 231, G1e+G0 219, G3 119); S8 (reviewed, not in Lean) covers 75; 193 rows already have settle lines. Proposed to the user: restore margins, settle the 193, a Lean agent on S8, then an ideator round per top family (lifting "no new ideators"); the long build queues stay off.
+
 **Focus (the user, 2026-11-19).** Record and check in Lean what the rounds decided in exploration: the baseline for the paper P2.
 Backlog: the hand-over (main folder `problems/signed-difference-sets/scratch/handover/`: `summary.md`, `inventory.md`/`.tsv`, items
 H1–H271, rows in `rows/H<n>.tsv`); about 3,087 open rows decided in exploration (2,615 none, 416 sets + N7891, 56 tomography rows the
