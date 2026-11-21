@@ -339,6 +339,17 @@ public import SignedDifferenceSets.TomographyRows.N3074
 public import SignedDifferenceSets.TomographyRows.N3104
 public import SignedDifferenceSets.Tests.Tomography
 public import SignedDifferenceSets.VectorSearchTree
+public import SignedDifferenceSets.EdgeSplit
+public import SignedDifferenceSets.EdgeBlocks
+public import SignedDifferenceSets.FullWeight
+public import SignedDifferenceSets.Tests.EdgeSplit
+public import SignedDifferenceSets.Tests.EdgeBlocks
+public import SignedDifferenceSets.Tests.FullWeight
+public import SignedDifferenceSets.EdgeSplitRows.Part01
+public import SignedDifferenceSets.EdgeSplitRows.Part02
+public import SignedDifferenceSets.EdgeSplitRows.Part03
+public import SignedDifferenceSets.FullWeightRows.Part01
+public import SignedDifferenceSets.FixedSubgroupRows.Part10
 public import SignedDifferenceSets.OrbitFibres
 public import SignedDifferenceSets.Tests.OrbitFibres
 public import SignedDifferenceSets.OrbitFibreRows.Part01
