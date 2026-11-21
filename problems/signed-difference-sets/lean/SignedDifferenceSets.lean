@@ -339,6 +339,14 @@ public import SignedDifferenceSets.TomographyRows.N3074
 public import SignedDifferenceSets.TomographyRows.N3104
 public import SignedDifferenceSets.Tests.Tomography
 public import SignedDifferenceSets.VectorSearchTree
+public import SignedDifferenceSets.LineBlocks
+public import SignedDifferenceSets.Tests.LineBlocks
+public import SignedDifferenceSets.LineBlockRows.Part00
+public import SignedDifferenceSets.LineBlockRows.Part01
+public import SignedDifferenceSets.LineBlockRows.Part02
+public import SignedDifferenceSets.LineBlockRows.Part03
+public import SignedDifferenceSets.LineBlockRows.Part04
+public import SignedDifferenceSets.LineBlockRows.Part05
 public import SignedDifferenceSets.TomographyQuotRows.N36051
 public import SignedDifferenceSets.TomographyQuotRows.N54418
 public import SignedDifferenceSets.ChannelJoinRows.Part03

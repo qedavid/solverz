@@ -2,6 +2,7 @@
 
 ## 2026-11-21
 
+- 08:35 R72 recorded (O4's review of S8, H85). C64 (S8 on Z_q² × V, agent O) verified: root build `--wfail` 08:28, axioms standard; 75 rows settled `none`. Table 93.32%.
 - 07:45 Root build `--wfail` 07:40 (12 modules); axioms standard; settled 14 (C62 OrbitLatticeRows Part06–07: 10, C54 RL: 2, C53 ChannelJoinRows: 1, sets: 1). Table 93.21%. Margins restored (RESERVE 4 GB, watchdog 4/2 GB, 4 jobs, env -M 6 GB); agent O on S8, ideators (Fable 5.2) on families L2 and G2.
 
 ## 2026-11-20
