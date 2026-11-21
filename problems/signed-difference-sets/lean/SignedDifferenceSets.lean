@@ -339,6 +339,8 @@ public import SignedDifferenceSets.TomographyRows.N3074
 public import SignedDifferenceSets.TomographyRows.N3104
 public import SignedDifferenceSets.Tests.Tomography
 public import SignedDifferenceSets.VectorSearchTree
+public import SignedDifferenceSets.FixedSubgroupRows.Part11
+public import SignedDifferenceSets.FixedSubgroupRows.Part12
 public import SignedDifferenceSets.EdgeSplit
 public import SignedDifferenceSets.EdgeBlocks
 public import SignedDifferenceSets.FullWeight

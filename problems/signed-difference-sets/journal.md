@@ -2,6 +2,7 @@
 
 ## 2026-11-21
 
+- 13:20 C66 (the fixed-subgroup congruences, the L1 family rule) verified; axioms standard; 83 rows settled `none`. Table 93.73%.
 - 13:00 C68 (edge splitting and the k = v − 1 rules, agent S) verified; axioms standard; 33 rows settled `none`. The 18 undecided rows it also kills wait for the user. Table 93.61%.
 - 12:30 C67 (orbit fibres on the rigid image, the L2 family rule; agent P) verified: root build `--wfail` 12:25, axioms standard; 160 rows settled `none`. Table 93.56%.
 - 09:50 C65 (G2's fixed-fibre squeeze, agent Q) verified: root build `--wfail` 09:44, axioms standard; 11 rows settled `none`. Running at the usage limit: agent P (L2 rules), agent R (L1 rule), ideator on G6/G7/G9; stopped, resumable from their progress files.
