@@ -244,6 +244,7 @@ Results only in scratch (git-ignored):
 - The **main folder's** `problems/signed-difference-sets/scratch/` (the overnight work of 2026-11-06, outside the worktree; copy it into the worktree's scratch before citing it there): the refuter's working folders of that night (recorded as [R4](reviews/R4.md)–[R9](reviews/R9.md)) and of paper P1 ([R33](reviews/R33.md)), with the downloaded papers they opened (not redistributed); `e8/` (exploration: the all-rows contraction passes, the orbit search, `turyn.py`, README); `other-session/` (another session's hand-off, N735 and N17201). Keep.
 
 ## Needs the user
+- **New results pending Lean (2026-11-21):** R75's fixed-subgroup congruences kill 12 rows that nothing decided before (N37358, N39145, N41608 and 9 more in `scratch/ideator/l1/brauer_open.tsv`); once Lean-checked they are candidate Solutions: the user decides.
 
 - Proposed Solutions (2026-11-10; refuters SURVIVE; all rows Open in Gordon's table, settled `none` in `instances.csv`, Lean in the root, axioms standard):
   - C33, Ma's lemma at its edge (p ∣ λc; with a cyclic Sylow p of order ≥ p² and p² ∣ n, p ∣ λ): 151 rows (`MaEdgeRows`, [R40](reviews/R40.md)). Origin: Ma's lemma (classical); in RDS form Pott 1995 Thm 4.1.3; the SDS form, the Lean and the rows: ours.
