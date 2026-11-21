@@ -339,6 +339,13 @@ public import SignedDifferenceSets.TomographyRows.N3074
 public import SignedDifferenceSets.TomographyRows.N3104
 public import SignedDifferenceSets.Tests.Tomography
 public import SignedDifferenceSets.VectorSearchTree
+public import SignedDifferenceSets.MultiplierDefect
+public import SignedDifferenceSets.FixedFibreCheck
+public import SignedDifferenceSets.FixedFibre
+public import SignedDifferenceSets.DefectOrbit
+public import SignedDifferenceSets.Tests.FixedFibre
+public import SignedDifferenceSets.Tests.DefectOrbit
+public import SignedDifferenceSets.G2Rows.Part01
 public import SignedDifferenceSets.LineBlocks
 public import SignedDifferenceSets.Tests.LineBlocks
 public import SignedDifferenceSets.LineBlockRows.Part00
