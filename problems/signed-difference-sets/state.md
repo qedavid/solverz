@@ -245,6 +245,7 @@ Results only in scratch (git-ignored):
 
 ## Needs the user
 - **New results pending Lean (2026-11-21):** R75's fixed-subgroup congruences kill 12 rows that nothing decided before (N37358, N39145, N41608 and 9 more in `scratch/ideator/l1/brauer_open.tsv`); once Lean-checked they are candidate Solutions: the user decides.
+- **More new results pending Lean (2026-11-21):** R76's edge splitting (angle A) kills 19 undecided rows (list in `scratch/refuter/G6-ACD-2026-11-21-1121.md`, A-2); same: the user decides once Lean-checked.
 
 - Proposed Solutions (2026-11-10; refuters SURVIVE; all rows Open in Gordon's table, settled `none` in `instances.csv`, Lean in the root, axioms standard):
   - C33, Ma's lemma at its edge (p ∣ λc; with a cyclic Sylow p of order ≥ p² and p² ∣ n, p ∣ λ): 151 rows (`MaEdgeRows`, [R40](reviews/R40.md)). Origin: Ma's lemma (classical); in RDS form Pott 1995 Thm 4.1.3; the SDS form, the Lean and the rows: ours.

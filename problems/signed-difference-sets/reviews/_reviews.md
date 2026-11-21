@@ -78,3 +78,4 @@ The refuter's reports that statuses here rest on, oldest first.
 | [R73](R73.md) | The L2 family rules: orbit-count lift on the rigid image and value sets of coset sums | SURVIVES (164 kills reproduced; no known set killed; drop 3 capped rows; credit AGZ 2021 for λ = 0) | 2026-11-21 |
 | [R74](R74.md) | The G2 family angles A, B, C | FLAWED in C only (A, B SURVIVE: 11 closed-form rows, 32 with p a multiplier; C's 58 kills come from a join search) | 2026-11-21 |
 | [R75](R75.md) | The L1 family's fixed-subgroup congruences | SURVIVES for R1/R2 (114 + 35 + 12 undecided kills reproduced); R4 FLAWED as written (needs a weight lemma) | 2026-11-21 |
+| [R76](R76.md) | The G6 family angles A, C, D | SURVIVES (27 + 6 + 6 scope rows, 19 undecided; constructed n = 144 control passes) | 2026-11-21 |
