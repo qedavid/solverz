@@ -2,6 +2,7 @@
 
 ## 2026-11-21
 
+- 14:00 C66: FixedSubgroupRows Part01 rebuilt and in the root, axioms standard; 6 more rows settled. Table 93.74%.
 - 13:20 C66 (the fixed-subgroup congruences, the L1 family rule) verified; axioms standard; 83 rows settled `none`. Table 93.73%.
 - 13:00 C68 (edge splitting and the k = v − 1 rules, agent S) verified; axioms standard; 33 rows settled `none`. The 18 undecided rows it also kills wait for the user. Table 93.61%.
 - 12:30 C67 (orbit fibres on the rigid image, the L2 family rule; agent P) verified: root build `--wfail` 12:25, axioms standard; 160 rows settled `none`. Table 93.56%.
