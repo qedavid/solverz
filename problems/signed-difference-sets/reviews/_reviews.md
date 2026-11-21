@@ -76,3 +76,4 @@ The refuter's reports that statuses here rest on, oldest first.
 | [R71](R71.md) | T-A7q: the self-conjugacy congruence on a quotient with p ∣ |H| (hand-over H101) | SURVIVES (6 kills exact, hand certificates; record FLAWED: it is C14's box bound with p ∣ h; needs a Lean Turyn lemma for ramified p; N39732 already Lean-none; do not cite AGZ Thm 2.1) | 2026-11-19 |
 | [R72](R72.md) | S8, O4's block classification on Z_q² × V (hand-over H85) | SURVIVES (re-derived; the hypothesis can be weakened to self-conjugacy for each divisor w ≥ 3 of exp V) | 2026-11-17 |
 | [R73](R73.md) | The L2 family rules: orbit-count lift on the rigid image and value sets of coset sums | SURVIVES (164 kills reproduced; no known set killed; drop 3 capped rows; credit AGZ 2021 for λ = 0) | 2026-11-21 |
+| [R74](R74.md) | The G2 family angles A, B, C | FLAWED in C only (A, B SURVIVE: 11 closed-form rows, 32 with p a multiplier; C's 58 kills come from a join search) | 2026-11-21 |
