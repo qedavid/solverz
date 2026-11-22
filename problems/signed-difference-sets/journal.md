@@ -2,6 +2,7 @@
 
 ## 2026-11-22
 
+- C72 (confinement, agent U) verified; axioms standard; 25 rows settled `none` (15 G4/G5/G8, 10 L2c); 7 undecided rows wait for the user. Table 93.88%.
 - C71 (rule W, slice weights; G3 successor) verified; axioms standard; 39 rows settled `none`; 16 undecided rows wait for the user. Table 93.84%.
 - C70 (S8′, coset counts on Z_3 × Z_3, agent V) verified; axioms standard; 7 rows settled `none`; 7 undecided rows wait for the user. Table 93.79%.
 - R79 (G7 line budgets S8′) recorded: SURVIVES. C69 (the slice lemma and rule P, agent T) verified; axioms standard; 28 rows settled `none`; 13 undecided rows wait for the user. Table 93.78%.

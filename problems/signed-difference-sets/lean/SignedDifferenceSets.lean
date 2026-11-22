@@ -339,6 +339,13 @@ public import SignedDifferenceSets.TomographyRows.N3074
 public import SignedDifferenceSets.TomographyRows.N3104
 public import SignedDifferenceSets.Tests.Tomography
 public import SignedDifferenceSets.VectorSearchTree
+public import SignedDifferenceSets.Confinement
+public import SignedDifferenceSets.ConfinementTwo
+public import SignedDifferenceSets.Tests.Confinement
+public import SignedDifferenceSets.ConfinementRows.Part01
+public import SignedDifferenceSets.ConfinementRows.Part02
+public import SignedDifferenceSets.ConfinementRows.Part03
+public import SignedDifferenceSets.ConfinementRows.Part04
 public import SignedDifferenceSets.SliceWeights
 public import SignedDifferenceSets.Tests.SliceWeights
 public import SignedDifferenceSets.G3WRows.Part01

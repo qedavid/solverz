@@ -72,3 +72,4 @@
 | [C69](C69.md) | The slice lemma for p ∥ n on Z_p × V, and rule P (p ≥ v/p + 2 leaves no SDS) | C3 | verified | `Slice.not_hasSDS_of_large_prime` | — |
 | [C70](C70.md) | S8′: coset counts on a Z_3 × Z_3 Sylow part with 9 ∥ n | C3, C21, C64 | verified | `LineBudgets.not_hasSDS_data` | — |
 | [C71](C71.md) | Rule W: slice weights against the contraction to Z_p (p ∥ n) | C3, C10, C51, C69 | verified | `not_hasSDS_of_wRow` | — |
+| [C72](C72.md) | Confinement on ZMod (p² w): a uniform inertia shift confines D, so p(p − 1)n ≤ (m/p)(p² − 1) | C3, C51, C56 | verified | `not_hasSDS_of_confineRow` | — |
