@@ -79,3 +79,5 @@ The refuter's reports that statuses here rest on, oldest first.
 | [R74](R74.md) | The G2 family angles A, B, C | FLAWED in C only (A, B SURVIVE: 11 closed-form rows, 32 with p a multiplier; C's 58 kills come from a join search) | 2026-11-21 |
 | [R75](R75.md) | The L1 family's fixed-subgroup congruences | SURVIVES for R1/R2 (114 + 35 + 12 undecided kills reproduced); R4 FLAWED as written (needs a weight lemma) | 2026-11-21 |
 | [R76](R76.md) | The G6 family angles A, C, D | SURVIVES (27 + 6 + 6 scope rows, 19 undecided; constructed n = 144 control passes) | 2026-11-21 |
+| [R77](R77.md) | The G3 family: slice lemma, rules P, W, B, ramified multiplier R | SURVIVES (102 + 46 undecided + 3 G7) | 2026-11-21 |
+| [R78](R78.md) | The G4/G5 family: confinement and integer channels | SURVIVES (24 + 26; F = 4 for odd v₂(n)) | 2026-11-21 |

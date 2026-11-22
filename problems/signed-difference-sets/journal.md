@@ -1,5 +1,9 @@
 # Journal
 
+## 2026-11-22
+
+- R77 (G3 family rules) and R78 (G4/G5 family rules) recorded: both SURVIVE. G7 ideator reported. Paused by the user: no agents, no heartbeat.
+
 ## 2026-11-21
 
 - 14:00 C66: FixedSubgroupRows Part01 rebuilt and in the root, axioms standard; 6 more rows settled. Table 93.74%.
