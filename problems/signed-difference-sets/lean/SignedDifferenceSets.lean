@@ -339,6 +339,10 @@ public import SignedDifferenceSets.TomographyRows.N3074
 public import SignedDifferenceSets.TomographyRows.N3104
 public import SignedDifferenceSets.Tests.Tomography
 public import SignedDifferenceSets.VectorSearchTree
+public import SignedDifferenceSets.LineBudgets
+public import SignedDifferenceSets.Tests.LineBudgets
+public import SignedDifferenceSets.LineBudgetRows.Part00
+public import SignedDifferenceSets.LineBudgetRows.Part01
 public import SignedDifferenceSets.SliceLemma
 public import SignedDifferenceSets.SliceRules
 public import SignedDifferenceSets.Tests.SliceRules

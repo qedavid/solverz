@@ -3413,7 +3413,7 @@ N3411,"SDS(126,100,12,[3,42])",Open@e3bf810,none,He-Wu Thm 3.2: n=88; p=2; m=3; 
 N3412,"SDS(126,100,12,[126])",Open@e3bf810,none,He-Wu Thm 3.2: n=88; p=2; m=3; j=1,,
 N3413,"SDS(126,100,28,[3,42])",Open@e3bf810,none,He-Wu Thm 3.2: n=72; p=2; m=3; j=1,,
 N3414,"SDS(126,100,28,[126])",Open@e3bf810,none,He-Wu Thm 3.2: n=72; p=2; m=3; j=1,,
-N3415,"SDS(126,100,64,[3,42])",Open@e3bf810,open,,,
+N3415,"SDS(126,100,64,[3,42])",Open@e3bf810,none,"S8' line budgets on a Z_3 x Z_3 Sylow part (R79): Ma's step (Ma.dvd_contract_sub, r = 1, p = 3) on two line classes gives coset sums 3 Delta, support <= 9 with parity, |Delta| = 2 => support <= 6; the counts u_j cannot meet k <= 8|W| + u1 - 2u2 + u3 and s <= 3(u1 + 2u2 + 3u3) (row check `excluded`); lean/SignedDifferenceSets/LineBudgetRows/Part00.lean",SignedDifferenceSets.LineBudgetRows.Part00.N3415.not_hasSDS,
 N3416,"SDS(126,100,64,[126])",Open@e3bf810,none,C21; MaRows part01,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01,Z24
 N3417,"SDS(126,101,20,[3,42])",Open@e3bf810,none,C14; BoxRows part01,SignedDifferenceSets.BoxRows.part01_not_hasSDS,Z10
 N3418,"SDS(126,101,20,[126])",Open@e3bf810,none,C14; BoxRows part01,SignedDifferenceSets.BoxRows.part01_not_hasSDS,Z10
@@ -16470,7 +16470,7 @@ N16468,"SDS(252,237,12,[3,84])",Open@e3bf810,none,C5; SelfConjugacyRows part03,S
 N16469,"SDS(252,237,12,[6,42])",Open@e3bf810,none,C5; SelfConjugacyRows part03,SignedDifferenceSets.SelfConjugacyRows.part03_not_hasSDS,Z8
 N16470,"SDS(252,237,12,[252])",Open@e3bf810,none,C5; SelfConjugacyRows part03,SignedDifferenceSets.SelfConjugacyRows.part03_not_hasSDS,Z8
 N16471,"SDS(252,240,96,[2,126])",Open@e3bf810,none,C21; MaRows part02,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02,Z24
-N16472,"SDS(252,240,96,[3,84])",Open@e3bf810,open,,,
+N16472,"SDS(252,240,96,[3,84])",Open@e3bf810,none,"S8' line budgets on a Z_3 x Z_3 Sylow part (R79): Ma's step (Ma.dvd_contract_sub, r = 1, p = 3) on two line classes gives coset sums 3 Delta, support <= 9 with parity, |Delta| = 2 => support <= 6; the counts u_j cannot meet k <= 8|W| + u1 - 2u2 + u3 and s <= 3(u1 + 2u2 + 3u3) (row check `excluded`); lean/SignedDifferenceSets/LineBudgetRows/Part00.lean",SignedDifferenceSets.LineBudgetRows.Part00.N16472.not_hasSDS,
 N16473,"SDS(252,240,96,[6,42])",Open@e3bf810,open,,,
 N16474,"SDS(252,240,96,[252])",Open@e3bf810,none,C21; MaRows part02,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02,Z24
 N16475,"SDS(252,241,160,[2,126])",Open@e3bf810,none,C13; SelfConjugacyRows part03,SignedDifferenceSets.SelfConjugacyRows.part03_not_hasSDS,Z9
@@ -18358,7 +18358,7 @@ N18356,"SDS(261,204,29,[3,87])",Open@e3bf810,none,C5; SelfConjugacyRows part03,S
 N18357,"SDS(261,204,29,[261])",Open@e3bf810,none,C5; SelfConjugacyRows part03,SignedDifferenceSets.SelfConjugacyRows.part03_not_hasSDS,Z8
 N18358,"SDS(261,204,113,[3,87])",Open@e3bf810,none,He-Wu Thm 3.2: n=91; p=13; m=29; j=7,,
 N18359,"SDS(261,204,113,[261])",Open@e3bf810,none,He-Wu Thm 3.2: n=91; p=13; m=29; j=7,,
-N18360,"SDS(261,204,141,[3,87])",Open@e3bf810,open,,,
+N18360,"SDS(261,204,141,[3,87])",Open@e3bf810,none,"S8' line budgets on a Z_3 x Z_3 Sylow part (R79): Ma's step (Ma.dvd_contract_sub, r = 1, p = 3) on two line classes gives coset sums 3 Delta, support <= 9 with parity, |Delta| = 2 => support <= 6; the counts u_j cannot meet k <= 8|W| + u1 - 2u2 + u3 and s <= 3(u1 + 2u2 + 3u3) (row check `excluded`); lean/SignedDifferenceSets/LineBudgetRows/Part00.lean",SignedDifferenceSets.LineBudgetRows.Part00.N18360.not_hasSDS,
 N18361,"SDS(261,204,141,[261])",Open@e3bf810,none,C21; MaRows part03,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03,Z24
 N18362,"SDS(261,204,150,[3,87])",Open@e3bf810,none,He-Wu Thm 3.2: n=54; p=2; m=3; j=1,,
 N18363,"SDS(261,204,150,[261])",Open@e3bf810,none,He-Wu Thm 3.2: n=54; p=2; m=3; j=1,,
@@ -20766,7 +20766,7 @@ N20764,"SDS(279,251,1,[3,93])",Open@e3bf810,none,He-Wu Thm 3.2: n=250; p=2; m=3;
 N20765,"SDS(279,251,1,[279])",Open@e3bf810,none,He-Wu Thm 3.2: n=250; p=2; m=3; j=1,,
 N20766,"SDS(279,252,38,[3,93])",Open@e3bf810,none,He-Wu Thm 3.2: n=214; p=2; m=3; j=1,,
 N20767,"SDS(279,252,38,[279])",Open@e3bf810,none,He-Wu Thm 3.2: n=214; p=2; m=3; j=1,,
-N20768,"SDS(279,252,108,[3,93])",Open@e3bf810,open,,,
+N20768,"SDS(279,252,108,[3,93])",Open@e3bf810,none,"S8' line budgets on a Z_3 x Z_3 Sylow part (R79): Ma's step (Ma.dvd_contract_sub, r = 1, p = 3) on two line classes gives coset sums 3 Delta, support <= 9 with parity, |Delta| = 2 => support <= 6; the counts u_j cannot meet k <= 8|W| + u1 - 2u2 + u3 and s <= 3(u1 + 2u2 + 3u3) (row check `excluded`); lean/SignedDifferenceSets/LineBudgetRows/Part00.lean",SignedDifferenceSets.LineBudgetRows.Part00.N20768.not_hasSDS,
 N20769,"SDS(279,252,108,[279])",Open@e3bf810,none,C21; MaRows part03,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03,Z24
 N20770,"SDS(279,255,3,[3,93])",Open@e3bf810,open,,,
 N20771,"SDS(279,255,3,[279])",Open@e3bf810,none,C21; MaRows part03,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03,Z24
@@ -25247,7 +25247,7 @@ N25245,"SDS(306,260,188,[3,102])",Open@e3bf810,none,He-Wu Thm 3.2: n=72; p=2; m=
 N25246,"SDS(306,260,188,[306])",Open@e3bf810,none,He-Wu Thm 3.2: n=72; p=2; m=3; j=1,,
 N25247,"SDS(306,264,8,[3,102])",Open@e3bf810,open,,,
 N25248,"SDS(306,264,8,[306])",Open@e3bf810,open,,,
-N25249,"SDS(306,264,120,[3,102])",Open@e3bf810,open,,,
+N25249,"SDS(306,264,120,[3,102])",Open@e3bf810,none,"S8' line budgets on a Z_3 x Z_3 Sylow part (R79): Ma's step (Ma.dvd_contract_sub, r = 1, p = 3) on two line classes gives coset sums 3 Delta, support <= 9 with parity, |Delta| = 2 => support <= 6; the counts u_j cannot meet k <= 8|W| + u1 - 2u2 + u3 and s <= 3(u1 + 2u2 + 3u3) (row check `excluded`); lean/SignedDifferenceSets/LineBudgetRows/Part00.lean",SignedDifferenceSets.LineBudgetRows.Part00.N25249.not_hasSDS,
 N25250,"SDS(306,264,120,[306])",Open@e3bf810,none,C21; MaRows part03,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03,Z24
 N25251,"SDS(306,266,58,[3,102])",Open@e3bf810,none,He-Wu Thm 3.2: n=208; p=13; m=2; j=1,,
 N25252,"SDS(306,266,58,[306])",Open@e3bf810,none,He-Wu Thm 3.2: n=208; p=13; m=2; j=1,,
@@ -30213,7 +30213,7 @@ N30211,"SDS(333,276,5,[3,111])",Open@e3bf810,none,E10/E11; C15; OrbitSearch,Sign
 N30212,"SDS(333,276,5,[333])",Open@e3bf810,none,E10/E11; C15; OrbitSearch,SignedDifferenceSets.OrbitRows.n30212_not_hasSDS,Z15
 N30213,"SDS(333,276,44,[3,111])",Open@e3bf810,none,He-Wu Thm 3.2: n=232; p=2; m=3; j=1,,
 N30214,"SDS(333,276,44,[333])",Open@e3bf810,none,He-Wu Thm 3.2: n=232; p=2; m=3; j=1,,
-N30215,"SDS(333,276,132,[3,111])",Open@e3bf810,open,,,
+N30215,"SDS(333,276,132,[3,111])",Open@e3bf810,none,"S8' line budgets on a Z_3 x Z_3 Sylow part (R79): Ma's step (Ma.dvd_contract_sub, r = 1, p = 3) on two line classes gives coset sums 3 Delta, support <= 9 with parity, |Delta| = 2 => support <= 6; the counts u_j cannot meet k <= 8|W| + u1 - 2u2 + u3 and s <= 3(u1 + 2u2 + 3u3) (row check `excluded`); lean/SignedDifferenceSets/LineBudgetRows/Part00.lean",SignedDifferenceSets.LineBudgetRows.Part00.N30215.not_hasSDS,
 N30216,"SDS(333,276,132,[333])",Open@e3bf810,none,C21; MaRows part04,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part04,Z24
 N30217,"SDS(333,277,7,[3,111])",Open@e3bf810,none,He-Wu Thm 3.2: n=270; p=2; m=3; j=1,,
 N30218,"SDS(333,277,7,[333])",Open@e3bf810,none,He-Wu Thm 3.2: n=270; p=2; m=3; j=1,,
@@ -64195,7 +64195,7 @@ N64193,"SDS(477,417,84,[3,159])",Open@e3bf810,none,He-Wu Thm 3.2: n=333; p=37; m
 N64194,"SDS(477,417,84,[477])",Open@e3bf810,none,He-Wu Thm 3.2: n=333; p=37; m=53; j=13,,
 N64195,"SDS(477,417,158,[3,159])",Open@e3bf810,none,He-Wu Thm 3.2: n=259; p=7; m=53; j=13,,
 N64196,"SDS(477,417,158,[477])",Open@e3bf810,none,He-Wu Thm 3.2: n=259; p=7; m=53; j=13,,
-N64197,"SDS(477,417,192,[3,159])",Open@e3bf810,open,,,
+N64197,"SDS(477,417,192,[3,159])",Open@e3bf810,none,"S8' line budgets on a Z_3 x Z_3 Sylow part (R79): Ma's step (Ma.dvd_contract_sub, r = 1, p = 3) on two line classes gives coset sums 3 Delta, support <= 9 with parity, |Delta| = 2 => support <= 6; the counts u_j cannot meet k <= 8|W| + u1 - 2u2 + u3 and s <= 3(u1 + 2u2 + 3u3) (row check `excluded`); lean/SignedDifferenceSets/LineBudgetRows/Part00.lean",SignedDifferenceSets.LineBudgetRows.Part00.N64197.not_hasSDS,
 N64198,"SDS(477,417,192,[477])",Open@e3bf810,none,C21; MaRows part06,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part06,Z24
 N64199,"SDS(477,417,354,[3,159])",Open@e3bf810,none,He-Wu Thm 3.2: n=63; p=7; m=53; j=13,,
 N64200,"SDS(477,417,354,[477])",Open@e3bf810,none,He-Wu Thm 3.2: n=63; p=7; m=53; j=13,,

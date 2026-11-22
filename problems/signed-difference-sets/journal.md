@@ -2,6 +2,7 @@
 
 ## 2026-11-22
 
+- C70 (S8′, coset counts on Z_3 × Z_3, agent V) verified; axioms standard; 7 rows settled `none`; 7 undecided rows wait for the user. Table 93.79%.
 - R79 (G7 line budgets S8′) recorded: SURVIVES. C69 (the slice lemma and rule P, agent T) verified; axioms standard; 28 rows settled `none`; 13 undecided rows wait for the user. Table 93.78%.
 - R77 (G3 family rules) and R78 (G4/G5 family rules) recorded: both SURVIVE. G7 ideator reported. Paused by the user: no agents, no heartbeat.
 
