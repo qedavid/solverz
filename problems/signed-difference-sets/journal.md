@@ -2,6 +2,7 @@
 
 ## 2026-11-22
 
+- C76 (integer channels) verified; 3 rows settled `none`. KleinJoinRows kept out of the root until the g2b driver reports clean (Part02 failed in the root build). Table 93.96%.
 - C75 (coset ownership, G1e) verified; 6 rows settled `none`; 2 undecided wait for the user. Agent started on Tan 2018 Thm 3.4 at general order (blocks the join/channel cluster). Table 93.96%.
 - R81 (L1 round 2), R82 (G1e round 2) recorded: SURVIVE. C74 (halving, G2 round 2) verified; 17 rows settled `none`. Table 93.95%.
 - R80 (G2 round 2) recorded: SURVIVES. C73 (the ramified multiplier and slice orbits) verified; axioms standard; 34 rows settled `none`; 2 undecided rows wait for the user. Table 93.92%.

@@ -339,6 +339,9 @@ public import SignedDifferenceSets.TomographyRows.N3074
 public import SignedDifferenceSets.TomographyRows.N3104
 public import SignedDifferenceSets.Tests.Tomography
 public import SignedDifferenceSets.VectorSearchTree
+public import SignedDifferenceSets.IntegerChannelRows.Part01
+public import SignedDifferenceSets.IntegerChannel
+public import SignedDifferenceSets.Tests.IntegerChannel
 public import SignedDifferenceSets.CosetOwnership
 public import SignedDifferenceSets.Tests.CosetOwnership
 public import SignedDifferenceSets.CosetOwnershipRows.Part00
