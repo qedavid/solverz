@@ -75,3 +75,4 @@
 | [C72](C72.md) | Confinement on ZMod (p² w): a uniform inertia shift confines D, so p(p − 1)n ≤ (m/p)(p² − 1) | C3, C51, C56 | verified | `not_hasSDS_of_confineRow` | — |
 | [C73](C73.md) | The ramified multiplier theorem for p ∥ n (rule R), and slice orbits (T6) | C3, C9, C69, C71 | verified | `not_hasSDS_of_rRow` | — |
 | [C74](C74.md) | Halving below a cyclic quotient, and the free real level on C₂ × C₂ × V (G2) | C9, C10, C28, C53 | verified | `HalvingCert.not_hasSDS`, `not_hasSDS_of_kleinJoinRow` | — |
+| [C75](C75.md) | Coset ownership on (Z_p × Z_p) × W: pigeonhole over directions, or p² ∣ k | C3, C21, C64 | verified | `not_hasSDS_pigeon`, `not_hasSDS_of_not_dvd` | — |

@@ -15492,13 +15492,13 @@ N15490,"SDS(245,196,47,[7,35])",Open@e3bf810,none,He-Wu Thm 3.2: n=149; p=149; m
 N15491,"SDS(245,196,47,[245])",Open@e3bf810,none,He-Wu Thm 3.2: n=149; p=149; m=5; j=1,,
 N15492,"SDS(245,196,75,[7,35])",Open@e3bf810,open,,,
 N15493,"SDS(245,196,75,[245])",Open@e3bf810,none,C27; UnramifiedRows,SignedDifferenceSets.unramifiedRows1_not_hasSDS,Z30
-N15494,"SDS(245,197,1,[7,35])",Open@e3bf810,open,,,
+N15494,"SDS(245,197,1,[7,35])",Open@e3bf810,none,"G1e coset ownership, rule A (R82 Angle 3, B1/B2): Ma's step makes each line direction's sums congruent mod 7 per coset; the channel lives on one coset of W = Z_5 (support <= n' = 4, a difference met once is impossible in Z[zeta_7] (cross_const), |S| = 4 dies by sigma^2 = 1 and sum sigma sigma(+g) = 0 mod 7; supportB), with a +7 and a -7 line there (localB qBoth); 8 directions > 5 cosets put a +1 line and a -1 line of two directions in one coset; lean/SignedDifferenceSets/CosetOwnershipRows/Part00.lean",SignedDifferenceSets.CosetOwnershipRows.Part00.N15494.not_hasSDS,
 N15495,"SDS(245,197,1,[245])",Open@e3bf810,none,C21; MaRows part02,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02,Z24
 N15496,"SDS(245,197,41,[7,35])",Open@e3bf810,none,He-Wu Thm 3.2: n=156; p=3; m=5; j=2,,
 N15497,"SDS(245,197,41,[245])",Open@e3bf810,none,He-Wu Thm 3.2: n=156; p=3; m=5; j=2,,
 N15498,"SDS(245,197,83,[7,35])",Open@e3bf810,none,He-Wu Thm 3.2: n=114; p=2; m=5; j=2,,
 N15499,"SDS(245,197,83,[245])",Open@e3bf810,none,He-Wu Thm 3.2: n=114; p=2; m=5; j=2,,
-N15500,"SDS(245,205,9,[7,35])",Open@e3bf810,open,,,
+N15500,"SDS(245,205,9,[7,35])",Open@e3bf810,none,"G1e coset ownership, rule A (R82 Angle 3, B1/B2): Ma's step makes each line direction's sums congruent mod 7 per coset; the channel lives on one coset of W = Z_5 (support <= n' = 4, a difference met once is impossible in Z[zeta_7] (cross_const), |S| = 4 dies by sigma^2 = 1 and sum sigma sigma(+g) = 0 mod 7; supportB), with a +7 and a -7 line there (localB qBoth); 8 directions > 5 cosets put a +1 line and a -1 line of two directions in one coset; lean/SignedDifferenceSets/CosetOwnershipRows/Part00.lean",SignedDifferenceSets.CosetOwnershipRows.Part00.N15500.not_hasSDS,
 N15501,"SDS(245,205,9,[245])",Open@e3bf810,none,C21; MaRows part02,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02,Z24
 N15502,"SDS(245,205,21,[7,35])",Open@e3bf810,none,He-Wu Thm 3.2: n=184; p=2; m=5; j=2,,
 N15503,"SDS(245,205,21,[245])",Open@e3bf810,none,He-Wu Thm 3.2: n=184; p=2; m=5; j=2,,
@@ -15544,7 +15544,7 @@ N15542,"SDS(245,228,163,[7,35])",Open@e3bf810,none,He-Wu Thm 3.2: n=65; p=5; m=7
 N15543,"SDS(245,228,163,[245])",Open@e3bf810,none,He-Wu Thm 3.2: n=65; p=5; m=7; j=3,,
 N15544,"SDS(245,229,3,[7,35])",Open@e3bf810,none,He-Wu Thm 3.2: n=226; p=2; m=5; j=2,,
 N15545,"SDS(245,229,3,[245])",Open@e3bf810,none,He-Wu Thm 3.2: n=226; p=2; m=5; j=2,,
-N15546,"SDS(245,229,33,[7,35])",Open@e3bf810,open,,,
+N15546,"SDS(245,229,33,[7,35])",Open@e3bf810,none,"G1e coset ownership, rule A (R82 Angle 3, B1/B2): Ma's step makes each line direction's sums congruent mod 7 per coset; the channel lives on one coset of W = Z_5 (support <= n' = 4, a difference met once is impossible in Z[zeta_7] (cross_const), |S| = 4 dies by sigma^2 = 1 and sum sigma sigma(+g) = 0 mod 7; supportB), with a +7 and a -7 line there (localB qBoth); 8 directions > 5 cosets put a +1 line and a -1 line of two directions in one coset; lean/SignedDifferenceSets/CosetOwnershipRows/Part00.lean",SignedDifferenceSets.CosetOwnershipRows.Part00.N15546.not_hasSDS,
 N15547,"SDS(245,229,33,[245])",Open@e3bf810,none,C21; MaRows part02,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02,Z24
 N15548,"SDS(245,229,95,[7,35])",Open@e3bf810,none,He-Wu Thm 3.2: n=134; p=2; m=5; j=2,,
 N15549,"SDS(245,229,95,[245])",Open@e3bf810,none,He-Wu Thm 3.2: n=134; p=2; m=5; j=2,,
@@ -50476,11 +50476,11 @@ N50474,"SDS(425,112,18,[5,85])",Open@e3bf810,none,He-Wu Thm 3.2: n=94; p=2; m=5;
 N50475,"SDS(425,112,18,[425])",Open@e3bf810,none,He-Wu Thm 3.2: n=94; p=2; m=5; j=2,,
 N50476,"SDS(425,113,2,[5,85])",Open@e3bf810,none,He-Wu Thm 3.2: n=111; p=3; m=5; j=2,,
 N50477,"SDS(425,113,2,[425])",Open@e3bf810,none,He-Wu Thm 3.2: n=111; p=3; m=5; j=2,,
-N50478,"SDS(425,113,13,[5,85])",Open@e3bf810,open,,,
+N50478,"SDS(425,113,13,[5,85])",Open@e3bf810,none,"G1e coset ownership, rule B (R82 Angle 3, B1/B2): Ma's step makes each line direction's sums congruent mod 5 per coset; the channel lives on one coset of W = Z_17 (support <= n' = 4, a difference met once is impossible in Z[zeta_5]; supportB) with all line sums +-5 there (localB qAll), other cosets are constant by tomography, so 25 | k, and 25 does not divide k; lean/SignedDifferenceSets/CosetOwnershipRows/Part00.lean",SignedDifferenceSets.CosetOwnershipRows.Part00.N50478.not_hasSDS,
 N50479,"SDS(425,113,13,[425])",Open@e3bf810,none,C21; MaRows part05,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05,Z24
 N50480,"SDS(425,116,10,[5,85])",Open@e3bf810,none,He-Wu Thm 3.2: n=106; p=2; m=5; j=2,,
 N50481,"SDS(425,116,10,[425])",Open@e3bf810,none,He-Wu Thm 3.2: n=106; p=2; m=5; j=2,,
-N50482,"SDS(425,121,21,[5,85])",Open@e3bf810,open,,,
+N50482,"SDS(425,121,21,[5,85])",Open@e3bf810,none,"G1e coset ownership, rule B (R82 Angle 3, B1/B2): Ma's step makes each line direction's sums congruent mod 5 per coset; the channel lives on one coset of W = Z_17 (support <= n' = 4, a difference met once is impossible in Z[zeta_5]; supportB) with all line sums +-5 there (localB qAll), other cosets are constant by tomography, so 25 | k, and 25 does not divide k; lean/SignedDifferenceSets/CosetOwnershipRows/Part00.lean",SignedDifferenceSets.CosetOwnershipRows.Part00.N50482.not_hasSDS,
 N50483,"SDS(425,121,21,[425])",Open@e3bf810,none,C21; MaRows part05,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05,Z24
 N50484,"SDS(425,121,32,[5,85])",Open@e3bf810,none,He-Wu Thm 3.2: n=89; p=89; m=5; j=1,,
 N50485,"SDS(425,121,32,[425])",Open@e3bf810,none,He-Wu Thm 3.2: n=89; p=89; m=5; j=1,,
@@ -50678,7 +50678,7 @@ N50676,"SDS(425,356,32,[5,85])",Open@e3bf810,none,C23; CompositeModulusRows chun
 N50677,"SDS(425,356,32,[425])",Open@e3bf810,none,C23; CompositeModulusRows chunk 2,SignedDifferenceSets.compositeModulusRows2_not_hasSDS,Z22
 N50678,"SDS(425,356,220,[5,85])",Open@e3bf810,none,He-Wu Thm 3.2: n=136; p=2; m=5; j=2,,
 N50679,"SDS(425,356,220,[425])",Open@e3bf810,none,He-Wu Thm 3.2: n=136; p=2; m=5; j=2,,
-N50680,"SDS(425,356,256,[5,85])",Open@e3bf810,open,,,
+N50680,"SDS(425,356,256,[5,85])",Open@e3bf810,none,"G1e coset ownership, rule B (R82 Angle 3, B1/B2): Ma's step makes each line direction's sums congruent mod 5 per coset; the channel lives on one coset of W = Z_17 (support <= n' = 4, a difference met once is impossible in Z[zeta_5]; supportB) with all line sums +-5 there (localB qAll), other cosets are constant by tomography, so 25 | k, and 25 does not divide k; lean/SignedDifferenceSets/CosetOwnershipRows/Part00.lean",SignedDifferenceSets.CosetOwnershipRows.Part00.N50680.not_hasSDS,
 N50681,"SDS(425,356,256,[425])",Open@e3bf810,none,C21; MaRows part05,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05,Z24
 N50682,"SDS(425,360,1,[5,85])",Open@e3bf810,none,He-Wu Thm 3.2: n=359; p=359; m=5; j=1,,
 N50683,"SDS(425,360,1,[425])",Open@e3bf810,none,He-Wu Thm 3.2: n=359; p=359; m=5; j=1,,
