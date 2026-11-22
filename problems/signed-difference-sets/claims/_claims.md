@@ -71,3 +71,4 @@
 | [C68](C68.md) | Edge splitting at Ma's edge for a non-cyclic Sylow 2-subgroup (D = P·Z + (1 − h)·T), and the k = v − 1 parity rules | C3, C21, C57 | verified | `EdgeCert.not_hasSDS`, `BlockCert.not_hasSDS`, `not_hasSDS_of_d2` | — |
 | [C69](C69.md) | The slice lemma for p ∥ n on Z_p × V, and rule P (p ≥ v/p + 2 leaves no SDS) | C3 | verified | `Slice.not_hasSDS_of_large_prime` | — |
 | [C70](C70.md) | S8′: coset counts on a Z_3 × Z_3 Sylow part with 9 ∥ n | C3, C21, C64 | verified | `LineBudgets.not_hasSDS_data` | — |
+| [C71](C71.md) | Rule W: slice weights against the contraction to Z_p (p ∥ n) | C3, C10, C51, C69 | verified | `not_hasSDS_of_wRow` | — |
