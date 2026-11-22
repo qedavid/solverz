@@ -1105,7 +1105,7 @@ N1103,"SDS(77,20,4,[77])",No@e3bf810,none,Gordon: Orbit Exhaust,,
 N1104,"SDS(77,24,1,[77])",No@e3bf810,none,Gordon: Orbit Exhaust,,
 N1105,"SDS(77,28,3,[77])",No@e3bf810,none,Gordon: Orbit Exhaust,,
 N1106,"SDS(77,28,6,[77])",Open@e3bf810,none,He-Wu Thm 3.2: n=22; p=2; m=11; j=5,,
-N1107,"SDS(77,36,13,[77])",Open@e3bf810,open,,,
+N1107,"SDS(77,36,13,[77])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part01.lean",SignedDifferenceSets.OrbitImageRows.Part01.N1107.not_hasSDS,
 N1108,"SDS(77,44,2,[77])",No@e3bf810,none,Gordon: Orbit Exhaust,,
 N1109,"SDS(77,44,7,[77])",No@e3bf810,none,Gordon: Orbit Exhaust,,
 N1110,"SDS(77,45,1,[77])",Open@e3bf810,none,"G3 rule P (S slice lemma, p = 11 ∥ n, p ≥ v/p + 2; R77); G3Rows Part01",SignedDifferenceSets.G3Rows.n1110_not_hasSDS,
@@ -1227,7 +1227,7 @@ N1225,"SDS(80,76,12,[4,20])",Open@e3bf810,none,C19; GaussCharsRows chunk 1,Signe
 N1226,"SDS(80,76,12,[80])",Open@e3bf810,none,C21; MaRows part01,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01,Z24
 N1227,"SDS(81,20,1,[3,3,3,3])",Open@e3bf810,none,C43 (tomography through the hyperplanes of a Z_p^r quotient); TomographyFlatRows,SignedDifferenceSets.TomographyFlatRows.N1227.not_hasSDS,
 N1228,"SDS(81,20,1,[3,3,9])",Open@e3bf810,open,,,
-N1229,"SDS(81,20,1,[3,27])",Open@e3bf810,open,,,
+N1229,"SDS(81,20,1,[3,27])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part08.lean",SignedDifferenceSets.OrbitImageRows.Part08.N1229.not_hasSDS,
 N1230,"SDS(81,20,1,[9,9])",Open@e3bf810,open,,,
 N1231,"SDS(81,20,1,[81])",No@e3bf810,none,Gordon: Orbit Exhaust,,
 N1232,"SDS(81,36,2,[3,3,3,3])",Open@e3bf810,none,He-Wu Thm 3.2: n=34; p=2; m=3; j=1,,
@@ -1252,7 +1252,7 @@ N1250,"SDS(81,41,1,[9,9])",Open@e3bf810,none,He-Wu Thm 3.2: n=40; p=2; m=3; j=1,
 N1251,"SDS(81,41,1,[81])",Open@e3bf810,none,He-Wu Thm 3.2: n=40; p=2; m=3; j=1,,
 N1252,"SDS(81,41,4,[3,3,3,3])",Open@e3bf810,none,C43 (tomography through the hyperplanes of a Z_p^r quotient); TomographyFlatRows,SignedDifferenceSets.TomographyFlatRows.N1252.not_hasSDS,
 N1253,"SDS(81,41,4,[3,3,9])",Open@e3bf810,none,C43 (tomography through the hyperplanes of a Z_p^r quotient); TomographyFlatRows,SignedDifferenceSets.TomographyFlatRows.N1253.not_hasSDS,
-N1254,"SDS(81,41,4,[3,27])",Open@e3bf810,open,,,
+N1254,"SDS(81,41,4,[3,27])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part10.lean",SignedDifferenceSets.OrbitImageRows.Part10.N1254.not_hasSDS,
 N1255,"SDS(81,41,4,[9,9])",Open@e3bf810,open,,,
 N1256,"SDS(81,41,4,[81])",No@e3bf810,none,Gordon: Orbit Exhaust,,
 N1257,"SDS(81,41,5,[3,3,3,3])",Open@e3bf810,none,C13; SelfConjugacyRows part01,SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS,Z9
@@ -1261,9 +1261,9 @@ N1259,"SDS(81,41,5,[3,27])",Open@e3bf810,none,C13; SelfConjugacyRows part01,Sign
 N1260,"SDS(81,41,5,[9,9])",Open@e3bf810,none,C13; SelfConjugacyRows part01,SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS,Z9
 N1261,"SDS(81,41,5,[81])",Open@e3bf810,none,C13; SelfConjugacyRows part01,SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS,Z9
 N1262,"SDS(81,41,10,[3,3,3,3])",Open@e3bf810,none,C43 (tomography through the hyperplanes of a Z_p^r quotient); TomographyFlatRows,SignedDifferenceSets.TomographyFlatRows.N1262.not_hasSDS,
-N1263,"SDS(81,41,10,[3,3,9])",Open@e3bf810,open,,,
+N1263,"SDS(81,41,10,[3,3,9])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part09.lean",SignedDifferenceSets.OrbitImageRows.Part09.N1263.not_hasSDS,
 N1264,"SDS(81,41,10,[3,27])",Open@e3bf810,none,"A7 (C10, C16); CosetRows Part01",SignedDifferenceSets.CosetRows.n1264_not_hasSDS,Z28
-N1265,"SDS(81,41,10,[9,9])",Open@e3bf810,open,,,
+N1265,"SDS(81,41,10,[9,9])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part06.lean",SignedDifferenceSets.OrbitImageRows.Part06.N1265.not_hasSDS,
 N1266,"SDS(81,41,10,[81])",No@e3bf810,none,Gordon: Orbit Exhaust,,
 N1267,"SDS(81,49,3,[3,3,3,3])",Open@e3bf810,none,He-Wu Thm 3.2: n=46; p=2; m=3; j=1,,
 N1268,"SDS(81,49,3,[3,3,9])",Open@e3bf810,none,He-Wu Thm 3.2: n=46; p=2; m=3; j=1,,
@@ -1271,9 +1271,9 @@ N1269,"SDS(81,49,3,[3,27])",Open@e3bf810,none,He-Wu Thm 3.2: n=46; p=2; m=3; j=1
 N1270,"SDS(81,49,3,[9,9])",Open@e3bf810,none,He-Wu Thm 3.2: n=46; p=2; m=3; j=1,,
 N1271,"SDS(81,49,3,[81])",Open@e3bf810,none,He-Wu Thm 3.2: n=46; p=2; m=3; j=1,,
 N1272,"SDS(81,49,6,[3,3,3,3])",Open@e3bf810,none,C43 (tomography through the hyperplanes of a Z_p^r quotient); TomographyFlatRows,SignedDifferenceSets.TomographyFlatRows.N1272.not_hasSDS,
-N1273,"SDS(81,49,6,[3,3,9])",Open@e3bf810,open,,,
+N1273,"SDS(81,49,6,[3,3,9])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part11.lean",SignedDifferenceSets.OrbitImageRows.Part11.N1273.not_hasSDS,
 N1274,"SDS(81,49,6,[3,27])",Open@e3bf810,none,"A7 (C10, C16); CosetRows Part01",SignedDifferenceSets.CosetRows.n1274_not_hasSDS,Z28
-N1275,"SDS(81,49,6,[9,9])",Open@e3bf810,open,,,
+N1275,"SDS(81,49,6,[9,9])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part07.lean",SignedDifferenceSets.OrbitImageRows.Part07.N1275.not_hasSDS,
 N1276,"SDS(81,49,6,[81])",No@e3bf810,none,Gordon: Orbit Exhaust,,
 N1277,"SDS(81,49,13,[3,3,3,3])",Open@e3bf810,none,C13; SelfConjugacyRows part01,SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS,Z9
 N1278,"SDS(81,49,13,[3,3,9])",Open@e3bf810,none,C13; SelfConjugacyRows part01,SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS,Z9
@@ -1306,9 +1306,9 @@ N1304,"SDS(81,64,28,[3,27])",Open@e3bf810,none,C13; SelfConjugacyRows part01,Sig
 N1305,"SDS(81,64,28,[9,9])",Open@e3bf810,none,C13; SelfConjugacyRows part01,SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS,Z9
 N1306,"SDS(81,64,28,[81])",Open@e3bf810,none,C13; SelfConjugacyRows part01,SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS,Z9
 N1307,"SDS(81,64,33,[3,3,3,3])",Open@e3bf810,none,C43 (tomography through the hyperplanes of a Z_p^r quotient); TomographyFlatRows,SignedDifferenceSets.TomographyFlatRows.N1307.not_hasSDS,
-N1308,"SDS(81,64,33,[3,3,9])",Open@e3bf810,open,,,
+N1308,"SDS(81,64,33,[3,3,9])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part08.lean",SignedDifferenceSets.OrbitImageRows.Part08.N1308.not_hasSDS,
 N1309,"SDS(81,64,33,[3,27])",Open@e3bf810,none,"A7 (C10, C16); CosetRows Part01",SignedDifferenceSets.CosetRows.n1309_not_hasSDS,Z28
-N1310,"SDS(81,64,33,[9,9])",Open@e3bf810,open,,,
+N1310,"SDS(81,64,33,[9,9])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part06.lean",SignedDifferenceSets.OrbitImageRows.Part06.N1310.not_hasSDS,
 N1311,"SDS(81,64,33,[81])",No@e3bf810,none,Gordon: Orbit Exhaust,,
 N1312,"SDS(81,65,2,[3,3,3,3])",Open@e3bf810,open,,,
 N1313,"SDS(81,65,2,[3,3,9])",Open@e3bf810,open,,,
@@ -1470,7 +1470,7 @@ N1468,"SDS(86,84,16,[86])",Open@e3bf810,none,He-Wu Thm 3.2: n=68; p=17; m=2; j=1
 N1469,"SDS(86,84,60,[86])",Open@e3bf810,none,He-Wu Thm 3.2: n=24; p=2; m=43; j=7,,
 N1470,"SDS(87,14,1,[87])",No@e3bf810,none,Gordon: Orbit Exhaust,,
 N1471,"SDS(87,24,2,[87])",Open@e3bf810,none,He-Wu Thm 3.2: n=22; p=2; m=3; j=1,,
-N1472,"SDS(87,31,3,[87])",Open@e3bf810,open,,,
+N1472,"SDS(87,31,3,[87])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part01.lean",SignedDifferenceSets.OrbitImageRows.Part01.N1472.not_hasSDS,
 N1473,"SDS(87,35,1,[87])",Open@e3bf810,none,He-Wu Thm 3.2: n=34; p=2; m=3; j=1,,
 N1474,"SDS(87,38,13,[87])",No@e3bf810,none,Gordon: Orbit Exhaust,,
 N1475,"SDS(87,40,10,[87])",Open@e3bf810,none,He-Wu Thm 3.2: n=30; p=2; m=3; j=1,,
@@ -1744,7 +1744,7 @@ N1742,"SDS(95,51,21,[95])",Open@e3bf810,none,He-Wu Thm 3.2: n=30; p=2; m=5; j=2,
 N1743,"SDS(95,51,25,[95])",Open@e3bf810,none,He-Wu Thm 3.2: n=26; p=2; m=5; j=2,,
 N1744,"SDS(95,53,14,[95])",Open@e3bf810,none,He-Wu Thm 3.2: n=39; p=3; m=5; j=2,,
 N1745,"SDS(95,54,9,[95])",Open@e3bf810,none,"G3 rule T6 (R ramified multiplier + R-fix: slices are unions of u-cycles on V, vs the contraction to ZMod 5, p ∥ n; R77); G3RRows Part01",SignedDifferenceSets.G3RRows.n1745_not_hasSDS,
-N1746,"SDS(95,55,11,[95])",Open@e3bf810,open,,,
+N1746,"SDS(95,55,11,[95])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part02.lean",SignedDifferenceSets.OrbitImageRows.Part02.N1746.not_hasSDS,
 N1747,"SDS(95,56,20,[95])",Open@e3bf810,none,C23; CompositeModulusRows chunk 1,SignedDifferenceSets.compositeModulusRows1_not_hasSDS,Z22
 N1748,"SDS(95,56,26,[95])",Open@e3bf810,none,He-Wu Thm 3.2: n=30; p=2; m=5; j=2,,
 N1749,"SDS(95,59,5,[95])",Open@e3bf810,none,He-Wu Thm 3.2: n=54; p=2; m=5; j=2,,
@@ -1756,7 +1756,7 @@ N1754,"SDS(95,68,2,[95])",Open@e3bf810,none,He-Wu Thm 3.2: n=66; p=2; m=5; j=2,,
 N1755,"SDS(95,71,7,[95])",No@e3bf810,none,Gordon: Orbit Exhaust,,
 N1756,"SDS(95,71,47,[95])",Open@e3bf810,none,He-Wu Thm 3.2: n=24; p=2; m=5; j=2,,
 N1757,"SDS(95,72,18,[95])",Open@e3bf810,none,He-Wu Thm 3.2: n=54; p=2; m=5; j=2,,
-N1758,"SDS(95,72,28,[95])",Open@e3bf810,open,,,
+N1758,"SDS(95,72,28,[95])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part02.lean",SignedDifferenceSets.OrbitImageRows.Part02.N1758.not_hasSDS,
 N1759,"SDS(95,74,13,[95])",No@e3bf810,none,Gordon: Orbit Exhaust,,
 N1760,"SDS(95,74,35,[95])",Open@e3bf810,none,He-Wu Thm 3.2: n=39; p=3; m=5; j=2,,
 N1761,"SDS(95,75,1,[95])",Open@e3bf810,none,He-Wu Thm 3.2: n=74; p=2; m=5; j=2,,
@@ -1927,7 +1927,7 @@ N1925,"SDS(99,29,2,[3,33])",Open@e3bf810,none,C20; EisensteinCharsRows 1,SignedD
 N1926,"SDS(99,29,2,[99])",No@e3bf810,none,Gordon: Orbit Exhaust,,
 N1927,"SDS(99,30,3,[3,33])",Open@e3bf810,exists,"O139 (set found in the 2026-11-15/17 rounds: join); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N1927.hasSDS,
 N1928,"SDS(99,30,3,[99])",Open@e3bf810,open,,,
-N1929,"SDS(99,37,6,[3,33])",Open@e3bf810,open,,,
+N1929,"SDS(99,37,6,[3,33])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part08.lean",SignedDifferenceSets.OrbitImageRows.Part08.N1929.not_hasSDS,
 N1930,"SDS(99,37,6,[99])",No@e3bf810,none,Gordon: Orbit Exhaust,,
 N1931,"SDS(99,39,5,[3,33])",Open@e3bf810,none,He-Wu Thm 3.2: n=34; p=2; m=3; j=1,,
 N1932,"SDS(99,39,5,[99])",Open@e3bf810,none,He-Wu Thm 3.2: n=34; p=2; m=3; j=1,,
@@ -1945,7 +1945,7 @@ N1943,"SDS(99,50,23,[3,33])",Open@e3bf810,none,C20; EisensteinCharsRows 1,Signed
 N1944,"SDS(99,50,23,[99])",Open@e3bf810,none,C22; SylowRows chunk 1,SignedDifferenceSets.sylowRows1_not_hasSDS,Z25
 N1945,"SDS(99,51,15,[3,33])",Open@e3bf810,none,C13; SelfConjugacyRows part01,SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS,Z9
 N1946,"SDS(99,51,15,[99])",Open@e3bf810,none,C13; SelfConjugacyRows part01,SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS,Z9
-N1947,"SDS(99,53,22,[3,33])",Open@e3bf810,open,,,
+N1947,"SDS(99,53,22,[3,33])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part10.lean",SignedDifferenceSets.OrbitImageRows.Part10.N1947.not_hasSDS,
 N1948,"SDS(99,53,22,[99])",No@e3bf810,none,Gordon: Orbit Exhaust,,
 N1949,"SDS(99,53,26,[3,33])",Open@e3bf810,none,C20; EisensteinCharsRows 1,SignedDifferenceSets.eisensteinCharsRows1_not_hasSDS,Z19
 N1950,"SDS(99,53,26,[99])",Open@e3bf810,none,C22; SylowRows chunk 1,SignedDifferenceSets.sylowRows1_not_hasSDS,Z25
@@ -3253,7 +3253,7 @@ N3251,"SDS(125,40,6,[5,5,5])",Open@e3bf810,none,He-Wu Thm 3.2: n=34; p=2; m=5; j
 N3252,"SDS(125,40,6,[5,25])",Open@e3bf810,none,He-Wu Thm 3.2: n=34; p=2; m=5; j=2,,
 N3253,"SDS(125,40,6,[125])",Open@e3bf810,none,He-Wu Thm 3.2: n=34; p=2; m=5; j=2,,
 N3254,"SDS(125,40,9,[5,5,5])",Open@e3bf810,open,,,
-N3255,"SDS(125,40,9,[5,25])",Open@e3bf810,open,,,
+N3255,"SDS(125,40,9,[5,25])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part01.lean",SignedDifferenceSets.OrbitImageRows.Part01.N3255.not_hasSDS,
 N3256,"SDS(125,40,9,[125])",No@e3bf810,none,Gordon: Orbit Exhaust,,
 N3257,"SDS(125,41,2,[5,5,5])",Open@e3bf810,none,He-Wu Thm 3.2: n=39; p=3; m=5; j=2,,
 N3258,"SDS(125,41,2,[5,25])",Open@e3bf810,none,He-Wu Thm 3.2: n=39; p=3; m=5; j=2,,
@@ -3286,7 +3286,7 @@ N3284,"SDS(125,76,2,[5,5,5])",Open@e3bf810,none,He-Wu Thm 3.2: n=74; p=2; m=5; j
 N3285,"SDS(125,76,2,[5,25])",Open@e3bf810,none,He-Wu Thm 3.2: n=74; p=2; m=5; j=2,,
 N3286,"SDS(125,76,2,[125])",Open@e3bf810,none,He-Wu Thm 3.2: n=74; p=2; m=5; j=2,,
 N3287,"SDS(125,76,15,[5,5,5])",Open@e3bf810,open,,,
-N3288,"SDS(125,76,15,[5,25])",Open@e3bf810,open,,,
+N3288,"SDS(125,76,15,[5,25])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part05.lean",SignedDifferenceSets.OrbitImageRows.Part05.N3288.not_hasSDS,
 N3289,"SDS(125,76,15,[125])",No@e3bf810,none,Gordon: Orbit Exhaust,,
 N3290,"SDS(125,80,4,[5,5,5])",Open@e3bf810,none,He-Wu Thm 3.2: n=76; p=19; m=5; j=1,,
 N3291,"SDS(125,80,4,[5,25])",Open@e3bf810,none,He-Wu Thm 3.2: n=76; p=19; m=5; j=1,,
@@ -4085,7 +4085,7 @@ N4083,"SDS(135,35,1,[3,3,15])",Open@e3bf810,none,He-Wu Thm 3.2: n=34; p=2; m=3; 
 N4084,"SDS(135,35,1,[3,45])",Open@e3bf810,none,He-Wu Thm 3.2: n=34; p=2; m=3; j=1,,
 N4085,"SDS(135,35,1,[135])",Open@e3bf810,none,He-Wu Thm 3.2: n=34; p=2; m=3; j=1,,
 N4086,"SDS(135,37,6,[3,3,15])",Open@e3bf810,open,,,
-N4087,"SDS(135,37,6,[3,45])",Open@e3bf810,open,,,
+N4087,"SDS(135,37,6,[3,45])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part09.lean",SignedDifferenceSets.OrbitImageRows.Part09.N4087.not_hasSDS,
 N4088,"SDS(135,37,6,[135])",No@e3bf810,none,Gordon: Orbit Exhaust,,
 N4089,"SDS(135,39,3,[3,3,15])",Open@e3bf810,open,,,
 N4090,"SDS(135,39,3,[3,45])",Open@e3bf810,open,,,
@@ -4211,7 +4211,7 @@ N4209,"SDS(135,114,5,[3,3,15])",Open@e3bf810,none,He-Wu Thm 3.2: n=109; p=109; m
 N4210,"SDS(135,114,5,[3,45])",Open@e3bf810,none,He-Wu Thm 3.2: n=109; p=109; m=5; j=1,,
 N4211,"SDS(135,114,5,[135])",Open@e3bf810,none,He-Wu Thm 3.2: n=109; p=109; m=5; j=1,,
 N4212,"SDS(135,114,83,[3,3,15])",Open@e3bf810,open,,,
-N4213,"SDS(135,114,83,[3,45])",Open@e3bf810,open,,,
+N4213,"SDS(135,114,83,[3,45])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part09.lean",SignedDifferenceSets.OrbitImageRows.Part09.N4213.not_hasSDS,
 N4214,"SDS(135,114,83,[135])",No@e3bf810,none,Gordon: Orbit Exhaust,,
 N4215,"SDS(135,116,26,[3,3,15])",Open@e3bf810,none,He-Wu Thm 3.2: n=90; p=2; m=3; j=1,,
 N4216,"SDS(135,116,26,[3,45])",Open@e3bf810,none,He-Wu Thm 3.2: n=90; p=2; m=3; j=1,,
@@ -4235,7 +4235,7 @@ N4233,"SDS(135,126,11,[3,3,15])",Open@e3bf810,none,He-Wu Thm 3.2: n=115; p=5; m=
 N4234,"SDS(135,126,11,[3,45])",Open@e3bf810,none,He-Wu Thm 3.2: n=115; p=5; m=3; j=1,,
 N4235,"SDS(135,126,11,[135])",Open@e3bf810,none,He-Wu Thm 3.2: n=115; p=5; m=3; j=1,,
 N4236,"SDS(135,126,65,[3,3,15])",Open@e3bf810,open,,,
-N4237,"SDS(135,126,65,[3,45])",Open@e3bf810,open,,,
+N4237,"SDS(135,126,65,[3,45])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part12.lean",SignedDifferenceSets.OrbitImageRows.Part12.N4237.not_hasSDS,
 N4238,"SDS(135,126,65,[135])",No@e3bf810,none,Gordon: Orbit Exhaust,,
 N4239,"SDS(135,127,3,[3,3,15])",Open@e3bf810,open,,,
 N4240,"SDS(135,127,3,[3,45])",Open@e3bf810,open,,,
@@ -4633,7 +4633,7 @@ N4631,"SDS(143,80,38,[143])",Open@e3bf810,none,He-Wu Thm 3.2: n=42; p=2; m=11; j
 N4632,"SDS(143,83,1,[143])",Open@e3bf810,none,He-Wu Thm 3.2: n=82; p=2; m=11; j=5,,
 N4633,"SDS(143,86,17,[143])",Open@e3bf810,none,He-Wu Thm 3.2: n=69; p=23; m=13; j=3,,
 N4634,"SDS(143,87,31,[143])",Open@e3bf810,none,He-Wu Thm 3.2: n=56; p=2; m=11; j=5,,
-N4635,"SDS(143,87,39,[143])",Open@e3bf810,open,,,
+N4635,"SDS(143,87,39,[143])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part04.lean",SignedDifferenceSets.OrbitImageRows.Part04.N4635.not_hasSDS,
 N4636,"SDS(143,89,8,[143])",No@e3bf810,none,Gordon: Orbit Exhaust,,
 N4637,"SDS(143,90,13,[143])",Open@e3bf810,none,He-Wu Thm 3.2: n=77; p=7; m=11; j=5,,
 N4638,"SDS(143,91,9,[143])",Open@e3bf810,none,He-Wu Thm 3.2: n=82; p=2; m=11; j=5,,
@@ -4652,7 +4652,7 @@ N4650,"SDS(143,111,19,[143])",Open@e3bf810,none,He-Wu Thm 3.2: n=92; p=23; m=13;
 N4651,"SDS(143,111,55,[143])",Open@e3bf810,none,He-Wu Thm 3.2: n=56; p=2; m=11; j=5,,
 N4652,"SDS(143,114,1,[143])",No@e3bf810,none,Gordon: Orbit Exhaust,,
 N4653,"SDS(143,116,2,[143])",Open@e3bf810,none,He-Wu Thm 3.2: n=114; p=2; m=11; j=5,,
-N4654,"SDS(143,119,11,[143])",Open@e3bf810,open,,,
+N4654,"SDS(143,119,11,[143])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part01.lean",SignedDifferenceSets.OrbitImageRows.Part01.N4654.not_hasSDS,
 N4655,"SDS(143,119,71,[143])",Open@e3bf810,none,E10/E11; I13 (C9 for every n); OrbitSearchWitt Part59,SignedDifferenceSets.OrbitRows.n4655_not_hasSDS,Z27
 N4656,"SDS(143,120,28,[143])",Open@e3bf810,none,He-Wu Thm 3.2: n=92; p=23; m=13; j=3,,
 N4657,"SDS(143,120,42,[143])",Open@e3bf810,none,He-Wu Thm 3.2: n=78; p=2; m=11; j=5,,
@@ -5820,7 +5820,7 @@ N5818,"SDS(159,44,4,[159])",Open@e3bf810,none,He-Wu Thm 3.2: n=40; p=2; m=3; j=1
 N5819,"SDS(159,45,2,[159])",No@e3bf810,none,Gordon: Orbit Exhaust,,
 N5820,"SDS(159,50,7,[159])",No@e3bf810,none,Gordon: Orbit Exhaust,,
 N5821,"SDS(159,51,5,[159])",Open@e3bf810,none,He-Wu Thm 3.2: n=46; p=2; m=3; j=1,,
-N5822,"SDS(159,55,3,[159])",Open@e3bf810,open,,,
+N5822,"SDS(159,55,3,[159])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part01.lean",SignedDifferenceSets.OrbitImageRows.Part01.N5822.not_hasSDS,
 N5823,"SDS(159,62,13,[159])",No@e3bf810,none,Gordon: Orbit Exhaust,,
 N5824,"SDS(159,67,1,[159])",Open@e3bf810,none,He-Wu Thm 3.2: n=66; p=2; m=3; j=1,,
 N5825,"SDS(159,72,18,[159])",Open@e3bf810,none,He-Wu Thm 3.2: n=54; p=2; m=3; j=1,,
@@ -7191,7 +7191,7 @@ N7189,"SDS(175,51,1,[175])",Open@e3bf810,none,He-Wu Thm 3.2: n=50; p=2; m=5; j=2
 N7190,"SDS(175,52,2,[5,35])",Open@e3bf810,none,He-Wu Thm 3.2: n=50; p=2; m=5; j=2,,
 N7191,"SDS(175,52,2,[175])",Open@e3bf810,none,He-Wu Thm 3.2: n=50; p=2; m=5; j=2,,
 N7192,"SDS(175,52,8,[5,35])",Open@e3bf810,open,,,
-N7193,"SDS(175,52,8,[175])",Open@e3bf810,open,,,
+N7193,"SDS(175,52,8,[175])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part04.lean",SignedDifferenceSets.OrbitImageRows.Part04.N7193.not_hasSDS,
 N7194,"SDS(175,54,3,[5,35])",Open@e3bf810,none,He-Wu Thm 3.2: n=51; p=3; m=5; j=2,,
 N7195,"SDS(175,54,3,[175])",Open@e3bf810,none,He-Wu Thm 3.2: n=51; p=3; m=5; j=2,,
 N7196,"SDS(175,64,14,[5,35])",Open@e3bf810,none,He-Wu Thm 3.2: n=50; p=2; m=5; j=2,,
@@ -8400,7 +8400,7 @@ N8398,"SDS(189,37,1,[3,63])",Open@e3bf810,open,,,
 N8399,"SDS(189,37,1,[189])",Open@e3bf810,none,C21; MaRows part02,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02,Z24
 N8400,"SDS(189,48,11,[3,3,21])",Open@e3bf810,open,,,
 N8401,"SDS(189,48,11,[3,63])",Open@e3bf810,open,,,
-N8402,"SDS(189,48,11,[189])",Open@e3bf810,open,,,
+N8402,"SDS(189,48,11,[189])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part24.lean",SignedDifferenceSets.OrbitImageRows.Part24.N8402.not_hasSDS,
 N8403,"SDS(189,53,7,[3,3,21])",Open@e3bf810,none,He-Wu Thm 3.2: n=46; p=2; m=3; j=1,,
 N8404,"SDS(189,53,7,[3,63])",Open@e3bf810,none,He-Wu Thm 3.2: n=46; p=2; m=3; j=1,,
 N8405,"SDS(189,53,7,[189])",Open@e3bf810,none,He-Wu Thm 3.2: n=46; p=2; m=3; j=1,,
@@ -8408,7 +8408,7 @@ N8406,"SDS(189,56,10,[3,3,21])",Open@e3bf810,none,He-Wu Thm 3.2: n=46; p=2; m=3;
 N8407,"SDS(189,56,10,[3,63])",Open@e3bf810,none,He-Wu Thm 3.2: n=46; p=2; m=3; j=1,,
 N8408,"SDS(189,56,10,[189])",Open@e3bf810,none,He-Wu Thm 3.2: n=46; p=2; m=3; j=1,,
 N8409,"SDS(189,56,13,[3,3,21])",Open@e3bf810,open,,,
-N8410,"SDS(189,56,13,[3,63])",Open@e3bf810,open,,,
+N8410,"SDS(189,56,13,[3,63])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part11.lean",SignedDifferenceSets.OrbitImageRows.Part11.N8410.not_hasSDS,
 N8411,"SDS(189,56,13,[189])",Open@e3bf810,none,"A7 (C10, C16); CosetRows Part01",SignedDifferenceSets.CosetRows.n8411_not_hasSDS,Z28
 N8412,"SDS(189,61,3,[3,3,21])",Open@e3bf810,none,He-Wu Thm 3.2: n=58; p=2; m=3; j=1,,
 N8413,"SDS(189,61,3,[3,63])",Open@e3bf810,none,He-Wu Thm 3.2: n=58; p=2; m=3; j=1,,
@@ -8447,7 +8447,7 @@ N8445,"SDS(189,97,6,[3,3,21])",Open@e3bf810,none,He-Wu Thm 3.2: n=91; p=13; m=7;
 N8446,"SDS(189,97,6,[3,63])",Open@e3bf810,none,He-Wu Thm 3.2: n=91; p=13; m=7; j=1,,
 N8447,"SDS(189,97,6,[189])",Open@e3bf810,none,He-Wu Thm 3.2: n=91; p=13; m=7; j=1,,
 N8448,"SDS(189,97,18,[3,3,21])",Open@e3bf810,open,,,
-N8449,"SDS(189,97,18,[3,63])",Open@e3bf810,open,,,
+N8449,"SDS(189,97,18,[3,63])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part17.lean",SignedDifferenceSets.OrbitImageRows.Part17.N8449.not_hasSDS,
 N8450,"SDS(189,97,18,[189])",No@e3bf810,none,Gordon: Orbit Exhaust,,
 N8451,"SDS(189,100,37,[3,3,21])",Open@e3bf810,open,,,
 N8452,"SDS(189,100,37,[3,63])",Open@e3bf810,open,,,
@@ -8507,7 +8507,7 @@ N8505,"SDS(189,145,12,[3,3,21])",Open@e3bf810,none,He-Wu Thm 3.2: n=133; p=19; m
 N8506,"SDS(189,145,12,[3,63])",Open@e3bf810,none,He-Wu Thm 3.2: n=133; p=19; m=7; j=3,,
 N8507,"SDS(189,145,12,[189])",Open@e3bf810,none,He-Wu Thm 3.2: n=133; p=19; m=7; j=3,,
 N8508,"SDS(189,145,102,[3,3,21])",Open@e3bf810,none,C43 (tomography through the hyperplanes of a Z_p^r quotient); TomographyFlatRows,SignedDifferenceSets.TomographyFlatRows.N8508.not_hasSDS,
-N8509,"SDS(189,145,102,[3,63])",Open@e3bf810,open,,,
+N8509,"SDS(189,145,102,[3,63])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part11.lean",SignedDifferenceSets.OrbitImageRows.Part11.N8509.not_hasSDS,
 N8510,"SDS(189,145,102,[189])",Open@e3bf810,none,"A7 (C10, C16); CosetRows Part01",SignedDifferenceSets.CosetRows.n8510_not_hasSDS,Z28
 N8511,"SDS(189,145,108,[3,3,21])",Open@e3bf810,open,,,
 N8512,"SDS(189,145,108,[3,63])",Open@e3bf810,open,,,
@@ -11217,7 +11217,7 @@ N11215,"SDS(215,176,16,[215])",Open@e3bf810,none,He-Wu Thm 3.2: n=160; p=2; m=5;
 N11216,"SDS(215,176,110,[215])",Open@e3bf810,none,He-Wu Thm 3.2: n=66; p=2; m=5; j=2,,
 N11217,"SDS(215,182,37,[215])",Open@e3bf810,none,He-Wu Thm 3.2: n=145; p=5; m=43; j=21,,
 N11218,"SDS(215,182,71,[215])",Open@e3bf810,none,He-Wu Thm 3.2: n=111; p=3; m=5; j=2,,
-N11219,"SDS(215,183,7,[215])",Open@e3bf810,open,,,
+N11219,"SDS(215,183,7,[215])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part10.lean",SignedDifferenceSets.OrbitImageRows.Part10.N11219.not_hasSDS,
 N11220,"SDS(215,183,139,[215])",Open@e3bf810,none,E10/E11; I13 (C9 for every n); OrbitSearchWitt Part57,SignedDifferenceSets.OrbitRows.n11220_not_hasSDS,Z27
 N11221,"SDS(215,186,1,[215])",Open@e3bf810,none,He-Wu Thm 3.2: n=185; p=5; m=43; j=21,,
 N11222,"SDS(215,188,44,[215])",Open@e3bf810,none,C14; BoxRows part01,SignedDifferenceSets.BoxRows.part01_not_hasSDS,Z10
@@ -12454,7 +12454,7 @@ N12452,"SDS(224,220,92,[2,112])",Open@e3bf810,none,He-Wu Thm 4.2: v even; n=128 
 N12453,"SDS(224,220,92,[4,56])",Open@e3bf810,none,He-Wu Thm 4.2: v even; n=128 not a square,,
 N12454,"SDS(224,220,92,[224])",Open@e3bf810,none,He-Wu Thm 4.2: v even; n=128 not a square,,
 N12455,"SDS(225,32,1,[3,75])",Open@e3bf810,none,"A7 (C10, C16); CosetRows Part18",SignedDifferenceSets.CosetRows.n12455_not_hasSDS,Z28
-N12456,"SDS(225,32,1,[5,45])",Open@e3bf810,open,,,
+N12456,"SDS(225,32,1,[5,45])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part35.lean",SignedDifferenceSets.OrbitImageRows.Part35.N12456.not_hasSDS,
 N12457,"SDS(225,32,1,[15,15])",Open@e3bf810,open,,,
 N12458,"SDS(225,32,1,[225])",Open@e3bf810,none,C27; UnramifiedRows,SignedDifferenceSets.unramifiedRows1_not_hasSDS,Z30
 N12459,"SDS(225,36,2,[3,75])",Open@e3bf810,none,He-Wu Thm 3.2: n=34; p=2; m=3; j=1,,
@@ -12481,7 +12481,7 @@ N12479,"SDS(225,65,1,[3,75])",Open@e3bf810,none,"A7 (C10, C10 (I13)); CosetRows 
 N12480,"SDS(225,65,1,[5,45])",Open@e3bf810,none,"R73 L2 rule 2 (value sets one level up): C9 multiplier-fixed translate, rigid image on a self-conjugate quotient (C54), orbit-size tables of the fibres, weights add to k and squares to q^2+lam c' (C3); knapsack over the M-classes misses (q^2+lam c', k) for every sign and fixed point (OrbitFibres.rowCheck); lean/SignedDifferenceSets/OrbitFibreRows/Part04.lean",SignedDifferenceSets.OrbitFibreRows.Part04.N12480.not_hasSDS,
 N12481,"SDS(225,65,1,[15,15])",Open@e3bf810,open,,,
 N12482,"SDS(225,65,1,[225])",No@e3bf810,none,Gordon: Orbit Exhaust,,
-N12483,"SDS(225,65,4,[3,75])",Open@e3bf810,open,,,
+N12483,"SDS(225,65,4,[3,75])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part04.lean",SignedDifferenceSets.OrbitImageRows.Part04.N12483.not_hasSDS,
 N12484,"SDS(225,65,4,[5,45])",Open@e3bf810,open,,,
 N12485,"SDS(225,65,4,[15,15])",Open@e3bf810,open,,,
 N12486,"SDS(225,65,4,[225])",No@e3bf810,none,Gordon: Orbit Exhaust,,
@@ -12509,7 +12509,7 @@ N12507,"SDS(225,100,24,[3,75])",Open@e3bf810,none,He-Wu Thm 3.2: n=76; p=19; m=5
 N12508,"SDS(225,100,24,[5,45])",Open@e3bf810,none,He-Wu Thm 3.2: n=76; p=19; m=5; j=1,,
 N12509,"SDS(225,100,24,[15,15])",Open@e3bf810,none,He-Wu Thm 3.2: n=76; p=19; m=5; j=1,,
 N12510,"SDS(225,100,24,[225])",Open@e3bf810,none,He-Wu Thm 3.2: n=76; p=19; m=5; j=1,,
-N12511,"SDS(225,100,39,[3,75])",Open@e3bf810,open,,,
+N12511,"SDS(225,100,39,[3,75])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part04.lean",SignedDifferenceSets.OrbitImageRows.Part04.N12511.not_hasSDS,
 N12512,"SDS(225,100,39,[5,45])",Open@e3bf810,open,,,
 N12513,"SDS(225,100,39,[15,15])",Open@e3bf810,open,,,
 N12514,"SDS(225,100,39,[225])",No@e3bf810,none,Gordon: Orbit Exhaust,,
@@ -12589,7 +12589,7 @@ N12587,"SDS(225,137,38,[3,75])",Open@e3bf810,none,He-Wu Thm 3.2: n=99; p=11; m=3
 N12588,"SDS(225,137,38,[5,45])",Open@e3bf810,none,He-Wu Thm 3.2: n=99; p=11; m=3; j=1,,
 N12589,"SDS(225,137,38,[15,15])",Open@e3bf810,none,He-Wu Thm 3.2: n=99; p=11; m=3; j=1,,
 N12590,"SDS(225,137,38,[225])",Open@e3bf810,none,He-Wu Thm 3.2: n=99; p=11; m=3; j=1,,
-N12591,"SDS(225,137,76,[3,75])",Open@e3bf810,open,,,
+N12591,"SDS(225,137,76,[3,75])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part04.lean",SignedDifferenceSets.OrbitImageRows.Part04.N12591.not_hasSDS,
 N12592,"SDS(225,137,76,[5,45])",Open@e3bf810,open,,,
 N12593,"SDS(225,137,76,[15,15])",Open@e3bf810,open,,,
 N12594,"SDS(225,137,76,[225])",No@e3bf810,none,Gordon: Orbit Exhaust,,
@@ -14421,9 +14421,9 @@ N14419,"SDS(242,239,170,[242])",Open@e3bf810,none,He-Wu Thm 3.2: n=69; p=3; m=2;
 N14420,"SDS(242,240,16,[11,22])",Open@e3bf810,none,He-Wu Thm 3.2: n=224; p=2; m=11; j=5,,
 N14421,"SDS(242,240,16,[242])",Open@e3bf810,none,He-Wu Thm 3.2: n=224; p=2; m=11; j=5,,
 N14422,"SDS(243,45,2,[3,3,3,3,3])",Open@e3bf810,open,,,
-N14423,"SDS(243,45,2,[3,3,3,9])",Open@e3bf810,open,,,
+N14423,"SDS(243,45,2,[3,3,3,9])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part11.lean",SignedDifferenceSets.OrbitImageRows.Part11.N14423.not_hasSDS,
 N14424,"SDS(243,45,2,[3,3,27])",Open@e3bf810,none,"A7 (C10, C16); CosetRows Part01",SignedDifferenceSets.CosetRows.n14424_not_hasSDS,Z28
-N14425,"SDS(243,45,2,[3,9,9])",Open@e3bf810,open,,,
+N14425,"SDS(243,45,2,[3,9,9])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part07.lean",SignedDifferenceSets.OrbitImageRows.Part07.N14425.not_hasSDS,
 N14426,"SDS(243,45,2,[3,81])",Open@e3bf810,none,"A7 (C10, C16); CosetRows Part01",SignedDifferenceSets.CosetRows.n14426_not_hasSDS,Z28
 N14427,"SDS(243,45,2,[9,27])",Open@e3bf810,none,"A7 (C10, C16); CosetRows Part01",SignedDifferenceSets.CosetRows.n14427_not_hasSDS,Z28
 N14428,"SDS(243,45,2,[243])",No@e3bf810,none,Gordon: Orbit Exhaust,,
@@ -14505,9 +14505,9 @@ N14503,"SDS(243,92,2,[3,81])",Open@e3bf810,none,He-Wu Thm 3.2: n=90; p=2; m=3; j
 N14504,"SDS(243,92,2,[9,27])",Open@e3bf810,none,He-Wu Thm 3.2: n=90; p=2; m=3; j=1,,
 N14505,"SDS(243,92,2,[243])",Open@e3bf810,none,He-Wu Thm 3.2: n=90; p=2; m=3; j=1,,
 N14506,"SDS(243,93,14,[3,3,3,3,3])",Open@e3bf810,open,,,
-N14507,"SDS(243,93,14,[3,3,3,9])",Open@e3bf810,open,,,
+N14507,"SDS(243,93,14,[3,3,3,9])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part15.lean",SignedDifferenceSets.OrbitImageRows.Part15.N14507.not_hasSDS,
 N14508,"SDS(243,93,14,[3,3,27])",Open@e3bf810,none,"A7 (C10, C16); CosetRows Part06",SignedDifferenceSets.CosetRows.n14508_not_hasSDS,Z28
-N14509,"SDS(243,93,14,[3,9,9])",Open@e3bf810,open,,,
+N14509,"SDS(243,93,14,[3,9,9])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part09.lean",SignedDifferenceSets.OrbitImageRows.Part09.N14509.not_hasSDS,
 N14510,"SDS(243,93,14,[3,81])",Open@e3bf810,none,"A7 (C10, C16); CosetRows Part06",SignedDifferenceSets.CosetRows.n14510_not_hasSDS,Z28
 N14511,"SDS(243,93,14,[9,27])",Open@e3bf810,none,"A7 (C10, C16); CosetRows Part06",SignedDifferenceSets.CosetRows.n14511_not_hasSDS,Z28
 N14512,"SDS(243,93,14,[243])",No@e3bf810,none,Gordon: Orbit Exhaust,,
@@ -14618,10 +14618,10 @@ N14616,"SDS(243,124,36,[9,27])",Open@e3bf810,none,He-Wu Thm 3.2: n=88; p=2; m=3;
 N14617,"SDS(243,124,36,[243])",Open@e3bf810,none,He-Wu Thm 3.2: n=88; p=2; m=3; j=1,,
 N14618,"SDS(243,125,58,[3,3,3,3,3])",Open@e3bf810,open,,,
 N14619,"SDS(243,125,58,[3,3,3,9])",Open@e3bf810,open,,,
-N14620,"SDS(243,125,58,[3,3,27])",Open@e3bf810,open,,,
+N14620,"SDS(243,125,58,[3,3,27])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part06.lean",SignedDifferenceSets.OrbitImageRows.Part06.N14620.not_hasSDS,
 N14621,"SDS(243,125,58,[3,9,9])",Open@e3bf810,open,,,
 N14622,"SDS(243,125,58,[3,81])",Open@e3bf810,none,"A7 (C10, C16); CosetRows Part01",SignedDifferenceSets.CosetRows.n14622_not_hasSDS,Z28
-N14623,"SDS(243,125,58,[9,27])",Open@e3bf810,open,,,
+N14623,"SDS(243,125,58,[9,27])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part05.lean",SignedDifferenceSets.OrbitImageRows.Part05.N14623.not_hasSDS,
 N14624,"SDS(243,125,58,[243])",No@e3bf810,none,Gordon: Orbit Exhaust,,
 N14625,"SDS(243,125,62,[3,3,3,3,3])",Open@e3bf810,open,,,
 N14626,"SDS(243,125,62,[3,3,3,9])",Open@e3bf810,open,,,
@@ -14641,15 +14641,15 @@ N14639,"SDS(243,130,57,[3,3,3,3,3])",Open@e3bf810,open,,,
 N14640,"SDS(243,130,57,[3,3,3,9])",Open@e3bf810,open,,,
 N14641,"SDS(243,130,57,[3,3,27])",Open@e3bf810,open,,,
 N14642,"SDS(243,130,57,[3,9,9])",Open@e3bf810,open,,,
-N14643,"SDS(243,130,57,[3,81])",Open@e3bf810,open,,,
+N14643,"SDS(243,130,57,[3,81])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part05.lean",SignedDifferenceSets.OrbitImageRows.Part05.N14643.not_hasSDS,
 N14644,"SDS(243,130,57,[9,27])",Open@e3bf810,open,,,
 N14645,"SDS(243,130,57,[243])",No@e3bf810,none,Gordon: Orbit Exhaust,,
 N14646,"SDS(243,130,63,[3,3,3,3,3])",Open@e3bf810,open,,,
 N14647,"SDS(243,130,63,[3,3,3,9])",Open@e3bf810,open,,,
-N14648,"SDS(243,130,63,[3,3,27])",Open@e3bf810,open,,,
+N14648,"SDS(243,130,63,[3,3,27])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part06.lean",SignedDifferenceSets.OrbitImageRows.Part06.N14648.not_hasSDS,
 N14649,"SDS(243,130,63,[3,9,9])",Open@e3bf810,open,,,
 N14650,"SDS(243,130,63,[3,81])",Open@e3bf810,none,"A7 (C10, C16); CosetRows Part01",SignedDifferenceSets.CosetRows.n14650_not_hasSDS,Z28
-N14651,"SDS(243,130,63,[9,27])",Open@e3bf810,open,,,
+N14651,"SDS(243,130,63,[9,27])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part05.lean",SignedDifferenceSets.OrbitImageRows.Part05.N14651.not_hasSDS,
 N14652,"SDS(243,130,63,[243])",No@e3bf810,none,Gordon: Orbit Exhaust,,
 N14653,"SDS(243,133,18,[3,3,3,3,3])",Open@e3bf810,none,He-Wu Thm 3.2: n=115; p=5; m=3; j=1,,
 N14654,"SDS(243,133,18,[3,3,3,9])",Open@e3bf810,none,He-Wu Thm 3.2: n=115; p=5; m=3; j=1,,
@@ -14683,7 +14683,7 @@ N14681,"SDS(243,137,64,[3,3,3,3,3])",Open@e3bf810,open,,,
 N14682,"SDS(243,137,64,[3,3,3,9])",Open@e3bf810,open,,,
 N14683,"SDS(243,137,64,[3,3,27])",Open@e3bf810,open,,,
 N14684,"SDS(243,137,64,[3,9,9])",Open@e3bf810,open,,,
-N14685,"SDS(243,137,64,[3,81])",Open@e3bf810,open,,,
+N14685,"SDS(243,137,64,[3,81])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part05.lean",SignedDifferenceSets.OrbitImageRows.Part05.N14685.not_hasSDS,
 N14686,"SDS(243,137,64,[9,27])",Open@e3bf810,open,,,
 N14687,"SDS(243,137,64,[243])",No@e3bf810,none,Gordon: Orbit Exhaust,,
 N14688,"SDS(243,141,2,[3,3,3,3,3])",Open@e3bf810,none,C43 (tomography through the hyperplanes of a Z_p^r quotient); TomographyFlatRows,SignedDifferenceSets.TomographyFlatRows.N14688.not_hasSDS,
@@ -14698,7 +14698,7 @@ N14696,"SDS(243,146,55,[3,3,3,9])",Open@e3bf810,open,,,
 N14697,"SDS(243,146,55,[3,3,27])",Open@e3bf810,open,,,
 N14698,"SDS(243,146,55,[3,9,9])",Open@e3bf810,open,,,
 N14699,"SDS(243,146,55,[3,81])",Open@e3bf810,none,"A7 (C10, C16); CosetRows Part02",SignedDifferenceSets.CosetRows.n14699_not_hasSDS,Z28
-N14700,"SDS(243,146,55,[9,27])",Open@e3bf810,open,,,
+N14700,"SDS(243,146,55,[9,27])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part06.lean",SignedDifferenceSets.OrbitImageRows.Part06.N14700.not_hasSDS,
 N14701,"SDS(243,146,55,[243])",Open@e3bf810,none,E10/E11; C15; OrbitSearch,SignedDifferenceSets.OrbitRows.n14701_not_hasSDS,Z15
 N14702,"SDS(243,146,65,[3,3,3,3,3])",Open@e3bf810,exists,"O305 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N14702.hasSDS,
 N14703,"SDS(243,146,65,[3,3,3,9])",Open@e3bf810,open,,,
@@ -14737,22 +14737,22 @@ N14735,"SDS(243,155,7,[9,27])",Open@e3bf810,none,C13; SelfConjugacyRows part03,S
 N14736,"SDS(243,155,7,[243])",Open@e3bf810,none,C13; SelfConjugacyRows part03,SignedDifferenceSets.SelfConjugacyRows.part03_not_hasSDS,Z9
 N14737,"SDS(243,157,54,[3,3,3,3,3])",Open@e3bf810,open,,,
 N14738,"SDS(243,157,54,[3,3,3,9])",Open@e3bf810,open,,,
-N14739,"SDS(243,157,54,[3,3,27])",Open@e3bf810,open,,,
+N14739,"SDS(243,157,54,[3,3,27])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part07.lean",SignedDifferenceSets.OrbitImageRows.Part07.N14739.not_hasSDS,
 N14740,"SDS(243,157,54,[3,9,9])",Open@e3bf810,open,,,
 N14741,"SDS(243,157,54,[3,81])",Open@e3bf810,none,"A7 (C10, C16); CosetRows Part03",SignedDifferenceSets.CosetRows.n14741_not_hasSDS,Z28
-N14742,"SDS(243,157,54,[9,27])",Open@e3bf810,open,,,
+N14742,"SDS(243,157,54,[9,27])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part06.lean",SignedDifferenceSets.OrbitImageRows.Part06.N14742.not_hasSDS,
 N14743,"SDS(243,157,54,[243])",Open@e3bf810,none,E10/E11; C15; OrbitSearch,SignedDifferenceSets.OrbitRows.n14743_not_hasSDS,Z15
 N14744,"SDS(243,157,66,[3,3,3,3,3])",Open@e3bf810,open,,,
 N14745,"SDS(243,157,66,[3,3,3,9])",Open@e3bf810,open,,,
 N14746,"SDS(243,157,66,[3,3,27])",Open@e3bf810,open,,,
 N14747,"SDS(243,157,66,[3,9,9])",Open@e3bf810,open,,,
 N14748,"SDS(243,157,66,[3,81])",Open@e3bf810,none,"A7 (C10, C16); CosetRows Part02",SignedDifferenceSets.CosetRows.n14748_not_hasSDS,Z28
-N14749,"SDS(243,157,66,[9,27])",Open@e3bf810,open,,,
+N14749,"SDS(243,157,66,[9,27])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part06.lean",SignedDifferenceSets.OrbitImageRows.Part06.N14749.not_hasSDS,
 N14750,"SDS(243,157,66,[243])",Open@e3bf810,none,E10/E11; C15; OrbitSearch,SignedDifferenceSets.OrbitRows.n14750_not_hasSDS,Z15
 N14751,"SDS(243,158,1,[3,3,3,3,3])",Open@e3bf810,open,,,
 N14752,"SDS(243,158,1,[3,3,3,9])",Open@e3bf810,open,,,
 N14753,"SDS(243,158,1,[3,3,27])",Open@e3bf810,none,"A7 (C10, C16); CosetRows Part34",SignedDifferenceSets.CosetRows.n14753_not_hasSDS,
-N14754,"SDS(243,158,1,[3,9,9])",Open@e3bf810,open,,,
+N14754,"SDS(243,158,1,[3,9,9])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part15.lean",SignedDifferenceSets.OrbitImageRows.Part15.N14754.not_hasSDS,
 N14755,"SDS(243,158,1,[3,81])",Open@e3bf810,none,C27; UnramifiedRows,SignedDifferenceSets.unramifiedRows1_not_hasSDS,Z30
 N14756,"SDS(243,158,1,[9,27])",Open@e3bf810,none,"A7 (C10, C16); CosetRows Part36",SignedDifferenceSets.CosetRows.n14756_not_hasSDS,
 N14757,"SDS(243,158,1,[243])",Open@e3bf810,none,E10/E11; C15; OrbitSearch,SignedDifferenceSets.OrbitRows.n14757_not_hasSDS,Z15
@@ -14940,10 +14940,10 @@ N14938,"SDS(243,201,120,[9,27])",Open@e3bf810,open,,,
 N14939,"SDS(243,201,120,[243])",Open@e3bf810,none,C21; MaRows part02,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02,Z24
 N14940,"SDS(243,202,51,[3,3,3,3,3])",Open@e3bf810,open,,,
 N14941,"SDS(243,202,51,[3,3,3,9])",Open@e3bf810,open,,,
-N14942,"SDS(243,202,51,[3,3,27])",Open@e3bf810,open,,,
+N14942,"SDS(243,202,51,[3,3,27])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part20.lean",SignedDifferenceSets.OrbitImageRows.Part20.N14942.not_hasSDS,
 N14943,"SDS(243,202,51,[3,9,9])",Open@e3bf810,open,,,
 N14944,"SDS(243,202,51,[3,81])",Open@e3bf810,none,C27; UnramifiedRows,SignedDifferenceSets.unramifiedRows1_not_hasSDS,Z30
-N14945,"SDS(243,202,51,[9,27])",Open@e3bf810,open,,,
+N14945,"SDS(243,202,51,[9,27])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part20.lean",SignedDifferenceSets.OrbitImageRows.Part20.N14945.not_hasSDS,
 N14946,"SDS(243,202,51,[243])",Open@e3bf810,none,E10/E11; C15; OrbitSearch,SignedDifferenceSets.OrbitRows.n14946_not_hasSDS,Z15
 N14947,"SDS(243,202,69,[3,3,3,3,3])",Open@e3bf810,open,,,
 N14948,"SDS(243,202,69,[3,3,3,9])",Open@e3bf810,open,,,
@@ -14988,9 +14988,9 @@ N14986,"SDS(243,210,23,[3,81])",Open@e3bf810,none,He-Wu Thm 3.2: n=187; p=11; m=
 N14987,"SDS(243,210,23,[9,27])",Open@e3bf810,none,He-Wu Thm 3.2: n=187; p=11; m=3; j=1,,
 N14988,"SDS(243,210,23,[243])",Open@e3bf810,none,He-Wu Thm 3.2: n=187; p=11; m=3; j=1,,
 N14989,"SDS(243,210,113,[3,3,3,3,3])",Open@e3bf810,open,,,
-N14990,"SDS(243,210,113,[3,3,3,9])",Open@e3bf810,open,,,
+N14990,"SDS(243,210,113,[3,3,3,9])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part37.lean",SignedDifferenceSets.OrbitImageRows.Part37.N14990.not_hasSDS,
 N14991,"SDS(243,210,113,[3,3,27])",Open@e3bf810,none,"A7 (C10, C16); CosetRows Part04",SignedDifferenceSets.CosetRows.n14991_not_hasSDS,Z28
-N14992,"SDS(243,210,113,[3,9,9])",Open@e3bf810,open,,,
+N14992,"SDS(243,210,113,[3,9,9])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part21.lean",SignedDifferenceSets.OrbitImageRows.Part21.N14992.not_hasSDS,
 N14993,"SDS(243,210,113,[3,81])",Open@e3bf810,none,"A7 (C10, C16); CosetRows Part04",SignedDifferenceSets.CosetRows.n14993_not_hasSDS,Z28
 N14994,"SDS(243,210,113,[9,27])",Open@e3bf810,none,"A7 (C10, C16); CosetRows Part04",SignedDifferenceSets.CosetRows.n14994_not_hasSDS,Z28
 N14995,"SDS(243,210,113,[243])",No@e3bf810,none,Gordon: Orbit Exhaust,,
@@ -15125,7 +15125,7 @@ N15123,"SDS(243,234,5,[3,3,3,9])",Open@e3bf810,none,C43 (tomography through the 
 N15124,"SDS(243,234,5,[3,3,27])",Open@e3bf810,none,C43 (tomography through the hyperplanes of a Z_p^r quotient); TomographyFlatRows,SignedDifferenceSets.TomographyFlatRows.N15124.not_hasSDS,
 N15125,"SDS(243,234,5,[3,9,9])",Open@e3bf810,none,C43 (tomography through the hyperplanes of a Z_p^r quotient); TomographyFlatRows,SignedDifferenceSets.TomographyFlatRows.N15125.not_hasSDS,
 N15126,"SDS(243,234,5,[3,81])",Open@e3bf810,none,C27; UnramifiedRows,SignedDifferenceSets.unramifiedRows1_not_hasSDS,Z30
-N15127,"SDS(243,234,5,[9,27])",Open@e3bf810,open,,,
+N15127,"SDS(243,234,5,[9,27])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part20.lean",SignedDifferenceSets.OrbitImageRows.Part20.N15127.not_hasSDS,
 N15128,"SDS(243,234,5,[243])",Open@e3bf810,none,E10/E11; C15; OrbitSearch,SignedDifferenceSets.OrbitRows.n15128_not_hasSDS,Z15
 N15129,"SDS(243,234,171,[3,3,3,3,3])",Open@e3bf810,open,,,
 N15130,"SDS(243,234,171,[3,3,3,9])",Open@e3bf810,open,,,
@@ -15674,7 +15674,7 @@ N15672,"SDS(247,148,8,[247])",Open@e3bf810,none,He-Wu Thm 3.2: n=140; p=5; m=13;
 N15673,"SDS(247,148,56,[247])",Open@e3bf810,none,He-Wu Thm 3.2: n=92; p=23; m=13; j=3,,
 N15674,"SDS(247,148,66,[247])",Open@e3bf810,none,He-Wu Thm 3.2: n=82; p=2; m=13; j=6,,
 N15675,"SDS(247,154,1,[247])",Open@e3bf810,none,He-Wu Thm 3.2: n=153; p=17; m=13; j=3,,
-N15676,"SDS(247,154,15,[247])",Open@e3bf810,open,,,
+N15676,"SDS(247,154,15,[247])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part21.lean",SignedDifferenceSets.OrbitImageRows.Part21.N15676.not_hasSDS,
 N15677,"SDS(247,156,14,[247])",Open@e3bf810,none,He-Wu Thm 3.2: n=142; p=2; m=13; j=6,,
 N15678,"SDS(247,159,55,[247])",Open@e3bf810,none,He-Wu Thm 3.2: n=104; p=2; m=13; j=6,,
 N15679,"SDS(247,159,67,[247])",Open@e3bf810,none,He-Wu Thm 3.2: n=92; p=23; m=13; j=3,,
@@ -15685,7 +15685,7 @@ N15683,"SDS(247,162,3,[247])",Open@e3bf810,none,He-Wu Thm 3.2: n=159; p=3; m=19;
 N15684,"SDS(247,163,21,[247])",Open@e3bf810,none,He-Wu Thm 3.2: n=142; p=2; m=13; j=6,,
 N15685,"SDS(247,163,33,[247])",Open@e3bf810,none,He-Wu Thm 3.2: n=130; p=2; m=13; j=6,,
 N15686,"SDS(247,163,97,[247])",Open@e3bf810,none,He-Wu Thm 3.2: n=66; p=2; m=13; j=6,,
-N15687,"SDS(247,165,26,[247])",Open@e3bf810,open,,,
+N15687,"SDS(247,165,26,[247])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part21.lean",SignedDifferenceSets.OrbitImageRows.Part21.N15687.not_hasSDS,
 N15688,"SDS(247,166,13,[247])",Open@e3bf810,none,He-Wu Thm 3.2: n=153; p=17; m=13; j=3,,
 N15689,"SDS(247,166,45,[247])",Open@e3bf810,open,,,
 N15690,"SDS(247,166,79,[247])",Open@e3bf810,none,He-Wu Thm 3.2: n=87; p=3; m=19; j=9,,
@@ -18041,7 +18041,7 @@ N18039,"SDS(259,142,43,[259])",Open@e3bf810,none,He-Wu Thm 3.2: n=99; p=11; m=37
 N18040,"SDS(259,145,8,[259])",Open@e3bf810,open,,,
 N18041,"SDS(259,145,60,[259])",Open@e3bf810,none,He-Wu Thm 3.2: n=85; p=5; m=7; j=3,,
 N18042,"SDS(259,145,68,[259])",Open@e3bf810,none,He-Wu Thm 3.2: n=77; p=11; m=37; j=3,,
-N18043,"SDS(259,150,23,[259])",Open@e3bf810,open,,,
+N18043,"SDS(259,150,23,[259])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part20.lean",SignedDifferenceSets.OrbitImageRows.Part20.N18043.not_hasSDS,
 N18044,"SDS(259,153,12,[259])",Open@e3bf810,none,He-Wu Thm 3.2: n=141; p=3; m=7; j=3,,
 N18045,"SDS(259,154,5,[259])",Open@e3bf810,open,,,
 N18046,"SDS(259,154,59,[259])",Open@e3bf810,none,He-Wu Thm 3.2: n=95; p=5; m=7; j=3,,
@@ -18049,7 +18049,7 @@ N18047,"SDS(259,154,69,[259])",Open@e3bf810,none,He-Wu Thm 3.2: n=85; p=5; m=7; 
 N18048,"SDS(259,160,2,[259])",Open@e3bf810,none,He-Wu Thm 3.2: n=158; p=2; m=37; j=18,,
 N18049,"SDS(259,160,48,[259])",Open@e3bf810,none,"G3 rule T6 (R ramified multiplier + R-fix: slices are unions of u-cycles on V, vs the contraction to ZMod 7, p ∥ n; R77); G3RRows Part02",SignedDifferenceSets.G3RRows.n18049_not_hasSDS,
 N18050,"SDS(259,160,82,[259])",Open@e3bf810,none,He-Wu Thm 3.2: n=78; p=2; m=37; j=18,,
-N18051,"SDS(259,165,58,[259])",Open@e3bf810,open,,,
+N18051,"SDS(259,165,58,[259])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part20.lean",SignedDifferenceSets.OrbitImageRows.Part20.N18051.not_hasSDS,
 N18052,"SDS(259,165,70,[259])",Open@e3bf810,none,He-Wu Thm 3.2: n=95; p=5; m=7; j=3,,
 N18053,"SDS(259,169,20,[259])",Open@e3bf810,open,,,
 N18054,"SDS(259,172,28,[259])",Open@e3bf810,none,C5; SelfConjugacyRows part03,SignedDifferenceSets.SelfConjugacyRows.part03_not_hasSDS,Z8
@@ -18110,7 +18110,7 @@ N18108,"SDS(259,240,170,[259])",Open@e3bf810,none,He-Wu Thm 3.2: n=70; p=2; m=37
 N18109,"SDS(259,246,13,[259])",Open@e3bf810,none,He-Wu Thm 3.2: n=233; p=233; m=37; j=3,,
 N18110,"SDS(259,246,151,[259])",Open@e3bf810,none,He-Wu Thm 3.2: n=95; p=5; m=7; j=3,,
 N18111,"SDS(259,250,3,[259])",Open@e3bf810,none,He-Wu Thm 3.2: n=247; p=13; m=7; j=1,,
-N18112,"SDS(259,250,53,[259])",Open@e3bf810,open,,,
+N18112,"SDS(259,250,53,[259])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part21.lean",SignedDifferenceSets.OrbitImageRows.Part21.N18112.not_hasSDS,
 N18113,"SDS(259,250,75,[259])",Open@e3bf810,none,"G3 rule W (S slice weights vs the contraction to ZMod 7, p ∥ n; R77); G3WRows Part03",SignedDifferenceSets.G3WRows.n18113_not_hasSDS,
 N18114,"SDS(259,250,197,[259])",Open@e3bf810,none,"C9 orbit vector of the t-fixed translate (t = q = 53), C24 per pair of character classes mod 53 (ModQSplit periods), every branch closed by a packed lattice enumeration (OrbitLattice); lean/SignedDifferenceSets/OrbitLatticeRows/Part05.lean",SignedDifferenceSets.OrbitLatticeRows.Part05.n18114_not_hasSDS,
 N18115,"SDS(259,253,22,[259])",Open@e3bf810,none,He-Wu Thm 3.2: n=231; p=3; m=7; j=3,,
@@ -20074,7 +20074,7 @@ N20072,"SDS(275,139,3,[275])",Open@e3bf810,none,He-Wu Thm 3.2: n=136; p=2; m=5; 
 N20073,"SDS(275,141,66,[5,55])",Open@e3bf810,none,He-Wu Thm 3.2: n=75; p=3; m=5; j=2,,
 N20074,"SDS(275,141,66,[275])",Open@e3bf810,none,He-Wu Thm 3.2: n=75; p=3; m=5; j=2,,
 N20075,"SDS(275,141,70,[5,55])",Open@e3bf810,open,,,
-N20076,"SDS(275,141,70,[275])",Open@e3bf810,open,,,
+N20076,"SDS(275,141,70,[275])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part20.lean",SignedDifferenceSets.OrbitImageRows.Part20.N20076.not_hasSDS,
 N20077,"SDS(275,145,20,[5,55])",Open@e3bf810,open,,,
 N20078,"SDS(275,145,20,[275])",Open@e3bf810,none,"C32 (field descent, one step at an odd prime); FieldDescentRows",SignedDifferenceSets.fieldDescentRows_not_hasSDS,
 N20079,"SDS(275,146,65,[5,55])",Open@e3bf810,none,C14; BoxRows part01,SignedDifferenceSets.BoxRows.part01_not_hasSDS,Z10
@@ -20150,7 +20150,7 @@ N20148,"SDS(275,202,3,[275])",Open@e3bf810,none,He-Wu Thm 3.2: n=199; p=199; m=5
 N20149,"SDS(275,205,6,[5,55])",Open@e3bf810,none,He-Wu Thm 3.2: n=199; p=199; m=5; j=1,,
 N20150,"SDS(275,205,6,[275])",Open@e3bf810,none,He-Wu Thm 3.2: n=199; p=199; m=5; j=1,,
 N20151,"SDS(275,206,25,[5,55])",Open@e3bf810,open,,,
-N20152,"SDS(275,206,25,[275])",Open@e3bf810,open,,,
+N20152,"SDS(275,206,25,[275])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part20.lean",SignedDifferenceSets.OrbitImageRows.Part20.N20152.not_hasSDS,
 N20153,"SDS(275,206,131,[5,55])",Open@e3bf810,none,He-Wu Thm 3.2: n=75; p=3; m=5; j=2,,
 N20154,"SDS(275,206,131,[275])",Open@e3bf810,none,He-Wu Thm 3.2: n=75; p=3; m=5; j=2,,
 N20155,"SDS(275,209,8,[5,55])",Open@e3bf810,none,He-Wu Thm 3.2: n=201; p=3; m=5; j=2,,
@@ -21486,7 +21486,7 @@ N21484,"SDS(285,240,11,[285])",Open@e3bf810,none,He-Wu Thm 3.2: n=229; p=229; m=
 N21485,"SDS(285,240,24,[285])",Open@e3bf810,none,He-Wu Thm 3.2: n=216; p=2; m=3; j=1,,
 N21486,"SDS(285,240,140,[285])",Open@e3bf810,none,C7; MarkedCountsRows part01,SignedDifferenceSets.MarkedCountsRows.part01_not_hasSDS,Z16
 N21487,"SDS(285,240,179,[285])",Open@e3bf810,none,"A7 (C10, C16); CosetRows Part01",SignedDifferenceSets.CosetRows.n21487_not_hasSDS,Z28
-N21488,"SDS(285,245,1,[285])",Open@e3bf810,open,,,
+N21488,"SDS(285,245,1,[285])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part20.lean",SignedDifferenceSets.OrbitImageRows.Part20.N21488.not_hasSDS,
 N21489,"SDS(285,245,49,[285])",Open@e3bf810,open,,,
 N21490,"SDS(285,245,95,[285])",Open@e3bf810,none,He-Wu Thm 3.2: n=150; p=2; m=3; j=1,,
 N21491,"SDS(285,249,14,[285])",Open@e3bf810,none,He-Wu Thm 3.2: n=235; p=5; m=3; j=1,,
@@ -21601,7 +21601,7 @@ N21599,"SDS(287,146,55,[287])",Open@e3bf810,none,He-Wu Thm 3.2: n=91; p=7; m=41;
 N21600,"SDS(287,147,49,[287])",Open@e3bf810,none,He-Wu Thm 3.2: n=98; p=2; m=41; j=10,,
 N21601,"SDS(287,147,69,[287])",Open@e3bf810,none,He-Wu Thm 3.2: n=78; p=2; m=41; j=10,,
 N21602,"SDS(287,147,73,[287])",Open@e3bf810,none,He-Wu Thm 3.2: n=74; p=2; m=41; j=10,,
-N21603,"SDS(287,152,4,[287])",Open@e3bf810,open,,,
+N21603,"SDS(287,152,4,[287])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part20.lean",SignedDifferenceSets.OrbitImageRows.Part20.N21603.not_hasSDS,
 N21604,"SDS(287,152,68,[287])",Open@e3bf810,none,He-Wu Thm 3.2: n=84; p=3; m=7; j=3,,
 N21605,"SDS(287,152,74,[287])",Open@e3bf810,none,He-Wu Thm 3.2: n=78; p=2; m=41; j=10,,
 N21606,"SDS(287,155,1,[287])",Open@e3bf810,none,He-Wu Thm 3.2: n=154; p=2; m=41; j=10,,
@@ -23593,11 +23593,11 @@ N23591,"SDS(297,28,1,[3,3,33])",Open@e3bf810,open,,,
 N23592,"SDS(297,28,1,[3,99])",Open@e3bf810,open,,,
 N23593,"SDS(297,28,1,[297])",Open@e3bf810,none,"C33 (Ma's lemma at its edge, p ∤ λc); MaEdgeRows",SignedDifferenceSets.MaEdgeRows.n23593_not_hasSDS,
 N23594,"SDS(297,33,2,[3,3,33])",Open@e3bf810,open,,,
-N23595,"SDS(297,33,2,[3,99])",Open@e3bf810,open,,,
+N23595,"SDS(297,33,2,[3,99])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part20.lean",SignedDifferenceSets.OrbitImageRows.Part20.N23595.not_hasSDS,
 N23596,"SDS(297,33,2,[297])",Open@e3bf810,none,"A7 (C10, C16); CosetRows Part01",SignedDifferenceSets.CosetRows.n23596_not_hasSDS,Z28
 N23597,"SDS(297,41,4,[3,3,33])",Open@e3bf810,none,C43 (tomography through the hyperplanes of a Z_p^r quotient); TomographyFlatRows,SignedDifferenceSets.TomographyFlatRows.N23597.not_hasSDS,
 N23598,"SDS(297,41,4,[3,99])",Open@e3bf810,open,,,
-N23599,"SDS(297,41,4,[297])",Open@e3bf810,open,,,
+N23599,"SDS(297,41,4,[297])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part08.lean",SignedDifferenceSets.OrbitImageRows.Part08.N23599.not_hasSDS,
 N23600,"SDS(297,41,5,[3,3,33])",Open@e3bf810,none,C13; SelfConjugacyRows part04,SignedDifferenceSets.SelfConjugacyRows.part04_not_hasSDS,Z9
 N23601,"SDS(297,41,5,[3,99])",Open@e3bf810,none,C13; SelfConjugacyRows part04,SignedDifferenceSets.SelfConjugacyRows.part04_not_hasSDS,Z9
 N23602,"SDS(297,41,5,[297])",Open@e3bf810,none,C13; SelfConjugacyRows part04,SignedDifferenceSets.SelfConjugacyRows.part04_not_hasSDS,Z9
@@ -23620,10 +23620,10 @@ N23618,"SDS(297,84,2,[3,3,33])",Open@e3bf810,none,He-Wu Thm 3.2: n=82; p=2; m=3;
 N23619,"SDS(297,84,2,[3,99])",Open@e3bf810,none,He-Wu Thm 3.2: n=82; p=2; m=3; j=1,,
 N23620,"SDS(297,84,2,[297])",Open@e3bf810,none,He-Wu Thm 3.2: n=82; p=2; m=3; j=1,,
 N23621,"SDS(297,104,1,[3,3,33])",Open@e3bf810,open,,,
-N23622,"SDS(297,104,1,[3,99])",Open@e3bf810,open,,,
+N23622,"SDS(297,104,1,[3,99])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part07.lean",SignedDifferenceSets.OrbitImageRows.Part07.N23622.not_hasSDS,
 N23623,"SDS(297,104,1,[297])",Open@e3bf810,none,C27; UnramifiedRows,SignedDifferenceSets.unramifiedRows2_not_hasSDS,Z30
 N23624,"SDS(297,108,11,[3,3,33])",Open@e3bf810,open,,,
-N23625,"SDS(297,108,11,[3,99])",Open@e3bf810,open,,,
+N23625,"SDS(297,108,11,[3,99])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part07.lean",SignedDifferenceSets.OrbitImageRows.Part07.N23625.not_hasSDS,
 N23626,"SDS(297,108,11,[297])",Open@e3bf810,none,C27; UnramifiedRows,SignedDifferenceSets.unramifiedRows2_not_hasSDS,Z30
 N23627,"SDS(297,108,27,[3,3,33])",Open@e3bf810,exists,"O450 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N23627.hasSDS,
 N23628,"SDS(297,108,27,[3,99])",Open@e3bf810,exists,"O451 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N23628.hasSDS,
@@ -23641,7 +23641,7 @@ N23639,"SDS(297,121,13,[3,3,33])",Open@e3bf810,none,C13; SelfConjugacyRows part0
 N23640,"SDS(297,121,13,[3,99])",Open@e3bf810,none,C13; SelfConjugacyRows part04,SignedDifferenceSets.SelfConjugacyRows.part04_not_hasSDS,Z9
 N23641,"SDS(297,121,13,[297])",Open@e3bf810,none,C13; SelfConjugacyRows part04,SignedDifferenceSets.SelfConjugacyRows.part04_not_hasSDS,Z9
 N23642,"SDS(297,121,24,[3,3,33])",Open@e3bf810,open,,,
-N23643,"SDS(297,121,24,[3,99])",Open@e3bf810,open,,,
+N23643,"SDS(297,121,24,[3,99])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part08.lean",SignedDifferenceSets.OrbitImageRows.Part08.N23643.not_hasSDS,
 N23644,"SDS(297,121,24,[297])",Open@e3bf810,none,C27; UnramifiedRows,SignedDifferenceSets.unramifiedRows2_not_hasSDS,Z30
 N23645,"SDS(297,132,8,[3,3,33])",Open@e3bf810,none,C14; BoxRows part01,SignedDifferenceSets.BoxRows.part01_not_hasSDS,Z10
 N23646,"SDS(297,132,8,[3,99])",Open@e3bf810,none,C14; BoxRows part01,SignedDifferenceSets.BoxRows.part01_not_hasSDS,Z10
@@ -23662,7 +23662,7 @@ N23660,"SDS(297,137,7,[3,3,33])",Open@e3bf810,none,He-Wu Thm 3.2: n=130; p=2; m=
 N23661,"SDS(297,137,7,[3,99])",Open@e3bf810,none,He-Wu Thm 3.2: n=130; p=2; m=3; j=1,,
 N23662,"SDS(297,137,7,[297])",Open@e3bf810,none,He-Wu Thm 3.2: n=130; p=2; m=3; j=1,,
 N23663,"SDS(297,137,34,[3,3,33])",Open@e3bf810,open,,,
-N23664,"SDS(297,137,34,[3,99])",Open@e3bf810,open,,,
+N23664,"SDS(297,137,34,[3,99])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part12.lean",SignedDifferenceSets.OrbitImageRows.Part12.N23664.not_hasSDS,
 N23665,"SDS(297,137,34,[297])",Open@e3bf810,none,C27; UnramifiedRows,SignedDifferenceSets.unramifiedRows2_not_hasSDS,Z30
 N23666,"SDS(297,137,49,[3,3,33])",Open@e3bf810,none,He-Wu Thm 3.2: n=88; p=2; m=3; j=1,,
 N23667,"SDS(297,137,49,[3,99])",Open@e3bf810,none,He-Wu Thm 3.2: n=88; p=2; m=3; j=1,,
@@ -23767,7 +23767,7 @@ N23765,"SDS(297,201,38,[3,3,33])",Open@e3bf810,none,C43 (tomography through the 
 N23766,"SDS(297,201,38,[3,99])",Open@e3bf810,open,,,
 N23767,"SDS(297,201,38,[297])",Open@e3bf810,open,,,
 N23768,"SDS(297,201,44,[3,3,33])",Open@e3bf810,open,,,
-N23769,"SDS(297,201,44,[3,99])",Open@e3bf810,open,,,
+N23769,"SDS(297,201,44,[3,99])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part08.lean",SignedDifferenceSets.OrbitImageRows.Part08.N23769.not_hasSDS,
 N23770,"SDS(297,201,44,[297])",Open@e3bf810,none,C27; UnramifiedRows,SignedDifferenceSets.unramifiedRows2_not_hasSDS,Z30
 N23771,"SDS(297,201,110,[3,3,33])",Open@e3bf810,none,He-Wu Thm 3.2: n=91; p=7; m=11; j=5,,
 N23772,"SDS(297,201,110,[3,99])",Open@e3bf810,none,He-Wu Thm 3.2: n=91; p=7; m=11; j=5,,
@@ -23803,7 +23803,7 @@ N23801,"SDS(297,232,33,[3,3,33])",Open@e3bf810,open,,,
 N23802,"SDS(297,232,33,[3,99])",Open@e3bf810,open,,,
 N23803,"SDS(297,232,33,[297])",Open@e3bf810,none,C27; UnramifiedRows,SignedDifferenceSets.unramifiedRows2_not_hasSDS,Z30
 N23804,"SDS(297,232,129,[3,3,33])",Open@e3bf810,open,,,
-N23805,"SDS(297,232,129,[3,99])",Open@e3bf810,open,,,
+N23805,"SDS(297,232,129,[3,99])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part07.lean",SignedDifferenceSets.OrbitImageRows.Part07.N23805.not_hasSDS,
 N23806,"SDS(297,232,129,[297])",Open@e3bf810,none,"A7 (C10, C16); CosetRows Part07",SignedDifferenceSets.CosetRows.n23806_not_hasSDS,Z28
 N23807,"SDS(297,233,1,[3,3,33])",Open@e3bf810,none,He-Wu Thm 3.2: n=232; p=2; m=3; j=1,,
 N23808,"SDS(297,233,1,[3,99])",Open@e3bf810,none,He-Wu Thm 3.2: n=232; p=2; m=3; j=1,,
@@ -23830,7 +23830,7 @@ N23828,"SDS(297,248,23,[3,3,33])",Open@e3bf810,open,,,
 N23829,"SDS(297,248,23,[3,99])",Open@e3bf810,open,,,
 N23830,"SDS(297,248,23,[297])",Open@e3bf810,none,"C33 (Ma's lemma at its edge, p ∤ λc); MaEdgeRows; also C32 (field descent, one step at an odd prime); FieldDescentRows",SignedDifferenceSets.MaEdgeRows.n23830_not_hasSDS,
 N23831,"SDS(297,248,151,[3,3,33])",Open@e3bf810,none,C43 (tomography through the hyperplanes of a Z_p^r quotient); TomographyFlatRows,SignedDifferenceSets.TomographyFlatRows.N23831.not_hasSDS,
-N23832,"SDS(297,248,151,[3,99])",Open@e3bf810,open,,,
+N23832,"SDS(297,248,151,[3,99])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part07.lean",SignedDifferenceSets.OrbitImageRows.Part07.N23832.not_hasSDS,
 N23833,"SDS(297,248,151,[297])",Open@e3bf810,none,"A7 (C10, C16); CosetRows Part05",SignedDifferenceSets.CosetRows.n23833_not_hasSDS,Z28
 N23834,"SDS(297,248,181,[3,3,33])",Open@e3bf810,open,,,
 N23835,"SDS(297,248,181,[3,99])",Open@e3bf810,open,,,
@@ -23857,7 +23857,7 @@ N23855,"SDS(297,252,9,[3,3,33])",Open@e3bf810,open,,,
 N23856,"SDS(297,252,9,[3,99])",Open@e3bf810,open,,,
 N23857,"SDS(297,252,9,[297])",Open@e3bf810,none,"C32 (field descent, one step at an odd prime); FieldDescentRows",SignedDifferenceSets.fieldDescentRows_not_hasSDS,
 N23858,"SDS(297,252,29,[3,3,33])",Open@e3bf810,open,,,
-N23859,"SDS(297,252,29,[3,99])",Open@e3bf810,open,,,
+N23859,"SDS(297,252,29,[3,99])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part13.lean",SignedDifferenceSets.OrbitImageRows.Part13.N23859.not_hasSDS,
 N23860,"SDS(297,252,29,[297])",Open@e3bf810,none,C27; UnramifiedRows,SignedDifferenceSets.unramifiedRows2_not_hasSDS,Z30
 N23861,"SDS(297,252,137,[3,3,33])",Open@e3bf810,none,He-Wu Thm 3.2: n=115; p=5; m=3; j=1,,
 N23862,"SDS(297,252,137,[3,99])",Open@e3bf810,none,He-Wu Thm 3.2: n=115; p=5; m=3; j=1,,
@@ -23889,8 +23889,8 @@ N23887,"SDS(297,268,3,[297])",Open@e3bf810,none,He-Wu Thm 3.2: n=265; p=5; m=3; 
 N23888,"SDS(297,268,43,[3,3,33])",Open@e3bf810,open,,,
 N23889,"SDS(297,268,43,[3,99])",Open@e3bf810,open,,,
 N23890,"SDS(297,268,43,[297])",Open@e3bf810,none,"C33 (Ma's lemma at its edge, p ∤ λc); MaEdgeRows; also C32 (field descent, one step at an odd prime); FieldDescentRows",SignedDifferenceSets.MaEdgeRows.n23890_not_hasSDS,
-N23891,"SDS(297,268,111,[3,3,33])",Open@e3bf810,open,,,
-N23892,"SDS(297,268,111,[3,99])",Open@e3bf810,open,,,
+N23891,"SDS(297,268,111,[3,3,33])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part03.lean",SignedDifferenceSets.OrbitImageRows.Part03.N23891.not_hasSDS,
+N23892,"SDS(297,268,111,[3,99])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part08.lean",SignedDifferenceSets.OrbitImageRows.Part08.N23892.not_hasSDS,
 N23893,"SDS(297,268,111,[297])",Open@e3bf810,none,C27; UnramifiedRows,SignedDifferenceSets.unramifiedRows2_not_hasSDS,Z30
 N23894,"SDS(297,268,231,[3,3,33])",Open@e3bf810,none,"A7 (C10, C16); CosetRows Part02",SignedDifferenceSets.CosetRows.n23894_not_hasSDS,Z28
 N23895,"SDS(297,268,231,[3,99])",Open@e3bf810,none,"A7 (C10, C16); CosetRows Part02",SignedDifferenceSets.CosetRows.n23895_not_hasSDS,Z28
@@ -23899,10 +23899,10 @@ N23897,"SDS(297,280,1,[3,3,33])",Open@e3bf810,open,,,
 N23898,"SDS(297,280,1,[3,99])",Open@e3bf810,open,,,
 N23899,"SDS(297,280,1,[297])",Open@e3bf810,none,"C33 (Ma's lemma at its edge, p ∤ λc); MaEdgeRows; also C32 (field descent, one step at an odd prime); FieldDescentRows",SignedDifferenceSets.MaEdgeRows.n23899_not_hasSDS,
 N23900,"SDS(297,280,51,[3,3,33])",Open@e3bf810,open,,,
-N23901,"SDS(297,280,51,[3,99])",Open@e3bf810,open,,,
+N23901,"SDS(297,280,51,[3,99])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part07.lean",SignedDifferenceSets.OrbitImageRows.Part07.N23901.not_hasSDS,
 N23902,"SDS(297,280,51,[297])",Open@e3bf810,none,C27; UnramifiedRows,SignedDifferenceSets.unramifiedRows2_not_hasSDS,Z30
-N23903,"SDS(297,280,99,[3,3,33])",Open@e3bf810,open,,,
-N23904,"SDS(297,280,99,[3,99])",Open@e3bf810,open,,,
+N23903,"SDS(297,280,99,[3,3,33])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part03.lean",SignedDifferenceSets.OrbitImageRows.Part03.N23903.not_hasSDS,
+N23904,"SDS(297,280,99,[3,99])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part03.lean",SignedDifferenceSets.OrbitImageRows.Part03.N23904.not_hasSDS,
 N23905,"SDS(297,280,99,[297])",Open@e3bf810,none,C27; UnramifiedRows,SignedDifferenceSets.unramifiedRows2_not_hasSDS,Z30
 N23906,"SDS(297,280,249,[3,3,33])",Open@e3bf810,none,"A7 (C10, C16); CosetRows Part01",SignedDifferenceSets.CosetRows.n23906_not_hasSDS,Z28
 N23907,"SDS(297,280,249,[3,99])",Open@e3bf810,none,"A7 (C10, C16); CosetRows Part01",SignedDifferenceSets.CosetRows.n23907_not_hasSDS,Z28
@@ -24445,7 +24445,7 @@ N24443,"SDS(301,169,4,[301])",Open@e3bf810,none,He-Wu Thm 3.2: n=165; p=3; m=7; 
 N24444,"SDS(301,169,42,[301])",Open@e3bf810,open,,,
 N24445,"SDS(301,169,62,[301])",Open@e3bf810,none,E10/E11; C15; OrbitSearch,SignedDifferenceSets.OrbitRows.n24445_not_hasSDS,Z15
 N24446,"SDS(301,169,88,[301])",Open@e3bf810,none,C5; SelfConjugacyRows part04,SignedDifferenceSets.SelfConjugacyRows.part04_not_hasSDS,Z8
-N24447,"SDS(301,181,5,[301])",Open@e3bf810,open,,,
+N24447,"SDS(301,181,5,[301])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part17.lean",SignedDifferenceSets.OrbitImageRows.Part17.N24447.not_hasSDS,
 N24448,"SDS(301,181,11,[301])",Open@e3bf810,none,He-Wu Thm 3.2: n=170; p=2; m=43; j=7,,
 N24449,"SDS(301,181,27,[301])",Open@e3bf810,none,He-Wu Thm 3.2: n=154; p=2; m=43; j=7,,
 N24450,"SDS(301,181,39,[301])",Open@e3bf810,none,He-Wu Thm 3.2: n=142; p=2; m=43; j=7,,
@@ -24494,7 +24494,7 @@ N24492,"SDS(301,244,4,[301])",Open@e3bf810,none,He-Wu Thm 3.2: n=240; p=3; m=7; 
 N24493,"SDS(301,244,12,[301])",Open@e3bf810,none,He-Wu Thm 3.2: n=232; p=2; m=43; j=7,,
 N24494,"SDS(301,244,25,[301])",Open@e3bf810,none,He-Wu Thm 3.2: n=219; p=3; m=7; j=3,,
 N24495,"SDS(301,244,41,[301])",Open@e3bf810,none,He-Wu Thm 3.2: n=203; p=7; m=43; j=3,,
-N24496,"SDS(301,244,117,[301])",Open@e3bf810,open,,,
+N24496,"SDS(301,244,117,[301])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part19.lean",SignedDifferenceSets.OrbitImageRows.Part19.N24496.not_hasSDS,
 N24497,"SDS(301,244,149,[301])",Open@e3bf810,none,He-Wu Thm 3.2: n=95; p=5; m=7; j=3,,
 N24498,"SDS(301,244,188,[301])",Open@e3bf810,none,He-Wu Thm 3.2: n=56; p=2; m=43; j=7,,
 N24499,"SDS(301,249,10,[301])",Open@e3bf810,none,E10/E11; C15; OrbitSearch,SignedDifferenceSets.OrbitRows.n24499_not_hasSDS,Z15
@@ -26999,7 +26999,7 @@ N26997,"SDS(319,228,146,[319])",Open@e3bf810,none,He-Wu Thm 3.2: n=82; p=2; m=11
 N26998,"SDS(319,229,22,[319])",Open@e3bf810,none,"L1 fixed-subgroup congruences (R75, R1/R2): C9 translate fixed by M; on F = Fix(t), t = 23, |F| = 11, m = 7: weight, sum and autocorrelations = k, s, lambda mod m; search over the 11 M-classes of F finds none (FixedSubgroup); lean/SignedDifferenceSets/FixedSubgroupRows/Part05.lean",SignedDifferenceSets.FixedSubgroupRows.n26998_not_hasSDS,
 N26999,"SDS(319,229,50,[319])",Open@e3bf810,none,He-Wu Thm 3.2: n=179; p=179; m=29; j=7,,
 N27000,"SDS(319,229,114,[319])",Open@e3bf810,none,He-Wu Thm 3.2: n=115; p=5; m=29; j=7,,
-N27001,"SDS(319,237,38,[319])",Open@e3bf810,open,,,
+N27001,"SDS(319,237,38,[319])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part08.lean",SignedDifferenceSets.OrbitImageRows.Part08.N27001.not_hasSDS,
 N27002,"SDS(319,237,134,[319])",Open@e3bf810,none,E10/E11; C15; OrbitSearch,SignedDifferenceSets.OrbitRows.n27002_not_hasSDS,Z15
 N27003,"SDS(319,240,70,[319])",Open@e3bf810,none,He-Wu Thm 3.2: n=170; p=2; m=11; j=5,,
 N27004,"SDS(319,240,88,[319])",Open@e3bf810,none,He-Wu Thm 3.2: n=152; p=2; m=11; j=5,,
@@ -28016,7 +28016,7 @@ N28014,"SDS(323,219,31,[323])",Open@e3bf810,none,He-Wu Thm 3.2: n=188; p=47; m=1
 N28015,"SDS(323,219,51,[323])",Open@e3bf810,none,He-Wu Thm 3.2: n=168; p=2; m=17; j=4,,
 N28016,"SDS(323,219,115,[323])",Open@e3bf810,none,He-Wu Thm 3.2: n=104; p=2; m=17; j=4,,
 N28017,"SDS(323,225,72,[323])",Open@e3bf810,none,"A7 (C10, C10 (I13)); CosetRows Part40",SignedDifferenceSets.CosetRows.n28017_not_hasSDS,Z28
-N28018,"SDS(323,225,88,[323])",Open@e3bf810,open,,,
+N28018,"SDS(323,225,88,[323])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part03.lean",SignedDifferenceSets.OrbitImageRows.Part03.N28018.not_hasSDS,
 N28019,"SDS(323,231,25,[323])",Open@e3bf810,none,He-Wu Thm 3.2: n=206; p=2; m=17; j=4,,
 N28020,"SDS(323,232,12,[323])",Open@e3bf810,none,He-Wu Thm 3.2: n=220; p=5; m=17; j=8,,
 N28021,"SDS(323,232,44,[323])",Open@e3bf810,none,He-Wu Thm 3.2: n=188; p=47; m=17; j=2,,
@@ -30078,13 +30078,13 @@ N30076,"SDS(333,153,8,[333])",Open@e3bf810,none,He-Wu Thm 3.2: n=145; p=5; m=3; 
 N30077,"SDS(333,153,38,[3,111])",Open@e3bf810,none,He-Wu Thm 3.2: n=115; p=5; m=3; j=1,,
 N30078,"SDS(333,153,38,[333])",Open@e3bf810,none,He-Wu Thm 3.2: n=115; p=5; m=3; j=1,,
 N30079,"SDS(333,160,3,[3,111])",Open@e3bf810,none,"L1 fixed-subgroup congruences (R75, R1/R2): C9 translate fixed by M; on F = Fix(t), t = 7, |F| = 9, m = 9: weight, sum and autocorrelations = k, s, lambda mod m; search over the 9 M-classes of F finds none (FixedSubgroup); lean/SignedDifferenceSets/FixedSubgroupRows/Part05.lean",SignedDifferenceSets.FixedSubgroupRows.n30079_not_hasSDS,
-N30080,"SDS(333,160,3,[333])",Open@e3bf810,open,,,
+N30080,"SDS(333,160,3,[333])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part04.lean",SignedDifferenceSets.OrbitImageRows.Part04.N30080.not_hasSDS,
 N30081,"SDS(333,160,52,[3,111])",Open@e3bf810,none,He-Wu Thm 3.2: n=108; p=3; m=37; j=9,,
 N30082,"SDS(333,160,52,[333])",Open@e3bf810,none,He-Wu Thm 3.2: n=108; p=3; m=37; j=9,,
 N30083,"SDS(333,161,10,[3,111])",Open@e3bf810,none,He-Wu Thm 3.2: n=151; p=151; m=37; j=9,,
 N30084,"SDS(333,161,10,[333])",Open@e3bf810,none,He-Wu Thm 3.2: n=151; p=151; m=37; j=9,,
-N30085,"SDS(333,161,34,[3,111])",Open@e3bf810,open,,,
-N30086,"SDS(333,161,34,[333])",Open@e3bf810,open,,,
+N30085,"SDS(333,161,34,[3,111])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part04.lean",SignedDifferenceSets.OrbitImageRows.Part04.N30085.not_hasSDS,
+N30086,"SDS(333,161,34,[333])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part04.lean",SignedDifferenceSets.OrbitImageRows.Part04.N30086.not_hasSDS,
 N30087,"SDS(333,164,16,[3,111])",Open@e3bf810,open,,,
 N30088,"SDS(333,164,16,[333])",Open@e3bf810,open,,,
 N30089,"SDS(333,164,25,[3,111])",Open@e3bf810,none,He-Wu Thm 3.2: n=139; p=139; m=37; j=9,,
@@ -30115,7 +30115,7 @@ N30113,"SDS(333,193,4,[3,111])",Open@e3bf810,none,He-Wu Thm 3.2: n=189; p=3; m=3
 N30114,"SDS(333,193,4,[333])",Open@e3bf810,none,He-Wu Thm 3.2: n=189; p=3; m=37; j=9,,
 N30115,"SDS(333,193,48,[3,111])",Open@e3bf810,none,He-Wu Thm 3.2: n=145; p=5; m=3; j=1,,
 N30116,"SDS(333,193,48,[333])",Open@e3bf810,none,He-Wu Thm 3.2: n=145; p=5; m=3; j=1,,
-N30117,"SDS(333,196,69,[3,111])",Open@e3bf810,open,,,
+N30117,"SDS(333,196,69,[3,111])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part10.lean",SignedDifferenceSets.OrbitImageRows.Part10.N30117.not_hasSDS,
 N30118,"SDS(333,196,69,[333])",Open@e3bf810,open,,,
 N30119,"SDS(333,196,97,[3,111])",Open@e3bf810,none,He-Wu Thm 3.2: n=99; p=11; m=3; j=1,,
 N30120,"SDS(333,196,97,[333])",Open@e3bf810,none,He-Wu Thm 3.2: n=99; p=11; m=3; j=1,,
@@ -30135,8 +30135,8 @@ N30133,"SDS(333,217,42,[3,111])",Open@e3bf810,none,E10/E11; I13 (C9 for every n)
 N30134,"SDS(333,217,42,[333])",Open@e3bf810,open,,,
 N30135,"SDS(333,217,136,[3,111])",Open@e3bf810,none,C7; MarkedCountsRows part02,SignedDifferenceSets.MarkedCountsRows.part02_not_hasSDS,Z16
 N30136,"SDS(333,217,136,[333])",Open@e3bf810,none,C7; MarkedCountsRows part02,SignedDifferenceSets.MarkedCountsRows.part02_not_hasSDS,Z16
-N30137,"SDS(333,225,68,[3,111])",Open@e3bf810,open,,,
-N30138,"SDS(333,225,68,[333])",Open@e3bf810,open,,,
+N30137,"SDS(333,225,68,[3,111])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part05.lean",SignedDifferenceSets.OrbitImageRows.Part05.N30137.not_hasSDS,
+N30138,"SDS(333,225,68,[333])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part04.lean",SignedDifferenceSets.OrbitImageRows.Part04.N30138.not_hasSDS,
 N30139,"SDS(333,225,98,[3,111])",Open@e3bf810,none,"A7 (C10, C16); CosetRows Part01",SignedDifferenceSets.CosetRows.n30139_not_hasSDS,Z28
 N30140,"SDS(333,225,98,[333])",Open@e3bf810,none,"A7 (C10, C16); CosetRows Part01",SignedDifferenceSets.CosetRows.n30140_not_hasSDS,Z28
 N30141,"SDS(333,229,3,[3,111])",Open@e3bf810,none,He-Wu Thm 3.2: n=226; p=2; m=3; j=1,,
@@ -30152,7 +30152,7 @@ N30150,"SDS(333,236,55,[333])",Open@e3bf810,none,E10/E11; C15; OrbitSearch,Signe
 N30151,"SDS(333,236,115,[3,111])",Open@e3bf810,none,C5; SelfConjugacyRows part06,SignedDifferenceSets.SelfConjugacyRows.part06_not_hasSDS,Z8
 N30152,"SDS(333,236,115,[333])",Open@e3bf810,none,C5; SelfConjugacyRows part06,SignedDifferenceSets.SelfConjugacyRows.part06_not_hasSDS,Z8
 N30153,"SDS(333,241,12,[3,111])",Open@e3bf810,none,"L1 fixed-subgroup congruences (R75, R1/R2): C9 translate fixed by M; on F = Fix(t), t = 7, |F| = 9, m = 9: weight, sum and autocorrelations = k, s, lambda mod m; search over the 9 M-classes of F finds none (FixedSubgroup); lean/SignedDifferenceSets/FixedSubgroupRows/Part06.lean",SignedDifferenceSets.FixedSubgroupRows.n30153_not_hasSDS,
-N30154,"SDS(333,241,12,[333])",Open@e3bf810,open,,,
+N30154,"SDS(333,241,12,[333])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part04.lean",SignedDifferenceSets.OrbitImageRows.Part04.N30154.not_hasSDS,
 N30155,"SDS(333,241,30,[3,111])",Open@e3bf810,open,,,
 N30156,"SDS(333,241,30,[333])",Open@e3bf810,open,,,
 N30157,"SDS(333,241,160,[3,111])",Open@e3bf810,none,C14; BoxRows part02,SignedDifferenceSets.BoxRows.part02_not_hasSDS,Z10
@@ -30164,7 +30164,7 @@ N30162,"SDS(333,244,60,[333])",Open@e3bf810,none,He-Wu Thm 3.2: n=184; p=2; m=3;
 N30163,"SDS(333,244,108,[3,111])",Open@e3bf810,none,He-Wu Thm 3.2: n=136; p=2; m=3; j=1,,
 N30164,"SDS(333,244,108,[333])",Open@e3bf810,none,He-Wu Thm 3.2: n=136; p=2; m=3; j=1,,
 N30165,"SDS(333,249,20,[3,111])",Open@e3bf810,none,"L1 fixed-subgroup congruences (R75, R1/R2): C9 translate fixed by M; on F = Fix(t), t = 7, |F| = 9, m = 9: weight, sum and autocorrelations = k, s, lambda mod m; search over the 9 M-classes of F finds none (FixedSubgroup); lean/SignedDifferenceSets/FixedSubgroupRows/Part06.lean",SignedDifferenceSets.FixedSubgroupRows.n30165_not_hasSDS,
-N30166,"SDS(333,249,20,[333])",Open@e3bf810,open,,,
+N30166,"SDS(333,249,20,[333])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part05.lean",SignedDifferenceSets.OrbitImageRows.Part05.N30166.not_hasSDS,
 N30167,"SDS(333,252,14,[3,111])",Open@e3bf810,none,He-Wu Thm 3.2: n=238; p=2; m=3; j=1,,
 N30168,"SDS(333,252,14,[333])",Open@e3bf810,none,He-Wu Thm 3.2: n=238; p=2; m=3; j=1,,
 N30169,"SDS(333,252,27,[3,111])",Open@e3bf810,none,C23; CompositeModulusRows chunk 2,SignedDifferenceSets.compositeModulusRows2_not_hasSDS,Z22
@@ -30193,7 +30193,7 @@ N30191,"SDS(333,261,9,[3,111])",Open@e3bf810,open,,,
 N30192,"SDS(333,261,9,[333])",Open@e3bf810,none,C21; MaRows part04,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part04,Z24
 N30193,"SDS(333,261,35,[3,111])",Open@e3bf810,none,He-Wu Thm 3.2: n=226; p=2; m=3; j=1,,
 N30194,"SDS(333,261,35,[333])",Open@e3bf810,none,He-Wu Thm 3.2: n=226; p=2; m=3; j=1,,
-N30195,"SDS(333,261,149,[3,111])",Open@e3bf810,open,,,
+N30195,"SDS(333,261,149,[3,111])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part04.lean",SignedDifferenceSets.OrbitImageRows.Part04.N30195.not_hasSDS,
 N30196,"SDS(333,261,149,[333])",Open@e3bf810,open,,,
 N30197,"SDS(333,265,18,[3,111])",Open@e3bf810,none,He-Wu Thm 3.2: n=247; p=13; m=37; j=18,,
 N30198,"SDS(333,265,18,[333])",Open@e3bf810,none,He-Wu Thm 3.2: n=247; p=13; m=37; j=18,,
@@ -30225,8 +30225,8 @@ N30223,"SDS(333,280,10,[3,111])",Open@e3bf810,none,He-Wu Thm 3.2: n=270; p=2; m=
 N30224,"SDS(333,280,10,[333])",Open@e3bf810,none,He-Wu Thm 3.2: n=270; p=2; m=3; j=1,,
 N30225,"SDS(333,280,33,[3,111])",Open@e3bf810,none,He-Wu Thm 3.2: n=247; p=13; m=37; j=18,,
 N30226,"SDS(333,280,33,[333])",Open@e3bf810,none,He-Wu Thm 3.2: n=247; p=13; m=37; j=18,,
-N30227,"SDS(333,280,153,[3,111])",Open@e3bf810,open,,,
-N30228,"SDS(333,280,153,[333])",Open@e3bf810,open,,,
+N30227,"SDS(333,280,153,[3,111])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part05.lean",SignedDifferenceSets.OrbitImageRows.Part05.N30227.not_hasSDS,
+N30228,"SDS(333,280,153,[333])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part05.lean",SignedDifferenceSets.OrbitImageRows.Part05.N30228.not_hasSDS,
 N30229,"SDS(333,280,222,[3,111])",Open@e3bf810,none,He-Wu Thm 3.2: n=58; p=2; m=3; j=1,,
 N30230,"SDS(333,280,222,[333])",Open@e3bf810,none,He-Wu Thm 3.2: n=58; p=2; m=3; j=1,,
 N30231,"SDS(333,285,17,[3,111])",Open@e3bf810,none,He-Wu Thm 3.2: n=268; p=67; m=37; j=9,,
@@ -31540,7 +31540,7 @@ N31538,"SDS(341,321,4,[341])",Open@e3bf810,none,"A7 (C10, C16); CosetRows Part01
 N31539,"SDS(341,321,10,[341])",Open@e3bf810,open,,,
 N31540,"SDS(341,321,34,[341])",Open@e3bf810,none,He-Wu Thm 3.2: n=287; p=7; m=11; j=5,,
 N31541,"SDS(341,321,48,[341])",Open@e3bf810,none,He-Wu Thm 3.2: n=273; p=3; m=31; j=15,,
-N31542,"SDS(341,321,130,[341])",Open@e3bf810,open,,,
+N31542,"SDS(341,321,130,[341])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part03.lean",SignedDifferenceSets.OrbitImageRows.Part03.N31542.not_hasSDS,
 N31543,"SDS(341,321,156,[341])",Open@e3bf810,none,He-Wu Thm 3.2: n=165; p=3; m=31; j=15,,
 N31544,"SDS(341,321,228,[341])",Open@e3bf810,none,He-Wu Thm 3.2: n=93; p=3; m=31; j=15,,
 N31545,"SDS(341,321,262,[341])",Open@e3bf810,none,E10/E11; C15; OrbitSearch,SignedDifferenceSets.OrbitRows.n31545_not_hasSDS,Z15
@@ -31777,7 +31777,7 @@ N31775,"SDS(343,121,12,[7,7,7])",Open@e3bf810,none,C41 (line tomography on a Z_p
 N31776,"SDS(343,121,12,[7,49])",Open@e3bf810,none,"A7 (C10, C16); CosetRows Part01",SignedDifferenceSets.CosetRows.n31776_not_hasSDS,Z28
 N31777,"SDS(343,121,12,[343])",Open@e3bf810,none,E10/E11; C15; OrbitSearch,SignedDifferenceSets.OrbitRows.n31777_not_hasSDS,Z15
 N31778,"SDS(343,130,3,[7,7,7])",Open@e3bf810,none,C41 (line tomography on a Z_p × Z_p quotient); TomographyQuotRows,SignedDifferenceSets.TomographyQuotRows.N31778.not_hasSDS,
-N31779,"SDS(343,130,3,[7,49])",Open@e3bf810,open,,,
+N31779,"SDS(343,130,3,[7,49])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part07.lean",SignedDifferenceSets.OrbitImageRows.Part07.N31779.not_hasSDS,
 N31780,"SDS(343,130,3,[343])",Open@e3bf810,none,E10/E11; C15; OrbitSearch,SignedDifferenceSets.OrbitRows.n31780_not_hasSDS,Z15
 N31781,"SDS(343,130,35,[7,7,7])",Open@e3bf810,none,He-Wu Thm 3.2: n=95; p=5; m=7; j=3,,
 N31782,"SDS(343,130,35,[7,49])",Open@e3bf810,none,He-Wu Thm 3.2: n=95; p=5; m=7; j=3,,
@@ -31822,7 +31822,7 @@ N31820,"SDS(343,163,61,[7,7,7])",Open@e3bf810,none,He-Wu Thm 3.2: n=102; p=3; m=
 N31821,"SDS(343,163,61,[7,49])",Open@e3bf810,none,He-Wu Thm 3.2: n=102; p=3; m=7; j=3,,
 N31822,"SDS(343,163,61,[343])",Open@e3bf810,none,He-Wu Thm 3.2: n=102; p=3; m=7; j=3,,
 N31823,"SDS(343,169,56,[7,7,7])",Open@e3bf810,open,,,
-N31824,"SDS(343,169,56,[7,49])",Open@e3bf810,open,,,
+N31824,"SDS(343,169,56,[7,49])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part06.lean",SignedDifferenceSets.OrbitImageRows.Part06.N31824.not_hasSDS,
 N31825,"SDS(343,169,56,[343])",Open@e3bf810,none,C27; UnramifiedRows,SignedDifferenceSets.unramifiedRows2_not_hasSDS,Z30
 N31826,"SDS(343,171,9,[7,7,7])",Open@e3bf810,none,C5; SelfConjugacyRows part06,SignedDifferenceSets.SelfConjugacyRows.part06_not_hasSDS,Z8
 N31827,"SDS(343,171,9,[7,49])",Open@e3bf810,none,C5; SelfConjugacyRows part06,SignedDifferenceSets.SelfConjugacyRows.part06_not_hasSDS,Z8
@@ -31831,16 +31831,16 @@ N31829,"SDS(343,172,52,[7,7,7])",Open@e3bf810,none,He-Wu Thm 3.2: n=120; p=3; m=
 N31830,"SDS(343,172,52,[7,49])",Open@e3bf810,none,He-Wu Thm 3.2: n=120; p=3; m=7; j=3,,
 N31831,"SDS(343,172,52,[343])",Open@e3bf810,none,He-Wu Thm 3.2: n=120; p=3; m=7; j=3,,
 N31832,"SDS(343,172,84,[7,7,7])",Open@e3bf810,exists,Gordon Prop 2.3 (database lag); O106,SignedDifferenceSets.Answer.N31832.hasSDS,
-N31833,"SDS(343,172,84,[7,49])",Open@e3bf810,open,,,
+N31833,"SDS(343,172,84,[7,49])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part03.lean",SignedDifferenceSets.OrbitImageRows.Part03.N31833.not_hasSDS,
 N31834,"SDS(343,172,84,[343])",Open@e3bf810,none,E10/E11; I13 (C9 for every n); OrbitSearchWitt Part58,SignedDifferenceSets.OrbitRows.n31834_not_hasSDS,Z27
 N31835,"SDS(343,175,27,[7,7,7])",Open@e3bf810,open,,,
 N31836,"SDS(343,175,27,[7,49])",Open@e3bf810,none,"A7 (C10, C10 (I13)); CosetRows Part40",SignedDifferenceSets.CosetRows.n31836_not_hasSDS,Z28
 N31837,"SDS(343,175,27,[343])",Open@e3bf810,none,E10/E11; I13 (C9 for every n); OrbitSearchWitt Part43,SignedDifferenceSets.OrbitRows.n31837_not_hasSDS,Z27
 N31838,"SDS(343,175,83,[7,7,7])",Open@e3bf810,open,,,
-N31839,"SDS(343,175,83,[7,49])",Open@e3bf810,open,,,
+N31839,"SDS(343,175,83,[7,49])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part03.lean",SignedDifferenceSets.OrbitImageRows.Part03.N31839.not_hasSDS,
 N31840,"SDS(343,175,83,[343])",Open@e3bf810,none,E10/E11; I13 (C9 for every n); OrbitSearchWitt Part58,SignedDifferenceSets.OrbitRows.n31840_not_hasSDS,Z27
 N31841,"SDS(343,175,87,[7,7,7])",Open@e3bf810,open,,,
-N31842,"SDS(343,175,87,[7,49])",Open@e3bf810,open,,,
+N31842,"SDS(343,175,87,[7,49])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part03.lean",SignedDifferenceSets.OrbitImageRows.Part03.N31842.not_hasSDS,
 N31843,"SDS(343,175,87,[343])",Open@e3bf810,none,E10/E11; I13 (C9 for every n); OrbitSearchWitt Part58,SignedDifferenceSets.OrbitRows.n31843_not_hasSDS,Z27
 N31844,"SDS(343,178,13,[7,7,7])",Open@e3bf810,none,He-Wu Thm 3.2: n=165; p=3; m=7; j=3,,
 N31845,"SDS(343,178,13,[7,49])",Open@e3bf810,none,He-Wu Thm 3.2: n=165; p=3; m=7; j=3,,
@@ -31858,7 +31858,7 @@ N31856,"SDS(343,180,82,[7,7,7])",Open@e3bf810,open,,,
 N31857,"SDS(343,180,82,[7,49])",Open@e3bf810,open,,,
 N31858,"SDS(343,180,82,[343])",Open@e3bf810,none,C21; MaRows part04,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part04,Z24
 N31859,"SDS(343,180,88,[7,7,7])",Open@e3bf810,open,,,
-N31860,"SDS(343,180,88,[7,49])",Open@e3bf810,open,,,
+N31860,"SDS(343,180,88,[7,49])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part03.lean",SignedDifferenceSets.OrbitImageRows.Part03.N31860.not_hasSDS,
 N31861,"SDS(343,180,88,[343])",Open@e3bf810,none,E10/E11; I13 (C9 for every n); OrbitSearchWitt Part44,SignedDifferenceSets.OrbitRows.n31861_not_hasSDS,Z27
 N31862,"SDS(343,187,1,[7,7,7])",Open@e3bf810,none,He-Wu Thm 3.2: n=186; p=3; m=7; j=3,,
 N31863,"SDS(343,187,1,[7,49])",Open@e3bf810,none,He-Wu Thm 3.2: n=186; p=3; m=7; j=3,,
@@ -31891,7 +31891,7 @@ N31889,"SDS(343,207,11,[7,7,7])",Open@e3bf810,open,,,
 N31890,"SDS(343,207,11,[7,49])",Open@e3bf810,open,,,
 N31891,"SDS(343,207,11,[343])",Open@e3bf810,none,C21; MaRows part04,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part04,Z24
 N31892,"SDS(343,207,79,[7,7,7])",Open@e3bf810,open,,,
-N31893,"SDS(343,207,79,[7,49])",Open@e3bf810,open,,,
+N31893,"SDS(343,207,79,[7,49])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part05.lean",SignedDifferenceSets.OrbitImageRows.Part05.N31893.not_hasSDS,
 N31894,"SDS(343,207,79,[343])",Open@e3bf810,none,E10/E11; I13 (C9 for every n); OrbitSearchWitt Part44,SignedDifferenceSets.OrbitRows.n31894_not_hasSDS,Z27
 N31895,"SDS(343,207,91,[7,7,7])",Open@e3bf810,open,,,
 N31896,"SDS(343,207,91,[7,49])",Open@e3bf810,open,,,
@@ -31921,7 +31921,7 @@ N31919,"SDS(343,220,78,[7,7,7])",Open@e3bf810,open,,,
 N31920,"SDS(343,220,78,[7,49])",Open@e3bf810,open,,,
 N31921,"SDS(343,220,78,[343])",Open@e3bf810,none,E10/E11; C15; OrbitSearch,SignedDifferenceSets.OrbitRows.n31921_not_hasSDS,Z15
 N31922,"SDS(343,220,92,[7,7,7])",Open@e3bf810,open,,,
-N31923,"SDS(343,220,92,[7,49])",Open@e3bf810,open,,,
+N31923,"SDS(343,220,92,[7,49])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part04.lean",SignedDifferenceSets.OrbitImageRows.Part04.N31923.not_hasSDS,
 N31924,"SDS(343,220,92,[343])",Open@e3bf810,none,E10/E11; I13 (C9 for every n); OrbitSearchWitt Part44,SignedDifferenceSets.OrbitRows.n31924_not_hasSDS,Z27
 N31925,"SDS(343,225,28,[7,7,7])",Open@e3bf810,open,,,
 N31926,"SDS(343,225,28,[7,49])",Open@e3bf810,open,,,
@@ -31963,13 +31963,13 @@ N31961,"SDS(343,234,1,[7,7,7])",Open@e3bf810,none,C41 (line tomography on a Z_p 
 N31962,"SDS(343,234,1,[7,49])",Open@e3bf810,none,"A7 (C10, C16); CosetRows Part01",SignedDifferenceSets.CosetRows.n31962_not_hasSDS,Z28
 N31963,"SDS(343,234,1,[343])",Open@e3bf810,none,E10/E11; C15; OrbitSearch,SignedDifferenceSets.OrbitRows.n31963_not_hasSDS,Z15
 N31964,"SDS(343,234,23,[7,7,7])",Open@e3bf810,open,,,
-N31965,"SDS(343,234,23,[7,49])",Open@e3bf810,open,,,
+N31965,"SDS(343,234,23,[7,49])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part09.lean",SignedDifferenceSets.OrbitImageRows.Part09.N31965.not_hasSDS,
 N31966,"SDS(343,234,23,[343])",Open@e3bf810,none,C27; UnramifiedRows,SignedDifferenceSets.unramifiedRows2_not_hasSDS,Z30
 N31967,"SDS(343,234,55,[7,7,7])",Open@e3bf810,none,C41 (line tomography on a Z_p × Z_p quotient); TomographyQuotRows,SignedDifferenceSets.TomographyQuotRows.N31967.not_hasSDS,
 N31968,"SDS(343,234,55,[7,49])",Open@e3bf810,none,"A7 (C10, C16); CosetRows Part01",SignedDifferenceSets.CosetRows.n31968_not_hasSDS,Z28
 N31969,"SDS(343,234,55,[343])",Open@e3bf810,none,E10/E11; C15; OrbitSearch,SignedDifferenceSets.OrbitRows.n31969_not_hasSDS,Z15
 N31970,"SDS(343,234,121,[7,7,7])",Open@e3bf810,open,,,
-N31971,"SDS(343,234,121,[7,49])",Open@e3bf810,open,,,
+N31971,"SDS(343,234,121,[7,49])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part06.lean",SignedDifferenceSets.OrbitImageRows.Part06.N31971.not_hasSDS,
 N31972,"SDS(343,234,121,[343])",Open@e3bf810,none,C27; UnramifiedRows,SignedDifferenceSets.unramifiedRows2_not_hasSDS,Z30
 N31973,"SDS(343,235,45,[7,7,7])",Open@e3bf810,none,He-Wu Thm 3.2: n=190; p=5; m=7; j=3,,
 N31974,"SDS(343,235,45,[7,49])",Open@e3bf810,none,He-Wu Thm 3.2: n=190; p=5; m=7; j=3,,
@@ -32005,13 +32005,13 @@ N32003,"SDS(343,252,12,[7,7,7])",Open@e3bf810,none,He-Wu Thm 3.2: n=240; p=3; m=
 N32004,"SDS(343,252,12,[7,49])",Open@e3bf810,none,He-Wu Thm 3.2: n=240; p=3; m=7; j=3,,
 N32005,"SDS(343,252,12,[343])",Open@e3bf810,none,He-Wu Thm 3.2: n=240; p=3; m=7; j=3,,
 N32006,"SDS(343,252,76,[7,7,7])",Open@e3bf810,open,,,
-N32007,"SDS(343,252,76,[7,49])",Open@e3bf810,open,,,
+N32007,"SDS(343,252,76,[7,49])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part05.lean",SignedDifferenceSets.OrbitImageRows.Part05.N32007.not_hasSDS,
 N32008,"SDS(343,252,76,[343])",Open@e3bf810,none,E10/E11; I13 (C9 for every n); OrbitSearchWitt Part44,SignedDifferenceSets.OrbitRows.n32008_not_hasSDS,Z27
 N32009,"SDS(343,252,94,[7,7,7])",Open@e3bf810,none,"Wilbrink at p = 2 (W2Row, WilbrinkTwoRows/Part01)",SignedDifferenceSets.WilbrinkTwoRows.N32009.not_hasSDS,
 N32010,"SDS(343,252,94,[7,49])",Open@e3bf810,open,,,
 N32011,"SDS(343,252,94,[343])",Open@e3bf810,none,C27; UnramifiedRows,SignedDifferenceSets.unramifiedRows3_not_hasSDS,Z30
 N32012,"SDS(343,253,14,[7,7,7])",Open@e3bf810,open,,,
-N32013,"SDS(343,253,14,[7,49])",Open@e3bf810,open,,,
+N32013,"SDS(343,253,14,[7,49])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part12.lean",SignedDifferenceSets.OrbitImageRows.Part12.N32013.not_hasSDS,
 N32014,"SDS(343,253,14,[343])",Open@e3bf810,none,E10/E11; C15; OrbitSearch,SignedDifferenceSets.OrbitRows.n32014_not_hasSDS,Z15
 N32015,"SDS(343,253,34,[7,7,7])",Open@e3bf810,none,He-Wu Thm 3.2: n=219; p=3; m=7; j=3,,
 N32016,"SDS(343,253,34,[7,49])",Open@e3bf810,none,He-Wu Thm 3.2: n=219; p=3; m=7; j=3,,
@@ -32083,7 +32083,7 @@ N32081,"SDS(343,286,235,[7,7,7])",Open@e3bf810,none,He-Wu Thm 3.2: n=51; p=3; m=
 N32082,"SDS(343,286,235,[7,49])",Open@e3bf810,none,He-Wu Thm 3.2: n=51; p=3; m=7; j=3,,
 N32083,"SDS(343,286,235,[343])",Open@e3bf810,none,He-Wu Thm 3.2: n=51; p=3; m=7; j=3,,
 N32084,"SDS(343,289,8,[7,7,7])",Open@e3bf810,open,,,
-N32085,"SDS(343,289,8,[7,49])",Open@e3bf810,open,,,
+N32085,"SDS(343,289,8,[7,49])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part12.lean",SignedDifferenceSets.OrbitImageRows.Part12.N32085.not_hasSDS,
 N32086,"SDS(343,289,8,[343])",Open@e3bf810,none,E10/E11; C15; OrbitSearch,SignedDifferenceSets.OrbitRows.n32086_not_hasSDS,Z15
 N32087,"SDS(343,289,240,[7,7,7])",Open@e3bf810,exists,I15; O45,SignedDifferenceSets.Answer.N32087.hasSDS,Z23
 N32088,"SDS(343,289,240,[7,49])",Open@e3bf810,exists,I15; O46,SignedDifferenceSets.Answer.N32088.hasSDS,Z23
@@ -32110,7 +32110,7 @@ N32108,"SDS(343,301,122,[7,7,7])",Open@e3bf810,none,C41 (line tomography on a Z_
 N32109,"SDS(343,301,122,[7,49])",Open@e3bf810,none,"A7 (C10, C16); CosetRows Part01",SignedDifferenceSets.CosetRows.n32109_not_hasSDS,Z28
 N32110,"SDS(343,301,122,[343])",Open@e3bf810,none,E10/E11; C15; OrbitSearch,SignedDifferenceSets.OrbitRows.n32110_not_hasSDS,Z15
 N32111,"SDS(343,301,230,[7,7,7])",Open@e3bf810,open,,,
-N32112,"SDS(343,301,230,[7,49])",Open@e3bf810,open,,,
+N32112,"SDS(343,301,230,[7,49])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part06.lean",SignedDifferenceSets.OrbitImageRows.Part06.N32112.not_hasSDS,
 N32113,"SDS(343,301,230,[343])",Open@e3bf810,none,E10/E11; C15; OrbitSearch,SignedDifferenceSets.OrbitRows.n32113_not_hasSDS,Z15
 N32114,"SDS(343,304,16,[7,7,7])",Open@e3bf810,none,C5; SelfConjugacyRows part06,SignedDifferenceSets.SelfConjugacyRows.part06_not_hasSDS,Z8
 N32115,"SDS(343,304,16,[7,49])",Open@e3bf810,none,C5; SelfConjugacyRows part06,SignedDifferenceSets.SelfConjugacyRows.part06_not_hasSDS,Z8
@@ -32158,7 +32158,7 @@ N32156,"SDS(343,315,217,[7,7,7])",Open@e3bf810,open,,,
 N32157,"SDS(343,315,217,[7,49])",Open@e3bf810,open,,,
 N32158,"SDS(343,315,217,[343])",Open@e3bf810,none,C21; MaRows part04,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part04,Z24
 N32159,"SDS(343,315,257,[7,7,7])",Open@e3bf810,open,,,
-N32160,"SDS(343,315,257,[7,49])",Open@e3bf810,open,,,
+N32160,"SDS(343,315,257,[7,49])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part03.lean",SignedDifferenceSets.OrbitImageRows.Part03.N32160.not_hasSDS,
 N32161,"SDS(343,315,257,[343])",Open@e3bf810,none,E10/E11; C15; OrbitSearch,SignedDifferenceSets.OrbitRows.n32161_not_hasSDS,Z15
 N32162,"SDS(343,324,26,[7,7,7])",Open@e3bf810,none,C41 (line tomography on a Z_p × Z_p quotient); TomographyQuotRows,SignedDifferenceSets.TomographyQuotRows.N32162.not_hasSDS,
 N32163,"SDS(343,324,26,[7,49])",Open@e3bf810,none,"A7 (C10, C16); CosetRows Part01",SignedDifferenceSets.CosetRows.n32163_not_hasSDS,Z28
@@ -32502,7 +32502,7 @@ N32500,"SDS(345,216,47,[345])",Open@e3bf810,none,"A7 (C10, C10 (I13)); CosetRows
 N32501,"SDS(345,224,4,[345])",Open@e3bf810,none,He-Wu Thm 3.2: n=220; p=5; m=3; j=1,,
 N32502,"SDS(345,224,50,[345])",Open@e3bf810,none,He-Wu Thm 3.2: n=174; p=2; m=3; j=1,,
 N32503,"SDS(345,224,130,[345])",Open@e3bf810,none,He-Wu Thm 3.2: n=94; p=2; m=3; j=1,,
-N32504,"SDS(345,225,14,[345])",Open@e3bf810,open,,,
+N32504,"SDS(345,225,14,[345])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part06.lean",SignedDifferenceSets.OrbitImageRows.Part06.N32504.not_hasSDS,
 N32505,"SDS(345,225,29,[345])",Open@e3bf810,none,E10/E11; I13 (C9 for every n); OrbitSearchWitt Part56,SignedDifferenceSets.OrbitRows.n32505_not_hasSDS,Z27
 N32506,"SDS(345,225,71,[345])",Open@e3bf810,none,He-Wu Thm 3.2: n=154; p=2; m=3; j=1,,
 N32507,"SDS(345,225,101,[345])",Open@e3bf810,none,E10/E11; I13 (C9 for every n); OrbitSearchWitt Part58,SignedDifferenceSets.OrbitRows.n32507_not_hasSDS,Z27
@@ -32512,14 +32512,14 @@ N32510,"SDS(345,232,1,[345])",Open@e3bf810,none,He-Wu Thm 3.2: n=231; p=3; m=5; 
 N32511,"SDS(345,232,63,[345])",Open@e3bf810,none,E10/E11; I13 (C9 for every n); OrbitSearchWitt Part54,SignedDifferenceSets.OrbitRows.n32511_not_hasSDS,Z27
 N32512,"SDS(345,232,111,[345])",Open@e3bf810,none,C5; SelfConjugacyRows part06,SignedDifferenceSets.SelfConjugacyRows.part06_not_hasSDS,Z8
 N32513,"SDS(345,236,17,[345])",Open@e3bf810,none,He-Wu Thm 3.2: n=219; p=3; m=5; j=2,,
-N32514,"SDS(345,236,25,[345])",Open@e3bf810,open,,,
+N32514,"SDS(345,236,25,[345])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part06.lean",SignedDifferenceSets.OrbitImageRows.Part06.N32514.not_hasSDS,
 N32515,"SDS(345,240,6,[345])",Open@e3bf810,none,He-Wu Thm 3.2: n=234; p=2; m=3; j=1,,
 N32516,"SDS(345,240,44,[345])",Open@e3bf810,none,"A7 (C10, C10 (I13)); CosetRows Part42",SignedDifferenceSets.CosetRows.n32516_not_hasSDS,Z28
 N32517,"SDS(345,240,140,[345])",Open@e3bf810,none,C13; SelfConjugacyRows part06,SignedDifferenceSets.SelfConjugacyRows.part06_not_hasSDS,Z9
 N32518,"SDS(345,256,70,[345])",Open@e3bf810,none,He-Wu Thm 3.2: n=186; p=2; m=3; j=1,,
 N32519,"SDS(345,256,102,[345])",Open@e3bf810,none,He-Wu Thm 3.2: n=154; p=2; m=3; j=1,,
 N32520,"SDS(345,264,3,[345])",Open@e3bf810,none,He-Wu Thm 3.2: n=261; p=29; m=3; j=1,,
-N32521,"SDS(345,264,53,[345])",Open@e3bf810,open,,,
+N32521,"SDS(345,264,53,[345])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part03.lean",SignedDifferenceSets.OrbitImageRows.Part03.N32521.not_hasSDS,
 N32522,"SDS(345,264,125,[345])",Open@e3bf810,none,He-Wu Thm 3.2: n=139; p=139; m=5; j=1,,
 N32523,"SDS(345,268,9,[345])",Open@e3bf810,none,He-Wu Thm 3.2: n=259; p=7; m=5; j=2,,
 N32524,"SDS(345,268,37,[345])",Open@e3bf810,none,He-Wu Thm 3.2: n=231; p=3; m=5; j=2,,
@@ -32528,14 +32528,14 @@ N32526,"SDS(345,272,16,[345])",Open@e3bf810,none,E10/E11; I13 (C9 for every n); 
 N32527,"SDS(345,272,26,[345])",Open@e3bf810,none,He-Wu Thm 3.2: n=246; p=2; m=3; j=1,,
 N32528,"SDS(345,272,178,[345])",Open@e3bf810,none,He-Wu Thm 3.2: n=94; p=2; m=3; j=1,,
 N32529,"SDS(345,272,208,[345])",Open@e3bf810,none,E10/E11; I13 (C9 for every n); OrbitSearchWitt Part52,SignedDifferenceSets.OrbitRows.n32529_not_hasSDS,Z27
-N32530,"SDS(345,273,2,[345])",Open@e3bf810,open,,,
+N32530,"SDS(345,273,2,[345])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part07.lean",SignedDifferenceSets.OrbitImageRows.Part07.N32530.not_hasSDS,
 N32531,"SDS(345,273,8,[345])",Open@e3bf810,none,He-Wu Thm 3.2: n=265; p=5; m=3; j=1,,
 N32532,"SDS(345,273,39,[345])",Open@e3bf810,none,He-Wu Thm 3.2: n=234; p=2; m=3; j=1,,
 N32533,"SDS(345,273,57,[345])",Open@e3bf810,none,He-Wu Thm 3.2: n=216; p=2; m=3; j=1,,
 N32534,"SDS(345,273,119,[345])",Open@e3bf810,none,He-Wu Thm 3.2: n=154; p=2; m=3; j=1,,
 N32535,"SDS(345,273,149,[345])",Open@e3bf810,none,"A7 (C10, C10 (I13)); CosetRows Part40",SignedDifferenceSets.CosetRows.n32535_not_hasSDS,Z28
 N32536,"SDS(345,281,1,[345])",Open@e3bf810,none,He-Wu Thm 3.2: n=280; p=2; m=3; j=1,,
-N32537,"SDS(345,281,10,[345])",Open@e3bf810,open,,,
+N32537,"SDS(345,281,10,[345])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part07.lean",SignedDifferenceSets.OrbitImageRows.Part07.N32537.not_hasSDS,
 N32538,"SDS(345,281,35,[345])",Open@e3bf810,none,He-Wu Thm 3.2: n=246; p=2; m=3; j=1,,
 N32539,"SDS(345,281,62,[345])",Open@e3bf810,none,He-Wu Thm 3.2: n=219; p=3; m=5; j=2,,
 N32540,"SDS(345,281,112,[345])",Open@e3bf810,none,E10/E11; I13 (C9 for every n); OrbitSearchWitt Part54,SignedDifferenceSets.OrbitRows.n32540_not_hasSDS,Z27
@@ -32569,7 +32569,7 @@ N32567,"SDS(345,316,211,[345])",Open@e3bf810,none,He-Wu Thm 3.2: n=105; p=3; m=5
 N32568,"SDS(345,324,68,[345])",Open@e3bf810,none,E10/E11; I13 (C9 for every n); OrbitSearchWitt Part52,SignedDifferenceSets.OrbitRows.n32568_not_hasSDS,Z27
 N32569,"SDS(345,324,104,[345])",Open@e3bf810,none,He-Wu Thm 3.2: n=220; p=5; m=3; j=1,,
 N32570,"SDS(345,332,1,[345])",Open@e3bf810,none,"A7 (C10, C16); CosetRows Part01",SignedDifferenceSets.CosetRows.n32570_not_hasSDS,Z28
-N32571,"SDS(345,332,61,[345])",Open@e3bf810,open,,,
+N32571,"SDS(345,332,61,[345])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part08.lean",SignedDifferenceSets.OrbitImageRows.Part08.N32571.not_hasSDS,
 N32572,"SDS(345,332,113,[345])",Open@e3bf810,none,He-Wu Thm 3.2: n=219; p=3; m=5; j=2,,
 N32573,"SDS(345,332,293,[345])",Open@e3bf810,none,He-Wu Thm 3.2: n=39; p=3; m=5; j=2,,
 N32574,"SDS(345,336,2,[345])",Open@e3bf810,none,He-Wu Thm 3.2: n=334; p=2; m=3; j=1,,
@@ -33314,7 +33314,7 @@ N33312,"SDS(351,109,6,[3,3,39])",Open@e3bf810,none,He-Wu Thm 3.2: n=103; p=103; 
 N33313,"SDS(351,109,6,[3,117])",Open@e3bf810,none,He-Wu Thm 3.2: n=103; p=103; m=13; j=1,,
 N33314,"SDS(351,109,6,[351])",Open@e3bf810,none,He-Wu Thm 3.2: n=103; p=103; m=13; j=1,,
 N33315,"SDS(351,109,30,[3,3,39])",Open@e3bf810,open,,,
-N33316,"SDS(351,109,30,[3,117])",Open@e3bf810,open,,,
+N33316,"SDS(351,109,30,[3,117])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part16.lean",SignedDifferenceSets.OrbitImageRows.Part16.N33316.not_hasSDS,
 N33317,"SDS(351,109,30,[351])",Open@e3bf810,none,"A7 (C10, C16); CosetRows Part06",SignedDifferenceSets.CosetRows.n33317_not_hasSDS,Z28
 N33318,"SDS(351,114,33,[3,3,39])",Open@e3bf810,exists,"O503 (set found in the 2026-11-15/17 rounds: structure); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N33318.hasSDS,
 N33319,"SDS(351,114,33,[3,117])",Open@e3bf810,open,,,
@@ -33539,7 +33539,7 @@ N33537,"SDS(351,254,29,[3,3,39])",Open@e3bf810,open,,,
 N33538,"SDS(351,254,29,[3,117])",Open@e3bf810,open,,,
 N33539,"SDS(351,254,29,[351])",Open@e3bf810,none,"C33 (Ma's lemma at its edge, p ∤ λc); MaEdgeRows; also C32 (field descent, one step at an odd prime); FieldDescentRows",SignedDifferenceSets.MaEdgeRows.n33539_not_hasSDS,
 N33540,"SDS(351,254,175,[3,3,39])",Open@e3bf810,open,,,
-N33541,"SDS(351,254,175,[3,117])",Open@e3bf810,open,,,
+N33541,"SDS(351,254,175,[3,117])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part16.lean",SignedDifferenceSets.OrbitImageRows.Part16.N33541.not_hasSDS,
 N33542,"SDS(351,254,175,[351])",Open@e3bf810,none,"A7 (C10, C16); CosetRows Part03",SignedDifferenceSets.CosetRows.n33542_not_hasSDS,Z28
 N33543,"SDS(351,256,78,[3,3,39])",Open@e3bf810,none,He-Wu Thm 3.2: n=178; p=2; m=3; j=1,,
 N33544,"SDS(351,256,78,[3,117])",Open@e3bf810,none,He-Wu Thm 3.2: n=178; p=2; m=3; j=1,,
@@ -38257,7 +38257,7 @@ N38255,"SDS(375,60,6,[5,5,15])",Open@e3bf810,none,He-Wu Thm 3.2: n=54; p=2; m=3;
 N38256,"SDS(375,60,6,[5,75])",Open@e3bf810,none,He-Wu Thm 3.2: n=54; p=2; m=3; j=1,,
 N38257,"SDS(375,60,6,[375])",Open@e3bf810,none,He-Wu Thm 3.2: n=54; p=2; m=3; j=1,,
 N38258,"SDS(375,66,5,[5,5,15])",Open@e3bf810,open,,,
-N38259,"SDS(375,66,5,[5,75])",Open@e3bf810,open,,,
+N38259,"SDS(375,66,5,[5,75])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part05.lean",SignedDifferenceSets.OrbitImageRows.Part05.N38259.not_hasSDS,
 N38260,"SDS(375,66,5,[375])",Open@e3bf810,none,C27; UnramifiedRows,SignedDifferenceSets.unramifiedRows3_not_hasSDS,Z30
 N38261,"SDS(375,67,1,[5,5,15])",Open@e3bf810,none,He-Wu Thm 3.2: n=66; p=2; m=3; j=1,,
 N38262,"SDS(375,67,1,[5,75])",Open@e3bf810,none,He-Wu Thm 3.2: n=66; p=2; m=3; j=1,,
@@ -38521,7 +38521,7 @@ N38519,"SDS(375,257,8,[5,5,15])",Open@e3bf810,none,He-Wu Thm 3.2: n=249; p=3; m=
 N38520,"SDS(375,257,8,[5,75])",Open@e3bf810,none,He-Wu Thm 3.2: n=249; p=3; m=5; j=2,,
 N38521,"SDS(375,257,8,[375])",Open@e3bf810,none,He-Wu Thm 3.2: n=249; p=3; m=5; j=2,,
 N38522,"SDS(375,257,16,[5,5,15])",Open@e3bf810,none,"I25 mod-241 split on the quotient ZMod 15 (C3, C24 on H), every branch closed by a verified Fincke-Pohst enumeration (QuotSplit); lean/SignedDifferenceSets/QuotSplitRows/Part28.lean",SignedDifferenceSets.QuotSplitRows.Part28.n38522_not_hasSDS,
-N38523,"SDS(375,257,16,[5,75])",Open@e3bf810,open,,,
+N38523,"SDS(375,257,16,[5,75])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part08.lean",SignedDifferenceSets.OrbitImageRows.Part08.N38523.not_hasSDS,
 N38524,"SDS(375,257,16,[375])",Open@e3bf810,none,C27; UnramifiedRows,SignedDifferenceSets.unramifiedRows3_not_hasSDS,Z30
 N38525,"SDS(375,264,20,[5,5,15])",Open@e3bf810,none,C7; MarkedCountsRows part02,SignedDifferenceSets.MarkedCountsRows.part02_not_hasSDS,Z16
 N38526,"SDS(375,264,20,[5,75])",Open@e3bf810,none,C7; MarkedCountsRows part02,SignedDifferenceSets.MarkedCountsRows.part02_not_hasSDS,Z16
@@ -38578,7 +38578,7 @@ N38576,"SDS(375,287,187,[5,5,15])",Open@e3bf810,none,C13; SelfConjugacyRows part
 N38577,"SDS(375,287,187,[5,75])",Open@e3bf810,none,C13; SelfConjugacyRows part07,SignedDifferenceSets.SelfConjugacyRows.part07_not_hasSDS,Z9
 N38578,"SDS(375,287,187,[375])",Open@e3bf810,none,C13; SelfConjugacyRows part07,SignedDifferenceSets.SelfConjugacyRows.part07_not_hasSDS,Z9
 N38579,"SDS(375,290,19,[5,5,15])",Open@e3bf810,none,"I25 mod-271 split on the quotient ZMod 15 (C3, C24 on H), every branch closed by a verified Fincke-Pohst enumeration (QuotSplit); lean/SignedDifferenceSets/QuotSplitRows/Part28.lean",SignedDifferenceSets.QuotSplitRows.Part28.n38579_not_hasSDS,
-N38580,"SDS(375,290,19,[5,75])",Open@e3bf810,open,,,
+N38580,"SDS(375,290,19,[5,75])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part08.lean",SignedDifferenceSets.OrbitImageRows.Part08.N38580.not_hasSDS,
 N38581,"SDS(375,290,19,[375])",Open@e3bf810,none,C27; UnramifiedRows,SignedDifferenceSets.unramifiedRows3_not_hasSDS,Z30
 N38582,"SDS(375,290,61,[5,5,15])",Open@e3bf810,none,He-Wu Thm 3.2: n=229; p=229; m=5; j=1,,
 N38583,"SDS(375,290,61,[5,75])",Open@e3bf810,none,He-Wu Thm 3.2: n=229; p=229; m=5; j=1,,
@@ -41337,15 +41337,15 @@ N41335,"SDS(385,169,15,[385])",Open@e3bf810,none,He-Wu Thm 3.2: n=154; p=2; m=5;
 N41336,"SDS(385,169,34,[385])",Open@e3bf810,none,He-Wu Thm 3.2: n=135; p=3; m=5; j=2,,
 N41337,"SDS(385,177,8,[385])",Open@e3bf810,none,C5; SelfConjugacyRows part08,SignedDifferenceSets.SelfConjugacyRows.part08_not_hasSDS,Z8
 N41338,"SDS(385,177,47,[385])",Open@e3bf810,none,He-Wu Thm 3.2: n=130; p=2; m=5; j=2,,
-N41339,"SDS(385,192,1,[385])",Open@e3bf810,open,,,
+N41339,"SDS(385,192,1,[385])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part24.lean",SignedDifferenceSets.OrbitImageRows.Part24.N41339.not_hasSDS,
 N41340,"SDS(385,192,13,[385])",Open@e3bf810,none,He-Wu Thm 3.2: n=179; p=179; m=5; j=1,,
 N41341,"SDS(385,192,37,[385])",Open@e3bf810,none,He-Wu Thm 3.2: n=155; p=5; m=7; j=3,,
 N41342,"SDS(385,192,73,[385])",Open@e3bf810,none,He-Wu Thm 3.2: n=119; p=7; m=5; j=2,,
-N41343,"SDS(385,193,2,[385])",Open@e3bf810,open,,,
+N41343,"SDS(385,193,2,[385])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part14.lean",SignedDifferenceSets.OrbitImageRows.Part14.N41343.not_hasSDS,
 N41344,"SDS(385,193,23,[385])",Open@e3bf810,none,He-Wu Thm 3.2: n=170; p=2; m=5; j=2,,
 N41345,"SDS(385,193,24,[385])",Open@e3bf810,none,C5; SelfConjugacyRows part08,SignedDifferenceSets.SelfConjugacyRows.part08_not_hasSDS,Z8
 N41346,"SDS(385,193,67,[385])",Open@e3bf810,none,He-Wu Thm 3.2: n=126; p=2; m=5; j=2,,
-N41347,"SDS(385,196,5,[385])",Open@e3bf810,open,,,
+N41347,"SDS(385,196,5,[385])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part14.lean",SignedDifferenceSets.OrbitImageRows.Part14.N41347.not_hasSDS,
 N41348,"SDS(385,196,6,[385])",Open@e3bf810,none,He-Wu Thm 3.2: n=190; p=2; m=5; j=2,,
 N41349,"SDS(385,196,17,[385])",Open@e3bf810,none,He-Wu Thm 3.2: n=179; p=179; m=5; j=1,,
 N41350,"SDS(385,196,31,[385])",Open@e3bf810,none,He-Wu Thm 3.2: n=165; p=3; m=5; j=2,,
@@ -42475,7 +42475,7 @@ N42473,"SDS(391,295,7,[391])",Open@e3bf810,none,He-Wu Thm 3.2: n=288; p=2; m=17;
 N42474,"SDS(391,295,87,[391])",Open@e3bf810,none,He-Wu Thm 3.2: n=208; p=13; m=17; j=2,,
 N42475,"SDS(391,295,107,[391])",Open@e3bf810,none,He-Wu Thm 3.2: n=188; p=47; m=17; j=2,,
 N42476,"SDS(391,300,20,[391])",Open@e3bf810,none,He-Wu Thm 3.2: n=280; p=2; m=17; j=4,,
-N42477,"SDS(391,309,2,[391])",Open@e3bf810,open,,,
+N42477,"SDS(391,309,2,[391])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part03.lean",SignedDifferenceSets.OrbitImageRows.Part03.N42477.not_hasSDS,
 N42478,"SDS(391,309,38,[391])",Open@e3bf810,none,He-Wu Thm 3.2: n=271; p=271; m=17; j=1,,
 N42479,"SDS(391,309,182,[391])",Open@e3bf810,none,He-Wu Thm 3.2: n=127; p=127; m=17; j=4,,
 N42480,"SDS(391,315,69,[391])",Open@e3bf810,none,He-Wu Thm 3.2: n=246; p=2; m=17; j=4,,
@@ -45690,9 +45690,9 @@ N45688,"SDS(404,391,326,[404])",Open@e3bf810,none,He-Wu Thm 3.2: n=65; p=5; m=2;
 N45689,"SDS(404,400,128,[2,202])",Open@e3bf810,none,He-Wu Thm 3.2: n=272; p=17; m=2; j=1,,
 N45690,"SDS(404,400,128,[404])",Open@e3bf810,none,He-Wu Thm 3.2: n=272; p=17; m=2; j=1,,
 N45691,"SDS(405,33,2,[3,3,3,15])",Open@e3bf810,open,,,
-N45692,"SDS(405,33,2,[3,3,45])",Open@e3bf810,open,,,
+N45692,"SDS(405,33,2,[3,3,45])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part09.lean",SignedDifferenceSets.OrbitImageRows.Part09.N45692.not_hasSDS,
 N45693,"SDS(405,33,2,[3,135])",Open@e3bf810,none,"A7 (C10, C16); CosetRows Part01",SignedDifferenceSets.CosetRows.n45693_not_hasSDS,Z28
-N45694,"SDS(405,33,2,[9,45])",Open@e3bf810,open,,,
+N45694,"SDS(405,33,2,[9,45])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part07.lean",SignedDifferenceSets.OrbitImageRows.Part07.N45694.not_hasSDS,
 N45695,"SDS(405,33,2,[405])",Open@e3bf810,none,"A7 (C10, C16); CosetRows Part01",SignedDifferenceSets.CosetRows.n45695_not_hasSDS,Z28
 N45696,"SDS(405,37,1,[3,3,3,15])",Open@e3bf810,none,C13; SelfConjugacyRows part08,SignedDifferenceSets.SelfConjugacyRows.part08_not_hasSDS,Z9
 N45697,"SDS(405,37,1,[3,3,45])",Open@e3bf810,none,C13; SelfConjugacyRows part08,SignedDifferenceSets.SelfConjugacyRows.part08_not_hasSDS,Z9
@@ -45787,12 +45787,12 @@ N45785,"SDS(405,124,33,[405])",Open@e3bf810,none,He-Wu Thm 3.2: n=91; p=7; m=5; 
 N45786,"SDS(405,125,1,[3,3,3,15])",Open@e3bf810,open,,,
 N45787,"SDS(405,125,1,[3,3,45])",Open@e3bf810,open,,,
 N45788,"SDS(405,125,1,[3,135])",Open@e3bf810,none,"A7 (C10, C10 (I13)); CosetRows Part68",SignedDifferenceSets.CosetRows.n45788_not_hasSDS,
-N45789,"SDS(405,125,1,[9,45])",Open@e3bf810,open,,,
+N45789,"SDS(405,125,1,[9,45])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part22.lean",SignedDifferenceSets.OrbitImageRows.Part22.N45789.not_hasSDS,
 N45790,"SDS(405,125,1,[405])",Open@e3bf810,none,C27; UnramifiedRows,SignedDifferenceSets.unramifiedRows3_not_hasSDS,Z30
 N45791,"SDS(405,132,8,[3,3,3,15])",Open@e3bf810,open,,,
 N45792,"SDS(405,132,8,[3,3,45])",Open@e3bf810,open,,,
 N45793,"SDS(405,132,8,[3,135])",Open@e3bf810,none,"A7 (C10, C10 (I13)); CosetRows Part63",SignedDifferenceSets.CosetRows.n45793_not_hasSDS,
-N45794,"SDS(405,132,8,[9,45])",Open@e3bf810,open,,,
+N45794,"SDS(405,132,8,[9,45])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part13.lean",SignedDifferenceSets.OrbitImageRows.Part13.N45794.not_hasSDS,
 N45795,"SDS(405,132,8,[405])",Open@e3bf810,none,C27; UnramifiedRows,SignedDifferenceSets.unramifiedRows3_not_hasSDS,Z30
 N45796,"SDS(405,137,22,[3,3,3,15])",Open@e3bf810,none,He-Wu Thm 3.2: n=115; p=5; m=3; j=1,,
 N45797,"SDS(405,137,22,[3,3,45])",Open@e3bf810,none,He-Wu Thm 3.2: n=115; p=5; m=3; j=1,,
@@ -45811,7 +45811,7 @@ N45809,"SDS(405,148,4,[9,45])",Open@e3bf810,none,C13; SelfConjugacyRows part08,S
 N45810,"SDS(405,148,4,[405])",Open@e3bf810,none,C13; SelfConjugacyRows part08,SignedDifferenceSets.SelfConjugacyRows.part08_not_hasSDS,Z9
 N45811,"SDS(405,153,2,[3,3,3,15])",Open@e3bf810,open,,,
 N45812,"SDS(405,153,2,[3,3,45])",Open@e3bf810,open,,,
-N45813,"SDS(405,153,2,[3,135])",Open@e3bf810,open,,,
+N45813,"SDS(405,153,2,[3,135])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part08.lean",SignedDifferenceSets.OrbitImageRows.Part08.N45813.not_hasSDS,
 N45814,"SDS(405,153,2,[9,45])",Open@e3bf810,open,,,
 N45815,"SDS(405,153,2,[405])",Open@e3bf810,none,C27; UnramifiedRows,SignedDifferenceSets.unramifiedRows3_not_hasSDS,Z30
 N45816,"SDS(405,157,3,[3,3,3,15])",Open@e3bf810,none,He-Wu Thm 3.2: n=154; p=2; m=3; j=1,,
@@ -45961,7 +45961,7 @@ N45959,"SDS(405,221,77,[9,45])",Open@e3bf810,none,C13; SelfConjugacyRows part08,
 N45960,"SDS(405,221,77,[405])",Open@e3bf810,none,C13; SelfConjugacyRows part08,SignedDifferenceSets.SelfConjugacyRows.part08_not_hasSDS,Z9
 N45961,"SDS(405,224,13,[3,3,3,15])",Open@e3bf810,open,,,
 N45962,"SDS(405,224,13,[3,3,45])",Open@e3bf810,open,,,
-N45963,"SDS(405,224,13,[3,135])",Open@e3bf810,open,,,
+N45963,"SDS(405,224,13,[3,135])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part25.lean",SignedDifferenceSets.OrbitImageRows.Part25.N45963.not_hasSDS,
 N45964,"SDS(405,224,13,[9,45])",Open@e3bf810,open,,,
 N45965,"SDS(405,224,13,[405])",Open@e3bf810,none,C27; UnramifiedRows,SignedDifferenceSets.unramifiedRows4_not_hasSDS,Z30
 N45966,"SDS(405,224,40,[3,3,3,15])",Open@e3bf810,none,He-Wu Thm 3.2: n=184; p=2; m=3; j=1,,
@@ -46086,7 +46086,7 @@ N46084,"SDS(405,281,2,[9,45])",Open@e3bf810,open,,,
 N46085,"SDS(405,281,2,[405])",Open@e3bf810,none,C21; MaRows part05,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05,Z24
 N46086,"SDS(405,281,70,[3,3,3,15])",Open@e3bf810,open,,,
 N46087,"SDS(405,281,70,[3,3,45])",Open@e3bf810,open,,,
-N46088,"SDS(405,281,70,[3,135])",Open@e3bf810,open,,,
+N46088,"SDS(405,281,70,[3,135])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part25.lean",SignedDifferenceSets.OrbitImageRows.Part25.N46088.not_hasSDS,
 N46089,"SDS(405,281,70,[9,45])",Open@e3bf810,open,,,
 N46090,"SDS(405,281,70,[405])",Open@e3bf810,none,C27; UnramifiedRows,SignedDifferenceSets.unramifiedRows4_not_hasSDS,Z30
 N46091,"SDS(405,281,136,[3,3,3,15])",Open@e3bf810,none,He-Wu Thm 3.2: n=145; p=5; m=3; j=1,,
@@ -46246,7 +46246,7 @@ N46244,"SDS(405,320,149,[9,45])",Open@e3bf810,none,He-Wu Thm 3.2: n=171; p=19; m
 N46245,"SDS(405,320,149,[405])",Open@e3bf810,none,He-Wu Thm 3.2: n=171; p=19; m=5; j=1,,
 N46246,"SDS(405,324,83,[3,3,3,15])",Open@e3bf810,open,,,
 N46247,"SDS(405,324,83,[3,3,45])",Open@e3bf810,open,,,
-N46248,"SDS(405,324,83,[3,135])",Open@e3bf810,open,,,
+N46248,"SDS(405,324,83,[3,135])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part25.lean",SignedDifferenceSets.OrbitImageRows.Part25.N46248.not_hasSDS,
 N46249,"SDS(405,324,83,[9,45])",Open@e3bf810,open,,,
 N46250,"SDS(405,324,83,[405])",Open@e3bf810,none,C27; UnramifiedRows,SignedDifferenceSets.unramifiedRows4_not_hasSDS,Z30
 N46251,"SDS(405,324,119,[3,3,3,15])",Open@e3bf810,none,He-Wu Thm 3.2: n=205; p=5; m=3; j=1,,
@@ -46356,7 +46356,7 @@ N46354,"SDS(405,348,69,[9,45])",Open@e3bf810,open,,,
 N46355,"SDS(405,348,69,[405])",Open@e3bf810,none,C21; MaRows part05,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05,Z24
 N46356,"SDS(405,348,137,[3,3,3,15])",Open@e3bf810,open,,,
 N46357,"SDS(405,348,137,[3,3,45])",Open@e3bf810,open,,,
-N46358,"SDS(405,348,137,[3,135])",Open@e3bf810,open,,,
+N46358,"SDS(405,348,137,[3,135])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part25.lean",SignedDifferenceSets.OrbitImageRows.Part25.N46358.not_hasSDS,
 N46359,"SDS(405,348,137,[9,45])",Open@e3bf810,open,,,
 N46360,"SDS(405,348,137,[405])",Open@e3bf810,none,C27; UnramifiedRows,SignedDifferenceSets.unramifiedRows4_not_hasSDS,Z30
 N46361,"SDS(405,352,21,[3,3,3,15])",Open@e3bf810,none,"I25 mod-331 split on the quotient ZMod 15 (C3, C24 on H), every branch closed by a verified Fincke-Pohst enumeration (QuotSplit); lean/SignedDifferenceSets/QuotSplitRows/Part28.lean",SignedDifferenceSets.QuotSplitRows.Part28.n46361_not_hasSDS,
@@ -46406,7 +46406,7 @@ N46404,"SDS(405,361,82,[9,45])",Open@e3bf810,open,,,
 N46405,"SDS(405,361,82,[405])",Open@e3bf810,none,C21; MaRows part05,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05,Z24
 N46406,"SDS(405,361,120,[3,3,3,15])",Open@e3bf810,open,,,
 N46407,"SDS(405,361,120,[3,3,45])",Open@e3bf810,open,,,
-N46408,"SDS(405,361,120,[3,135])",Open@e3bf810,open,,,
+N46408,"SDS(405,361,120,[3,135])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part25.lean",SignedDifferenceSets.OrbitImageRows.Part25.N46408.not_hasSDS,
 N46409,"SDS(405,361,120,[9,45])",Open@e3bf810,open,,,
 N46410,"SDS(405,361,120,[405])",Open@e3bf810,none,C27; UnramifiedRows,SignedDifferenceSets.unramifiedRows4_not_hasSDS,Z30
 N46411,"SDS(405,368,8,[3,3,3,15])",Open@e3bf810,none,He-Wu Thm 3.2: n=360; p=2; m=3; j=1,,
@@ -46547,7 +46547,7 @@ N46545,"SDS(405,388,144,[405])",Open@e3bf810,none,C8; ParityRows,SignedDifferenc
 N46546,"SDS(405,388,327,[3,3,3,15])",Open@e3bf810,open,,,
 N46547,"SDS(405,388,327,[3,3,45])",Open@e3bf810,open,,,
 N46548,"SDS(405,388,327,[3,135])",Open@e3bf810,none,"A7 (C10, C16); CosetRows Part01",SignedDifferenceSets.CosetRows.n46548_not_hasSDS,Z28
-N46549,"SDS(405,388,327,[9,45])",Open@e3bf810,open,,,
+N46549,"SDS(405,388,327,[9,45])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part31.lean",SignedDifferenceSets.OrbitImageRows.Part31.N46549.not_hasSDS,
 N46550,"SDS(405,388,327,[405])",Open@e3bf810,none,"A7 (C10, C16); CosetRows Part01",SignedDifferenceSets.CosetRows.n46550_not_hasSDS,Z28
 N46551,"SDS(405,400,81,[3,3,3,15])",Open@e3bf810,none,He-Wu Thm 3.2: n=319; p=11; m=3; j=1,,
 N46552,"SDS(405,400,81,[3,3,45])",Open@e3bf810,none,He-Wu Thm 3.2: n=319; p=11; m=3; j=1,,
@@ -46754,7 +46754,7 @@ N46752,"SDS(407,267,109,[407])",Open@e3bf810,none,He-Wu Thm 3.2: n=158; p=2; m=1
 N46753,"SDS(407,267,157,[407])",Open@e3bf810,none,He-Wu Thm 3.2: n=110; p=2; m=11; j=5,,
 N46754,"SDS(407,268,6,[407])",Open@e3bf810,none,He-Wu Thm 3.2: n=262; p=2; m=11; j=5,,
 N46755,"SDS(407,268,36,[407])",Open@e3bf810,none,He-Wu Thm 3.2: n=232; p=2; m=11; j=5,,
-N46756,"SDS(407,270,1,[407])",Open@e3bf810,open,,,
+N46756,"SDS(407,270,1,[407])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part25.lean",SignedDifferenceSets.OrbitImageRows.Part25.N46756.not_hasSDS,
 N46757,"SDS(407,270,49,[407])",Open@e3bf810,none,He-Wu Thm 3.2: n=221; p=13; m=11; j=5,,
 N46758,"SDS(407,270,171,[407])",Open@e3bf810,none,He-Wu Thm 3.2: n=99; p=11; m=37; j=3,,
 N46759,"SDS(407,274,5,[407])",Open@e3bf810,open,,,
@@ -51034,7 +51034,7 @@ N51032,"SDS(427,313,116,[427])",Open@e3bf810,none,He-Wu Thm 3.2: n=197; p=197; m
 N51033,"SDS(427,316,20,[427])",Open@e3bf810,none,He-Wu Thm 3.2: n=296; p=2; m=61; j=30,,
 N51034,"SDS(427,316,84,[427])",Open@e3bf810,none,He-Wu Thm 3.2: n=232; p=2; m=61; j=30,,
 N51035,"SDS(427,316,130,[427])",Open@e3bf810,none,He-Wu Thm 3.2: n=186; p=2; m=61; j=30,,
-N51036,"SDS(427,321,4,[427])",Open@e3bf810,open,,,
+N51036,"SDS(427,321,4,[427])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part25.lean",SignedDifferenceSets.OrbitImageRows.Part25.N51036.not_hasSDS,
 N51037,"SDS(427,322,3,[427])",Open@e3bf810,none,He-Wu Thm 3.2: n=319; p=11; m=61; j=2,,
 N51038,"SDS(427,322,77,[427])",Open@e3bf810,none,He-Wu Thm 3.2: n=245; p=5; m=7; j=3,,
 N51039,"SDS(427,322,139,[427])",Open@e3bf810,none,He-Wu Thm 3.2: n=183; p=3; m=7; j=3,,
@@ -54414,7 +54414,7 @@ N54412,"SDS(440,433,72,[440])",Open@e3bf810,none,C5; SelfConjugacyRows part10,Si
 N54413,"SDS(440,436,20,[2,2,110])",Open@e3bf810,none,He-Wu Thm 3.2: n=416; p=2; m=5; j=2,,
 N54414,"SDS(440,436,20,[2,220])",Open@e3bf810,none,He-Wu Thm 3.2: n=416; p=2; m=5; j=2,,
 N54415,"SDS(440,436,20,[440])",Open@e3bf810,none,He-Wu Thm 3.2: n=416; p=2; m=5; j=2,,
-N54416,"SDS(441,44,1,[3,147])",Open@e3bf810,open,,,
+N54416,"SDS(441,44,1,[3,147])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part25.lean",SignedDifferenceSets.OrbitImageRows.Part25.N54416.not_hasSDS,
 N54417,"SDS(441,44,1,[7,63])",Open@e3bf810,none,C41 (line tomography on a Z_p × Z_p quotient); TomographyQuotRows,SignedDifferenceSets.TomographyQuotRows.N54417.not_hasSDS,
 N54418,"SDS(441,44,1,[21,21])",Open@e3bf810,open,,,
 N54419,"SDS(441,44,1,[441])",Open@e3bf810,none,C27; UnramifiedRows,SignedDifferenceSets.unramifiedRows4_not_hasSDS,Z30
@@ -54478,7 +54478,7 @@ N54476,"SDS(441,136,1,[3,147])",Open@e3bf810,none,He-Wu Thm 3.2: n=135; p=3; m=7
 N54477,"SDS(441,136,1,[7,63])",Open@e3bf810,none,He-Wu Thm 3.2: n=135; p=3; m=7; j=3,,
 N54478,"SDS(441,136,1,[21,21])",Open@e3bf810,none,He-Wu Thm 3.2: n=135; p=3; m=7; j=3,,
 N54479,"SDS(441,136,1,[441])",Open@e3bf810,none,He-Wu Thm 3.2: n=135; p=3; m=7; j=3,,
-N54480,"SDS(441,136,9,[3,147])",Open@e3bf810,open,,,
+N54480,"SDS(441,136,9,[3,147])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part26.lean",SignedDifferenceSets.OrbitImageRows.Part26.N54480.not_hasSDS,
 N54481,"SDS(441,136,9,[7,63])",Open@e3bf810,open,,,
 N54482,"SDS(441,136,9,[21,21])",Open@e3bf810,open,,,
 N54483,"SDS(441,136,9,[441])",Open@e3bf810,none,C27; UnramifiedRows,SignedDifferenceSets.unramifiedRows4_not_hasSDS,Z30
@@ -54626,7 +54626,7 @@ N54624,"SDS(441,236,1,[3,147])",Open@e3bf810,none,He-Wu Thm 3.2: n=235; p=5; m=3
 N54625,"SDS(441,236,1,[7,63])",Open@e3bf810,none,He-Wu Thm 3.2: n=235; p=5; m=3; j=1,,
 N54626,"SDS(441,236,1,[21,21])",Open@e3bf810,none,He-Wu Thm 3.2: n=235; p=5; m=3; j=1,,
 N54627,"SDS(441,236,1,[441])",Open@e3bf810,none,He-Wu Thm 3.2: n=235; p=5; m=3; j=1,,
-N54628,"SDS(441,236,25,[3,147])",Open@e3bf810,open,,,
+N54628,"SDS(441,236,25,[3,147])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part27.lean",SignedDifferenceSets.OrbitImageRows.Part27.N54628.not_hasSDS,
 N54629,"SDS(441,236,25,[7,63])",Open@e3bf810,open,,,
 N54630,"SDS(441,236,25,[21,21])",Open@e3bf810,open,,,
 N54631,"SDS(441,236,25,[441])",Open@e3bf810,none,C27; UnramifiedRows,SignedDifferenceSets.unramifiedRows4_not_hasSDS,Z30
@@ -55735,7 +55735,7 @@ N55733,"SDS(445,340,69,[445])",Open@e3bf810,none,E10/E11; C15; OrbitSearch,Signe
 N55734,"SDS(445,340,84,[445])",Open@e3bf810,none,E10/E11; I13 (C9 for every n); OrbitSearchWitt Part54,SignedDifferenceSets.OrbitRows.n55734_not_hasSDS,Z27
 N55735,"SDS(445,340,140,[445])",Open@e3bf810,none,He-Wu Thm 3.2: n=200; p=2; m=5; j=2,,
 N55736,"SDS(445,340,161,[445])",Open@e3bf810,none,He-Wu Thm 3.2: n=179; p=179; m=5; j=1,,
-N55737,"SDS(445,345,14,[445])",Open@e3bf810,open,,,
+N55737,"SDS(445,345,14,[445])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part27.lean",SignedDifferenceSets.OrbitImageRows.Part27.N55737.not_hasSDS,
 N55738,"SDS(445,345,44,[445])",Open@e3bf810,none,He-Wu Thm 3.2: n=301; p=7; m=5; j=2,,
 N55739,"SDS(445,345,206,[445])",Open@e3bf810,none,He-Wu Thm 3.2: n=139; p=139; m=5; j=1,,
 N55740,"SDS(445,349,3,[445])",Open@e3bf810,none,He-Wu Thm 3.2: n=346; p=2; m=5; j=2,,
@@ -63230,7 +63230,7 @@ N63228,"SDS(475,115,11,[475])",Open@e3bf810,none,He-Wu Thm 3.2: n=104; p=2; m=5;
 N63229,"SDS(475,115,15,[5,95])",Open@e3bf810,open,,,
 N63230,"SDS(475,115,15,[475])",Open@e3bf810,open,,,
 N63231,"SDS(475,117,18,[5,95])",Open@e3bf810,open,,,
-N63232,"SDS(475,117,18,[475])",Open@e3bf810,open,,,
+N63232,"SDS(475,117,18,[475])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part26.lean",SignedDifferenceSets.OrbitImageRows.Part26.N63232.not_hasSDS,
 N63233,"SDS(475,123,23,[5,95])",Open@e3bf810,open,,,
 N63234,"SDS(475,123,23,[475])",Open@e3bf810,none,"C33 (Ma's lemma at its edge, p ∤ λc); MaEdgeRows",SignedDifferenceSets.MaEdgeRows.n63234_not_hasSDS,
 N63235,"SDS(475,124,20,[5,95])",Open@e3bf810,none,He-Wu Thm 3.2: n=104; p=2; m=5; j=2,,
@@ -63335,7 +63335,7 @@ N63333,"SDS(475,253,14,[5,95])",Open@e3bf810,none,He-Wu Thm 3.2: n=239; p=239; m
 N63334,"SDS(475,253,14,[475])",Open@e3bf810,none,He-Wu Thm 3.2: n=239; p=239; m=5; j=1,,
 N63335,"SDS(475,253,114,[5,95])",Open@e3bf810,none,He-Wu Thm 3.2: n=139; p=139; m=5; j=1,,
 N63336,"SDS(475,253,114,[475])",Open@e3bf810,none,He-Wu Thm 3.2: n=139; p=139; m=5; j=1,,
-N63337,"SDS(475,253,122,[5,95])",Open@e3bf810,open,,,
+N63337,"SDS(475,253,122,[5,95])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part25.lean",SignedDifferenceSets.OrbitImageRows.Part25.N63337.not_hasSDS,
 N63338,"SDS(475,253,122,[475])",Open@e3bf810,none,C27; UnramifiedRows,SignedDifferenceSets.unramifiedRows5_not_hasSDS,Z30
 N63339,"SDS(475,255,1,[5,95])",Open@e3bf810,none,He-Wu Thm 3.2: n=254; p=2; m=5; j=2,,
 N63340,"SDS(475,255,1,[475])",Open@e3bf810,none,He-Wu Thm 3.2: n=254; p=2; m=5; j=2,,
@@ -63540,7 +63540,7 @@ N63538,"SDS(475,406,105,[475])",Open@e3bf810,none,He-Wu Thm 3.2: n=301; p=7; m=5
 N63539,"SDS(475,406,131,[5,95])",Open@e3bf810,open,,,
 N63540,"SDS(475,406,131,[475])",Open@e3bf810,none,"C33 (Ma's lemma at its edge, p ∤ λc); MaEdgeRows; also C32 (field descent, one step at an odd prime); FieldDescentRows",SignedDifferenceSets.MaEdgeRows.n63540_not_hasSDS,
 N63541,"SDS(475,406,307,[5,95])",Open@e3bf810,open,,,
-N63542,"SDS(475,406,307,[475])",Open@e3bf810,open,,,
+N63542,"SDS(475,406,307,[475])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part26.lean",SignedDifferenceSets.OrbitImageRows.Part26.N63542.not_hasSDS,
 N63543,"SDS(475,408,4,[5,95])",Open@e3bf810,open,,,
 N63544,"SDS(475,408,4,[475])",Open@e3bf810,open,,,
 N63545,"SDS(475,411,11,[5,95])",Open@e3bf810,open,,,
@@ -63991,8 +63991,8 @@ N63989,"SDS(477,253,93,[3,159])",Open@e3bf810,none,He-Wu Thm 3.2: n=160; p=2; m=
 N63990,"SDS(477,253,93,[477])",Open@e3bf810,none,He-Wu Thm 3.2: n=160; p=2; m=3; j=1,,
 N63991,"SDS(477,256,15,[3,159])",Open@e3bf810,none,He-Wu Thm 3.2: n=241; p=241; m=53; j=13,,
 N63992,"SDS(477,256,15,[477])",Open@e3bf810,none,He-Wu Thm 3.2: n=241; p=241; m=53; j=13,,
-N63993,"SDS(477,256,48,[3,159])",Open@e3bf810,open,,,
-N63994,"SDS(477,256,48,[477])",Open@e3bf810,open,,,
+N63993,"SDS(477,256,48,[3,159])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part25.lean",SignedDifferenceSets.OrbitImageRows.Part25.N63993.not_hasSDS,
+N63994,"SDS(477,256,48,[477])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part25.lean",SignedDifferenceSets.OrbitImageRows.Part25.N63994.not_hasSDS,
 N63995,"SDS(477,256,103,[3,159])",Open@e3bf810,none,He-Wu Thm 3.2: n=153; p=17; m=3; j=1,,
 N63996,"SDS(477,256,103,[477])",Open@e3bf810,none,He-Wu Thm 3.2: n=153; p=17; m=3; j=1,,
 N63997,"SDS(477,256,135,[3,159])",Open@e3bf810,none,C5; SelfConjugacyRows part11,SignedDifferenceSets.SelfConjugacyRows.part11_not_hasSDS,Z8
@@ -65535,7 +65535,7 @@ N65533,"SDS(483,212,22,[483])",Open@e3bf810,none,He-Wu Thm 3.2: n=190; p=2; m=3;
 N65534,"SDS(483,214,45,[483])",Open@e3bf810,none,"R73 L2 rule 1 (orbit-count lift): C9 multiplier-fixed translate, rigid image on a self-conjugate quotient (C54), orbit-size tables of the fibres, weights add to k and squares to q^2+lam c' (C3); knapsack over the M-classes misses (q^2+lam c', k) for every sign and fixed point (OrbitFibres.rowCheck); lean/SignedDifferenceSets/OrbitFibreRows/Part12.lean",SignedDifferenceSets.OrbitFibreRows.Part12.N65534.not_hasSDS,
 N65535,"SDS(483,216,54,[483])",Open@e3bf810,none,He-Wu Thm 3.2: n=162; p=2; m=3; j=1,,
 N65536,"SDS(483,217,52,[483])",Open@e3bf810,none,He-Wu Thm 3.2: n=165; p=3; m=7; j=3,,
-N65537,"SDS(483,221,10,[483])",Open@e3bf810,open,,,
+N65537,"SDS(483,221,10,[483])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part25.lean",SignedDifferenceSets.OrbitImageRows.Part25.N65537.not_hasSDS,
 N65538,"SDS(483,223,33,[483])",Open@e3bf810,none,He-Wu Thm 3.2: n=190; p=2; m=3; j=1,,
 N65539,"SDS(483,226,7,[483])",Open@e3bf810,none,He-Wu Thm 3.2: n=219; p=3; m=7; j=3,,
 N65540,"SDS(483,229,66,[483])",Open@e3bf810,none,"A4 single empty character list, M prime to n: C10 (C16, n prime) + coset search on ZMod M (H134); A4Rows Part01",SignedDifferenceSets.A4Rows.n65540_not_hasSDS,
@@ -65709,13 +65709,13 @@ N65707,"SDS(483,466,105,[483])",Open@e3bf810,none,C5; SelfConjugacyRows part12,S
 N65708,"SDS(483,466,135,[483])",Open@e3bf810,none,"A4 single empty character list, M prime to n: C10 (C16, n prime) + coset search on ZMod M (H134); A4Rows Part01",SignedDifferenceSets.A4Rows.n65708_not_hasSDS,
 N65709,"SDS(483,467,67,[483])",Open@e3bf810,none,C5; SelfConjugacyRows part12,SignedDifferenceSets.SelfConjugacyRows.part12_not_hasSDS,Z8
 N65710,"SDS(483,467,187,[483])",Open@e3bf810,none,He-Wu Thm 3.2: n=280; p=2; m=3; j=1,,
-N65711,"SDS(483,470,7,[483])",Open@e3bf810,open,,,
+N65711,"SDS(483,470,7,[483])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part26.lean",SignedDifferenceSets.OrbitImageRows.Part26.N65711.not_hasSDS,
 N65712,"SDS(483,470,365,[483])",Open@e3bf810,none,He-Wu Thm 3.2: n=105; p=3; m=7; j=3,,
 N65713,"SDS(483,472,6,[483])",Open@e3bf810,none,He-Wu Thm 3.2: n=466; p=2; m=3; j=1,,
 N65714,"SDS(483,472,372,[483])",Open@e3bf810,none,C5; SelfConjugacyRows part12,SignedDifferenceSets.SelfConjugacyRows.part12_not_hasSDS,Z8
 N65715,"SDS(483,473,4,[483])",Open@e3bf810,none,He-Wu Thm 3.2: n=469; p=7; m=23; j=11,,
 N65716,"SDS(483,473,388,[483])",Open@e3bf810,none,He-Wu Thm 3.2: n=85; p=5; m=3; j=1,,
-N65717,"SDS(483,474,11,[483])",Open@e3bf810,open,,,
+N65717,"SDS(483,474,11,[483])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part26.lean",SignedDifferenceSets.OrbitImageRows.Part26.N65717.not_hasSDS,
 N65718,"SDS(483,474,341,[483])",Open@e3bf810,none,He-Wu Thm 3.2: n=133; p=7; m=23; j=11,,
 N65719,"SDS(483,476,82,[483])",Open@e3bf810,none,He-Wu Thm 3.2: n=394; p=2; m=3; j=1,,
 N65720,"SDS(483,476,164,[483])",Open@e3bf810,none,He-Wu Thm 3.2: n=312; p=2; m=3; j=1,,
@@ -69020,7 +69020,7 @@ N69018,"SDS(495,159,15,[495])",Open@e3bf810,open,,,
 N69019,"SDS(495,168,2,[3,165])",Open@e3bf810,none,He-Wu Thm 3.2: n=166; p=2; m=3; j=1,,
 N69020,"SDS(495,168,2,[495])",Open@e3bf810,none,He-Wu Thm 3.2: n=166; p=2; m=3; j=1,,
 N69021,"SDS(495,168,44,[3,165])",Open@e3bf810,open,,,
-N69022,"SDS(495,168,44,[495])",Open@e3bf810,open,,,
+N69022,"SDS(495,168,44,[495])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part26.lean",SignedDifferenceSets.OrbitImageRows.Part26.N69022.not_hasSDS,
 N69023,"SDS(495,172,6,[3,165])",Open@e3bf810,none,He-Wu Thm 3.2: n=166; p=2; m=3; j=1,,
 N69024,"SDS(495,172,6,[495])",Open@e3bf810,none,He-Wu Thm 3.2: n=166; p=2; m=3; j=1,,
 N69025,"SDS(495,172,36,[3,165])",Open@e3bf810,none,He-Wu Thm 3.2: n=136; p=2; m=3; j=1,,
@@ -69042,11 +69042,11 @@ N69040,"SDS(495,196,16,[495])",Open@e3bf810,none,He-Wu Thm 3.2: n=180; p=5; m=3;
 N69041,"SDS(495,199,3,[3,165])",Open@e3bf810,open,,,
 N69042,"SDS(495,199,3,[495])",Open@e3bf810,none,C25 (A7 with self-conjugate primes); CosetRows Part97,SignedDifferenceSets.CosetRows.n69042_not_hasSDS,Z31
 N69043,"SDS(495,199,75,[3,165])",Open@e3bf810,open,,,
-N69044,"SDS(495,199,75,[495])",Open@e3bf810,open,,,
+N69044,"SDS(495,199,75,[495])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part26.lean",SignedDifferenceSets.OrbitImageRows.Part26.N69044.not_hasSDS,
 N69045,"SDS(495,207,63,[3,165])",Open@e3bf810,none,C13; SelfConjugacyRows part12,SignedDifferenceSets.SelfConjugacyRows.part12_not_hasSDS,Z9
 N69046,"SDS(495,207,63,[495])",Open@e3bf810,none,C13; SelfConjugacyRows part12,SignedDifferenceSets.SelfConjugacyRows.part12_not_hasSDS,Z9
 N69047,"SDS(495,207,83,[3,165])",Open@e3bf810,open,,,
-N69048,"SDS(495,207,83,[495])",Open@e3bf810,open,,,
+N69048,"SDS(495,207,83,[495])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part26.lean",SignedDifferenceSets.OrbitImageRows.Part26.N69048.not_hasSDS,
 N69049,"SDS(495,218,19,[3,165])",Open@e3bf810,none,He-Wu Thm 3.2: n=199; p=199; m=5; j=1,,
 N69050,"SDS(495,218,19,[495])",Open@e3bf810,none,He-Wu Thm 3.2: n=199; p=199; m=5; j=1,,
 N69051,"SDS(495,218,37,[3,165])",Open@e3bf810,open,,,
@@ -69146,7 +69146,7 @@ N69144,"SDS(495,296,116,[495])",Open@e3bf810,none,He-Wu Thm 3.2: n=180; p=5; m=3
 N69145,"SDS(495,296,130,[3,165])",Open@e3bf810,none,He-Wu Thm 3.2: n=166; p=2; m=3; j=1,,
 N69146,"SDS(495,296,130,[495])",Open@e3bf810,none,He-Wu Thm 3.2: n=166; p=2; m=3; j=1,,
 N69147,"SDS(495,296,172,[3,165])",Open@e3bf810,open,,,
-N69148,"SDS(495,296,172,[495])",Open@e3bf810,open,,,
+N69148,"SDS(495,296,172,[495])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part26.lean",SignedDifferenceSets.OrbitImageRows.Part26.N69148.not_hasSDS,
 N69149,"SDS(495,302,13,[3,165])",Open@e3bf810,none,C5; SelfConjugacyRows part12,SignedDifferenceSets.SelfConjugacyRows.part12_not_hasSDS,Z8
 N69150,"SDS(495,302,13,[495])",Open@e3bf810,none,C5; SelfConjugacyRows part12,SignedDifferenceSets.SelfConjugacyRows.part12_not_hasSDS,Z8
 N69151,"SDS(495,302,23,[3,165])",Open@e3bf810,open,,,
@@ -69156,7 +69156,7 @@ N69154,"SDS(495,308,2,[495])",Open@e3bf810,none,He-Wu Thm 3.2: n=306; p=2; m=3; 
 N69155,"SDS(495,308,74,[3,165])",Open@e3bf810,none,He-Wu Thm 3.2: n=234; p=2; m=3; j=1,,
 N69156,"SDS(495,308,74,[495])",Open@e3bf810,none,He-Wu Thm 3.2: n=234; p=2; m=3; j=1,,
 N69157,"SDS(495,308,184,[3,165])",Open@e3bf810,open,,,
-N69158,"SDS(495,308,184,[495])",Open@e3bf810,open,,,
+N69158,"SDS(495,308,184,[495])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part26.lean",SignedDifferenceSets.OrbitImageRows.Part26.N69158.not_hasSDS,
 N69159,"SDS(495,309,14,[3,165])",Open@e3bf810,none,He-Wu Thm 3.2: n=295; p=5; m=3; j=1,,
 N69160,"SDS(495,309,14,[495])",Open@e3bf810,none,He-Wu Thm 3.2: n=295; p=5; m=3; j=1,,
 N69161,"SDS(495,309,30,[3,165])",Open@e3bf810,open,,,
@@ -69232,7 +69232,7 @@ N69230,"SDS(495,367,3,[495])",Open@e3bf810,none,He-Wu Thm 3.2: n=364; p=7; m=5; 
 N69231,"SDS(495,367,43,[3,165])",Open@e3bf810,none,C20; EisensteinCharsRows 3,SignedDifferenceSets.eisensteinCharsRows3_not_hasSDS,Z19
 N69232,"SDS(495,367,43,[495])",Open@e3bf810,none,C22; SylowRows chunk 6,SignedDifferenceSets.sylowRows6_not_hasSDS,Z25
 N69233,"SDS(495,367,243,[3,165])",Open@e3bf810,open,,,
-N69234,"SDS(495,367,243,[495])",Open@e3bf810,open,,,
+N69234,"SDS(495,367,243,[495])",Open@e3bf810,none,"R81 rule F2 (orbit fibres on an enumerated image): C9 multiplier-fixed translate (t generates M), coset sums and weights on a chain of coordinate quotients; per coset the F1 table of its t-cycle pieces, weights add to k, squares and correlations (C3), coarse fibre sums; no image survives the last level (OrbitImage.f2Check); lean/SignedDifferenceSets/OrbitImageRows/Part26.lean",SignedDifferenceSets.OrbitImageRows.Part26.N69234.not_hasSDS,
 N69235,"SDS(495,368,22,[3,165])",Open@e3bf810,none,He-Wu Thm 3.2: n=346; p=2; m=3; j=1,,
 N69236,"SDS(495,368,22,[495])",Open@e3bf810,none,He-Wu Thm 3.2: n=346; p=2; m=3; j=1,,
 N69237,"SDS(495,368,112,[3,165])",Open@e3bf810,none,C5; SelfConjugacyRows part12,SignedDifferenceSets.SelfConjugacyRows.part12_not_hasSDS,Z8

@@ -2,6 +2,7 @@
 
 ## 2026-11-22
 
+- R83 (L2 round 2) recorded: SURVIVES. C78 (orbit fibres on an enumerated image, L1 round 2) verified; 153 rows settled `none`; 24 undecided rows wait for the user. Table 94.18%.
 - C77 (Tan 2018 Thm 3.4 at prime order p, V = ZMod r) verified in Lean; no rows yet.
 - C76 (integer channels) verified; 3 rows settled `none`. KleinJoinRows kept out of the root until the g2b driver reports clean (Part02 failed in the root build). Table 93.96%.
 - C75 (coset ownership, G1e) verified; 6 rows settled `none`; 2 undecided wait for the user. Agent started on Tan 2018 Thm 3.4 at general order (blocks the join/channel cluster). Table 93.96%.

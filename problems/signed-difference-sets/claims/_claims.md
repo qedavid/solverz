@@ -78,3 +78,4 @@
 | [C75](C75.md) | Coset ownership on (Z_p × Z_p) × W: pigeonhole over directions, or p² ∣ k | C3, C21, C64 | verified | `not_hasSDS_pigeon`, `not_hasSDS_of_not_dvd` | — |
 | [C76](C76.md) | Integer channels on ZMod (p·w): a sign-fixed inertia translate forces (p − 1)·n ≤ 4(p − 1)·w | C3, C51, C56, C72 | verified | `not_hasSDS_of_channelRow` | — |
 | [C77](C77.md) | Tan 2018 Thm 3.4 in channel form at prime order p (V = ZMod r, r prime) | C3, C51 | verified | `IsSDS.exists_channel_shift`, `IsSDS.shiftProfile` | — |
+| [C78](C78.md) | Orbit fibres on an enumerated image (F2): a chain of quotients with signed orbit-size tables | C3, C9, C10, C67 | verified | `OrbitImage.not_hasSDS_of_f2Row` | — |
