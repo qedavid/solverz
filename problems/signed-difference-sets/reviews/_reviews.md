@@ -84,3 +84,4 @@ The refuter's reports that statuses here rest on, oldest first.
 | [R79](R79.md) | The G7 line budgets on a Z_3 × Z_3 Sylow part (S8′) and B1 | SURVIVES (14 open rows incl. 7 undecided; B1: N25249, N57503) | 2026-11-22 |
 | [R80](R80.md) | The G2 round-2 angles: halving, the Z4 defect test, centre values | SURVIVES for all kills (70 of 281, 20 new); Angle 2's derivations repaired; general clause unproven | 2026-11-22 |
 | [R81](R81.md) | Orbit fibres on an enumerated image, and inner correlations (L1 round 2) | SURVIVES (209 kills + 45 undecided; any subgroup K) | 2026-11-22 |
+| [R82](R82.md) | The G1e round-2 angles (rule T, lock, reduction relation, coset ownership) | SURVIVES (55 rows incl. 4 undecided; centre hypothesis for T; T1 is Tan Thm 3.4) | 2026-11-22 |
