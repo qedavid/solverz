@@ -69,3 +69,4 @@
 | [C66](C66.md) | The fixed-subgroup congruences: D restricted to Fix(t) has weight ≡ k, sum ≡ ±s, autocorrelations ≡ λ mod the orbit gcd | C1, C9 | verified | `FixedSub.not_hasSDS_of_fixedSubRow` | — |
 | [C67](C67.md) | Orbit fibres on the rigid image: squares and weights per multiplier class leave no admissible coset data | C3, C9, C54 | verified | `OrbitFibres.not_hasSDS_of_row` | — |
 | [C68](C68.md) | Edge splitting at Ma's edge for a non-cyclic Sylow 2-subgroup (D = P·Z + (1 − h)·T), and the k = v − 1 parity rules | C3, C21, C57 | verified | `EdgeCert.not_hasSDS`, `BlockCert.not_hasSDS`, `not_hasSDS_of_d2` | — |
+| [C69](C69.md) | The slice lemma for p ∥ n on Z_p × V, and rule P (p ≥ v/p + 2 leaves no SDS) | C3 | verified | `Slice.not_hasSDS_of_large_prime` | — |
