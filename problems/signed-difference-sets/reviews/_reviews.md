@@ -83,3 +83,4 @@ The refuter's reports that statuses here rest on, oldest first.
 | [R78](R78.md) | The G4/G5 family: confinement and integer channels | SURVIVES (24 + 26; F = 4 for odd v₂(n)) | 2026-11-21 |
 | [R79](R79.md) | The G7 line budgets on a Z_3 × Z_3 Sylow part (S8′) and B1 | SURVIVES (14 open rows incl. 7 undecided; B1: N25249, N57503) | 2026-11-22 |
 | [R80](R80.md) | The G2 round-2 angles: halving, the Z4 defect test, centre values | SURVIVES for all kills (70 of 281, 20 new); Angle 2's derivations repaired; general clause unproven | 2026-11-22 |
+| [R81](R81.md) | Orbit fibres on an enumerated image, and inner correlations (L1 round 2) | SURVIVES (209 kills + 45 undecided; any subgroup K) | 2026-11-22 |
