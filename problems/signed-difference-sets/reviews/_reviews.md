@@ -86,3 +86,4 @@ The refuter's reports that statuses here rest on, oldest first.
 | [R81](R81.md) | Orbit fibres on an enumerated image, and inner correlations (L1 round 2) | SURVIVES (209 kills + 45 undecided; any subgroup K) | 2026-11-22 |
 | [R82](R82.md) | The G1e round-2 angles (rule T, lock, reduction relation, coset ownership) | SURVIVES (55 rows incl. 4 undecided; centre hypothesis for T; T1 is Tan Thm 3.4) | 2026-11-22 |
 | [R83](R83.md) | The L2 round-2 angles: cross-link on Fix(t), three channel types over a rigid 2-group | SURVIVES (32 + 32 rows; thresholds exact; Z₂⁴ case measured) | 2026-11-22 |
+| [R84](R84.md) | The join ideator's angles: rule T on any Z_p × Z_r quotient, the centre dichotomy | SURVIVES (≈ 30 rule-T rows, 12 dichotomy rows; q·B ≤ 2c) | 2026-11-22 |

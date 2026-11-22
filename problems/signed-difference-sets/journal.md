@@ -1,5 +1,9 @@
 # Journal
 
+## 2026-11-23
+
+- C79 (rule T, dead triples) verified; 32 rows settled `none`. R84 (the join ideator's angles) recorded: SURVIVES. Table 94.22%.
+
 ## 2026-11-22
 
 - R83 (L2 round 2) recorded: SURVIVES. C78 (orbit fibres on an enumerated image, L1 round 2) verified; 153 rows settled `none`; 24 undecided rows wait for the user. Table 94.18%.
