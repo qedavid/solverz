@@ -81,3 +81,4 @@ The refuter's reports that statuses here rest on, oldest first.
 | [R76](R76.md) | The G6 family angles A, C, D | SURVIVES (27 + 6 + 6 scope rows, 19 undecided; constructed n = 144 control passes) | 2026-11-21 |
 | [R77](R77.md) | The G3 family: slice lemma, rules P, W, B, ramified multiplier R | SURVIVES (102 + 46 undecided + 3 G7) | 2026-11-21 |
 | [R78](R78.md) | The G4/G5 family: confinement and integer channels | SURVIVES (24 + 26; F = 4 for odd v₂(n)) | 2026-11-21 |
+| [R79](R79.md) | The G7 line budgets on a Z_3 × Z_3 Sylow part (S8′) and B1 | SURVIVES (14 open rows incl. 7 undecided; B1: N25249, N57503) | 2026-11-22 |
