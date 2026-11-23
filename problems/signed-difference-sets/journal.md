@@ -2,6 +2,7 @@
 
 ## 2026-11-23
 
+- 15:43 C91 (Rule Q) verified; 24 rows settled `none`; 51 undecided rows and the sets N31751, N31757 (C₇³, Lean-checked) kept for the user. Table 94.58%.
 - 13:49 C89 (Rule E) and C90 (order-8 join on Z2³) verified; 34 rows settled `none` (4 undecided kept for the user). Table 94.55%.
 - 13:39 C88 (Arasu–Ma 2001 in SDS form, cyclic) verified; 6 rows settled `none`. Table 94.50%.
 - 12:56 KleinJoinRows Parts 01–04, 09–11 (C74 Klein join) in the root; 23 G2 rows settled `none`. Table 94.49%.

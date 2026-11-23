@@ -91,3 +91,4 @@
 | [C88](C88.md) | Arasu–Ma 2001 in SDS form on cyclic Z_p × Z_w | C3, C9, C10, C53, C82 | verified | `not_hasSDS_of_a1Row` | Arasu–Ma 2001 |
 | [C89](C89.md) | Rule E: even contraction on Z2 × Z2 × V, rigid form | C3, C26, C54 | verified | `RuleECert.not_hasSDS` | — |
 | [C90](C90.md) | The order-8 join on Z2³ | C3, C10, C74, C77 | verified | `not_hasSDS_of_klein3Row` | — |
+| [C91](C91.md) | Rule Q: pair count over a subgroup with multiplier classes | C3, C9, C72, C73 | verified | `not_hasSDS_of_qRow` | — |
