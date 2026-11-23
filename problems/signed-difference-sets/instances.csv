@@ -12602,8 +12602,8 @@ N12600,"SDS(225,144,20,[5,45])",Open@e3bf810,open,,,
 N12601,"SDS(225,144,20,[15,15])",Open@e3bf810,open,,,
 N12602,"SDS(225,144,20,[225])",Open@e3bf810,none,C27; UnramifiedRows,SignedDifferenceSets.unramifiedRows1_not_hasSDS,Z30
 N12603,"SDS(225,144,44,[3,75])",Open@e3bf810,none,C21; MaRows part02,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02,Z24
-N12604,"SDS(225,144,44,[5,45])",Open@e3bf810,open,,,
-N12605,"SDS(225,144,44,[15,15])",Open@e3bf810,open,,,
+N12604,"SDS(225,144,44,[5,45])",Open@e3bf810,none,"Rule D (R85; contrast round 3): X_0 rigid (C54), each line image on Z_5 rigid with a sign, column types + knapsack over the cosets leave only negative lines, against s/p = m Σε (mod p) (C40); lean/SignedDifferenceSets/RuleDRows/Part01.lean",SignedDifferenceSets.RuleDRows.Part01.n12604_not_hasSDS,
+N12605,"SDS(225,144,44,[15,15])",Open@e3bf810,none,"Rule D (R85; contrast round 3): X_0 rigid (C54), each line image on Z_5 rigid with a sign, column types + knapsack over the cosets leave only negative lines, against s/p = m Σε (mod p) (C40); lean/SignedDifferenceSets/RuleDRows/Part01.lean",SignedDifferenceSets.RuleDRows.Part01.n12605_not_hasSDS,
 N12606,"SDS(225,144,44,[225])",Open@e3bf810,none,C21; MaRows part02,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02,Z24
 N12607,"SDS(225,144,68,[3,75])",Open@e3bf810,none,He-Wu Thm 3.2: n=76; p=19; m=5; j=1,,
 N12608,"SDS(225,144,68,[5,45])",Open@e3bf810,none,He-Wu Thm 3.2: n=76; p=19; m=5; j=1,,
@@ -12702,8 +12702,8 @@ N12700,"SDS(225,193,27,[5,45])",Open@e3bf810,none,He-Wu Thm 3.2: n=166; p=2; m=3
 N12701,"SDS(225,193,27,[15,15])",Open@e3bf810,none,He-Wu Thm 3.2: n=166; p=2; m=3; j=1,,
 N12702,"SDS(225,193,27,[225])",Open@e3bf810,none,He-Wu Thm 3.2: n=166; p=2; m=3; j=1,,
 N12703,"SDS(225,193,93,[3,75])",Open@e3bf810,none,C21; MaRows part02,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02,Z24
-N12704,"SDS(225,193,93,[5,45])",Open@e3bf810,open,,,
-N12705,"SDS(225,193,93,[15,15])",Open@e3bf810,open,,,
+N12704,"SDS(225,193,93,[5,45])",Open@e3bf810,none,"Rule D (R85; contrast round 3): X_0 rigid (C54), each line image on Z_5 rigid with a sign, column types + knapsack over the cosets leave only negative lines, against s/p = m Σε (mod p) (C40); lean/SignedDifferenceSets/RuleDRows/Part01.lean",SignedDifferenceSets.RuleDRows.Part01.n12704_not_hasSDS,
+N12705,"SDS(225,193,93,[15,15])",Open@e3bf810,none,"Rule D (R85; contrast round 3): X_0 rigid (C54), each line image on Z_5 rigid with a sign, column types + knapsack over the cosets leave only negative lines, against s/p = m Σε (mod p) (C40); lean/SignedDifferenceSets/RuleDRows/Part01.lean",SignedDifferenceSets.RuleDRows.Part01.n12705_not_hasSDS,
 N12706,"SDS(225,193,93,[225])",Open@e3bf810,none,C21; MaRows part02,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02,Z24
 N12707,"SDS(225,193,112,[3,75])",Open@e3bf810,none,C14; BoxRows part01,SignedDifferenceSets.BoxRows.part01_not_hasSDS,Z10
 N12708,"SDS(225,193,112,[5,45])",Open@e3bf810,none,C14; BoxRows part01,SignedDifferenceSets.BoxRows.part01_not_hasSDS,Z10
