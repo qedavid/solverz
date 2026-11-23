@@ -339,6 +339,8 @@ public import SignedDifferenceSets.TomographyRows.N3074
 public import SignedDifferenceSets.TomographyRows.N3104
 public import SignedDifferenceSets.Tests.Tomography
 public import SignedDifferenceSets.VectorSearchTree
+public import SignedDifferenceSets.MaTowerRows.Part01
+public import SignedDifferenceSets.SetRows.Part00
 public import SignedDifferenceSets.RuleTQuot
 public import SignedDifferenceSets.Tests.RuleTQuot
 public import SignedDifferenceSets.TanJoinRows.Part01

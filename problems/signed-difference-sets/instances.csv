@@ -210,7 +210,7 @@ N208,"SDS(39,24,2,[39])",No@e3bf810,none,Gordon: Orbit Exhaust,,
 N209,"SDS(39,26,1,[39])",No@e3bf810,none,Gordon: Orbit Exhaust,,
 N210,"SDS(39,28,6,[39])",No@e3bf810,none,Gordon: Orbit Exhaust,,
 N211,"SDS(39,28,12,[39])",No@e3bf810,none,Gordon: Orbit Exhaust,,
-N212,"SDS(39,30,3,[39])",Open@e3bf810,open,,,
+N212,"SDS(39,30,3,[39])",Open@e3bf810,exists,"O108 (set found in the 2026-11-15/17 rounds: join); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N212.hasSDS,
 N213,"SDS(39,30,17,[39])",No@e3bf810,none,Gordon: Orbit Exhaust,,
 N214,"SDS(39,35,5,[39])",No@e3bf810,none,Gordon: Orbit Exhaust,,
 N215,"SDS(39,35,13,[39])",No@e3bf810,none,Gordon: Orbit Exhaust,,
@@ -317,20 +317,20 @@ N315,"SDS(47,39,7,[47])",No@e3bf810,none,Gordon: Orbit Exhaust,,
 N316,"SDS(47,39,15,[47])",Open@e3bf810,none,E10/E11; I13 (C9 for every n); OrbitSearchWitt Part35,SignedDifferenceSets.OrbitRows.n316_not_hasSDS,Z27
 N317,"SDS(47,41,4,[47])",No@e3bf810,none,Gordon: Orbit Exhaust,,
 N318,"SDS(47,41,20,[47])",Open@e3bf810,none,C8; ParityRows,SignedDifferenceSets.ParityRows.parityRows_not_hasSDS,Z11
-N319,"SDS(48,24,8,[2,2,2,6])",Open@e3bf810,open,,,
-N320,"SDS(48,24,8,[2,2,12])",Open@e3bf810,open,,,
+N319,"SDS(48,24,8,[2,2,2,6])",Open@e3bf810,exists,"O109 (set found in the 2026-11-15/17 rounds: join); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N319.hasSDS,
+N320,"SDS(48,24,8,[2,2,12])",Open@e3bf810,exists,"O110 (set found in the 2026-11-15/17 rounds: join); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N320.hasSDS,
 N321,"SDS(48,24,8,[2,24])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 2 cyclic quotients ZMod 8 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part01.lean",SignedDifferenceSets.EdgeSplitRows.n321_not_hasSDS,
-N322,"SDS(48,24,8,[4,12])",Open@e3bf810,open,,,
+N322,"SDS(48,24,8,[4,12])",Open@e3bf810,exists,"O111 (set found in the 2026-11-15/17 rounds: join); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N322.hasSDS,
 N323,"SDS(48,24,8,[48])",Open@e3bf810,none,C21; MaRows part01,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01,Z24
 N324,"SDS(48,27,2,[2,2,2,6])",Open@e3bf810,none,C5; SelfConjugacyRows part01,SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS,Z8
 N325,"SDS(48,27,2,[2,2,12])",Open@e3bf810,none,C5; SelfConjugacyRows part01,SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS,Z8
 N326,"SDS(48,27,2,[2,24])",Open@e3bf810,none,C13; SelfConjugacyRows part01,SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS,Z9
 N327,"SDS(48,27,2,[4,12])",Open@e3bf810,none,C13; SelfConjugacyRows part01,SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS,Z9
 N328,"SDS(48,27,2,[48])",No@e3bf810,none,Gordon: Orbit Exhaust,,
-N329,"SDS(48,32,16,[2,2,2,6])",Open@e3bf810,open,,,
-N330,"SDS(48,32,16,[2,2,12])",Open@e3bf810,open,,,
+N329,"SDS(48,32,16,[2,2,2,6])",Open@e3bf810,exists,"O112 (set found in the 2026-11-15/17 rounds: join); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N329.hasSDS,
+N330,"SDS(48,32,16,[2,2,12])",Open@e3bf810,exists,"O113 (set found in the 2026-11-15/17 rounds: join); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N330.hasSDS,
 N331,"SDS(48,32,16,[2,24])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 2 cyclic quotients ZMod 8 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part01.lean",SignedDifferenceSets.EdgeSplitRows.n331_not_hasSDS,
-N332,"SDS(48,32,16,[4,12])",Open@e3bf810,open,,,
+N332,"SDS(48,32,16,[4,12])",Open@e3bf810,exists,"O114 (set found in the 2026-11-15/17 rounds: join); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N332.hasSDS,
 N333,"SDS(48,32,16,[48])",Open@e3bf810,none,C21; MaRows part01,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01,Z24
 N334,"SDS(48,37,4,[2,2,2,6])",Open@e3bf810,none,He-Wu Thm 3.2: n=33; p=3; m=2; j=1,,
 N335,"SDS(48,37,4,[2,2,12])",Open@e3bf810,none,He-Wu Thm 3.2: n=33; p=3; m=2; j=1,,
@@ -367,7 +367,7 @@ N365,"SDS(49,48,26,[7,7])",Open@e3bf810,none,He-Wu Thm 4.4: h=7; q=7,,
 N366,"SDS(49,48,26,[49])",Open@e3bf810,none,He-Wu Thm 4.4: h=7; q=7,,
 N367,"SDS(50,23,2,[5,10])",Open@e3bf810,none,He-Wu Thm 3.2: n=21; p=3; m=2; j=1,,
 N368,"SDS(50,23,2,[50])",Open@e3bf810,none,He-Wu Thm 3.2: n=21; p=3; m=2; j=1,,
-N369,"SDS(50,29,4,[5,10])",Open@e3bf810,open,,,
+N369,"SDS(50,29,4,[5,10])",Open@e3bf810,exists,"O115 (set found in the 2026-11-15/17 rounds: ant); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N369.hasSDS,
 N370,"SDS(50,29,4,[50])",Open@e3bf810,none,C21; MaRows part01,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01,Z24
 N371,"SDS(50,30,6,[5,10])",Open@e3bf810,none,He-Wu Thm 3.2: n=24; p=2; m=5; j=2,,
 N372,"SDS(50,30,6,[50])",Open@e3bf810,none,He-Wu Thm 3.2: n=24; p=2; m=5; j=2,,
@@ -626,7 +626,7 @@ N624,"SDS(63,35,17,[3,21])",Open@e3bf810,none,He-Wu Thm 3.2: n=18; p=2; m=3; j=1
 N625,"SDS(63,35,17,[63])",Open@e3bf810,none,He-Wu Thm 3.2: n=18; p=2; m=3; j=1,,
 N626,"SDS(63,38,1,[3,21])",Open@e3bf810,open,,,
 N627,"SDS(63,38,1,[63])",Open@e3bf810,open,,,
-N628,"SDS(63,39,3,[3,21])",Open@e3bf810,open,,,
+N628,"SDS(63,39,3,[3,21])",Open@e3bf810,exists,"O116 (set found in the 2026-11-15/17 rounds: join); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N628.hasSDS,
 N629,"SDS(63,39,3,[63])",Open@e3bf810,none,C21; MaRows part01,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01,Z24
 N630,"SDS(63,40,12,[3,21])",Open@e3bf810,none,"G3 rule W (S slice weights vs the contraction to ZMod 7, p ∥ n; R77); G3WRows Part01",SignedDifferenceSets.G3WRows.n630_not_hasSDS,
 N631,"SDS(63,40,12,[63])",Open@e3bf810,none,"G3 rule W (S slice weights vs the contraction to ZMod 7, p ∥ n; R77); G3WRows Part01",SignedDifferenceSets.G3WRows.n631_not_hasSDS,
@@ -660,22 +660,22 @@ N658,"SDS(64,18,2,[2,2,2,2,2,2])",Open@e3bf810,exists,I15; O47,SignedDifferenceS
 N659,"SDS(64,18,2,[2,2,2,2,4])",Open@e3bf810,exists,I15; O48,SignedDifferenceSets.Answer.N659.hasSDS,Z23
 N660,"SDS(64,18,2,[2,2,2,8])",Open@e3bf810,exists,I15; O49,SignedDifferenceSets.Answer.N660.hasSDS,Z23
 N661,"SDS(64,18,2,[2,2,4,4])",Open@e3bf810,exists,I15; O50,SignedDifferenceSets.Answer.N661.hasSDS,Z23
-N662,"SDS(64,18,2,[2,2,16])",Open@e3bf810,open,,,
+N662,"SDS(64,18,2,[2,2,16])",Open@e3bf810,exists,"O117 (set found in the 2026-11-15/17 rounds: ant); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N662.hasSDS,
 N663,"SDS(64,18,2,[2,4,8])",Open@e3bf810,exists,I15; O51,SignedDifferenceSets.Answer.N663.hasSDS,Z23
 N664,"SDS(64,18,2,[2,32])",Open@e3bf810,none,C28; EvenRows,SignedDifferenceSets.EvenRows.n664_not_hasSDS,Z32
 N665,"SDS(64,18,2,[4,4,4])",Open@e3bf810,exists,I15; O52,SignedDifferenceSets.Answer.N665.hasSDS,Z23
-N666,"SDS(64,18,2,[4,16])",Open@e3bf810,open,,,
-N667,"SDS(64,18,2,[8,8])",Open@e3bf810,open,,,
+N666,"SDS(64,18,2,[4,16])",Open@e3bf810,exists,"O118 (set found in the 2026-11-15/17 rounds: ant); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N666.hasSDS,
+N667,"SDS(64,18,2,[8,8])",Open@e3bf810,exists,"O119 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N667.hasSDS,
 N668,"SDS(64,18,2,[64])",Open@e3bf810,none,C21; MaRows part01,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01,Z24
 N669,"SDS(64,22,6,[2,2,2,2,2,2])",Open@e3bf810,exists,He-Wu construction: PCP-type partial difference set,,
-N670,"SDS(64,22,6,[2,2,2,2,4])",Open@e3bf810,open,,,
-N671,"SDS(64,22,6,[2,2,2,8])",Open@e3bf810,open,,,
+N670,"SDS(64,22,6,[2,2,2,2,4])",Open@e3bf810,exists,"O120 (set found in the 2026-11-15/17 rounds: ant); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N670.hasSDS,
+N671,"SDS(64,22,6,[2,2,2,8])",Open@e3bf810,exists,"O121 (set found in the 2026-11-15/17 rounds: ant); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N671.hasSDS,
 N672,"SDS(64,22,6,[2,2,4,4])",Open@e3bf810,exists,refuter; O26,SignedDifferenceSets.Answer.N672.hasSDS,Z14
-N673,"SDS(64,22,6,[2,2,16])",Open@e3bf810,open,,,
-N674,"SDS(64,22,6,[2,4,8])",Open@e3bf810,open,,,
+N673,"SDS(64,22,6,[2,2,16])",Open@e3bf810,exists,"O122 (set found in the 2026-11-15/17 rounds: ant); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N673.hasSDS,
+N674,"SDS(64,22,6,[2,4,8])",Open@e3bf810,exists,"O123 (set found in the 2026-11-15/17 rounds: ant); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N674.hasSDS,
 N675,"SDS(64,22,6,[2,32])",Open@e3bf810,none,C28; EvenRows,SignedDifferenceSets.EvenRows.n675_not_hasSDS,Z32
-N676,"SDS(64,22,6,[4,4,4])",Open@e3bf810,open,,,
-N677,"SDS(64,22,6,[4,16])",Open@e3bf810,open,,,
+N676,"SDS(64,22,6,[4,4,4])",Open@e3bf810,exists,"O124 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N676.hasSDS,
+N677,"SDS(64,22,6,[4,16])",Open@e3bf810,exists,"O125 (set found in the 2026-11-15/17 rounds: ant); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N677.hasSDS,
 N678,"SDS(64,22,6,[8,8])",Open@e3bf810,exists,refuter; O27,SignedDifferenceSets.Answer.N678.hasSDS,Z14
 N679,"SDS(64,22,6,[64])",Open@e3bf810,none,C21; MaRows part01,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01,Z24
 N680,"SDS(64,25,8,[2,2,2,2,2,2])",Open@e3bf810,none,He-Wu Thm 3.2: n=17; p=17; m=2; j=1,,
@@ -731,7 +731,7 @@ N729,"SDS(64,46,10,[2,4,8])",Open@e3bf810,none,C14; BoxRows part01,SignedDiffere
 N730,"SDS(64,46,10,[2,32])",Open@e3bf810,open,,,
 N731,"SDS(64,46,10,[4,4,4])",Open@e3bf810,none,C5; SelfConjugacyRows part01,SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS,Z8
 N732,"SDS(64,46,10,[4,16])",Open@e3bf810,open,,,
-N733,"SDS(64,46,10,[8,8])",Open@e3bf810,open,,,
+N733,"SDS(64,46,10,[8,8])",Open@e3bf810,exists,"O126 (set found in the 2026-11-15/17 rounds: ant); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N733.hasSDS,
 N734,"SDS(64,46,10,[64])",Open@e3bf810,none,C26 (parity of the halved coset sums); DescentRows chunk 1,SignedDifferenceSets.descentRows1_not_hasSDS,Z29
 N735,"SDS(64,46,30,[2,2,2,2,2,2])",Open@e3bf810,exists,other session; O28,SignedDifferenceSets.Answer.N735.hasSDS,Z14
 N736,"SDS(64,46,30,[2,2,2,2,4])",Open@e3bf810,exists,I15; O53,SignedDifferenceSets.Answer.N736.hasSDS,Z23
@@ -741,7 +741,7 @@ N739,"SDS(64,46,30,[2,2,16])",Open@e3bf810,open,,,
 N740,"SDS(64,46,30,[2,4,8])",Open@e3bf810,exists,I15; O55,SignedDifferenceSets.Answer.N740.hasSDS,Z23
 N741,"SDS(64,46,30,[2,32])",Open@e3bf810,none,C28; EvenRows,SignedDifferenceSets.EvenRows.n741_not_hasSDS,Z32
 N742,"SDS(64,46,30,[4,4,4])",Open@e3bf810,exists,I15; O56,SignedDifferenceSets.Answer.N742.hasSDS,Z23
-N743,"SDS(64,46,30,[4,16])",Open@e3bf810,open,,,
+N743,"SDS(64,46,30,[4,16])",Open@e3bf810,exists,"O127 (set found in the 2026-11-15/17 rounds: ant); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N743.hasSDS,
 N744,"SDS(64,46,30,[8,8])",Open@e3bf810,exists,refuter; O30,SignedDifferenceSets.Answer.N744.hasSDS,Z14
 N745,"SDS(64,46,30,[64])",Open@e3bf810,none,C21; MaRows part01,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01,Z24
 N746,"SDS(64,58,22,[2,2,2,2,2,2])",Open@e3bf810,none,C5; SelfConjugacyRows part01,SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS,Z8
@@ -935,10 +935,10 @@ N933,"SDS(72,40,4,[3,24])",Open@e3bf810,exists,I21; O82,SignedDifferenceSets.Ans
 N934,"SDS(72,40,4,[6,12])",Open@e3bf810,exists,I21; O83,SignedDifferenceSets.Answer.N934.hasSDS,
 N935,"SDS(72,40,4,[72])",Open@e3bf810,none,C26 (halved row N171); HalfRows Part01,SignedDifferenceSets.HalfRows.n935_not_hasSDS,Z29
 N936,"SDS(72,48,12,[2,2,18])",Open@e3bf810,none,C21; MaRows part01,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01,Z24
-N937,"SDS(72,48,12,[2,6,6])",Open@e3bf810,open,,,
+N937,"SDS(72,48,12,[2,6,6])",Open@e3bf810,exists,"O128 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N937.hasSDS,
 N938,"SDS(72,48,12,[2,36])",Open@e3bf810,none,C21; MaRows part01,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01,Z24
 N939,"SDS(72,48,12,[3,24])",Open@e3bf810,exists,I21 (twisted doubling of a Menon set); O104,SignedDifferenceSets.Answer.N939.hasSDS,
-N940,"SDS(72,48,12,[6,12])",Open@e3bf810,open,,,
+N940,"SDS(72,48,12,[6,12])",Open@e3bf810,exists,"O129 (set found in the 2026-11-15/17 rounds: ant); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N940.hasSDS,
 N941,"SDS(72,48,12,[72])",Open@e3bf810,none,C26 (halved row off the table); HalfRows Part01,SignedDifferenceSets.HalfRows.n941_not_hasSDS,Z29
 N942,"SDS(72,54,2,[2,2,18])",Open@e3bf810,none,He-Wu Thm 3.2: n=52; p=13; m=2; j=1,,
 N943,"SDS(72,54,2,[2,6,6])",Open@e3bf810,none,He-Wu Thm 3.2: n=52; p=13; m=2; j=1,,
@@ -1188,7 +1188,7 @@ N1186,"SDS(80,45,4,[80])",Open@e3bf810,none,He-Wu Thm 3.2: n=41; p=41; m=2; j=1,
 N1187,"SDS(80,50,14,[2,2,2,10])",Open@e3bf810,none,C5; SelfConjugacyRows part01,SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS,Z8
 N1188,"SDS(80,50,14,[2,2,20])",Open@e3bf810,none,C14; BoxRows part01,SignedDifferenceSets.BoxRows.part01_not_hasSDS,Z10
 N1189,"SDS(80,50,14,[2,40])",Open@e3bf810,open,,,
-N1190,"SDS(80,50,14,[4,20])",Open@e3bf810,open,,,
+N1190,"SDS(80,50,14,[4,20])",Open@e3bf810,exists,"O130 (set found in the 2026-11-15/17 rounds: join); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N1190.hasSDS,
 N1191,"SDS(80,50,14,[80])",Open@e3bf810,none,C26 (parity of the halved coset sums); DescentRows chunk 1,SignedDifferenceSets.descentRows1_not_hasSDS,Z29
 N1192,"SDS(80,51,10,[2,2,2,10])",Open@e3bf810,none,He-Wu Thm 3.2: n=41; p=41; m=2; j=1,,
 N1193,"SDS(80,51,10,[2,2,20])",Open@e3bf810,none,He-Wu Thm 3.2: n=41; p=41; m=2; j=1,,
@@ -1412,7 +1412,7 @@ N1410,"SDS(84,63,14,[2,42])",Open@e3bf810,none,C21; MaRows part01,SignedDifferen
 N1411,"SDS(84,63,14,[84])",Open@e3bf810,none,C21; MaRows part01,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01,Z24
 N1412,"SDS(84,65,8,[2,42])",Open@e3bf810,none,He-Wu Thm 3.2: n=57; p=3; m=2; j=1,,
 N1413,"SDS(84,65,8,[84])",Open@e3bf810,none,He-Wu Thm 3.2: n=57; p=3; m=2; j=1,,
-N1414,"SDS(84,68,4,[2,42])",Open@e3bf810,open,,,
+N1414,"SDS(84,68,4,[2,42])",Open@e3bf810,exists,"O131 (set found in the 2026-11-15/17 rounds: join); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N1414.hasSDS,
 N1415,"SDS(84,68,4,[84])",Open@e3bf810,open,,,
 N1416,"SDS(84,69,44,[2,42])",Open@e3bf810,none,C5; SelfConjugacyRows part01,SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS,Z8
 N1417,"SDS(84,69,44,[84])",No@e3bf810,none,Gordon: Orbit Exhaust,,
@@ -1575,13 +1575,13 @@ N1573,"SDS(89,88,-1,[89])",Yes@e3bf810,exists,Gordon: Paley,,
 N1574,"SDS(89,88,21,[89])",No@e3bf810,none,Gordon: Orbit Exhaust,,
 N1575,"SDS(90,18,2,[3,30])",Open@e3bf810,none,C45 (the Z_2-twist of a self-conjugate quotient); TwistSelfConjRows,SignedDifferenceSets.TwistSelfConjRows.N1575.not_hasSDS,
 N1576,"SDS(90,18,2,[90])",Open@e3bf810,none,"A7 (C10, C10 (I13)); CosetRows Part40",SignedDifferenceSets.CosetRows.n1576_not_hasSDS,Z28
-N1577,"SDS(90,42,6,[3,30])",Open@e3bf810,open,,,
+N1577,"SDS(90,42,6,[3,30])",Open@e3bf810,exists,"O132 (set found in the 2026-11-15/17 rounds: join); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N1577.hasSDS,
 N1578,"SDS(90,42,6,[90])",Open@e3bf810,none,C21; MaRows part01,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01,Z24
 N1579,"SDS(90,44,4,[3,30])",Open@e3bf810,none,He-Wu Thm 3.2: n=40; p=2; m=3; j=1,,
 N1580,"SDS(90,44,4,[90])",No@e3bf810,none,Gordon: Orbit Exhaust,,
 N1581,"SDS(90,47,2,[3,30])",Open@e3bf810,none,He-Wu Thm 3.2: n=45; p=5; m=2; j=1,,
 N1582,"SDS(90,47,2,[90])",Open@e3bf810,none,He-Wu Thm 3.2: n=45; p=5; m=2; j=1,,
-N1583,"SDS(90,50,14,[3,30])",Open@e3bf810,open,,,
+N1583,"SDS(90,50,14,[3,30])",Open@e3bf810,exists,"O133 (set found in the 2026-11-15/17 rounds: join); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N1583.hasSDS,
 N1584,"SDS(90,50,14,[90])",Open@e3bf810,none,C21; MaRows part01,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01,Z24
 N1585,"SDS(90,67,22,[3,30])",Open@e3bf810,none,He-Wu Thm 3.2: n=45; p=5; m=2; j=1,,
 N1586,"SDS(90,67,22,[90])",Open@e3bf810,none,He-Wu Thm 3.2: n=45; p=5; m=2; j=1,,
@@ -1786,7 +1786,7 @@ N1784,"SDS(96,54,18,[2,2,2,2,6])",Open@e3bf810,none,C13; SelfConjugacyRows part0
 N1785,"SDS(96,54,18,[2,2,2,12])",Open@e3bf810,none,C13; SelfConjugacyRows part01,SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS,Z9
 N1786,"SDS(96,54,18,[2,2,24])",Open@e3bf810,open,,,
 N1787,"SDS(96,54,18,[2,4,12])",Open@e3bf810,none,C13; SelfConjugacyRows part01,SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS,Z9
-N1788,"SDS(96,54,18,[2,48])",Open@e3bf810,open,,,
+N1788,"SDS(96,54,18,[2,48])",Open@e3bf810,exists,"O134 (set found in the 2026-11-15/17 rounds: ant); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N1788.hasSDS,
 N1789,"SDS(96,54,18,[4,24])",Open@e3bf810,open,,,
 N1790,"SDS(96,54,18,[96])",Open@e3bf810,none,C26 (parity of the halved coset sums); DescentRows chunk 1,SignedDifferenceSets.descentRows1_not_hasSDS,Z29
 N1791,"SDS(96,55,6,[2,2,2,2,6])",Open@e3bf810,none,C5; SelfConjugacyRows part01,SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS,Z8
@@ -1831,10 +1831,10 @@ N1829,"SDS(96,74,10,[2,4,12])",Open@e3bf810,none,C19; GaussCharsRows chunk 1,Sig
 N1830,"SDS(96,74,10,[2,48])",Open@e3bf810,none,C21; MaRows part01,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01,Z24
 N1831,"SDS(96,74,10,[4,24])",Open@e3bf810,none,C19; GaussCharsRows chunk 1,SignedDifferenceSets.gaussCharsRows1_not_hasSDS,Z18
 N1832,"SDS(96,74,10,[96])",Open@e3bf810,none,C21; MaRows part01,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01,Z24
-N1833,"SDS(96,80,16,[2,2,2,2,6])",Open@e3bf810,open,,,
-N1834,"SDS(96,80,16,[2,2,2,12])",Open@e3bf810,open,,,
+N1833,"SDS(96,80,16,[2,2,2,2,6])",Open@e3bf810,exists,"O135 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N1833.hasSDS,
+N1834,"SDS(96,80,16,[2,2,2,12])",Open@e3bf810,exists,"O136 (set found in the 2026-11-15/17 rounds: join); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N1834.hasSDS,
 N1835,"SDS(96,80,16,[2,2,24])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, E4c (block lemma on each of the cyclic quotients, the blocks are cosets of one subgroup where the coset sums vanish, Cauchy-Schwarz); lean/SignedDifferenceSets/EdgeSplitRows/Part03.lean",SignedDifferenceSets.EdgeSplitRows.n1835_not_hasSDS,
-N1836,"SDS(96,80,16,[2,4,12])",Open@e3bf810,open,,,
+N1836,"SDS(96,80,16,[2,4,12])",Open@e3bf810,exists,"O137 (set found in the 2026-11-15/17 rounds: join); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N1836.hasSDS,
 N1837,"SDS(96,80,16,[2,48])",Open@e3bf810,none,C21; MaRows part01,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01,Z24
 N1838,"SDS(96,80,16,[4,24])",Open@e3bf810,open,,,
 N1839,"SDS(96,80,16,[96])",Open@e3bf810,none,C21; MaRows part01,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01,Z24
@@ -8742,11 +8742,11 @@ N8740,"SDS(192,72,8,[2,2,2,2,2,6])",Open@e3bf810,exists,"O239 (set found in the 
 N8741,"SDS(192,72,8,[2,2,2,2,12])",Open@e3bf810,exists,"O240 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N8741.hasSDS,
 N8742,"SDS(192,72,8,[2,2,2,24])",Open@e3bf810,exists,"O241 (set found in the 2026-11-15/17 rounds: structure); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N8742.hasSDS,
 N8743,"SDS(192,72,8,[2,2,4,12])",Open@e3bf810,exists,"O242 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N8743.hasSDS,
-N8744,"SDS(192,72,8,[2,2,48])",Open@e3bf810,open,,,
+N8744,"SDS(192,72,8,[2,2,48])",Open@e3bf810,none,"F3 block program on Q = Z16 x Z2 (R62's quotient kill): exact inversion over Q, block lemma per class, congruence mod 32 on the 5 classes of order <= 4; fibre searches + exact cover (FibreQuot.not_hasSDS_of_quot)",SignedDifferenceSets.FibreQuotRows.Part01.N8744.not_hasSDS,
 N8745,"SDS(192,72,8,[2,4,24])",Open@e3bf810,exists,"O243 (set found in the 2026-11-15/17 rounds: structure); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N8745.hasSDS,
 N8746,"SDS(192,72,8,[2,96])",Open@e3bf810,none,C21; MaRows part02,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02,Z24
 N8747,"SDS(192,72,8,[4,4,12])",Open@e3bf810,exists,"O244 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N8747.hasSDS,
-N8748,"SDS(192,72,8,[4,48])",Open@e3bf810,open,,,
+N8748,"SDS(192,72,8,[4,48])",Open@e3bf810,none,"F3 block program on Q = Z16 x Z2 (R62's quotient kill): exact inversion over Q, block lemma per class, congruence mod 32 on the 5 classes of order <= 4; fibre searches + exact cover (FibreQuot.not_hasSDS_of_quot)",SignedDifferenceSets.FibreQuotRows.Part01.N8748.not_hasSDS,
 N8749,"SDS(192,72,8,[8,24])",Open@e3bf810,exists,"O245 (set found in the 2026-11-15/17 rounds: structure); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N8749.hasSDS,
 N8750,"SDS(192,72,8,[192])",Open@e3bf810,none,C21; MaRows part02,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02,Z24
 N8751,"SDS(192,75,26,[2,2,2,2,2,6])",Open@e3bf810,none,C5; SelfConjugacyRows part02,SignedDifferenceSets.SelfConjugacyRows.part02_not_hasSDS,Z8
@@ -61803,9 +61803,9 @@ N61801,"SDS(468,267,42,[3,156])",Open@e3bf810,open,,,
 N61802,"SDS(468,267,42,[6,78])",Open@e3bf810,open,,,
 N61803,"SDS(468,267,42,[468])",Open@e3bf810,open,,,
 N61804,"SDS(468,272,16,[2,234])",Open@e3bf810,open,,,
-N61805,"SDS(468,272,16,[3,156])",Open@e3bf810,open,,,
+N61805,"SDS(468,272,16,[3,156])",Open@e3bf810,none,"I24's Ma tower (value lists on a Ma quotient) on ZMod 4 × ZMod 13 (p = 2, b = 4): lists [[-8, 8], [-12, -4, 4, 12]], flat at the top; MaTowerRows Part01",SignedDifferenceSets.MaTowerRows.N61805.not_hasSDS,
 N61806,"SDS(468,272,16,[6,78])",Open@e3bf810,open,,,
-N61807,"SDS(468,272,16,[468])",Open@e3bf810,open,,,
+N61807,"SDS(468,272,16,[468])",Open@e3bf810,none,"I24's Ma tower (value lists on a Ma quotient) on ZMod 4 × ZMod 13 (p = 2, b = 4): lists [[-8, 8], [-12, -4, 4, 12]], flat at the top; MaTowerRows Part01",SignedDifferenceSets.MaTowerRows.N61807.not_hasSDS,
 N61808,"SDS(468,273,104,[2,234])",Open@e3bf810,none,"C42 (tomography on a Z_2 × Z_2 × Z_3 quotient, mod 4); KleinTomographyRows",SignedDifferenceSets.KleinTomographyRows.N61808.not_hasSDS,
 N61809,"SDS(468,273,104,[3,156])",Open@e3bf810,open,,,
 N61810,"SDS(468,273,104,[6,78])",Open@e3bf810,none,"C42 (tomography on a Z_2 × Z_2 × Z_3 quotient, mod 4); KleinTomographyRows",SignedDifferenceSets.KleinTomographyRows.N61810.not_hasSDS,
@@ -65095,7 +65095,7 @@ N65093,"SDS(480,420,20,[2,2,120])",Open@e3bf810,open,,,
 N65094,"SDS(480,420,20,[2,4,60])",Open@e3bf810,open,,,
 N65095,"SDS(480,420,20,[2,240])",Open@e3bf810,open,,,
 N65096,"SDS(480,420,20,[4,120])",Open@e3bf810,open,,,
-N65097,"SDS(480,420,20,[480])",Open@e3bf810,open,,,
+N65097,"SDS(480,420,20,[480])",Open@e3bf810,none,"C36 (Ma divided residues; sibling rows N40420, N65048); MaDivided2Rows",SignedDifferenceSets.MaDivided2Rows.N65097.not_hasSDS,
 N65098,"SDS(480,422,86,[2,2,2,2,30])",Open@e3bf810,none,He-Wu Thm 3.2: n=336; p=3; m=2; j=1,,
 N65099,"SDS(480,422,86,[2,2,2,60])",Open@e3bf810,none,He-Wu Thm 3.2: n=336; p=3; m=2; j=1,,
 N65100,"SDS(480,422,86,[2,2,120])",Open@e3bf810,none,He-Wu Thm 3.2: n=336; p=3; m=2; j=1,,

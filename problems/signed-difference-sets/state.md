@@ -277,4 +277,4 @@ Results only in scratch (git-ignored):
 - `scratch/lean-build.ps1` (the RAM watchdog) has no committed home.
 - Requests for an ideator, with their reason (none so far).
 
-**TODO after compaction (2026-11-23):** R87 recorded; Lean agents for R85 (16 rows), R87 (G2), oz import, KleinJoinRows linter fix; settle the background root round (task bvso6nrwi: sets Part00, N65097, N8744/48, MaTowerRows); R86 Lean agent and coverage agent running; round-4 prompt for the other Claude at main folder scratch/parallel/round4/prompt.md.
+**TODO after compaction (2026-11-23):** R87 recorded; Lean agent for R87 (G2; R85's agent running), oz import, KleinJoinRows linter fix; R86 Lean agent and coverage agent running; round-4 prompt for the other Claude at main folder scratch/parallel/round4/prompt.md.
