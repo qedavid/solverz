@@ -2,6 +2,7 @@
 
 ## 2026-11-23
 
+- C82 (Tan Thm 3.4 at prime-power order, composite V) verified. C83 (rule T on any quotient) and C84 (centre dichotomy) verified: 22 rows; 6 more C78 rows from the split searches (`OrbitImageSplit`). 28 rows settled `none`. Paused by the user. Table 94.37%.
 - C80 (channel joins over a rigid 2-group) and C81 (cross-link on Fix(t)) verified: 66 rows; plus 11 more C78 rows from the split searches (OrbitImageRows Part39+). 77 rows settled `none`. Table 94.33%.
 - C79 (rule T, dead triples) verified; 32 rows settled `none`. R84 (the join ideator's angles) recorded: SURVIVES. Table 94.22%.
 

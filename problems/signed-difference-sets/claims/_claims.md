@@ -83,3 +83,5 @@
 | [C80](C80.md) | Channel joins over a rigid 2-group: no integral join on U × Z_r when r ∤ b | C3, C9, C54 | verified | `TwoAdicJoin.not_hasSDS_of_row` | — |
 | [C81](C81.md) | Cross-link on Fix(t): rigid coset sums read D on the fixed subgroup | C3, C9, C54, C57, C66 | verified | `not_hasSDS_of_linkRow` | — |
 | [C82](C82.md) | Tan 2018 Thm 3.4 at prime-power channel order, for composite cyclic V | C3, C51, C77 | verified | `IsSDS.exists_channel_twist`, `IsSDS.shiftProfilePow` | — |
+| [C83](C83.md) | Rule T on any quotient Z_p × Z_r (any fibre) | C3, C21, C77, C79 | verified | `not_hasSDS_quot`, `not_hasSDS_quot_sc` | — |
+| [C84](C84.md) | The centre dichotomy on Z_p × Z_r | C3, C10, C77 | verified | `not_hasSDS_dich` | — |
