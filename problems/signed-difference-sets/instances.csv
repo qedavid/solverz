@@ -4501,7 +4501,7 @@ N4499,"SDS(140,78,22,[140])",Open@e3bf810,none,He-Wu Thm 3.2: n=56; p=2; m=5; j=
 N4500,"SDS(140,79,14,[2,70])",Open@e3bf810,none,He-Wu Thm 3.2: n=65; p=5; m=2; j=1,,
 N4501,"SDS(140,79,14,[140])",Open@e3bf810,none,He-Wu Thm 3.2: n=65; p=5; m=2; j=1,,
 N4502,"SDS(140,80,16,[2,70])",Open@e3bf810,open,,,
-N4503,"SDS(140,80,16,[140])",Open@e3bf810,open,,,
+N4503,"SDS(140,80,16,[140])",Open@e3bf810,none,"C82 channel search at order p^(b+1) (tanpk, ChannelPowSearch.not_hasSDS_of_chanRow): 4 classes, orbit forest + pruned search; lean/SignedDifferenceSets/ChanPowRows/Part01.lean",SignedDifferenceSets.ChanPowRows.n4503_not_hasSDS,
 N4504,"SDS(140,83,2,[2,70])",Open@e3bf810,none,C13; SelfConjugacyRows part01,SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS,Z9
 N4505,"SDS(140,83,2,[140])",No@e3bf810,none,Gordon: Orbit Exhaust,,
 N4506,"SDS(140,91,42,[2,70])",Open@e3bf810,none,C13; SelfConjugacyRows part01,SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS,Z9
@@ -4525,7 +4525,7 @@ N4523,"SDS(140,120,4,[140])",Open@e3bf810,none,He-Wu Thm 3.2: n=116; p=29; m=2; 
 N4524,"SDS(140,122,2,[2,70])",Open@e3bf810,none,He-Wu Thm 3.2: n=120; p=2; m=5; j=2,,
 N4525,"SDS(140,122,2,[140])",Open@e3bf810,none,He-Wu Thm 3.2: n=120; p=2; m=5; j=2,,
 N4526,"SDS(140,124,60,[2,70])",Open@e3bf810,open,,,
-N4527,"SDS(140,124,60,[140])",Open@e3bf810,open,,,
+N4527,"SDS(140,124,60,[140])",Open@e3bf810,none,"C82 channel search at order p^(b+1) (tanpk, ChannelPowSearch.not_hasSDS_of_chanRow): 4 classes, orbit forest + pruned search; lean/SignedDifferenceSets/ChanPowRows/Part01.lean",SignedDifferenceSets.ChanPowRows.n4527_not_hasSDS,
 N4528,"SDS(140,125,44,[2,70])",Open@e3bf810,none,C13; SelfConjugacyRows part01,SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS,Z9
 N4529,"SDS(140,125,44,[140])",No@e3bf810,none,Gordon: Orbit Exhaust,,
 N4530,"SDS(140,127,6,[2,70])",Open@e3bf810,open,,,
@@ -7300,7 +7300,7 @@ N7298,"SDS(175,151,7,[5,35])",Open@e3bf810,none,C23; CompositeModulusRows chunk 
 N7299,"SDS(175,151,7,[175])",Open@e3bf810,none,C23; CompositeModulusRows chunk 1,SignedDifferenceSets.compositeModulusRows1_not_hasSDS,Z22
 N7300,"SDS(175,151,35,[5,35])",Open@e3bf810,none,He-Wu Thm 3.2: n=116; p=29; m=5; j=1,,
 N7301,"SDS(175,151,35,[175])",Open@e3bf810,none,He-Wu Thm 3.2: n=116; p=29; m=5; j=1,,
-N7302,"SDS(175,151,51,[5,35])",Open@e3bf810,open,,,
+N7302,"SDS(175,151,51,[5,35])",Open@e3bf810,none,"Rule D with enumerated contraction (R85 weave row; joined-column step NEW beyond R85): 294 vectors Delta, 280 die on autocorrelation/signs, 14 on the joined columns of their unique coset (one fsearch per sign); lean/SignedDifferenceSets/RuleDVecRows/Part01.lean",SignedDifferenceSets.RuleDVecRows.Part01.n7302_not_hasSDS,
 N7303,"SDS(175,151,51,[175])",Open@e3bf810,none,C21; MaRows part01,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01,Z24
 N7304,"SDS(175,151,107,[5,35])",Open@e3bf810,open,,,
 N7305,"SDS(175,151,107,[175])",Open@e3bf810,none,"A7 (C10, C10 (I13)); CosetRows Part56",SignedDifferenceSets.CosetRows.n7305_not_hasSDS,
@@ -12630,8 +12630,8 @@ N12628,"SDS(225,169,43,[5,45])",Open@e3bf810,none,He-Wu Thm 3.2: n=126; p=2; m=3
 N12629,"SDS(225,169,43,[15,15])",Open@e3bf810,none,He-Wu Thm 3.2: n=126; p=2; m=3; j=1,,
 N12630,"SDS(225,169,43,[225])",Open@e3bf810,none,He-Wu Thm 3.2: n=126; p=2; m=3; j=1,,
 N12631,"SDS(225,169,69,[3,75])",Open@e3bf810,none,C21; MaRows part02,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02,Z24
-N12632,"SDS(225,169,69,[5,45])",Open@e3bf810,open,,,
-N12633,"SDS(225,169,69,[15,15])",Open@e3bf810,open,,,
+N12632,"SDS(225,169,69,[5,45])",Open@e3bf810,none,"Rule D + joined columns of the special coset (R85 rule D; the joined-column argument is NEW beyond R85: line identity C40 on the slice at h0, no choice of the six directions' columns), search by RuleDFast.fsearch (kernel-lean, tight range test); lean/SignedDifferenceSets/RuleDRows/Part02.lean",SignedDifferenceSets.RuleDRows.Part02.n12632_not_hasSDS,
+N12633,"SDS(225,169,69,[15,15])",Open@e3bf810,none,"Rule D + joined columns of the special coset (R85 rule D; the joined-column argument is NEW beyond R85: line identity C40 on the slice at h0, no choice of the six directions' columns), search by RuleDFast.fsearch (kernel-lean, tight range test); lean/SignedDifferenceSets/RuleDRows/Part02.lean",SignedDifferenceSets.RuleDRows.Part02.n12633_not_hasSDS,
 N12634,"SDS(225,169,69,[225])",Open@e3bf810,none,C21; MaRows part02,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02,Z24
 N12635,"SDS(225,169,88,[3,75])",Open@e3bf810,none,C20; EisensteinCharsRows 1,SignedDifferenceSets.eisensteinCharsRows1_not_hasSDS,Z19
 N12636,"SDS(225,169,88,[5,45])",Open@e3bf810,none,C21; MaRows part02,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02,Z24
