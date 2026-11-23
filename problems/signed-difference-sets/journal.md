@@ -2,6 +2,7 @@
 
 ## 2026-11-23
 
+- 18:57 C90 extended to Z4 × Z2 (order-4 channels); N1174, N1175, N1179, N1180 settled `none`. Table 94.63%.
 - 18:14 C92 (RM, ramified second multiplier theorem) verified; 3 rows settled `none`. Table 94.63%.
 - 17:38 N207 settled `none` (C84, 22 slices); Rule Q's bitset rows (N25055, N58167, N34647, undecided) in the root for the user. Table 94.62%.
 - 17:09 C91 extended (relaxation, narrow DP widths): 24 more rows settled `none`; undecided rows with Lean now 79 for Rule Q. Table 94.62%.
