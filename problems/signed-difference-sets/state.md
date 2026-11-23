@@ -277,7 +277,7 @@ Results only in scratch (git-ignored):
 - `scratch/lean-build.ps1` (the RAM watchdog) has no committed home.
 - Requests for an ideator, with their reason (none so far).
 
-**Long list (2026-11-23 14:28):** MFGRows Parts 03, 09, 10 (N49189, N49203, N49237; C87) were killed by the RAM watchdog at 6.5–9.4 GB with other jobs running; they need a quiet machine (≥ 10 GB per part) or a split search.
+**Long list (2026-11-23 14:28):** Klein3Rows Parts 12–14 (11 rows; C90) killed by the RAM watchdog at 7.5–10.5 GB with other jobs running. MFGRows Parts 03, 09, 10 (N49189, N49203, N49237; C87) were killed by the RAM watchdog at 6.5–9.4 GB with other jobs running; they need a quiet machine (≥ 10 GB per part) or a split search.
 
 **TODO after compaction (2026-11-23):** R87 recorded; Lean agent for R87 (G2; R85's agent running), oz import, KleinJoinRows: linter comment added, Parts 01-04, 09-11 rebuilding (task b2061g9zq), then root + settle; R86 Lean agent and coverage agent running; round-4 prompt for the other Claude at main folder scratch/parallel/round4/prompt.md.
 
