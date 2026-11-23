@@ -1,5 +1,8 @@
 # Journal
 
+## 2026-11-24
+
+- 00:05 C92 (RM) rows with packed precompute: 6 rows settled `none` (N18740 undecided, kept for the user). Table 94.64%.
 ## 2026-11-23
 
 - 18:57 C90 extended to Z4 × Z2 (order-4 channels); N1174, N1175, N1179, N1180 settled `none`. Table 94.63%.
