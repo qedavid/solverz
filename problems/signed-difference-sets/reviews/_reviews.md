@@ -88,3 +88,4 @@ The refuter's reports that statuses here rest on, oldest first.
 | [R83](R83.md) | The L2 round-2 angles: cross-link on Fix(t), three channel types over a rigid 2-group | SURVIVES (32 + 32 rows; thresholds exact; Z₂⁴ case measured) | 2026-11-22 |
 | [R84](R84.md) | The join ideator's angles: rule T on any Z_p × Z_r quotient, the centre dichotomy | SURVIVES (≈ 30 rule-T rows, 12 dichotomy rows; q·B ≤ 2c) | 2026-11-22 |
 | [R85](R85.md) | Round 3: G6's Lemma M, contrast Rule D, the weave form | FLAWED (16 kills survive; 3 claimed hand kills are not; Lemma M needs −1 ∉ ⟨p⟩ mod w) | 2026-11-23 |
+| [R86](R86.md) | Cross-family lemmas (exempt self-conjugate primes; partial multipliers on G) and Arasu–Ma 2001 in SDS form | SURVIVES (≈ 37 rows incl. 6 undecided) | 2026-11-23 |
