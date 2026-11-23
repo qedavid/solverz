@@ -2,6 +2,7 @@
 
 ## 2026-11-23
 
+- 17:38 N207 settled `none` (C84, 22 slices); Rule Q's bitset rows (N25055, N58167, N34647, undecided) in the root for the user. Table 94.62%.
 - 17:09 C91 extended (relaxation, narrow DP widths): 24 more rows settled `none`; undecided rows with Lean now 79 for Rule Q. Table 94.62%.
 - 16:41 C85's joined columns (R89) and C82's ChannelPowSearch rows in the root; N12632, N12633, N7302, N4503, N4527 settled `none`. Table 94.59%.
 - 15:43 C91 (Rule Q) verified; 24 rows settled `none`; 51 undecided rows and the sets N31751, N31757 (C₇³, Lean-checked) kept for the user. Table 94.58%.
