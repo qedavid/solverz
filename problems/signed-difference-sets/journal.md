@@ -2,6 +2,7 @@
 
 ## 2026-11-23
 
+- C80 (channel joins over a rigid 2-group) and C81 (cross-link on Fix(t)) verified: 66 rows; plus 11 more C78 rows from the split searches (OrbitImageRows Part39+). 77 rows settled `none`. Table 94.33%.
 - C79 (rule T, dead triples) verified; 32 rows settled `none`. R84 (the join ideator's angles) recorded: SURVIVES. Table 94.22%.
 
 ## 2026-11-22
