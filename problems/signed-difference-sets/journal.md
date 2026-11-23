@@ -2,6 +2,7 @@
 
 ## 2026-11-23
 
+- 13:39 C88 (Arasu–Ma 2001 in SDS form, cyclic) verified; 6 rows settled `none`. Table 94.50%.
 - 12:56 KleinJoinRows Parts 01–04, 09–11 (C74 Klein join) in the root; 23 G2 rows settled `none`. Table 94.49%.
 - 11:36 C86 (exempt self-conjugate primes) and C87 (partial multipliers on G) verified; 20 rows settled `none` (5 undecided kept for the user). Table 94.46%.
 - 10:55 C85 (Rule D) verified; N12604, N12605, N12704, N12705 settled `none`. Table 94.43%.

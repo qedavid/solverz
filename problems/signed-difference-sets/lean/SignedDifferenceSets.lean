@@ -339,6 +339,14 @@ public import SignedDifferenceSets.TomographyRows.N3074
 public import SignedDifferenceSets.TomographyRows.N3104
 public import SignedDifferenceSets.Tests.Tomography
 public import SignedDifferenceSets.VectorSearchTree
+public import SignedDifferenceSets.ArasuMa
+public import SignedDifferenceSets.ArasuMaSplit
+public import SignedDifferenceSets.Tests.ArasuMa
+public import SignedDifferenceSets.ArasuMaRows.Part01
+public import SignedDifferenceSets.ArasuMaRows.Part02
+public import SignedDifferenceSets.ArasuMaRows.Part03
+public import SignedDifferenceSets.ArasuMaRows.Part04
+public import SignedDifferenceSets.ArasuMaRows.Part05
 public import SignedDifferenceSets.KleinJoinRows.Part01
 public import SignedDifferenceSets.KleinJoinRows.Part02
 public import SignedDifferenceSets.KleinJoinRows.Part03
