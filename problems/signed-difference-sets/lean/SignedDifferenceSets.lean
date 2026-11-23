@@ -339,6 +339,12 @@ public import SignedDifferenceSets.TomographyRows.N3074
 public import SignedDifferenceSets.TomographyRows.N3104
 public import SignedDifferenceSets.Tests.Tomography
 public import SignedDifferenceSets.VectorSearchTree
+public import SignedDifferenceSets.ChannelMultiplierPow
+public import SignedDifferenceSets.Tests.ChannelMultiplierPow
+public import SignedDifferenceSets.OrbitImageRows.Part44s0
+public import SignedDifferenceSets.OrbitImageRows.Part54
+public import SignedDifferenceSets.OrbitImageRows.Part55
+public import SignedDifferenceSets.OrbitImageRows.Part65
 public import SignedDifferenceSets.TwoAdicJoin
 public import SignedDifferenceSets.Tests.TwoAdicJoin
 public import SignedDifferenceSets.TwoAdicJoinRows.Part01
