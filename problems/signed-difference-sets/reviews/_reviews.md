@@ -91,3 +91,4 @@ The refuter's reports that statuses here rest on, oldest first.
 | [R86](R86.md) | Cross-family lemmas (exempt self-conjugate primes; partial multipliers on G) and Arasu–Ma 2001 in SDS form | SURVIVES (≈ 37 rows incl. 6 undecided) | 2026-11-23 |
 | [R87](R87.md) | G2 round 3: mod 8 on Z2³, Z4 × Z2 × V, order-8 quotients, Rule E | FLAWED in scope only (no kill wrong; ≈ 87 rows) | 2026-11-23 |
 | [R88](R88.md) | Round 4: Rule Q, Q2, the two C₇³ sets, SC0/SC | SURVIVES (170 rows, 2 sets); L0's planned Lean route FLAWED | 2026-11-23 |
+| [R89](R89.md) | Round 4: RM, Rule D's joined columns, SC2 | SURVIVES (≈ 36 rows) | 2026-11-23 |
