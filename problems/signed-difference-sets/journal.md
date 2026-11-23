@@ -2,6 +2,7 @@
 
 ## 2026-11-23
 
+- 11:36 C86 (exempt self-conjugate primes) and C87 (partial multipliers on G) verified; 20 rows settled `none` (5 undecided kept for the user). Table 94.46%.
 - 10:55 C85 (Rule D) verified; N12604, N12605, N12704, N12705 settled `none`. Table 94.43%.
 - Audit's lying-around items settled: 35 rows (SetRows Part00 sets, N65097 by C36, N8744/N8748 by C61, Ma tower rows). R85–R87 recorded. Table 94.42%.
 - C82 (Tan Thm 3.4 at prime-power order, composite V) verified. C83 (rule T on any quotient) and C84 (centre dichotomy) verified: 22 rows; 6 more C78 rows from the split searches (`OrbitImageSplit`). 28 rows settled `none`. Paused by the user. Table 94.37%.

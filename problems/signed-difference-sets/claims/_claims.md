@@ -86,3 +86,5 @@
 | [C83](C83.md) | Rule T on any quotient Z_p × Z_r (any fibre) | C3, C21, C77, C79 | verified | `not_hasSDS_quot`, `not_hasSDS_quot_sc` | — |
 | [C84](C84.md) | The centre dichotomy on Z_p × Z_r | C3, C10, C77 | verified | `not_hasSDS_dich` | — |
 | [C85](C85.md) | Rule D: line signs on a Z_p × Z_p Sylow part | C3, C5, C40, C54, C70 | verified | `RuleD.not_hasSDS` | — |
+| [C86](C86.md) | Kronecker's step with self-conjugate primes exempt | C3, C77, C79, C82 | verified | `not_hasSDS_sc_exempt` | — |
+| [C87](C87.md) | Partial multipliers on all of G (enlarged fixed translate) | C3, C9, C50, C66 | verified | `not_hasSDS_of_mfgOrbitRow` | — |
