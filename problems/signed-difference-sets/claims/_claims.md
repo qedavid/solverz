@@ -89,3 +89,5 @@
 | [C86](C86.md) | Kronecker's step with self-conjugate primes exempt | C3, C77, C79, C82 | verified | `not_hasSDS_sc_exempt` | — |
 | [C87](C87.md) | Partial multipliers on all of G (enlarged fixed translate) | C3, C9, C50, C66 | verified | `not_hasSDS_of_mfgOrbitRow` | — |
 | [C88](C88.md) | Arasu–Ma 2001 in SDS form on cyclic Z_p × Z_w | C3, C9, C10, C53, C82 | verified | `not_hasSDS_of_a1Row` | Arasu–Ma 2001 |
+| [C89](C89.md) | Rule E: even contraction on Z2 × Z2 × V, rigid form | C3, C26, C54 | verified | `RuleECert.not_hasSDS` | — |
+| [C90](C90.md) | The order-8 join on Z2³ | C3, C10, C74, C77 | verified | `not_hasSDS_of_klein3Row` | — |

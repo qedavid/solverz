@@ -2,6 +2,7 @@
 
 ## 2026-11-23
 
+- 13:49 C89 (Rule E) and C90 (order-8 join on Z2³) verified; 34 rows settled `none` (4 undecided kept for the user). Table 94.55%.
 - 13:39 C88 (Arasu–Ma 2001 in SDS form, cyclic) verified; 6 rows settled `none`. Table 94.50%.
 - 12:56 KleinJoinRows Parts 01–04, 09–11 (C74 Klein join) in the root; 23 G2 rows settled `none`. Table 94.49%.
 - 11:36 C86 (exempt self-conjugate primes) and C87 (partial multipliers on G) verified; 20 rows settled `none` (5 undecided kept for the user). Table 94.46%.

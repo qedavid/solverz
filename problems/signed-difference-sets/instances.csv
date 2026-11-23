@@ -5884,7 +5884,7 @@ N5882,"SDS(160,40,4,[2,2,2,20])",Open@e3bf810,none,C13; SelfConjugacyRows part01
 N5883,"SDS(160,40,4,[2,2,40])",Open@e3bf810,none,C13; SelfConjugacyRows part01,SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS,Z9
 N5884,"SDS(160,40,4,[2,4,20])",Open@e3bf810,none,C13; SelfConjugacyRows part01,SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS,Z9
 N5885,"SDS(160,40,4,[2,80])",Open@e3bf810,exists,"O215 (set found in the 2026-11-15/17 rounds: ant); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N5885.hasSDS,
-N5886,"SDS(160,40,4,[4,40])",Open@e3bf810,open,,,
+N5886,"SDS(160,40,4,[4,40])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part01.lean",SignedDifferenceSets.RuleERows.n5886_not_hasSDS,
 N5887,"SDS(160,40,4,[160])",Open@e3bf810,none,"C39 (value counts of the divided vector, level 1); MaCountRows",SignedDifferenceSets.MaCountRows.N5887.not_hasSDS,
 N5888,"SDS(160,43,2,[2,2,2,2,10])",Open@e3bf810,none,He-Wu Thm 3.2: n=41; p=41; m=2; j=1,,
 N5889,"SDS(160,43,2,[2,2,2,20])",Open@e3bf810,none,He-Wu Thm 3.2: n=41; p=41; m=2; j=1,,
@@ -7406,8 +7406,8 @@ N7404,"SDS(176,114,66,[2,2,44])",Open@e3bf810,none,He-Wu Thm 3.2: n=48; p=3; m=2
 N7405,"SDS(176,114,66,[2,88])",Open@e3bf810,none,He-Wu Thm 3.2: n=48; p=3; m=2; j=1,,
 N7406,"SDS(176,114,66,[4,44])",Open@e3bf810,none,He-Wu Thm 3.2: n=48; p=3; m=2; j=1,,
 N7407,"SDS(176,114,66,[176])",Open@e3bf810,none,He-Wu Thm 3.2: n=48; p=3; m=2; j=1,,
-N7408,"SDS(176,116,16,[2,2,2,22])",Open@e3bf810,open,,,
-N7409,"SDS(176,116,16,[2,2,44])",Open@e3bf810,open,,,
+N7408,"SDS(176,116,16,[2,2,2,22])",Open@e3bf810,none,"G2 round 3 (R87 Angle 3 / Angle 1): contraction and seven channels of order 2 on C2^3 x V, fixed lists (C10, Tan u = 2) admit no choice meeting the mod-8 coset sums; lean/SignedDifferenceSets/Klein3Rows/Part01.lean",SignedDifferenceSets.Klein3Rows.n7408_not_hasSDS,
+N7409,"SDS(176,116,16,[2,2,44])",Open@e3bf810,none,"G2 round 3 (R87 Angle 3 / Angle 1): contraction and seven channels of order 2 on C2^3 x V, fixed lists (C10, Tan u = 2) admit no choice meeting the mod-8 coset sums; lean/SignedDifferenceSets/Klein3Rows/Part01.lean",SignedDifferenceSets.Klein3Rows.n7409_not_hasSDS,
 N7410,"SDS(176,116,16,[2,88])",Open@e3bf810,open,,,
 N7411,"SDS(176,116,16,[4,44])",Open@e3bf810,open,,,
 N7412,"SDS(176,116,16,[176])",Open@e3bf810,none,"C35 (field descent along a chain); FieldDescentChainRows; also C26, halved row N1512 by I5 (OrbitRows); HalfRows OrbitCited",SignedDifferenceSets.fieldDescentChainRows_not_hasSDS,
@@ -7431,8 +7431,8 @@ N7429,"SDS(176,134,2,[2,2,44])",Open@e3bf810,none,He-Wu Thm 3.2: n=132; p=3; m=2
 N7430,"SDS(176,134,2,[2,88])",Open@e3bf810,none,He-Wu Thm 3.2: n=132; p=3; m=2; j=1,,
 N7431,"SDS(176,134,2,[4,44])",Open@e3bf810,none,He-Wu Thm 3.2: n=132; p=3; m=2; j=1,,
 N7432,"SDS(176,134,2,[176])",Open@e3bf810,none,He-Wu Thm 3.2: n=132; p=3; m=2; j=1,,
-N7433,"SDS(176,134,34,[2,2,2,22])",Open@e3bf810,open,,,
-N7434,"SDS(176,134,34,[2,2,44])",Open@e3bf810,open,,,
+N7433,"SDS(176,134,34,[2,2,2,22])",Open@e3bf810,none,"G2 round 3 (R87 Angle 3 / Angle 1): contraction and seven channels of order 2 on C2^3 x V, fixed lists (C10, Tan u = 2) admit no choice meeting the mod-8 coset sums; lean/SignedDifferenceSets/Klein3Rows/Part03.lean",SignedDifferenceSets.Klein3Rows.n7433_not_hasSDS,
+N7434,"SDS(176,134,34,[2,2,44])",Open@e3bf810,none,"G2 round 3 (R87 Angle 3 / Angle 1): contraction and seven channels of order 2 on C2^3 x V, fixed lists (C10, Tan u = 2) admit no choice meeting the mod-8 coset sums; lean/SignedDifferenceSets/Klein3Rows/Part03.lean",SignedDifferenceSets.Klein3Rows.n7434_not_hasSDS,
 N7435,"SDS(176,134,34,[2,88])",Open@e3bf810,open,,,
 N7436,"SDS(176,134,34,[4,44])",Open@e3bf810,open,,,
 N7437,"SDS(176,134,34,[176])",Open@e3bf810,none,C26 (parity of the halved coset sums); DescentRows chunk 1,SignedDifferenceSets.descentRows1_not_hasSDS,Z29
@@ -7447,7 +7447,7 @@ N7445,"SDS(176,141,28,[2,88])",Open@e3bf810,none,He-Wu Thm 3.2: n=113; p=113; m=
 N7446,"SDS(176,141,28,[4,44])",Open@e3bf810,none,He-Wu Thm 3.2: n=113; p=113; m=2; j=1,,
 N7447,"SDS(176,141,28,[176])",Open@e3bf810,none,He-Wu Thm 3.2: n=113; p=113; m=2; j=1,,
 N7448,"SDS(176,144,108,[2,2,2,22])",Open@e3bf810,none,"G2 angles A+B: A2 (Second Multiplier Theorem on G, t = 3) fixes a translate; fixed-fibre squeeze on C2^4 x Z11 (sqCheck, f = 5, parity yes); lean/SignedDifferenceSets/G2Rows/Part01.lean",SignedDifferenceSets.G2Rows.n7448_not_hasSDS,
-N7449,"SDS(176,144,108,[2,2,44])",Open@e3bf810,open,,,
+N7449,"SDS(176,144,108,[2,2,44])",Open@e3bf810,none,"G2 round 3 (R87 Angle 3 / Angle 1): contraction and seven channels of order 2 on C2^3 x V, fixed lists (C10, Tan u = 2) admit no choice meeting the mod-8 coset sums; lean/SignedDifferenceSets/Klein3Rows/Part01.lean",SignedDifferenceSets.Klein3Rows.n7449_not_hasSDS,
 N7450,"SDS(176,144,108,[2,88])",Open@e3bf810,none,"C39 (value counts of the divided vector, level 1); MaCountRows",SignedDifferenceSets.MaCountRows.N7450.not_hasSDS,
 N7451,"SDS(176,144,108,[4,44])",Open@e3bf810,open,,,
 N7452,"SDS(176,144,108,[176])",Open@e3bf810,none,C26 (halved row off the table); HalfRows Solo N7452,SignedDifferenceSets.HalfRows.n7452_not_hasSDS,Z29
@@ -7466,8 +7466,8 @@ N7464,"SDS(176,151,126,[2,2,44])",Open@e3bf810,none,C14; BoxRows part01,SignedDi
 N7465,"SDS(176,151,126,[2,88])",Open@e3bf810,none,"R73 L2 rule 1 (orbit-count lift): C9 multiplier-fixed translate, rigid image on a self-conjugate quotient (C54), orbit-size tables of the fibres, weights add to k and squares to q^2+lam c' (C3); knapsack over the M-classes misses (q^2+lam c', k) for every sign and fixed point (OrbitFibres.rowCheck); lean/SignedDifferenceSets/OrbitFibreRows/Part03.lean",SignedDifferenceSets.OrbitFibreRows.Part03.N7465.not_hasSDS,
 N7466,"SDS(176,151,126,[4,44])",Open@e3bf810,none,"R73 L2 rule 2 (value sets one level up): C9 multiplier-fixed translate, rigid image on a self-conjugate quotient (C54), orbit-size tables of the fibres, weights add to k and squares to q^2+lam c' (C3); knapsack over the M-classes misses (q^2+lam c', k) for every sign and fixed point (OrbitFibres.rowCheck); lean/SignedDifferenceSets/OrbitFibreRows/Part03.lean",SignedDifferenceSets.OrbitFibreRows.Part03.N7466.not_hasSDS,
 N7467,"SDS(176,151,126,[176])",No@e3bf810,none,Gordon: Orbit Exhaust,,
-N7468,"SDS(176,154,54,[2,2,2,22])",Open@e3bf810,open,,,
-N7469,"SDS(176,154,54,[2,2,44])",Open@e3bf810,open,,,
+N7468,"SDS(176,154,54,[2,2,2,22])",Open@e3bf810,none,"G2 round 3 (R87 Angle 3 / Angle 1): contraction and seven channels of order 2 on C2^3 x V, fixed lists (C10, Tan u = 2) admit no choice meeting the mod-8 coset sums; lean/SignedDifferenceSets/Klein3Rows/Part02.lean",SignedDifferenceSets.Klein3Rows.n7468_not_hasSDS,
+N7469,"SDS(176,154,54,[2,2,44])",Open@e3bf810,none,"G2 round 3 (R87 Angle 3 / Angle 1): contraction and seven channels of order 2 on C2^3 x V, fixed lists (C10, Tan u = 2) admit no choice meeting the mod-8 coset sums; lean/SignedDifferenceSets/Klein3Rows/Part02.lean",SignedDifferenceSets.Klein3Rows.n7469_not_hasSDS,
 N7470,"SDS(176,154,54,[2,88])",Open@e3bf810,none,"G2 angle 1 (R80): halving on ZMod 8 x V, the halved contraction on ZMod 4 x Grp [11] fixed by x -> 5x (C9, Q - t = 5^2) is empty; lean/SignedDifferenceSets/HalvingRows/Part01.lean",SignedDifferenceSets.HalvingRows.n7470_not_hasSDS,
 N7471,"SDS(176,154,54,[4,44])",Open@e3bf810,open,,,
 N7472,"SDS(176,154,54,[176])",Open@e3bf810,none,C26 (parity of the halved coset sums); DescentRows chunk 1,SignedDifferenceSets.descentRows1_not_hasSDS,Z29
@@ -8801,7 +8801,7 @@ N8799,"SDS(192,102,2,[2,2,48])",Open@e3bf810,none,C13; SelfConjugacyRows part02,
 N8800,"SDS(192,102,2,[2,4,24])",Open@e3bf810,none,C13; SelfConjugacyRows part02,SignedDifferenceSets.SelfConjugacyRows.part02_not_hasSDS,Z9
 N8801,"SDS(192,102,2,[2,96])",Open@e3bf810,open,,,
 N8802,"SDS(192,102,2,[4,4,12])",Open@e3bf810,none,C13; SelfConjugacyRows part02,SignedDifferenceSets.SelfConjugacyRows.part02_not_hasSDS,Z9
-N8803,"SDS(192,102,2,[4,48])",Open@e3bf810,open,,,
+N8803,"SDS(192,102,2,[4,48])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part01.lean",SignedDifferenceSets.RuleERows.n8803_not_hasSDS,
 N8804,"SDS(192,102,2,[8,24])",Open@e3bf810,open,,,
 N8805,"SDS(192,102,2,[192])",Open@e3bf810,none,C26 (parity of the halved coset sums); DescentRows chunk 1,SignedDifferenceSets.descentRows1_not_hasSDS,Z29
 N8806,"SDS(192,104,40,[2,2,2,2,2,6])",Open@e3bf810,exists,"O253 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N8806.hasSDS,
@@ -8867,7 +8867,7 @@ N8865,"SDS(192,128,28,[2,2,48])",Open@e3bf810,none,C13; SelfConjugacyRows part02
 N8866,"SDS(192,128,28,[2,4,24])",Open@e3bf810,none,C13; SelfConjugacyRows part02,SignedDifferenceSets.SelfConjugacyRows.part02_not_hasSDS,Z9
 N8867,"SDS(192,128,28,[2,96])",Open@e3bf810,open,,,
 N8868,"SDS(192,128,28,[4,4,12])",Open@e3bf810,none,C13; SelfConjugacyRows part02,SignedDifferenceSets.SelfConjugacyRows.part02_not_hasSDS,Z9
-N8869,"SDS(192,128,28,[4,48])",Open@e3bf810,open,,,
+N8869,"SDS(192,128,28,[4,48])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part01.lean",SignedDifferenceSets.RuleERows.n8869_not_hasSDS,
 N8870,"SDS(192,128,28,[8,24])",Open@e3bf810,open,,,
 N8871,"SDS(192,128,28,[192])",Open@e3bf810,none,C35 (field descent along a chain); FieldDescentChainRows,SignedDifferenceSets.fieldDescentChainRows_not_hasSDS,
 N8872,"SDS(192,129,32,[2,2,2,2,2,6])",Open@e3bf810,none,He-Wu Thm 3.2: n=97; p=97; m=2; j=1,,
@@ -8977,8 +8977,8 @@ N8975,"SDS(192,158,58,[2,2,48])",Open@e3bf810,none,C14; BoxRows part01,SignedDif
 N8976,"SDS(192,158,58,[2,4,24])",Open@e3bf810,none,C14; BoxRows part01,SignedDifferenceSets.BoxRows.part01_not_hasSDS,Z10
 N8977,"SDS(192,158,58,[2,96])",Open@e3bf810,open,,,
 N8978,"SDS(192,158,58,[4,4,12])",Open@e3bf810,none,C14; BoxRows part01,SignedDifferenceSets.BoxRows.part01_not_hasSDS,Z10
-N8979,"SDS(192,158,58,[4,48])",Open@e3bf810,open,,,
-N8980,"SDS(192,158,58,[8,24])",Open@e3bf810,open,,,
+N8979,"SDS(192,158,58,[4,48])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part01.lean",SignedDifferenceSets.RuleERows.n8979_not_hasSDS,
+N8980,"SDS(192,158,58,[8,24])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part01.lean",SignedDifferenceSets.RuleERows.n8980_not_hasSDS,
 N8981,"SDS(192,158,58,[192])",Open@e3bf810,none,C26 (parity of the halved coset sums); DescentRows chunk 1,SignedDifferenceSets.descentRows1_not_hasSDS,Z29
 N8982,"SDS(192,160,96,[2,2,2,2,2,6])",Open@e3bf810,open,,,
 N8983,"SDS(192,160,96,[2,2,2,2,12])",Open@e3bf810,open,,,
@@ -9021,8 +9021,8 @@ N9019,"SDS(192,172,72,[2,2,48])",Open@e3bf810,none,C13; SelfConjugacyRows part02
 N9020,"SDS(192,172,72,[2,4,24])",Open@e3bf810,none,C13; SelfConjugacyRows part02,SignedDifferenceSets.SelfConjugacyRows.part02_not_hasSDS,Z9
 N9021,"SDS(192,172,72,[2,96])",Open@e3bf810,open,,,
 N9022,"SDS(192,172,72,[4,4,12])",Open@e3bf810,none,C13; SelfConjugacyRows part02,SignedDifferenceSets.SelfConjugacyRows.part02_not_hasSDS,Z9
-N9023,"SDS(192,172,72,[4,48])",Open@e3bf810,open,,,
-N9024,"SDS(192,172,72,[8,24])",Open@e3bf810,open,,,
+N9023,"SDS(192,172,72,[4,48])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part01.lean",SignedDifferenceSets.RuleERows.n9023_not_hasSDS,
+N9024,"SDS(192,172,72,[8,24])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part01.lean",SignedDifferenceSets.RuleERows.n9024_not_hasSDS,
 N9025,"SDS(192,172,72,[192])",Open@e3bf810,none,C35 (field descent along a chain); FieldDescentChainRows,SignedDifferenceSets.fieldDescentChainRows_not_hasSDS,
 N9026,"SDS(192,177,24,[2,2,2,2,2,6])",Open@e3bf810,none,He-Wu Thm 3.2: n=153; p=17; m=2; j=1,,
 N9027,"SDS(192,177,24,[2,2,2,2,12])",Open@e3bf810,none,He-Wu Thm 3.2: n=153; p=17; m=2; j=1,,
@@ -22056,7 +22056,7 @@ N22054,"SDS(288,200,100,[2,144])",Open@e3bf810,open,,,
 N22055,"SDS(288,200,100,[3,96])",Open@e3bf810,none,C26 (halved row off the table); HalfRows Part09,SignedDifferenceSets.HalfRows.n22055_not_hasSDS,Z29
 N22056,"SDS(288,200,100,[4,72])",Open@e3bf810,none,"G2 angle 1 (R80): halving on ZMod 8 x V, the halved contraction on ZMod 4 x Grp [9] fixed by x -> 5x (C9, Q - t = 5^2) is empty; lean/SignedDifferenceSets/HalvingRows/Part07.lean",SignedDifferenceSets.HalvingRows.n22056_not_hasSDS,
 N22057,"SDS(288,200,100,[6,48])",Open@e3bf810,open,,,
-N22058,"SDS(288,200,100,[12,24])",Open@e3bf810,open,,,
+N22058,"SDS(288,200,100,[12,24])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part01.lean",SignedDifferenceSets.RuleERows.n22058_not_hasSDS,
 N22059,"SDS(288,200,100,[288])",Open@e3bf810,none,C26 (halved row off the table); HalfRows Part09,SignedDifferenceSets.HalfRows.n22059_not_hasSDS,Z29
 N22060,"SDS(288,203,106,[2,2,2,2,18])",Open@e3bf810,none,He-Wu Thm 3.2: n=97; p=97; m=2; j=1,,
 N22061,"SDS(288,203,106,[2,2,2,6,6])",Open@e3bf810,none,He-Wu Thm 3.2: n=97; p=97; m=2; j=1,,
@@ -27066,8 +27066,8 @@ N27064,"SDS(320,38,2,[2,2,80])",Open@e3bf810,none,C13; SelfConjugacyRows part05,
 N27065,"SDS(320,38,2,[2,4,40])",Open@e3bf810,none,C13; SelfConjugacyRows part05,SignedDifferenceSets.SelfConjugacyRows.part05_not_hasSDS,Z9
 N27066,"SDS(320,38,2,[2,160])",Open@e3bf810,none,"C39 (value counts of the divided vector, level 1); MaCountRows",SignedDifferenceSets.MaCountRows.N27066.not_hasSDS,
 N27067,"SDS(320,38,2,[4,4,20])",Open@e3bf810,none,C13; SelfConjugacyRows part05,SignedDifferenceSets.SelfConjugacyRows.part05_not_hasSDS,Z9
-N27068,"SDS(320,38,2,[4,80])",Open@e3bf810,open,,,
-N27069,"SDS(320,38,2,[8,40])",Open@e3bf810,open,,,
+N27068,"SDS(320,38,2,[4,80])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part01.lean",SignedDifferenceSets.RuleERows.n27068_not_hasSDS,
+N27069,"SDS(320,38,2,[8,40])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part02.lean",SignedDifferenceSets.RuleERows.n27069_not_hasSDS,
 N27070,"SDS(320,38,2,[320])",Open@e3bf810,none,C26 (parity of the halved coset sums); DescentRows chunk 2,SignedDifferenceSets.descentRows2_not_hasSDS,Z29
 N27071,"SDS(320,59,10,[2,2,2,2,2,10])",Open@e3bf810,none,C5; SelfConjugacyRows part05,SignedDifferenceSets.SelfConjugacyRows.part05_not_hasSDS,Z8
 N27072,"SDS(320,59,10,[2,2,2,2,20])",Open@e3bf810,none,C5; SelfConjugacyRows part05,SignedDifferenceSets.SelfConjugacyRows.part05_not_hasSDS,Z8
@@ -27341,7 +27341,7 @@ N27339,"SDS(320,202,6,[2,2,80])",Open@e3bf810,none,C13; SelfConjugacyRows part05
 N27340,"SDS(320,202,6,[2,4,40])",Open@e3bf810,none,C13; SelfConjugacyRows part05,SignedDifferenceSets.SelfConjugacyRows.part05_not_hasSDS,Z9
 N27341,"SDS(320,202,6,[2,160])",Open@e3bf810,open,,,
 N27342,"SDS(320,202,6,[4,4,20])",Open@e3bf810,none,C13; SelfConjugacyRows part05,SignedDifferenceSets.SelfConjugacyRows.part05_not_hasSDS,Z9
-N27343,"SDS(320,202,6,[4,80])",Open@e3bf810,open,,,
+N27343,"SDS(320,202,6,[4,80])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part02.lean",SignedDifferenceSets.RuleERows.n27343_not_hasSDS,
 N27344,"SDS(320,202,6,[8,40])",Open@e3bf810,none,C13; SelfConjugacyRows part05,SignedDifferenceSets.SelfConjugacyRows.part05_not_hasSDS,Z9
 N27345,"SDS(320,202,6,[320])",Open@e3bf810,none,C26 (parity of the halved coset sums); DescentRows chunk 2,SignedDifferenceSets.descentRows2_not_hasSDS,Z29
 N27346,"SDS(320,203,2,[2,2,2,2,2,10])",Open@e3bf810,none,He-Wu Thm 3.2: n=201; p=3; m=2; j=1,,
@@ -27440,7 +27440,7 @@ N27438,"SDS(320,236,40,[2,2,80])",Open@e3bf810,none,C13; SelfConjugacyRows part0
 N27439,"SDS(320,236,40,[2,4,40])",Open@e3bf810,none,C13; SelfConjugacyRows part05,SignedDifferenceSets.SelfConjugacyRows.part05_not_hasSDS,Z9
 N27440,"SDS(320,236,40,[2,160])",Open@e3bf810,open,,,
 N27441,"SDS(320,236,40,[4,4,20])",Open@e3bf810,none,C13; SelfConjugacyRows part05,SignedDifferenceSets.SelfConjugacyRows.part05_not_hasSDS,Z9
-N27442,"SDS(320,236,40,[4,80])",Open@e3bf810,open,,,
+N27442,"SDS(320,236,40,[4,80])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part02.lean",SignedDifferenceSets.RuleERows.n27442_not_hasSDS,
 N27443,"SDS(320,236,40,[8,40])",Open@e3bf810,none,C14; BoxRows part02,SignedDifferenceSets.BoxRows.part02_not_hasSDS,Z10
 N27444,"SDS(320,236,40,[320])",Open@e3bf810,open,,,
 N27445,"SDS(320,236,92,[2,2,2,2,2,10])",Open@e3bf810,none,C5; SelfConjugacyRows part05,SignedDifferenceSets.SelfConjugacyRows.part05_not_hasSDS,Z8
@@ -34058,9 +34058,9 @@ N34056,"SDS(352,244,100,[2,176])",Open@e3bf810,none,"G6 angle A (R76): edge spli
 N34057,"SDS(352,244,100,[4,88])",Open@e3bf810,open,,,
 N34058,"SDS(352,244,100,[352])",Open@e3bf810,none,C21; MaRows part04,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part04,Z24
 N34059,"SDS(352,250,150,[2,2,2,2,22])",Open@e3bf810,none,C13; SelfConjugacyRows part06,SignedDifferenceSets.SelfConjugacyRows.part06_not_hasSDS,Z9
-N34060,"SDS(352,250,150,[2,2,2,44])",Open@e3bf810,open,,,
-N34061,"SDS(352,250,150,[2,2,88])",Open@e3bf810,open,,,
-N34062,"SDS(352,250,150,[2,4,44])",Open@e3bf810,open,,,
+N34060,"SDS(352,250,150,[2,2,2,44])",Open@e3bf810,none,"G2 round 3 (R87 Angle 3 / Angle 1): contraction and seven channels of order 2 on C2^3 x V, fixed lists (C10, Tan u = 2) admit no choice meeting the mod-8 coset sums; lean/SignedDifferenceSets/Klein3Rows/Part02.lean",SignedDifferenceSets.Klein3Rows.n34060_not_hasSDS,
+N34061,"SDS(352,250,150,[2,2,88])",Open@e3bf810,none,"G2 round 3 (R87 Angle 3 / Angle 1): contraction and seven channels of order 2 on C2^3 x V, fixed lists (C10, Tan u = 2) admit no choice meeting the mod-8 coset sums; lean/SignedDifferenceSets/Klein3Rows/Part02.lean",SignedDifferenceSets.Klein3Rows.n34061_not_hasSDS,
+N34062,"SDS(352,250,150,[2,4,44])",Open@e3bf810,none,"G2 round 3 (R87 Angle 3 / Angle 1): contraction and seven channels of order 2 on C2^3 x V, fixed lists (C10, Tan u = 2) admit no choice meeting the mod-8 coset sums; lean/SignedDifferenceSets/Klein3Rows/Part02.lean",SignedDifferenceSets.Klein3Rows.n34062_not_hasSDS,
 N34063,"SDS(352,250,150,[2,176])",Open@e3bf810,none,"G2 angle 1 (R80): halving on ZMod 16 x V, the halved contraction on ZMod 8 x Grp [11] fixed by x -> 5x (C9, Q - t = 5^2) is empty; lean/SignedDifferenceSets/HalvingRows/Part06.lean",SignedDifferenceSets.HalvingRows.n34063_not_hasSDS,
 N34064,"SDS(352,250,150,[4,88])",Open@e3bf810,open,,,
 N34065,"SDS(352,250,150,[352])",Open@e3bf810,none,C26 (parity of the halved coset sums); DescentRows chunk 3,SignedDifferenceSets.descentRows3_not_hasSDS,Z29
@@ -34197,10 +34197,10 @@ N34195,"SDS(352,316,120,[2,4,44])",Open@e3bf810,none,C5; SelfConjugacyRows part0
 N34196,"SDS(352,316,120,[2,176])",Open@e3bf810,none,C5; SelfConjugacyRows part06,SignedDifferenceSets.SelfConjugacyRows.part06_not_hasSDS,Z8
 N34197,"SDS(352,316,120,[4,88])",Open@e3bf810,none,C5; SelfConjugacyRows part06,SignedDifferenceSets.SelfConjugacyRows.part06_not_hasSDS,Z8
 N34198,"SDS(352,316,120,[352])",Open@e3bf810,none,C13; SelfConjugacyRows part06,SignedDifferenceSets.SelfConjugacyRows.part06_not_hasSDS,Z9
-N34199,"SDS(352,316,280,[2,2,2,2,22])",Open@e3bf810,open,,,
-N34200,"SDS(352,316,280,[2,2,2,44])",Open@e3bf810,open,,,
+N34199,"SDS(352,316,280,[2,2,2,2,22])",Open@e3bf810,none,"G2 round 3 (R87 Angle 3 / Angle 1): contraction and seven channels of order 2 on C2^3 x V, fixed lists (C10, Tan u = 2) admit no choice meeting the mod-8 coset sums; lean/SignedDifferenceSets/Klein3Rows/Part01.lean",SignedDifferenceSets.Klein3Rows.n34199_not_hasSDS,
+N34200,"SDS(352,316,280,[2,2,2,44])",Open@e3bf810,none,"G2 round 3 (R87 Angle 3 / Angle 1): contraction and seven channels of order 2 on C2^3 x V, fixed lists (C10, Tan u = 2) admit no choice meeting the mod-8 coset sums; lean/SignedDifferenceSets/Klein3Rows/Part01.lean",SignedDifferenceSets.Klein3Rows.n34200_not_hasSDS,
 N34201,"SDS(352,316,280,[2,2,88])",Open@e3bf810,none,"C39 (value counts of the divided vector, level 1); MaCountRows",SignedDifferenceSets.MaCountRows.N34201.not_hasSDS,
-N34202,"SDS(352,316,280,[2,4,44])",Open@e3bf810,open,,,
+N34202,"SDS(352,316,280,[2,4,44])",Open@e3bf810,none,"G2 round 3 (R87 Angle 3 / Angle 1): contraction and seven channels of order 2 on C2^3 x V, fixed lists (C10, Tan u = 2) admit no choice meeting the mod-8 coset sums; lean/SignedDifferenceSets/Klein3Rows/Part01.lean",SignedDifferenceSets.Klein3Rows.n34202_not_hasSDS,
 N34203,"SDS(352,316,280,[2,176])",Open@e3bf810,none,"C39 (value counts of the divided vector, level 1); MaCountRows",SignedDifferenceSets.MaCountRows.N34203.not_hasSDS,
 N34204,"SDS(352,316,280,[4,88])",Open@e3bf810,none,"C39 (value counts of the divided vector, level 1); MaCountRows",SignedDifferenceSets.MaCountRows.N34204.not_hasSDS,
 N34205,"SDS(352,316,280,[352])",Open@e3bf810,none,C26 (halved row off the table); HalfRows Part10,SignedDifferenceSets.HalfRows.n34205_not_hasSDS,Z29
@@ -40285,8 +40285,8 @@ N40283,"SDS(384,114,14,[2,4,48])",Open@e3bf810,none,C13; SelfConjugacyRows part0
 N40284,"SDS(384,114,14,[2,8,24])",Open@e3bf810,none,C13; SelfConjugacyRows part07,SignedDifferenceSets.SelfConjugacyRows.part07_not_hasSDS,Z9
 N40285,"SDS(384,114,14,[2,192])",Open@e3bf810,open,,,
 N40286,"SDS(384,114,14,[4,4,24])",Open@e3bf810,none,C13; SelfConjugacyRows part07,SignedDifferenceSets.SelfConjugacyRows.part07_not_hasSDS,Z9
-N40287,"SDS(384,114,14,[4,96])",Open@e3bf810,open,,,
-N40288,"SDS(384,114,14,[8,48])",Open@e3bf810,open,,,
+N40287,"SDS(384,114,14,[4,96])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part02.lean",SignedDifferenceSets.RuleERows.n40287_not_hasSDS,
+N40288,"SDS(384,114,14,[8,48])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part02.lean",SignedDifferenceSets.RuleERows.n40288_not_hasSDS,
 N40289,"SDS(384,114,14,[384])",Open@e3bf810,none,C26 (parity of the halved coset sums); DescentRows chunk 3,SignedDifferenceSets.descentRows3_not_hasSDS,Z29
 N40290,"SDS(384,134,2,[2,2,2,2,2,2,6])",Open@e3bf810,none,He-Wu Thm 3.2: n=132; p=3; m=2; j=1,,
 N40291,"SDS(384,134,2,[2,2,2,2,2,12])",Open@e3bf810,none,He-Wu Thm 3.2: n=132; p=3; m=2; j=1,,
@@ -40315,8 +40315,8 @@ N40313,"SDS(384,136,36,[2,4,48])",Open@e3bf810,none,C13; SelfConjugacyRows part0
 N40314,"SDS(384,136,36,[2,8,24])",Open@e3bf810,none,C13; SelfConjugacyRows part07,SignedDifferenceSets.SelfConjugacyRows.part07_not_hasSDS,Z9
 N40315,"SDS(384,136,36,[2,192])",Open@e3bf810,open,,,
 N40316,"SDS(384,136,36,[4,4,24])",Open@e3bf810,none,C13; SelfConjugacyRows part07,SignedDifferenceSets.SelfConjugacyRows.part07_not_hasSDS,Z9
-N40317,"SDS(384,136,36,[4,96])",Open@e3bf810,open,,,
-N40318,"SDS(384,136,36,[8,48])",Open@e3bf810,open,,,
+N40317,"SDS(384,136,36,[4,96])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part02.lean",SignedDifferenceSets.RuleERows.n40317_not_hasSDS,
+N40318,"SDS(384,136,36,[8,48])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part02.lean",SignedDifferenceSets.RuleERows.n40318_not_hasSDS,
 N40319,"SDS(384,136,36,[384])",Open@e3bf810,none,C26 (halved row off the table); HalfRows Part10,SignedDifferenceSets.HalfRows.n40319_not_hasSDS,Z29
 N40320,"SDS(384,139,10,[2,2,2,2,2,2,6])",Open@e3bf810,none,He-Wu Thm 3.2: n=129; p=3; m=2; j=1,,
 N40321,"SDS(384,139,10,[2,2,2,2,2,12])",Open@e3bf810,none,He-Wu Thm 3.2: n=129; p=3; m=2; j=1,,
@@ -40825,8 +40825,8 @@ N40823,"SDS(384,284,184,[2,4,48])",Open@e3bf810,none,C13; SelfConjugacyRows part
 N40824,"SDS(384,284,184,[2,8,24])",Open@e3bf810,none,C13; SelfConjugacyRows part07,SignedDifferenceSets.SelfConjugacyRows.part07_not_hasSDS,Z9
 N40825,"SDS(384,284,184,[2,192])",Open@e3bf810,open,,,
 N40826,"SDS(384,284,184,[4,4,24])",Open@e3bf810,none,C13; SelfConjugacyRows part07,SignedDifferenceSets.SelfConjugacyRows.part07_not_hasSDS,Z9
-N40827,"SDS(384,284,184,[4,96])",Open@e3bf810,open,,,
-N40828,"SDS(384,284,184,[8,48])",Open@e3bf810,open,,,
+N40827,"SDS(384,284,184,[4,96])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part02.lean",SignedDifferenceSets.RuleERows.n40827_not_hasSDS,
+N40828,"SDS(384,284,184,[8,48])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part02.lean",SignedDifferenceSets.RuleERows.n40828_not_hasSDS,
 N40829,"SDS(384,284,184,[384])",Open@e3bf810,none,C26 (halved row off the table); HalfRows Part10,SignedDifferenceSets.HalfRows.n40829_not_hasSDS,Z29
 N40830,"SDS(384,286,58,[2,2,2,2,2,2,6])",Open@e3bf810,none,He-Wu Thm 3.2: n=228; p=3; m=2; j=1,,
 N40831,"SDS(384,286,58,[2,2,2,2,2,12])",Open@e3bf810,none,He-Wu Thm 3.2: n=228; p=3; m=2; j=1,,
@@ -41185,8 +41185,8 @@ N41183,"SDS(384,350,250,[2,4,48])",Open@e3bf810,none,C13; SelfConjugacyRows part
 N41184,"SDS(384,350,250,[2,8,24])",Open@e3bf810,none,C13; SelfConjugacyRows part08,SignedDifferenceSets.SelfConjugacyRows.part08_not_hasSDS,Z9
 N41185,"SDS(384,350,250,[2,192])",Open@e3bf810,open,,,
 N41186,"SDS(384,350,250,[4,4,24])",Open@e3bf810,none,C13; SelfConjugacyRows part08,SignedDifferenceSets.SelfConjugacyRows.part08_not_hasSDS,Z9
-N41187,"SDS(384,350,250,[4,96])",Open@e3bf810,open,,,
-N41188,"SDS(384,350,250,[8,48])",Open@e3bf810,open,,,
+N41187,"SDS(384,350,250,[4,96])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part02.lean",SignedDifferenceSets.RuleERows.n41187_not_hasSDS,
+N41188,"SDS(384,350,250,[8,48])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part02.lean",SignedDifferenceSets.RuleERows.n41188_not_hasSDS,
 N41189,"SDS(384,350,250,[384])",Open@e3bf810,none,C26 (parity of the halved coset sums); DescentRows chunk 3,SignedDifferenceSets.descentRows3_not_hasSDS,Z29
 N41190,"SDS(384,353,136,[2,2,2,2,2,2,6])",Open@e3bf810,none,He-Wu Thm 3.2: n=217; p=7; m=2; j=1,,
 N41191,"SDS(384,353,136,[2,2,2,2,2,12])",Open@e3bf810,none,He-Wu Thm 3.2: n=217; p=7; m=2; j=1,,
@@ -48324,7 +48324,7 @@ N48322,"SDS(416,104,4,[2,2,2,52])",Open@e3bf810,none,C5; SelfConjugacyRows part0
 N48323,"SDS(416,104,4,[2,2,104])",Open@e3bf810,none,C13; SelfConjugacyRows part09,SignedDifferenceSets.SelfConjugacyRows.part09_not_hasSDS,Z9
 N48324,"SDS(416,104,4,[2,4,52])",Open@e3bf810,none,C13; SelfConjugacyRows part09,SignedDifferenceSets.SelfConjugacyRows.part09_not_hasSDS,Z9
 N48325,"SDS(416,104,4,[2,208])",Open@e3bf810,open,,,
-N48326,"SDS(416,104,4,[4,104])",Open@e3bf810,open,,,
+N48326,"SDS(416,104,4,[4,104])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part02.lean",SignedDifferenceSets.RuleERows.n48326_not_hasSDS,
 N48327,"SDS(416,104,4,[416])",Open@e3bf810,none,C26 (halved row N10512); HalfRows Part14,SignedDifferenceSets.HalfRows.n48327_not_hasSDS,Z29
 N48328,"SDS(416,111,6,[2,2,2,2,26])",Open@e3bf810,none,He-Wu Thm 3.2: n=105; p=3; m=2; j=1,,
 N48329,"SDS(416,111,6,[2,2,2,52])",Open@e3bf810,none,He-Wu Thm 3.2: n=105; p=3; m=2; j=1,,
