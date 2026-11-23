@@ -3995,7 +3995,7 @@ N3993,"SDS(132,114,6,[2,66])",Open@e3bf810,none,He-Wu Thm 3.2: n=108; p=3; m=2; 
 N3994,"SDS(132,114,6,[132])",Open@e3bf810,none,He-Wu Thm 3.2: n=108; p=3; m=2; j=1,,
 N3995,"SDS(132,117,68,[2,66])",Open@e3bf810,none,C5; SelfConjugacyRows part01,SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS,Z8
 N3996,"SDS(132,117,68,[132])",Open@e3bf810,none,C5; SelfConjugacyRows part01,SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS,Z8
-N3997,"SDS(132,123,42,[2,66])",Open@e3bf810,open,,,
+N3997,"SDS(132,123,42,[2,66])",Open@e3bf810,none,"RM, ramified multiplier theorem (Miller 2025 Thm 7, SDS form), R89 (MultiplierRam, ComplementSearch, RMRows/Part03)",SignedDifferenceSets.RMRows.n3997_not_hasSDS,
 N3998,"SDS(132,123,42,[132])",Open@e3bf810,none,"R86 A1 (Arasu-Ma 2001 Lemma 3.2/Thm 3.1, SDS form) on Z_3 x Z_44: C82's twist with t = 89 (primitive mod 3, 1 mod 44); eps = 1 and delta = 0 by sign_pos (n/p = 3 mod 4); D = X0 + P A1 with X0 flat on Z_44; C9 fixes a translate of X0 by 3; the X0 search (values 0, +-1, +-2, sum +-sqrt n) finds none (ArasuMa.not_hasSDS_of_a1Row); lean/SignedDifferenceSets/ArasuMaRows/Part04.lean",SignedDifferenceSets.ArasuMaRows.n3998_not_hasSDS,
 N3999,"SDS(132,125,100,[2,66])",Open@e3bf810,none,C7; MarkedCountsRows part01,SignedDifferenceSets.MarkedCountsRows.part01_not_hasSDS,Z16
 N4000,"SDS(132,125,100,[132])",Open@e3bf810,none,"A7 (C10, C10 (I13)); CosetRows Part42",SignedDifferenceSets.CosetRows.n4000_not_hasSDS,Z28
@@ -34935,7 +34935,7 @@ N34933,"SDS(357,301,55,[357])",Open@e3bf810,none,He-Wu Thm 3.2: n=246; p=2; m=3;
 N34934,"SDS(357,301,129,[357])",Open@e3bf810,none,He-Wu Thm 3.2: n=172; p=43; m=17; j=4,,
 N34935,"SDS(357,309,11,[357])",Open@e3bf810,none,He-Wu Thm 3.2: n=298; p=2; m=3; j=1,,
 N34936,"SDS(357,309,35,[357])",Open@e3bf810,none,He-Wu Thm 3.2: n=274; p=2; m=3; j=1,,
-N34937,"SDS(357,309,165,[357])",Open@e3bf810,open,,,
+N34937,"SDS(357,309,165,[357])",Open@e3bf810,none,"RM, ramified multiplier theorem (Miller 2025 Thm 7, SDS form), R89 (MultiplierRam, ComplementSearch, RMRows/Part04)",SignedDifferenceSets.RMRows.n34937_not_hasSDS,
 N34938,"SDS(357,309,237,[357])",Open@e3bf810,none,He-Wu Thm 3.2: n=72; p=2; m=3; j=1,,
 N34939,"SDS(357,312,2,[357])",Open@e3bf810,none,He-Wu Thm 3.2: n=310; p=2; m=3; j=1,,
 N34940,"SDS(357,312,59,[357])",Open@e3bf810,none,He-Wu Thm 3.2: n=253; p=11; m=3; j=1,,
@@ -51496,7 +51496,7 @@ N51494,"SDS(429,413,137,[429])",Open@e3bf810,none,He-Wu Thm 3.2: n=276; p=23; m=
 N51495,"SDS(429,413,371,[429])",Open@e3bf810,none,He-Wu Thm 3.2: n=42; p=2; m=3; j=1,,
 N51496,"SDS(429,420,8,[429])",Open@e3bf810,none,He-Wu Thm 3.2: n=412; p=103; m=13; j=1,,
 N51497,"SDS(429,420,53,[429])",Open@e3bf810,none,"I25 mod-367 split on the quotient ZMod 33 (C3, C24 on H), every branch closed by a verified Fincke-Pohst enumeration (QuotSplit); lean/SignedDifferenceSets/QuotSplitRows/Part29.lean",SignedDifferenceSets.QuotSplitRows.Part29.n51497_not_hasSDS,
-N51498,"SDS(429,420,177,[429])",Open@e3bf810,open,,,
+N51498,"SDS(429,420,177,[429])",Open@e3bf810,none,"RM, ramified multiplier theorem (Miller 2025 Thm 7, SDS form), R89 (MultiplierRam, ComplementSearch, RMRows/Part02)",SignedDifferenceSets.RMRows.n51498_not_hasSDS,
 N51499,"SDS(429,420,312,[429])",Open@e3bf810,none,C8; ParityRows,SignedDifferenceSets.ParityRows.parityRows_not_hasSDS,Z11
 N51500,"SDS(429,421,21,[429])",Open@e3bf810,open,,,
 N51501,"SDS(429,421,31,[429])",Open@e3bf810,none,He-Wu Thm 3.2: n=390; p=2; m=3; j=1,,

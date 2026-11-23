@@ -339,6 +339,13 @@ public import SignedDifferenceSets.TomographyRows.N3074
 public import SignedDifferenceSets.TomographyRows.N3104
 public import SignedDifferenceSets.Tests.Tomography
 public import SignedDifferenceSets.VectorSearchTree
+public import SignedDifferenceSets.MultiplierRam
+public import SignedDifferenceSets.ComplementSearch
+public import SignedDifferenceSets.Tests.MultiplierRam
+public import SignedDifferenceSets.RMRows.Part01
+public import SignedDifferenceSets.RMRows.Part02
+public import SignedDifferenceSets.RMRows.Part03
+public import SignedDifferenceSets.RMRows.Part04
 public import SignedDifferenceSets.DichotomyRows.Part02
 public import SignedDifferenceSets.DichotomyRows.Part02S10
 public import SignedDifferenceSets.DichotomyRows.Part02S11
