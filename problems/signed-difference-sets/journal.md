@@ -2,7 +2,7 @@
 
 ## 2026-11-23
 
-- 11:0x C85 (Rule D) verified; N12604, N12605, N12704, N12705 settled `none`. Table 94.43%.
+- 10:55 C85 (Rule D) verified; N12604, N12605, N12704, N12705 settled `none`. Table 94.43%.
 - Audit's lying-around items settled: 35 rows (SetRows Part00 sets, N65097 by C36, N8744/N8748 by C61, Ma tower rows). R85–R87 recorded. Table 94.42%.
 - C82 (Tan Thm 3.4 at prime-power order, composite V) verified. C83 (rule T on any quotient) and C84 (centre dichotomy) verified: 22 rows; 6 more C78 rows from the split searches (`OrbitImageSplit`). 28 rows settled `none`. Paused by the user. Table 94.37%.
 - C80 (channel joins over a rigid 2-group) and C81 (cross-link on Fix(t)) verified: 66 rows; plus 11 more C78 rows from the split searches (OrbitImageRows Part39+). 77 rows settled `none`. Table 94.33%.
