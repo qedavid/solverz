@@ -297,3 +297,5 @@ Still running detached (no agent watching; each appends its settle lines):
 - Old chain `scratch/w19/z42b/chain.sh`: N21760, then N21872 (`chain.out`); same finish steps.
 - RM runners (`scratch/w19/rm2-run.sh`, `rm2-loop.out`): N38214 (Part12), N19397 (Part13); then `python scratch/w19/r89-settle.py`, root, settle.
 Next after the pause: step 2, the theorem map (about 10 families for P2; summary theorems as a thin Lean layer importing the existing claims, no rebuild).
+
+**Resumed (the user, 2026-11-24 09:40): research mode.** Ideators allowed within the 3-agent limit; the settled-ready backlog is finished alongside (runners above, root/settle by the researcher); nothing that widens the baseline — such finds go under "For the user". Running: ideators `2026-11-24-g2` (G2), `2026-11-24-g456` (G4/G5/G6), `2026-11-24-unify` (general channel theorems, gap rows), all in `scratch/ideator/`. N21760 regenerated with split joins (`scratch/w19/z42c/run3.out`).
