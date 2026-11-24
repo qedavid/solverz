@@ -7,7 +7,9 @@ listed), must meet the coset sums of Phi = (eps, phi1) : G -> Z2 x Z_M at every 
 
 `z4z2rows.py check <id> ...`: lists and the join (`Z4Z2Join.joinZ`, same search as Lean) per row, with costs.
 `z4z2rows.py write <part> <id> ...`: lean/SignedDifferenceSets/Z4Z2JoinRows/Part<part>.lean, settle lines to
-scratch/w19/z42/<part>.tsv. Standard library and numpy only; Lean rechecks everything.
+scratch/w19/z42/<part>.tsv. `checkh`, `splith <id>`, `testsh`: the same with the Tan search on Delta / 2
+(Delta even by Ma's lemma, `Z4Z2Half`; bound 2c, n / 4), the join on the doubled list; split rows go to
+Z4Z2HalfRows/<ID>/, notes to scratch/w19/z42b/. Standard library and numpy only; Lean rechecks everything.
 """
 import math
 import sys
@@ -23,6 +25,8 @@ ROOT = kj.ROOT
 FOLDER = "Z4Z2JoinRows"
 NL = chr(10)
 NODECAP = 5_000  # Tan list-search nodes per declaration (37.8k exceeded the kernel memory at M = 44)
+HALF_NODECAP = 2_500  # nodes per declaration in `half` modes (one search part per file)
+HALF = False  # `half` modes: search E = Delta / 2 (Delta even by Ma's lemma, Z4Z2Half), bound 2c, n / 4
 
 
 def full_pt(C, a, b, c, d):
@@ -65,7 +69,8 @@ def complex_lists(g):
     """Tan's classes on Z_M (chanpowrows' plan) and, per class, the leaves passing every autocorrelation."""
     M, n, v = g["M"], g["n"], g["v"]
     s = 2 * v
-    B = 4 * g["c"]
+    B = 2 * g["c"] if HALF else 4 * g["c"]
+    ns = n // 4 if HALF else n  # the search's n (E's autocorrelation is tgt (n / 4))
     K = cp.kgroup(M, n)
     (T1, T2), _ = cp.two_gens(K, M)
     L1, L2 = cp.order(T1, M), cp.order(T2, M)
@@ -75,8 +80,8 @@ def complex_lists(g):
     for (r, (b2, n2)) in NF:
         gens = [(T1, r[0], r[1]), (T2, b2, n2), (1, s, True)]
         reps, lab, neg, dep, par, gi, zw = cp.forest(M, gens)
-        lv, nodes = cp.search(M, B, n, s, reps, lab, neg, zw)
-        fails = cp.leaf_fails(M, B, n, s, lab, neg, lv)
+        lv, nodes = cp.search(M, B, ns, s, reps, lab, neg, zw)
+        fails = cp.leaf_fails(M, B, ns, s, lab, neg, lv)
         good = [lv[i] for i in range(len(lv)) if not fails[i].any()]
         gs = []
         left = fails.any(axis=1) if len(lv) else np.zeros(0, dtype=bool)
@@ -95,7 +100,7 @@ def complex_lists(g):
         kk = max(1, -(-nodes // NODECAP))
         certs.append(dict(b1=r[0], n1=r[1], b2=b2, n2=n2, reps=reps, lab=lab, neg=neg, dep=dep, par=par, gi=gi,
                           zw=zw, gs=gs, k=kk, nodes=nodes, leaves=len(lv), good=len(good)))
-    CV = [[x - B for x in d] for d in LD]
+    CV = [[(2 if HALF else 1) * (x - B) for x in d] for d in LD]
     CC = []
     for r in range(M):
         for d in CV:
@@ -199,7 +204,7 @@ def check_full(R, nid):
     g = check(R, nid)
     cx = g["cx"]
     M, B = g["M"], cx["B"]
-    CCr = [[d[(y + r) % M] - B for y in range(M)] for d in cx["LD"] for r in range(M)]
+    CCr = [[(2 if HALF else 1) * (d[(y + r) % M] - B) for y in range(M)] for d in cx["LD"] for r in range(M)]
     BkC, BkD = {}, {}
     for d in CCr:
         for Bk, key in ((BkC, code2(d)), (BkD, code4(d))):
@@ -296,6 +301,9 @@ def theorem(g, part, control=False):
     out.append(f"theorem {name}_bkr : Klein3.bucketsOK {v} {name}A {name}BR = true := by\n  decide +kernel\n")
     out.append(long_def(f"{name}LD", "List (List ℕ)", [lean_list(d) for d in cx["LD"]],
                         f"/-- {g['nid']}'s order-4 differences `2c' + Δ` on `ZMod {M}` (listed leaves). -/\n"))
+    if HALF:
+        out.append(f"/-- {g['nid']}'s order-4 differences `4c' + Δ` (doubled). -/\n"
+                   f"def {name}LD2 : List (List ℕ) := dbl {name}LD\n")
     nld = len(cx["LD"])
     for q, nm2 in ((2, "BC"), (4, "BD")):
         t2 = "bkc" if q == 2 else "bkd"
@@ -335,7 +343,7 @@ def theorem(g, part, control=False):
                f"{cx['L2']} {cx['u']}\n" + cp.wrap("      ", R1, indent="      ") + f" {name}_cl := by\n"
                f"  decide +kernel\n")
     if control:
-        return "\n".join(out) + "\n" + control_tail(g, name)
+        return halfify("\n".join(out) + "\n" + control_tail(g, name), g)
     for i in range(len(g["VL0"])):
         out.append(jproof(name, i, g))
     js = [f"{name}_j{i}" for i in range(len(g["VL0"]))]
@@ -360,7 +368,35 @@ theorem {name}_not_hasSDS (inst : Fintype (Grp {ms})) :
       rcases hE with {" | ".join("rfl" for _ in js)}
       exacts [{", ".join(js)}]) inst
 """)
-    return "\n".join(out)
+    return halfify("\n".join(out), g)
+
+
+def self_conj_exp(v):
+    """The least i > 0 with v | 2^i + 1 (2 self-conjugate on ZMod v)."""
+    return next(i for i in range(1, v + 1) if (2 ** i + 1) % v == 0)
+
+
+def halfify(text, g):
+    """`half` modes: the searches on Δ / 2 (bound 2c, n / 4), the join on `dbl LD`, the row by
+    `not_hasSDS_of_z4z2RowHalf`."""
+    if not HALF:
+        return text
+    name = g["nid"].lower()
+    v, M, c, k, lam, n = g["v"], g["M"], g["c"], g["k"], g["lam"], g["n"]
+    nexpr = f"((({k} : ℕ) : ℤ) - {lean_int(lam)}).toNat"
+    for kw in ("searchL", "CertLOK"):
+        text = text.replace(f"{kw} {M} (2 * (2 * {c})) {nexpr} (2 * {v})", f"{kw} {M} (2 * {c}) {n // 4} (2 * {v})")
+    text = text.replace(f"rots {M} {4 * c} [{name}LD.getD", f"rots {M} {4 * c} [{name}LD2.getD")
+    text = text.replace(f"rots {M} {4 * c} {name}LD", f"rots {M} {4 * c} {name}LD2")
+    text = text.replace(f"rots {M} {4 * c} {name}LD22", f"rots {M} {4 * c} {name}LD2")
+    if "not_hasSDS_of_z4z2Row (ms" in text:
+        assert v % 2 == 1 and n % 4 == 0
+        text = text.replace("not_hasSDS_of_z4z2Row (ms", "not_hasSDS_of_z4z2RowHalf (ms")
+        text = text.replace(f"(s₂ := {g['s2']})\n", f"(s₂ := {g['s2']})\n    (n' := {n // 4}) (i := {self_conj_exp(v)})\n")
+        text = text.replace(f"    {name}_l0 {name}_l1", f"    (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)\n"
+                            f"    {name}_l0 {name}_l1")
+        text = text.replace("(the order-8 join on Z4 × Z2 × V)", "(the order-8 join on Z4 × Z2 × V, halved lists)")
+    return text
 
 
 def control_tail(g, name):
@@ -368,6 +404,7 @@ def control_tail(g, name):
     cx = g["cx"]
     v, M, c, t, k, lam, n = g["v"], g["M"], g["c"], g["t"], g["k"], g["lam"], g["n"]
     B = 4 * c
+    Bs = cx["B"]  # the search's bound (2c in `half` modes)
     nexpr = f"((({k} : ℕ) : ℤ) - {lean_int(lam)}).toNat"
     alive = [i for i, r in enumerate(g["res"]) if not r[0]]
     i = min(alive, key=lambda j: g["ops"][j])
@@ -383,10 +420,10 @@ def control_tail(g, name):
            f"  decide +kernel\n"]
     for j, ct in enumerate(cx["certs"] if M <= 20 else []):
         if ct["good"]:
-            d0 = next(d for d in cx["LD"] if all(d[x] == B + (-1 if ct["neg"][x] else 1) * (d[ct["reps"][ct["lab"][x]]] - B)
+            d0 = next(d for d in cx["LD"] if all(d[x] == Bs + (-1 if ct["neg"][x] else 1) * (d[ct["reps"][ct["lab"][x]]] - Bs)
                                                 for x in range(M)))
             idx = cx["LD"].index(d0)
-            vs = [d0[r] - B for r in ct["reps"]]
+            vs = [d0[r] - Bs for r in ct["reps"]]
             part = cp.codeV(vs) % ct["k"]
             out.append(f"/-- The order-4 list missing entry {idx} is refused by class {j}'s search. -/")
             out.append(f"example : searchL {M} (2 * (2 * {c})) {nexpr} (2 * {v}) {name}_c{j}.reps {name}_c{j}.lab\n"
@@ -419,6 +456,8 @@ def write_tests(R, ctl):
                 keep.append(b)
             text = "\n\n".join(keep)
         blocks.append(text)
+    if HALF:
+        return write_tests_half(blocks)
     text = f"""module
 
 public import SignedDifferenceSets.Z4Z2Join
@@ -452,6 +491,41 @@ def zsT (l : List ℕ) : List ℤ := l.map fun u => (u : ℤ) - 64
 end SignedDifferenceSets.Tests.Z4Z2Join
 """
     (ROOT / "lean" / "SignedDifferenceSets" / "Tests" / "Z4Z2Join.lean").write_text(text, encoding="utf-8",
+                                                                                     newline="\n")
+
+
+def write_tests_half(blocks):
+    text = f"""module
+
+public import SignedDifferenceSets.Z4Z2Half
+
+/-!
+# Tests for the order-8 join on Z4 × Z2 × V with halved lists (R87 E1)
+
+As `Tests.Z4Z2Join`, with the order-4 lists from the search on `Δ / 2` (bound `2c`, `n / 4`,
+`Z4Z2Half`) and the join on their doubles: the controls stay alive (O130's parameters
+`(80, 50, 14)` on `Z4 × Z20`, N5886 (O215's parameters `(160, 40, 4)`), CW(52, 36) in
+`Z2 × Z52`, N7411); for the first two the lists are certified complete and their buckets pass; a
+channel list missing an entry, a halved order-4 list missing an entry and a cover missing a class
+are refused. Generated by `solver/z4z2rows.py testsh`.
+-/
+
+@[expose] public section
+
+namespace SignedDifferenceSets.Tests.Z4Z2Half
+
+open CosetSearch KleinJoin Klein3 ChannelPowSearch SignedDifferenceSets.Z4Z2Join
+
+set_option maxRecDepth 100000
+set_option Elab.async false
+
+/-- Vectors written shifted into ℕ (cheap to elaborate). -/
+def zsT (l : List ℕ) : List ℤ := l.map fun u => (u : ℤ) - 64
+
+{NL.join(blocks)}
+end SignedDifferenceSets.Tests.Z4Z2Half
+"""
+    (ROOT / "lean" / "SignedDifferenceSets" / "Tests" / "Z4Z2Half.lean").write_text(text, encoding="utf-8",
                                                                                      newline="\n")
 
 
@@ -573,7 +647,8 @@ end SignedDifferenceSets.{FOLDER}
 """, encoding="utf-8", newline="\n")
         return f"{mod}.{fname}"
 
-    mods = [emit("Data", ["SignedDifferenceSets.Z4Z2Join"], "lists, vectors, buckets, certificates", data, zs=True)]
+    base = "SignedDifferenceSets.Z4Z2Half" if HALF else "SignedDifferenceSets.Z4Z2Join"
+    mods = [emit("Data", [base], "lists, vectors, buckets, certificates", data, zs=True)]
     deps = []
     for k in range(0, len(bk), SPLIT_B):
         deps.append(emit(f"B{k // SPLIT_B:02d}", [mods[0]], "order-4 bucket checks", bk[k:k + SPLIT_B]))
@@ -583,17 +658,29 @@ end SignedDifferenceSets.{FOLDER}
         deps.append(emit(f"J{k // SPLIT_J:02d}", [mods[0]], "join chunks", js[k:k + SPLIT_J]))
     final = emit("Row", deps, "the row theorem", row)
     print(nid, "modules", len(deps) + 2, "ops", g["ops"], flush=True)
-    tsv = ROOT / "scratch" / "w19" / "z42" / f"{tag}.tsv"
+    sdir = ROOT / "scratch" / "w19" / ("z42b" if HALF else "z42")
+    sdir.mkdir(exist_ok=True)
+    tsv = sdir / f"{tag}.tsv"
+    half = " on Delta/2 (Delta even by Ma's lemma, R87 E1)" if HALF else ""
     tsv.write_text(f"{nid}\tnone\tG2 round 3 (R87 Angles 2-3): contraction, three real channels (C10 lists) and two "
-                   f"order-4 channels (Tan u = 4 lists, C82) on Z4 x Z2 x V admit no choice meeting the mod-8 coset "
+                   f"order-4 channels (Tan u = 4 lists, C82{half}) on Z4 x Z2 x V admit no choice meeting the mod-8 coset "
                    f"sums; lean/SignedDifferenceSets/{FOLDER}/{tag}/Row.lean\t"
                    f"SignedDifferenceSets.{FOLDER}.{nid.lower()}_not_hasSDS\n", encoding="utf-8", newline="\n")
-    (ROOT / "scratch" / "w19" / "z42" / f"{tag}.mods").write_text("\n".join([mods[0]] + deps + [final]) + "\n",
+    (sdir / f"{tag}.mods").write_text("\n".join([mods[0]] + deps + [final]) + "\n",
                                                                  encoding="utf-8", newline="\n")
 
 
 def main():
+    global HALF
     R = kj.fam_rows()
+    if sys.argv[1] in ("checkh", "splith", "testsh"):
+        HALF = True
+        global FOLDER, NODECAP
+        FOLDER = "Z4Z2HalfRows"
+        NODECAP = HALF_NODECAP
+        global SPLIT_S
+        SPLIT_S = 1
+        sys.argv[1] = sys.argv[1][:-1]
     if sys.argv[1] == "check":
         for nid in sys.argv[2:]:
             g = check(R, nid)
