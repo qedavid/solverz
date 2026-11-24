@@ -283,7 +283,7 @@ Results only in scratch (git-ignored):
 
 **Coverage map (2026-11-23, scratch/coverage/):** 2,046 of 8,686 search-settled rows are decided by a theorem today (1,655 by verified claims); greedy cover 26 rules; redundant: C5, C13, C14 (in C7), C17, C19, C27, C32, C56. Needs the user: N63320 SDS(475,241,120) on Z475, listed `exists` (Gordon, Prime Power Pair), is killed by C72 (p = 5, t = 381) and IndexQSign — a correction candidate (cf. R67).
 
-**Needs the user (2026-11-23):** N31751 SDS(343,99,1) and N31757 SDS(343,100,2) on C₇³, Lean-checked sets (`R88Sets.lean`), not in print (R88): candidate Solutions. N63320: `n63320_not_hasSDS` (Tests/RuleQ.lean) proves Gordon's `exists` entry wrong: correction candidate. Undecided rows with Lean proofs: scratch/w19/settle-*-new.tsv.
+**Needs the user (2026-11-23):** N31751, N31757: approved as Z34 (2026-11-24). N63320: `n63320_not_hasSDS` (Tests/RuleQ.lean) proves Gordon's `exists` entry wrong: correction candidate. Undecided rows with Lean proofs: scratch/w19/settle-*-new.tsv.
 
 **Stopped by memory pressure (2026-11-24 ~00:00), not restarted (Claude Code reaped them; resume only on the user's word):**
 - Researcher's Q2 chain: RuleQ2, Tests.RuleQ2, RuleQ2Rows Parts 01–04 built; Parts 05–07, 09, 10 still to rebuild one at a time (`sh scratch/lean-slot.sh build researcher SignedDifferenceSets.RuleQ2Rows.PartNN 9`), then the root build (SKIPDEPS), `filter_root.py` on `settle-q2.tsv` (9 A rows), axioms, settle. Rebuilding all stale Q2 parts inside one root build peaked at 23 GB.

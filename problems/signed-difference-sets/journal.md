@@ -2,6 +2,7 @@
 
 ## 2026-11-24
 
+- 16:48 Z34 approved by the user: N31751, N31757 settled `exists` (sets on C₇³ by E4 transfer of O500, O501). Table 95.05%.
 - 16:46 The user approved settling the undecided (H228) rows with Lean proofs: 235 rows settled `none` (lists `scratch/w19/settle-*-new.tsv`; rules C82–C97 and earlier). New results for the paper. Table 95.05%.
 - 16:46 C90 with split joins: N21872 settled `none`. Table 94.71%.
 - 16:39 C98 (halved join, G2) verified; 13 rows settled `none`. Table 94.71%.

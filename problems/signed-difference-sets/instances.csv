@@ -31749,13 +31749,13 @@ N31747,"SDS(343,82,11,[343])",Open@e3bf810,none,C27; UnramifiedRows,SignedDiffer
 N31748,"SDS(343,85,18,[7,7,7])",Open@e3bf810,none,C41 (line tomography on a Z_p × Z_p quotient); TomographyQuotRows,SignedDifferenceSets.TomographyQuotRows.N31748.not_hasSDS,
 N31749,"SDS(343,85,18,[7,49])",Open@e3bf810,none,C41 (line tomography on a Z_p × Z_p quotient); TomographyQuotRows,SignedDifferenceSets.TomographyQuotRows.N31749.not_hasSDS,
 N31750,"SDS(343,85,18,[343])",Open@e3bf810,none,C27; UnramifiedRows,SignedDifferenceSets.unramifiedRows2_not_hasSDS,Z30
-N31751,"SDS(343,99,1,[7,7,7])",Open@e3bf810,open,,,
+N31751,"SDS(343,99,1,[7,7,7])",Open@e3bf810,exists,"set from round 4's E4 transfer (R88 Finding 3); checked in Lean, R88Sets",SignedDifferenceSets.SetRows.N31751.hasSDS,
 N31752,"SDS(343,99,1,[7,49])",Open@e3bf810,exists,"O500 (set found in the 2026-11-15/17 rounds: O3); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N31752.hasSDS,
 N31753,"SDS(343,99,1,[343])",Open@e3bf810,none,C21; MaRows part04,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part04,Z24
 N31754,"SDS(343,99,25,[7,7,7])",Open@e3bf810,none,C41 (line tomography on a Z_p × Z_p quotient); TomographyQuotRows,SignedDifferenceSets.TomographyQuotRows.N31754.not_hasSDS,
 N31755,"SDS(343,99,25,[7,49])",Open@e3bf810,none,"A7 (C10, C16); CosetRows Part01",SignedDifferenceSets.CosetRows.n31755_not_hasSDS,Z28
 N31756,"SDS(343,99,25,[343])",Open@e3bf810,none,E10/E11; C15; OrbitSearch,SignedDifferenceSets.OrbitRows.n31756_not_hasSDS,Z15
-N31757,"SDS(343,100,2,[7,7,7])",Open@e3bf810,open,,,
+N31757,"SDS(343,100,2,[7,7,7])",Open@e3bf810,exists,"set from round 4's E4 transfer (R88 Finding 3); checked in Lean, R88Sets",SignedDifferenceSets.SetRows.N31757.hasSDS,
 N31758,"SDS(343,100,2,[7,49])",Open@e3bf810,exists,"O501 (set found in the 2026-11-15/17 rounds: O3); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N31758.hasSDS,
 N31759,"SDS(343,100,2,[343])",Open@e3bf810,none,C21; MaRows part04,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part04,Z24
 N31760,"SDS(343,106,7,[7,7,7])",Open@e3bf810,none,C5; SelfConjugacyRows part06,SignedDifferenceSets.SelfConjugacyRows.part06_not_hasSDS,Z8
