@@ -299,3 +299,5 @@ Still running detached (no agent watching; each appends its settle lines):
 Next after the pause: step 2, the theorem map (about 10 families for P2; summary theorems as a thin Lean layer importing the existing claims, no rebuild).
 
 **Resumed (the user, 2026-11-24 09:40): research mode.** Ideators allowed within the 3-agent limit; the settled-ready backlog is finished alongside (runners above, root/settle by the researcher); nothing that widens the baseline — such finds go under "For the user". Running: ideators `2026-11-24-g2` (G2), `2026-11-24-g456` (G4/G5/G6), `2026-11-24-unify` (general channel theorems, gap rows), all in `scratch/ideator/`. N21760 regenerated with split joins (`scratch/w19/z42c/run3.out`).
+
+**For the user (2026-11-24, R94):** K3's corollary — no difference set (D ≥ 0) of order 4^e on Z₂ × A × B under K3's hypotheses — touches Leung–Ma–Schmidt 2009's open cases of Lander's conjecture; it may be new (Leung–Schmidt 2005, LMS 2004 not read). Outside the SDS baseline: not pursued.
