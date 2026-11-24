@@ -2,6 +2,7 @@
 
 ## 2026-11-24
 
+- 05:11 Rule Q2 complete in the root (Parts 05–07, 09, 10 rebuilt one at a time): N51500, N51433 settled `none`. Table 94.65%.
 - 02:50 C90's half search (Δ even): N7471 settled `none`; Q2's N53303, N53308 (undecided) in the root for the user. Table 94.65%.
 - 00:06 Rule Q2 (C91) Parts 01–04 in the root: 7 rows settled `none`. Table 94.65%.
 - 00:05 C92 (RM) rows with packed precompute: 6 rows settled `none` (N18740 undecided, kept for the user). Table 94.64%.
