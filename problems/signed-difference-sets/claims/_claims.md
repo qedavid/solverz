@@ -93,3 +93,4 @@
 | [C90](C90.md) | The order-8 join on Z2³ | C3, C10, C74, C77 | verified | `not_hasSDS_of_klein3Row` | — |
 | [C91](C91.md) | Rule Q: pair count over a subgroup with multiplier classes | C3, C9, C72, C73 | verified | `not_hasSDS_of_qRow` | — |
 | [C92](C92.md) | RM: a second multiplier theorem at a ramified prime | C3, C9, C50, C87 | verified | `not_hasSDS_of_rmRow` | Miller 2025, Thm 7 |
+| [C93](C93.md) | SC2: one active slice per direction on 2-groups, n = 4^e | C3, C92 | verified | `not_hasSDS_of_sc2Row` | — |

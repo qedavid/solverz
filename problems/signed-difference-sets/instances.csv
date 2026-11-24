@@ -737,7 +737,7 @@ N735,"SDS(64,46,30,[2,2,2,2,2,2])",Open@e3bf810,exists,other session; O28,Signed
 N736,"SDS(64,46,30,[2,2,2,2,4])",Open@e3bf810,exists,I15; O53,SignedDifferenceSets.Answer.N736.hasSDS,Z23
 N737,"SDS(64,46,30,[2,2,2,8])",Open@e3bf810,exists,I15; O54,SignedDifferenceSets.Answer.N737.hasSDS,Z23
 N738,"SDS(64,46,30,[2,2,4,4])",Open@e3bf810,exists,refuter; O29,SignedDifferenceSets.Answer.N738.hasSDS,Z14
-N739,"SDS(64,46,30,[2,2,16])",Open@e3bf810,open,,,
+N739,"SDS(64,46,30,[2,2,16])",Open@e3bf810,none,"R89 SC2 (2-power slices) on Z_2 x Z_2 x Z_16: Phi = (psi, eps) onto Z/2^(B+1) x Z_2^r; the contractions form a path in the profile tree (one difference +-2^e per level, TwoPowerRing.two_pow_dvd_of_negacyclic); every leaf has a negative mass or fails the slice budget by a Lagrangian bound against the kernel-checked slice tables (TwoPowerSlices.not_hasSDS_of_sc2Row); lean/SignedDifferenceSets/TwoPowerSlicesRows/Part01.lean",SignedDifferenceSets.TwoPowerSlicesRows.n739_not_hasSDS,
 N740,"SDS(64,46,30,[2,4,8])",Open@e3bf810,exists,I15; O55,SignedDifferenceSets.Answer.N740.hasSDS,Z23
 N741,"SDS(64,46,30,[2,32])",Open@e3bf810,none,C28; EvenRows,SignedDifferenceSets.EvenRows.n741_not_hasSDS,Z32
 N742,"SDS(64,46,30,[4,4,4])",Open@e3bf810,exists,I15; O56,SignedDifferenceSets.Answer.N742.hasSDS,Z23
@@ -3714,7 +3714,7 @@ N3712,"SDS(128,104,40,[2,4,16])",Open@e3bf810,exists,"O197 (set found in the 202
 N3713,"SDS(128,104,40,[2,8,8])",Open@e3bf810,exists,"O198 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N3713.hasSDS,
 N3714,"SDS(128,104,40,[2,64])",Open@e3bf810,none,C21; MaRows part01,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01,Z24
 N3715,"SDS(128,104,40,[4,4,8])",Open@e3bf810,exists,"O199 (set found in the 2026-11-15/17 rounds: ant); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N3715.hasSDS,
-N3716,"SDS(128,104,40,[4,32])",Open@e3bf810,open,,,
+N3716,"SDS(128,104,40,[4,32])",Open@e3bf810,none,"R89 SC2 (2-power slices) on Z_4 x Z_32: Phi = (psi, eps) onto Z/2^(B+1) x Z_2^r; the contractions form a path in the profile tree (one difference +-2^e per level, TwoPowerRing.two_pow_dvd_of_negacyclic); every leaf has a negative mass or fails the slice budget by a Lagrangian bound against the kernel-checked slice tables (TwoPowerSlices.not_hasSDS_of_sc2Row); lean/SignedDifferenceSets/TwoPowerSlicesRows/Part01.lean",SignedDifferenceSets.TwoPowerSlicesRows.n3716_not_hasSDS,
 N3717,"SDS(128,104,40,[8,16])",Open@e3bf810,open,,,
 N3718,"SDS(128,104,40,[128])",Open@e3bf810,none,C21; MaRows part01,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01,Z24
 N3719,"SDS(128,107,2,[2,2,2,2,2,2,2])",Open@e3bf810,none,He-Wu Thm 3.2: n=105; p=3; m=2; j=1,,
