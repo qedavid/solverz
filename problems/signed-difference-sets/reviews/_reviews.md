@@ -95,3 +95,4 @@ The refuter's reports that statuses here rest on, oldest first.
 | [R90](R90.md) | Unification: descent D, monomial channels R, W2Q | D, W2Q SURVIVE; R FLAWED in its containment list only | 2026-11-24 |
 | [R91](R91.md) | G2 structure: split involution, halved join, two long factors, D along U | SURVIVES (39 rows; 14 on one engine until Lean) | 2026-11-24 |
 | [R92](R92.md) | L families: cube rule, quadratic period pair | SURVIVES (36 open rows) | 2026-11-24 |
+| [R93](R93.md) | G4/G5: odd-fibre set on Z₂ × V; evenness | SURVIVES (26 rows; 3 need an exact check) | 2026-11-24 |
