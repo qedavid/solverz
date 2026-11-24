@@ -2,6 +2,7 @@
 
 ## 2026-11-24
 
+- 07:56 C90's half search: N22054 settled `none`. Table 94.66%.
 - 05:54 C93 (SC2) verified; N739, N3716 settled `none`; 15 undecided rows kept for the user. Table 94.66%.
 - 05:11 Rule Q2 complete in the root (Parts 05–07, 09, 10 rebuilt one at a time): N51500, N51433 settled `none`. Table 94.65%.
 - 02:50 C90's half search (Δ even): N7471 settled `none`; Q2's N53303, N53308 (undecided) in the root for the user. Table 94.65%.

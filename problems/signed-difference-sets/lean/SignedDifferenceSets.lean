@@ -339,6 +339,7 @@ public import SignedDifferenceSets.TomographyRows.N3074
 public import SignedDifferenceSets.TomographyRows.N3104
 public import SignedDifferenceSets.Tests.Tomography
 public import SignedDifferenceSets.VectorSearchTree
+public import SignedDifferenceSets.Z4Z2HalfRows.N22054.Row
 public import SignedDifferenceSets.TwoPowerRing
 public import SignedDifferenceSets.TwoPowerSlices
 public import SignedDifferenceSets.TwoPowerSlicesRow
