@@ -96,3 +96,5 @@
 | [C93](C93.md) | SC2: one active slice per direction on 2-groups, n = 4^e | C3, C92 | verified | `not_hasSDS_of_sc2Row` | — |
 | [C94](C94.md) | Descent D: dividing out self-conjugate primes leaves a smaller SDS | C3, C5, C26, C56 | verified | `IsSDS.hasSDS_divided` | — |
 | [C95](C95.md) | W2Q: Wilbrink at p = 2 on any odd quotient | C3, C9, C59 | verified | `not_hasSDS_of_w2qRow` | Wilbrink 1985 (group case) |
+| [C96](C96.md) | The cube rule: Frobenius at 3 bounds the 3-rank | C3 | verified | `IsSDS.cube_rule` | — |
+| [C97](C97.md) | The quadratic period pair on F × Z_r | C3, C9 | verified | `PeriodPair.not_hasSDS_pair` | Mann 1952 (method) |

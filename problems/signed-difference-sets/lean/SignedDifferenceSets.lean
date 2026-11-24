@@ -339,6 +339,12 @@ public import SignedDifferenceSets.TomographyRows.N3074
 public import SignedDifferenceSets.TomographyRows.N3104
 public import SignedDifferenceSets.Tests.Tomography
 public import SignedDifferenceSets.VectorSearchTree
+public import SignedDifferenceSets.CubeRule
+public import SignedDifferenceSets.Tests.CubeRule
+public import SignedDifferenceSets.CubeRuleRows
+public import SignedDifferenceSets.PeriodPair
+public import SignedDifferenceSets.Tests.PeriodPair
+public import SignedDifferenceSets.PeriodPairRows
 public import SignedDifferenceSets.Z4Z2JoinSplit
 public import SignedDifferenceSets.Z4Z2HalfRows.N21760.Row
 public import SignedDifferenceSets.HalvingRows.Part13
