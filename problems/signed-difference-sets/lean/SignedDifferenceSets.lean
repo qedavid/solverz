@@ -339,6 +339,13 @@ public import SignedDifferenceSets.TomographyRows.N3074
 public import SignedDifferenceSets.TomographyRows.N3104
 public import SignedDifferenceSets.Tests.Tomography
 public import SignedDifferenceSets.VectorSearchTree
+public import SignedDifferenceSets.Tests.Z4Z2Half
+public import SignedDifferenceSets.DividedDescent
+public import SignedDifferenceSets.Tests.DividedDescent
+public import SignedDifferenceSets.DividedDescentRows.Part01
+public import SignedDifferenceSets.WilbrinkQuot
+public import SignedDifferenceSets.Tests.WilbrinkQuot
+public import SignedDifferenceSets.WilbrinkQuotRows.Part01
 public import SignedDifferenceSets.Z4Z2HalfRows.N22054.Row
 public import SignedDifferenceSets.TwoPowerRing
 public import SignedDifferenceSets.TwoPowerSlices

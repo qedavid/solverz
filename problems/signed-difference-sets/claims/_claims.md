@@ -94,3 +94,5 @@
 | [C91](C91.md) | Rule Q: pair count over a subgroup with multiplier classes | C3, C9, C72, C73 | verified | `not_hasSDS_of_qRow` | — |
 | [C92](C92.md) | RM: a second multiplier theorem at a ramified prime | C3, C9, C50, C87 | verified | `not_hasSDS_of_rmRow` | Miller 2025, Thm 7 |
 | [C93](C93.md) | SC2: one active slice per direction on 2-groups, n = 4^e | C3, C92 | verified | `not_hasSDS_of_sc2Row` | — |
+| [C94](C94.md) | Descent D: dividing out self-conjugate primes leaves a smaller SDS | C3, C5, C26, C56 | verified | `IsSDS.hasSDS_divided` | — |
+| [C95](C95.md) | W2Q: Wilbrink at p = 2 on any odd quotient | C3, C9, C59 | verified | `not_hasSDS_of_w2qRow` | Wilbrink 1985 (group case) |
