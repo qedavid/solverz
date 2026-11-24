@@ -2,6 +2,7 @@
 
 ## 2026-11-24
 
+- 16:39 C98 (halved join, G2) verified; 13 rows settled `none`. Table 94.71%.
 - 15:53 C90 with split joins: N7341 settled `none`. Table 94.69%.
 - 14:55 C96 (cube rule) and C97 (quadratic period pair) verified; 19 rows settled `none` (17 undecided kept for the user). Table 94.69%.
 - 14:30 C90 with split joins (`Z4Z2JoinSplit`): N21760 settled `none`. Table 94.66%.

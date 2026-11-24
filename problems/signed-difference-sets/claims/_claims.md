@@ -98,3 +98,4 @@
 | [C95](C95.md) | W2Q: Wilbrink at p = 2 on any odd quotient | C3, C9, C59 | verified | `not_hasSDS_of_w2qRow` | Wilbrink 1985 (group case) |
 | [C96](C96.md) | The cube rule: Frobenius at 3 bounds the 3-rank | C3 | verified | `IsSDS.cube_rule` | — |
 | [C97](C97.md) | The quadratic period pair on F × Z_r | C3, C9 | verified | `PeriodPair.not_hasSDS_pair` | Mann 1952 (method) |
+| [C98](C98.md) | The halved join on G/⟨g′⟩ (G2) | C3, C9, C26, C53, C74 | verified | `HalfPairCert.not_hasSDS` | — |
