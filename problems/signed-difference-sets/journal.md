@@ -2,6 +2,7 @@
 
 ## 2026-11-24
 
+- 14:30 C90 with split joins (`Z4Z2JoinSplit`): N21760 settled `none`. Table 94.66%.
 - 11:34 C94 (descent D) and C95 (W2Q) verified; N44080, N44099, N43534 settled `none` (4 undecided kept for the user). Table 94.66%.
 - 07:56 C90's half search: N22054 settled `none`. Table 94.66%.
 - 05:54 C93 (SC2) verified; N739, N3716 settled `none`; 15 undecided rows kept for the user. Table 94.66%.

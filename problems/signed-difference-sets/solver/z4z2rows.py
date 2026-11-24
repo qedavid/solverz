@@ -9,7 +9,8 @@ listed), must meet the coset sums of Phi = (eps, phi1) : G -> Z2 x Z_M at every 
 `z4z2rows.py write <part> <id> ...`: lean/SignedDifferenceSets/Z4Z2JoinRows/Part<part>.lean, settle lines to
 scratch/w19/z42/<part>.tsv. `checkh`, `splith <id>`, `testsh`: the same with the Tan search on Delta / 2
 (Delta even by Ma's lemma, `Z4Z2Half`; bound 2c, n / 4), the join on the doubled list; split rows go to
-Z4Z2HalfRows/<ID>/, notes to scratch/w19/z42b/. Standard library and numpy only; Lean rechecks everything.
+Z4Z2HalfRows/<ID>/, notes to scratch/w19/z42b/. `splith2 <cap> <id>`: `splith` with a
+heavy first channel's join split over a2 chunks of at most <cap> tests (`Z4Z2JoinSplit`, modules P<k>). Standard library and numpy only; Lean rechecks everything.
 """
 import math
 import sys
@@ -193,6 +194,56 @@ def check(R, nid):
 
 
 CHUNK = 800  # join tests per declaration (3000 took 8 GB at M = 44)
+ASPLIT = None  # `splith2`: a single-a1 chunk over CHUNK is split over a2 chunks of at most ASPLIT tests
+
+
+def a2_ops(g, i, j):
+    """`joinz`'s tests for E0 = VL0[i], a1 = A[j], per a2 (same count as `per`, less the 1 for a1)."""
+    c, v, M, A = g["c"], g["v"], g["M"], g["A"]
+    E0, a1 = g["VL0"][i], A[j]
+    _, _, _, BkR, BkC, BkD = g["res"][i]
+    kl = lambda a, b, cc, d: all(full_pt(2 * c, *w) for w in zip(a, b, cc, d))
+    x = mix(v, M, E0, a1)
+    b1 = BkC.get(need_c(x), [])
+    out = []
+    for a2 in A:
+        o = 1
+        for a3 in BkR.get(need_v(E0, a1, a2), []):
+            o += 1
+            if not kl(E0, a1, a2, a3):
+                continue
+            w = mix(v, M, a2, a3)
+            for d1 in b1:
+                o += 1
+                if cyc_v(c, x, d1):
+                    o += len(BkD.get(need_d(x, w, d1), []))
+        out.append(o)
+    return out
+
+
+def jsplit(name, i, k, a, g, args, tail):
+    """The chunk `jc{i}_{k}` (a1 = A[a] alone) from a2 chunks `jp{i}_{k}_{m}` (`Z4Z2JoinSplit`)."""
+    ops = a2_ops(g, i, a)
+    cuts, acc = [0], 0
+    for j, t in enumerate(ops):
+        if acc + t > ASPLIT and j > cuts[-1]:
+            cuts.append(j)
+            acc = 0
+        acc += t
+    cuts.append(len(ops))
+    o = f"(({name}A.drop {a}).take 1)"
+    out = []
+    for m, (p, q) in enumerate(zip(cuts, cuts[1:])):
+        out.append(f"theorem {name}_jp{i}_{k}_{m} :\n    joinZO {args} {o}\n"
+                   f"      (({name}A.drop {p}).take {q - p}) {name}BR {name}BC {name}BD = true := by\n"
+                   f"  decide +kernel\n\n")
+    proof = (f"(by decide +kernel : joinZO {args} {o}\n"
+             f"        ({name}A.drop {len(ops)}) {name}BR {name}BC {name}BD = true)")
+    for m in reversed(range(len(cuts) - 1)):
+        proof = f"(joinZO_a_step {name}_jp{i}_{k}_{m}\n      {proof})"
+    out.append(f"theorem {name}_jc{i}_{k} :\n    joinZO {args} {o}\n      {tail} = true :=\n"
+               f"  joinZO_of_drop_zero {proof}\n\n")
+    return out
 
 
 def lean_bool(b):
@@ -232,6 +283,9 @@ def jproof(name, i, g):
     tail = f"{name}A {name}BR {name}BC {name}BD"
     out = []
     for k, (a, b) in enumerate(zip(cuts, cuts[1:])):
+        if ASPLIT and b - a == 1 and per[a] > CHUNK:
+            out += jsplit(name, i, k, a, g, args, tail)
+            continue
         out.append(f"theorem {name}_jc{i}_{k} :\n    joinZO {args} (({name}A.drop {a}).take {b - a})\n"
                    f"      {tail} = true := by\n  decide +kernel\n\n")
     out.append(f"theorem {name}_jz{i} :\n    joinZO {args} ({name}A.drop {len(per)}) {tail} = true := by\n"
@@ -597,14 +651,18 @@ def write_split(R, nid):
     part = tag.lower()
     text = theorem(g, part)
     blocks = re.split(r"\n\n(?=(?:/--|theorem|def|set_option|example))", text.strip("\n"))
-    data, bk, ss, js, row = [], [], [], [], []
+    data, bk, ss, js, row, jp = [], [], [], [], [], []
     for b in blocks:
         m = re.search(r"^theorem (\S+)", b, re.M)
         if not m:
             data.append(b)
             continue
         nm = m.group(1)
-        if re.search(r"_c\d+_s\d+$", nm):
+        if ASPLIT and re.search(r"_jp\d+_\d+_\d+$", nm):
+            jp.append(b)
+        elif ASPLIT and "joinZO_a_step" in b:
+            row.append(b)
+        elif re.search(r"_c\d+_s\d+$", nm):
             ss.append(b)
         elif re.search(r"_(jc\d+_\d+|jz\d+)$", nm):
             js.append(b)
@@ -656,7 +714,9 @@ end SignedDifferenceSets.{FOLDER}
         deps.append(emit(f"S{k // SPLIT_S:02d}", [mods[0]], "Tan list-search parts", ss[k:k + SPLIT_S]))
     for k in range(0, len(js), SPLIT_J):
         deps.append(emit(f"J{k // SPLIT_J:02d}", [mods[0]], "join chunks", js[k:k + SPLIT_J]))
-    final = emit("Row", deps, "the row theorem", row)
+    for k, b in enumerate(jp):
+        deps.append(emit(f"P{k:02d}", [mods[0]], "join chunks of one first channel", [b]))
+    final = emit("Row", deps + (["SignedDifferenceSets.Z4Z2JoinSplit"] if ASPLIT else []), "the row theorem", row)
     print(nid, "modules", len(deps) + 2, "ops", g["ops"], flush=True)
     sdir = ROOT / "scratch" / "w19" / ("z42b" if HALF else "z42")
     sdir.mkdir(exist_ok=True)
@@ -673,6 +733,11 @@ end SignedDifferenceSets.{FOLDER}
 def main():
     global HALF
     R = kj.fam_rows()
+    if sys.argv[1] == "splith2":  # `splith` with heavy first channels split over a2 (ASPLIT tests each)
+        global ASPLIT
+        ASPLIT = int(sys.argv[2])
+        del sys.argv[2]
+        sys.argv[1] = "splith"
     if sys.argv[1] in ("checkh", "splith", "testsh"):
         HALF = True
         global FOLDER, NODECAP
