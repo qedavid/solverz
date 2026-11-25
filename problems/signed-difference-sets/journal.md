@@ -2,7 +2,7 @@
 
 ## 2026-11-25
 
-- 22:44 C90 split joins: N7435 built, a second proof beside C98 (evidence merged). All 11 Z4 × Z2 rows done.
+- 22:44 C90 split joins: N7435 built, a second proof beside C98 (in the root; the table keeps C98 as its evidence). All 11 Z4 × Z2 rows done.
 - 22:16 C99 (odd-fibre split), C100 (spike rule), C101 (fibre residues) verified; 37 rows settled `none`. Table 95.12%.
 - 08:42 12 stored sets checked in Lean (SetRows Part02, Big.Part34; approved by the user 2026-11-24): N3010, N3245, N3387, N3389, N3406, N3540–N3543, N16891, N16915, N16916 settled `exists`. Table 95.07%.
 - 07:55 C90 with split joins: N7436 settled `none`. Table 95.05%.
