@@ -56,4 +56,5 @@
 ## Notes
 
 - 2026-11-25 (the user): N2996 (120,51,2) in C₁₂₀, a row of Z50, was already in Gordon's SDS table update 0363d5b (2026-11-12, 'Gordon 2026 character/multiplier search') before our set O149 was found (2026-11-15/17): the row stays `exists` (our Lean check), but the set is not new; credit Gordon 2026. The same holds for N29863, N44062, N44153, N62263 (O498, O511, O512, O519), which leave the draft batch B40.
+- 2026-11-25: the rows of Z34–Z50 are now tagged in `instances.csv` (969 rows; they had been listed here on 2026-11-24 without the tag). Counts that differ from the texts: Z39 has 22 rows (text: 23; N4195 came later and is in a new proposal), Z47 has 61 (text: 66), Z50 has the 163 sets settled when it was proposed (the later sets of O108–O524 are a separate proposal).
 

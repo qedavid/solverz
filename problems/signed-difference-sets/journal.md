@@ -2,6 +2,7 @@
 
 ## 2026-11-25
 
+- 23:12 Solution tags written for the approved Z34–Z50: 969 rows in `instances.csv`.
 - 23:09 Imported from Gordon's sds.json 0363d5b (approved by the user): N1797, N2714, N3844, N3846, N6434, N11104 settled `none` (Character search, Gordon 2026; no Lean of ours). Table 95.13%.
 - 23:09 N63320 switched exists → none (approved by the user): our Lean proves no SDS on C475; Gordon's 0363d5b agrees. corrections.md updated.
 - 22:44 C90 split joins: N7435 built, a second proof beside C98 (in the root; the table keeps C98 as its evidence). All 11 Z4 × Z2 rows done.
