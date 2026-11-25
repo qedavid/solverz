@@ -97,3 +97,4 @@ The refuter's reports that statuses here rest on, oldest first.
 | [R92](R92.md) | L families: cube rule, quadratic period pair | SURVIVES (36 open rows) | 2026-11-24 |
 | [R93](R93.md) | G4/G5: odd-fibre set on Z₂ × V; evenness | SURVIVES (26 rows; 3 need an exact check) | 2026-11-24 |
 | [R94](R94.md) | H0 on Z₂ × V: spike rule S1–S5, K1–K3 | SURVIVES (H0 in full ⊇ an open LMS 2009 case) | 2026-11-24 |
+| [R95](R95.md) | Credit check: C25, C48, C50, C57, C68, C69, C73, C86, C92, C97, K3 | FLAWED (credit records; no math broken) | 2026-11-25 |
