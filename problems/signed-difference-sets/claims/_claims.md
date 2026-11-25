@@ -99,3 +99,6 @@
 | [C96](C96.md) | The cube rule: Frobenius at 3 bounds the 3-rank | C3 | verified | `IsSDS.cube_rule` | — |
 | [C97](C97.md) | The quadratic period pair on F × Z_r | C3, C9 | verified | `PeriodPair.not_hasSDS_pair` | Mann 1952 (method) |
 | [C98](C98.md) | The halved join on G/⟨g′⟩ (G2) | C3, C9, C26, C53, C74 | verified | `HalfPairCert.not_hasSDS` | — |
+| [C99](C99.md) | The odd-fibre split on Z₂ × V | C3, C9, C26 | verified | `not_hasSDS_of_liftJoinRow` | — |
+| [C100](C100.md) | The spike rule on Z₂ × V | C3, C9, C26, C54 | verified | `not_hasSDS_of_spikeNoTRow` | — |
+| [C101](C101.md) | Fibre residues under a defect multiplier | C3, C65 | verified | `false_of_resSearch_fixed` | — |
