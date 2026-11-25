@@ -63318,7 +63318,7 @@ N63316,"SDS(475,241,12,[475])",Open@e3bf810,none,He-Wu Thm 3.2: n=229; p=229; m=
 N63317,"SDS(475,241,116,[5,95])",Open@e3bf810,none,C22; SylowRows chunk 6,SignedDifferenceSets.sylowRows6_not_hasSDS,Z25
 N63318,"SDS(475,241,116,[475])",Open@e3bf810,none,C22; SylowRows chunk 6,SignedDifferenceSets.sylowRows6_not_hasSDS,Z25
 N63319,"SDS(475,241,120,[5,95])",Open@e3bf810,exists,Gordon Thm 4.1 (database lag); O107,SignedDifferenceSets.Answer.N63319.hasSDS,
-N63320,"SDS(475,241,120,[475])",Yes@e3bf810,exists,Gordon: Prime Power Pair,,
+N63320,"SDS(475,241,120,[475])",Yes@e3bf810,none,"no SDS on C475: C72 confinement at p = 5, t = 381; Rule Q's closed form at q = 5 (n ≤ 114 < 121); IndexQSign (R67, R88); Gordon's sds.json 0363d5b (2026-11-12) also says No (Orbit exhaust); the old snapshot e3bf810's Yes was wrong",SignedDifferenceSets.Tests.n63320_not_hasSDS,
 N63321,"SDS(475,246,115,[5,95])",Open@e3bf810,none,"Rule Q with signs L1/L2, R88 (RuleQSign, RuleQSignRows/Part11)",SignedDifferenceSets.RuleQSignRows.n63321_not_hasSDS,
 N63322,"SDS(475,246,115,[475])",Open@e3bf810,none,C27; UnramifiedRows,SignedDifferenceSets.unramifiedRows4_not_hasSDS,Z30
 N63323,"SDS(475,246,121,[5,95])",Open@e3bf810,none,C22; SylowRows chunk 6,SignedDifferenceSets.sylowRows6_not_hasSDS,Z25
