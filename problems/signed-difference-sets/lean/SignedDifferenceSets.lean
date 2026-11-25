@@ -339,6 +339,8 @@ public import SignedDifferenceSets.TomographyRows.N3074
 public import SignedDifferenceSets.TomographyRows.N3104
 public import SignedDifferenceSets.Tests.Tomography
 public import SignedDifferenceSets.VectorSearchTree
+public import SignedDifferenceSets.SetRows.Part02
+public import SignedDifferenceSets.SetRows.Big.Part34
 public import SignedDifferenceSets.Z4Z2HalfRows.N7436.Row
 public import SignedDifferenceSets.Z4Z2HalfRows.N21872.Row
 public import SignedDifferenceSets.HalvedJoin

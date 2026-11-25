@@ -2,6 +2,7 @@
 
 ## 2026-11-25
 
+- 08:42 12 stored sets checked in Lean (SetRows Part02, Big.Part34; approved by the user 2026-11-24): N3010, N3245, N3387, N3389, N3406, N3540–N3543, N16891, N16915, N16916 settled `exists`. Table 95.07%.
 - 07:55 C90 with split joins: N7436 settled `none`. Table 95.05%.
 ## 2026-11-24
 
