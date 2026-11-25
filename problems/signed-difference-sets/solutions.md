@@ -52,3 +52,8 @@
 | Z3 | A (25, 12, 1) signed difference set in C₅ × C₅ | Gordon's SDS table, `SDS(25,12,1,[5,5])`, Open (sds.json e3bf810); not ruled out by He–Wu | `SignedDifferenceSets.Answer.N49.hasSDS` | SURVIVES ([R2](reviews/R2.md)) | ours | 2026-11-05 | P1 v1 → D. M. Gordon (email), 2026-11-09 |
 | Z2 | No (20, 17, 8) signed difference set in C₂ × C₁₀ | Gordon's SDS table, `SDS(20,17,8,[2,10])`, Open (sds.json e3bf810); not ruled out by He–Wu | `SignedDifferenceSets.Answer.N32.not_hasSDS` | SURVIVES ([R1](reviews/R1.md)) | ours | 2026-11-05 | P1 v1 → D. M. Gordon (email), 2026-11-09 |
 | Z1 | No (9, 8, 1) signed difference set in C₃ × C₃ | Gordon's SDS table, `SDS(9,8,1,[3,3])`, Open (sds.json e3bf810); not ruled out by He–Wu | `SignedDifferenceSets.Answer.N3.not_hasSDS` | SURVIVES ([R1](reviews/R1.md)) | ours | 2026-11-05 | P1 v1 → D. M. Gordon (email), 2026-11-09 |
+
+## Notes
+
+- 2026-11-25 (the user): N2996 (120,51,2) in C₁₂₀, a row of Z50, was already in Gordon's SDS table update 0363d5b (2026-11-12, 'Gordon 2026 character/multiplier search') before our set O149 was found (2026-11-15/17): the row stays `exists` (our Lean check), but the set is not new; credit Gordon 2026. The same holds for N29863, N44062, N44153, N62263 (O498, O511, O512, O519), which leave the draft batch B40.
+
