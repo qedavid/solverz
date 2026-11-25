@@ -1,5 +1,8 @@
 # Journal
 
+## 2026-11-25
+
+- 07:55 C90 with split joins: N7436 settled `none`. Table 95.05%.
 ## 2026-11-24
 
 - 16:48 Z34 approved by the user: N31751, N31757 settled `exists` (sets on C₇³ by E4 transfer of O500, O501). Table 95.05%.
