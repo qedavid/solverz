@@ -339,6 +339,7 @@ public import SignedDifferenceSets.TomographyRows.N3074
 public import SignedDifferenceSets.TomographyRows.N3104
 public import SignedDifferenceSets.Tests.Tomography
 public import SignedDifferenceSets.VectorSearchTree
+public import SignedDifferenceSets.Z4Z2HalfRows.N7435.Row
 public import SignedDifferenceSets.OddFibre
 public import SignedDifferenceSets.QuotLift
 public import SignedDifferenceSets.Tests.OddFibreN236
