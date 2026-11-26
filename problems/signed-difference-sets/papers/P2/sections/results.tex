@@ -81,9 +81,27 @@ with parameters $(256,246,182)$.
 \end{theorem}
 
 \begin{proof}
-\todo{the zero-pattern argument of C49: per coset of $\mathbb{Z}_2^4$ the largest zero count $M$ of a coset with a minus point
-satisfies $M^2\le 16w-w^2\le M^2+(w-M)^2$ and $16w-w^2\le wM$, so $w=0$ or $w=M=8$; the second pattern dies by a character
-of $\mathbb{Z}_2^4$, which would give $(F+1)^2=8$}
+Let $E\cong\mathbb{Z}_2^4$ be the subgroup. By Lemma~\ref{lem:square}, $s^2 = 246+182\cdot 255 = 216^2$; take $s=216$. Then $D$
+has $d = 10$ zeros and $m = 15$ minus points, and $\mu = v-2s+\lambda = 6$. In the notation of the proof of
+Theorem~\ref{thm:complement}, write $c_Z(g)$, $c_{ZN}(g)$, $c_{NZ}(g)$, $c_N(g)$ for the numbers of pairs $(x,x+g)$ of the
+indicated kinds; then $c_Z + 2c_{ZN} + 2c_{NZ} + 4c_N = 6$ at every $g\neq0$.
+
+At $g\in E\setminus\{0\}$ we have $c_{ZN}(g) = c_{NZ}(g)$ and $c_N(g)$ even, so $c_N(g) = 0$ and $c_Z(g)+4c_{ZN}(g) = 6$. Hence each
+of the $16$ cosets of $E$ contains at most one minus point: $15$ cosets contain one, and one coset $R$ contains none. Summing
+$c_Z+4c_{ZN} = 6$ over $g\in E\setminus\{0\}$, and writing $w$ for the number of zeros outside $R$ and $z_C$ for the number of zeros in
+a coset $C\neq R$, gives $\sum_{C\neq R} z_C^2 = 16w-w^2$. With $M = \max_{C\neq R} z_C$ and $\sum_{C\neq R} z_C = w$ this forces
+$M^2\le 16w-w^2\le\min\bigl(wM,\ M^2+(w-M)^2\bigr)$, hence $w = 0$ or $w = M = 8$.
+
+If $w = 0$, all zeros lie in $R$. The $15\cdot 14 = 210$ differences of two minus points lie outside $E$ and, as
+$4c_N\le 6$, are pairwise distinct; since $|G\setminus E| = 240$, some $g\notin E$ is not such a difference. There
+$c_Z(g) = 0$ and $c_N(g)=0$, so $6 = 2c_{ZN}(g)+2c_{NZ}(g)$; but $R+g$ contains one minus point, so $c_{ZN}(g), c_{NZ}(g)\le 1$, a
+contradiction.
+
+If $w = M = 8$, one coset $C$ holds its minus point, $8$ zeros and $7$ plus points, and $R$ holds the remaining $2$ zeros. Identify
+$C$ with $E$ by the minus point, and let $S\subseteq E\setminus\{0\}$ be the set of zeros ($|S| = 8$) and $0, v_0$ the zeros of $R$ after
+a translation. The equation at $g = u\in E\setminus\{0\}$ reads $\sum_x 1_S(x)1_S(x+u) + 2[u=v_0] + 4\cdot 1_S(u) = 6$. Applying a
+character $\chi$ of $E$ with $\chi(v_0) = -1$ and writing $F = 1+\chi(S)$ gives $F^2+2F = 7$, that is $(F+1)^2 = 8$, which has no
+integer solution.
 \end{proof}
 
 Theorem~\ref{thm:twotorsion} settles \lrows{TwoTorsionRows} cases.
@@ -100,7 +118,10 @@ $\mu = |E|+(\lambda-v+2)/4$; so is $G-E-[0]$, and $D$ is the set of Theorem~\ref
 Write $D = G-[0]-2E$ and $t = |E|$. For $g\neq0$ let $e(g) = 1_E(g)$ and $N(g)$ the number of $x\in E$ with $x+g\in E$.
 Expanding $DD^{(-1)}$ at $g$ gives $2(e(g)+e(-g)) + 4N(g) = \beta$ with $\beta = \lambda-v+2+4t$. If $4\mid\lambda-v+2$, then
 $e(g)+e(-g)$ is even, so $e(g)=e(-g)$ and $E = E^{(-1)}$; then $e(g)+N(g) = \beta/4$ for every $g\neq0$, which says that $E$
-is a partial difference set with $\lambda'-\mu' = -1$. \todo{the statement for $G-E-[0]$}
+is a partial difference set with $\lambda'-\mu' = -1$. For $P = G-[0]-E$, using $E = E^{(-1)}$, $GE = |E|G$ and
+$E^2 = |E|[0]+(\mu-1)E+\mu(G-[0]-E)$, a direct computation gives $PP^{(-1)} = \alpha G + \beta[0] - P$ for integers
+$\alpha,\beta$; writing $G = [0]+P+(G-[0]-P)$ shows that $P$ is a partial difference set with $\lambda_P = \alpha-1$ and
+$\mu_P = \alpha$. Finally $P-(G-P-[0]) = G-[0]-2E = D$.
 \end{proof}
 
 Without $\lambda\equiv v-2\pmod 4$ the converse fails: for the Paley set $(7,6,-1)$ the set $E$ is skew.
@@ -117,8 +138,14 @@ Let $G$ have odd order $v$ and $\lambda\equiv v-2\pmod 4$.
 \begin{proof}
 In Theorem~\ref{thm:pdsconverse}, $e(g)+N(g) = \beta/4$. Pairing $a\mapsto 2y-a$ in $E$ gives $N(2y)\equiv e(y)\pmod 2$, so
 $e(y)+e(2y)\equiv\beta/4\pmod 2$. If $\beta/4$ is odd, $x\mapsto 2x$ (a bijection, as $v$ is odd) maps $E$ onto the complement
-of $E$ in $G\setminus\{0\}$, so $2t = v-1$: part~1. For part~2, $\beta/4 = 2$, so $E$ is closed under doubling and $N\le 2$; an
-element of order $9$ or $27$ in $E$ gives three pairs with one difference. \todo{complete part~2 from \lean{not\_hasSDS\_of\_d3}}
+of $E$ in $G\setminus\{0\}$, so $2t = v-1$: part~1.
+
+For part~2, $s^2 = 242\cdot 162 = 198^2$ gives $t = 22$ after the normalization of Lemma~\ref{lem:translate}, so $\beta/4 = 2$:
+$e(g)+N(g) = 2$ for $g\neq0$, hence $N\le 2$, and $e(2y) = e(y)$, so $E$ is closed under doubling. Let $y\in G$ have order at least $9$.
+As $e(y)\le 1$, $N(y)\ge 1$: there is $x\in E$ with $x+y\in E$, and one of $x$, $x+y$, call it $z$, has $3z\neq0$. The order of $z$ is
+$9$ or $27$, and $2$ is a primitive root modulo $9$ and $27$, so $cz\in E$ for every $c$ prime to $3$. Then $z,2z,4z$ and
+$4z,5z,7z$ lie in $E$, and the three pairs $(z,4z)$, $(2z,5z)$, $(4z,7z)$ have the difference $g = 3z\neq 0$; they are distinct, so
+$N(3z)\ge 3$, a contradiction.
 \end{proof}
 
 The two cases of part~1 that this settles also follow from Arasu, Jungnickel, Ma and Pott's work on partial difference sets
