@@ -105,3 +105,4 @@ The refuter's reports that statuses here rest on, oldest first.
 | [R99](R99.md) | C82's row statement and C102 (I9), rows N4503, N4527, N6802, N10805 | SURVIVES (credit corrected) | 2026-11-26 |
 | [R100](R100.md) | Credit gaps: C1–C4, C9, C15, C16, C24, C32, C35, C53, C77; sets Z3–Z7, Z12–Z14 | FLAWED (credit records; C24 wrong, C9/C15/C16 had none) | 2026-11-26 |
 | [R101](R101.md) | Last credit checks: N670–N677, C96, C69/C71/C73 | SURVIVES (C96's pointer corrected) | 2026-11-26 |
+| [R102](R102.md) | P2 §2's five open statements (C56, C72, C26/C37/C74, C60, C68 D, C92) | REFUTED as drafted (fixable; Lean stands; credit of C56, C60, C68 D, C72, C92 changes) | 2026-11-26 |
