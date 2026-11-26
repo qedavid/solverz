@@ -1,1 +1,64 @@
-\todo{introduction}
+\section{Introduction}\label{sec:intro}
+
+Let $G$ be a finite abelian group of order $v$. A \emph{signed difference set} (SDS) with parameters
+$(v,k,\lambda)$ is a map $D\colon G\to\{0,\pm1\}$ with exactly $k$ nonzero values such that
+\[
+  \sum_{x\in G} D(x)\,D(x+g) = \lambda \qquad\text{for every } g\neq 0;
+\]
+equivalently, $DD^{(-1)} = n + \lambda G$ in the group ring $\mathbb{Z}[G]$, where $n = k-\lambda$.
+Gordon~\cite{gordon} introduced them as a common generalization of difference sets (all signs
+positive) and circulant weighing matrices ($\lambda = 0$, $G$ cyclic). His repository~\cite{gordon-db}
+lists, for each admissible parameter set and each abelian group of order $v$ in its range, whether a
+signed difference set exists, does not exist, or is open. In the version we started from, \sourceOpen{}
+of its \tableRows{} cases were open. He and Wu~\cite{he-wu} settled \heWuSettled{} of them with four
+general obstructions and three constructions, leaving \openAfterHeWu{} open.
+
+\begin{theorem}\label{thm:main}
+Of the \openAfterHeWu{} cases of~\cite{gordon-db} that remain open after~\cite{he-wu}, \ourRows{}
+(\ourShare\%) are settled here: \ourNone{} admit no signed difference set and \ourExists{} admit one.
+Every one of them is settled by a theorem of the Lean~4 proof assistant~\cite{lean4,mathlib}.
+\end{theorem}
+
+Further, \correctionsOpen{} cases listed as open are already settled by published constructions; we
+list them as corrections to the repository, with Lean checks of the sets
+(Section~\ref{sec:tables}). The same methods also show that no circulant weighing matrix
+$\mathrm{CW}(195,100)$ exists, a case listed as open by Arasu, Gordon and Zhang~\cite{agz}
+(Remark~\ref{rem:cw195}). \stillOpen{} cases remain open (Section~\ref{sec:open}).
+
+\subsection*{How the cases are settled}
+Most of the nonexistence results apply the established tools of the field to signed difference sets:
+self-conjugacy and Turyn's congruences, Ma's lemma, multiplier theorems, field descent, tomography
+along subgroups, and Tan's channels. We state these in Section~\ref{sec:prelim} with their sources;
+for most of them the extension from difference sets or weighing matrices to signed difference sets is
+immediate, and we say where it is not. They reduce a case to the question whether an integer vector
+on a quotient of $G$ with prescribed bounds, sums, autocorrelation and symmetries exists; a computer
+search answers it, and its answer is a certificate that Lean checks (Section~\ref{sec:method}).
+
+Where the known tools did not decide a case, we found new criteria (Section~\ref{sec:results}).
+Three of them illustrate their kind:
+\begin{itemize}
+\item If $G$ has a quotient that is a $p$-group of order $p^t$ for an odd prime $p$, then
+  $p^{\min(t,\lceil e/2\rceil)}$ divides the sum $s$ of $D$, where $e$ is the exponent of $p$ in $n$
+  (Theorem~\ref{thm:sylow}).
+\item If $|G| = pm$ with $p\nmid m$, $p$ divides $n$ exactly once, $m\ge 3$ and $m+2\le p$, then no
+  signed difference set exists (Theorem~\ref{thm:slice}).
+\item If $n = pm^2$ with a prime $p\equiv 1 \pmod 3$ and every prime factor of $m$ congruent to
+  $2 \pmod 3$, then the $3$-rank of every elementary abelian quotient of $G$ is bounded by a number
+  that depends only on $p$ (Theorem~\ref{thm:cube}); neither $k$ nor $\lambda$ enters.
+\end{itemize}
+
+The \ourExists{} signed difference sets are given explicitly (Section~\ref{sec:constructions}), with
+the construction or search that found each.
+
+\subsection*{What is verified}
+Each nonexistence criterion is proved once in Lean for every finite abelian group, and each settled
+case is a Lean theorem whose statement names its group and parameters, for example
+\lean{¬ HasSDS (ZMod 140) 80 16}. Lean checks the proofs and the certificates; the only
+axioms used are the three standard ones of Lean's logic. Section~\ref{sec:method} explains what this
+covers and what it does not, and the appendix maps every statement of this paper to its Lean name.
+
+\subsection*{Organization}
+Section~\ref{sec:prelim} fixes notation and collects the known results we use.
+Section~\ref{sec:results} proves the new criteria. Section~\ref{sec:method} describes the searches and
+how Lean checks a case, Section~\ref{sec:constructions} the new sets, and Section~\ref{sec:tables} the
+counts per criterion. Section~\ref{sec:open} lists what remains open.

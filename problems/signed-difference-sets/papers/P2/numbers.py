@@ -38,6 +38,10 @@ def main() -> None:
     still_open = [r for r in opened if r["status"] == "open"]
     ours_status = Counter(r["status"] for r in ours)
     solutions = re.findall(r"^\| Z(\d+) \|", baseline_text("solutions.md"), re.M)
+    corr = [l.split("|") for l in baseline_text("corrections.md").splitlines() if re.match(r"^\| N\d", l)]
+    corr_open = sum(len(re.findall(r"N\d+", c[1])) for c in corr if c[2].strip().startswith(OPEN_IN_SOURCE))
+    corr_other = sum(len(re.findall(r"N\d+", c[1])) for c in corr if not c[2].strip().startswith(OPEN_IN_SOURCE))
+    upstream_only = [r for r in opened if r["status"] != "open" and not r["lean"] and r not in he_wu]
 
     out = [
         macro("tableRows", fmt(len(rows))),
@@ -51,6 +55,9 @@ def main() -> None:
         macro("leanOther", fmt(len(lean_other))),
         macro("stillOpen", fmt(len(still_open))),
         macro("solutionCount", fmt(len(solutions))),
+        macro("correctionsOpen", fmt(corr_open)),
+        macro("correctionsOther", fmt(corr_other)),
+        macro("gordonOwn", fmt(len(upstream_only))),
     ]
     BUILD.mkdir(exist_ok=True)
     (BUILD / "numbers.tex").write_text("".join(out), encoding="utf-8", newline="\n")
