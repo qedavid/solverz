@@ -60,6 +60,7 @@ Tan's Thm 3.4 for u ≥ 3, 336 H139 rows, weeks; the order-2 join for |U| ≥ 4,
   at once and the watchdog kills a build when free RAM drops under 4 GB (MFRows Part03, SetRows Part02, JoinCosetRows Part08).
 
 **Running (2026-11-20, resumed 12:20).**
+- 2026-11-26 (evening): refuter on the five 	odo statements of P2 §2 only (C56/C72, C74, C60, C68 D, C92), output `scratch/refuter/p2-todos/report.md`. Z41 checked by hand: `Answer.N6970.not_hasSDS : ¬ HasSDS (ZMod 3 × ZMod 57) 154 135`, no hypotheses, in the root, = row N6970 SDS(171,154,135,[3,57]).
 - Lean agents (briefs `scratch/w19/<name>-brief.md`, shared rules `scratch/w19/common.md`, progress `scratch/w19/<name>-progress.md`,
   settle lines `scratch/w19/settle-<name>.tsv`):
   J `f3b` (from 14:55; reported 17:55: C61 proved, N27087 and N27091 ready, 15 rows building in its chain `scratch/w19/f3b/chain.sh`, then `AxF3bFinal.lean` and `f3b/settle.py Part01 Part02 Part03 Part06`; long list N8843, N8847, N41239, N9050; N38249 not started); next slot after J: H135 Ma tower (R63: 9 rows, n′ = 1 rows tiny with the one-outlier lemma); F `f3` finished 14:50 (C57 verified, 13 rows settled),
