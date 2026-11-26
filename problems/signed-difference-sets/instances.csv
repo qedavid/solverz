@@ -3995,7 +3995,7 @@ N3993,"SDS(132,114,6,[2,66])",Open@e3bf810,none,He-Wu Thm 3.2: n=108; p=3; m=2; 
 N3994,"SDS(132,114,6,[132])",Open@e3bf810,none,He-Wu Thm 3.2: n=108; p=3; m=2; j=1,,
 N3995,"SDS(132,117,68,[2,66])",Open@e3bf810,none,C5; SelfConjugacyRows part01,SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS,Z8
 N3996,"SDS(132,117,68,[132])",Open@e3bf810,none,C5; SelfConjugacyRows part01,SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS,Z8
-N3997,"SDS(132,123,42,[2,66])",Open@e3bf810,none,"RM, ramified multiplier theorem (Miller 2025 Thm 7, SDS form), R89 (MultiplierRam, ComplementSearch, RMRows/Part03)",SignedDifferenceSets.RMRows.n3997_not_hasSDS,
+N3997,"SDS(132,123,42,[2,66])",Open@e3bf810,none,"RM, ramified multiplier theorem (Miller 2025 Thm 7, SDS form), R89 (MultiplierRam, ComplementSearch, RMRows/Part03)",SignedDifferenceSets.RMRows.n3997_not_hasSDS,Z53
 N3998,"SDS(132,123,42,[132])",Open@e3bf810,none,"R86 A1 (Arasu-Ma 2001 Lemma 3.2/Thm 3.1, SDS form) on Z_3 x Z_44: C82's twist with t = 89 (primitive mod 3, 1 mod 44); eps = 1 and delta = 0 by sign_pos (n/p = 3 mod 4); D = X0 + P A1 with X0 flat on Z_44; C9 fixes a translate of X0 by 3; the X0 search (values 0, +-1, +-2, sum +-sqrt n) finds none (ArasuMa.not_hasSDS_of_a1Row); lean/SignedDifferenceSets/ArasuMaRows/Part04.lean",SignedDifferenceSets.ArasuMaRows.n3998_not_hasSDS,
 N3999,"SDS(132,125,100,[2,66])",Open@e3bf810,none,C7; MarkedCountsRows part01,SignedDifferenceSets.MarkedCountsRows.part01_not_hasSDS,Z16
 N4000,"SDS(132,125,100,[132])",Open@e3bf810,none,"A7 (C10, C10 (I13)); CosetRows Part42",SignedDifferenceSets.CosetRows.n4000_not_hasSDS,Z28
@@ -7446,7 +7446,7 @@ N7444,"SDS(176,141,28,[2,2,44])",Open@e3bf810,none,He-Wu Thm 3.2: n=113; p=113; 
 N7445,"SDS(176,141,28,[2,88])",Open@e3bf810,none,He-Wu Thm 3.2: n=113; p=113; m=2; j=1,,
 N7446,"SDS(176,141,28,[4,44])",Open@e3bf810,none,He-Wu Thm 3.2: n=113; p=113; m=2; j=1,,
 N7447,"SDS(176,141,28,[176])",Open@e3bf810,none,He-Wu Thm 3.2: n=113; p=113; m=2; j=1,,
-N7448,"SDS(176,144,108,[2,2,2,22])",Open@e3bf810,none,"G2 angles A+B: A2 (Second Multiplier Theorem on G, t = 3) fixes a translate; fixed-fibre squeeze on C2^4 x Z11 (sqCheck, f = 5, parity yes); lean/SignedDifferenceSets/G2Rows/Part01.lean",SignedDifferenceSets.G2Rows.n7448_not_hasSDS,
+N7448,"SDS(176,144,108,[2,2,2,22])",Open@e3bf810,none,"G2 angles A+B: A2 (Second Multiplier Theorem on G, t = 3) fixes a translate; fixed-fibre squeeze on C2^4 x Z11 (sqCheck, f = 5, parity yes); lean/SignedDifferenceSets/G2Rows/Part01.lean",SignedDifferenceSets.G2Rows.n7448_not_hasSDS,Z54
 N7449,"SDS(176,144,108,[2,2,44])",Open@e3bf810,none,"G2 round 3 (R87 Angle 3 / Angle 1): contraction and seven channels of order 2 on C2^3 x V, fixed lists (C10, Tan u = 2) admit no choice meeting the mod-8 coset sums; lean/SignedDifferenceSets/Klein3Rows/Part01.lean",SignedDifferenceSets.Klein3Rows.n7449_not_hasSDS,
 N7450,"SDS(176,144,108,[2,88])",Open@e3bf810,none,"C39 (value counts of the divided vector, level 1); MaCountRows",SignedDifferenceSets.MaCountRows.N7450.not_hasSDS,Z43
 N7451,"SDS(176,144,108,[4,44])",Open@e3bf810,none,"G2 angle 3 (R91): C65 gives D fixed by 3; fibre sums A on Z4 x Z4 have A(-h) = A(h) and are 0, +-1 mod 5 (S2, t = 9); the search with exact sums, squares and autocorrelation is empty for s = +-138 (resSearch); lean/SignedDifferenceSets/FibreResidueRows/Part02.lean (search split in N7451Pos.lean, N7451Neg.lean)",SignedDifferenceSets.FibreResidueRows.n7451_not_hasSDS,
@@ -18738,9 +18738,9 @@ N18736,"SDS(264,235,202,[264])",Open@e3bf810,none,He-Wu Thm 3.2: n=33; p=3; m=2;
 N18737,"SDS(264,242,94,[2,2,66])",Open@e3bf810,none,He-Wu Thm 3.2: n=148; p=37; m=2; j=1,,
 N18738,"SDS(264,242,94,[2,132])",Open@e3bf810,none,He-Wu Thm 3.2: n=148; p=37; m=2; j=1,,
 N18739,"SDS(264,242,94,[264])",Open@e3bf810,none,He-Wu Thm 3.2: n=148; p=37; m=2; j=1,,
-N18740,"SDS(264,243,162,[2,2,66])",Open@e3bf810,none,"RM, ramified multiplier theorem (Miller 2025 Thm 7, SDS form), R89 (MultiplierRam, ComplementSearch, ComplementLevels, RMRows/Part11)",SignedDifferenceSets.RMRows.n18740_not_hasSDS,
-N18741,"SDS(264,243,162,[2,132])",Open@e3bf810,none,"RM, ramified multiplier theorem (Miller 2025 Thm 7, SDS form), R89 (MultiplierRam, ComplementSearch, ComplementLevels, RMRows/Part08)",SignedDifferenceSets.RMRows.n18741_not_hasSDS,
-N18742,"SDS(264,243,162,[264])",Open@e3bf810,none,"RM, ramified multiplier theorem (Miller 2025 Thm 7, SDS form), R89 (MultiplierRam, ComplementSearch, ComplementLevels, RMRows/Part06)",SignedDifferenceSets.RMRows.n18742_not_hasSDS,
+N18740,"SDS(264,243,162,[2,2,66])",Open@e3bf810,none,"RM, ramified multiplier theorem (Miller 2025 Thm 7, SDS form), R89 (MultiplierRam, ComplementSearch, ComplementLevels, RMRows/Part11)",SignedDifferenceSets.RMRows.n18740_not_hasSDS,Z53
+N18741,"SDS(264,243,162,[2,132])",Open@e3bf810,none,"RM, ramified multiplier theorem (Miller 2025 Thm 7, SDS form), R89 (MultiplierRam, ComplementSearch, ComplementLevels, RMRows/Part08)",SignedDifferenceSets.RMRows.n18741_not_hasSDS,Z53
+N18742,"SDS(264,243,162,[264])",Open@e3bf810,none,"RM, ramified multiplier theorem (Miller 2025 Thm 7, SDS form), R89 (MultiplierRam, ComplementSearch, ComplementLevels, RMRows/Part06)",SignedDifferenceSets.RMRows.n18742_not_hasSDS,Z53
 N18743,"SDS(264,244,4,[2,2,66])",Open@e3bf810,none,He-Wu Thm 3.2: n=240; p=3; m=2; j=1,,
 N18744,"SDS(264,244,4,[2,132])",Open@e3bf810,none,He-Wu Thm 3.2: n=240; p=3; m=2; j=1,,
 N18745,"SDS(264,244,4,[264])",Open@e3bf810,none,He-Wu Thm 3.2: n=240; p=3; m=2; j=1,,
@@ -24946,10 +24946,10 @@ N24944,"SDS(304,247,14,[2,2,76])",Open@e3bf810,none,He-Wu Thm 3.2: n=233; p=233;
 N24945,"SDS(304,247,14,[2,152])",Open@e3bf810,none,He-Wu Thm 3.2: n=233; p=233; m=2; j=1,,
 N24946,"SDS(304,247,14,[4,76])",Open@e3bf810,none,He-Wu Thm 3.2: n=233; p=233; m=2; j=1,,
 N24947,"SDS(304,247,14,[304])",Open@e3bf810,none,He-Wu Thm 3.2: n=233; p=233; m=2; j=1,,
-N24948,"SDS(304,256,156,[2,2,2,38])",Open@e3bf810,none,"G2 angles A+B: A2 (Second Multiplier Theorem on G, t = 5) fixes a translate; fixed-fibre squeeze on C2^4 x Z19 (sqCheck, f = 9, parity yes); lean/SignedDifferenceSets/G2Rows/Part01.lean",SignedDifferenceSets.G2Rows.n24948_not_hasSDS,
-N24949,"SDS(304,256,156,[2,2,76])",Open@e3bf810,none,"G2 angles A+B: A2 (Second Multiplier Theorem on G, t = 5) fixes a translate; fixed-fibre squeeze on C2^3 x Z19 (sqCheck, f = 9, parity yes); lean/SignedDifferenceSets/G2Rows/Part01.lean",SignedDifferenceSets.G2Rows.n24949_not_hasSDS,
-N24950,"SDS(304,256,156,[2,152])",Open@e3bf810,none,"G2 angles A+B: A2 (Second Multiplier Theorem on G, t = 5) fixes a translate; fixed-fibre squeeze on C2^2 x Z19 (exact2Check, f = 9, parity yes); lean/SignedDifferenceSets/G2Rows/Part01.lean",SignedDifferenceSets.G2Rows.n24950_not_hasSDS,
-N24951,"SDS(304,256,156,[4,76])",Open@e3bf810,none,"G2 angles A+B: A2 (Second Multiplier Theorem on G, t = 5) fixes a translate; fixed-fibre squeeze on C2^2 x Z19 (exact2Check, f = 9, parity yes); lean/SignedDifferenceSets/G2Rows/Part01.lean",SignedDifferenceSets.G2Rows.n24951_not_hasSDS,
+N24948,"SDS(304,256,156,[2,2,2,38])",Open@e3bf810,none,"G2 angles A+B: A2 (Second Multiplier Theorem on G, t = 5) fixes a translate; fixed-fibre squeeze on C2^4 x Z19 (sqCheck, f = 9, parity yes); lean/SignedDifferenceSets/G2Rows/Part01.lean",SignedDifferenceSets.G2Rows.n24948_not_hasSDS,Z54
+N24949,"SDS(304,256,156,[2,2,76])",Open@e3bf810,none,"G2 angles A+B: A2 (Second Multiplier Theorem on G, t = 5) fixes a translate; fixed-fibre squeeze on C2^3 x Z19 (sqCheck, f = 9, parity yes); lean/SignedDifferenceSets/G2Rows/Part01.lean",SignedDifferenceSets.G2Rows.n24949_not_hasSDS,Z54
+N24950,"SDS(304,256,156,[2,152])",Open@e3bf810,none,"G2 angles A+B: A2 (Second Multiplier Theorem on G, t = 5) fixes a translate; fixed-fibre squeeze on C2^2 x Z19 (exact2Check, f = 9, parity yes); lean/SignedDifferenceSets/G2Rows/Part01.lean",SignedDifferenceSets.G2Rows.n24950_not_hasSDS,Z54
+N24951,"SDS(304,256,156,[4,76])",Open@e3bf810,none,"G2 angles A+B: A2 (Second Multiplier Theorem on G, t = 5) fixes a translate; fixed-fibre squeeze on C2^2 x Z19 (exact2Check, f = 9, parity yes); lean/SignedDifferenceSets/G2Rows/Part01.lean",SignedDifferenceSets.G2Rows.n24951_not_hasSDS,Z54
 N24952,"SDS(304,256,156,[304])",Open@e3bf810,none,C26 (halved row off the table); HalfRows Part10,SignedDifferenceSets.HalfRows.n24952_not_hasSDS,Z29
 N24953,"SDS(304,258,62,[2,2,2,38])",Open@e3bf810,open,,,
 N24954,"SDS(304,258,62,[2,2,76])",Open@e3bf810,open,,,
@@ -25001,10 +25001,10 @@ N24999,"SDS(304,286,90,[2,2,76])",Open@e3bf810,open,,,
 N25000,"SDS(304,286,90,[2,152])",Open@e3bf810,open,,,
 N25001,"SDS(304,286,90,[4,76])",Open@e3bf810,open,,,
 N25002,"SDS(304,286,90,[304])",Open@e3bf810,none,C26 (parity of the halved coset sums); DescentRows chunk 2,SignedDifferenceSets.descentRows2_not_hasSDS,Z29
-N25003,"SDS(304,286,186,[2,2,2,38])",Open@e3bf810,none,"G2 angles A+B: A2 (Second Multiplier Theorem on G, t = 5) fixes a translate; fixed-fibre squeeze on C2^4 x Z19 (sqCheck, f = 9, parity yes); lean/SignedDifferenceSets/G2Rows/Part01.lean",SignedDifferenceSets.G2Rows.n25003_not_hasSDS,
-N25004,"SDS(304,286,186,[2,2,76])",Open@e3bf810,none,"G2 angles A+B: A2 (Second Multiplier Theorem on G, t = 5) fixes a translate; fixed-fibre squeeze on C2^3 x Z19 (sqCheck, f = 9, parity yes); lean/SignedDifferenceSets/G2Rows/Part01.lean",SignedDifferenceSets.G2Rows.n25004_not_hasSDS,
-N25005,"SDS(304,286,186,[2,152])",Open@e3bf810,none,"G2 angles A+B: A2 (Second Multiplier Theorem on G, t = 5) fixes a translate; fixed-fibre squeeze on C2^2 x Z19 (exact2Check, f = 9, parity yes); lean/SignedDifferenceSets/G2Rows/Part01.lean",SignedDifferenceSets.G2Rows.n25005_not_hasSDS,
-N25006,"SDS(304,286,186,[4,76])",Open@e3bf810,none,"G2 angles A+B: A2 (Second Multiplier Theorem on G, t = 5) fixes a translate; fixed-fibre squeeze on C2^2 x Z19 (exact2Check, f = 9, parity yes); lean/SignedDifferenceSets/G2Rows/Part01.lean",SignedDifferenceSets.G2Rows.n25006_not_hasSDS,
+N25003,"SDS(304,286,186,[2,2,2,38])",Open@e3bf810,none,"G2 angles A+B: A2 (Second Multiplier Theorem on G, t = 5) fixes a translate; fixed-fibre squeeze on C2^4 x Z19 (sqCheck, f = 9, parity yes); lean/SignedDifferenceSets/G2Rows/Part01.lean",SignedDifferenceSets.G2Rows.n25003_not_hasSDS,Z54
+N25004,"SDS(304,286,186,[2,2,76])",Open@e3bf810,none,"G2 angles A+B: A2 (Second Multiplier Theorem on G, t = 5) fixes a translate; fixed-fibre squeeze on C2^3 x Z19 (sqCheck, f = 9, parity yes); lean/SignedDifferenceSets/G2Rows/Part01.lean",SignedDifferenceSets.G2Rows.n25004_not_hasSDS,Z54
+N25005,"SDS(304,286,186,[2,152])",Open@e3bf810,none,"G2 angles A+B: A2 (Second Multiplier Theorem on G, t = 5) fixes a translate; fixed-fibre squeeze on C2^2 x Z19 (exact2Check, f = 9, parity yes); lean/SignedDifferenceSets/G2Rows/Part01.lean",SignedDifferenceSets.G2Rows.n25005_not_hasSDS,Z54
+N25006,"SDS(304,286,186,[4,76])",Open@e3bf810,none,"G2 angles A+B: A2 (Second Multiplier Theorem on G, t = 5) fixes a translate; fixed-fibre squeeze on C2^2 x Z19 (exact2Check, f = 9, parity yes); lean/SignedDifferenceSets/G2Rows/Part01.lean",SignedDifferenceSets.G2Rows.n25006_not_hasSDS,Z54
 N25007,"SDS(304,286,186,[304])",Open@e3bf810,none,C26 (parity of the halved coset sums); DescentRows chunk 2,SignedDifferenceSets.descentRows2_not_hasSDS,Z29
 N25008,"SDS(304,289,112,[2,2,2,38])",Open@e3bf810,none,He-Wu Thm 3.2: n=177; p=3; m=2; j=1,,
 N25009,"SDS(304,289,112,[2,2,76])",Open@e3bf810,none,He-Wu Thm 3.2: n=177; p=3; m=2; j=1,,
@@ -34643,7 +34643,7 @@ N34641,"SDS(355,322,1,[355])",Open@e3bf810,none,He-Wu Thm 3.2: n=321; p=3; m=5; 
 N34642,"SDS(355,322,23,[355])",Open@e3bf810,none,He-Wu Thm 3.2: n=299; p=13; m=5; j=2,,
 N34643,"SDS(355,322,193,[355])",Open@e3bf810,none,He-Wu Thm 3.2: n=129; p=3; m=5; j=2,,
 N34644,"SDS(355,330,19,[355])",Open@e3bf810,none,E10/E11; C15; OrbitSearch,SignedDifferenceSets.OrbitRows.n34644_not_hasSDS,Z15
-N34645,"SDS(355,330,205,[355])",Open@e3bf810,none,"RM, ramified multiplier theorem (Miller 2025 Thm 7, SDS form), R89 (MultiplierRam, ComplementSearch, ComplementLevels, RMRows/Part10)",SignedDifferenceSets.RMRows.n34645_not_hasSDS,
+N34645,"SDS(355,330,205,[355])",Open@e3bf810,none,"RM, ramified multiplier theorem (Miller 2025 Thm 7, SDS form), R89 (MultiplierRam, ComplementSearch, ComplementLevels, RMRows/Part10)",SignedDifferenceSets.RMRows.n34645_not_hasSDS,Z53
 N34646,"SDS(355,331,7,[355])",Open@e3bf810,none,E10/E11; I13 (C9 for every n); OrbitSearchWitt Part43,SignedDifferenceSets.OrbitRows.n34646_not_hasSDS,Z27
 N34647,"SDS(355,331,11,[355])",Open@e3bf810,none,"G3 rule T6 (R ramified multiplier + R-fix: slices are unions of u-cycles on V, vs the contraction to ZMod 5, p ∥ n; R77); G3RRows Part07",SignedDifferenceSets.G3RRows.n34647_not_hasSDS,
 N34648,"SDS(355,331,235,[355])",Open@e3bf810,none,He-Wu Thm 3.2: n=96; p=2; m=5; j=2,,
@@ -34935,7 +34935,7 @@ N34933,"SDS(357,301,55,[357])",Open@e3bf810,none,He-Wu Thm 3.2: n=246; p=2; m=3;
 N34934,"SDS(357,301,129,[357])",Open@e3bf810,none,He-Wu Thm 3.2: n=172; p=43; m=17; j=4,,
 N34935,"SDS(357,309,11,[357])",Open@e3bf810,none,He-Wu Thm 3.2: n=298; p=2; m=3; j=1,,
 N34936,"SDS(357,309,35,[357])",Open@e3bf810,none,He-Wu Thm 3.2: n=274; p=2; m=3; j=1,,
-N34937,"SDS(357,309,165,[357])",Open@e3bf810,none,"RM, ramified multiplier theorem (Miller 2025 Thm 7, SDS form), R89 (MultiplierRam, ComplementSearch, RMRows/Part04)",SignedDifferenceSets.RMRows.n34937_not_hasSDS,
+N34937,"SDS(357,309,165,[357])",Open@e3bf810,none,"RM, ramified multiplier theorem (Miller 2025 Thm 7, SDS form), R89 (MultiplierRam, ComplementSearch, RMRows/Part04)",SignedDifferenceSets.RMRows.n34937_not_hasSDS,Z53
 N34938,"SDS(357,309,237,[357])",Open@e3bf810,none,He-Wu Thm 3.2: n=72; p=2; m=3; j=1,,
 N34939,"SDS(357,312,2,[357])",Open@e3bf810,none,He-Wu Thm 3.2: n=310; p=2; m=3; j=1,,
 N34940,"SDS(357,312,59,[357])",Open@e3bf810,none,He-Wu Thm 3.2: n=253; p=11; m=3; j=1,,
@@ -39376,7 +39376,7 @@ N39374,"SDS(378,328,184,[3,126])",Open@e3bf810,open,,,
 N39375,"SDS(378,328,184,[378])",Open@e3bf810,none,C21; MaRows part04,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part04,Z24
 N39376,"SDS(378,328,264,[3,3,42])",Open@e3bf810,open,,,
 N39377,"SDS(378,328,264,[3,126])",Open@e3bf810,open,,,
-N39378,"SDS(378,328,264,[378])",Open@e3bf810,none,"RM, ramified multiplier theorem (Miller 2025 Thm 7, SDS form), R89 (MultiplierRam, ComplementSearch, ComplementLevels, RMRows/Part05)",SignedDifferenceSets.RMRows.n39378_not_hasSDS,
+N39378,"SDS(378,328,264,[378])",Open@e3bf810,none,"RM, ramified multiplier theorem (Miller 2025 Thm 7, SDS form), R89 (MultiplierRam, ComplementSearch, ComplementLevels, RMRows/Part05)",SignedDifferenceSets.RMRows.n39378_not_hasSDS,Z53
 N39379,"SDS(378,335,2,[3,3,42])",Open@e3bf810,none,He-Wu Thm 3.2: n=333; p=37; m=2; j=1,,
 N39380,"SDS(378,335,2,[3,126])",Open@e3bf810,none,He-Wu Thm 3.2: n=333; p=37; m=2; j=1,,
 N39381,"SDS(378,335,2,[378])",Open@e3bf810,none,He-Wu Thm 3.2: n=333; p=37; m=2; j=1,,
@@ -48057,7 +48057,7 @@ N48055,"SDS(414,359,10,[3,138])",Open@e3bf810,none,He-Wu Thm 3.2: n=349; p=349; 
 N48056,"SDS(414,359,10,[414])",Open@e3bf810,none,He-Wu Thm 3.2: n=349; p=349; m=2; j=1,,
 N48057,"SDS(414,359,82,[3,138])",Open@e3bf810,none,He-Wu Thm 3.2: n=277; p=277; m=2; j=1,,
 N48058,"SDS(414,359,82,[414])",Open@e3bf810,none,He-Wu Thm 3.2: n=277; p=277; m=2; j=1,,
-N48059,"SDS(414,366,110,[3,138])",Open@e3bf810,none,"RM, ramified multiplier theorem (Miller 2025 Thm 7, SDS form), R89 (MultiplierRam, ComplementSearch, ComplementLevels, RMRows/Part07)",SignedDifferenceSets.RMRows.n48059_not_hasSDS,
+N48059,"SDS(414,366,110,[3,138])",Open@e3bf810,none,"RM, ramified multiplier theorem (Miller 2025 Thm 7, SDS form), R89 (MultiplierRam, ComplementSearch, ComplementLevels, RMRows/Part07)",SignedDifferenceSets.RMRows.n48059_not_hasSDS,Z53
 N48060,"SDS(414,366,110,[414])",Open@e3bf810,none,"A7 (C10, C10 (I13)); CosetRows Part40",SignedDifferenceSets.CosetRows.n48060_not_hasSDS,Z28
 N48061,"SDS(414,366,266,[3,138])",Open@e3bf810,none,C5; SelfConjugacyRows part09,SignedDifferenceSets.SelfConjugacyRows.part09_not_hasSDS,Z8
 N48062,"SDS(414,366,266,[414])",Open@e3bf810,none,C5; SelfConjugacyRows part09,SignedDifferenceSets.SelfConjugacyRows.part09_not_hasSDS,Z8
@@ -51496,7 +51496,7 @@ N51494,"SDS(429,413,137,[429])",Open@e3bf810,none,He-Wu Thm 3.2: n=276; p=23; m=
 N51495,"SDS(429,413,371,[429])",Open@e3bf810,none,He-Wu Thm 3.2: n=42; p=2; m=3; j=1,,
 N51496,"SDS(429,420,8,[429])",Open@e3bf810,none,He-Wu Thm 3.2: n=412; p=103; m=13; j=1,,
 N51497,"SDS(429,420,53,[429])",Open@e3bf810,none,"I25 mod-367 split on the quotient ZMod 33 (C3, C24 on H), every branch closed by a verified Fincke-Pohst enumeration (QuotSplit); lean/SignedDifferenceSets/QuotSplitRows/Part29.lean",SignedDifferenceSets.QuotSplitRows.Part29.n51497_not_hasSDS,
-N51498,"SDS(429,420,177,[429])",Open@e3bf810,none,"RM, ramified multiplier theorem (Miller 2025 Thm 7, SDS form), R89 (MultiplierRam, ComplementSearch, RMRows/Part02)",SignedDifferenceSets.RMRows.n51498_not_hasSDS,
+N51498,"SDS(429,420,177,[429])",Open@e3bf810,none,"RM, ramified multiplier theorem (Miller 2025 Thm 7, SDS form), R89 (MultiplierRam, ComplementSearch, RMRows/Part02)",SignedDifferenceSets.RMRows.n51498_not_hasSDS,Z53
 N51499,"SDS(429,420,312,[429])",Open@e3bf810,none,C8; ParityRows,SignedDifferenceSets.ParityRows.parityRows_not_hasSDS,Z11
 N51500,"SDS(429,421,21,[429])",Open@e3bf810,none,"Rule Q2 (two-level count), R88 (RuleQ2, RuleQ2Rows/Part05)",SignedDifferenceSets.RuleQ2Rows.n51500_not_hasSDS,
 N51501,"SDS(429,421,31,[429])",Open@e3bf810,none,He-Wu Thm 3.2: n=390; p=2; m=3; j=1,,
@@ -60406,7 +60406,7 @@ N60404,"SDS(462,385,24,[462])",Open@e3bf810,none,C5; SelfConjugacyRows part11,Si
 N60405,"SDS(462,387,54,[462])",Open@e3bf810,none,He-Wu Thm 3.2: n=333; p=37; m=2; j=1,,
 N60406,"SDS(462,388,108,[462])",Open@e3bf810,none,He-Wu Thm 3.2: n=280; p=2; m=3; j=1,,
 N60407,"SDS(462,391,138,[462])",Open@e3bf810,none,He-Wu Thm 3.2: n=253; p=11; m=2; j=1,,
-N60408,"SDS(462,393,168,[462])",Open@e3bf810,none,"RM, ramified multiplier theorem (Miller 2025 Thm 7, SDS form), R89 (MultiplierRam, ComplementSearch, ComplementLevels, RMRows/Part09)",SignedDifferenceSets.RMRows.n60408_not_hasSDS,
+N60408,"SDS(462,393,168,[462])",Open@e3bf810,none,"RM, ramified multiplier theorem (Miller 2025 Thm 7, SDS form), R89 (MultiplierRam, ComplementSearch, ComplementLevels, RMRows/Part09)",SignedDifferenceSets.RMRows.n60408_not_hasSDS,Z53
 N60409,"SDS(462,394,162,[462])",Open@e3bf810,none,He-Wu Thm 3.2: n=232; p=2; m=3; j=1,,
 N60410,"SDS(462,397,12,[462])",Open@e3bf810,none,He-Wu Thm 3.2: n=385; p=5; m=2; j=1,,
 N60411,"SDS(462,402,122,[462])",Open@e3bf810,none,He-Wu Thm 3.2: n=280; p=2; m=3; j=1,,
@@ -69939,8 +69939,8 @@ N69937,"SDS(496,454,66,[2,2,124])",Open@e3bf810,none,He-Wu Thm 3.2: n=388; p=97;
 N69938,"SDS(496,454,66,[2,248])",Open@e3bf810,none,He-Wu Thm 3.2: n=388; p=97; m=2; j=1,,
 N69939,"SDS(496,454,66,[4,124])",Open@e3bf810,none,He-Wu Thm 3.2: n=388; p=97; m=2; j=1,,
 N69940,"SDS(496,454,66,[496])",Open@e3bf810,none,He-Wu Thm 3.2: n=388; p=97; m=2; j=1,,
-N69941,"SDS(496,454,258,[2,2,2,62])",Open@e3bf810,none,"G2 angles A+B: A2 (Second Multiplier Theorem on G, t = 7) fixes a translate; fixed-fibre squeeze on C2^4 x Z31 (sqCheck, f = 15, parity no); lean/SignedDifferenceSets/G2Rows/Part01.lean",SignedDifferenceSets.G2Rows.n69941_not_hasSDS,
-N69942,"SDS(496,454,258,[2,2,124])",Open@e3bf810,none,"G2 angles A+B: A2 (Second Multiplier Theorem on G, t = 7) fixes a translate; fixed-fibre squeeze on C2^3 x Z31 (sqCheck, f = 15, parity no); lean/SignedDifferenceSets/G2Rows/Part01.lean",SignedDifferenceSets.G2Rows.n69942_not_hasSDS,
+N69941,"SDS(496,454,258,[2,2,2,62])",Open@e3bf810,none,"G2 angles A+B: A2 (Second Multiplier Theorem on G, t = 7) fixes a translate; fixed-fibre squeeze on C2^4 x Z31 (sqCheck, f = 15, parity no); lean/SignedDifferenceSets/G2Rows/Part01.lean",SignedDifferenceSets.G2Rows.n69941_not_hasSDS,Z54
+N69942,"SDS(496,454,258,[2,2,124])",Open@e3bf810,none,"G2 angles A+B: A2 (Second Multiplier Theorem on G, t = 7) fixes a translate; fixed-fibre squeeze on C2^3 x Z31 (sqCheck, f = 15, parity no); lean/SignedDifferenceSets/G2Rows/Part01.lean",SignedDifferenceSets.G2Rows.n69942_not_hasSDS,Z54
 N69943,"SDS(496,454,258,[2,248])",Open@e3bf810,none,"G2 angle 3 (R91): C65 gives D fixed by 49; fibre sums over Z31 are 0, +-1 mod 15 (S2) and the variance identity rules them out (S3, varCheck); lean/SignedDifferenceSets/FibreResidueRows/Part01.lean",SignedDifferenceSets.FibreResidueRows.n69943_not_hasSDS,
 N69944,"SDS(496,454,258,[4,124])",Open@e3bf810,none,"G2 angle 3 (R91): C65 gives D fixed by 49; fibre sums over Z31 are 0, +-1 mod 15 (S2) and the variance identity rules them out (S3, varCheck); lean/SignedDifferenceSets/FibreResidueRows/Part01.lean",SignedDifferenceSets.FibreResidueRows.n69944_not_hasSDS,
 N69945,"SDS(496,454,258,[496])",Open@e3bf810,none,C26 (parity of the halved coset sums); DescentRows chunk 5,SignedDifferenceSets.descentRows5_not_hasSDS,Z29
