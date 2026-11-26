@@ -99,3 +99,4 @@ The refuter's reports that statuses here rest on, oldest first.
 | [R94](R94.md) | H0 on Z₂ × V: spike rule S1–S5, K1–K3 | SURVIVES (H0 in full ⊇ an open LMS 2009 case) | 2026-11-24 |
 | [R95](R95.md) | Credit check: C25, C48, C50, C57, C68, C69, C73, C86, C92, C97, K3 | FLAWED (credit records; no math broken) | 2026-11-25 |
 | [R96](R96.md) | Credit check of everything ours (20 batches) | K 2, S 34, P 36, N 11; 23 credit lines corrected | 2026-11-25 |
+| [R97](R97.md) | Review of the drafted Solution proposals B1–B44 | FLAWED (text, not data); unreviewed rows in B9, B10, B16, B29 | 2026-11-26 |
