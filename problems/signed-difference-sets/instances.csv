@@ -319,7 +319,7 @@ N317,"SDS(47,41,4,[47])",No@e3bf810,none,Gordon: Orbit Exhaust,,
 N318,"SDS(47,41,20,[47])",Open@e3bf810,none,C8; ParityRows,SignedDifferenceSets.ParityRows.parityRows_not_hasSDS,Z11
 N319,"SDS(48,24,8,[2,2,2,6])",Open@e3bf810,exists,"O109 (set found in the 2026-11-15/17 rounds: join); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N319.hasSDS,
 N320,"SDS(48,24,8,[2,2,12])",Open@e3bf810,exists,"O110 (set found in the 2026-11-15/17 rounds: join); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N320.hasSDS,
-N321,"SDS(48,24,8,[2,24])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 2 cyclic quotients ZMod 8 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part01.lean",SignedDifferenceSets.EdgeSplitRows.n321_not_hasSDS,
+N321,"SDS(48,24,8,[2,24])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 2 cyclic quotients ZMod 8 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part01.lean",SignedDifferenceSets.EdgeSplitRows.n321_not_hasSDS,Z54
 N322,"SDS(48,24,8,[4,12])",Open@e3bf810,exists,"O111 (set found in the 2026-11-15/17 rounds: join); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N322.hasSDS,
 N323,"SDS(48,24,8,[48])",Open@e3bf810,none,C21; MaRows part01,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01,Z24
 N324,"SDS(48,27,2,[2,2,2,6])",Open@e3bf810,none,C5; SelfConjugacyRows part01,SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS,Z8
@@ -329,7 +329,7 @@ N327,"SDS(48,27,2,[4,12])",Open@e3bf810,none,C13; SelfConjugacyRows part01,Signe
 N328,"SDS(48,27,2,[48])",No@e3bf810,none,Gordon: Orbit Exhaust,,
 N329,"SDS(48,32,16,[2,2,2,6])",Open@e3bf810,exists,"O112 (set found in the 2026-11-15/17 rounds: join); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N329.hasSDS,
 N330,"SDS(48,32,16,[2,2,12])",Open@e3bf810,exists,"O113 (set found in the 2026-11-15/17 rounds: join); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N330.hasSDS,
-N331,"SDS(48,32,16,[2,24])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 2 cyclic quotients ZMod 8 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part01.lean",SignedDifferenceSets.EdgeSplitRows.n331_not_hasSDS,
+N331,"SDS(48,32,16,[2,24])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 2 cyclic quotients ZMod 8 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part01.lean",SignedDifferenceSets.EdgeSplitRows.n331_not_hasSDS,Z54
 N332,"SDS(48,32,16,[4,12])",Open@e3bf810,exists,"O114 (set found in the 2026-11-15/17 rounds: join); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N332.hasSDS,
 N333,"SDS(48,32,16,[48])",Open@e3bf810,none,C21; MaRows part01,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01,Z24
 N334,"SDS(48,37,4,[2,2,2,6])",Open@e3bf810,none,He-Wu Thm 3.2: n=33; p=3; m=2; j=1,,
@@ -1833,7 +1833,7 @@ N1831,"SDS(96,74,10,[4,24])",Open@e3bf810,none,C19; GaussCharsRows chunk 1,Signe
 N1832,"SDS(96,74,10,[96])",Open@e3bf810,none,C21; MaRows part01,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01,Z24
 N1833,"SDS(96,80,16,[2,2,2,2,6])",Open@e3bf810,exists,"O135 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N1833.hasSDS,
 N1834,"SDS(96,80,16,[2,2,2,12])",Open@e3bf810,exists,"O136 (set found in the 2026-11-15/17 rounds: join); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N1834.hasSDS,
-N1835,"SDS(96,80,16,[2,2,24])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, E4c (block lemma on each of the cyclic quotients, the blocks are cosets of one subgroup where the coset sums vanish, Cauchy-Schwarz); lean/SignedDifferenceSets/EdgeSplitRows/Part03.lean",SignedDifferenceSets.EdgeSplitRows.n1835_not_hasSDS,
+N1835,"SDS(96,80,16,[2,2,24])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, E4c (block lemma on each of the cyclic quotients, the blocks are cosets of one subgroup where the coset sums vanish, Cauchy-Schwarz); lean/SignedDifferenceSets/EdgeSplitRows/Part03.lean",SignedDifferenceSets.EdgeSplitRows.n1835_not_hasSDS,Z54
 N1836,"SDS(96,80,16,[2,4,12])",Open@e3bf810,exists,"O137 (set found in the 2026-11-15/17 rounds: join); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N1836.hasSDS,
 N1837,"SDS(96,80,16,[2,48])",Open@e3bf810,none,C21; MaRows part01,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01,Z24
 N1838,"SDS(96,80,16,[4,24])",Open@e3bf810,open,,,
@@ -3678,7 +3678,7 @@ N3676,"SDS(128,88,24,[2,2,2,2,8])",Open@e3bf810,exists,"O181 (set found in the 2
 N3677,"SDS(128,88,24,[2,2,2,4,4])",Open@e3bf810,exists,"O182 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N3677.hasSDS,Z50
 N3678,"SDS(128,88,24,[2,2,2,16])",Open@e3bf810,exists,"O183 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N3678.hasSDS,Z50
 N3679,"SDS(128,88,24,[2,2,4,8])",Open@e3bf810,exists,"O184 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N3679.hasSDS,Z50
-N3680,"SDS(128,88,24,[2,2,32])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, E4c (block lemma on each of the cyclic quotients, the blocks are cosets of one subgroup where the coset sums vanish, Cauchy-Schwarz); lean/SignedDifferenceSets/EdgeSplitRows/Part03.lean",SignedDifferenceSets.EdgeSplitRows.n3680_not_hasSDS,
+N3680,"SDS(128,88,24,[2,2,32])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, E4c (block lemma on each of the cyclic quotients, the blocks are cosets of one subgroup where the coset sums vanish, Cauchy-Schwarz); lean/SignedDifferenceSets/EdgeSplitRows/Part03.lean",SignedDifferenceSets.EdgeSplitRows.n3680_not_hasSDS,Z54
 N3681,"SDS(128,88,24,[2,4,4,4])",Open@e3bf810,exists,"O185 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N3681.hasSDS,Z50
 N3682,"SDS(128,88,24,[2,4,16])",Open@e3bf810,exists,"O186 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N3682.hasSDS,Z50
 N3683,"SDS(128,88,24,[2,8,8])",Open@e3bf810,exists,"O187 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N3683.hasSDS,Z50
@@ -3708,7 +3708,7 @@ N3706,"SDS(128,104,40,[2,2,2,2,8])",Open@e3bf810,exists,"O192 (set found in the 
 N3707,"SDS(128,104,40,[2,2,2,4,4])",Open@e3bf810,exists,"O193 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N3707.hasSDS,Z50
 N3708,"SDS(128,104,40,[2,2,2,16])",Open@e3bf810,exists,"O194 (set found in the 2026-11-15/17 rounds: structure); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N3708.hasSDS,Z50
 N3709,"SDS(128,104,40,[2,2,4,8])",Open@e3bf810,exists,"O195 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N3709.hasSDS,Z50
-N3710,"SDS(128,104,40,[2,2,32])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, E4c (block lemma on each of the cyclic quotients, the blocks are cosets of one subgroup where the coset sums vanish, Cauchy-Schwarz); lean/SignedDifferenceSets/EdgeSplitRows/Part03.lean",SignedDifferenceSets.EdgeSplitRows.n3710_not_hasSDS,
+N3710,"SDS(128,104,40,[2,2,32])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, E4c (block lemma on each of the cyclic quotients, the blocks are cosets of one subgroup where the coset sums vanish, Cauchy-Schwarz); lean/SignedDifferenceSets/EdgeSplitRows/Part03.lean",SignedDifferenceSets.EdgeSplitRows.n3710_not_hasSDS,Z54
 N3711,"SDS(128,104,40,[2,4,4,4])",Open@e3bf810,exists,"O196 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N3711.hasSDS,Z50
 N3712,"SDS(128,104,40,[2,4,16])",Open@e3bf810,exists,"O197 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N3712.hasSDS,Z50
 N3713,"SDS(128,104,40,[2,8,8])",Open@e3bf810,exists,"O198 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N3713.hasSDS,Z50
@@ -4193,7 +4193,7 @@ N4191,"SDS(135,104,10,[3,3,15])",Open@e3bf810,none,He-Wu Thm 3.2: n=94; p=2; m=3
 N4192,"SDS(135,104,10,[3,45])",Open@e3bf810,none,He-Wu Thm 3.2: n=94; p=2; m=3; j=1,,
 N4193,"SDS(135,104,10,[135])",Open@e3bf810,none,He-Wu Thm 3.2: n=94; p=2; m=3; j=1,,
 N4194,"SDS(135,104,68,[3,3,15])",Open@e3bf810,open,,,
-N4195,"SDS(135,104,68,[3,45])",Open@e3bf810,none,C34 (divided contraction below a Ma quotient); MaDividedRows,SignedDifferenceSets.MaDividedRows.N4195.not_hasSDS,
+N4195,"SDS(135,104,68,[3,45])",Open@e3bf810,none,C34 (divided contraction below a Ma quotient); MaDividedRows,SignedDifferenceSets.MaDividedRows.N4195.not_hasSDS,Z54
 N4196,"SDS(135,104,68,[135])",Open@e3bf810,none,C21; MaRows part01,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01,Z24
 N4197,"SDS(135,106,15,[3,3,15])",Open@e3bf810,none,He-Wu Thm 3.2: n=91; p=7; m=5; j=2,,
 N4198,"SDS(135,106,15,[3,45])",Open@e3bf810,none,He-Wu Thm 3.2: n=91; p=7; m=5; j=2,,
@@ -5884,7 +5884,7 @@ N5882,"SDS(160,40,4,[2,2,2,20])",Open@e3bf810,none,C13; SelfConjugacyRows part01
 N5883,"SDS(160,40,4,[2,2,40])",Open@e3bf810,none,C13; SelfConjugacyRows part01,SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS,Z9
 N5884,"SDS(160,40,4,[2,4,20])",Open@e3bf810,none,C13; SelfConjugacyRows part01,SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS,Z9
 N5885,"SDS(160,40,4,[2,80])",Open@e3bf810,exists,"O215 (set found in the 2026-11-15/17 rounds: ant); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N5885.hasSDS,Z50
-N5886,"SDS(160,40,4,[4,40])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part01.lean",SignedDifferenceSets.RuleERows.n5886_not_hasSDS,
+N5886,"SDS(160,40,4,[4,40])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part01.lean",SignedDifferenceSets.RuleERows.n5886_not_hasSDS,Z54
 N5887,"SDS(160,40,4,[160])",Open@e3bf810,none,"C39 (value counts of the divided vector, level 1); MaCountRows",SignedDifferenceSets.MaCountRows.N5887.not_hasSDS,Z43
 N5888,"SDS(160,43,2,[2,2,2,2,10])",Open@e3bf810,none,He-Wu Thm 3.2: n=41; p=41; m=2; j=1,,
 N5889,"SDS(160,43,2,[2,2,2,20])",Open@e3bf810,none,He-Wu Thm 3.2: n=41; p=41; m=2; j=1,,
@@ -5951,10 +5951,10 @@ N5949,"SDS(160,93,4,[4,40])",Open@e3bf810,none,He-Wu Thm 3.2: n=89; p=89; m=2; j
 N5950,"SDS(160,93,4,[160])",Open@e3bf810,none,He-Wu Thm 3.2: n=89; p=89; m=2; j=1,,
 N5951,"SDS(160,96,32,[2,2,2,2,10])",Open@e3bf810,exists,"O216 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N5951.hasSDS,Z50
 N5952,"SDS(160,96,32,[2,2,2,20])",Open@e3bf810,exists,"O217 (set found in the 2026-11-15/17 rounds: join); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N5952.hasSDS,Z50
-N5953,"SDS(160,96,32,[2,2,40])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 4 cyclic quotients ZMod 8 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part01.lean",SignedDifferenceSets.EdgeSplitRows.n5953_not_hasSDS,
+N5953,"SDS(160,96,32,[2,2,40])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 4 cyclic quotients ZMod 8 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part01.lean",SignedDifferenceSets.EdgeSplitRows.n5953_not_hasSDS,Z54
 N5954,"SDS(160,96,32,[2,4,20])",Open@e3bf810,exists,"O218 (set found in the 2026-11-15/17 rounds: join); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N5954.hasSDS,Z50
 N5955,"SDS(160,96,32,[2,80])",Open@e3bf810,none,C21; MaRows part01,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01,Z24
-N5956,"SDS(160,96,32,[4,40])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 4 cyclic quotients ZMod 8 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part01.lean",SignedDifferenceSets.EdgeSplitRows.n5956_not_hasSDS,
+N5956,"SDS(160,96,32,[4,40])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 4 cyclic quotients ZMod 8 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part01.lean",SignedDifferenceSets.EdgeSplitRows.n5956_not_hasSDS,Z54
 N5957,"SDS(160,96,32,[160])",Open@e3bf810,none,C21; MaRows part01,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01,Z24
 N5958,"SDS(160,97,8,[2,2,2,2,10])",Open@e3bf810,none,He-Wu Thm 3.2: n=89; p=89; m=2; j=1,,
 N5959,"SDS(160,97,8,[2,2,2,20])",Open@e3bf810,none,He-Wu Thm 3.2: n=89; p=89; m=2; j=1,,
@@ -5972,10 +5972,10 @@ N5970,"SDS(160,102,22,[4,40])",Open@e3bf810,none,He-Wu Thm 3.2: n=80; p=5; m=2; 
 N5971,"SDS(160,102,22,[160])",Open@e3bf810,none,He-Wu Thm 3.2: n=80; p=5; m=2; j=1,,
 N5972,"SDS(160,112,48,[2,2,2,2,10])",Open@e3bf810,exists,"O219 (set found in the 2026-11-15/17 rounds: join); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N5972.hasSDS,Z50
 N5973,"SDS(160,112,48,[2,2,2,20])",Open@e3bf810,exists,"O220 (set found in the 2026-11-15/17 rounds: join); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N5973.hasSDS,Z50
-N5974,"SDS(160,112,48,[2,2,40])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 4 cyclic quotients ZMod 8 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part01.lean",SignedDifferenceSets.EdgeSplitRows.n5974_not_hasSDS,
+N5974,"SDS(160,112,48,[2,2,40])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 4 cyclic quotients ZMod 8 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part01.lean",SignedDifferenceSets.EdgeSplitRows.n5974_not_hasSDS,Z54
 N5975,"SDS(160,112,48,[2,4,20])",Open@e3bf810,exists,"O221 (set found in the 2026-11-15/17 rounds: join); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N5975.hasSDS,Z50
 N5976,"SDS(160,112,48,[2,80])",Open@e3bf810,none,C21; MaRows part01,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01,Z24
-N5977,"SDS(160,112,48,[4,40])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 4 cyclic quotients ZMod 8 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part01.lean",SignedDifferenceSets.EdgeSplitRows.n5977_not_hasSDS,
+N5977,"SDS(160,112,48,[4,40])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 4 cyclic quotients ZMod 8 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part01.lean",SignedDifferenceSets.EdgeSplitRows.n5977_not_hasSDS,Z54
 N5978,"SDS(160,112,48,[160])",Open@e3bf810,none,C21; MaRows part01,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01,Z24
 N5979,"SDS(160,115,66,[2,2,2,2,10])",Open@e3bf810,none,C5; SelfConjugacyRows part01,SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS,Z8
 N5980,"SDS(160,115,66,[2,2,2,20])",Open@e3bf810,none,C5; SelfConjugacyRows part01,SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS,Z8
@@ -8786,11 +8786,11 @@ N8784,"SDS(192,80,16,[2,2,2,2,2,6])",Open@e3bf810,exists,"O246 (set found in the
 N8785,"SDS(192,80,16,[2,2,2,2,12])",Open@e3bf810,exists,"O247 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N8785.hasSDS,Z50
 N8786,"SDS(192,80,16,[2,2,2,24])",Open@e3bf810,exists,"O248 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N8786.hasSDS,Z50
 N8787,"SDS(192,80,16,[2,2,4,12])",Open@e3bf810,exists,"O249 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N8787.hasSDS,Z50
-N8788,"SDS(192,80,16,[2,2,48])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 4 cyclic quotients ZMod 16 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part01.lean",SignedDifferenceSets.EdgeSplitRows.n8788_not_hasSDS,
+N8788,"SDS(192,80,16,[2,2,48])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 4 cyclic quotients ZMod 16 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part01.lean",SignedDifferenceSets.EdgeSplitRows.n8788_not_hasSDS,Z54
 N8789,"SDS(192,80,16,[2,4,24])",Open@e3bf810,exists,"O250 (set found in the 2026-11-15/17 rounds: structure); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N8789.hasSDS,Z50
 N8790,"SDS(192,80,16,[2,96])",Open@e3bf810,none,C21; MaRows part02,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02,Z24
 N8791,"SDS(192,80,16,[4,4,12])",Open@e3bf810,exists,"O251 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N8791.hasSDS,Z50
-N8792,"SDS(192,80,16,[4,48])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 4 cyclic quotients ZMod 16 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part01.lean",SignedDifferenceSets.EdgeSplitRows.n8792_not_hasSDS,
+N8792,"SDS(192,80,16,[4,48])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 4 cyclic quotients ZMod 16 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part01.lean",SignedDifferenceSets.EdgeSplitRows.n8792_not_hasSDS,Z54
 N8793,"SDS(192,80,16,[8,24])",Open@e3bf810,exists,"O252 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N8793.hasSDS,Z50
 N8794,"SDS(192,80,16,[192])",Open@e3bf810,none,C21; MaRows part02,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02,Z24
 N8795,"SDS(192,102,2,[2,2,2,2,2,6])",Open@e3bf810,none,C5; SelfConjugacyRows part02,SignedDifferenceSets.SelfConjugacyRows.part02_not_hasSDS,Z8
@@ -8801,18 +8801,18 @@ N8799,"SDS(192,102,2,[2,2,48])",Open@e3bf810,none,C13; SelfConjugacyRows part02,
 N8800,"SDS(192,102,2,[2,4,24])",Open@e3bf810,none,C13; SelfConjugacyRows part02,SignedDifferenceSets.SelfConjugacyRows.part02_not_hasSDS,Z9
 N8801,"SDS(192,102,2,[2,96])",Open@e3bf810,open,,,
 N8802,"SDS(192,102,2,[4,4,12])",Open@e3bf810,none,C13; SelfConjugacyRows part02,SignedDifferenceSets.SelfConjugacyRows.part02_not_hasSDS,Z9
-N8803,"SDS(192,102,2,[4,48])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part01.lean",SignedDifferenceSets.RuleERows.n8803_not_hasSDS,
-N8804,"SDS(192,102,2,[8,24])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part01.lean",SignedDifferenceSets.RuleERows.n8804_not_hasSDS,
+N8803,"SDS(192,102,2,[4,48])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part01.lean",SignedDifferenceSets.RuleERows.n8803_not_hasSDS,Z54
+N8804,"SDS(192,102,2,[8,24])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part01.lean",SignedDifferenceSets.RuleERows.n8804_not_hasSDS,Z54
 N8805,"SDS(192,102,2,[192])",Open@e3bf810,none,C26 (parity of the halved coset sums); DescentRows chunk 1,SignedDifferenceSets.descentRows1_not_hasSDS,Z29
 N8806,"SDS(192,104,40,[2,2,2,2,2,6])",Open@e3bf810,exists,"O253 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N8806.hasSDS,Z50
 N8807,"SDS(192,104,40,[2,2,2,2,12])",Open@e3bf810,exists,"O254 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N8807.hasSDS,Z50
 N8808,"SDS(192,104,40,[2,2,2,24])",Open@e3bf810,exists,"O255 (set found in the 2026-11-15/17 rounds: join); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N8808.hasSDS,Z50
 N8809,"SDS(192,104,40,[2,2,4,12])",Open@e3bf810,exists,"O256 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N8809.hasSDS,Z50
-N8810,"SDS(192,104,40,[2,2,48])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 4 cyclic quotients ZMod 16 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part01.lean",SignedDifferenceSets.EdgeSplitRows.n8810_not_hasSDS,
+N8810,"SDS(192,104,40,[2,2,48])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 4 cyclic quotients ZMod 16 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part01.lean",SignedDifferenceSets.EdgeSplitRows.n8810_not_hasSDS,Z54
 N8811,"SDS(192,104,40,[2,4,24])",Open@e3bf810,exists,"O257 (set found in the 2026-11-15/17 rounds: join); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N8811.hasSDS,Z50
 N8812,"SDS(192,104,40,[2,96])",Open@e3bf810,none,C21; MaRows part02,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02,Z24
 N8813,"SDS(192,104,40,[4,4,12])",Open@e3bf810,exists,"O258 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N8813.hasSDS,Z50
-N8814,"SDS(192,104,40,[4,48])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 4 cyclic quotients ZMod 16 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part01.lean",SignedDifferenceSets.EdgeSplitRows.n8814_not_hasSDS,
+N8814,"SDS(192,104,40,[4,48])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 4 cyclic quotients ZMod 16 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part01.lean",SignedDifferenceSets.EdgeSplitRows.n8814_not_hasSDS,Z54
 N8815,"SDS(192,104,40,[8,24])",Open@e3bf810,exists,"O259 (set found in the 2026-11-15/17 rounds: join); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N8815.hasSDS,Z50
 N8816,"SDS(192,104,40,[192])",Open@e3bf810,none,C21; MaRows part02,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02,Z24
 N8817,"SDS(192,109,12,[2,2,2,2,2,6])",Open@e3bf810,none,He-Wu Thm 3.2: n=97; p=97; m=2; j=1,,
@@ -8841,11 +8841,11 @@ N8839,"SDS(192,120,56,[2,2,2,2,2,6])",Open@e3bf810,exists,"O260 (set found in th
 N8840,"SDS(192,120,56,[2,2,2,2,12])",Open@e3bf810,exists,"O261 (set found in the 2026-11-15/17 rounds: join); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N8840.hasSDS,Z50
 N8841,"SDS(192,120,56,[2,2,2,24])",Open@e3bf810,exists,"O262 (set found in the 2026-11-15/17 rounds: join); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N8841.hasSDS,Z50
 N8842,"SDS(192,120,56,[2,2,4,12])",Open@e3bf810,exists,"O263 (set found in the 2026-11-15/17 rounds: join); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N8842.hasSDS,Z50
-N8843,"SDS(192,120,56,[2,2,48])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 4 cyclic quotients ZMod 16 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part01.lean",SignedDifferenceSets.EdgeSplitRows.n8843_not_hasSDS,
+N8843,"SDS(192,120,56,[2,2,48])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 4 cyclic quotients ZMod 16 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part01.lean",SignedDifferenceSets.EdgeSplitRows.n8843_not_hasSDS,Z54
 N8844,"SDS(192,120,56,[2,4,24])",Open@e3bf810,exists,"O264 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N8844.hasSDS,Z50
 N8845,"SDS(192,120,56,[2,96])",Open@e3bf810,none,C21; MaRows part02,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02,Z24
 N8846,"SDS(192,120,56,[4,4,12])",Open@e3bf810,exists,"O265 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N8846.hasSDS,Z50
-N8847,"SDS(192,120,56,[4,48])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 4 cyclic quotients ZMod 16 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part01.lean",SignedDifferenceSets.EdgeSplitRows.n8847_not_hasSDS,
+N8847,"SDS(192,120,56,[4,48])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 4 cyclic quotients ZMod 16 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part01.lean",SignedDifferenceSets.EdgeSplitRows.n8847_not_hasSDS,Z54
 N8848,"SDS(192,120,56,[8,24])",Open@e3bf810,exists,"O266 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N8848.hasSDS,Z50
 N8849,"SDS(192,120,56,[192])",Open@e3bf810,none,C21; MaRows part02,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02,Z24
 N8850,"SDS(192,125,76,[2,2,2,2,2,6])",Open@e3bf810,none,C5; SelfConjugacyRows part02,SignedDifferenceSets.SelfConjugacyRows.part02_not_hasSDS,Z8
@@ -8867,8 +8867,8 @@ N8865,"SDS(192,128,28,[2,2,48])",Open@e3bf810,none,C13; SelfConjugacyRows part02
 N8866,"SDS(192,128,28,[2,4,24])",Open@e3bf810,none,C13; SelfConjugacyRows part02,SignedDifferenceSets.SelfConjugacyRows.part02_not_hasSDS,Z9
 N8867,"SDS(192,128,28,[2,96])",Open@e3bf810,open,,,
 N8868,"SDS(192,128,28,[4,4,12])",Open@e3bf810,none,C13; SelfConjugacyRows part02,SignedDifferenceSets.SelfConjugacyRows.part02_not_hasSDS,Z9
-N8869,"SDS(192,128,28,[4,48])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part01.lean",SignedDifferenceSets.RuleERows.n8869_not_hasSDS,
-N8870,"SDS(192,128,28,[8,24])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part01.lean",SignedDifferenceSets.RuleERows.n8870_not_hasSDS,
+N8869,"SDS(192,128,28,[4,48])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part01.lean",SignedDifferenceSets.RuleERows.n8869_not_hasSDS,Z54
+N8870,"SDS(192,128,28,[8,24])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part01.lean",SignedDifferenceSets.RuleERows.n8870_not_hasSDS,Z54
 N8871,"SDS(192,128,28,[192])",Open@e3bf810,none,C35 (field descent along a chain); FieldDescentChainRows,SignedDifferenceSets.fieldDescentChainRows_not_hasSDS,Z36
 N8872,"SDS(192,129,32,[2,2,2,2,2,6])",Open@e3bf810,none,He-Wu Thm 3.2: n=97; p=97; m=2; j=1,,
 N8873,"SDS(192,129,32,[2,2,2,2,12])",Open@e3bf810,none,He-Wu Thm 3.2: n=97; p=97; m=2; j=1,,
@@ -8942,7 +8942,7 @@ N8940,"SDS(192,150,6,[2,2,2,24])",Open@e3bf810,open,,,
 N8941,"SDS(192,150,6,[2,2,4,12])",Open@e3bf810,none,C7; MarkedCountsRows part01,SignedDifferenceSets.MarkedCountsRows.part01_not_hasSDS,Z16
 N8942,"SDS(192,150,6,[2,2,48])",Open@e3bf810,open,,,
 N8943,"SDS(192,150,6,[2,4,24])",Open@e3bf810,open,,,
-N8944,"SDS(192,150,6,[2,96])",Open@e3bf810,none,C36 (divided contraction two levels below a Ma quotient); MaDivided2Rows,SignedDifferenceSets.MaDivided2Rows.N8944.not_hasSDS,
+N8944,"SDS(192,150,6,[2,96])",Open@e3bf810,none,C36 (divided contraction two levels below a Ma quotient); MaDivided2Rows,SignedDifferenceSets.MaDivided2Rows.N8944.not_hasSDS,Z54
 N8945,"SDS(192,150,6,[4,4,12])",Open@e3bf810,none,C7; MarkedCountsRows part01,SignedDifferenceSets.MarkedCountsRows.part01_not_hasSDS,Z16
 N8946,"SDS(192,150,6,[4,48])",Open@e3bf810,open,,,
 N8947,"SDS(192,150,6,[8,24])",Open@e3bf810,open,,,
@@ -8977,18 +8977,18 @@ N8975,"SDS(192,158,58,[2,2,48])",Open@e3bf810,none,C14; BoxRows part01,SignedDif
 N8976,"SDS(192,158,58,[2,4,24])",Open@e3bf810,none,C14; BoxRows part01,SignedDifferenceSets.BoxRows.part01_not_hasSDS,Z10
 N8977,"SDS(192,158,58,[2,96])",Open@e3bf810,open,,,
 N8978,"SDS(192,158,58,[4,4,12])",Open@e3bf810,none,C14; BoxRows part01,SignedDifferenceSets.BoxRows.part01_not_hasSDS,Z10
-N8979,"SDS(192,158,58,[4,48])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part01.lean",SignedDifferenceSets.RuleERows.n8979_not_hasSDS,
-N8980,"SDS(192,158,58,[8,24])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part01.lean",SignedDifferenceSets.RuleERows.n8980_not_hasSDS,
+N8979,"SDS(192,158,58,[4,48])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part01.lean",SignedDifferenceSets.RuleERows.n8979_not_hasSDS,Z54
+N8980,"SDS(192,158,58,[8,24])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part01.lean",SignedDifferenceSets.RuleERows.n8980_not_hasSDS,Z54
 N8981,"SDS(192,158,58,[192])",Open@e3bf810,none,C26 (parity of the halved coset sums); DescentRows chunk 1,SignedDifferenceSets.descentRows1_not_hasSDS,Z29
 N8982,"SDS(192,160,96,[2,2,2,2,2,6])",Open@e3bf810,open,,,
 N8983,"SDS(192,160,96,[2,2,2,2,12])",Open@e3bf810,open,,,
 N8984,"SDS(192,160,96,[2,2,2,24])",Open@e3bf810,open,,,
 N8985,"SDS(192,160,96,[2,2,4,12])",Open@e3bf810,open,,,
-N8986,"SDS(192,160,96,[2,2,48])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 4 cyclic quotients ZMod 16 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part01.lean",SignedDifferenceSets.EdgeSplitRows.n8986_not_hasSDS,
+N8986,"SDS(192,160,96,[2,2,48])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 4 cyclic quotients ZMod 16 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part01.lean",SignedDifferenceSets.EdgeSplitRows.n8986_not_hasSDS,Z54
 N8987,"SDS(192,160,96,[2,4,24])",Open@e3bf810,open,,,
 N8988,"SDS(192,160,96,[2,96])",Open@e3bf810,none,C21; MaRows part02,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02,Z24
 N8989,"SDS(192,160,96,[4,4,12])",Open@e3bf810,open,,,
-N8990,"SDS(192,160,96,[4,48])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 4 cyclic quotients ZMod 16 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part01.lean",SignedDifferenceSets.EdgeSplitRows.n8990_not_hasSDS,
+N8990,"SDS(192,160,96,[4,48])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 4 cyclic quotients ZMod 16 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part01.lean",SignedDifferenceSets.EdgeSplitRows.n8990_not_hasSDS,Z54
 N8991,"SDS(192,160,96,[8,24])",Open@e3bf810,open,,,
 N8992,"SDS(192,160,96,[192])",Open@e3bf810,none,C21; MaRows part02,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02,Z24
 N8993,"SDS(192,162,18,[2,2,2,2,2,6])",Open@e3bf810,none,C7; MarkedCountsRows part01,SignedDifferenceSets.MarkedCountsRows.part01_not_hasSDS,Z16
@@ -8997,7 +8997,7 @@ N8995,"SDS(192,162,18,[2,2,2,24])",Open@e3bf810,open,,,
 N8996,"SDS(192,162,18,[2,2,4,12])",Open@e3bf810,none,C7; MarkedCountsRows part01,SignedDifferenceSets.MarkedCountsRows.part01_not_hasSDS,Z16
 N8997,"SDS(192,162,18,[2,2,48])",Open@e3bf810,open,,,
 N8998,"SDS(192,162,18,[2,4,24])",Open@e3bf810,open,,,
-N8999,"SDS(192,162,18,[2,96])",Open@e3bf810,none,C36 (divided contraction two levels below a Ma quotient); MaDivided2Rows,SignedDifferenceSets.MaDivided2Rows.N8999.not_hasSDS,
+N8999,"SDS(192,162,18,[2,96])",Open@e3bf810,none,C36 (divided contraction two levels below a Ma quotient); MaDivided2Rows,SignedDifferenceSets.MaDivided2Rows.N8999.not_hasSDS,Z54
 N9000,"SDS(192,162,18,[4,4,12])",Open@e3bf810,none,C7; MarkedCountsRows part01,SignedDifferenceSets.MarkedCountsRows.part01_not_hasSDS,Z16
 N9001,"SDS(192,162,18,[4,48])",Open@e3bf810,open,,,
 N9002,"SDS(192,162,18,[8,24])",Open@e3bf810,open,,,
@@ -9021,8 +9021,8 @@ N9019,"SDS(192,172,72,[2,2,48])",Open@e3bf810,none,C13; SelfConjugacyRows part02
 N9020,"SDS(192,172,72,[2,4,24])",Open@e3bf810,none,C13; SelfConjugacyRows part02,SignedDifferenceSets.SelfConjugacyRows.part02_not_hasSDS,Z9
 N9021,"SDS(192,172,72,[2,96])",Open@e3bf810,open,,,
 N9022,"SDS(192,172,72,[4,4,12])",Open@e3bf810,none,C13; SelfConjugacyRows part02,SignedDifferenceSets.SelfConjugacyRows.part02_not_hasSDS,Z9
-N9023,"SDS(192,172,72,[4,48])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part01.lean",SignedDifferenceSets.RuleERows.n9023_not_hasSDS,
-N9024,"SDS(192,172,72,[8,24])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part01.lean",SignedDifferenceSets.RuleERows.n9024_not_hasSDS,
+N9023,"SDS(192,172,72,[4,48])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part01.lean",SignedDifferenceSets.RuleERows.n9023_not_hasSDS,Z54
+N9024,"SDS(192,172,72,[8,24])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part01.lean",SignedDifferenceSets.RuleERows.n9024_not_hasSDS,Z54
 N9025,"SDS(192,172,72,[192])",Open@e3bf810,none,C35 (field descent along a chain); FieldDescentChainRows,SignedDifferenceSets.fieldDescentChainRows_not_hasSDS,Z36
 N9026,"SDS(192,177,24,[2,2,2,2,2,6])",Open@e3bf810,none,He-Wu Thm 3.2: n=153; p=17; m=2; j=1,,
 N9027,"SDS(192,177,24,[2,2,2,2,12])",Open@e3bf810,none,He-Wu Thm 3.2: n=153; p=17; m=2; j=1,,
@@ -16857,7 +16857,7 @@ N16855,"SDS(256,76,12,[2,2,2,32])",Open@e3bf810,none,"R89 SC2 (2-power slices) o
 N16856,"SDS(256,76,12,[2,2,4,4,4])",Open@e3bf810,exists,"O350 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N16856.hasSDS,
 N16857,"SDS(256,76,12,[2,2,4,16])",Open@e3bf810,exists,"O351 (set found in the 2026-11-15/17 rounds: search-final); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N16857.hasSDS,
 N16858,"SDS(256,76,12,[2,2,8,8])",Open@e3bf810,exists,"O352 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N16858.hasSDS,
-N16859,"SDS(256,76,12,[2,2,64])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 4 cyclic quotients ZMod 64 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part01.lean",SignedDifferenceSets.EdgeSplitRows.n16859_not_hasSDS,
+N16859,"SDS(256,76,12,[2,2,64])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 4 cyclic quotients ZMod 64 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part01.lean",SignedDifferenceSets.EdgeSplitRows.n16859_not_hasSDS,Z54
 N16860,"SDS(256,76,12,[2,4,4,8])",Open@e3bf810,exists,"O353 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N16860.hasSDS,
 N16861,"SDS(256,76,12,[2,4,32])",Open@e3bf810,open,,,
 N16862,"SDS(256,76,12,[2,8,16])",Open@e3bf810,exists,"O354 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N16862.hasSDS,
@@ -16865,7 +16865,7 @@ N16863,"SDS(256,76,12,[2,128])",Open@e3bf810,none,C21; MaRows part02,SignedDiffe
 N16864,"SDS(256,76,12,[4,4,4,4])",Open@e3bf810,exists,"O355 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N16864.hasSDS,
 N16865,"SDS(256,76,12,[4,4,16])",Open@e3bf810,exists,"O356 (set found in the 2026-11-15/17 rounds: search-final); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N16865.hasSDS,
 N16866,"SDS(256,76,12,[4,8,8])",Open@e3bf810,exists,"O357 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N16866.hasSDS,
-N16867,"SDS(256,76,12,[4,64])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 4 cyclic quotients ZMod 64 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part02.lean",SignedDifferenceSets.EdgeSplitRows.n16867_not_hasSDS,
+N16867,"SDS(256,76,12,[4,64])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 4 cyclic quotients ZMod 64 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part02.lean",SignedDifferenceSets.EdgeSplitRows.n16867_not_hasSDS,Z54
 N16868,"SDS(256,76,12,[8,32])",Open@e3bf810,exists,"O358 (set found in the 2026-11-15/17 rounds: search-final); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N16868.hasSDS,
 N16869,"SDS(256,76,12,[16,16])",Open@e3bf810,exists,"O359 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N16869.hasSDS,
 N16870,"SDS(256,76,12,[256])",Open@e3bf810,none,C21; MaRows part02,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02,Z24
@@ -16879,7 +16879,7 @@ N16877,"SDS(256,84,20,[2,2,2,32])",Open@e3bf810,none,"R89 SC2 (2-power slices) o
 N16878,"SDS(256,84,20,[2,2,4,4,4])",Open@e3bf810,exists,"O366 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N16878.hasSDS,
 N16879,"SDS(256,84,20,[2,2,4,16])",Open@e3bf810,exists,"O367 (set found in the 2026-11-15/17 rounds: O1); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N16879.hasSDS,
 N16880,"SDS(256,84,20,[2,2,8,8])",Open@e3bf810,exists,"O368 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N16880.hasSDS,
-N16881,"SDS(256,84,20,[2,2,64])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 4 cyclic quotients ZMod 64 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part02.lean",SignedDifferenceSets.EdgeSplitRows.n16881_not_hasSDS,
+N16881,"SDS(256,84,20,[2,2,64])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 4 cyclic quotients ZMod 64 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part02.lean",SignedDifferenceSets.EdgeSplitRows.n16881_not_hasSDS,Z54
 N16882,"SDS(256,84,20,[2,4,4,8])",Open@e3bf810,exists,"O369 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N16882.hasSDS,
 N16883,"SDS(256,84,20,[2,4,32])",Open@e3bf810,open,,,
 N16884,"SDS(256,84,20,[2,8,16])",Open@e3bf810,exists,"O370 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N16884.hasSDS,
@@ -16887,7 +16887,7 @@ N16885,"SDS(256,84,20,[2,128])",Open@e3bf810,none,C21; MaRows part02,SignedDiffe
 N16886,"SDS(256,84,20,[4,4,4,4])",Open@e3bf810,exists,"O371 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N16886.hasSDS,
 N16887,"SDS(256,84,20,[4,4,16])",Open@e3bf810,open,,,
 N16888,"SDS(256,84,20,[4,8,8])",Open@e3bf810,exists,"O372 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N16888.hasSDS,
-N16889,"SDS(256,84,20,[4,64])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 4 cyclic quotients ZMod 64 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part02.lean",SignedDifferenceSets.EdgeSplitRows.n16889_not_hasSDS,
+N16889,"SDS(256,84,20,[4,64])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 4 cyclic quotients ZMod 64 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part02.lean",SignedDifferenceSets.EdgeSplitRows.n16889_not_hasSDS,Z54
 N16890,"SDS(256,84,20,[8,32])",Open@e3bf810,exists,"O373 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N16890.hasSDS,
 N16891,"SDS(256,84,20,[16,16])",Open@e3bf810,exists,"O374 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N16891.hasSDS,
 N16892,"SDS(256,84,20,[256])",Open@e3bf810,none,C21; MaRows part02,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02,Z24
@@ -17517,7 +17517,7 @@ N17515,"SDS(256,196,132,[2,2,2,32])",Open@e3bf810,none,"R89 SC2 (2-power slices)
 N17516,"SDS(256,196,132,[2,2,4,4,4])",Open@e3bf810,exists,"O434 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N17516.hasSDS,
 N17517,"SDS(256,196,132,[2,2,4,16])",Open@e3bf810,open,,,
 N17518,"SDS(256,196,132,[2,2,8,8])",Open@e3bf810,open,,,
-N17519,"SDS(256,196,132,[2,2,64])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 4 cyclic quotients ZMod 64 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part01.lean",SignedDifferenceSets.EdgeSplitRows.n17519_not_hasSDS,
+N17519,"SDS(256,196,132,[2,2,64])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 4 cyclic quotients ZMod 64 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part01.lean",SignedDifferenceSets.EdgeSplitRows.n17519_not_hasSDS,Z54
 N17520,"SDS(256,196,132,[2,4,4,8])",Open@e3bf810,exists,"O435 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N17520.hasSDS,
 N17521,"SDS(256,196,132,[2,4,32])",Open@e3bf810,open,,,
 N17522,"SDS(256,196,132,[2,8,16])",Open@e3bf810,open,,,
@@ -17525,7 +17525,7 @@ N17523,"SDS(256,196,132,[2,128])",Open@e3bf810,none,C21; MaRows part02,SignedDif
 N17524,"SDS(256,196,132,[4,4,4,4])",Open@e3bf810,exists,"O436 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N17524.hasSDS,
 N17525,"SDS(256,196,132,[4,4,16])",Open@e3bf810,open,,,
 N17526,"SDS(256,196,132,[4,8,8])",Open@e3bf810,open,,,
-N17527,"SDS(256,196,132,[4,64])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 4 cyclic quotients ZMod 64 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part02.lean",SignedDifferenceSets.EdgeSplitRows.n17527_not_hasSDS,
+N17527,"SDS(256,196,132,[4,64])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 4 cyclic quotients ZMod 64 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part02.lean",SignedDifferenceSets.EdgeSplitRows.n17527_not_hasSDS,Z54
 N17528,"SDS(256,196,132,[8,32])",Open@e3bf810,open,,,
 N17529,"SDS(256,196,132,[16,16])",Open@e3bf810,open,,,
 N17530,"SDS(256,196,132,[256])",Open@e3bf810,none,C21; MaRows part02,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02,Z24
@@ -20959,7 +20959,7 @@ N20957,"SDS(280,252,56,[2,140])",Open@e3bf810,none,C21; MaRows part03,SignedDiff
 N20958,"SDS(280,252,56,[280])",Open@e3bf810,open,,,
 N20959,"SDS(280,252,216,[2,2,70])",Open@e3bf810,none,C13; SelfConjugacyRows part04,SignedDifferenceSets.SelfConjugacyRows.part04_not_hasSDS,Z9
 N20960,"SDS(280,252,216,[2,140])",Open@e3bf810,none,C13; SelfConjugacyRows part04,SignedDifferenceSets.SelfConjugacyRows.part04_not_hasSDS,Z9
-N20961,"SDS(280,252,216,[280])",Open@e3bf810,none,C38 (divided search with Turyn's residue class); MaDividedResRows; Review R70,SignedDifferenceSets.MaDividedResRows.N20961.not_hasSDS,
+N20961,"SDS(280,252,216,[280])",Open@e3bf810,none,C38 (divided search with Turyn's residue class); MaDividedResRows; Review R70,SignedDifferenceSets.MaDividedResRows.N20961.not_hasSDS,Z54
 N20962,"SDS(280,253,4,[2,2,70])",Open@e3bf810,none,He-Wu Thm 3.2: n=249; p=3; m=2; j=1,,
 N20963,"SDS(280,253,4,[2,140])",Open@e3bf810,none,He-Wu Thm 3.2: n=249; p=3; m=2; j=1,,
 N20964,"SDS(280,253,4,[280])",Open@e3bf810,none,He-Wu Thm 3.2: n=249; p=3; m=2; j=1,,
@@ -21762,7 +21762,7 @@ N21760,"SDS(288,102,2,[2,144])",Open@e3bf810,none,"G2 round 3 (R87 Angles 2-3): 
 N21761,"SDS(288,102,2,[3,96])",Open@e3bf810,none,C26 (parity of the halved coset sums); DescentRows chunk 2,SignedDifferenceSets.descentRows2_not_hasSDS,Z29
 N21762,"SDS(288,102,2,[4,72])",Open@e3bf810,none,"G2 angle 1 (R80): halving on ZMod 8 x V, the halved contraction on ZMod 4 x Grp [9] fixed by x -> 5x (C9, Q - t = 5^2) is empty; lean/SignedDifferenceSets/HalvingRows/Part10.lean",SignedDifferenceSets.HalvingRows.n21762_not_hasSDS,
 N21763,"SDS(288,102,2,[6,48])",Open@e3bf810,open,,,
-N21764,"SDS(288,102,2,[12,24])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part01.lean",SignedDifferenceSets.RuleERows.n21764_not_hasSDS,
+N21764,"SDS(288,102,2,[12,24])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part01.lean",SignedDifferenceSets.RuleERows.n21764_not_hasSDS,Z54
 N21765,"SDS(288,102,2,[288])",Open@e3bf810,none,C26 (parity of the halved coset sums); DescentRows chunk 2,SignedDifferenceSets.descentRows2_not_hasSDS,Z29
 N21766,"SDS(288,105,8,[2,2,2,2,18])",Open@e3bf810,none,He-Wu Thm 3.2: n=97; p=97; m=2; j=1,,
 N21767,"SDS(288,105,8,[2,2,2,6,6])",Open@e3bf810,none,He-Wu Thm 3.2: n=97; p=97; m=2; j=1,,
@@ -21874,7 +21874,7 @@ N21872,"SDS(288,148,48,[2,144])",Open@e3bf810,none,"G2 round 3 (R87 Angles 2-3):
 N21873,"SDS(288,148,48,[3,96])",Open@e3bf810,none,C26 (halved row off the table); HalfRows Part09,SignedDifferenceSets.HalfRows.n21873_not_hasSDS,Z29
 N21874,"SDS(288,148,48,[4,72])",Open@e3bf810,none,"G2 angle 1 (R80): halving on ZMod 8 x V, the halved contraction on ZMod 4 x Grp [9] fixed by x -> 5x (C9, Q - t = 5^2) is empty; lean/SignedDifferenceSets/HalvingRows/Part08.lean",SignedDifferenceSets.HalvingRows.n21874_not_hasSDS,
 N21875,"SDS(288,148,48,[6,48])",Open@e3bf810,open,,,
-N21876,"SDS(288,148,48,[12,24])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part01.lean",SignedDifferenceSets.RuleERows.n21876_not_hasSDS,
+N21876,"SDS(288,148,48,[12,24])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part01.lean",SignedDifferenceSets.RuleERows.n21876_not_hasSDS,Z54
 N21877,"SDS(288,148,48,[288])",Open@e3bf810,none,C26 (halved row off the table); HalfRows Part09,SignedDifferenceSets.HalfRows.n21877_not_hasSDS,Z29
 N21878,"SDS(288,155,2,[2,2,2,2,18])",Open@e3bf810,none,He-Wu Thm 3.2: n=153; p=17; m=2; j=1,,
 N21879,"SDS(288,155,2,[2,2,2,6,6])",Open@e3bf810,none,He-Wu Thm 3.2: n=153; p=17; m=2; j=1,,
@@ -21912,7 +21912,7 @@ N21910,"SDS(288,156,12,[2,2,72])",Open@e3bf810,open,,,
 N21911,"SDS(288,156,12,[2,4,36])",Open@e3bf810,none,C21; MaRows part03,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03,Z24
 N21912,"SDS(288,156,12,[2,6,24])",Open@e3bf810,open,,,
 N21913,"SDS(288,156,12,[2,12,12])",Open@e3bf810,open,,,
-N21914,"SDS(288,156,12,[2,144])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 2 cyclic quotients ZMod 16 x V through h, then halving; E3, halved row N4682 none by Lean; lean/SignedDifferenceSets/EdgeSplitRows/Part02.lean",SignedDifferenceSets.EdgeSplitRows.n21914_not_hasSDS,
+N21914,"SDS(288,156,12,[2,144])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 2 cyclic quotients ZMod 16 x V through h, then halving; E3, halved row N4682 none by Lean; lean/SignedDifferenceSets/EdgeSplitRows/Part02.lean",SignedDifferenceSets.EdgeSplitRows.n21914_not_hasSDS,Z54
 N21915,"SDS(288,156,12,[3,96])",Open@e3bf810,none,C21; MaRows part03,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03,Z24
 N21916,"SDS(288,156,12,[4,72])",Open@e3bf810,open,,,
 N21917,"SDS(288,156,12,[6,48])",Open@e3bf810,open,,,
@@ -21968,7 +21968,7 @@ N21966,"SDS(288,168,24,[2,2,72])",Open@e3bf810,open,,,
 N21967,"SDS(288,168,24,[2,4,36])",Open@e3bf810,none,C21; MaRows part03,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03,Z24
 N21968,"SDS(288,168,24,[2,6,24])",Open@e3bf810,open,,,
 N21969,"SDS(288,168,24,[2,12,12])",Open@e3bf810,open,,,
-N21970,"SDS(288,168,24,[2,144])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 2 cyclic quotients ZMod 16 x V through h, then halving; E3, halved row N4692 none by Lean; lean/SignedDifferenceSets/EdgeSplitRows/Part02.lean",SignedDifferenceSets.EdgeSplitRows.n21970_not_hasSDS,
+N21970,"SDS(288,168,24,[2,144])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 2 cyclic quotients ZMod 16 x V through h, then halving; E3, halved row N4692 none by Lean; lean/SignedDifferenceSets/EdgeSplitRows/Part02.lean",SignedDifferenceSets.EdgeSplitRows.n21970_not_hasSDS,Z54
 N21971,"SDS(288,168,24,[3,96])",Open@e3bf810,none,C21; MaRows part03,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03,Z24
 N21972,"SDS(288,168,24,[4,72])",Open@e3bf810,open,,,
 N21973,"SDS(288,168,24,[6,48])",Open@e3bf810,open,,,
@@ -22056,7 +22056,7 @@ N22054,"SDS(288,200,100,[2,144])",Open@e3bf810,none,"G2 round 3 (R87 Angles 2-3)
 N22055,"SDS(288,200,100,[3,96])",Open@e3bf810,none,C26 (halved row off the table); HalfRows Part09,SignedDifferenceSets.HalfRows.n22055_not_hasSDS,Z29
 N22056,"SDS(288,200,100,[4,72])",Open@e3bf810,none,"G2 angle 1 (R80): halving on ZMod 8 x V, the halved contraction on ZMod 4 x Grp [9] fixed by x -> 5x (C9, Q - t = 5^2) is empty; lean/SignedDifferenceSets/HalvingRows/Part07.lean",SignedDifferenceSets.HalvingRows.n22056_not_hasSDS,
 N22057,"SDS(288,200,100,[6,48])",Open@e3bf810,open,,,
-N22058,"SDS(288,200,100,[12,24])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part01.lean",SignedDifferenceSets.RuleERows.n22058_not_hasSDS,
+N22058,"SDS(288,200,100,[12,24])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part01.lean",SignedDifferenceSets.RuleERows.n22058_not_hasSDS,Z54
 N22059,"SDS(288,200,100,[288])",Open@e3bf810,none,C26 (halved row off the table); HalfRows Part09,SignedDifferenceSets.HalfRows.n22059_not_hasSDS,Z29
 N22060,"SDS(288,203,106,[2,2,2,2,18])",Open@e3bf810,none,He-Wu Thm 3.2: n=97; p=97; m=2; j=1,,
 N22061,"SDS(288,203,106,[2,2,2,6,6])",Open@e3bf810,none,He-Wu Thm 3.2: n=97; p=97; m=2; j=1,,
@@ -27066,8 +27066,8 @@ N27064,"SDS(320,38,2,[2,2,80])",Open@e3bf810,none,C13; SelfConjugacyRows part05,
 N27065,"SDS(320,38,2,[2,4,40])",Open@e3bf810,none,C13; SelfConjugacyRows part05,SignedDifferenceSets.SelfConjugacyRows.part05_not_hasSDS,Z9
 N27066,"SDS(320,38,2,[2,160])",Open@e3bf810,none,"C39 (value counts of the divided vector, level 1); MaCountRows",SignedDifferenceSets.MaCountRows.N27066.not_hasSDS,Z43
 N27067,"SDS(320,38,2,[4,4,20])",Open@e3bf810,none,C13; SelfConjugacyRows part05,SignedDifferenceSets.SelfConjugacyRows.part05_not_hasSDS,Z9
-N27068,"SDS(320,38,2,[4,80])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part01.lean",SignedDifferenceSets.RuleERows.n27068_not_hasSDS,
-N27069,"SDS(320,38,2,[8,40])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part02.lean",SignedDifferenceSets.RuleERows.n27069_not_hasSDS,
+N27068,"SDS(320,38,2,[4,80])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part01.lean",SignedDifferenceSets.RuleERows.n27068_not_hasSDS,Z54
+N27069,"SDS(320,38,2,[8,40])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part02.lean",SignedDifferenceSets.RuleERows.n27069_not_hasSDS,Z54
 N27070,"SDS(320,38,2,[320])",Open@e3bf810,none,C26 (parity of the halved coset sums); DescentRows chunk 2,SignedDifferenceSets.descentRows2_not_hasSDS,Z29
 N27071,"SDS(320,59,10,[2,2,2,2,2,10])",Open@e3bf810,none,C5; SelfConjugacyRows part05,SignedDifferenceSets.SelfConjugacyRows.part05_not_hasSDS,Z8
 N27072,"SDS(320,59,10,[2,2,2,2,20])",Open@e3bf810,none,C5; SelfConjugacyRows part05,SignedDifferenceSets.SelfConjugacyRows.part05_not_hasSDS,Z8
@@ -27084,11 +27084,11 @@ N27082,"SDS(320,80,16,[2,2,2,2,2,10])",Open@e3bf810,exists,"O456 (set found in t
 N27083,"SDS(320,80,16,[2,2,2,2,20])",Open@e3bf810,exists,"O457 (set found in the 2026-11-15/17 rounds: F3); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N27083.hasSDS,
 N27084,"SDS(320,80,16,[2,2,2,40])",Open@e3bf810,open,,,
 N27085,"SDS(320,80,16,[2,2,4,20])",Open@e3bf810,exists,"O458 (set found in the 2026-11-15/17 rounds: join); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N27085.hasSDS,
-N27086,"SDS(320,80,16,[2,2,80])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 4 cyclic quotients ZMod 16 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part01.lean",SignedDifferenceSets.EdgeSplitRows.n27086_not_hasSDS,
+N27086,"SDS(320,80,16,[2,2,80])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 4 cyclic quotients ZMod 16 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part01.lean",SignedDifferenceSets.EdgeSplitRows.n27086_not_hasSDS,Z54
 N27087,"SDS(320,80,16,[2,4,40])",Open@e3bf810,none,"F3 block program on Q = Z8 x Z4 (R62's quotient kill): exact inversion over Q, block lemma per class, congruence mod 32 on the 9 classes of order <= 4, residue search + exact cover (FibreQuot.not_hasSDS_of_quotRes)",SignedDifferenceSets.FibreQuotRows.Part06.N27087.not_hasSDS,
 N27088,"SDS(320,80,16,[2,160])",Open@e3bf810,none,C21; MaRows part03,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03,Z24
 N27089,"SDS(320,80,16,[4,4,20])",Open@e3bf810,open,,,
-N27090,"SDS(320,80,16,[4,80])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 4 cyclic quotients ZMod 16 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part01.lean",SignedDifferenceSets.EdgeSplitRows.n27090_not_hasSDS,
+N27090,"SDS(320,80,16,[4,80])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 4 cyclic quotients ZMod 16 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part01.lean",SignedDifferenceSets.EdgeSplitRows.n27090_not_hasSDS,Z54
 N27091,"SDS(320,80,16,[8,40])",Open@e3bf810,none,"F3 block program on Q = Z8 x Z4 (R62's quotient kill): exact inversion over Q, block lemma per class, congruence mod 32 on the 9 classes of order <= 4, residue search + exact cover (FibreQuot.not_hasSDS_of_quotRes)",SignedDifferenceSets.FibreQuotRows.Part06.N27091.not_hasSDS,
 N27092,"SDS(320,80,16,[320])",Open@e3bf810,none,C21; MaRows part03,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03,Z24
 N27093,"SDS(320,91,2,[2,2,2,2,2,10])",Open@e3bf810,none,He-Wu Thm 3.2: n=89; p=89; m=2; j=1,,
@@ -27341,7 +27341,7 @@ N27339,"SDS(320,202,6,[2,2,80])",Open@e3bf810,none,C13; SelfConjugacyRows part05
 N27340,"SDS(320,202,6,[2,4,40])",Open@e3bf810,none,C13; SelfConjugacyRows part05,SignedDifferenceSets.SelfConjugacyRows.part05_not_hasSDS,Z9
 N27341,"SDS(320,202,6,[2,160])",Open@e3bf810,open,,,
 N27342,"SDS(320,202,6,[4,4,20])",Open@e3bf810,none,C13; SelfConjugacyRows part05,SignedDifferenceSets.SelfConjugacyRows.part05_not_hasSDS,Z9
-N27343,"SDS(320,202,6,[4,80])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part02.lean",SignedDifferenceSets.RuleERows.n27343_not_hasSDS,
+N27343,"SDS(320,202,6,[4,80])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part02.lean",SignedDifferenceSets.RuleERows.n27343_not_hasSDS,Z54
 N27344,"SDS(320,202,6,[8,40])",Open@e3bf810,none,C13; SelfConjugacyRows part05,SignedDifferenceSets.SelfConjugacyRows.part05_not_hasSDS,Z9
 N27345,"SDS(320,202,6,[320])",Open@e3bf810,none,C26 (parity of the halved coset sums); DescentRows chunk 2,SignedDifferenceSets.descentRows2_not_hasSDS,Z29
 N27346,"SDS(320,203,2,[2,2,2,2,2,10])",Open@e3bf810,none,He-Wu Thm 3.2: n=201; p=3; m=2; j=1,,
@@ -27394,7 +27394,7 @@ N27392,"SDS(320,212,68,[2,2,2,40])",Open@e3bf810,none,C14; BoxRows part02,Signed
 N27393,"SDS(320,212,68,[2,2,4,20])",Open@e3bf810,none,C14; BoxRows part02,SignedDifferenceSets.BoxRows.part02_not_hasSDS,Z10
 N27394,"SDS(320,212,68,[2,2,80])",Open@e3bf810,open,,,
 N27395,"SDS(320,212,68,[2,4,40])",Open@e3bf810,open,,,
-N27396,"SDS(320,212,68,[2,160])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 2 cyclic quotients ZMod 32 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part02.lean",SignedDifferenceSets.EdgeSplitRows.n27396_not_hasSDS,
+N27396,"SDS(320,212,68,[2,160])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 2 cyclic quotients ZMod 32 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part02.lean",SignedDifferenceSets.EdgeSplitRows.n27396_not_hasSDS,Z54
 N27397,"SDS(320,212,68,[4,4,20])",Open@e3bf810,open,,,
 N27398,"SDS(320,212,68,[4,80])",Open@e3bf810,open,,,
 N27399,"SDS(320,212,68,[8,40])",Open@e3bf810,open,,,
@@ -27440,7 +27440,7 @@ N27438,"SDS(320,236,40,[2,2,80])",Open@e3bf810,none,C13; SelfConjugacyRows part0
 N27439,"SDS(320,236,40,[2,4,40])",Open@e3bf810,none,C13; SelfConjugacyRows part05,SignedDifferenceSets.SelfConjugacyRows.part05_not_hasSDS,Z9
 N27440,"SDS(320,236,40,[2,160])",Open@e3bf810,open,,,
 N27441,"SDS(320,236,40,[4,4,20])",Open@e3bf810,none,C13; SelfConjugacyRows part05,SignedDifferenceSets.SelfConjugacyRows.part05_not_hasSDS,Z9
-N27442,"SDS(320,236,40,[4,80])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part02.lean",SignedDifferenceSets.RuleERows.n27442_not_hasSDS,
+N27442,"SDS(320,236,40,[4,80])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part02.lean",SignedDifferenceSets.RuleERows.n27442_not_hasSDS,Z54
 N27443,"SDS(320,236,40,[8,40])",Open@e3bf810,none,C14; BoxRows part02,SignedDifferenceSets.BoxRows.part02_not_hasSDS,Z10
 N27444,"SDS(320,236,40,[320])",Open@e3bf810,open,,,
 N27445,"SDS(320,236,92,[2,2,2,2,2,10])",Open@e3bf810,none,C5; SelfConjugacyRows part05,SignedDifferenceSets.SelfConjugacyRows.part05_not_hasSDS,Z8
@@ -27491,11 +27491,11 @@ N27489,"SDS(320,256,192,[2,2,2,2,2,10])",Open@e3bf810,exists,"O459 (set found in
 N27490,"SDS(320,256,192,[2,2,2,2,20])",Open@e3bf810,exists,"O460 (set found in the 2026-11-15/17 rounds: join); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N27490.hasSDS,
 N27491,"SDS(320,256,192,[2,2,2,40])",Open@e3bf810,open,,,
 N27492,"SDS(320,256,192,[2,2,4,20])",Open@e3bf810,exists,"O461 (set found in the 2026-11-15/17 rounds: join); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N27492.hasSDS,
-N27493,"SDS(320,256,192,[2,2,80])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 4 cyclic quotients ZMod 16 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part01.lean",SignedDifferenceSets.EdgeSplitRows.n27493_not_hasSDS,
+N27493,"SDS(320,256,192,[2,2,80])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 4 cyclic quotients ZMod 16 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part01.lean",SignedDifferenceSets.EdgeSplitRows.n27493_not_hasSDS,Z54
 N27494,"SDS(320,256,192,[2,4,40])",Open@e3bf810,open,,,
 N27495,"SDS(320,256,192,[2,160])",Open@e3bf810,none,C21; MaRows part03,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03,Z24
 N27496,"SDS(320,256,192,[4,4,20])",Open@e3bf810,open,,,
-N27497,"SDS(320,256,192,[4,80])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 4 cyclic quotients ZMod 16 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part01.lean",SignedDifferenceSets.EdgeSplitRows.n27497_not_hasSDS,
+N27497,"SDS(320,256,192,[4,80])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 4 cyclic quotients ZMod 16 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part01.lean",SignedDifferenceSets.EdgeSplitRows.n27497_not_hasSDS,Z54
 N27498,"SDS(320,256,192,[8,40])",Open@e3bf810,open,,,
 N27499,"SDS(320,256,192,[320])",Open@e3bf810,none,C21; MaRows part03,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03,Z24
 N27500,"SDS(320,257,8,[2,2,2,2,2,10])",Open@e3bf810,none,He-Wu Thm 3.2: n=249; p=3; m=2; j=1,,
@@ -33984,7 +33984,7 @@ N33982,"SDS(352,220,76,[2,2,2,2,22])",Open@e3bf810,open,,,
 N33983,"SDS(352,220,76,[2,2,2,44])",Open@e3bf810,open,,,
 N33984,"SDS(352,220,76,[2,2,88])",Open@e3bf810,open,,,
 N33985,"SDS(352,220,76,[2,4,44])",Open@e3bf810,open,,,
-N33986,"SDS(352,220,76,[2,176])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 2 cyclic quotients ZMod 16 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part01.lean",SignedDifferenceSets.EdgeSplitRows.n33986_not_hasSDS,
+N33986,"SDS(352,220,76,[2,176])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 2 cyclic quotients ZMod 16 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part01.lean",SignedDifferenceSets.EdgeSplitRows.n33986_not_hasSDS,Z54
 N33987,"SDS(352,220,76,[4,88])",Open@e3bf810,open,,,
 N33988,"SDS(352,220,76,[352])",Open@e3bf810,none,C21; MaRows part04,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part04,Z24
 N33989,"SDS(352,225,24,[2,2,2,2,22])",Open@e3bf810,none,He-Wu Thm 3.2: n=201; p=3; m=2; j=1,,
@@ -34054,7 +34054,7 @@ N34052,"SDS(352,244,100,[2,2,2,2,22])",Open@e3bf810,open,,,
 N34053,"SDS(352,244,100,[2,2,2,44])",Open@e3bf810,open,,,
 N34054,"SDS(352,244,100,[2,2,88])",Open@e3bf810,open,,,
 N34055,"SDS(352,244,100,[2,4,44])",Open@e3bf810,open,,,
-N34056,"SDS(352,244,100,[2,176])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 2 cyclic quotients ZMod 16 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part01.lean",SignedDifferenceSets.EdgeSplitRows.n34056_not_hasSDS,
+N34056,"SDS(352,244,100,[2,176])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 2 cyclic quotients ZMod 16 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part01.lean",SignedDifferenceSets.EdgeSplitRows.n34056_not_hasSDS,Z54
 N34057,"SDS(352,244,100,[4,88])",Open@e3bf810,open,,,
 N34058,"SDS(352,244,100,[352])",Open@e3bf810,none,C21; MaRows part04,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part04,Z24
 N34059,"SDS(352,250,150,[2,2,2,2,22])",Open@e3bf810,none,C13; SelfConjugacyRows part06,SignedDifferenceSets.SelfConjugacyRows.part06_not_hasSDS,Z9
@@ -40285,8 +40285,8 @@ N40283,"SDS(384,114,14,[2,4,48])",Open@e3bf810,none,C13; SelfConjugacyRows part0
 N40284,"SDS(384,114,14,[2,8,24])",Open@e3bf810,none,C13; SelfConjugacyRows part07,SignedDifferenceSets.SelfConjugacyRows.part07_not_hasSDS,Z9
 N40285,"SDS(384,114,14,[2,192])",Open@e3bf810,open,,,
 N40286,"SDS(384,114,14,[4,4,24])",Open@e3bf810,none,C13; SelfConjugacyRows part07,SignedDifferenceSets.SelfConjugacyRows.part07_not_hasSDS,Z9
-N40287,"SDS(384,114,14,[4,96])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part02.lean",SignedDifferenceSets.RuleERows.n40287_not_hasSDS,
-N40288,"SDS(384,114,14,[8,48])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part02.lean",SignedDifferenceSets.RuleERows.n40288_not_hasSDS,
+N40287,"SDS(384,114,14,[4,96])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part02.lean",SignedDifferenceSets.RuleERows.n40287_not_hasSDS,Z54
+N40288,"SDS(384,114,14,[8,48])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part02.lean",SignedDifferenceSets.RuleERows.n40288_not_hasSDS,Z54
 N40289,"SDS(384,114,14,[384])",Open@e3bf810,none,C26 (parity of the halved coset sums); DescentRows chunk 3,SignedDifferenceSets.descentRows3_not_hasSDS,Z29
 N40290,"SDS(384,134,2,[2,2,2,2,2,2,6])",Open@e3bf810,none,He-Wu Thm 3.2: n=132; p=3; m=2; j=1,,
 N40291,"SDS(384,134,2,[2,2,2,2,2,12])",Open@e3bf810,none,He-Wu Thm 3.2: n=132; p=3; m=2; j=1,,
@@ -40315,8 +40315,8 @@ N40313,"SDS(384,136,36,[2,4,48])",Open@e3bf810,none,C13; SelfConjugacyRows part0
 N40314,"SDS(384,136,36,[2,8,24])",Open@e3bf810,none,C13; SelfConjugacyRows part07,SignedDifferenceSets.SelfConjugacyRows.part07_not_hasSDS,Z9
 N40315,"SDS(384,136,36,[2,192])",Open@e3bf810,open,,,
 N40316,"SDS(384,136,36,[4,4,24])",Open@e3bf810,none,C13; SelfConjugacyRows part07,SignedDifferenceSets.SelfConjugacyRows.part07_not_hasSDS,Z9
-N40317,"SDS(384,136,36,[4,96])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part02.lean",SignedDifferenceSets.RuleERows.n40317_not_hasSDS,
-N40318,"SDS(384,136,36,[8,48])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part02.lean",SignedDifferenceSets.RuleERows.n40318_not_hasSDS,
+N40317,"SDS(384,136,36,[4,96])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part02.lean",SignedDifferenceSets.RuleERows.n40317_not_hasSDS,Z54
+N40318,"SDS(384,136,36,[8,48])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part02.lean",SignedDifferenceSets.RuleERows.n40318_not_hasSDS,Z54
 N40319,"SDS(384,136,36,[384])",Open@e3bf810,none,C26 (halved row off the table); HalfRows Part10,SignedDifferenceSets.HalfRows.n40319_not_hasSDS,Z29
 N40320,"SDS(384,139,10,[2,2,2,2,2,2,6])",Open@e3bf810,none,He-Wu Thm 3.2: n=129; p=3; m=2; j=1,,
 N40321,"SDS(384,139,10,[2,2,2,2,2,12])",Open@e3bf810,none,He-Wu Thm 3.2: n=129; p=3; m=2; j=1,,
@@ -40418,7 +40418,7 @@ N40416,"SDS(384,174,30,[2,2,96])",Open@e3bf810,open,,,
 N40417,"SDS(384,174,30,[2,4,4,12])",Open@e3bf810,none,C13; SelfConjugacyRows part07,SignedDifferenceSets.SelfConjugacyRows.part07_not_hasSDS,Z9
 N40418,"SDS(384,174,30,[2,4,48])",Open@e3bf810,open,,,
 N40419,"SDS(384,174,30,[2,8,24])",Open@e3bf810,open,,,
-N40420,"SDS(384,174,30,[2,192])",Open@e3bf810,none,C36 (divided contraction two levels below a Ma quotient); MaDivided2Rows,SignedDifferenceSets.MaDivided2Rows.N40420.not_hasSDS,
+N40420,"SDS(384,174,30,[2,192])",Open@e3bf810,none,C36 (divided contraction two levels below a Ma quotient); MaDivided2Rows,SignedDifferenceSets.MaDivided2Rows.N40420.not_hasSDS,Z54
 N40421,"SDS(384,174,30,[4,4,24])",Open@e3bf810,open,,,
 N40422,"SDS(384,174,30,[4,96])",Open@e3bf810,open,,,
 N40423,"SDS(384,174,30,[8,48])",Open@e3bf810,open,,,
@@ -40583,7 +40583,7 @@ N40581,"SDS(384,228,84,[2,2,96])",Open@e3bf810,open,,,
 N40582,"SDS(384,228,84,[2,4,4,12])",Open@e3bf810,none,C13; SelfConjugacyRows part07,SignedDifferenceSets.SelfConjugacyRows.part07_not_hasSDS,Z9
 N40583,"SDS(384,228,84,[2,4,48])",Open@e3bf810,open,,,
 N40584,"SDS(384,228,84,[2,8,24])",Open@e3bf810,open,,,
-N40585,"SDS(384,228,84,[2,192])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 2 cyclic quotients ZMod 64 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part02.lean",SignedDifferenceSets.EdgeSplitRows.n40585_not_hasSDS,
+N40585,"SDS(384,228,84,[2,192])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 2 cyclic quotients ZMod 64 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part02.lean",SignedDifferenceSets.EdgeSplitRows.n40585_not_hasSDS,Z54
 N40586,"SDS(384,228,84,[4,4,24])",Open@e3bf810,open,,,
 N40587,"SDS(384,228,84,[4,96])",Open@e3bf810,open,,,
 N40588,"SDS(384,228,84,[8,48])",Open@e3bf810,open,,,
@@ -40658,7 +40658,7 @@ N40656,"SDS(384,252,108,[2,2,96])",Open@e3bf810,open,,,
 N40657,"SDS(384,252,108,[2,4,4,12])",Open@e3bf810,none,C13; SelfConjugacyRows part07,SignedDifferenceSets.SelfConjugacyRows.part07_not_hasSDS,Z9
 N40658,"SDS(384,252,108,[2,4,48])",Open@e3bf810,open,,,
 N40659,"SDS(384,252,108,[2,8,24])",Open@e3bf810,open,,,
-N40660,"SDS(384,252,108,[2,192])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 2 cyclic quotients ZMod 64 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part02.lean",SignedDifferenceSets.EdgeSplitRows.n40660_not_hasSDS,
+N40660,"SDS(384,252,108,[2,192])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 2 cyclic quotients ZMod 64 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part02.lean",SignedDifferenceSets.EdgeSplitRows.n40660_not_hasSDS,Z54
 N40661,"SDS(384,252,108,[4,4,24])",Open@e3bf810,open,,,
 N40662,"SDS(384,252,108,[4,96])",Open@e3bf810,open,,,
 N40663,"SDS(384,252,108,[8,48])",Open@e3bf810,open,,,
@@ -40825,8 +40825,8 @@ N40823,"SDS(384,284,184,[2,4,48])",Open@e3bf810,none,C13; SelfConjugacyRows part
 N40824,"SDS(384,284,184,[2,8,24])",Open@e3bf810,none,C13; SelfConjugacyRows part07,SignedDifferenceSets.SelfConjugacyRows.part07_not_hasSDS,Z9
 N40825,"SDS(384,284,184,[2,192])",Open@e3bf810,open,,,
 N40826,"SDS(384,284,184,[4,4,24])",Open@e3bf810,none,C13; SelfConjugacyRows part07,SignedDifferenceSets.SelfConjugacyRows.part07_not_hasSDS,Z9
-N40827,"SDS(384,284,184,[4,96])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part02.lean",SignedDifferenceSets.RuleERows.n40827_not_hasSDS,
-N40828,"SDS(384,284,184,[8,48])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part02.lean",SignedDifferenceSets.RuleERows.n40828_not_hasSDS,
+N40827,"SDS(384,284,184,[4,96])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part02.lean",SignedDifferenceSets.RuleERows.n40827_not_hasSDS,Z54
+N40828,"SDS(384,284,184,[8,48])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part02.lean",SignedDifferenceSets.RuleERows.n40828_not_hasSDS,Z54
 N40829,"SDS(384,284,184,[384])",Open@e3bf810,none,C26 (halved row off the table); HalfRows Part10,SignedDifferenceSets.HalfRows.n40829_not_hasSDS,Z29
 N40830,"SDS(384,286,58,[2,2,2,2,2,2,6])",Open@e3bf810,none,He-Wu Thm 3.2: n=228; p=3; m=2; j=1,,
 N40831,"SDS(384,286,58,[2,2,2,2,2,12])",Open@e3bf810,none,He-Wu Thm 3.2: n=228; p=3; m=2; j=1,,
@@ -40847,7 +40847,7 @@ N40845,"SDS(384,288,32,[2,2,2,2,2,2,6])",Open@e3bf810,open,,,
 N40846,"SDS(384,288,32,[2,2,2,2,2,12])",Open@e3bf810,open,,,
 N40847,"SDS(384,288,32,[2,2,2,2,24])",Open@e3bf810,open,,,
 N40848,"SDS(384,288,32,[2,2,2,4,12])",Open@e3bf810,open,,,
-N40849,"SDS(384,288,32,[2,2,2,48])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, E4c (block lemma on each of the cyclic quotients, the blocks are cosets of one subgroup where the coset sums vanish, Cauchy-Schwarz); lean/SignedDifferenceSets/EdgeSplitRows/Part03.lean",SignedDifferenceSets.EdgeSplitRows.n40849_not_hasSDS,
+N40849,"SDS(384,288,32,[2,2,2,48])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, E4c (block lemma on each of the cyclic quotients, the blocks are cosets of one subgroup where the coset sums vanish, Cauchy-Schwarz); lean/SignedDifferenceSets/EdgeSplitRows/Part03.lean",SignedDifferenceSets.EdgeSplitRows.n40849_not_hasSDS,Z54
 N40850,"SDS(384,288,32,[2,2,4,24])",Open@e3bf810,open,,,
 N40851,"SDS(384,288,32,[2,2,96])",Open@e3bf810,none,C21; MaRows part04,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part04,Z24
 N40852,"SDS(384,288,32,[2,4,4,12])",Open@e3bf810,open,,,
@@ -41072,7 +41072,7 @@ N41070,"SDS(384,336,80,[2,2,2,2,2,2,6])",Open@e3bf810,open,,,
 N41071,"SDS(384,336,80,[2,2,2,2,2,12])",Open@e3bf810,open,,,
 N41072,"SDS(384,336,80,[2,2,2,2,24])",Open@e3bf810,open,,,
 N41073,"SDS(384,336,80,[2,2,2,4,12])",Open@e3bf810,open,,,
-N41074,"SDS(384,336,80,[2,2,2,48])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, E4c (block lemma on each of the cyclic quotients, the blocks are cosets of one subgroup where the coset sums vanish, Cauchy-Schwarz); lean/SignedDifferenceSets/EdgeSplitRows/Part03.lean",SignedDifferenceSets.EdgeSplitRows.n41074_not_hasSDS,
+N41074,"SDS(384,336,80,[2,2,2,48])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, E4c (block lemma on each of the cyclic quotients, the blocks are cosets of one subgroup where the coset sums vanish, Cauchy-Schwarz); lean/SignedDifferenceSets/EdgeSplitRows/Part03.lean",SignedDifferenceSets.EdgeSplitRows.n41074_not_hasSDS,Z54
 N41075,"SDS(384,336,80,[2,2,4,24])",Open@e3bf810,open,,,
 N41076,"SDS(384,336,80,[2,2,96])",Open@e3bf810,none,C21; MaRows part04,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part04,Z24
 N41077,"SDS(384,336,80,[2,4,4,12])",Open@e3bf810,open,,,
@@ -41185,8 +41185,8 @@ N41183,"SDS(384,350,250,[2,4,48])",Open@e3bf810,none,C13; SelfConjugacyRows part
 N41184,"SDS(384,350,250,[2,8,24])",Open@e3bf810,none,C13; SelfConjugacyRows part08,SignedDifferenceSets.SelfConjugacyRows.part08_not_hasSDS,Z9
 N41185,"SDS(384,350,250,[2,192])",Open@e3bf810,open,,,
 N41186,"SDS(384,350,250,[4,4,24])",Open@e3bf810,none,C13; SelfConjugacyRows part08,SignedDifferenceSets.SelfConjugacyRows.part08_not_hasSDS,Z9
-N41187,"SDS(384,350,250,[4,96])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part02.lean",SignedDifferenceSets.RuleERows.n41187_not_hasSDS,
-N41188,"SDS(384,350,250,[8,48])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part02.lean",SignedDifferenceSets.RuleERows.n41188_not_hasSDS,
+N41187,"SDS(384,350,250,[4,96])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part02.lean",SignedDifferenceSets.RuleERows.n41187_not_hasSDS,Z54
+N41188,"SDS(384,350,250,[8,48])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part02.lean",SignedDifferenceSets.RuleERows.n41188_not_hasSDS,Z54
 N41189,"SDS(384,350,250,[384])",Open@e3bf810,none,C26 (parity of the halved coset sums); DescentRows chunk 3,SignedDifferenceSets.descentRows3_not_hasSDS,Z29
 N41190,"SDS(384,353,136,[2,2,2,2,2,2,6])",Open@e3bf810,none,He-Wu Thm 3.2: n=217; p=7; m=2; j=1,,
 N41191,"SDS(384,353,136,[2,2,2,2,2,12])",Open@e3bf810,none,He-Wu Thm 3.2: n=217; p=7; m=2; j=1,,
@@ -41237,7 +41237,7 @@ N41235,"SDS(384,368,112,[2,2,2,2,2,2,6])",Open@e3bf810,open,,,
 N41236,"SDS(384,368,112,[2,2,2,2,2,12])",Open@e3bf810,open,,,
 N41237,"SDS(384,368,112,[2,2,2,2,24])",Open@e3bf810,open,,,
 N41238,"SDS(384,368,112,[2,2,2,4,12])",Open@e3bf810,open,,,
-N41239,"SDS(384,368,112,[2,2,2,48])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, E4c (block lemma on each of the cyclic quotients, the blocks are cosets of one subgroup where the coset sums vanish, Cauchy-Schwarz); lean/SignedDifferenceSets/EdgeSplitRows/Part03.lean",SignedDifferenceSets.EdgeSplitRows.n41239_not_hasSDS,
+N41239,"SDS(384,368,112,[2,2,2,48])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, E4c (block lemma on each of the cyclic quotients, the blocks are cosets of one subgroup where the coset sums vanish, Cauchy-Schwarz); lean/SignedDifferenceSets/EdgeSplitRows/Part03.lean",SignedDifferenceSets.EdgeSplitRows.n41239_not_hasSDS,Z54
 N41240,"SDS(384,368,112,[2,2,4,24])",Open@e3bf810,open,,,
 N41241,"SDS(384,368,112,[2,2,96])",Open@e3bf810,none,C21; MaRows part04,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part04,Z24
 N41242,"SDS(384,368,112,[2,4,4,12])",Open@e3bf810,open,,,
@@ -48324,7 +48324,7 @@ N48322,"SDS(416,104,4,[2,2,2,52])",Open@e3bf810,none,C5; SelfConjugacyRows part0
 N48323,"SDS(416,104,4,[2,2,104])",Open@e3bf810,none,C13; SelfConjugacyRows part09,SignedDifferenceSets.SelfConjugacyRows.part09_not_hasSDS,Z9
 N48324,"SDS(416,104,4,[2,4,52])",Open@e3bf810,none,C13; SelfConjugacyRows part09,SignedDifferenceSets.SelfConjugacyRows.part09_not_hasSDS,Z9
 N48325,"SDS(416,104,4,[2,208])",Open@e3bf810,open,,,
-N48326,"SDS(416,104,4,[4,104])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part02.lean",SignedDifferenceSets.RuleERows.n48326_not_hasSDS,
+N48326,"SDS(416,104,4,[4,104])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part02.lean",SignedDifferenceSets.RuleERows.n48326_not_hasSDS,Z54
 N48327,"SDS(416,104,4,[416])",Open@e3bf810,none,C26 (halved row N10512); HalfRows Part14,SignedDifferenceSets.HalfRows.n48327_not_hasSDS,Z29
 N48328,"SDS(416,111,6,[2,2,2,2,26])",Open@e3bf810,none,He-Wu Thm 3.2: n=105; p=3; m=2; j=1,,
 N48329,"SDS(416,111,6,[2,2,2,52])",Open@e3bf810,none,He-Wu Thm 3.2: n=105; p=3; m=2; j=1,,
@@ -48463,7 +48463,7 @@ N48461,"SDS(416,236,92,[2,2,2,2,26])",Open@e3bf810,open,,,
 N48462,"SDS(416,236,92,[2,2,2,52])",Open@e3bf810,open,,,
 N48463,"SDS(416,236,92,[2,2,104])",Open@e3bf810,open,,,
 N48464,"SDS(416,236,92,[2,4,52])",Open@e3bf810,open,,,
-N48465,"SDS(416,236,92,[2,208])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 2 cyclic quotients ZMod 16 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part01.lean",SignedDifferenceSets.EdgeSplitRows.n48465_not_hasSDS,
+N48465,"SDS(416,236,92,[2,208])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 2 cyclic quotients ZMod 16 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part01.lean",SignedDifferenceSets.EdgeSplitRows.n48465_not_hasSDS,Z54
 N48466,"SDS(416,236,92,[4,104])",Open@e3bf810,open,,,
 N48467,"SDS(416,236,92,[416])",Open@e3bf810,none,C21; MaRows part05,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05,Z24
 N48468,"SDS(416,241,24,[2,2,2,2,26])",Open@e3bf810,none,He-Wu Thm 3.2: n=217; p=7; m=2; j=1,,
@@ -48512,7 +48512,7 @@ N48510,"SDS(416,260,116,[2,2,2,2,26])",Open@e3bf810,open,,,
 N48511,"SDS(416,260,116,[2,2,2,52])",Open@e3bf810,open,,,
 N48512,"SDS(416,260,116,[2,2,104])",Open@e3bf810,open,,,
 N48513,"SDS(416,260,116,[2,4,52])",Open@e3bf810,open,,,
-N48514,"SDS(416,260,116,[2,208])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 2 cyclic quotients ZMod 16 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part01.lean",SignedDifferenceSets.EdgeSplitRows.n48514_not_hasSDS,
+N48514,"SDS(416,260,116,[2,208])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 2 cyclic quotients ZMod 16 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part01.lean",SignedDifferenceSets.EdgeSplitRows.n48514_not_hasSDS,Z54
 N48515,"SDS(416,260,116,[4,104])",Open@e3bf810,open,,,
 N48516,"SDS(416,260,116,[416])",Open@e3bf810,none,C21; MaRows part05,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05,Z24
 N48517,"SDS(416,261,28,[2,2,2,2,26])",Open@e3bf810,none,He-Wu Thm 3.2: n=233; p=233; m=2; j=1,,
@@ -52118,14 +52118,14 @@ N52116,"SDS(432,240,96,[2,2,6,18])",Open@e3bf810,open,,,
 N52117,"SDS(432,240,96,[2,2,108])",Open@e3bf810,none,C21; MaRows part05,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05,Z24
 N52118,"SDS(432,240,96,[2,6,6,6])",Open@e3bf810,open,,,
 N52119,"SDS(432,240,96,[2,6,36])",Open@e3bf810,open,,,
-N52120,"SDS(432,240,96,[2,216])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 2 cyclic quotients ZMod 8 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part02.lean",SignedDifferenceSets.EdgeSplitRows.n52120_not_hasSDS,
+N52120,"SDS(432,240,96,[2,216])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 2 cyclic quotients ZMod 8 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part02.lean",SignedDifferenceSets.EdgeSplitRows.n52120_not_hasSDS,Z54
 N52121,"SDS(432,240,96,[3,3,48])",Open@e3bf810,none,C21; MaRows part05,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05,Z24
-N52122,"SDS(432,240,96,[3,6,24])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 2 cyclic quotients ZMod 8 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part02.lean",SignedDifferenceSets.EdgeSplitRows.n52122_not_hasSDS,
+N52122,"SDS(432,240,96,[3,6,24])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 2 cyclic quotients ZMod 8 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part02.lean",SignedDifferenceSets.EdgeSplitRows.n52122_not_hasSDS,Z54
 N52123,"SDS(432,240,96,[3,12,12])",Open@e3bf810,open,,,
 N52124,"SDS(432,240,96,[3,144])",Open@e3bf810,none,C21; MaRows part05,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05,Z24
 N52125,"SDS(432,240,96,[4,108])",Open@e3bf810,none,C21; MaRows part05,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05,Z24
 N52126,"SDS(432,240,96,[6,6,12])",Open@e3bf810,open,,,
-N52127,"SDS(432,240,96,[6,72])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 2 cyclic quotients ZMod 8 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part02.lean",SignedDifferenceSets.EdgeSplitRows.n52127_not_hasSDS,
+N52127,"SDS(432,240,96,[6,72])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 2 cyclic quotients ZMod 8 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part02.lean",SignedDifferenceSets.EdgeSplitRows.n52127_not_hasSDS,Z54
 N52128,"SDS(432,240,96,[12,36])",Open@e3bf810,open,,,
 N52129,"SDS(432,240,96,[432])",Open@e3bf810,none,C21; MaRows part05,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05,Z24
 N52130,"SDS(432,243,26,[2,2,2,54])",Open@e3bf810,none,He-Wu Thm 3.2: n=217; p=7; m=2; j=1,,
@@ -52178,14 +52178,14 @@ N52176,"SDS(432,264,120,[2,2,6,18])",Open@e3bf810,open,,,
 N52177,"SDS(432,264,120,[2,2,108])",Open@e3bf810,none,C21; MaRows part05,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05,Z24
 N52178,"SDS(432,264,120,[2,6,6,6])",Open@e3bf810,open,,,
 N52179,"SDS(432,264,120,[2,6,36])",Open@e3bf810,open,,,
-N52180,"SDS(432,264,120,[2,216])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 2 cyclic quotients ZMod 8 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part02.lean",SignedDifferenceSets.EdgeSplitRows.n52180_not_hasSDS,
+N52180,"SDS(432,264,120,[2,216])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 2 cyclic quotients ZMod 8 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part02.lean",SignedDifferenceSets.EdgeSplitRows.n52180_not_hasSDS,Z54
 N52181,"SDS(432,264,120,[3,3,48])",Open@e3bf810,none,C21; MaRows part05,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05,Z24
-N52182,"SDS(432,264,120,[3,6,24])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 2 cyclic quotients ZMod 8 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part02.lean",SignedDifferenceSets.EdgeSplitRows.n52182_not_hasSDS,
+N52182,"SDS(432,264,120,[3,6,24])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 2 cyclic quotients ZMod 8 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part02.lean",SignedDifferenceSets.EdgeSplitRows.n52182_not_hasSDS,Z54
 N52183,"SDS(432,264,120,[3,12,12])",Open@e3bf810,open,,,
 N52184,"SDS(432,264,120,[3,144])",Open@e3bf810,none,C21; MaRows part05,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05,Z24
 N52185,"SDS(432,264,120,[4,108])",Open@e3bf810,none,C21; MaRows part05,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05,Z24
 N52186,"SDS(432,264,120,[6,6,12])",Open@e3bf810,open,,,
-N52187,"SDS(432,264,120,[6,72])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 2 cyclic quotients ZMod 8 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part02.lean",SignedDifferenceSets.EdgeSplitRows.n52187_not_hasSDS,
+N52187,"SDS(432,264,120,[6,72])",Open@e3bf810,none,"G6 angle A (R76): edge splitting, Ma's step summed over the 2 cyclic quotients ZMod 8 x V through h, then halving; E1, 2|s| > k + λ; lean/SignedDifferenceSets/EdgeSplitRows/Part02.lean",SignedDifferenceSets.EdgeSplitRows.n52187_not_hasSDS,Z54
 N52188,"SDS(432,264,120,[12,36])",Open@e3bf810,open,,,
 N52189,"SDS(432,264,120,[432])",Open@e3bf810,none,C21; MaRows part05,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05,Z24
 N52190,"SDS(432,265,24,[2,2,2,54])",Open@e3bf810,none,He-Wu Thm 3.2: n=241; p=241; m=2; j=1,,
@@ -56751,7 +56751,7 @@ N56749,"SDS(448,334,190,[2,2,2,56])",Open@e3bf810,none,C13; SelfConjugacyRows pa
 N56750,"SDS(448,334,190,[2,2,4,28])",Open@e3bf810,none,C5; SelfConjugacyRows part10,SignedDifferenceSets.SelfConjugacyRows.part10_not_hasSDS,Z8
 N56751,"SDS(448,334,190,[2,2,112])",Open@e3bf810,none,C13; SelfConjugacyRows part10,SignedDifferenceSets.SelfConjugacyRows.part10_not_hasSDS,Z9
 N56752,"SDS(448,334,190,[2,4,56])",Open@e3bf810,none,C13; SelfConjugacyRows part10,SignedDifferenceSets.SelfConjugacyRows.part10_not_hasSDS,Z9
-N56753,"SDS(448,334,190,[2,224])",Open@e3bf810,none,C36 (divided contraction two levels below a Ma quotient); MaDivided2Rows,SignedDifferenceSets.MaDivided2Rows.N56753.not_hasSDS,
+N56753,"SDS(448,334,190,[2,224])",Open@e3bf810,none,C36 (divided contraction two levels below a Ma quotient); MaDivided2Rows,SignedDifferenceSets.MaDivided2Rows.N56753.not_hasSDS,Z54
 N56754,"SDS(448,334,190,[4,4,28])",Open@e3bf810,none,C5; SelfConjugacyRows part10,SignedDifferenceSets.SelfConjugacyRows.part10_not_hasSDS,Z8
 N56755,"SDS(448,334,190,[4,112])",Open@e3bf810,none,C13; SelfConjugacyRows part10,SignedDifferenceSets.SelfConjugacyRows.part10_not_hasSDS,Z9
 N56756,"SDS(448,334,190,[8,56])",Open@e3bf810,none,C13; SelfConjugacyRows part10,SignedDifferenceSets.SelfConjugacyRows.part10_not_hasSDS,Z9
@@ -56861,7 +56861,7 @@ N56859,"SDS(448,378,234,[2,2,2,56])",Open@e3bf810,none,C13; SelfConjugacyRows pa
 N56860,"SDS(448,378,234,[2,2,4,28])",Open@e3bf810,none,C5; SelfConjugacyRows part10,SignedDifferenceSets.SelfConjugacyRows.part10_not_hasSDS,Z8
 N56861,"SDS(448,378,234,[2,2,112])",Open@e3bf810,none,C14; BoxRows part03,SignedDifferenceSets.BoxRows.part03_not_hasSDS,Z10
 N56862,"SDS(448,378,234,[2,4,56])",Open@e3bf810,none,C13; SelfConjugacyRows part10,SignedDifferenceSets.SelfConjugacyRows.part10_not_hasSDS,Z9
-N56863,"SDS(448,378,234,[2,224])",Open@e3bf810,none,C36 (divided contraction two levels below a Ma quotient); MaDivided2Rows,SignedDifferenceSets.MaDivided2Rows.N56863.not_hasSDS,
+N56863,"SDS(448,378,234,[2,224])",Open@e3bf810,none,C36 (divided contraction two levels below a Ma quotient); MaDivided2Rows,SignedDifferenceSets.MaDivided2Rows.N56863.not_hasSDS,Z54
 N56864,"SDS(448,378,234,[4,4,28])",Open@e3bf810,none,C5; SelfConjugacyRows part10,SignedDifferenceSets.SelfConjugacyRows.part10_not_hasSDS,Z8
 N56865,"SDS(448,378,234,[4,112])",Open@e3bf810,none,C14; BoxRows part03,SignedDifferenceSets.BoxRows.part03_not_hasSDS,Z10
 N56866,"SDS(448,378,234,[8,56])",Open@e3bf810,none,C14; BoxRows part03,SignedDifferenceSets.BoxRows.part03_not_hasSDS,Z10
@@ -56938,7 +56938,7 @@ N56936,"SDS(448,402,2,[2,2,2,56])",Open@e3bf810,none,C13; SelfConjugacyRows part
 N56937,"SDS(448,402,2,[2,2,4,28])",Open@e3bf810,none,C13; SelfConjugacyRows part10,SignedDifferenceSets.SelfConjugacyRows.part10_not_hasSDS,Z9
 N56938,"SDS(448,402,2,[2,2,112])",Open@e3bf810,open,,,
 N56939,"SDS(448,402,2,[2,4,56])",Open@e3bf810,open,,,
-N56940,"SDS(448,402,2,[2,224])",Open@e3bf810,none,C36 (divided contraction two levels below a Ma quotient); MaDivided2Rows,SignedDifferenceSets.MaDivided2Rows.N56940.not_hasSDS,
+N56940,"SDS(448,402,2,[2,224])",Open@e3bf810,none,C36 (divided contraction two levels below a Ma quotient); MaDivided2Rows,SignedDifferenceSets.MaDivided2Rows.N56940.not_hasSDS,Z54
 N56941,"SDS(448,402,2,[4,4,28])",Open@e3bf810,open,,,
 N56942,"SDS(448,402,2,[4,112])",Open@e3bf810,open,,,
 N56943,"SDS(448,402,2,[8,56])",Open@e3bf810,open,,,
@@ -57026,7 +57026,7 @@ N57024,"SDS(448,418,18,[2,2,2,56])",Open@e3bf810,none,C14; BoxRows part03,Signed
 N57025,"SDS(448,418,18,[2,2,4,28])",Open@e3bf810,none,C14; BoxRows part03,SignedDifferenceSets.BoxRows.part03_not_hasSDS,Z10
 N57026,"SDS(448,418,18,[2,2,112])",Open@e3bf810,open,,,
 N57027,"SDS(448,418,18,[2,4,56])",Open@e3bf810,open,,,
-N57028,"SDS(448,418,18,[2,224])",Open@e3bf810,none,C36 (divided contraction two levels below a Ma quotient); MaDivided2Rows,SignedDifferenceSets.MaDivided2Rows.N57028.not_hasSDS,
+N57028,"SDS(448,418,18,[2,224])",Open@e3bf810,none,C36 (divided contraction two levels below a Ma quotient); MaDivided2Rows,SignedDifferenceSets.MaDivided2Rows.N57028.not_hasSDS,Z54
 N57029,"SDS(448,418,18,[4,4,28])",Open@e3bf810,open,,,
 N57030,"SDS(448,418,18,[4,112])",Open@e3bf810,open,,,
 N57031,"SDS(448,418,18,[8,56])",Open@e3bf810,open,,,
@@ -57125,7 +57125,7 @@ N57123,"SDS(448,438,38,[2,2,2,56])",Open@e3bf810,none,C14; BoxRows part03,Signed
 N57124,"SDS(448,438,38,[2,2,4,28])",Open@e3bf810,none,C14; BoxRows part03,SignedDifferenceSets.BoxRows.part03_not_hasSDS,Z10
 N57125,"SDS(448,438,38,[2,2,112])",Open@e3bf810,open,,,
 N57126,"SDS(448,438,38,[2,4,56])",Open@e3bf810,open,,,
-N57127,"SDS(448,438,38,[2,224])",Open@e3bf810,none,C36 (divided contraction two levels below a Ma quotient); MaDivided2Rows,SignedDifferenceSets.MaDivided2Rows.N57127.not_hasSDS,
+N57127,"SDS(448,438,38,[2,224])",Open@e3bf810,none,C36 (divided contraction two levels below a Ma quotient); MaDivided2Rows,SignedDifferenceSets.MaDivided2Rows.N57127.not_hasSDS,Z54
 N57128,"SDS(448,438,38,[4,4,28])",Open@e3bf810,open,,,
 N57129,"SDS(448,438,38,[4,112])",Open@e3bf810,open,,,
 N57130,"SDS(448,438,38,[8,56])",Open@e3bf810,open,,,
@@ -61803,9 +61803,9 @@ N61801,"SDS(468,267,42,[3,156])",Open@e3bf810,open,,,
 N61802,"SDS(468,267,42,[6,78])",Open@e3bf810,open,,,
 N61803,"SDS(468,267,42,[468])",Open@e3bf810,none,"confinement A3, n > (p + 1) w (Confinement, ConfinementRows/Part02)",SignedDifferenceSets.ConfinementRows.n61803_not_hasSDS,
 N61804,"SDS(468,272,16,[2,234])",Open@e3bf810,open,,,
-N61805,"SDS(468,272,16,[3,156])",Open@e3bf810,none,"I24's Ma tower (value lists on a Ma quotient) on ZMod 4 × ZMod 13 (p = 2, b = 4): lists [[-8, 8], [-12, -4, 4, 12]], flat at the top; MaTowerRows Part01",SignedDifferenceSets.MaTowerRows.N61805.not_hasSDS,
+N61805,"SDS(468,272,16,[3,156])",Open@e3bf810,none,"I24's Ma tower (value lists on a Ma quotient) on ZMod 4 × ZMod 13 (p = 2, b = 4): lists [[-8, 8], [-12, -4, 4, 12]], flat at the top; MaTowerRows Part01",SignedDifferenceSets.MaTowerRows.N61805.not_hasSDS,Z54
 N61806,"SDS(468,272,16,[6,78])",Open@e3bf810,open,,,
-N61807,"SDS(468,272,16,[468])",Open@e3bf810,none,"I24's Ma tower (value lists on a Ma quotient) on ZMod 4 × ZMod 13 (p = 2, b = 4): lists [[-8, 8], [-12, -4, 4, 12]], flat at the top; MaTowerRows Part01",SignedDifferenceSets.MaTowerRows.N61807.not_hasSDS,
+N61807,"SDS(468,272,16,[468])",Open@e3bf810,none,"I24's Ma tower (value lists on a Ma quotient) on ZMod 4 × ZMod 13 (p = 2, b = 4): lists [[-8, 8], [-12, -4, 4, 12]], flat at the top; MaTowerRows Part01",SignedDifferenceSets.MaTowerRows.N61807.not_hasSDS,Z54
 N61808,"SDS(468,273,104,[2,234])",Open@e3bf810,none,"C42 (tomography on a Z_2 × Z_2 × Z_3 quotient, mod 4); KleinTomographyRows",SignedDifferenceSets.KleinTomographyRows.N61808.not_hasSDS,Z44
 N61809,"SDS(468,273,104,[3,156])",Open@e3bf810,open,,,
 N61810,"SDS(468,273,104,[6,78])",Open@e3bf810,none,"C42 (tomography on a Z_2 × Z_2 × Z_3 quotient, mod 4); KleinTomographyRows",SignedDifferenceSets.KleinTomographyRows.N61810.not_hasSDS,Z44
@@ -64647,7 +64647,7 @@ N64645,"SDS(480,180,36,[2,2,120])",Open@e3bf810,open,,,
 N64646,"SDS(480,180,36,[2,4,60])",Open@e3bf810,open,,,
 N64647,"SDS(480,180,36,[2,240])",Open@e3bf810,open,,,
 N64648,"SDS(480,180,36,[4,120])",Open@e3bf810,open,,,
-N64649,"SDS(480,180,36,[480])",Open@e3bf810,none,C36 (divided contraction two levels below a Ma quotient); MaDivided2Rows,SignedDifferenceSets.MaDivided2Rows.N64649.not_hasSDS,
+N64649,"SDS(480,180,36,[480])",Open@e3bf810,none,C36 (divided contraction two levels below a Ma quotient); MaDivided2Rows,SignedDifferenceSets.MaDivided2Rows.N64649.not_hasSDS,Z54
 N64650,"SDS(480,181,12,[2,2,2,2,30])",Open@e3bf810,none,C5; SelfConjugacyRows part12,SignedDifferenceSets.SelfConjugacyRows.part12_not_hasSDS,Z8
 N64651,"SDS(480,181,12,[2,2,2,60])",Open@e3bf810,none,C5; SelfConjugacyRows part12,SignedDifferenceSets.SelfConjugacyRows.part12_not_hasSDS,Z8
 N64652,"SDS(480,181,12,[2,2,120])",Open@e3bf810,none,C13; SelfConjugacyRows part12,SignedDifferenceSets.SelfConjugacyRows.part12_not_hasSDS,Z9
@@ -64731,7 +64731,7 @@ N64729,"SDS(480,252,108,[2,2,120])",Open@e3bf810,open,,,
 N64730,"SDS(480,252,108,[2,4,60])",Open@e3bf810,open,,,
 N64731,"SDS(480,252,108,[2,240])",Open@e3bf810,open,,,
 N64732,"SDS(480,252,108,[4,120])",Open@e3bf810,open,,,
-N64733,"SDS(480,252,108,[480])",Open@e3bf810,none,C36 (divided contraction two levels below a Ma quotient); MaDivided2Rows,SignedDifferenceSets.MaDivided2Rows.N64733.not_hasSDS,
+N64733,"SDS(480,252,108,[480])",Open@e3bf810,none,C36 (divided contraction two levels below a Ma quotient); MaDivided2Rows,SignedDifferenceSets.MaDivided2Rows.N64733.not_hasSDS,Z54
 N64734,"SDS(480,257,16,[2,2,2,2,30])",Open@e3bf810,none,He-Wu Thm 3.2: n=241; p=241; m=2; j=1,,
 N64735,"SDS(480,257,16,[2,2,2,60])",Open@e3bf810,none,He-Wu Thm 3.2: n=241; p=241; m=2; j=1,,
 N64736,"SDS(480,257,16,[2,2,120])",Open@e3bf810,none,He-Wu Thm 3.2: n=241; p=241; m=2; j=1,,
@@ -64787,7 +64787,7 @@ N64785,"SDS(480,276,132,[2,2,120])",Open@e3bf810,open,,,
 N64786,"SDS(480,276,132,[2,4,60])",Open@e3bf810,open,,,
 N64787,"SDS(480,276,132,[2,240])",Open@e3bf810,open,,,
 N64788,"SDS(480,276,132,[4,120])",Open@e3bf810,open,,,
-N64789,"SDS(480,276,132,[480])",Open@e3bf810,none,C36 (divided contraction two levels below a Ma quotient); MaDivided2Rows,SignedDifferenceSets.MaDivided2Rows.N64789.not_hasSDS,
+N64789,"SDS(480,276,132,[480])",Open@e3bf810,none,C36 (divided contraction two levels below a Ma quotient); MaDivided2Rows,SignedDifferenceSets.MaDivided2Rows.N64789.not_hasSDS,Z54
 N64790,"SDS(480,277,28,[2,2,2,2,30])",Open@e3bf810,none,He-Wu Thm 3.2: n=249; p=3; m=2; j=1,,
 N64791,"SDS(480,277,28,[2,2,2,60])",Open@e3bf810,none,He-Wu Thm 3.2: n=249; p=3; m=2; j=1,,
 N64792,"SDS(480,277,28,[2,2,120])",Open@e3bf810,none,He-Wu Thm 3.2: n=249; p=3; m=2; j=1,,
@@ -65046,7 +65046,7 @@ N65044,"SDS(480,396,252,[2,2,120])",Open@e3bf810,open,,,
 N65045,"SDS(480,396,252,[2,4,60])",Open@e3bf810,open,,,
 N65046,"SDS(480,396,252,[2,240])",Open@e3bf810,open,,,
 N65047,"SDS(480,396,252,[4,120])",Open@e3bf810,open,,,
-N65048,"SDS(480,396,252,[480])",Open@e3bf810,none,C36 (divided contraction two levels below a Ma quotient); MaDivided2Rows,SignedDifferenceSets.MaDivided2Rows.N65048.not_hasSDS,
+N65048,"SDS(480,396,252,[480])",Open@e3bf810,none,C36 (divided contraction two levels below a Ma quotient); MaDivided2Rows,SignedDifferenceSets.MaDivided2Rows.N65048.not_hasSDS,Z54
 N65049,"SDS(480,397,148,[2,2,2,2,30])",Open@e3bf810,none,He-Wu Thm 3.2: n=249; p=3; m=2; j=1,,
 N65050,"SDS(480,397,148,[2,2,2,60])",Open@e3bf810,none,He-Wu Thm 3.2: n=249; p=3; m=2; j=1,,
 N65051,"SDS(480,397,148,[2,2,120])",Open@e3bf810,none,He-Wu Thm 3.2: n=249; p=3; m=2; j=1,,
@@ -65095,7 +65095,7 @@ N65093,"SDS(480,420,20,[2,2,120])",Open@e3bf810,open,,,
 N65094,"SDS(480,420,20,[2,4,60])",Open@e3bf810,open,,,
 N65095,"SDS(480,420,20,[2,240])",Open@e3bf810,open,,,
 N65096,"SDS(480,420,20,[4,120])",Open@e3bf810,open,,,
-N65097,"SDS(480,420,20,[480])",Open@e3bf810,none,"C36 (Ma divided residues; sibling rows N40420, N65048); MaDivided2Rows",SignedDifferenceSets.MaDivided2Rows.N65097.not_hasSDS,
+N65097,"SDS(480,420,20,[480])",Open@e3bf810,none,"C36 (Ma divided residues; sibling rows N40420, N65048); MaDivided2Rows",SignedDifferenceSets.MaDivided2Rows.N65097.not_hasSDS,Z54
 N65098,"SDS(480,422,86,[2,2,2,2,30])",Open@e3bf810,none,He-Wu Thm 3.2: n=336; p=3; m=2; j=1,,
 N65099,"SDS(480,422,86,[2,2,2,60])",Open@e3bf810,none,He-Wu Thm 3.2: n=336; p=3; m=2; j=1,,
 N65100,"SDS(480,422,86,[2,2,120])",Open@e3bf810,none,He-Wu Thm 3.2: n=336; p=3; m=2; j=1,,
