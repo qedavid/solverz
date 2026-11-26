@@ -1,2 +1,64 @@
 \section{New nonexistence criteria}\label{sec:results}
-\todo{extensions and new theorems with proofs, by technique; labels thm:sylow, thm:slice, thm:cube}
+
+\todo{structure of this section to be planned with the user; the statements below moved here from Section~\ref{sec:prelim} after R102 and are placed provisionally}
+
+\begin{theorem}[signed form; for weighing matrices: Arasu~{\cite[Thm.~4]{arasu98}}; Schmidt and Smith~{\cite[proof of Lemma~6.2]{schmidt-smith}}; {\cite[proof of Thm.~4.22]{tan}}]\label{thm:halving} % C26, C37, C74
+Let $D$ be a signed difference set with parameters $(v,k,\lambda)$ on $G$, $a$ its contraction to a quotient $H$
+with fibres of size $c$, and $u\in H$ of order $2$ with $a(h+u)\equiv a(h)\pmod 2$ for all $h$ (by
+Theorem~\ref{thm:ma} with $p=2$, $b=1$ when $H=\mathbb{Z}_{2^j}\times K$ and $u$ is the element of order $2$ of
+$\mathbb{Z}_{2^j}$). Then $a = (1+[u])Z + (1-[u])T$ with $Z,T\in\mathbb{Z}[H]$. The contraction $\bar Z$ of $Z$ to
+$H/\langle u\rangle$, half the contraction of $D$, satisfies, with $k' = (k+\lambda)/4$ and $\lambda' = \lambda/2$,
+\[
+  |\bar Z(h)|\le c,\quad \sum_h \bar Z(h) = \tfrac{s}{2},\quad \sum_h \bar Z(h)^2 = k'+\lambda'(c-1),\quad
+  \sum_h \bar Z(h)\bar Z(h+g) = \lambda'c\ (g\neq 0),
+\]
+and $\sum_h|\bar Z(h)|\le k/2$ with $\sum_h|\bar Z(h)|\equiv s/2\pmod 2$. If $c=1$, $\bar Z$ is a signed difference set
+with parameters $(v/2,k',\lambda')$; if moreover $G=\langle u\rangle\oplus K$, then $D(x)=Z(x)+T(x)$ and
+$D(x+u)=Z(x)-T(x)$ for $x\in K$, where $Z,T$ restricted to $K$ have disjoint supports and $T$ is a signed difference
+set with parameters $(v/2,(k-\lambda)/4,0)$ on $K$.
+\end{theorem}
+The sources treat $\lambda=0$ and $c=1$; the signed form and general $c$ are ours.
+\todo{proof}
+
+\begin{theorem}[for difference sets Miller~{\cite[Thm.~7]{miller}}; for $\lambda=0$ Arasu and Xiang~\cite{arasu-xiang}]\label{thm:ramified} % C92
+Let $D$ be a signed difference set on $G$ with $|G| = qv'$, $q$ a prime, $q\nmid v'$, $n = q^En'$ with $E\ge 1$ and
+$q\nmid n'$, and $t$ prime to $v$ with $t\equiv q^f\pmod{v'}$. Then $q^{E-1}$ divides every coefficient of
+$D^{(t)}D^{(-1)}-\lambda G$. Let $n_1 = q^{E-1}r^e$, where $e=0$ or $r\neq q$ is a prime with $r\nmid v$, $r^e\mid n'$ and
+$t\equiv r^{f'}\pmod{\exp G}$. If
+\[
+  n_1 > v+\lambda-2|s|,
+\]
+then $t$ is a multiplier of $D$ and some translate of $D$ is fixed by $t$.
+\end{theorem}
+The condition comes from Menon's argument applied to $G\mp D$, whose coefficients lie in $\{0,1,2\}$ and whose
+autocorrelation is $n+(v+\lambda\mp 2s)G$; for difference sets Miller's condition $n_1/\gcd(n_1,v)>\lambda$ is the same
+argument applied to $D$ itself.
+\todo{proof}
+
+\begin{theorem}\label{thm:confinement} % C72
+\todo{the bound $p(p-1)n\le(m/p)(p^2-1)$ on $\mathbb{Z}_{p^2w}$ with its Lean hypotheses (R102 item 1)}
+\end{theorem}
+
+\begin{theorem}\label{thm:inertia} % C56
+\todo{no signed difference set with $n=p$ contracting to $\mathbb{Z}_{pe}$ (R102 item 1: no condition on $t$ needed)}
+\end{theorem}
+
+\begin{theorem}\label{thm:planar} % C60
+Let $Z\subseteq G$ be a planar difference set with $|Z| = d\ge 2$, so that $1_Z$ has autocorrelation $(d-1)[g=0]+1$
+and $v = d^2-d+1$, and suppose $2\equiv p^{f_p}\pmod{\exp G}$ for every prime $p\mid d-1$. If some $x\mapsto 2^jx$ has
+order $3$ on $G$ without nonzero fixed points and $3\nmid d$, then $Z$ does not exist.
+\end{theorem}
+By Theorem~\ref{thm:mcfarland} a translate $Z'$ of $Z$ is fixed by $x\mapsto 2x$, hence permuted by $x\mapsto 2^jx$ in
+orbits of sizes $1$ and $3$ with $0$ the only fixed point; $3\nmid d$ puts $0$ in $Z'$, and for $x\in Z'\setminus\{0\}$ the
+pairs $(0,x)$ and $(x,2x)$ give the difference $x$ twice. This is the counting of Hall~\cite{hall47} and
+Mann~\cite[Thm.~4.3]{baumert}; the results in print for planar sets with multipliers $2$ and $3$ ($6\nmid n$, Hall and
+Evans--Mann, \cite[Cor.~4.4]{baumert}) and for $2\| n$ or $3\| n$ (Wilbrink~\cite{wilbrink}; see~\cite[\S5.2]{pott}) are
+different statements. Zero sets of signed difference sets that are planar go back to Wallis and
+Whiteman~\cite{wallis-whiteman}.
+
+\begin{theorem}\label{thm:pdsconverse} % C68 (D)
+Let $D$ be a signed difference set with parameters $(v,v-1,\lambda)$ and $D(0)=0$, and $E$ the set where $D=-1$. If
+$\lambda\equiv v-2\pmod 4$, then $E=E^{(-1)}$ and $E$ is a partial difference set with parameters $(v,|E|,\mu-1,\mu)$,
+$\mu = |E|+(\lambda-v+2)/4$; so is $G-E-[0]$, and $D$ is the set of Theorem~\ref{thm:pds}(2) built from it.
+\end{theorem}
+Without $\lambda\equiv v-2\pmod 4$ this fails: for the Paley set $(7,6,-1)$ the set $E$ is skew. \todo{proof}

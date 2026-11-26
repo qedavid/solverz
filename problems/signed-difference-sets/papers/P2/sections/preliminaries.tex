@@ -43,7 +43,7 @@ Lemma~\ref{lem:contraction} and the results below) that no integer vector on $H$
 A prime $p$ is \emph{self-conjugate modulo} $e$ if $p^i\equiv -1 \pmod{e'}$ for some $i\ge 0$, where
 $e'$ is the largest divisor of $e$ prime to $p$.
 
-\begin{theorem}[Turyn~\cite{turyn}; see {\cite[Thms.~4.17, 4.33]{lander}}; for signed difference sets {\cite[Thm.~3.2]{he-wu}}]\label{thm:turyn} % C5, C6
+\begin{theorem}[Turyn~\cite{turyn}; see {\cite[Thms.~4.17, 4.33]{lander}}; for signed difference sets {\cite[Thm.~3.2]{he-wu}}]\label{thm:turyn} % C5, C6, C45
 Let $D$ be a signed difference set on $G$, $p$ a prime with $p^{2j}\mid n$, and $H$ a quotient of $G$
 with $p\nmid |H|$ such that $p$ is self-conjugate modulo $\exp H$. Then the coset sums $a$ on $H$
 satisfy $a(h)\equiv a(h')\pmod{p^j}$ for all $h,h'\in H$, and $|H|\,a(h)\equiv s\pmod{p^j}$.
@@ -107,11 +107,9 @@ $S = (a^{(t)}a^{(-1)} - \lambda c H)/n_1$ lies in $\mathbb{Z}[H]$ and $SS^{(-1)}
 a translate of $a$ is fixed by $t$.
 \end{theorem}
 
-\begin{theorem}[Arasu and Xiang~\cite{arasu-xiang}; {\cite[Thm.~7]{miller}}]\label{thm:ramified} % C92
-Let $|G| = qv'$ with $q\nmid v'$, $n = q^E n'$, and $t$ prime to $v$ with $t\equiv q^f\pmod{v'}$. Then
-$q^{E-1}$ divides the coefficients of $D^{(t)}D^{(-1)} - \lambda G$, and under the positivity condition
-of~\cite[Thm.~7]{miller} $t$ is a multiplier of $D$ with a fixed translate. \todo{state the positivity condition as used in C92}
-\end{theorem}
+For difference sets, Miller~\cite[Thm.~7]{miller} proves a multiplier theorem at a prime $q$ dividing both $v$
+and $n$; for $\lambda=0$ a version is due to Arasu and Xiang~\cite{arasu-xiang}. The signed form we use is
+Theorem~\ref{thm:ramified}. % C92
 
 A multiplier $t$ fixing $D$ makes $D$ constant on the orbits of $x\mapsto tx$. Counting modulo the orbit
 lengths gives congruences for the restriction of $D$ to the fixed subgroup of $t$ (cf.\ Lander~\cite{lander},
@@ -138,19 +136,35 @@ On cyclic groups, Baumert's spectral method~\cite{baumert} decides existence lev
 divisors of $v$; we use it as a search (Section~\ref{sec:method}). % C52
 
 \begin{theorem}[Leung and Schmidt~{\cite[Thms.~A, B]{leung-schmidt}}]\label{thm:leungschmidt} % C56, C72
-Let $D$ be a signed difference set on $G$.
+Let $G = \langle a\rangle\oplus H$ with $u = o(a)$ and $w = \exp H$ coprime, $P_1,\dots,P_r$ the subgroups of
+prime order of $\langle a\rangle$, $n$ prime to $w$, and $D\in\mathbb{Z}[G]$ with $|\chi(D)|^2 = n$ for every
+character $\chi$ with $\chi(a)$ a primitive $u$-th root of unity. Let $F_u = \gcd(u, F(uw,n))$ with $F$ as
+in~\cite[Def.~2.6]{leung-schmidt}.
 \begin{enumerate}
-\item If $G = \mathbb{Z}_{m}$ with $m = p^2w$ and an admissible inertia element exists (as in~\cite[Thm.~A]{leung-schmidt}),
-  then $p(p-1)\,n\le (m/p)(p^2-1)$.
-\item If $n = p$ is an odd prime and $D$ contracts to $\mathbb{Z}_{pe}$ for an odd prime $e\neq p$ such that
-  some $t\equiv 1\pmod e$ generates the units modulo $p$, then no such $D$ exists~\cite[Thm.~B]{leung-schmidt}.
+\item There are $g\in G$, $D_A\in\mathbb{Z}[A\oplus H]$ for the subgroup $A\le\langle a\rangle$ of order $F_u$,
+  and $X_i\in\mathbb{Z}[G]$ with $D = [g]D_A + \sum_i P_iX_i$.
+\item Let $p$ be an odd prime dividing $u$, and for each prime $q\mid n$ let $m(q)$ be the largest divisor of
+  $uw$ prime to $pq$. If $p^2\nmid F(uw,n)$, and $\operatorname{ord}_p(q) = p-1$ and
+  $\gcd(\operatorname{ord}_{m(q)}(q),p-1)=1$ for every prime $q\neq p$ dividing $n$, then
+  \[ D = [h]D_B\sum_{i=1}^{p-1}(-1)^{\ell i}[ig + t^ia_p] + \sum_i P_iX_i \]
+  for some $g,h\in G$ with $o(g)\mid p-1$, $\ell\in\{0,1\}$, $D_B\in\mathbb{Z}[B\oplus H]$ for the subgroup
+  $B\le\langle a\rangle$ of order $F_u/p$, and $X_i\in\mathbb{Z}[G]$; here $t$ is a primitive root modulo $p$
+  and $a_p$ has order $p$.
 \end{enumerate}
-\todo{check both hypotheses against the source and C56, C72}
 \end{theorem}
+
+The hypothesis on $\chi$ holds for a signed difference set and for each of its contractions. We use
+the theorem twice. On $\mathbb{Z}_m$, $m = p^2w$ with $p$ odd and $\gcd(n,w)=1$: if some $t\equiv 1\pmod{m/p}$,
+$t\not\equiv 1\pmod m$, lies in the decomposition group modulo $m$ of every prime divisor of $n$, then
+$p^2\nmid F(m,n)$, and part~1 makes a translate of $D$ constant on the cosets of the subgroup of order $p$
+outside $p\mathbb{Z}_m$; the bound $p(p-1)n\le (m/p)(p^2-1)$ we derive from this is
+Theorem~\ref{thm:confinement}. For $n = p$ and a quotient $\mathbb{Z}_{pe}$, $e\neq p$ an odd prime, part~2
+applies with $\langle a\rangle = \mathbb{Z}_p$, $H = \mathbb{Z}_e$ and $B = 0$; that no such signed
+difference set exists is Theorem~\ref{thm:inertia}.
 
 \subsection{Fourier analysis along subgroups}\label{sec:fourier}
 
-\begin{theorem}[Iiams, Liebler and Smith~{\cite[\S2]{ils}}; Iiams~{\cite[\S2]{iiams}}]\label{thm:ils} % C40, C41, C43
+\begin{theorem}[Iiams, Liebler and Smith~{\cite[\S2]{ils}}; Iiams~{\cite[\S2]{iiams}}]\label{thm:ils} % C40, C41, C42, C43
 Let $\varphi\colon G\to\mathbb{Z}_p^r$ be surjective, $W$ the contraction of $D$ to $\mathbb{Z}_p^r$, and
 $y_f$ the contraction along $f\circ\varphi$ for each nonzero linear form $f$ up to scalars. Then
 \[
@@ -166,12 +180,10 @@ $XX^{(-1)} = n$, and for every $t$ satisfying Tan's condition on the primes of $
 $g\in H$ with $X^{(t)} = \pm\zeta^{e}[g]\,X$.
 \end{theorem}
 
-\begin{theorem}[Arasu~{\cite[Thm.~4]{arasu98}}; Schmidt and Smith~{\cite[Lemma~6.2]{schmidt-smith}}; {\cite[Thms.~4.22, 4.23]{tan}}]\label{thm:halving} % C74
-Let $u$ be an element of order $2$ such that the contraction of $D$ along $G\to G/\langle u\rangle$ is even
-(Theorem~\ref{thm:ma} at $p=2$). Then $D = (1+[u])Z + (1-[u])T$ with $Z,T\in\mathbb{Z}[G]$, and the contraction
-of $Z$ to $G/\langle u\rangle$ satisfies the equations of Lemma~\ref{lem:contraction} for the halved parameters.
-\todo{check the halved parameters against C26, C74}
-\end{theorem}
+For circulant weighing matrices with $c=1$, Arasu~\cite[Thm.~4]{arasu98} and Schmidt and
+Smith~\cite[proof of Lemma~6.2]{schmidt-smith} (see also~\cite[proof of Thm.~4.22]{tan}) split $D$ as
+$(1+[u])Z+(1-[u])T$ along an element $u$ of order $2$; the signed form on a quotient is
+Theorem~\ref{thm:halving}. % C26, C37, C74
 
 \begin{theorem}[Arasu and Ma~\cite{arasu-ma01}]\label{thm:arasuma} % C88
 Let $D$ be a circulant weighing matrix on $\mathbb{Z}_{pw}$ with weight $n = p^e$, $p\nmid w$, and $t$ primitive
@@ -180,22 +192,20 @@ subgroup of order $p$ and $X_0$ has coefficients bounded by $2$ and autocorrelat
 for $\lambda\neq 0$ is in Section~\ref{sec:results}.
 \end{theorem}
 
-\subsection{Wilbrink's theorem, planar sets and partial difference sets}\label{sec:wilbrink}
+\subsection{Wilbrink's theorem and partial difference sets}\label{sec:wilbrink}
 
 \begin{theorem}[Wilbrink~\cite{wilbrink}, Arasu~\cite{arasu-wilbrink}]\label{thm:wilbrink} % C59, C95
 Let $D$ be a signed difference set with $v$ odd, $n\equiv 2\pmod 4$, $\gcd(v,n)=1$, and $2$ a multiplier
 in the sense of Theorem~\ref{thm:mcfarland}. Then $2k+1=v$ or $2k=v+1$.
 \end{theorem}
 
-\begin{theorem}[Hall~\cite{hall47}, Wilbrink~\cite{wilbrink}; cf.\ Wallis and Whiteman~\cite{wallis-whiteman}]\label{thm:planar} % C60
-Let $Z\subseteq G$ be a planar difference set of order $d$ ($1_Z$ has autocorrelation $(d-1)[g=0]+1$). If some
-$x\mapsto 2^jx$ has order $3$ on $G$ without nonzero fixed points and $3\nmid d$, then $Z$ does not exist.
-\todo{check: the source statement is for multipliers $2$ and $3$}
-\end{theorem}
 
-\begin{theorem}[Hollon, Rangaswamy and Setlur~{\cite[Thm.~4]{hrs}}; {\cite[Lemma~3.1]{hcg}}; {\cite[Thm.~5.3]{he-wu}}]\label{thm:pds} % C11, C68 (D)
-If $P$ is a partial difference set in $G$ with $P = P^{(-1)}$, $0\notin P$, parameters
-$(v,k_P,\lambda',\mu)$ and $\lambda'-\mu = 2$, then $P-[0]$ is a signed difference set with parameters
-$(v,k_P+1,\mu)$. Conversely, if $k = v-1$, the set where $D = -1$ is a partial difference set with $\lambda'-\mu = -1$.
-\todo{check the converse's hypotheses against C68 (D)}
+\begin{theorem}[{\cite[proof of Thm.~5.3]{he-wu}}; Hollon, Rangaswamy and Setlur~{\cite[Thm.~4]{hrs}}; {\cite[Lemma~3.1]{hcg}}]\label{thm:pds} % C11, C68 (D)
+Let $P$ be a partial difference set in $G$ with $P = P^{(-1)}$, $0\notin P$ and parameters $(v,k_P,\lambda',\mu)$.
+\begin{enumerate}
+\item If $\lambda'-\mu = 2$, then $P-[0]$ is a signed difference set with parameters $(v,k_P+1,\mu)$.
+\item If $\lambda'-\mu = -1$, then $P-(G-P-[0])$ is a signed difference set with parameters $(v,v-1,v-4k_P+4\mu-2)$.
+\end{enumerate}
 \end{theorem}
+Part~1 is the computation in~\cite[Thm.~5.3]{he-wu}, part~2 is~\cite[Thm.~4]{hrs} and~\cite[Lemma~3.1]{hcg}; a converse
+for $k=v-1$ is Theorem~\ref{thm:pdsconverse}.
