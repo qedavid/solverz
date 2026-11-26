@@ -104,3 +104,4 @@
 | [C100](C100.md) | The spike rule on Z₂ × V | C3, C9, C26, C54 | verified | `not_hasSDS_of_spikeNoTRow` | — |
 | [C101](C101.md) | Fibre residues under a defect multiplier | C3, C65 | verified | `false_of_resSearch_fixed` | — |
 | [C102](C102.md) | The join of the contraction and an order-2 channel for \|U\| = 2 | C3, C10, C53 | verified | `not_hasSDS_of_join1Row` | — |
+| [C103](C103.md) | Contraction, then lift: an exhaustive search organised by a quotient | C1, C2, C3, C4 | verified | `not_hasSDS_of_lift` | — |

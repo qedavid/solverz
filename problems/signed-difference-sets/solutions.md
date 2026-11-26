@@ -10,7 +10,9 @@ One row per rule, grouped by P2's 10 families (`scratch/theorem-map/fable/famili
 | | Complement positivity, H2 (C48, C49) | Z47 | 66 |
 | | Planar zero set (C60) | Z97 | 3 |
 | | k = v − 1 via a PDS (C68 D) | Z67 | 6 |
-| | Direct certificates: contraction, lift (C3, C10x, I16) | Z1, Z2, Z26, Z33, Z41 | 14 |
+| | Exhaustive search (C2) | Z1 | 1 |
+| | Contraction to a quotient, then a search (C3) | Z2, Z26, Z41 | 1 + 2 + 1 |
+| | Contraction, then lift (C103) | Z33 | 9 |
 | **F2 Self-conjugacy off the quotient (Turyn)** | Self-conjugacy on a quotient (C5) | Z8 | 3,858 |
 | | Moments (C13) | Z9 | 2,213 |
 | | Box bound (C14) | Z10 | 1,387 |
