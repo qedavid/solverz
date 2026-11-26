@@ -1,6 +1,133 @@
 \section{New nonexistence criteria}\label{sec:results}
 
-\todo{structure of this section to be planned with the user; the statements below moved here from Section~\ref{sec:prelim} after R102 and are placed provisionally}
+This section proves the criteria that are not in the literature in the form we need. Each is either an
+extension of a known result (we cite it and give only the step that changes) or new (we give the full
+proof). The subsections follow those of Section~\ref{sec:prelim}. After each criterion we give the
+number of cases of~\cite{gordon-db} it settles; a case settled by several criteria is counted once, under
+the one its Lean certificate uses (Section~\ref{sec:tables}).
+
+\subsection{Counting on the support}\label{sec:res-support}
+
+For a signed difference set $D$ let $d = v-k$ be the number of zeros of $D$, and $Z$ its zero set.
+
+\begin{theorem}\label{thm:parity} % C8
+Let $D$ be a signed difference set with parameters $(v,k,\lambda)$, $v$ odd and $\lambda$ even. Then every
+$g\neq 0$ is a difference of two elements of $Z$ an odd number of times; in particular $d(d-1)\ge v-1$,
+and if $d(d-1) = v-1$, then $Z$ is a planar difference set: $1_Z$ has autocorrelation $(d-1)[g=0]+1$.
+\end{theorem}
+
+\begin{proof}
+For $g\neq0$, $D(x)D(x+g)$ is odd exactly when $x$ and $x+g$ both lie outside $Z$. By inclusion and
+exclusion their number is $v-2d+u(g)$, where $u(g)$ counts the $x$ with $x,x+g\in Z$. So
+$\lambda\equiv v-2d+u(g)\equiv 1+u(g)\pmod 2$, and $u(g)$ is odd, hence at least~$1$. Summing over
+$g\neq0$ gives $d(d-1) = \sum_{g\neq0}u(g)\ge v-1$, with equality only if $u(g)=1$ for every $g\neq0$.
+\end{proof}
+
+For $\lambda=0$ the bound is the classical one for weighing matrices of odd order \todo{cite
+Geramita--Geramita--Wallis and Arasu--Seberry 1998, Thm.~1, after adding them to the library}; its case
+$d=1$ is~\cite[Cor.~4.5]{he-wu}. The bound settles \lrows{ParityRows} cases.
+
+\begin{theorem}\label{thm:planar} % C60
+Let $Z\subseteq G$ be a planar difference set with $|Z| = d\ge 2$, so that $1_Z$ has autocorrelation $(d-1)[g=0]+1$
+and $v = d^2-d+1$, and suppose $2\equiv p^{f_p}\pmod{\exp G}$ for every prime $p\mid d-1$. If some $x\mapsto 2^jx$ has
+order $3$ on $G$ without nonzero fixed points and $3\nmid d$, then $Z$ does not exist.
+\end{theorem}
+
+\begin{proof}
+Since $\gcd(v,d-1) = \gcd(d^2-d+1,d-1) = 1$, Theorem~\ref{thm:mcfarland} gives a translate $Z'$ of $Z$ fixed by
+$x\mapsto 2x$, hence by $\sigma\colon x\mapsto 2^jx$. The orbits of $\sigma$ have sizes $1$ and $3$, and $0$ is the only
+fixed point; as $3\nmid d$, the set $Z'$ contains a fixed point, so $0\in Z'$. For $x\in Z'\setminus\{0\}$ also
+$2x\in Z'$, and the pairs $(0,x)$ and $(x,2x)$ both have difference $x$, while a planar set has each nonzero
+difference once; the two pairs differ because $x\neq0$.
+\end{proof}
+
+This is the counting of Hall~\cite{hall47} and Mann~\cite[Thm.~4.3]{baumert}; the published results for planar sets
+with multipliers $2$ and $3$ (\cite[Cor.~4.4]{baumert}) and for $2\| n$ or $3\| n$ (Wilbrink~\cite{wilbrink};
+see~\cite[\S5.2]{pott}) are different statements. With Theorem~\ref{thm:parity} it applies to the zero set of a
+signed difference set with $v$ odd, $\lambda$ even and $d(d-1)=v-1$, and settles \lrows{PlanarZerosRows} cases.
+
+Write $s = \sum_x D(x)\ge 0$ (Lemma~\ref{lem:translate}), $m = (k-s)/2$ for the number of $x$ with $D(x)=-1$, and
+$\mu = v-2s+\lambda$. For $g\in G$ let $c_N(g)$ be the number of $x$ with $D(x)=D(x+g)=-1$.
+
+\begin{theorem}\label{thm:complement} % C48
+Let $D$ be a signed difference set with parameters $(v,k,\lambda)$ and $s\ge0$, and $E\le G$ a subgroup with $2x=0$
+for all $x\in E$, of order $e$. Then
+\[
+  m(m-1)\le (v-e)\Big\lfloor\frac{\mu}{4}\Big\rfloor + (e-1)\cdot 2\Big\lfloor\frac{\mu}{8}\Big\rfloor
+  \quad\text{and}\quad
+  2a\,e\,m - v\,a(a+1) \le e(e-1)\cdot 2\Big\lfloor\frac{\mu}{8}\Big\rfloor \quad (a\in\mathbb{Z}).
+\]
+\end{theorem}
+
+\begin{proof}
+The function $X = 1-D$ takes the value $0$ on the plus points, $1$ on the zeros and $2$ on the minus points, and
+$\sum_x X(x)X(x+g) = v-2s+\lambda = \mu$ for $g\neq0$. Expanding by the values, $\mu$ is a sum of nonnegative pair
+counts in which the minus--minus pairs carry weight $4$, so $4c_N(g)\le\mu$. If $2g=0$, the minus pairs at
+difference $g$ come in pairs $\{x,x+g\}$ counted twice, so $c_N(g)$ is even and $c_N(g)\le 2\lfloor\mu/8\rfloor$. Since
+$\sum_{g\neq0}c_N(g) = m(m-1)$, the first inequality follows by splitting the sum into $g\notin E$ and
+$g\in E\setminus\{0\}$. For the second, let $f_t$ be the number of minus points in $t+E$. Counting pairs of minus points
+with difference in $E$ gives $e\sum_{g\in E}c_N(g) = \sum_{t\in G}f_t^2$, and $\sum_t f_t = em$. From
+$(f_t-a)(f_t-a-1)\ge0$ we get $\sum_t f_t^2\ge (2a+1)em - va(a+1)$; with $c_N(0) = m$ and the bound on $E\setminus\{0\}$
+this is the second inequality.
+\end{proof}
+
+We found no earlier statement of these bounds; for $\lambda=0$ related counting appears in the work on $\mathrm{CW}(88,81)$
+\todo{check Arasu--Bayes--Nabavi before calling this ours (claim C48, credit)}. Theorem~\ref{thm:complement} settles
+\lrows{ComplementRows} cases.
+
+\begin{theorem}\label{thm:twotorsion} % C49
+If $G$ has order $256$ and contains a subgroup isomorphic to $\mathbb{Z}_2^4$, then $G$ has no signed difference set
+with parameters $(256,246,182)$.
+\end{theorem}
+
+\begin{proof}
+\todo{the zero-pattern argument of C49: per coset of $\mathbb{Z}_2^4$ the largest zero count $M$ of a coset with a minus point
+satisfies $M^2\le 16w-w^2\le M^2+(w-M)^2$ and $16w-w^2\le wM$, so $w=0$ or $w=M=8$; the second pattern dies by a character
+of $\mathbb{Z}_2^4$, which would give $(F+1)^2=8$}
+\end{proof}
+
+Theorem~\ref{thm:twotorsion} settles \lrows{TwoTorsionRows} cases.
+
+For $k = v-1$ the minus set determines $D$, and Theorem~\ref{thm:pds} has a converse.
+
+\begin{theorem}\label{thm:pdsconverse} % C68 (D)
+Let $D$ be a signed difference set with parameters $(v,v-1,\lambda)$ and $D(0)=0$, and $E$ the set where $D=-1$. If
+$\lambda\equiv v-2\pmod 4$, then $E=E^{(-1)}$ and $E$ is a partial difference set with parameters $(v,|E|,\mu-1,\mu)$,
+$\mu = |E|+(\lambda-v+2)/4$; so is $G-E-[0]$, and $D$ is the set of Theorem~\ref{thm:pds}(2) built from it.
+\end{theorem}
+
+\begin{proof}
+Write $D = G-[0]-2E$ and $t = |E|$. For $g\neq0$ let $e(g) = 1_E(g)$ and $N(g)$ the number of $x\in E$ with $x+g\in E$.
+Expanding $DD^{(-1)}$ at $g$ gives $2(e(g)+e(-g)) + 4N(g) = \beta$ with $\beta = \lambda-v+2+4t$. If $4\mid\lambda-v+2$, then
+$e(g)+e(-g)$ is even, so $e(g)=e(-g)$ and $E = E^{(-1)}$; then $e(g)+N(g) = \beta/4$ for every $g\neq0$, which says that $E$
+is a partial difference set with $\lambda'-\mu' = -1$. \todo{the statement for $G-E-[0]$}
+\end{proof}
+
+Without $\lambda\equiv v-2\pmod 4$ the converse fails: for the Paley set $(7,6,-1)$ the set $E$ is skew.
+
+\begin{corollary}\label{cor:fullweight} % C68 (D2, D3)
+Let $G$ have odd order $v$ and $\lambda\equiv v-2\pmod 4$.
+\begin{enumerate}
+\item If every $t$ with $(v-1-2t)^2 = (v-1)(1+\lambda)$ has $(\lambda-v+2+4t)/4$ odd and $2t\neq v-1$, then $G$ has no signed
+  difference set with parameters $(v,v-1,\lambda)$.
+\item If $v = 243$ and $G$ has exponent $27$, then $G$ has no signed difference set with parameters $(243,242,161)$.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+In Theorem~\ref{thm:pdsconverse}, $e(g)+N(g) = \beta/4$. Pairing $a\mapsto 2y-a$ in $E$ gives $N(2y)\equiv e(y)\pmod 2$, so
+$e(y)+e(2y)\equiv\beta/4\pmod 2$. If $\beta/4$ is odd, $x\mapsto 2x$ (a bijection, as $v$ is odd) maps $E$ onto the complement
+of $E$ in $G\setminus\{0\}$, so $2t = v-1$: part~1. For part~2, $\beta/4 = 2$, so $E$ is closed under doubling and $N\le 2$; an
+element of order $9$ or $27$ in $E$ gives three pairs with one difference. \todo{complete part~2 from \lean{not\_hasSDS\_of\_d3}}
+\end{proof}
+
+The two cases of part~1 that this settles also follow from Arasu, Jungnickel, Ma and Pott's work on partial difference sets
+with $\lambda'-\mu = -1$ \todo{add AJMP 1994 to the library and the bibliography}; for part~2 we found no source.
+Corollary~\ref{cor:fullweight} settles \lrows{FullWeightRows} cases.
+
+\subsection{Self-conjugacy and Ma's lemma}\label{sec:res-ma}
+
+\todo{C14, C54, C89, C68 (A), C46, C57 + C61; the halving theorem below with C26, C37a}
 
 \begin{theorem}[signed form; for weighing matrices: Arasu~{\cite[Thm.~4]{arasu98}}; Schmidt and Smith~{\cite[proof of Lemma~6.2]{schmidt-smith}}; {\cite[proof of Thm.~4.22]{tan}}]\label{thm:halving} % C26, C37, C74
 Let $D$ be a signed difference set with parameters $(v,k,\lambda)$ on $G$, $a$ its contraction to a quotient $H$
@@ -20,6 +147,14 @@ set with parameters $(v/2,(k-\lambda)/4,0)$ on $K$.
 The sources treat $\lambda=0$ and $c=1$; the signed form and general $c$ are ours.
 \todo{proof}
 
+\subsection{Characters of $p$-group quotients}\label{sec:res-pgroup}
+
+\todo{C17, C19, C20 as one theorem; C22 (label thm:sylow); C93; C96 (label thm:cube)}
+
+\subsection{Multipliers}\label{sec:res-multipliers}
+
+\todo{C65, C101, C81, C91, C97; the ramified multiplier theorem below}
+
 \begin{theorem}[for difference sets Miller~{\cite[Thm.~7]{miller}}; for $\lambda=0$ Arasu and Xiang~\cite{arasu-xiang}]\label{thm:ramified} % C92
 Let $D$ be a signed difference set on $G$ with $|G| = qv'$, $q$ a prime, $q\nmid v'$, $n = q^En'$ with $E\ge 1$ and
 $q\nmid n'$, and $t$ prime to $v$ with $t\equiv q^f\pmod{v'}$. Then $q^{E-1}$ divides every coefficient of
@@ -35,6 +170,10 @@ autocorrelation is $n+(v+\lambda\mp 2s)G$; for difference sets Miller's conditio
 argument applied to $D$ itself.
 \todo{proof}
 
+\subsection{Field descent}\label{sec:res-descent}
+
+\todo{C27, C76; the two statements below}
+
 \begin{theorem}\label{thm:confinement} % C72
 \todo{the bound $p(p-1)n\le(m/p)(p^2-1)$ on $\mathbb{Z}_{p^2w}$ with its Lean hypotheses (R102 item 1)}
 \end{theorem}
@@ -43,22 +182,14 @@ argument applied to $D$ itself.
 \todo{no signed difference set with $n=p$ contracting to $\mathbb{Z}_{pe}$ (R102 item 1: no condition on $t$ needed)}
 \end{theorem}
 
-\begin{theorem}\label{thm:planar} % C60
-Let $Z\subseteq G$ be a planar difference set with $|Z| = d\ge 2$, so that $1_Z$ has autocorrelation $(d-1)[g=0]+1$
-and $v = d^2-d+1$, and suppose $2\equiv p^{f_p}\pmod{\exp G}$ for every prime $p\mid d-1$. If some $x\mapsto 2^jx$ has
-order $3$ on $G$ without nonzero fixed points and $3\nmid d$, then $Z$ does not exist.
-\end{theorem}
-By Theorem~\ref{thm:mcfarland} a translate $Z'$ of $Z$ is fixed by $x\mapsto 2x$, hence permuted by $x\mapsto 2^jx$ in
-orbits of sizes $1$ and $3$ with $0$ the only fixed point; $3\nmid d$ puts $0$ in $Z'$, and for $x\in Z'\setminus\{0\}$ the
-pairs $(0,x)$ and $(x,2x)$ give the difference $x$ twice. This is the counting of Hall~\cite{hall47} and
-Mann~\cite[Thm.~4.3]{baumert}; the results in print for planar sets with multipliers $2$ and $3$ ($6\nmid n$, Hall and
-Evans--Mann, \cite[Cor.~4.4]{baumert}) and for $2\| n$ or $3\| n$ (Wilbrink~\cite{wilbrink}; see~\cite[\S5.2]{pott}) are
-different statements. Zero sets of signed difference sets that are planar go back to Wallis and
-Whiteman~\cite{wallis-whiteman}.
+\subsection{Lines and blocks on a non-cyclic Sylow subgroup}\label{sec:res-lines}
 
-\begin{theorem}\label{thm:pdsconverse} % C68 (D)
-Let $D$ be a signed difference set with parameters $(v,v-1,\lambda)$ and $D(0)=0$, and $E$ the set where $D=-1$. If
-$\lambda\equiv v-2\pmod 4$, then $E=E^{(-1)}$ and $E$ is a partial difference set with parameters $(v,|E|,\mu-1,\mu)$,
-$\mu = |E|+(\lambda-v+2)/4$; so is $G-E-[0]$, and $D$ is the set of Theorem~\ref{thm:pds}(2) built from it.
-\end{theorem}
-Without $\lambda\equiv v-2\pmod 4$ this fails: for the Paley set $(7,6,-1)$ the set $E$ is skew. \todo{proof}
+\todo{C44, C64, C70, C75, C85}
+
+\subsection{Channels and joins}\label{sec:res-channels}
+
+\todo{C88 (signed Arasu--Ma), C84, C80, C90, C102, C98, C99, C100}
+
+\subsection{A prime dividing $n$ once}\label{sec:res-slice}
+
+\todo{the slice theorem C69 (label thm:slice) with rules W and R (C71, C73) as corollaries}

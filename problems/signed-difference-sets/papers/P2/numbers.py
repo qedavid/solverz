@@ -29,6 +29,11 @@ def macro(name: str, value: str) -> str:
     return f"\\newcommand{{\\{name}}}{{{value}}}\n"
 
 
+def keyed(prefix: str, key: str, value: str) -> str:
+    """A macro named by a key that need not be a valid control-sequence name (\\zrows{Z11}, \\lrows{ParityRows})."""
+    return f"\\expandafter\\def\\csname {prefix}{key}\\endcsname{{{value}}}\n"
+
+
 def main() -> None:
     rows = list(csv.DictReader(io.StringIO(baseline_text("instances.csv"))))
     opened = [r for r in rows if r["source"].startswith(OPEN_IN_SOURCE)]
@@ -59,6 +64,10 @@ def main() -> None:
         macro("correctionsOther", fmt(corr_other)),
         macro("gordonOwn", fmt(len(upstream_only))),
     ]
+    # rows per Solution and per Lean row module (the second component of the Lean name), our rows only
+    out += [keyed("zrows", z, fmt(c)) for z, c in sorted(Counter(r["solution"] for r in ours).items())]
+    modules = Counter(r["lean"].split(".")[1] for r in ours if r["lean"].count(".") >= 2)
+    out += [keyed("lrows", m, fmt(c)) for m, c in sorted(modules.items())]
     BUILD.mkdir(exist_ok=True)
     (BUILD / "numbers.tex").write_text("".join(out), encoding="utf-8", newline="\n")
 
