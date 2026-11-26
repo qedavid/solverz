@@ -277,6 +277,7 @@ public import SignedDifferenceSets.MarkedCountsInt
 public import SignedDifferenceSets.Tests.MarkedCountsInt
 public import SignedDifferenceSets.MaComb
 public import SignedDifferenceSets.MaCombRows
+public import SignedDifferenceSets.CirculantWeighing
 public import SignedDifferenceSets.Tests.MaComb
 public import SignedDifferenceSets.HalfRows
 public import SignedDifferenceSets.DescentRows
