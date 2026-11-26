@@ -1,5 +1,84 @@
 # Solutions
 
+## Solutions by family
+
+One row per rule, grouped by P2's 10 families (`scratch/theorem-map/fable/families.md`); the ledger below lists each Solution as approved. "(part)": the Z also covers another rule.
+
+| Family | Rule (claims) | Solutions | Rows |
+|---|---|---|---|
+| **F1 Counting on the support and its complement** | Support parity (C8) | Z11 | 377 |
+| | Complement positivity, H2 (C48, C49) | Z47 | 66 |
+| | Planar zero set (C60) | Z97 | 3 |
+| | k = v − 1 via a PDS (C68 D) | Z67 | 6 |
+| | Direct certificates: contraction, lift (C3, C10x, I16) | Z1, Z2, Z26, Z33, Z41 | 14 |
+| **F2 Self-conjugacy off the quotient (Turyn)** | Self-conjugacy on a quotient (C5) | Z8 | 3,858 |
+| | Moments (C13) | Z9 | 2,213 |
+| | Box bound (C14) | Z10 | 1,387 |
+| | Several self-conjugate primes by CRT (C23) | Z22 | 132 |
+| | Marked counts per coset (C7) | Z16, Z38 | 237 |
+| | Rigid image without lift (C54) | Z60 | 6 |
+| | Descent D (C94) | Z61 | 6 |
+| | Self-conjugate value model (C58) | Z62 | 1 |
+| **F3 Characters of a p-group quotient** | Real, Gaussian, Eisenstein characters (C17, C19, C20) | Z17, Z18, Z19 | 654 |
+| | Sylow divisibility (C22) | Z25 | 222 |
+| | SC2, 2-groups with n = 4^e (C93) | Z73 | 13 |
+| | The cube rule (C96) | Z74 | 26 |
+| **F4 Ma's lemma and the divided contraction** | Ma's lemma on a mixed quotient (C21) | Z24 | 1,457 |
+| | Ma with an extra self-conjugate modulus (C29) | Z48 | 11 |
+| | Ma at its edge (C33) | Z35 | 151 |
+| | Halving at Ma's edge (C26, C37, C74 H) | Z29, Z37, Z40, Z69 | 271 + 3 + 1 + 23 |
+| | Even contraction (C28) | Z32 | 7 |
+| | The divided contraction (C34, C36, C38, C39) | Z39, Z42, Z43, Z63 | 23 + 32 + 66 + 15 |
+| | Rule E (C89) | Z68 | 25 |
+| | Edge splitting (C68 A) | Z66 | 45 |
+| | Coset types on a Ma quotient (C46, C63) | Z46, Z64 | 77 + 2 |
+| **F5 Multipliers** | The multiplier theorem with orbit exhaustion (C9, C15; Witt C10) | Z15, Z27 | 2,603 + 1,620 |
+| | McFarland with coset exhaustion (C10, C16) | Z28, Z51 | 716 + 117 |
+| | Self-conjugate primes enlarge the group (C25) | Z31 | 26 |
+| | Partial multiplier theorem (C50, C87) | Z52 | 31 |
+| | RM, ramified primes (C92) | Z53 | 10 |
+| | Second Multiplier Theorem on G − D (C65) | Z54 | 11 |
+| | Fibre residues (C101) | Z59 | 3 |
+| | Fixed-subgroup congruences, cross-link (C66, C81) | Z55 | 117 |
+| | Orbit fibres on the image (C67, C78) | Z56 | 350 |
+| | Rule Q (C91) | Z57 | 148 |
+| | Quadratic period pair (C97) | Z58 | 10 |
+| **F6 Field descent, Kronecker, inertia** | Field descent without ramification (C27) | Z30 | 259 |
+| | Schmidt's field descent, chains (C32, C35) | Z36 | 126 |
+| | Arasu–Ma Kronecker descent (C51) | Z75 | 9 |
+| | Baumert, cyclic (C52) | Z76 | 11 |
+| | Inertia rule (C56) | Z77 | 44 |
+| | Leung–Schmidt bounds (C72, C76) | Z78 | 35 |
+| **F7 Tomography and blocks** | Line tomography (C40, C41, C43) | Z44 (part), Z90 | 197 + 12 |
+| | Tomography at n = p² (C44) | Z45 (part) | 15 |
+| | One-block structure (C57, C61) | Z65 | 26 |
+| | Line blocks (C64) | Z83 | 75 |
+| | Z₃ × Z₃ coset counts (C70) | Z84 | 14 |
+| | Coset ownership (C75) | Z85 | 8 |
+| | Rule D (C85) | Z86 | 7 |
+| **F8 Channels and joins** | Tan's channel theorem, order 2 and 4 (C53, C82) | Z91, Z98 | 21 + 2 |
+| | Rule T (C79, C83, C86) | Z87 | 52 |
+| | Centre dichotomy (C84) | Z93 | 6 |
+| | Arasu–Ma weight (C88) | Z94 | 6 |
+| | Klein tomography mod 4 (C42); Z₂-twist (C45) | Z44 (part), Z45 (part) | 67 + 2 |
+| | Klein join (C74 K) | Z88 | 23 |
+| | Order-8 join (C90) | Z95 | 23 |
+| | 2-adic channel joins (C80) | Z89 | 48 |
+| | Halved join (C98) | Z70 | 7 |
+| | Order-2 join, \|U\| = 2 (C102) | Z99 | 2 |
+| | Odd-fibre split (C99) | Z71 | 23 |
+| | Spike rule (C100) | Z72 | 11 |
+| **F9 Mod-q vanishing; p ∥ n** | Mod-q split: exact, quotient, orbits (C47, C55, C62) | Z79, Z80, Z81 | 1 + 41 + 45 |
+| | Wilbrink at 2 (C59) | Z82 | 14 |
+| | The slice lemma, rules P, W, R (C69, C71, C73) | Z92 | 132 |
+| **F10 Constructions** | Single sets | Z3, Z4, Z5, Z6, Z7 | 5 |
+| | Exhaustive and orbit searches (E4, E7, E9, E10) | Z12, Z13, Z20 | 18 |
+| | From PDS, RDS, affine RDS (C11, I15, C18) | Z14, Z23, Z21 | 7 + 19 + 1 |
+| | Cyclotomy, transfers (E4), He–Chen–Ge | Z34, Z49 | 2 + 16 |
+| | The 11-15/17 rounds' sets | Z50, Z96 | 163 + 241 |
+
+## Ledger
+
 | ID | Solution | Answers | Lean | Refuter | Origin | Approved | Shared |
 |---|---|---|---|---|---|---|---|
 | Z99 | No SDS in N6802, N10805: the join of the contraction and an order-2 channel for |U| = 2 is empty (C102) | Gordon's SDS table, 2 rows Open (sds.json e3bf810; all still Open in 0363d5b); rows: `instances.csv`, solution Z99 | `false_of_join1`, `not_hasSDS_of_join1Row`; rows `ChannelJoinRows` (Part03–04) | SURVIVES: [R99](reviews/R99.md) (both rows recomputed by a looser search; six known sets joined as controls); [R53](reviews/R53.md) "join empty" | Ingredients: Schmidt–Smith 2013 Lemma 6.2 (as in Tan 2018 Thm 4.22), Tan 2018 Thm 4.23, Tan 2026 Lemma 3.2, McFarland (Gordon 2023 Thm 5.1). The |U| = 2 join test: not found in print (R99), ours, with the Lean and the rows | 2026-11-26 | — |
