@@ -1,2 +1,201 @@
 \section{Preliminaries}\label{sec:prelim}
-\todo{notation; known results cited as Theorem (Author [ref])}
+
+This section fixes notation and collects the known results we use. Each is stated in the form we
+need, for signed difference sets, with its source; we give no proofs, but we say where the step
+from the source to signed difference sets needs a remark. The comments \texttt{\%~C$n$} in the
+source of this paper name the repository's claim behind each statement; the appendix maps each
+statement to its Lean name.
+
+\subsection{Notation and basic facts}\label{sec:basics}
+
+Throughout, $G$ is a finite abelian group of order $v$, written additively, and $\mathbb{Z}[G]$ its
+group ring. A map $D\colon G\to\mathbb{Z}$ is identified with $\sum_x D(x)[x]\in\mathbb{Z}[G]$; for an
+integer $t$ we write $D^{(t)} = \sum_x D(x)[tx]$. For a signed difference set $D$ with parameters
+$(v,k,\lambda)$ we write $n = k-\lambda$ and $s = \sum_x D(x)$. For a character $\chi$ of $G$,
+$\chi(D) = \sum_x D(x)\chi(x)$; the defining equation $DD^{(-1)} = n+\lambda G$ is equivalent to
+\[
+  |\chi(D)|^2 = n \quad (\chi\neq\chi_0), \qquad \chi_0(D)^2 = s^2 = n+\lambda v .
+\]
+
+\begin{lemma}[{\cite[Lemma~1.1]{gordon}}]\label{lem:square} % C1
+If $D$ is a signed difference set with parameters $(v,k,\lambda)$, then $s^2 = k+\lambda(v-1)$.
+\end{lemma}
+
+\begin{lemma}\label{lem:translate} % C2
+If $D$ is a signed difference set, so are $x\mapsto D(x+t)$ for every $t\in G$ and $x\mapsto -D(x)$.
+\end{lemma}
+
+For a surjective homomorphism $\varphi\colon G\to H$ the \emph{contraction} of $D$ is
+$\varphi(D)(h) = \sum_{\varphi(x)=h} D(x)$; its values are the \emph{coset sums}.
+
+\begin{lemma}[{\cite[Lemma~4.1]{he-wu}, \cite[Lemma~5.2]{gordon}; cf.\ \cite[Lemma~VI.5.4]{bjl}}]\label{lem:contraction} % C3, C4
+Let $D$ be a signed difference set with parameters $(v,k,\lambda)$ on $G$, $\varphi\colon G\to H$
+surjective with fibres of size $c = v/|H|$, and $a = \varphi(D)$. Then $|a(h)|\le c$,
+$\sum_h a(h) = s$, $\sum_h a(h)^2 = k+\lambda(c-1)$, $\sum_h a(h)a(h+g) = \lambda c$ for $g\neq 0$,
+and $\sum_h |a(h)| \le k$ with $k-\sum_h|a(h)|$ even.
+\end{lemma}
+
+Most of our nonexistence arguments end in the same way: a list of conditions on $a$ (from
+Lemma~\ref{lem:contraction} and the results below) that no integer vector on $H$ satisfies.
+
+\subsection{Characters and self-conjugacy}\label{sec:selfconj}
+
+A prime $p$ is \emph{self-conjugate modulo} $e$ if $p^i\equiv -1 \pmod{e'}$ for some $i\ge 0$, where
+$e'$ is the largest divisor of $e$ prime to $p$.
+
+\begin{theorem}[Turyn~\cite{turyn}; see {\cite[Thms.~4.17, 4.33]{lander}}; for signed difference sets {\cite[Thm.~3.2]{he-wu}}]\label{thm:turyn} % C5, C6
+Let $D$ be a signed difference set on $G$, $p$ a prime with $p^{2j}\mid n$, and $H$ a quotient of $G$
+with $p\nmid |H|$ such that $p$ is self-conjugate modulo $\exp H$. Then the coset sums $a$ on $H$
+satisfy $a(h)\equiv a(h')\pmod{p^j}$ for all $h,h'\in H$, and $|H|\,a(h)\equiv s\pmod{p^j}$.
+\end{theorem}
+
+\begin{theorem}[Ma's lemma~\cite{ma-thesis}; see {\cite[Result~2.7]{tan}}, {\cite[Thm.~4.2]{arasu-hollon}}]\label{thm:ma} % C21, C33
+Let $D$ be a signed difference set on $G$, $p$ a prime with $p^{2b}\mid n$, and
+$H = \mathbb{Z}_{p^j}\times K$ a quotient of $G$ with $j\ge1$, $p\nmid|K|$, and $p$ self-conjugate
+modulo $\exp K$ (or $K$ trivial). Let $P$ be the subgroup of order $p$ of $\mathbb{Z}_{p^j}$. Then the
+coset sums on $H$ have the form $p^bX_1 + PX_2$ with $X_1,X_2\in\mathbb{Z}[H]$; in particular
+$a(h+u)\equiv a(h)\pmod{p^b}$ for $u\in P$.
+\end{theorem}
+
+Applied level by level, Theorem~\ref{thm:ma} divides the contraction to $H/P$ by $p^b$; this is the
+layered form of Ma and Schmidt~\cite[Lemma~2.3]{ma-schmidt} and the repeated descent of Arasu and
+Ma~\cite[Prop.~2.3, Thm.~3.11]{arasu-ma01}. For $p=2$ and $c=1$ it is Arasu's reduction
+theorem~\cite[Thm.~4]{arasu98}. % C28, C29, C34, C36, C63
+
+\begin{theorem}[{\cite[Prop.~1.2.16]{pott}}; cf.\ {\cite[\S4.2]{lander}}]\label{thm:modq} % C24
+Let $D$ be a signed difference set on $G$, $q$ a prime dividing $n$, $K$ a field of characteristic $q$,
+and $\psi\colon G\to K^\times$ a homomorphism with $\sum_x\psi(x)=0$. Then $\psi(D)\,\psi(D^{(-1)}) = 0$
+in $K$.
+\end{theorem}
+
+\begin{theorem}[Turyn~\cite{turyn}; {\cite[Result~2.3]{tan}}]\label{thm:selfconjvalue} % C58
+Let $D$ be a signed difference set on $G$ with $n=m^2$, and $Q$ a quotient of $G$ such that $-1$ lies in
+the decomposition group of every prime divisor of $m$ modulo $\exp Q$. Then $\chi(a) = \pm m\,\zeta$
+for every nontrivial character $\chi$ of $Q$, where $a$ is the contraction to $Q$ and $\zeta$ a root of
+unity.
+\end{theorem}
+
+\begin{theorem}[McFarland~\cite{mcfarland90}; see {\cite[\S3]{miller}}]\label{thm:descent} % C94
+Let $a$ be the contraction of a signed difference set to a quotient $H$ with fibres of size $c$,
+$n = m^2n_1$, and suppose $a(h)\equiv b\pmod m$ for all $h$. If every value of $a$ lies within $m$ of
+$b$, then $(a-b)/m$ is a signed difference set on $H$ with $n_1$ in place of $n$.
+\end{theorem}
+
+\subsection{Multipliers}\label{sec:multipliers}
+
+\begin{theorem}[McFarland~{\cite[Thm.~9.1]{mcfarland-thesis}}; stated for {$\mathbb{Z}[G]$} in {\cite[Thm.~5.1]{gordon}}, {\cite[Result~3.2]{tan}}]\label{thm:mcfarland} % C9, C15
+Let $D\in\mathbb{Z}[G]$ satisfy $DD^{(-1)}\equiv n\pmod G$ with $\gcd(v,n)=1$, $e=\exp G$, and let $t$ be an
+integer prime to $v$ with $t\equiv p_i^{f_i}\pmod e$ for every prime $p_i\mid n$. Then $t$ is a
+multiplier of $D$, and some translate of $D$ is fixed by $t$.
+\end{theorem}
+
+For a signed difference set $\gcd(s,v)=1$ when $\gcd(v,n)=1$, since $s^2 = n+\lambda v$; then the
+translate with $\sum_x D(x)\,x = 0$ is fixed by all such $t$ at once (Lander~\cite[Thm.~5.10]{lander};
+cf.\ McFarland and Rice~\cite{mcfarland-rice}). Applied to the contraction to a quotient $H$ with
+$\gcd(|H|,n)=1$ this is the contracted multiplier theorem~\cite[Thm.~5.6]{lander}, used for weighing
+matrices in~\cite[Thm.~4.1]{agz}. % C10, C16
+
+\begin{theorem}[{\cite[proof of Thm.~3.1]{gordon-schmidt}}, Arasu and Xiang~\cite{arasu-xiang}]\label{thm:exempt} % C25, C86
+In Theorem~\ref{thm:mcfarland} applied to the contraction to $H$, the condition on a prime $p_i\mid n$
+may be dropped when $p_i$ is self-conjugate modulo $\exp H$.
+\end{theorem}
+
+\begin{theorem}[partial multiplier theorem: McFarland~\cite{mcfarland-thesis}; {\cite[Thm.~1.4]{leung-ma-schmidt14}}, {\cite[Thm.~3.1]{gordon-schmidt}}]\label{thm:partial} % C50, C87
+Let $a$ be the contraction of a signed difference set to $H$ with $\gcd(|H|,n)=1$ and fibres of size $c$,
+$n = n_1m$, and $t$ prime to $|H|$ with $t\equiv p^{f_p}\pmod{\exp H}$ for every prime $p\mid n_1$. Then
+$S = (a^{(t)}a^{(-1)} - \lambda c H)/n_1$ lies in $\mathbb{Z}[H]$ and $SS^{(-1)} = m^2$; if $S = \pm m[g]$,
+a translate of $a$ is fixed by $t$.
+\end{theorem}
+
+\begin{theorem}[Arasu and Xiang~\cite{arasu-xiang}; {\cite[Thm.~7]{miller}}]\label{thm:ramified} % C92
+Let $|G| = qv'$ with $q\nmid v'$, $n = q^E n'$, and $t$ prime to $v$ with $t\equiv q^f\pmod{v'}$. Then
+$q^{E-1}$ divides the coefficients of $D^{(t)}D^{(-1)} - \lambda G$, and under the positivity condition
+of~\cite[Thm.~7]{miller} $t$ is a multiplier of $D$ with a fixed translate. \todo{state the positivity condition as used in C92}
+\end{theorem}
+
+A multiplier $t$ fixing $D$ makes $D$ constant on the orbits of $x\mapsto tx$. Counting modulo the orbit
+lengths gives congruences for the restriction of $D$ to the fixed subgroup of $t$ (cf.\ Lander~\cite{lander},
+Gordon~\cite{gordon20}), and the orbit structure of the coset sums on a quotient is the basis of the
+searches of Arasu, Gordon and Zhang~\cite[\S2]{agz} and Gordon~\cite[\S5]{gordon}. % C66, C67
+
+\subsection{Field descent}\label{sec:fielddescent}
+
+\begin{theorem}[Schmidt~{\cite[Thms.~2.2.8, 2.3.2]{schmidt-lnm}}; for signed difference sets {\cite[Result~2.12]{tan}}]\label{thm:fbound} % C32, C35
+Let $a$ be the contraction of a signed difference set to $\mathbb{Z}_m$ with fibres of size $c$, and
+$m = d_0, d_1,\dots,d_r = F$ with $d_{i+1} = d_i/p_i$ for primes $p_i$ such that $p_i^2\mid d_i$ ($8\mid d_i$
+if $p_i = 2$), $\operatorname{rad} m\mid d_{i+1}$, and for every prime $q\mid n$ there is a unit
+$t\equiv 1+d_i/p_i\pmod{d_i}$ with $t\equiv q^{e}$ modulo the $q$-free part of $m$. Then
+$\varphi(m)\,n\le m\,F\,c^2$.
+\end{theorem}
+
+\begin{theorem}[Arasu and Ma~{\cite[Lemma~1]{arasu-ma98}}; {\cite[Result~2.5]{leung-schmidt}}]\label{thm:kronecker} % C51
+Let $a$ be the contraction of a signed difference set to $\mathbb{Z}_p$, $p$ an odd prime, and $t\neq 1$
+of odd order modulo $p$ such that every prime $q\mid n$ equals $p$ or satisfies $t\equiv q^e\pmod p$.
+Then a translate of $a$ is fixed by $x\mapsto tx$.
+\end{theorem}
+
+On cyclic groups, Baumert's spectral method~\cite{baumert} decides existence level by level over the
+divisors of $v$; we use it as a search (Section~\ref{sec:method}). % C52
+
+\begin{theorem}[Leung and Schmidt~{\cite[Thms.~A, B]{leung-schmidt}}]\label{thm:leungschmidt} % C56, C72
+Let $D$ be a signed difference set on $G$.
+\begin{enumerate}
+\item If $G = \mathbb{Z}_{m}$ with $m = p^2w$ and an admissible inertia element exists (as in~\cite[Thm.~A]{leung-schmidt}),
+  then $p(p-1)\,n\le (m/p)(p^2-1)$.
+\item If $n = p$ is an odd prime and $D$ contracts to $\mathbb{Z}_{pe}$ for an odd prime $e\neq p$ such that
+  some $t\equiv 1\pmod e$ generates the units modulo $p$, then no such $D$ exists~\cite[Thm.~B]{leung-schmidt}.
+\end{enumerate}
+\todo{check both hypotheses against the source and C56, C72}
+\end{theorem}
+
+\subsection{Fourier analysis along subgroups}\label{sec:fourier}
+
+\begin{theorem}[Iiams, Liebler and Smith~{\cite[\S2]{ils}}; Iiams~{\cite[\S2]{iiams}}]\label{thm:ils} % C40, C41, C43
+Let $\varphi\colon G\to\mathbb{Z}_p^r$ be surjective, $W$ the contraction of $D$ to $\mathbb{Z}_p^r$, and
+$y_f$ the contraction along $f\circ\varphi$ for each nonzero linear form $f$ up to scalars. Then
+\[
+  p^{r-1}\,W(q) = \sum_f y_f(f(q)) - \frac{p^{r-1}-1}{p-1}\,s \qquad (q\in\mathbb{Z}_p^r).
+\]
+\end{theorem}
+
+\begin{theorem}[Tan's channel multiplier theorem~{\cite[Thm.~3.4, Lemma~3.3]{tan}}]\label{thm:tan} % C53, C77, C79, C82, C83
+Let $\psi\colon G\to H$ be surjective with $\gcd(|H|,n)=1$, $\varepsilon\colon G\to\mathbb{Z}_u$ a homomorphism
+nontrivial on $\ker\psi$, $\zeta$ a primitive $u$-th root of unity, and
+$X = \sum_x D(x)\,\zeta^{\varepsilon(x)}[\psi(x)]\in\mathbb{Z}[\zeta][H]$ the \emph{channel} of $D$. Then
+$XX^{(-1)} = n$, and for every $t$ satisfying Tan's condition on the primes of $n$ there are $e$ and
+$g\in H$ with $X^{(t)} = \pm\zeta^{e}[g]\,X$.
+\end{theorem}
+
+\begin{theorem}[Arasu~{\cite[Thm.~4]{arasu98}}; Schmidt and Smith~{\cite[Lemma~6.2]{schmidt-smith}}; {\cite[Thms.~4.22, 4.23]{tan}}]\label{thm:halving} % C74
+Let $u$ be an element of order $2$ such that the contraction of $D$ along $G\to G/\langle u\rangle$ is even
+(Theorem~\ref{thm:ma} at $p=2$). Then $D = (1+[u])Z + (1-[u])T$ with $Z,T\in\mathbb{Z}[G]$, and the contraction
+of $Z$ to $G/\langle u\rangle$ satisfies the equations of Lemma~\ref{lem:contraction} for the halved parameters.
+\todo{check the halved parameters against C26, C74}
+\end{theorem}
+
+\begin{theorem}[Arasu and Ma~\cite{arasu-ma01}]\label{thm:arasuma} % C88
+Let $D$ be a circulant weighing matrix on $\mathbb{Z}_{pw}$ with weight $n = p^e$, $p\nmid w$, and $t$ primitive
+modulo $p$ with $t\equiv 1\pmod w$. Then a translate of $D$ is fixed by $t$ and $D = X_0 + PA_1$, where $P$ is the
+subgroup of order $p$ and $X_0$ has coefficients bounded by $2$ and autocorrelation $n[g=0]$. The signed form
+for $\lambda\neq 0$ is in Section~\ref{sec:results}.
+\end{theorem}
+
+\subsection{Wilbrink's theorem, planar sets and partial difference sets}\label{sec:wilbrink}
+
+\begin{theorem}[Wilbrink~\cite{wilbrink}, Arasu~\cite{arasu-wilbrink}]\label{thm:wilbrink} % C59, C95
+Let $D$ be a signed difference set with $v$ odd, $n\equiv 2\pmod 4$, $\gcd(v,n)=1$, and $2$ a multiplier
+in the sense of Theorem~\ref{thm:mcfarland}. Then $2k+1=v$ or $2k=v+1$.
+\end{theorem}
+
+\begin{theorem}[Hall~\cite{hall47}, Wilbrink~\cite{wilbrink}; cf.\ Wallis and Whiteman~\cite{wallis-whiteman}]\label{thm:planar} % C60
+Let $Z\subseteq G$ be a planar difference set of order $d$ ($1_Z$ has autocorrelation $(d-1)[g=0]+1$). If some
+$x\mapsto 2^jx$ has order $3$ on $G$ without nonzero fixed points and $3\nmid d$, then $Z$ does not exist.
+\todo{check: the source statement is for multipliers $2$ and $3$}
+\end{theorem}
+
+\begin{theorem}[Hollon, Rangaswamy and Setlur~{\cite[Thm.~4]{hrs}}; {\cite[Lemma~3.1]{hcg}}; {\cite[Thm.~5.3]{he-wu}}]\label{thm:pds} % C11, C68 (D)
+If $P$ is a partial difference set in $G$ with $P = P^{(-1)}$, $0\notin P$, parameters
+$(v,k_P,\lambda',\mu)$ and $\lambda'-\mu = 2$, then $P-[0]$ is a signed difference set with parameters
+$(v,k_P+1,\mu)$. Conversely, if $k = v-1$, the set where $D = -1$ is a partial difference set with $\lambda'-\mu = -1$.
+\todo{check the converse's hypotheses against C68 (D)}
+\end{theorem}
