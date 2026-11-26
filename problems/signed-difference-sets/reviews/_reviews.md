@@ -104,3 +104,4 @@ The refuter's reports that statuses here rest on, oldest first.
 | [R98](R98.md) | Rows without a row-level review: C62, C56, C64, C80 (212 rows) | SURVIVES (all 212 reproduced) | 2026-11-26 |
 | [R99](R99.md) | C82's row statement and C102 (I9), rows N4503, N4527, N6802, N10805 | SURVIVES (credit corrected) | 2026-11-26 |
 | [R100](R100.md) | Credit gaps: C1–C4, C9, C15, C16, C24, C32, C35, C53, C77; sets Z3–Z7, Z12–Z14 | FLAWED (credit records; C24 wrong, C9/C15/C16 had none) | 2026-11-26 |
+| [R101](R101.md) | Last credit checks: N670–N677, C96, C69/C71/C73 | SURVIVES (C96's pointer corrected) | 2026-11-26 |
