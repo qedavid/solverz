@@ -728,7 +728,7 @@ N726,"SDS(64,46,10,[2,2,2,8])",Open@e3bf810,none,C14; BoxRows part01,SignedDiffe
 N727,"SDS(64,46,10,[2,2,4,4])",Open@e3bf810,none,C5; SelfConjugacyRows part01,SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS,Z8
 N728,"SDS(64,46,10,[2,2,16])",Open@e3bf810,open,,,
 N729,"SDS(64,46,10,[2,4,8])",Open@e3bf810,none,C14; BoxRows part01,SignedDifferenceSets.BoxRows.part01_not_hasSDS,Z10
-N730,"SDS(64,46,10,[2,32])",Open@e3bf810,none,"G2 angle 4 (R91): halved join, r = 1 (p-fixed halved contraction and halved twist, |Z1| + |Zk| <= c: no pair); lean/SignedDifferenceSets/HalvedJoinRows/Part01.lean",SignedDifferenceSets.HalvedJoinRows.n730_not_hasSDS,
+N730,"SDS(64,46,10,[2,32])",Open@e3bf810,none,"G2 angle 4 (R91): halved join, r = 1 (p-fixed halved contraction and halved twist, |Z1| + |Zk| <= c: no pair); lean/SignedDifferenceSets/HalvedJoinRows/Part01.lean",SignedDifferenceSets.HalvedJoinRows.n730_not_hasSDS,Z55
 N731,"SDS(64,46,10,[4,4,4])",Open@e3bf810,none,C5; SelfConjugacyRows part01,SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS,Z8
 N732,"SDS(64,46,10,[4,16])",Open@e3bf810,open,,,
 N733,"SDS(64,46,10,[8,8])",Open@e3bf810,exists,"O126 (set found in the 2026-11-15/17 rounds: ant); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N733.hasSDS,
@@ -750,7 +750,7 @@ N748,"SDS(64,58,22,[2,2,2,8])",Open@e3bf810,none,C14; BoxRows part01,SignedDiffe
 N749,"SDS(64,58,22,[2,2,4,4])",Open@e3bf810,none,C5; SelfConjugacyRows part01,SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS,Z8
 N750,"SDS(64,58,22,[2,2,16])",Open@e3bf810,none,C14; BoxRows part01,SignedDifferenceSets.BoxRows.part01_not_hasSDS,Z10
 N751,"SDS(64,58,22,[2,4,8])",Open@e3bf810,none,C14; BoxRows part01,SignedDifferenceSets.BoxRows.part01_not_hasSDS,Z10
-N752,"SDS(64,58,22,[2,32])",Open@e3bf810,none,G2 angle 4 (R91): plain halving (C74 H) on a shape the generator skipped (V = 1 or quotient Z4); no p-fixed halved contraction; lean/SignedDifferenceSets/HalvingRows/Part13.lean,SignedDifferenceSets.HalvingRows.n752_not_hasSDS,
+N752,"SDS(64,58,22,[2,32])",Open@e3bf810,none,G2 angle 4 (R91): plain halving (C74 H) on a shape the generator skipped (V = 1 or quotient Z4); no p-fixed halved contraction; lean/SignedDifferenceSets/HalvingRows/Part13.lean,SignedDifferenceSets.HalvingRows.n752_not_hasSDS,Z55
 N753,"SDS(64,58,22,[4,4,4])",Open@e3bf810,none,C5; SelfConjugacyRows part01,SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS,Z8
 N754,"SDS(64,58,22,[4,16])",Open@e3bf810,none,C14; BoxRows part01,SignedDifferenceSets.BoxRows.part01_not_hasSDS,Z10
 N755,"SDS(64,58,22,[8,8])",Open@e3bf810,none,C14; BoxRows part01,SignedDifferenceSets.BoxRows.part01_not_hasSDS,Z10
@@ -1187,7 +1187,7 @@ N1185,"SDS(80,45,4,[4,20])",Open@e3bf810,none,He-Wu Thm 3.2: n=41; p=41; m=2; j=
 N1186,"SDS(80,45,4,[80])",Open@e3bf810,none,He-Wu Thm 3.2: n=41; p=41; m=2; j=1,,
 N1187,"SDS(80,50,14,[2,2,2,10])",Open@e3bf810,none,C5; SelfConjugacyRows part01,SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS,Z8
 N1188,"SDS(80,50,14,[2,2,20])",Open@e3bf810,none,C14; BoxRows part01,SignedDifferenceSets.BoxRows.part01_not_hasSDS,Z10
-N1189,"SDS(80,50,14,[2,40])",Open@e3bf810,none,"G2 angle 4 (R91): halved join, r = 1 (p-fixed halved contraction and halved twist, |Z1| + |Zk| <= c: no pair); lean/SignedDifferenceSets/HalvedJoinRows/Part01.lean",SignedDifferenceSets.HalvedJoinRows.n1189_not_hasSDS,
+N1189,"SDS(80,50,14,[2,40])",Open@e3bf810,none,"G2 angle 4 (R91): halved join, r = 1 (p-fixed halved contraction and halved twist, |Z1| + |Zk| <= c: no pair); lean/SignedDifferenceSets/HalvedJoinRows/Part01.lean",SignedDifferenceSets.HalvedJoinRows.n1189_not_hasSDS,Z55
 N1190,"SDS(80,50,14,[4,20])",Open@e3bf810,exists,"O130 (set found in the 2026-11-15/17 rounds: join); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N1190.hasSDS,
 N1191,"SDS(80,50,14,[80])",Open@e3bf810,none,C26 (parity of the halved coset sums); DescentRows chunk 1,SignedDifferenceSets.descentRows1_not_hasSDS,Z29
 N1192,"SDS(80,51,10,[2,2,2,10])",Open@e3bf810,none,He-Wu Thm 3.2: n=41; p=41; m=2; j=1,,
@@ -3403,9 +3403,9 @@ N3401,"SDS(126,89,8,[3,42])",Open@e3bf810,none,C20; EisensteinCharsRows 1,Signed
 N3402,"SDS(126,89,8,[126])",Open@e3bf810,none,C21; MaRows part01,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01,Z24
 N3403,"SDS(126,91,6,[3,42])",Open@e3bf810,none,He-Wu Thm 3.2: n=85; p=5; m=2; j=1,,
 N3404,"SDS(126,91,6,[126])",Open@e3bf810,none,He-Wu Thm 3.2: n=85; p=5; m=2; j=1,,
-N3405,"SDS(126,94,30,[3,42])",Open@e3bf810,none,"the t-fixed contractions and channels of order 2 on Z3 x Z21 (x->2x, lifted lists) do not join (R93 Angle 1, F1); OddFibreRows Part11",SignedDifferenceSets.OddFibreRows.n3405_not_hasSDS,
+N3405,"SDS(126,94,30,[3,42])",Open@e3bf810,none,"the t-fixed contractions and channels of order 2 on Z3 x Z21 (x->2x, lifted lists) do not join (R93 Angle 1, F1); OddFibreRows Part11",SignedDifferenceSets.OddFibreRows.n3405_not_hasSDS,Z55
 N3406,"SDS(126,94,30,[126])",Open@e3bf810,exists,"O155 (set found in the 2026-11-15/17 rounds: join); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N3406.hasSDS,
-N3407,"SDS(126,96,32,[3,42])",Open@e3bf810,none,"the t-fixed contractions and channels of order 2 on Z3 x Z21 (x->2x, lifted lists) do not join (R93 Angle 1, F1); OddFibreRows Part11",SignedDifferenceSets.OddFibreRows.n3407_not_hasSDS,
+N3407,"SDS(126,96,32,[3,42])",Open@e3bf810,none,"the t-fixed contractions and channels of order 2 on Z3 x Z21 (x->2x, lifted lists) do not join (R93 Angle 1, F1); OddFibreRows Part11",SignedDifferenceSets.OddFibreRows.n3407_not_hasSDS,Z55
 N3408,"SDS(126,96,32,[126])",Yes@e3bf810,exists,Gordon: Orbit exhaust with forced multiplier,,
 N3409,"SDS(126,99,14,[3,42])",Open@e3bf810,none,He-Wu Thm 3.2: n=85; p=5; m=2; j=1,,
 N3410,"SDS(126,99,14,[126])",Open@e3bf810,none,He-Wu Thm 3.2: n=85; p=5; m=2; j=1,,
@@ -3532,7 +3532,7 @@ N3530,"SDS(128,62,26,[2,2,32])",Open@e3bf810,open,,,
 N3531,"SDS(128,62,26,[2,4,4,4])",Open@e3bf810,none,C5; SelfConjugacyRows part01,SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS,Z8
 N3532,"SDS(128,62,26,[2,4,16])",Open@e3bf810,none,C7; MarkedCountsRows part01,SignedDifferenceSets.MarkedCountsRows.part01_not_hasSDS,Z16
 N3533,"SDS(128,62,26,[2,8,8])",Open@e3bf810,none,C7; MarkedCountsRows part01,SignedDifferenceSets.MarkedCountsRows.part01_not_hasSDS,Z16
-N3534,"SDS(128,62,26,[2,64])",Open@e3bf810,none,"G2 angle 4 (R91): halved join, r = 1 (p-fixed halved contraction and halved twist, |Z1| + |Zk| <= c: no pair); lean/SignedDifferenceSets/HalvedJoinRows/Part01.lean",SignedDifferenceSets.HalvedJoinRows.n3534_not_hasSDS,
+N3534,"SDS(128,62,26,[2,64])",Open@e3bf810,none,"G2 angle 4 (R91): halved join, r = 1 (p-fixed halved contraction and halved twist, |Z1| + |Zk| <= c: no pair); lean/SignedDifferenceSets/HalvedJoinRows/Part01.lean",SignedDifferenceSets.HalvedJoinRows.n3534_not_hasSDS,Z55
 N3535,"SDS(128,62,26,[4,4,8])",Open@e3bf810,none,C14; BoxRows part01,SignedDifferenceSets.BoxRows.part01_not_hasSDS,Z10
 N3536,"SDS(128,62,26,[4,32])",Open@e3bf810,open,,,
 N3537,"SDS(128,62,26,[8,16])",Open@e3bf810,open,,,
@@ -3603,11 +3603,11 @@ N3601,"SDS(128,74,38,[2,2,2,2,8])",Open@e3bf810,none,C14; BoxRows part01,SignedD
 N3602,"SDS(128,74,38,[2,2,2,4,4])",Open@e3bf810,none,C5; SelfConjugacyRows part01,SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS,Z8
 N3603,"SDS(128,74,38,[2,2,2,16])",Open@e3bf810,none,C14; BoxRows part01,SignedDifferenceSets.BoxRows.part01_not_hasSDS,Z10
 N3604,"SDS(128,74,38,[2,2,4,8])",Open@e3bf810,none,C14; BoxRows part01,SignedDifferenceSets.BoxRows.part01_not_hasSDS,Z10
-N3605,"SDS(128,74,38,[2,2,32])",Open@e3bf810,none,"G2 angle 4 (R91): four-vector halved join, r = 2 (kleinJoinV on doubled halved vectors: no choice); lean/SignedDifferenceSets/HalvedQuadRows/Part01.lean",SignedDifferenceSets.HalvedQuadRows.n3605_not_hasSDS,
+N3605,"SDS(128,74,38,[2,2,32])",Open@e3bf810,none,"G2 angle 4 (R91): four-vector halved join, r = 2 (kleinJoinV on doubled halved vectors: no choice); lean/SignedDifferenceSets/HalvedQuadRows/Part01.lean",SignedDifferenceSets.HalvedQuadRows.n3605_not_hasSDS,Z55
 N3606,"SDS(128,74,38,[2,4,4,4])",Open@e3bf810,none,C5; SelfConjugacyRows part01,SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS,Z8
 N3607,"SDS(128,74,38,[2,4,16])",Open@e3bf810,none,C14; BoxRows part01,SignedDifferenceSets.BoxRows.part01_not_hasSDS,Z10
 N3608,"SDS(128,74,38,[2,8,8])",Open@e3bf810,none,C14; BoxRows part01,SignedDifferenceSets.BoxRows.part01_not_hasSDS,Z10
-N3609,"SDS(128,74,38,[2,64])",Open@e3bf810,none,G2 angle 4 (R91): plain halving (C74 H) on a shape the generator skipped (V = 1 or quotient Z4); no p-fixed halved contraction; lean/SignedDifferenceSets/HalvingRows/Part13.lean,SignedDifferenceSets.HalvingRows.n3609_not_hasSDS,
+N3609,"SDS(128,74,38,[2,64])",Open@e3bf810,none,G2 angle 4 (R91): plain halving (C74 H) on a shape the generator skipped (V = 1 or quotient Z4); no p-fixed halved contraction; lean/SignedDifferenceSets/HalvingRows/Part13.lean,SignedDifferenceSets.HalvingRows.n3609_not_hasSDS,Z55
 N3610,"SDS(128,74,38,[4,4,8])",Open@e3bf810,none,C14; BoxRows part01,SignedDifferenceSets.BoxRows.part01_not_hasSDS,Z10
 N3611,"SDS(128,74,38,[4,32])",Open@e3bf810,open,,,
 N3612,"SDS(128,74,38,[8,16])",Open@e3bf810,open,,,
@@ -3798,7 +3798,7 @@ N3796,"SDS(128,122,22,[2,2,2,2,8])",Open@e3bf810,none,C14; BoxRows part01,Signed
 N3797,"SDS(128,122,22,[2,2,2,4,4])",Open@e3bf810,none,C14; BoxRows part01,SignedDifferenceSets.BoxRows.part01_not_hasSDS,Z10
 N3798,"SDS(128,122,22,[2,2,2,16])",Open@e3bf810,open,,,
 N3799,"SDS(128,122,22,[2,2,4,8])",Open@e3bf810,open,,,
-N3800,"SDS(128,122,22,[2,2,32])",Open@e3bf810,none,"G2 angle 4 (R91): four-vector halved join, r = 2 (kleinJoinV on doubled halved vectors: no choice); lean/SignedDifferenceSets/HalvedQuadRows/Part02.lean",SignedDifferenceSets.HalvedQuadRows.n3800_not_hasSDS,
+N3800,"SDS(128,122,22,[2,2,32])",Open@e3bf810,none,"G2 angle 4 (R91): four-vector halved join, r = 2 (kleinJoinV on doubled halved vectors: no choice); lean/SignedDifferenceSets/HalvedQuadRows/Part02.lean",SignedDifferenceSets.HalvedQuadRows.n3800_not_hasSDS,Z55
 N3801,"SDS(128,122,22,[2,4,4,4])",Open@e3bf810,open,,,
 N3802,"SDS(128,122,22,[2,4,16])",Open@e3bf810,open,,,
 N3803,"SDS(128,122,22,[2,8,8])",Open@e3bf810,open,,,
@@ -7433,7 +7433,7 @@ N7431,"SDS(176,134,2,[4,44])",Open@e3bf810,none,He-Wu Thm 3.2: n=132; p=3; m=2; 
 N7432,"SDS(176,134,2,[176])",Open@e3bf810,none,He-Wu Thm 3.2: n=132; p=3; m=2; j=1,,
 N7433,"SDS(176,134,34,[2,2,2,22])",Open@e3bf810,none,"G2 round 3 (R87 Angle 3 / Angle 1): contraction and seven channels of order 2 on C2^3 x V, fixed lists (C10, Tan u = 2) admit no choice meeting the mod-8 coset sums; lean/SignedDifferenceSets/Klein3Rows/Part03.lean",SignedDifferenceSets.Klein3Rows.n7433_not_hasSDS,
 N7434,"SDS(176,134,34,[2,2,44])",Open@e3bf810,none,"G2 round 3 (R87 Angle 3 / Angle 1): contraction and seven channels of order 2 on C2^3 x V, fixed lists (C10, Tan u = 2) admit no choice meeting the mod-8 coset sums; lean/SignedDifferenceSets/Klein3Rows/Part03.lean",SignedDifferenceSets.Klein3Rows.n7434_not_hasSDS,
-N7435,"SDS(176,134,34,[2,88])",Open@e3bf810,none,"G2 angle 4 (R91): halved join, r = 1 (p-fixed halved contraction and halved twist, |Z1| + |Zk| <= c: no pair); lean/SignedDifferenceSets/HalvedJoinRows/Part02.lean",SignedDifferenceSets.HalvedJoinRows.n7435_not_hasSDS,
+N7435,"SDS(176,134,34,[2,88])",Open@e3bf810,none,"G2 angle 4 (R91): halved join, r = 1 (p-fixed halved contraction and halved twist, |Z1| + |Zk| <= c: no pair); lean/SignedDifferenceSets/HalvedJoinRows/Part02.lean",SignedDifferenceSets.HalvedJoinRows.n7435_not_hasSDS,Z55
 N7436,"SDS(176,134,34,[4,44])",Open@e3bf810,none,"G2 round 3 (R87 Angles 2-3): contraction, three real channels (C10 lists) and two order-4 channels (Tan u = 4 lists, C82 on Delta/2 (Delta even by Ma's lemma, R87 E1)) on Z4 x Z2 x V admit no choice meeting the mod-8 coset sums; lean/SignedDifferenceSets/Z4Z2HalfRows/N7436/Row.lean",SignedDifferenceSets.Z4Z2HalfRows.n7436_not_hasSDS,
 N7437,"SDS(176,134,34,[176])",Open@e3bf810,none,C26 (parity of the halved coset sums); DescentRows chunk 1,SignedDifferenceSets.descentRows1_not_hasSDS,Z29
 N7438,"SDS(176,141,4,[2,2,2,22])",Open@e3bf810,none,He-Wu Thm 3.2: n=137; p=137; m=2; j=1,,
@@ -7468,7 +7468,7 @@ N7466,"SDS(176,151,126,[4,44])",Open@e3bf810,none,"R73 L2 rule 2 (value sets one
 N7467,"SDS(176,151,126,[176])",No@e3bf810,none,Gordon: Orbit Exhaust,,
 N7468,"SDS(176,154,54,[2,2,2,22])",Open@e3bf810,none,"G2 round 3 (R87 Angle 3 / Angle 1): contraction and seven channels of order 2 on C2^3 x V, fixed lists (C10, Tan u = 2) admit no choice meeting the mod-8 coset sums; lean/SignedDifferenceSets/Klein3Rows/Part02.lean",SignedDifferenceSets.Klein3Rows.n7468_not_hasSDS,
 N7469,"SDS(176,154,54,[2,2,44])",Open@e3bf810,none,"G2 round 3 (R87 Angle 3 / Angle 1): contraction and seven channels of order 2 on C2^3 x V, fixed lists (C10, Tan u = 2) admit no choice meeting the mod-8 coset sums; lean/SignedDifferenceSets/Klein3Rows/Part02.lean",SignedDifferenceSets.Klein3Rows.n7469_not_hasSDS,
-N7470,"SDS(176,154,54,[2,88])",Open@e3bf810,none,"G2 angle 1 (R80): halving on ZMod 8 x V, the halved contraction on ZMod 4 x Grp [11] fixed by x -> 5x (C9, Q - t = 5^2) is empty; lean/SignedDifferenceSets/HalvingRows/Part01.lean",SignedDifferenceSets.HalvingRows.n7470_not_hasSDS,
+N7470,"SDS(176,154,54,[2,88])",Open@e3bf810,none,"G2 angle 1 (R80): halving on ZMod 8 x V, the halved contraction on ZMod 4 x Grp [11] fixed by x -> 5x (C9, Q - t = 5^2) is empty; lean/SignedDifferenceSets/HalvingRows/Part01.lean",SignedDifferenceSets.HalvingRows.n7470_not_hasSDS,Z55
 N7471,"SDS(176,154,54,[4,44])",Open@e3bf810,none,"G2 round 3 (R87 Angles 2-3): contraction, three real channels (C10 lists) and two order-4 channels (Tan u = 4 lists, C82 on Delta/2 (Delta even by Ma's lemma, R87 E1)) on Z4 x Z2 x V admit no choice meeting the mod-8 coset sums; lean/SignedDifferenceSets/Z4Z2HalfRows/N7471/Row.lean",SignedDifferenceSets.Z4Z2HalfRows.n7471_not_hasSDS,
 N7472,"SDS(176,154,54,[176])",Open@e3bf810,none,C26 (parity of the halved coset sums); DescentRows chunk 1,SignedDifferenceSets.descentRows1_not_hasSDS,Z29
 N7473,"SDS(176,156,24,[2,2,2,22])",Open@e3bf810,none,He-Wu Thm 3.2: n=132; p=3; m=2; j=1,,
@@ -8189,7 +8189,7 @@ N8187,"SDS(186,65,16,[186])",No@e3bf810,none,Gordon: Orbit Exhaust,,
 N8188,"SDS(186,71,2,[186])",Open@e3bf810,none,He-Wu Thm 3.2: n=69; p=3; m=2; j=1,,
 N8189,"SDS(186,84,12,[186])",Open@e3bf810,none,He-Wu Thm 3.2: n=72; p=2; m=3; j=1,,
 N8190,"SDS(186,86,10,[186])",Open@e3bf810,none,He-Wu Thm 3.2: n=76; p=19; m=2; j=1,,
-N8191,"SDS(186,90,26,[186])",Open@e3bf810,none,"the t-fixed contractions and channels of order 2 on Z93 (x->2x, lifted lists) do not join (R93 Angle 1, F1); OddFibreRows Part12",SignedDifferenceSets.OddFibreRows.n8191_not_hasSDS,
+N8191,"SDS(186,90,26,[186])",Open@e3bf810,none,"the t-fixed contractions and channels of order 2 on Z93 (x->2x, lifted lists) do not join (R93 Angle 1, F1); OddFibreRows Part12",SignedDifferenceSets.OddFibreRows.n8191_not_hasSDS,Z55
 N8192,"SDS(186,101,4,[186])",No@e3bf810,none,Gordon: Orbit Exhaust,,
 N8193,"SDS(186,110,34,[186])",Open@e3bf810,none,He-Wu Thm 3.2: n=76; p=19; m=2; j=1,,
 N8194,"SDS(186,114,2,[186])",Open@e3bf810,none,He-Wu Thm 3.2: n=112; p=7; m=2; j=1,,
@@ -10798,8 +10798,8 @@ N10796,"SDS(209,208,116,[209])",Open@e3bf810,none,He-Wu Thm 4.4: h=11; q=19,,
 N10797,"SDS(210,23,2,[210])",Open@e3bf810,none,He-Wu Thm 3.2: n=21; p=3; m=2; j=1,,
 N10798,"SDS(210,42,6,[210])",Open@e3bf810,open,,,
 N10799,"SDS(210,64,4,[210])",Open@e3bf810,none,He-Wu Thm 3.2: n=60; p=3; m=2; j=1,,
-N10800,"SDS(210,66,2,[210])",Open@e3bf810,none,"the t-fixed contractions and channels of order 2 on Z105 (x->2x, lifted lists) do not join (R93 Angle 1, F1); OddFibreRows Part10",SignedDifferenceSets.OddFibreRows.n10800_not_hasSDS,
-N10801,"SDS(210,82,18,[210])",Open@e3bf810,none,"the t-fixed contractions and channels of order 2 on Z105 (x->2x, lifted lists) do not join (R93 Angle 1, F1); OddFibreRows Part10",SignedDifferenceSets.OddFibreRows.n10801_not_hasSDS,
+N10800,"SDS(210,66,2,[210])",Open@e3bf810,none,"the t-fixed contractions and channels of order 2 on Z105 (x->2x, lifted lists) do not join (R93 Angle 1, F1); OddFibreRows Part10",SignedDifferenceSets.OddFibreRows.n10800_not_hasSDS,Z55
+N10801,"SDS(210,82,18,[210])",Open@e3bf810,none,"the t-fixed contractions and channels of order 2 on Z105 (x->2x, lifted lists) do not join (R93 Angle 1, F1); OddFibreRows Part10",SignedDifferenceSets.OddFibreRows.n10801_not_hasSDS,Z55
 N10802,"SDS(210,92,8,[210])",Open@e3bf810,none,He-Wu Thm 3.2: n=84; p=3; m=2; j=1,,
 N10803,"SDS(210,93,12,[210])",Open@e3bf810,none,"R86 A1 (Arasu-Ma 2001 Lemma 3.2/Thm 3.1, SDS form) on Z_3 x Z_70: C82's twist with t = 71 (primitive mod 3, 1 mod 70); eps = 1 and delta = 0 by sign_pos (n/p = 3 mod 4); D = X0 + P A1 with X0 flat on Z_70; C9 fixes a translate of X0 by 3; the X0 search (values 0, +-1, +-2, sum +-sqrt n) finds none (ArasuMa.not_hasSDS_of_a1Row); lean/SignedDifferenceSets/ArasuMaRows/Part05.lean",SignedDifferenceSets.ArasuMaRows.n10803_not_hasSDS,
 N10804,"SDS(210,99,14,[210])",Open@e3bf810,none,He-Wu Thm 3.2: n=85; p=5; m=2; j=1,,
@@ -10810,7 +10810,7 @@ N10808,"SDS(210,119,10,[210])",Open@e3bf810,none,He-Wu Thm 3.2: n=109; p=109; m=
 N10809,"SDS(210,119,34,[210])",Open@e3bf810,none,He-Wu Thm 3.2: n=85; p=5; m=2; j=1,,
 N10810,"SDS(210,125,4,[210])",Open@e3bf810,open,,,
 N10811,"SDS(210,130,30,[210])",Open@e3bf810,none,C13; SelfConjugacyRows part02,SignedDifferenceSets.SelfConjugacyRows.part02_not_hasSDS,Z9
-N10812,"SDS(210,130,66,[210])",Open@e3bf810,none,"the t-fixed contractions and channels of order 2 on Z105 (x->2x, lifted lists) do not join (R93 Angle 1, F1); OddFibreRows Part10",SignedDifferenceSets.OddFibreRows.n10812_not_hasSDS,
+N10812,"SDS(210,130,66,[210])",Open@e3bf810,none,"the t-fixed contractions and channels of order 2 on Z105 (x->2x, lifted lists) do not join (R93 Angle 1, F1); OddFibreRows Part10",SignedDifferenceSets.OddFibreRows.n10812_not_hasSDS,Z55
 N10813,"SDS(210,137,16,[210])",Open@e3bf810,open,,,
 N10814,"SDS(210,157,52,[210])",Open@e3bf810,none,He-Wu Thm 3.2: n=105; p=3; m=2; j=1,,
 N10815,"SDS(210,158,2,[210])",Open@e3bf810,none,He-Wu Thm 3.2: n=156; p=3; m=2; j=1,,
@@ -13515,7 +13515,7 @@ N13513,"SDS(234,110,2,[234])",Open@e3bf810,none,He-Wu Thm 3.2: n=108; p=3; m=2; 
 N13514,"SDS(234,113,32,[3,78])",Open@e3bf810,none,C20; EisensteinCharsRows 1,SignedDifferenceSets.eisensteinCharsRows1_not_hasSDS,Z19
 N13515,"SDS(234,113,32,[234])",Open@e3bf810,none,C22; SylowRows chunk 2,SignedDifferenceSets.sylowRows2_not_hasSDS,Z25
 N13516,"SDS(234,116,16,[3,78])",Open@e3bf810,open,,,
-N13517,"SDS(234,116,16,[234])",Open@e3bf810,none,"R94 S5 (spike rule, P = Z13): every fibre even; then no T with TT* = 25 fixed by x->5x on V (the halved channel)",SignedDifferenceSets.SpikeRuleRows.n13517_not_hasSDS,
+N13517,"SDS(234,116,16,[234])",Open@e3bf810,none,"R94 S5 (spike rule, P = Z13): every fibre even; then no T with TT* = 25 fixed by x->5x on V (the halved channel)",SignedDifferenceSets.SpikeRuleRows.n13517_not_hasSDS,Z55
 N13518,"SDS(234,120,12,[3,78])",Open@e3bf810,none,He-Wu Thm 3.2: n=108; p=3; m=2; j=1,,
 N13519,"SDS(234,120,12,[234])",Open@e3bf810,none,He-Wu Thm 3.2: n=108; p=3; m=2; j=1,,
 N13520,"SDS(234,123,6,[3,78])",Open@e3bf810,none,He-Wu Thm 3.2: n=117; p=13; m=2; j=1,,
@@ -13558,8 +13558,8 @@ N13556,"SDS(234,197,116,[3,78])",Open@e3bf810,none,C20; EisensteinCharsRows 1,Si
 N13557,"SDS(234,197,116,[234])",Open@e3bf810,none,C22; SylowRows chunk 2,SignedDifferenceSets.sylowRows2_not_hasSDS,Z25
 N13558,"SDS(234,200,28,[3,78])",Open@e3bf810,none,He-Wu Thm 3.2: n=172; p=43; m=2; j=1,,
 N13559,"SDS(234,200,28,[234])",Open@e3bf810,none,He-Wu Thm 3.2: n=172; p=43; m=2; j=1,,
-N13560,"SDS(234,202,6,[3,78])",Open@e3bf810,none,"R94 S5 (spike rule, P = Z13): every fibre even; then no T with TT* = 49 fixed by x->7x on V (the halved channel)",SignedDifferenceSets.SpikeRuleRows.n13560_not_hasSDS,
-N13561,"SDS(234,202,6,[234])",Open@e3bf810,none,"R94 S5 (spike rule, P = Z13): every fibre even; then no T with TT* = 49 fixed by x->7x on V (the halved channel)",SignedDifferenceSets.SpikeRuleRows.n13561_not_hasSDS,
+N13560,"SDS(234,202,6,[3,78])",Open@e3bf810,none,"R94 S5 (spike rule, P = Z13): every fibre even; then no T with TT* = 49 fixed by x->7x on V (the halved channel)",SignedDifferenceSets.SpikeRuleRows.n13560_not_hasSDS,Z55
+N13561,"SDS(234,202,6,[234])",Open@e3bf810,none,"R94 S5 (spike rule, P = Z13): every fibre even; then no T with TT* = 49 fixed by x->7x on V (the halved channel)",SignedDifferenceSets.SpikeRuleRows.n13561_not_hasSDS,Z55
 N13562,"SDS(234,203,22,[3,78])",Open@e3bf810,none,He-Wu Thm 3.2: n=181; p=181; m=2; j=1,,
 N13563,"SDS(234,203,22,[234])",Open@e3bf810,none,He-Wu Thm 3.2: n=181; p=181; m=2; j=1,,
 N13564,"SDS(234,204,164,[3,78])",Open@e3bf810,none,He-Wu Thm 3.2: n=40; p=2; m=3; j=1,,
@@ -18640,13 +18640,13 @@ N18638,"SDS(264,103,6,[2,2,66])",Open@e3bf810,none,He-Wu Thm 3.2: n=97; p=97; m=
 N18639,"SDS(264,103,6,[2,132])",Open@e3bf810,none,He-Wu Thm 3.2: n=97; p=97; m=2; j=1,,
 N18640,"SDS(264,103,6,[264])",Open@e3bf810,none,He-Wu Thm 3.2: n=97; p=97; m=2; j=1,,
 N18641,"SDS(264,104,4,[2,2,66])",Open@e3bf810,open,,,
-N18642,"SDS(264,104,4,[2,132])",Open@e3bf810,none,G2 angle 4 (R91): plain halving (C74 H) on a shape the generator skipped (V = 1 or quotient Z4); no p-fixed halved contraction; lean/SignedDifferenceSets/HalvingRows/Part13.lean,SignedDifferenceSets.HalvingRows.n18642_not_hasSDS,
+N18642,"SDS(264,104,4,[2,132])",Open@e3bf810,none,G2 angle 4 (R91): plain halving (C74 H) on a shape the generator skipped (V = 1 or quotient Z4); no p-fixed halved contraction; lean/SignedDifferenceSets/HalvingRows/Part13.lean,SignedDifferenceSets.HalvingRows.n18642_not_hasSDS,Z55
 N18643,"SDS(264,104,4,[264])",Open@e3bf810,open,,,
 N18644,"SDS(264,105,8,[2,2,66])",Open@e3bf810,none,He-Wu Thm 3.2: n=97; p=97; m=2; j=1,,
 N18645,"SDS(264,105,8,[2,132])",Open@e3bf810,none,He-Wu Thm 3.2: n=97; p=97; m=2; j=1,,
 N18646,"SDS(264,105,8,[264])",Open@e3bf810,none,He-Wu Thm 3.2: n=97; p=97; m=2; j=1,,
 N18647,"SDS(264,136,36,[2,2,66])",Open@e3bf810,none,C13; SelfConjugacyRows part03,SignedDifferenceSets.SelfConjugacyRows.part03_not_hasSDS,Z9
-N18648,"SDS(264,136,36,[2,132])",Open@e3bf810,none,G2 angle 4 (R91): plain halving (C74 H) on a shape the generator skipped (V = 1 or quotient Z4); no p-fixed halved contraction; lean/SignedDifferenceSets/HalvingRows/Part13.lean,SignedDifferenceSets.HalvingRows.n18648_not_hasSDS,
+N18648,"SDS(264,136,36,[2,132])",Open@e3bf810,none,G2 angle 4 (R91): plain halving (C74 H) on a shape the generator skipped (V = 1 or quotient Z4); no p-fixed halved contraction; lean/SignedDifferenceSets/HalvingRows/Part13.lean,SignedDifferenceSets.HalvingRows.n18648_not_hasSDS,Z55
 N18649,"SDS(264,136,36,[264])",Open@e3bf810,none,C26 (halved row off the table); HalfRows Part08,SignedDifferenceSets.HalfRows.n18649_not_hasSDS,Z29
 N18650,"SDS(264,143,22,[2,2,66])",Open@e3bf810,none,C13; SelfConjugacyRows part03,SignedDifferenceSets.SelfConjugacyRows.part03_not_hasSDS,Z9
 N18651,"SDS(264,143,22,[2,132])",Open@e3bf810,none,C13; SelfConjugacyRows part03,SignedDifferenceSets.SelfConjugacyRows.part03_not_hasSDS,Z9
@@ -18700,7 +18700,7 @@ N18698,"SDS(264,203,2,[2,2,66])",Open@e3bf810,none,He-Wu Thm 3.2: n=201; p=3; m=
 N18699,"SDS(264,203,2,[2,132])",Open@e3bf810,none,He-Wu Thm 3.2: n=201; p=3; m=2; j=1,,
 N18700,"SDS(264,203,2,[264])",Open@e3bf810,none,He-Wu Thm 3.2: n=201; p=3; m=2; j=1,,
 N18701,"SDS(264,204,104,[2,2,66])",Open@e3bf810,none,C13; SelfConjugacyRows part03,SignedDifferenceSets.SelfConjugacyRows.part03_not_hasSDS,Z9
-N18702,"SDS(264,204,104,[2,132])",Open@e3bf810,none,G2 angle 4 (R91): plain halving (C74 H) on a shape the generator skipped (V = 1 or quotient Z4); no p-fixed halved contraction; lean/SignedDifferenceSets/HalvingRows/Part13.lean,SignedDifferenceSets.HalvingRows.n18702_not_hasSDS,
+N18702,"SDS(264,204,104,[2,132])",Open@e3bf810,none,G2 angle 4 (R91): plain halving (C74 H) on a shape the generator skipped (V = 1 or quotient Z4); no p-fixed halved contraction; lean/SignedDifferenceSets/HalvingRows/Part13.lean,SignedDifferenceSets.HalvingRows.n18702_not_hasSDS,Z55
 N18703,"SDS(264,204,104,[264])",Open@e3bf810,none,C26 (halved row off the table); HalfRows Part08,SignedDifferenceSets.HalfRows.n18703_not_hasSDS,Z29
 N18704,"SDS(264,205,28,[2,2,66])",Open@e3bf810,none,He-Wu Thm 3.2: n=177; p=3; m=2; j=1,,
 N18705,"SDS(264,205,28,[2,132])",Open@e3bf810,none,He-Wu Thm 3.2: n=177; p=3; m=2; j=1,,
@@ -19290,7 +19290,7 @@ N19288,"SDS(270,67,6,[3,3,30])",Open@e3bf810,none,He-Wu Thm 3.2: n=61; p=61; m=2
 N19289,"SDS(270,67,6,[3,90])",Open@e3bf810,none,He-Wu Thm 3.2: n=61; p=61; m=2; j=1,,
 N19290,"SDS(270,67,6,[270])",Open@e3bf810,none,He-Wu Thm 3.2: n=61; p=61; m=2; j=1,,
 N19291,"SDS(270,78,14,[3,3,30])",Open@e3bf810,open,,,
-N19292,"SDS(270,78,14,[3,90])",Open@e3bf810,none,"no channel of order 2 fixed by x->2x on Z3 x Z45 (lifted lists, R93 Angle 1; the list is N19397's; replaces R94 K3); OddFibreRows Part17",SignedDifferenceSets.OddFibreRows.n19292_not_hasSDS,
+N19292,"SDS(270,78,14,[3,90])",Open@e3bf810,none,"no channel of order 2 fixed by x->2x on Z3 x Z45 (lifted lists, R93 Angle 1; the list is N19397's; replaces R94 K3); OddFibreRows Part17",SignedDifferenceSets.OddFibreRows.n19292_not_hasSDS,Z55
 N19293,"SDS(270,78,14,[270])",Open@e3bf810,none,no contraction on V: A7 (C10) with a generator of M; JoinCosetRows Part01,SignedDifferenceSets.JoinCosetRows.n19293_not_hasSDS,Z51
 N19294,"SDS(270,80,4,[3,3,30])",Open@e3bf810,none,He-Wu Thm 3.2: n=76; p=19; m=2; j=1,,
 N19295,"SDS(270,80,4,[3,90])",Open@e3bf810,none,He-Wu Thm 3.2: n=76; p=19; m=2; j=1,,
@@ -19394,8 +19394,8 @@ N19392,"SDS(270,220,4,[270])",Open@e3bf810,none,He-Wu Thm 3.2: n=216; p=2; m=3; 
 N19393,"SDS(270,222,62,[3,3,30])",Open@e3bf810,none,He-Wu Thm 3.2: n=160; p=2; m=3; j=1,,
 N19394,"SDS(270,222,62,[3,90])",Open@e3bf810,none,He-Wu Thm 3.2: n=160; p=2; m=3; j=1,,
 N19395,"SDS(270,222,62,[270])",Open@e3bf810,none,He-Wu Thm 3.2: n=160; p=2; m=3; j=1,,
-N19396,"SDS(270,224,160,[3,3,30])",Open@e3bf810,none,"R94 S5 (spike rule, P = Z5): every fibre even; then 2|s| = 416 > k + lam = 384",SignedDifferenceSets.SpikeRuleRows.n19396_not_hasSDS,
-N19397,"SDS(270,224,160,[3,90])",Open@e3bf810,none,no channel of order 2 fixed by x->2x on Z3 x Z45 (lifted lists; R93 Angle 1); OddFibreRows Part09,SignedDifferenceSets.OddFibreRows.n19397_not_hasSDS,
+N19396,"SDS(270,224,160,[3,3,30])",Open@e3bf810,none,"R94 S5 (spike rule, P = Z5): every fibre even; then 2|s| = 416 > k + lam = 384",SignedDifferenceSets.SpikeRuleRows.n19396_not_hasSDS,Z55
+N19397,"SDS(270,224,160,[3,90])",Open@e3bf810,none,no channel of order 2 fixed by x->2x on Z3 x Z45 (lifted lists; R93 Angle 1); OddFibreRows Part09,SignedDifferenceSets.OddFibreRows.n19397_not_hasSDS,Z55
 N19398,"SDS(270,224,160,[270])",Open@e3bf810,none,no contraction on V: A7 (C10) with a generator of M; JoinCosetRows Part01,SignedDifferenceSets.JoinCosetRows.n19398_not_hasSDS,Z51
 N19399,"SDS(270,226,10,[3,3,30])",Open@e3bf810,none,He-Wu Thm 3.2: n=216; p=2; m=3; j=1,,
 N19400,"SDS(270,226,10,[3,90])",Open@e3bf810,none,He-Wu Thm 3.2: n=216; p=2; m=3; j=1,,
@@ -21527,7 +21527,7 @@ N21525,"SDS(286,130,22,[286])",Open@e3bf810,none,He-Wu Thm 3.2: n=108; p=3; m=2;
 N21526,"SDS(286,130,42,[286])",Open@e3bf810,none,He-Wu Thm 3.2: n=88; p=2; m=11; j=5,,
 N21527,"SDS(286,139,6,[286])",Open@e3bf810,none,He-Wu Thm 3.2: n=133; p=7; m=2; j=1,,
 N21528,"SDS(286,144,36,[286])",Open@e3bf810,none,He-Wu Thm 3.2: n=108; p=3; m=2; j=1,,
-N21529,"SDS(286,150,50,[286])",Open@e3bf810,none,no channel of order 2 fixed by x->64x on Z143 (lifted lists; R93 Angle 1); OddFibreRows Part15,SignedDifferenceSets.OddFibreRows.n21529_not_hasSDS,
+N21529,"SDS(286,150,50,[286])",Open@e3bf810,none,no channel of order 2 fixed by x->64x on Z143 (lifted lists; R93 Angle 1); OddFibreRows Part15,SignedDifferenceSets.OddFibreRows.n21529_not_hasSDS,Z55
 N21530,"SDS(286,156,4,[286])",Open@e3bf810,none,He-Wu Thm 3.2: n=152; p=2; m=11; j=5,,
 N21531,"SDS(286,159,2,[286])",Open@e3bf810,none,He-Wu Thm 3.2: n=157; p=157; m=2; j=1,,
 N21532,"SDS(286,159,26,[286])",Open@e3bf810,none,He-Wu Thm 3.2: n=133; p=7; m=2; j=1,,
@@ -21535,7 +21535,7 @@ N21533,"SDS(286,169,56,[286])",Open@e3bf810,none,He-Wu Thm 3.2: n=113; p=113; m=
 N21534,"SDS(286,175,10,[286])",Open@e3bf810,none,He-Wu Thm 3.2: n=165; p=3; m=2; j=1,,
 N21535,"SDS(286,180,12,[286])",Open@e3bf810,none,He-Wu Thm 3.2: n=168; p=2; m=11; j=5,,
 N21536,"SDS(286,195,38,[286])",Open@e3bf810,none,He-Wu Thm 3.2: n=157; p=157; m=2; j=1,,
-N21537,"SDS(286,196,96,[286])",Open@e3bf810,none,no channel of order 2 fixed by x->64x on Z143 (lifted lists; R93 Angle 1); OddFibreRows Part15,SignedDifferenceSets.OddFibreRows.n21537_not_hasSDS,
+N21537,"SDS(286,196,96,[286])",Open@e3bf810,none,no channel of order 2 fixed by x->64x on Z143 (lifted lists; R93 Angle 1); OddFibreRows Part15,SignedDifferenceSets.OddFibreRows.n21537_not_hasSDS,Z55
 N21538,"SDS(286,196,108,[286])",Open@e3bf810,none,He-Wu Thm 3.2: n=88; p=2; m=11; j=5,,
 N21539,"SDS(286,199,18,[286])",Open@e3bf810,none,He-Wu Thm 3.2: n=181; p=181; m=2; j=1,,
 N21540,"SDS(286,199,122,[286])",Open@e3bf810,none,He-Wu Thm 3.2: n=77; p=7; m=2; j=1,,
@@ -21543,9 +21543,9 @@ N21541,"SDS(286,199,130,[286])",Open@e3bf810,none,He-Wu Thm 3.2: n=69; p=3; m=2;
 N21542,"SDS(286,201,16,[286])",Open@e3bf810,none,He-Wu Thm 3.2: n=185; p=5; m=2; j=1,,
 N21543,"SDS(286,201,88,[286])",Open@e3bf810,none,He-Wu Thm 3.2: n=113; p=113; m=2; j=1,,
 N21544,"SDS(286,214,2,[286])",Open@e3bf810,none,He-Wu Thm 3.2: n=212; p=53; m=2; j=1,,
-N21545,"SDS(286,214,70,[286])",Open@e3bf810,none,no channel of order 2 fixed by x->16x on Z143 (lifted lists; R93 Angle 1); OddFibreRows Part04,SignedDifferenceSets.OddFibreRows.n21545_not_hasSDS,
+N21545,"SDS(286,214,70,[286])",Open@e3bf810,none,no channel of order 2 fixed by x->16x on Z143 (lifted lists; R93 Angle 1); OddFibreRows Part04,SignedDifferenceSets.OddFibreRows.n21545_not_hasSDS,Z55
 N21546,"SDS(286,216,24,[286])",Open@e3bf810,none,He-Wu Thm 3.2: n=192; p=3; m=2; j=1,,
-N21547,"SDS(286,216,72,[286])",Open@e3bf810,none,no channel of order 2 fixed by x->16x on Z143 (lifted lists; R93 Angle 1); OddFibreRows Part05,SignedDifferenceSets.OddFibreRows.n21547_not_hasSDS,
+N21547,"SDS(286,216,72,[286])",Open@e3bf810,none,no channel of order 2 fixed by x->16x on Z143 (lifted lists; R93 Angle 1); OddFibreRows Part05,SignedDifferenceSets.OddFibreRows.n21547_not_hasSDS,Z55
 N21548,"SDS(286,220,8,[286])",Open@e3bf810,none,He-Wu Thm 3.2: n=212; p=53; m=2; j=1,,
 N21549,"SDS(286,220,68,[286])",Open@e3bf810,none,He-Wu Thm 3.2: n=152; p=2; m=11; j=5,,
 N21550,"SDS(286,226,6,[286])",Open@e3bf810,none,He-Wu Thm 3.2: n=220; p=5; m=2; j=1,,
@@ -21760,7 +21760,7 @@ N21758,"SDS(288,102,2,[2,6,24])",Open@e3bf810,none,C13; SelfConjugacyRows part04
 N21759,"SDS(288,102,2,[2,12,12])",Open@e3bf810,none,C13; SelfConjugacyRows part04,SignedDifferenceSets.SelfConjugacyRows.part04_not_hasSDS,Z9
 N21760,"SDS(288,102,2,[2,144])",Open@e3bf810,none,"G2 round 3 (R87 Angles 2-3): contraction, three real channels (C10 lists) and two order-4 channels (Tan u = 4 lists, C82 on Delta/2 (Delta even by Ma's lemma, R87 E1)) on Z4 x Z2 x V admit no choice meeting the mod-8 coset sums; lean/SignedDifferenceSets/Z4Z2HalfRows/N21760/Row.lean",SignedDifferenceSets.Z4Z2HalfRows.n21760_not_hasSDS,
 N21761,"SDS(288,102,2,[3,96])",Open@e3bf810,none,C26 (parity of the halved coset sums); DescentRows chunk 2,SignedDifferenceSets.descentRows2_not_hasSDS,Z29
-N21762,"SDS(288,102,2,[4,72])",Open@e3bf810,none,"G2 angle 1 (R80): halving on ZMod 8 x V, the halved contraction on ZMod 4 x Grp [9] fixed by x -> 5x (C9, Q - t = 5^2) is empty; lean/SignedDifferenceSets/HalvingRows/Part10.lean",SignedDifferenceSets.HalvingRows.n21762_not_hasSDS,
+N21762,"SDS(288,102,2,[4,72])",Open@e3bf810,none,"G2 angle 1 (R80): halving on ZMod 8 x V, the halved contraction on ZMod 4 x Grp [9] fixed by x -> 5x (C9, Q - t = 5^2) is empty; lean/SignedDifferenceSets/HalvingRows/Part10.lean",SignedDifferenceSets.HalvingRows.n21762_not_hasSDS,Z55
 N21763,"SDS(288,102,2,[6,48])",Open@e3bf810,open,,,
 N21764,"SDS(288,102,2,[12,24])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part01.lean",SignedDifferenceSets.RuleERows.n21764_not_hasSDS,Z54
 N21765,"SDS(288,102,2,[288])",Open@e3bf810,none,C26 (parity of the halved coset sums); DescentRows chunk 2,SignedDifferenceSets.descentRows2_not_hasSDS,Z29
@@ -21872,7 +21872,7 @@ N21870,"SDS(288,148,48,[2,6,24])",Open@e3bf810,none,C13; SelfConjugacyRows part0
 N21871,"SDS(288,148,48,[2,12,12])",Open@e3bf810,none,C13; SelfConjugacyRows part04,SignedDifferenceSets.SelfConjugacyRows.part04_not_hasSDS,Z9
 N21872,"SDS(288,148,48,[2,144])",Open@e3bf810,none,"G2 round 3 (R87 Angles 2-3): contraction, three real channels (C10 lists) and two order-4 channels (Tan u = 4 lists, C82 on Delta/2 (Delta even by Ma's lemma, R87 E1)) on Z4 x Z2 x V admit no choice meeting the mod-8 coset sums; lean/SignedDifferenceSets/Z4Z2HalfRows/N21872/Row.lean",SignedDifferenceSets.Z4Z2HalfRows.n21872_not_hasSDS,
 N21873,"SDS(288,148,48,[3,96])",Open@e3bf810,none,C26 (halved row off the table); HalfRows Part09,SignedDifferenceSets.HalfRows.n21873_not_hasSDS,Z29
-N21874,"SDS(288,148,48,[4,72])",Open@e3bf810,none,"G2 angle 1 (R80): halving on ZMod 8 x V, the halved contraction on ZMod 4 x Grp [9] fixed by x -> 5x (C9, Q - t = 5^2) is empty; lean/SignedDifferenceSets/HalvingRows/Part08.lean",SignedDifferenceSets.HalvingRows.n21874_not_hasSDS,
+N21874,"SDS(288,148,48,[4,72])",Open@e3bf810,none,"G2 angle 1 (R80): halving on ZMod 8 x V, the halved contraction on ZMod 4 x Grp [9] fixed by x -> 5x (C9, Q - t = 5^2) is empty; lean/SignedDifferenceSets/HalvingRows/Part08.lean",SignedDifferenceSets.HalvingRows.n21874_not_hasSDS,Z55
 N21875,"SDS(288,148,48,[6,48])",Open@e3bf810,open,,,
 N21876,"SDS(288,148,48,[12,24])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part01.lean",SignedDifferenceSets.RuleERows.n21876_not_hasSDS,Z54
 N21877,"SDS(288,148,48,[288])",Open@e3bf810,none,C26 (halved row off the table); HalfRows Part09,SignedDifferenceSets.HalfRows.n21877_not_hasSDS,Z29
@@ -22054,7 +22054,7 @@ N22052,"SDS(288,200,100,[2,6,24])",Open@e3bf810,none,C13; SelfConjugacyRows part
 N22053,"SDS(288,200,100,[2,12,12])",Open@e3bf810,none,C13; SelfConjugacyRows part04,SignedDifferenceSets.SelfConjugacyRows.part04_not_hasSDS,Z9
 N22054,"SDS(288,200,100,[2,144])",Open@e3bf810,none,"G2 round 3 (R87 Angles 2-3): contraction, three real channels (C10 lists) and two order-4 channels (Tan u = 4 lists, C82 on Delta/2 (Delta even by Ma's lemma, R87 E1)) on Z4 x Z2 x V admit no choice meeting the mod-8 coset sums; lean/SignedDifferenceSets/Z4Z2HalfRows/N22054/Row.lean",SignedDifferenceSets.Z4Z2HalfRows.n22054_not_hasSDS,
 N22055,"SDS(288,200,100,[3,96])",Open@e3bf810,none,C26 (halved row off the table); HalfRows Part09,SignedDifferenceSets.HalfRows.n22055_not_hasSDS,Z29
-N22056,"SDS(288,200,100,[4,72])",Open@e3bf810,none,"G2 angle 1 (R80): halving on ZMod 8 x V, the halved contraction on ZMod 4 x Grp [9] fixed by x -> 5x (C9, Q - t = 5^2) is empty; lean/SignedDifferenceSets/HalvingRows/Part07.lean",SignedDifferenceSets.HalvingRows.n22056_not_hasSDS,
+N22056,"SDS(288,200,100,[4,72])",Open@e3bf810,none,"G2 angle 1 (R80): halving on ZMod 8 x V, the halved contraction on ZMod 4 x Grp [9] fixed by x -> 5x (C9, Q - t = 5^2) is empty; lean/SignedDifferenceSets/HalvingRows/Part07.lean",SignedDifferenceSets.HalvingRows.n22056_not_hasSDS,Z55
 N22057,"SDS(288,200,100,[6,48])",Open@e3bf810,open,,,
 N22058,"SDS(288,200,100,[12,24])",Open@e3bf810,none,"Rule E (R87; contrast round 3 Angle 3): G onto Z4 x Z8 x V, contraction to Z2 x Z2 x V even (two Ma steps), half rigid b + eps m [h] (C54), no (b, eps) in the box; lean/SignedDifferenceSets/RuleERows/Part01.lean",SignedDifferenceSets.RuleERows.n22058_not_hasSDS,Z54
 N22059,"SDS(288,200,100,[288])",Open@e3bf810,none,C26 (halved row off the table); HalfRows Part09,SignedDifferenceSets.HalfRows.n22059_not_hasSDS,Z29
@@ -23548,7 +23548,7 @@ N23546,"SDS(296,255,6,[2,2,74])",Open@e3bf810,none,He-Wu Thm 3.2: n=249; p=3; m=
 N23547,"SDS(296,255,6,[2,148])",Open@e3bf810,none,He-Wu Thm 3.2: n=249; p=3; m=2; j=1,,
 N23548,"SDS(296,255,6,[296])",Open@e3bf810,none,He-Wu Thm 3.2: n=249; p=3; m=2; j=1,,
 N23549,"SDS(296,256,60,[2,2,74])",Open@e3bf810,open,,,
-N23550,"SDS(296,256,60,[2,148])",Open@e3bf810,none,G2 angle 4 (R91): plain halving (C74 H) on a shape the generator skipped (V = 1 or quotient Z4); no p-fixed halved contraction; lean/SignedDifferenceSets/HalvingRows/Part13.lean,SignedDifferenceSets.HalvingRows.n23550_not_hasSDS,
+N23550,"SDS(296,256,60,[2,148])",Open@e3bf810,none,G2 angle 4 (R91): plain halving (C74 H) on a shape the generator skipped (V = 1 or quotient Z4); no p-fixed halved contraction; lean/SignedDifferenceSets/HalvingRows/Part13.lean,SignedDifferenceSets.HalvingRows.n23550_not_hasSDS,Z55
 N23551,"SDS(296,256,60,[296])",Open@e3bf810,none,C26 (halved row N5138); HalfRows Part09,SignedDifferenceSets.HalfRows.n23551_not_hasSDS,Z29
 N23552,"SDS(296,261,180,[2,2,74])",Open@e3bf810,none,C5; SelfConjugacyRows part04,SignedDifferenceSets.SelfConjugacyRows.part04_not_hasSDS,Z8
 N23553,"SDS(296,261,180,[2,148])",Open@e3bf810,none,C5; SelfConjugacyRows part04,SignedDifferenceSets.SelfConjugacyRows.part04_not_hasSDS,Z8
@@ -23578,7 +23578,7 @@ N23576,"SDS(296,281,248,[2,2,74])",Open@e3bf810,none,He-Wu Thm 3.2: n=33; p=3; m
 N23577,"SDS(296,281,248,[2,148])",Open@e3bf810,none,He-Wu Thm 3.2: n=33; p=3; m=2; j=1,,
 N23578,"SDS(296,281,248,[296])",Open@e3bf810,none,He-Wu Thm 3.2: n=33; p=3; m=2; j=1,,
 N23579,"SDS(296,284,88,[2,2,74])",Open@e3bf810,open,,,
-N23580,"SDS(296,284,88,[2,148])",Open@e3bf810,none,"G2 angle 4 (R91): halved join, r = 1 (p-fixed halved contraction and halved twist, |Z1| + |Zk| <= c: no pair); lean/SignedDifferenceSets/HalvedJoinRows/Part03.lean",SignedDifferenceSets.HalvedJoinRows.n23580_not_hasSDS,
+N23580,"SDS(296,284,88,[2,148])",Open@e3bf810,none,"G2 angle 4 (R91): halved join, r = 1 (p-fixed halved contraction and halved twist, |Z1| + |Zk| <= c: no pair); lean/SignedDifferenceSets/HalvedJoinRows/Part03.lean",SignedDifferenceSets.HalvedJoinRows.n23580_not_hasSDS,Z55
 N23581,"SDS(296,284,88,[296])",Open@e3bf810,none,C26 (halved row N5146); HalfRows Part09,SignedDifferenceSets.HalfRows.n23581_not_hasSDS,Z29
 N23582,"SDS(296,284,124,[2,2,74])",Open@e3bf810,none,He-Wu Thm 3.2: n=160; p=2; m=37; j=18,,
 N23583,"SDS(296,284,124,[2,148])",Open@e3bf810,none,He-Wu Thm 3.2: n=160; p=2; m=37; j=18,,
@@ -24763,7 +24763,7 @@ N24761,"SDS(304,106,10,[4,76])",Open@e3bf810,none,He-Wu Thm 3.2: n=96; p=2; m=19
 N24762,"SDS(304,106,10,[304])",Open@e3bf810,none,He-Wu Thm 3.2: n=96; p=2; m=19; j=9,,
 N24763,"SDS(304,114,14,[2,2,2,38])",Open@e3bf810,none,"G2 real level (R74, R80): contraction and three channels of order 2 on C2 x C2 x V, fixed lists (C10, Tan u = 2) admit no choice; lean/SignedDifferenceSets/KleinJoinRows/Part02.lean",SignedDifferenceSets.KleinJoinRows.n24763_not_hasSDS,
 N24764,"SDS(304,114,14,[2,2,76])",Open@e3bf810,none,"G2 real level (R74, R80): contraction and three channels of order 2 on C2 x C2 x V, fixed lists (C10, Tan u = 2) admit no choice; lean/SignedDifferenceSets/KleinJoinRows/Part02.lean",SignedDifferenceSets.KleinJoinRows.n24764_not_hasSDS,
-N24765,"SDS(304,114,14,[2,152])",Open@e3bf810,none,"G2 angle 1 (R80): halving on ZMod 8 x V, the halved contraction on ZMod 4 x Grp [19] fixed by x -> 5x (C9, Q - t = 5^2) is empty; lean/SignedDifferenceSets/HalvingRows/Part01.lean",SignedDifferenceSets.HalvingRows.n24765_not_hasSDS,
+N24765,"SDS(304,114,14,[2,152])",Open@e3bf810,none,"G2 angle 1 (R80): halving on ZMod 8 x V, the halved contraction on ZMod 4 x Grp [19] fixed by x -> 5x (C9, Q - t = 5^2) is empty; lean/SignedDifferenceSets/HalvingRows/Part01.lean",SignedDifferenceSets.HalvingRows.n24765_not_hasSDS,Z55
 N24766,"SDS(304,114,14,[4,76])",Open@e3bf810,none,"G2 real level (R74, R80): contraction and three channels of order 2 on C2 x C2 x V, fixed lists (C10, Tan u = 2) admit no choice; lean/SignedDifferenceSets/KleinJoinRows/Part02.lean",SignedDifferenceSets.KleinJoinRows.n24766_not_hasSDS,
 N24767,"SDS(304,114,14,[304])",Open@e3bf810,none,C26 (parity of the halved coset sums); DescentRows chunk 2,SignedDifferenceSets.descentRows2_not_hasSDS,Z29
 N24768,"SDS(304,117,36,[2,2,2,38])",Open@e3bf810,none,C5; SelfConjugacyRows part04,SignedDifferenceSets.SelfConjugacyRows.part04_not_hasSDS,Z8
@@ -24783,7 +24783,7 @@ N24781,"SDS(304,123,2,[4,76])",Open@e3bf810,none,"R83 L2 round-2 Angle 1 (cross-
 N24782,"SDS(304,123,2,[304])",Open@e3bf810,open,,,
 N24783,"SDS(304,124,24,[2,2,2,38])",Open@e3bf810,none,"G2 real level (R74, R80): contraction and three channels of order 2 on C2 x C2 x V, fixed lists (C10, Tan u = 2) admit no choice; lean/SignedDifferenceSets/KleinJoinRows/Part02.lean",SignedDifferenceSets.KleinJoinRows.n24783_not_hasSDS,
 N24784,"SDS(304,124,24,[2,2,76])",Open@e3bf810,none,"G2 real level (R74, R80): contraction and three channels of order 2 on C2 x C2 x V, fixed lists (C10, Tan u = 2) admit no choice; lean/SignedDifferenceSets/KleinJoinRows/Part03.lean",SignedDifferenceSets.KleinJoinRows.n24784_not_hasSDS,
-N24785,"SDS(304,124,24,[2,152])",Open@e3bf810,none,"G2 angle 1 (R80): halving on ZMod 8 x V, the halved contraction on ZMod 4 x Grp [19] fixed by x -> 5x (C9, Q - t = 5^2) is empty; lean/SignedDifferenceSets/HalvingRows/Part01.lean",SignedDifferenceSets.HalvingRows.n24785_not_hasSDS,
+N24785,"SDS(304,124,24,[2,152])",Open@e3bf810,none,"G2 angle 1 (R80): halving on ZMod 8 x V, the halved contraction on ZMod 4 x Grp [19] fixed by x -> 5x (C9, Q - t = 5^2) is empty; lean/SignedDifferenceSets/HalvingRows/Part01.lean",SignedDifferenceSets.HalvingRows.n24785_not_hasSDS,Z55
 N24786,"SDS(304,124,24,[4,76])",Open@e3bf810,none,"G2 real level (R74, R80): contraction and three channels of order 2 on C2 x C2 x V, fixed lists (C10, Tan u = 2) admit no choice; lean/SignedDifferenceSets/KleinJoinRows/Part03.lean",SignedDifferenceSets.KleinJoinRows.n24786_not_hasSDS,
 N24787,"SDS(304,124,24,[304])",Open@e3bf810,none,C26 (halved row off the table); HalfRows Part10,SignedDifferenceSets.HalfRows.n24787_not_hasSDS,Z29
 N24788,"SDS(304,124,44,[2,2,2,38])",Open@e3bf810,none,He-Wu Thm 3.2: n=80; p=5; m=2; j=1,,
@@ -24813,7 +24813,7 @@ N24811,"SDS(304,165,28,[4,76])",Open@e3bf810,none,He-Wu Thm 3.2: n=137; p=137; m
 N24812,"SDS(304,165,28,[304])",Open@e3bf810,none,He-Wu Thm 3.2: n=137; p=137; m=2; j=1,,
 N24813,"SDS(304,166,66,[2,2,2,38])",Open@e3bf810,none,"G2 real level (R74, R80): contraction and three channels of order 2 on C2 x C2 x V, fixed lists (C10, Tan u = 2) admit no choice; lean/SignedDifferenceSets/KleinJoinRows/Part03.lean",SignedDifferenceSets.KleinJoinRows.n24813_not_hasSDS,
 N24814,"SDS(304,166,66,[2,2,76])",Open@e3bf810,none,"G2 real level (R74, R80): contraction and three channels of order 2 on C2 x C2 x V, fixed lists (C10, Tan u = 2) admit no choice; lean/SignedDifferenceSets/KleinJoinRows/Part03.lean",SignedDifferenceSets.KleinJoinRows.n24814_not_hasSDS,
-N24815,"SDS(304,166,66,[2,152])",Open@e3bf810,none,"G2 angle 1 (R80): halving on ZMod 8 x V, the halved contraction on ZMod 4 x Grp [19] fixed by x -> 5x (C9, Q - t = 5^2) is empty; lean/SignedDifferenceSets/HalvingRows/Part01.lean",SignedDifferenceSets.HalvingRows.n24815_not_hasSDS,
+N24815,"SDS(304,166,66,[2,152])",Open@e3bf810,none,"G2 angle 1 (R80): halving on ZMod 8 x V, the halved contraction on ZMod 4 x Grp [19] fixed by x -> 5x (C9, Q - t = 5^2) is empty; lean/SignedDifferenceSets/HalvingRows/Part01.lean",SignedDifferenceSets.HalvingRows.n24815_not_hasSDS,Z55
 N24816,"SDS(304,166,66,[4,76])",Open@e3bf810,none,"G2 real level (R74, R80): contraction and three channels of order 2 on C2 x C2 x V, fixed lists (C10, Tan u = 2) admit no choice; lean/SignedDifferenceSets/KleinJoinRows/Part04.lean",SignedDifferenceSets.KleinJoinRows.n24816_not_hasSDS,
 N24817,"SDS(304,166,66,[304])",Open@e3bf810,none,C26 (parity of the halved coset sums); DescentRows chunk 2,SignedDifferenceSets.descentRows2_not_hasSDS,Z29
 N24818,"SDS(304,171,18,[2,2,2,38])",Open@e3bf810,none,He-Wu Thm 3.2: n=153; p=17; m=2; j=1,,
@@ -24838,7 +24838,7 @@ N24836,"SDS(304,181,20,[4,76])",Open@e3bf810,none,He-Wu Thm 3.2: n=161; p=7; m=2
 N24837,"SDS(304,181,20,[304])",Open@e3bf810,none,He-Wu Thm 3.2: n=161; p=7; m=2; j=1,,
 N24838,"SDS(304,186,86,[2,2,2,38])",Open@e3bf810,none,"G2 real level (R74, R80): contraction and three channels of order 2 on C2 x C2 x V, fixed lists (C10, Tan u = 2) admit no choice; lean/SignedDifferenceSets/KleinJoinRows/Part04.lean",SignedDifferenceSets.KleinJoinRows.n24838_not_hasSDS,
 N24839,"SDS(304,186,86,[2,2,76])",Open@e3bf810,none,"G2 real level (R74, R80): contraction and three channels of order 2 on C2 x C2 x V, fixed lists (C10, Tan u = 2) admit no choice; lean/SignedDifferenceSets/KleinJoinRows/Part04.lean",SignedDifferenceSets.KleinJoinRows.n24839_not_hasSDS,
-N24840,"SDS(304,186,86,[2,152])",Open@e3bf810,none,"G2 angle 1 (R80): halving on ZMod 8 x V, the halved contraction on ZMod 4 x Grp [19] fixed by x -> 5x (C9, Q - t = 5^2) is empty; lean/SignedDifferenceSets/HalvingRows/Part01.lean",SignedDifferenceSets.HalvingRows.n24840_not_hasSDS,
+N24840,"SDS(304,186,86,[2,152])",Open@e3bf810,none,"G2 angle 1 (R80): halving on ZMod 8 x V, the halved contraction on ZMod 4 x Grp [19] fixed by x -> 5x (C9, Q - t = 5^2) is empty; lean/SignedDifferenceSets/HalvingRows/Part01.lean",SignedDifferenceSets.HalvingRows.n24840_not_hasSDS,Z55
 N24841,"SDS(304,186,86,[4,76])",Open@e3bf810,none,"G2 real level (R74, R80): contraction and three channels of order 2 on C2 x C2 x V, fixed lists (C10, Tan u = 2) admit no choice; lean/SignedDifferenceSets/KleinJoinRows/Part04.lean",SignedDifferenceSets.KleinJoinRows.n24841_not_hasSDS,
 N24842,"SDS(304,186,86,[304])",Open@e3bf810,none,C26 (parity of the halved coset sums); DescentRows chunk 2,SignedDifferenceSets.descentRows2_not_hasSDS,Z29
 N24843,"SDS(304,193,16,[2,2,2,38])",Open@e3bf810,none,He-Wu Thm 3.2: n=177; p=3; m=2; j=1,,
@@ -25153,7 +25153,7 @@ N25151,"SDS(305,304,75,[305])",Open@e3bf810,none,He-Wu Thm 3.2: n=229; p=229; m=
 N25152,"SDS(305,304,170,[305])",Open@e3bf810,none,He-Wu Thm 3.2: n=134; p=2; m=5; j=2,,
 N25153,"SDS(306,60,8,[3,102])",Open@e3bf810,none,He-Wu Thm 3.2: n=52; p=13; m=2; j=1,,
 N25154,"SDS(306,60,8,[306])",Open@e3bf810,none,He-Wu Thm 3.2: n=52; p=13; m=2; j=1,,
-N25155,"SDS(306,66,2,[3,102])",Open@e3bf810,none,no channel of order 2 fixed by x->2x on Z3 x Z51 (lifted lists; R93 Angle 1); OddFibreRows Part03,SignedDifferenceSets.OddFibreRows.n25155_not_hasSDS,
+N25155,"SDS(306,66,2,[3,102])",Open@e3bf810,none,no channel of order 2 fixed by x->2x on Z3 x Z51 (lifted lists; R93 Angle 1); OddFibreRows Part03,SignedDifferenceSets.OddFibreRows.n25155_not_hasSDS,Z55
 N25156,"SDS(306,66,2,[306])",Open@e3bf810,none,no contraction on V: A7 (C10) with a generator of M; JoinCosetRows Part01,SignedDifferenceSets.JoinCosetRows.n25156_not_hasSDS,Z51
 N25157,"SDS(306,76,4,[3,102])",Open@e3bf810,none,He-Wu Thm 3.2: n=72; p=2; m=3; j=1,,
 N25158,"SDS(306,76,4,[306])",Open@e3bf810,none,He-Wu Thm 3.2: n=72; p=2; m=3; j=1,,
@@ -25161,8 +25161,8 @@ N25159,"SDS(306,86,10,[3,102])",Open@e3bf810,none,He-Wu Thm 3.2: n=76; p=19; m=2
 N25160,"SDS(306,86,10,[306])",Open@e3bf810,none,He-Wu Thm 3.2: n=76; p=19; m=2; j=1,,
 N25161,"SDS(306,86,14,[3,102])",Open@e3bf810,none,He-Wu Thm 3.2: n=72; p=2; m=3; j=1,,
 N25162,"SDS(306,86,14,[306])",Open@e3bf810,none,He-Wu Thm 3.2: n=72; p=2; m=3; j=1,,
-N25163,"SDS(306,106,6,[3,102])",Open@e3bf810,none,"R94 S5 (spike rule, P = Z17): every fibre even; then no T with TT* = 25 fixed by x->5x on V (the halved channel)",SignedDifferenceSets.SpikeRuleRows.n25163_not_hasSDS,
-N25164,"SDS(306,106,6,[306])",Open@e3bf810,none,"R94 S5 (spike rule, P = Z17): every fibre even; then no T with TT* = 25 fixed by x->5x on V (the halved channel)",SignedDifferenceSets.SpikeRuleRows.n25164_not_hasSDS,
+N25163,"SDS(306,106,6,[3,102])",Open@e3bf810,none,"R94 S5 (spike rule, P = Z17): every fibre even; then no T with TT* = 25 fixed by x->5x on V (the halved channel)",SignedDifferenceSets.SpikeRuleRows.n25163_not_hasSDS,Z55
+N25164,"SDS(306,106,6,[306])",Open@e3bf810,none,"R94 S5 (spike rule, P = Z17): every fibre even; then no T with TT* = 25 fixed by x->5x on V (the halved channel)",SignedDifferenceSets.SpikeRuleRows.n25164_not_hasSDS,Z55
 N25165,"SDS(306,109,28,[3,102])",Open@e3bf810,none,C20; EisensteinCharsRows 2,SignedDifferenceSets.eisensteinCharsRows2_not_hasSDS,Z19
 N25166,"SDS(306,109,28,[306])",Open@e3bf810,none,C21; MaRows part03,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03,Z24
 N25167,"SDS(306,119,2,[3,102])",Open@e3bf810,none,He-Wu Thm 3.2: n=117; p=13; m=2; j=1,,
@@ -25245,8 +25245,8 @@ N25243,"SDS(306,259,70,[3,102])",Open@e3bf810,none,He-Wu Thm 3.2: n=189; p=3; m=
 N25244,"SDS(306,259,70,[306])",Open@e3bf810,none,He-Wu Thm 3.2: n=189; p=3; m=2; j=1,,
 N25245,"SDS(306,260,188,[3,102])",Open@e3bf810,none,He-Wu Thm 3.2: n=72; p=2; m=3; j=1,,
 N25246,"SDS(306,260,188,[306])",Open@e3bf810,none,He-Wu Thm 3.2: n=72; p=2; m=3; j=1,,
-N25247,"SDS(306,264,8,[3,102])",Open@e3bf810,none,"R94 S5 (spike rule, P = Z17): every fibre even; then X/2 is SDS(153,68,4) on Z3 x Z51 = N5469 none",SignedDifferenceSets.SpikeRuleRows.n25247_not_hasSDS,
-N25248,"SDS(306,264,8,[306])",Open@e3bf810,none,no channel of order 2 fixed by x->2x on Z153 (lifted lists; R93 Angle 1); OddFibreRows Part06,SignedDifferenceSets.OddFibreRows.n25248_not_hasSDS,
+N25247,"SDS(306,264,8,[3,102])",Open@e3bf810,none,"R94 S5 (spike rule, P = Z17): every fibre even; then X/2 is SDS(153,68,4) on Z3 x Z51 = N5469 none",SignedDifferenceSets.SpikeRuleRows.n25247_not_hasSDS,Z55
+N25248,"SDS(306,264,8,[306])",Open@e3bf810,none,no channel of order 2 fixed by x->2x on Z153 (lifted lists; R93 Angle 1); OddFibreRows Part06,SignedDifferenceSets.OddFibreRows.n25248_not_hasSDS,Z55
 N25249,"SDS(306,264,120,[3,102])",Open@e3bf810,none,"S8' line budgets on a Z_3 x Z_3 Sylow part (R79): Ma's step (Ma.dvd_contract_sub, r = 1, p = 3) on two line classes gives coset sums 3 Delta, support <= 9 with parity, |Delta| = 2 => support <= 6; the counts u_j cannot meet k <= 8|W| + u1 - 2u2 + u3 and s <= 3(u1 + 2u2 + 3u3) (row check `excluded`); lean/SignedDifferenceSets/LineBudgetRows/Part00.lean",SignedDifferenceSets.LineBudgetRows.Part00.N25249.not_hasSDS,
 N25250,"SDS(306,264,120,[306])",Open@e3bf810,none,C21; MaRows part03,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03,Z24
 N25251,"SDS(306,266,58,[3,102])",Open@e3bf810,none,He-Wu Thm 3.2: n=208; p=13; m=2; j=1,,
@@ -25732,7 +25732,7 @@ N25730,"SDS(310,186,46,[310])",Open@e3bf810,none,He-Wu Thm 3.2: n=140; p=5; m=2;
 N25731,"SDS(310,195,94,[310])",Open@e3bf810,none,He-Wu Thm 3.2: n=101; p=101; m=2; j=1,,
 N25732,"SDS(310,208,4,[310])",Open@e3bf810,none,He-Wu Thm 3.2: n=204; p=3; m=2; j=1,,
 N25733,"SDS(310,210,134,[310])",Open@e3bf810,none,He-Wu Thm 3.2: n=76; p=19; m=2; j=1,,
-N25734,"SDS(310,214,18,[310])",Open@e3bf810,none,"the t-fixed contractions and channels of order 2 on Z155 (x->2x, lifted lists) do not join (R93 Angle 1, F1); OddFibreRows Part14",SignedDifferenceSets.OddFibreRows.n25734_not_hasSDS,
+N25734,"SDS(310,214,18,[310])",Open@e3bf810,none,"the t-fixed contractions and channels of order 2 on Z155 (x->2x, lifted lists) do not join (R93 Angle 1, F1); OddFibreRows Part14",SignedDifferenceSets.OddFibreRows.n25734_not_hasSDS,Z55
 N25735,"SDS(310,214,54,[310])",Open@e3bf810,none,He-Wu Thm 3.2: n=160; p=2; m=5; j=2,,
 N25736,"SDS(310,220,20,[310])",Open@e3bf810,none,He-Wu Thm 3.2: n=200; p=2; m=5; j=2,,
 N25737,"SDS(310,222,142,[310])",Open@e3bf810,none,He-Wu Thm 3.2: n=80; p=5; m=2; j=1,,
@@ -25754,7 +25754,7 @@ N25752,"SDS(310,255,146,[310])",Open@e3bf810,none,He-Wu Thm 3.2: n=109; p=109; m
 N25753,"SDS(310,256,116,[310])",Open@e3bf810,none,He-Wu Thm 3.2: n=140; p=5; m=2; j=1,,
 N25754,"SDS(310,258,22,[310])",Open@e3bf810,none,He-Wu Thm 3.2: n=236; p=59; m=2; j=1,,
 N25755,"SDS(310,261,12,[310])",Open@e3bf810,none,He-Wu Thm 3.2: n=249; p=3; m=2; j=1,,
-N25756,"SDS(310,262,6,[310])",Open@e3bf810,none,no channel of order 2 fixed by x->2x on Z155 (lifted lists; R93 Angle 1); OddFibreRows Part08,SignedDifferenceSets.OddFibreRows.n25756_not_hasSDS,
+N25756,"SDS(310,262,6,[310])",Open@e3bf810,none,no channel of order 2 fixed by x->2x on Z155 (lifted lists; R93 Angle 1); OddFibreRows Part08,SignedDifferenceSets.OddFibreRows.n25756_not_hasSDS,Z55
 N25757,"SDS(310,262,82,[310])",Open@e3bf810,none,He-Wu Thm 3.2: n=180; p=5; m=2; j=1,,
 N25758,"SDS(310,264,104,[310])",Open@e3bf810,none,He-Wu Thm 3.2: n=160; p=2; m=5; j=2,,
 N25759,"SDS(310,265,96,[310])",Open@e3bf810,none,C5; SelfConjugacyRows part05,SignedDifferenceSets.SelfConjugacyRows.part05_not_hasSDS,Z8
@@ -33148,7 +33148,7 @@ N33146,"SDS(350,192,16,[350])",Open@e3bf810,none,He-Wu Thm 3.2: n=176; p=11; m=2
 N33147,"SDS(350,194,38,[5,70])",Open@e3bf810,none,He-Wu Thm 3.2: n=156; p=3; m=2; j=1,,
 N33148,"SDS(350,194,38,[350])",Open@e3bf810,none,He-Wu Thm 3.2: n=156; p=3; m=2; j=1,,
 N33149,"SDS(350,198,54,[5,70])",Open@e3bf810,open,,,
-N33150,"SDS(350,198,54,[350])",Open@e3bf810,none,no channel of order 2 fixed by x->4x on Z175 (lifted lists; R93 Angle 1); OddFibreRows Part01,SignedDifferenceSets.OddFibreRows.n33150_not_hasSDS,
+N33150,"SDS(350,198,54,[350])",Open@e3bf810,none,no channel of order 2 fixed by x->4x on Z175 (lifted lists; R93 Angle 1); OddFibreRows Part01,SignedDifferenceSets.OddFibreRows.n33150_not_hasSDS,Z55
 N33151,"SDS(350,201,40,[5,70])",Open@e3bf810,none,He-Wu Thm 3.2: n=161; p=7; m=2; j=1,,
 N33152,"SDS(350,201,40,[350])",Open@e3bf810,none,He-Wu Thm 3.2: n=161; p=7; m=2; j=1,,
 N33153,"SDS(350,202,2,[5,70])",Open@e3bf810,none,He-Wu Thm 3.2: n=200; p=2; m=5; j=2,,
@@ -33802,7 +33802,7 @@ N33800,"SDS(352,108,8,[2,2,2,2,22])",Open@e3bf810,open,,,
 N33801,"SDS(352,108,8,[2,2,2,44])",Open@e3bf810,open,,,
 N33802,"SDS(352,108,8,[2,2,88])",Open@e3bf810,open,,,
 N33803,"SDS(352,108,8,[2,4,44])",Open@e3bf810,open,,,
-N33804,"SDS(352,108,8,[2,176])",Open@e3bf810,none,"G2 angle 1 (R80): halving on ZMod 16 x V, the halved contraction on ZMod 8 x Grp [11] fixed by x -> 5x (C9, Q - t = 5^2) is empty; lean/SignedDifferenceSets/HalvingRows/Part12.lean",SignedDifferenceSets.HalvingRows.n33804_not_hasSDS,
+N33804,"SDS(352,108,8,[2,176])",Open@e3bf810,none,"G2 angle 1 (R80): halving on ZMod 16 x V, the halved contraction on ZMod 8 x Grp [11] fixed by x -> 5x (C9, Q - t = 5^2) is empty; lean/SignedDifferenceSets/HalvingRows/Part12.lean",SignedDifferenceSets.HalvingRows.n33804_not_hasSDS,Z55
 N33805,"SDS(352,108,8,[4,88])",Open@e3bf810,open,,,
 N33806,"SDS(352,108,8,[352])",Open@e3bf810,none,"C35 (field descent along a chain); FieldDescentChainRows; also C26, halved row N7332 by I5 (OrbitRows); HalfRows OrbitCited",SignedDifferenceSets.fieldDescentChainRows_not_hasSDS,Z36
 N33807,"SDS(352,117,4,[2,2,2,2,22])",Open@e3bf810,none,He-Wu Thm 3.2: n=113; p=113; m=2; j=1,,
@@ -33858,7 +33858,7 @@ N33856,"SDS(352,142,42,[2,2,2,2,22])",Open@e3bf810,none,C13; SelfConjugacyRows p
 N33857,"SDS(352,142,42,[2,2,2,44])",Open@e3bf810,open,,,
 N33858,"SDS(352,142,42,[2,2,88])",Open@e3bf810,open,,,
 N33859,"SDS(352,142,42,[2,4,44])",Open@e3bf810,open,,,
-N33860,"SDS(352,142,42,[2,176])",Open@e3bf810,none,"G2 angle 1 (R80): halving on ZMod 16 x V, the halved contraction on ZMod 8 x Grp [11] fixed by x -> 5x (C9, Q - t = 5^2) is empty; lean/SignedDifferenceSets/HalvingRows/Part11.lean",SignedDifferenceSets.HalvingRows.n33860_not_hasSDS,
+N33860,"SDS(352,142,42,[2,176])",Open@e3bf810,none,"G2 angle 1 (R80): halving on ZMod 16 x V, the halved contraction on ZMod 8 x Grp [11] fixed by x -> 5x (C9, Q - t = 5^2) is empty; lean/SignedDifferenceSets/HalvingRows/Part11.lean",SignedDifferenceSets.HalvingRows.n33860_not_hasSDS,Z55
 N33861,"SDS(352,142,42,[4,88])",Open@e3bf810,open,,,
 N33862,"SDS(352,142,42,[352])",Open@e3bf810,none,C26 (parity of the halved coset sums); DescentRows chunk 3,SignedDifferenceSets.descentRows3_not_hasSDS,Z29
 N33863,"SDS(352,144,12,[2,2,2,2,22])",Open@e3bf810,none,He-Wu Thm 3.2: n=132; p=3; m=2; j=1,,
@@ -33935,7 +33935,7 @@ N33933,"SDS(352,198,98,[2,2,2,2,22])",Open@e3bf810,none,C13; SelfConjugacyRows p
 N33934,"SDS(352,198,98,[2,2,2,44])",Open@e3bf810,open,,,
 N33935,"SDS(352,198,98,[2,2,88])",Open@e3bf810,open,,,
 N33936,"SDS(352,198,98,[2,4,44])",Open@e3bf810,open,,,
-N33937,"SDS(352,198,98,[2,176])",Open@e3bf810,none,"G2 angle 1 (R80): halving on ZMod 16 x V, the halved contraction on ZMod 8 x Grp [11] fixed by x -> 5x (C9, Q - t = 5^2) is empty; lean/SignedDifferenceSets/HalvingRows/Part09.lean",SignedDifferenceSets.HalvingRows.n33937_not_hasSDS,
+N33937,"SDS(352,198,98,[2,176])",Open@e3bf810,none,"G2 angle 1 (R80): halving on ZMod 16 x V, the halved contraction on ZMod 8 x Grp [11] fixed by x -> 5x (C9, Q - t = 5^2) is empty; lean/SignedDifferenceSets/HalvingRows/Part09.lean",SignedDifferenceSets.HalvingRows.n33937_not_hasSDS,Z55
 N33938,"SDS(352,198,98,[4,88])",Open@e3bf810,open,,,
 N33939,"SDS(352,198,98,[352])",Open@e3bf810,none,C26 (parity of the halved coset sums); DescentRows chunk 3,SignedDifferenceSets.descentRows3_not_hasSDS,Z29
 N33940,"SDS(352,199,22,[2,2,2,2,22])",Open@e3bf810,none,He-Wu Thm 3.2: n=177; p=3; m=2; j=1,,
@@ -34061,7 +34061,7 @@ N34059,"SDS(352,250,150,[2,2,2,2,22])",Open@e3bf810,none,C13; SelfConjugacyRows 
 N34060,"SDS(352,250,150,[2,2,2,44])",Open@e3bf810,none,"G2 round 3 (R87 Angle 3 / Angle 1): contraction and seven channels of order 2 on C2^3 x V, fixed lists (C10, Tan u = 2) admit no choice meeting the mod-8 coset sums; lean/SignedDifferenceSets/Klein3Rows/Part02.lean",SignedDifferenceSets.Klein3Rows.n34060_not_hasSDS,
 N34061,"SDS(352,250,150,[2,2,88])",Open@e3bf810,none,"G2 round 3 (R87 Angle 3 / Angle 1): contraction and seven channels of order 2 on C2^3 x V, fixed lists (C10, Tan u = 2) admit no choice meeting the mod-8 coset sums; lean/SignedDifferenceSets/Klein3Rows/Part02.lean",SignedDifferenceSets.Klein3Rows.n34061_not_hasSDS,
 N34062,"SDS(352,250,150,[2,4,44])",Open@e3bf810,none,"G2 round 3 (R87 Angle 3 / Angle 1): contraction and seven channels of order 2 on C2^3 x V, fixed lists (C10, Tan u = 2) admit no choice meeting the mod-8 coset sums; lean/SignedDifferenceSets/Klein3Rows/Part02.lean",SignedDifferenceSets.Klein3Rows.n34062_not_hasSDS,
-N34063,"SDS(352,250,150,[2,176])",Open@e3bf810,none,"G2 angle 1 (R80): halving on ZMod 16 x V, the halved contraction on ZMod 8 x Grp [11] fixed by x -> 5x (C9, Q - t = 5^2) is empty; lean/SignedDifferenceSets/HalvingRows/Part06.lean",SignedDifferenceSets.HalvingRows.n34063_not_hasSDS,
+N34063,"SDS(352,250,150,[2,176])",Open@e3bf810,none,"G2 angle 1 (R80): halving on ZMod 16 x V, the halved contraction on ZMod 8 x Grp [11] fixed by x -> 5x (C9, Q - t = 5^2) is empty; lean/SignedDifferenceSets/HalvingRows/Part06.lean",SignedDifferenceSets.HalvingRows.n34063_not_hasSDS,Z55
 N34064,"SDS(352,250,150,[4,88])",Open@e3bf810,open,,,
 N34065,"SDS(352,250,150,[352])",Open@e3bf810,none,C26 (parity of the halved coset sums); DescentRows chunk 3,SignedDifferenceSets.descentRows3_not_hasSDS,Z29
 N34066,"SDS(352,256,60,[2,2,2,2,22])",Open@e3bf810,none,C5; SelfConjugacyRows part06,SignedDifferenceSets.SelfConjugacyRows.part06_not_hasSDS,Z8
@@ -38172,9 +38172,9 @@ N38170,"SDS(374,107,14,[374])",Open@e3bf810,none,He-Wu Thm 3.2: n=93; p=3; m=2; 
 N38171,"SDS(374,108,4,[374])",Open@e3bf810,none,He-Wu Thm 3.2: n=104; p=2; m=11; j=5,,
 N38172,"SDS(374,109,20,[374])",Open@e3bf810,none,He-Wu Thm 3.2: n=89; p=89; m=2; j=1,,
 N38173,"SDS(374,114,10,[374])",Open@e3bf810,none,He-Wu Thm 3.2: n=104; p=2; m=11; j=5,,
-N38174,"SDS(374,116,16,[374])",Open@e3bf810,none,no channel of order 2 fixed by x->4x on Z187 (lifted lists; R93 Angle 1); OddFibreRows Part01,SignedDifferenceSets.OddFibreRows.n38174_not_hasSDS,
+N38174,"SDS(374,116,16,[374])",Open@e3bf810,none,no channel of order 2 fixed by x->4x on Z187 (lifted lists; R93 Angle 1); OddFibreRows Part01,SignedDifferenceSets.OddFibreRows.n38174_not_hasSDS,Z55
 N38175,"SDS(374,148,12,[374])",Open@e3bf810,none,He-Wu Thm 3.2: n=136; p=2; m=11; j=5,,
-N38176,"SDS(374,152,8,[374])",Open@e3bf810,none,no channel of order 2 fixed by x->4x on Z187 (lifted lists; R93 Angle 1); OddFibreRows Part02,SignedDifferenceSets.OddFibreRows.n38176_not_hasSDS,
+N38176,"SDS(374,152,8,[374])",Open@e3bf810,none,no channel of order 2 fixed by x->4x on Z187 (lifted lists; R93 Angle 1); OddFibreRows Part02,SignedDifferenceSets.OddFibreRows.n38176_not_hasSDS,Z55
 N38177,"SDS(374,154,2,[374])",Open@e3bf810,none,He-Wu Thm 3.2: n=152; p=2; m=11; j=5,,
 N38178,"SDS(374,163,6,[374])",Open@e3bf810,none,He-Wu Thm 3.2: n=157; p=157; m=2; j=1,,
 N38179,"SDS(374,164,32,[374])",Open@e3bf810,none,He-Wu Thm 3.2: n=132; p=3; m=2; j=1,,
@@ -38212,7 +38212,7 @@ N38210,"SDS(374,285,12,[374])",Open@e3bf810,none,He-Wu Thm 3.2: n=273; p=3; m=2;
 N38211,"SDS(374,286,90,[374])",Open@e3bf810,none,C14; BoxRows part02,SignedDifferenceSets.BoxRows.part02_not_hasSDS,Z10
 N38212,"SDS(374,287,74,[374])",Open@e3bf810,none,He-Wu Thm 3.2: n=213; p=3; m=2; j=1,,
 N38213,"SDS(374,290,122,[374])",Open@e3bf810,none,He-Wu Thm 3.2: n=168; p=2; m=11; j=5,,
-N38214,"SDS(374,292,96,[374])",Open@e3bf810,none,no channel of order 2 fixed by x->4x on Z187 (lifted lists; R93 Angle 1); OddFibreRows Part02,SignedDifferenceSets.OddFibreRows.n38214_not_hasSDS,
+N38214,"SDS(374,292,96,[374])",Open@e3bf810,none,no channel of order 2 fixed by x->4x on Z187 (lifted lists; R93 Angle 1); OddFibreRows Part02,SignedDifferenceSets.OddFibreRows.n38214_not_hasSDS,Z55
 N38215,"SDS(374,298,146,[374])",Open@e3bf810,none,He-Wu Thm 3.2: n=152; p=2; m=11; j=5,,
 N38216,"SDS(374,300,88,[374])",Open@e3bf810,none,He-Wu Thm 3.2: n=212; p=53; m=2; j=1,,
 N38217,"SDS(374,302,26,[374])",Open@e3bf810,none,He-Wu Thm 3.2: n=276; p=3; m=2; j=1,,
@@ -39199,7 +39199,7 @@ N39197,"SDS(378,30,2,[3,126])",Open@e3bf810,none,He-Wu Thm 3.2: n=28; p=7; m=2; 
 N39198,"SDS(378,30,2,[378])",Open@e3bf810,none,He-Wu Thm 3.2: n=28; p=7; m=2; j=1,,
 N39199,"SDS(378,74,10,[3,3,42])",Open@e3bf810,open,,,
 N39200,"SDS(378,74,10,[3,126])",Open@e3bf810,open,,,
-N39201,"SDS(378,74,10,[378])",Open@e3bf810,none,"the t-fixed contractions and channels of order 2 on Z189 (x->2x, lifted lists) do not join (R93 Angle 1, F1); OddFibreRows Part13",SignedDifferenceSets.OddFibreRows.n39201_not_hasSDS,
+N39201,"SDS(378,74,10,[378])",Open@e3bf810,none,"the t-fixed contractions and channels of order 2 on Z189 (x->2x, lifted lists) do not join (R93 Angle 1, F1); OddFibreRows Part13",SignedDifferenceSets.OddFibreRows.n39201_not_hasSDS,Z55
 N39202,"SDS(378,87,2,[3,3,42])",Open@e3bf810,none,He-Wu Thm 3.2: n=85; p=5; m=2; j=1,,
 N39203,"SDS(378,87,2,[3,126])",Open@e3bf810,none,He-Wu Thm 3.2: n=85; p=5; m=2; j=1,,
 N39204,"SDS(378,87,2,[378])",Open@e3bf810,none,He-Wu Thm 3.2: n=85; p=5; m=2; j=1,,
@@ -47952,7 +47952,7 @@ N47950,"SDS(414,193,72,[414])",Open@e3bf810,none,C5; SelfConjugacyRows part09,Si
 N47951,"SDS(414,197,4,[3,138])",Open@e3bf810,none,He-Wu Thm 3.2: n=193; p=193; m=2; j=1,,
 N47952,"SDS(414,197,4,[414])",Open@e3bf810,none,He-Wu Thm 3.2: n=193; p=193; m=2; j=1,,
 N47953,"SDS(414,198,2,[3,138])",Open@e3bf810,open,,,
-N47954,"SDS(414,198,2,[414])",Open@e3bf810,none,no channel of order 2 fixed by x->4x on Z207 (lifted lists; R93 Angle 1); OddFibreRows Part07,SignedDifferenceSets.OddFibreRows.n47954_not_hasSDS,
+N47954,"SDS(414,198,2,[414])",Open@e3bf810,none,no channel of order 2 fixed by x->4x on Z207 (lifted lists; R93 Angle 1); OddFibreRows Part07,SignedDifferenceSets.OddFibreRows.n47954_not_hasSDS,Z55
 N47955,"SDS(414,198,54,[3,138])",Open@e3bf810,open,,,
 N47956,"SDS(414,198,54,[414])",Open@e3bf810,open,,,
 N47957,"SDS(414,203,86,[3,138])",Open@e3bf810,none,He-Wu Thm 3.2: n=117; p=13; m=2; j=1,,
@@ -48428,7 +48428,7 @@ N48426,"SDS(416,206,10,[2,2,2,2,26])",Open@e3bf810,none,C5; SelfConjugacyRows pa
 N48427,"SDS(416,206,10,[2,2,2,52])",Open@e3bf810,none,C5; SelfConjugacyRows part09,SignedDifferenceSets.SelfConjugacyRows.part09_not_hasSDS,Z8
 N48428,"SDS(416,206,10,[2,2,104])",Open@e3bf810,none,C13; SelfConjugacyRows part09,SignedDifferenceSets.SelfConjugacyRows.part09_not_hasSDS,Z9
 N48429,"SDS(416,206,10,[2,4,52])",Open@e3bf810,none,C13; SelfConjugacyRows part09,SignedDifferenceSets.SelfConjugacyRows.part09_not_hasSDS,Z9
-N48430,"SDS(416,206,10,[2,208])",Open@e3bf810,none,"G2 angle 1 (R80): halving on ZMod 16 x V, the halved contraction on ZMod 8 x Grp [13] fixed by x -> 7x (C9, Q - t = 7^2) is empty; lean/SignedDifferenceSets/HalvingRows/Part01.lean",SignedDifferenceSets.HalvingRows.n48430_not_hasSDS,
+N48430,"SDS(416,206,10,[2,208])",Open@e3bf810,none,"G2 angle 1 (R80): halving on ZMod 16 x V, the halved contraction on ZMod 8 x Grp [13] fixed by x -> 7x (C9, Q - t = 7^2) is empty; lean/SignedDifferenceSets/HalvingRows/Part01.lean",SignedDifferenceSets.HalvingRows.n48430_not_hasSDS,Z55
 N48431,"SDS(416,206,10,[4,104])",Open@e3bf810,none,C13; SelfConjugacyRows part09,SignedDifferenceSets.SelfConjugacyRows.part09_not_hasSDS,Z9
 N48432,"SDS(416,206,10,[416])",Open@e3bf810,none,C26 (parity of the halved coset sums); DescentRows chunk 3,SignedDifferenceSets.descentRows3_not_hasSDS,Z29
 N48433,"SDS(416,214,6,[2,2,2,2,26])",Open@e3bf810,none,He-Wu Thm 3.2: n=208; p=13; m=2; j=1,,
@@ -55114,7 +55114,7 @@ N55112,"SDS(442,85,4,[442])",Open@e3bf810,none,E10/E11; I13 (C9 for every n); Or
 N55113,"SDS(442,135,34,[442])",Open@e3bf810,none,He-Wu Thm 3.2: n=101; p=101; m=2; j=1,,
 N55114,"SDS(442,142,2,[442])",Open@e3bf810,none,He-Wu Thm 3.2: n=140; p=5; m=2; j=1,,
 N55115,"SDS(442,142,38,[442])",Open@e3bf810,none,He-Wu Thm 3.2: n=104; p=2; m=13; j=6,,
-N55116,"SDS(442,148,48,[442])",Open@e3bf810,none,"R94 S5 (spike rule, P = Z17): every fibre even; then 2|s| = 292 > k + lam = 196",SignedDifferenceSets.SpikeRuleRows.n55116_not_hasSDS,
+N55116,"SDS(442,148,48,[442])",Open@e3bf810,none,"R94 S5 (spike rule, P = Z17): every fibre even; then 2|s| = 292 > k + lam = 196",SignedDifferenceSets.SpikeRuleRows.n55116_not_hasSDS,Z55
 N55117,"SDS(442,151,50,[442])",Open@e3bf810,none,He-Wu Thm 3.2: n=101; p=101; m=2; j=1,,
 N55118,"SDS(442,162,18,[442])",Open@e3bf810,open,,,
 N55119,"SDS(442,163,6,[442])",Open@e3bf810,none,He-Wu Thm 3.2: n=157; p=157; m=2; j=1,,
@@ -55135,7 +55135,7 @@ N55133,"SDS(442,211,54,[442])",Open@e3bf810,none,He-Wu Thm 3.2: n=157; p=157; m=
 N55134,"SDS(442,214,10,[442])",Open@e3bf810,none,He-Wu Thm 3.2: n=204; p=3; m=2; j=1,,
 N55135,"SDS(442,214,62,[442])",Open@e3bf810,none,He-Wu Thm 3.2: n=152; p=2; m=13; j=6,,
 N55136,"SDS(442,226,14,[442])",Open@e3bf810,none,He-Wu Thm 3.2: n=212; p=53; m=2; j=1,,
-N55137,"SDS(442,226,30,[442])",Open@e3bf810,none,"R94 S5 (spike rule, P = Z17): every fibre even; then no T with TT* = 49 fixed by x->7x on V (the halved channel)",SignedDifferenceSets.SpikeRuleRows.n55137_not_hasSDS,
+N55137,"SDS(442,226,30,[442])",Open@e3bf810,none,"R94 S5 (spike rule, P = Z17): every fibre even; then no T with TT* = 49 fixed by x->7x on V (the halved channel)",SignedDifferenceSets.SpikeRuleRows.n55137_not_hasSDS,Z55
 N55138,"SDS(442,232,24,[442])",Open@e3bf810,none,He-Wu Thm 3.2: n=208; p=13; m=2; j=1,,
 N55139,"SDS(442,232,92,[442])",Open@e3bf810,none,He-Wu Thm 3.2: n=140; p=5; m=2; j=1,,
 N55140,"SDS(442,247,42,[442])",Open@e3bf810,none,He-Wu Thm 3.2: n=205; p=5; m=2; j=1,,
@@ -55167,7 +55167,7 @@ N55165,"SDS(442,333,12,[442])",Open@e3bf810,none,He-Wu Thm 3.2: n=321; p=3; m=2;
 N55166,"SDS(442,333,108,[442])",Open@e3bf810,none,C23; CompositeModulusRows chunk 3,SignedDifferenceSets.compositeModulusRows3_not_hasSDS,Z22
 N55167,"SDS(442,337,64,[442])",Open@e3bf810,none,He-Wu Thm 3.2: n=273; p=3; m=2; j=1,,
 N55168,"SDS(442,337,112,[442])",Open@e3bf810,open,,,
-N55169,"SDS(442,340,16,[442])",Open@e3bf810,none,"R94 S5 (spike rule, P = Z17): every fibre even; then no T with TT* = 81 fixed by x->3x on V (the halved channel)",SignedDifferenceSets.SpikeRuleRows.n55169_not_hasSDS,
+N55169,"SDS(442,340,16,[442])",Open@e3bf810,none,"R94 S5 (spike rule, P = Z17): every fibre even; then no T with TT* = 81 fixed by x->3x on V (the halved channel)",SignedDifferenceSets.SpikeRuleRows.n55169_not_hasSDS,Z55
 N55170,"SDS(442,340,76,[442])",Open@e3bf810,none,He-Wu Thm 3.2: n=264; p=2; m=13; j=6,,
 N55171,"SDS(442,343,2,[442])",Open@e3bf810,none,He-Wu Thm 3.2: n=341; p=11; m=2; j=1,,
 N55172,"SDS(442,343,18,[442])",Open@e3bf810,none,He-Wu Thm 3.2: n=325; p=13; m=2; j=1,,
@@ -60733,7 +60733,7 @@ N60731,"SDS(464,209,80,[4,116])",Open@e3bf810,none,He-Wu Thm 3.2: n=129; p=3; m=
 N60732,"SDS(464,209,80,[464])",Open@e3bf810,none,He-Wu Thm 3.2: n=129; p=3; m=2; j=1,,
 N60733,"SDS(464,218,22,[2,2,2,58])",Open@e3bf810,open,,,
 N60734,"SDS(464,218,22,[2,2,116])",Open@e3bf810,open,,,
-N60735,"SDS(464,218,22,[2,232])",Open@e3bf810,none,"G2 angle 1 (R80): halving on ZMod 8 x V, the halved contraction on ZMod 4 x Grp [29] fixed by x -> 7x (C9, Q - t = 7^2) is empty; lean/SignedDifferenceSets/HalvingRows/Part02.lean",SignedDifferenceSets.HalvingRows.n60735_not_hasSDS,
+N60735,"SDS(464,218,22,[2,232])",Open@e3bf810,none,"G2 angle 1 (R80): halving on ZMod 8 x V, the halved contraction on ZMod 4 x Grp [29] fixed by x -> 7x (C9, Q - t = 7^2) is empty; lean/SignedDifferenceSets/HalvingRows/Part02.lean",SignedDifferenceSets.HalvingRows.n60735_not_hasSDS,Z55
 N60736,"SDS(464,218,22,[4,116])",Open@e3bf810,open,,,
 N60737,"SDS(464,218,22,[464])",Open@e3bf810,none,C26 (parity of the halved coset sums); DescentRows chunk 4,SignedDifferenceSets.descentRows4_not_hasSDS,Z29
 N60738,"SDS(464,220,12,[2,2,2,58])",Open@e3bf810,none,He-Wu Thm 3.2: n=208; p=13; m=2; j=1,,
@@ -60748,7 +60748,7 @@ N60746,"SDS(464,230,2,[4,116])",Open@e3bf810,none,He-Wu Thm 3.2: n=228; p=3; m=2
 N60747,"SDS(464,230,2,[464])",Open@e3bf810,none,He-Wu Thm 3.2: n=228; p=3; m=2; j=1,,
 N60748,"SDS(464,232,36,[2,2,2,58])",Open@e3bf810,open,,,
 N60749,"SDS(464,232,36,[2,2,116])",Open@e3bf810,open,,,
-N60750,"SDS(464,232,36,[2,232])",Open@e3bf810,none,"G2 angle 1 (R80): halving on ZMod 8 x V, the halved contraction on ZMod 4 x Grp [29] fixed by x -> 7x (C9, Q - t = 7^2) is empty; lean/SignedDifferenceSets/HalvingRows/Part03.lean",SignedDifferenceSets.HalvingRows.n60750_not_hasSDS,
+N60750,"SDS(464,232,36,[2,232])",Open@e3bf810,none,"G2 angle 1 (R80): halving on ZMod 8 x V, the halved contraction on ZMod 4 x Grp [29] fixed by x -> 7x (C9, Q - t = 7^2) is empty; lean/SignedDifferenceSets/HalvingRows/Part03.lean",SignedDifferenceSets.HalvingRows.n60750_not_hasSDS,Z55
 N60751,"SDS(464,232,36,[4,116])",Open@e3bf810,open,,,
 N60752,"SDS(464,232,36,[464])",Open@e3bf810,open,,,
 N60753,"SDS(464,242,14,[2,2,2,58])",Open@e3bf810,none,He-Wu Thm 3.2: n=228; p=3; m=2; j=1,,
@@ -60893,7 +60893,7 @@ N60891,"SDS(464,318,186,[4,116])",Open@e3bf810,none,He-Wu Thm 3.2: n=132; p=3; m
 N60892,"SDS(464,318,186,[464])",Open@e3bf810,none,He-Wu Thm 3.2: n=132; p=3; m=2; j=1,,
 N60893,"SDS(464,326,130,[2,2,2,58])",Open@e3bf810,open,,,
 N60894,"SDS(464,326,130,[2,2,116])",Open@e3bf810,open,,,
-N60895,"SDS(464,326,130,[2,232])",Open@e3bf810,none,"G2 angle 1 (R80): halving on ZMod 8 x V, the halved contraction on ZMod 4 x Grp [29] fixed by x -> 7x (C9, Q - t = 7^2) is empty; lean/SignedDifferenceSets/HalvingRows/Part04.lean",SignedDifferenceSets.HalvingRows.n60895_not_hasSDS,
+N60895,"SDS(464,326,130,[2,232])",Open@e3bf810,none,"G2 angle 1 (R80): halving on ZMod 8 x V, the halved contraction on ZMod 4 x Grp [29] fixed by x -> 7x (C9, Q - t = 7^2) is empty; lean/SignedDifferenceSets/HalvingRows/Part04.lean",SignedDifferenceSets.HalvingRows.n60895_not_hasSDS,Z55
 N60896,"SDS(464,326,130,[4,116])",Open@e3bf810,open,,,
 N60897,"SDS(464,326,130,[464])",Open@e3bf810,none,C26 (parity of the halved coset sums); DescentRows chunk 4,SignedDifferenceSets.descentRows4_not_hasSDS,Z29
 N60898,"SDS(464,334,74,[2,2,2,58])",Open@e3bf810,none,He-Wu Thm 3.2: n=260; p=5; m=2; j=1,,
@@ -61078,7 +61078,7 @@ N61076,"SDS(464,435,42,[4,116])",Open@e3bf810,none,He-Wu Thm 3.2: n=393; p=3; m=
 N61077,"SDS(464,435,42,[464])",Open@e3bf810,none,He-Wu Thm 3.2: n=393; p=3; m=2; j=1,,
 N61078,"SDS(464,436,240,[2,2,2,58])",Open@e3bf810,open,,,
 N61079,"SDS(464,436,240,[2,2,116])",Open@e3bf810,open,,,
-N61080,"SDS(464,436,240,[2,232])",Open@e3bf810,none,"G2 angle 1 (R80): halving on ZMod 8 x V, the halved contraction on ZMod 4 x Grp [29] fixed by x -> 7x (C9, Q - t = 7^2) is empty; lean/SignedDifferenceSets/HalvingRows/Part05.lean",SignedDifferenceSets.HalvingRows.n61080_not_hasSDS,
+N61080,"SDS(464,436,240,[2,232])",Open@e3bf810,none,"G2 angle 1 (R80): halving on ZMod 8 x V, the halved contraction on ZMod 4 x Grp [29] fixed by x -> 7x (C9, Q - t = 7^2) is empty; lean/SignedDifferenceSets/HalvingRows/Part05.lean",SignedDifferenceSets.HalvingRows.n61080_not_hasSDS,Z55
 N61081,"SDS(464,436,240,[4,116])",Open@e3bf810,open,,,
 N61082,"SDS(464,436,240,[464])",Open@e3bf810,none,"C26, halved row N13357 by I5 (OrbitRows); HalfRows OrbitCited",SignedDifferenceSets.HalfRows.n61082_not_hasSDS,Z37
 N61083,"SDS(464,437,404,[2,2,2,58])",Open@e3bf810,none,He-Wu Thm 3.2: n=33; p=3; m=2; j=1,,
@@ -68008,7 +68008,7 @@ N68006,"SDS(490,228,32,[490])",Open@e3bf810,none,C21; MaRows part06,SignedDiffer
 N68007,"SDS(490,232,28,[7,70])",Open@e3bf810,none,He-Wu Thm 3.2: n=204; p=3; m=2; j=1,,
 N68008,"SDS(490,232,28,[490])",Open@e3bf810,none,He-Wu Thm 3.2: n=204; p=3; m=2; j=1,,
 N68009,"SDS(490,232,88,[7,70])",Open@e3bf810,open,,,
-N68010,"SDS(490,232,88,[490])",Open@e3bf810,none,no channel of order 2 fixed by x->4x on Z245 (lifted lists; R93 Angle 1); OddFibreRows Part03,SignedDifferenceSets.OddFibreRows.n68010_not_hasSDS,
+N68010,"SDS(490,232,88,[490])",Open@e3bf810,none,no channel of order 2 fixed by x->4x on Z245 (lifted lists; R93 Angle 1); OddFibreRows Part03,SignedDifferenceSets.OddFibreRows.n68010_not_hasSDS,Z55
 N68011,"SDS(490,237,68,[7,70])",Open@e3bf810,none,C5; SelfConjugacyRows part12,SignedDifferenceSets.SelfConjugacyRows.part12_not_hasSDS,Z8
 N68012,"SDS(490,237,68,[490])",Open@e3bf810,none,C5; SelfConjugacyRows part12,SignedDifferenceSets.SelfConjugacyRows.part12_not_hasSDS,Z8
 N68013,"SDS(490,244,48,[7,70])",Open@e3bf810,open,,,
@@ -68903,7 +68903,7 @@ N68901,"SDS(494,339,30,[494])",Open@e3bf810,none,He-Wu Thm 3.2: n=309; p=3; m=2;
 N68902,"SDS(494,339,102,[494])",Open@e3bf810,none,He-Wu Thm 3.2: n=237; p=3; m=2; j=1,,
 N68903,"SDS(494,341,20,[494])",Open@e3bf810,none,He-Wu Thm 3.2: n=321; p=3; m=2; j=1,,
 N68904,"SDS(494,341,188,[494])",Open@e3bf810,none,He-Wu Thm 3.2: n=153; p=17; m=2; j=1,,
-N68905,"SDS(494,342,18,[494])",Open@e3bf810,none,"R94 S5 (spike rule, P = Z19): every fibre even; then no T with TT* = 81 fixed by x->3x on V (the halved channel)",SignedDifferenceSets.SpikeRuleRows.n68905_not_hasSDS,
+N68905,"SDS(494,342,18,[494])",Open@e3bf810,none,"R94 S5 (spike rule, P = Z19): every fibre even; then no T with TT* = 81 fixed by x->3x on V (the halved channel)",SignedDifferenceSets.SpikeRuleRows.n68905_not_hasSDS,Z55
 N68906,"SDS(494,349,60,[494])",Open@e3bf810,none,C14; BoxRows part03,SignedDifferenceSets.BoxRows.part03_not_hasSDS,Z10
 N68907,"SDS(494,353,32,[494])",Open@e3bf810,none,He-Wu Thm 3.2: n=321; p=3; m=2; j=1,,
 N68908,"SDS(494,355,78,[494])",Open@e3bf810,none,He-Wu Thm 3.2: n=277; p=277; m=2; j=1,,
