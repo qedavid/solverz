@@ -100,3 +100,4 @@ The refuter's reports that statuses here rest on, oldest first.
 | [R95](R95.md) | Credit check: C25, C48, C50, C57, C68, C69, C73, C86, C92, C97, K3 | FLAWED (credit records; no math broken) | 2026-11-25 |
 | [R96](R96.md) | Credit check of everything ours (20 batches) | K 2, S 34, P 36, N 11; 23 credit lines corrected | 2026-11-25 |
 | [R97](R97.md) | Review of the drafted Solution proposals B1–B44 | FLAWED (text, not data); unreviewed rows in B9, B10, B16, B29 | 2026-11-26 |
+| [R98](R98.md) | Rows without a row-level review: C62, C56, C64, C80 (212 rows) | SURVIVES (211 reproduced; N70039 pending) | 2026-11-26 |
