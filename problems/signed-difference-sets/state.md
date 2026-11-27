@@ -60,8 +60,7 @@ Tan's Thm 3.4 for u ≥ 3, 336 H139 rows, weeks; the order-2 join for |U| ≥ 4,
   at once and the watchdog kills a build when free RAM drops under 4 GB (MFRows Part03, SetRows Part02, JoinCosetRows Part08).
 
 **Running (2026-11-20, resumed 12:20).**
-- 2026-11-27: P2 completeness audit (refuter; every claim, Z, object, correction, understanding point mapped to the paper) -> scratch/p2-audit/completeness.md.
-- 2026-11-27: P2 senior-referee read (refuter; main results, examples, discussion, balance) -> scratch/p2-audit/referee.md.
+- Done 2026-11-27: P2 completeness audit (FLAWED: credits, doubling, open-case analysis missing) and referee read (restructure: headline theorems, tiered §3, existence side, open-case typology); both in scratch/p2-audit/, to go through with the user.
 - Side line done 2026-11-27: R104 (NL family open from m = 7; m = 6 Kohnert 2007), O33 Lean-checked (`O33.hasSDS`, XorCube method, 8 s); candidate topic after P2.
 - 2026-11-27: reach agent (27 mirrored A/B criteria rerun + 8 new scans with exists-row controls), output `scratch/reach/reach.tsv`, `report.md` (classification done: `scratch/reach/classification.md`).
 - Lean agents (briefs `scratch/w19/<name>-brief.md`, shared rules `scratch/w19/common.md`, progress `scratch/w19/<name>-progress.md`,
