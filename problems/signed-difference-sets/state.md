@@ -60,6 +60,7 @@ Tan's Thm 3.4 for u ≥ 3, 336 H139 rows, weeks; the order-2 join for |U| ≥ 4,
   at once and the watchdog kills a build when free RAM drops under 4 GB (MFRows Part03, SetRows Part02, JoinCosetRows Part08).
 
 **Running (2026-11-20, resumed 12:20).**
+- 2026-11-27: Lean agent formalizing C18 and C30 (RDS definition, R − H iff q = (n+1)², the four signed combinations), notes `scratch/lean-c18-c30/progress.md`; then a refuter pass, root import, C18/C30 to verified. The user: nothing is called a construction or known in P2 unless Lean checked it.
 - Lean agents (briefs `scratch/w19/<name>-brief.md`, shared rules `scratch/w19/common.md`, progress `scratch/w19/<name>-progress.md`,
   settle lines `scratch/w19/settle-<name>.tsv`):
   J `f3b` (from 14:55; reported 17:55: C61 proved, N27087 and N27091 ready, 15 rows building in its chain `scratch/w19/f3b/chain.sh`, then `AxF3bFinal.lean` and `f3b/settle.py Part01 Part02 Part03 Part06`; long list N8843, N8847, N41239, N9050; N38249 not started); next slot after J: H135 Ma tower (R63: 9 rows, n′ = 1 rows tiny with the one-outlier lemma); F `f3` finished 14:50 (C57 verified, 13 rows settled),
