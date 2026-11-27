@@ -1,7 +1,7 @@
 \section{Constructions}\label{sec:constructions}
 
 We settle \ourExists{} cases by exhibiting a set; Lean checks each one by evaluating the definition (Section~\ref{sec:method}). We call a
-method a \emph{construction} only where Lean proves it as a general theorem; for every other set we say how it was found.
+method a \emph{construction} only where Lean proves it as a general theorem, as for Theorems~\ref{thm:pds}, \ref{thm:rdsminus} and \ref{thm:rdscomb}; for every other set we say how it was found.
 
 \subsection{General constructions}
 
@@ -11,9 +11,48 @@ $P-[0]$. This is the step in He and Wu's Theorem~5.3~\cite{he-wu}; applied to pa
 \zrows{Z14} of our sets.
 \end{example}
 
-\todo{C18 and C30 as theorems, in the form the Lean agent proves (scratch/lean-c18-c30): R - H from an affine relative difference set
-(\zrows{Z21} set, Bose's RDS projected to $\mathbb{Z}_{300}$), and the signed combinations R - N, G - R - N, G - 2R - N, G - R - 2N
-(\zrows{Z23} sets)}
+A \emph{relative difference set} $R\subseteq G$ with parameters $(m,n,k,\lambda)$ relative to a subgroup $N$ of order $n$, $|G| = mn$, $|R| = k$, has
+every element outside $N$ as a difference of two elements of $R$ exactly $\lambda$ times and no nonzero element of $N$; equivalently
+$RR^{(-1)} = k+\lambda(G-N)$~\cite[\S1.1]{pott}. It is \emph{affine} if $(m,n,k,\lambda) = (q+1,n,q,(q-1)/n)$ and \emph{semiregular} if
+$(m,n,k,\lambda) = (n^2,n,n^2,n)$. For sets $X$ we write $X$ for their sum in $\mathbb{Z}[G]$, so that $G-R-N$, say, is the map that is $1$ off
+$R\cup N$, and so on.
+
+\begin{theorem}\label{thm:rdsminus} % C18
+Let $R$ be an affine relative difference set in $G$ relative to $N$, with $|N| = n\ge2$, $q>0$ and $R\cap N = \emptyset$. Then $R-N$ is a signed
+difference set if and only if $q = (n+1)^2$, and then its parameters are $\bigl(n((n+1)^2+1),\ (n+1)^2+n,\ n\bigr)$.
+\end{theorem}
+
+\begin{proof}
+An affine $R$ missing $N$ meets every other coset of $N$ once, so $RN = G-N$; also $NN^{(-1)} = nN$ and $q = n\lambda+1$. Hence
+\[
+  (R-N)(R-N)^{(-1)} = q+\lambda(G-N)-2(G-N)+nN = q+(\lambda-2)(G-N)+nN ,
+\]
+which is constant off $0$ exactly when $\lambda-2 = n$, that is $q = n(n+2)+1 = (n+1)^2$. Its values lie in $\{0,\pm1\}$ because $R\cap N = \emptyset$.
+\end{proof}
+
+Bose's affine relative difference sets, the elements of trace $1$ in $\mathrm{GF}(q^2)^\times$ projected to a cyclic group~\cite[Thm.~2.2.12]{pott},
+satisfy the hypotheses for every prime power $n+1$; with $n = 6$ this gives our $(300,55,6)$ set in $\mathbb{Z}_{300}$, which Lean also checks
+directly. The existence of Bose's sets for all $n$ is cited, not formalized.
+
+\begin{theorem}\label{thm:rdscomb} % C30
+Let $R$ be a relative difference set in $G$ relative to $N$, $|N| = n$.
+\begin{enumerate}
+\item If $R$ is semiregular with $R\cap N = \{0\}$, then $R-N$ is a signed difference set with parameters $(n^3,\ n^2+n-2,\ n-2)$, and $G-R-N$ one
+  with parameters $(n^3,\ n^3-n^2-n+2,\ n^3-2n^2-n+2)$.
+\item If $R$ is affine with $R\cap N = \emptyset$ and $q>0$, then $G-2R-N$ is a signed difference set with parameters $(n(q+1),\ nq,\ q(n-4))$ when
+  $4q = (n-2)^2$, and $G-R-2N$ one with parameters $(n(q+1),\ n(q+1)-q,\ n(q+1)-2q)$ when $q = (2n-1)^2$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Each set is $aG+bR+cN$ with values in $\{0,\pm1\}$, and its autocorrelation follows from $RR^{(-1)} = |R|+\lambda(G-N)$, $NN^{(-1)} = nN$,
+$GX = |X|G$, and $RN = G$ in the semiregular case ($R$ meets every coset of $N$ once) or $RN = G-N$ in the affine case. The coefficients of $G-N$ and
+of $N\setminus\{0\}$ agree exactly under the stated conditions.
+\end{proof}
+
+Part~1 at $n = 5$ gives He and Wu's $(125,28,3)$ set~\cite[Thm.~5.6]{he-wu}, and several members of these families are in Gordon's
+paper~\cite{gordon} and repository; the families as stated are ours. In part~2 the condition $4q = (n-2)^2$ forces $n\equiv0\pmod 4$. The two theorems
+give \zrows{Z21} and \zrows{Z23} of our sets.
 
 \subsection{Sets found by search}
 
@@ -35,7 +74,7 @@ He, Chen and Ge's product construction~\cite[Thm.~4.1]{hcg} at $m = 1$, outside 
 Search with a prescribed automorphism group (multiplier orbits) & $\zrows{Z13}+\zrows{Z20}$\\
 Octic cyclotomic classes of $\mathrm{GF}(361)$ & \zrows{Z7}\\
 From partial difference sets (Example~\ref{ex:pds}) & \zrows{Z14}\\
-From relative difference sets (C18, C30) & $\zrows{Z21}+\zrows{Z23}$\\
+From relative difference sets (Theorems~\ref{thm:rdsminus}, \ref{thm:rdscomb}) & $\zrows{Z21}+\zrows{Z23}$\\
 Transfer through a cyclic quotient from sets on $\mathbb{Z}_7\times\mathbb{Z}_{49}$ & \zrows{Z34}\\
 Cyclotomy on products of fields, semilinear cyclotomy, and transported constructions & \zrows{Z49}\\
 Searches of 2026-11-15/17: transfers through cyclic quotients, orbit sets from the spectrum, norm-equation lists with a spectral decision,
