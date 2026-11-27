@@ -60,7 +60,8 @@ Tan's Thm 3.4 for u ≥ 3, 336 H139 rows, weeks; the order-2 join for |U| ≥ 4,
   at once and the watchdog kills a build when free RAM drops under 4 GB (MFRows Part03, SetRows Part02, JoinCosetRows Part08).
 
 **Running (2026-11-20, resumed 12:20).**
-- 2026-11-27: agent classifying every nonexistence criterion for P2's reach column (A closed-form / B small check / C search; script, validation, cost), output `scratch/reach/classification.md`; read-only. Then the user decides what to compute.
+- 2026-11-27: reach agent (27 mirrored A/B criteria rerun + 8 new scans with exists-row controls), output `scratch/reach/reach.tsv`, `report.md` (classification done: `scratch/reach/classification.md`).
+- 2026-11-27: Lean experiment on O33 (4096, 2146, 1122) in Z2^12 (NL_64(33) PDS), notes `scratch/o33-lean/progress.md`; stops with measurements if it does not fit.
 - Lean agents (briefs `scratch/w19/<name>-brief.md`, shared rules `scratch/w19/common.md`, progress `scratch/w19/<name>-progress.md`,
   settle lines `scratch/w19/settle-<name>.tsv`):
   J `f3b` (from 14:55; reported 17:55: C61 proved, N27087 and N27091 ready, 15 rows building in its chain `scratch/w19/f3b/chain.sh`, then `AxF3bFinal.lean` and `f3b/settle.py Part01 Part02 Part03 Part06`; long list N8843, N8847, N41239, N9050; N38249 not started); next slot after J: H135 Ma tower (R63: 9 rows, n′ = 1 rows tiny with the one-outlier lemma); F `f3` finished 14:50 (C57 verified, 13 rows settled),
