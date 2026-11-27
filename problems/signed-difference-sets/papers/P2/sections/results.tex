@@ -805,7 +805,100 @@ Section~\ref{sec:method}). The ingredients are Turyn's, Ma's and Iiams--Liebler-
 
 \subsection{Channels and joins}\label{sec:res-channels}
 
-\todo{C88 (signed Arasu--Ma), C84, C80, C90, C102, C98, C99, C100}
+\begin{theorem}[for $\lambda = 0$: Arasu and Ma~{\cite[Lemma~3.2, Thm.~3.1]{arasu-ma01}}]\label{thm:signedam} % C88
+Let $D$ be a signed difference set on $\mathbb{Z}_m$, $m = pw$ with $p$ an odd prime, $p\nmid w$, $n = p^e$ with $n/p\equiv3\pmod4$, and $t$ a primitive root
+modulo $p$ with $t\equiv1\pmod w$. Identify $\mathbb{Z}_m = \mathbb{Z}_p\times\mathbb{Z}_w$. Then a translate $f$ of $D$ has the form $f(i,y) = A(y)$ for $i\neq0$
+and $f(0,y) = A(y)+X_0(y)$, where $|X_0|\le2$, $X_0$ has autocorrelation $n[g=0]$ on $\mathbb{Z}_w$, and $p\sum_yA(y)^2+2\sum_yA(y)X_0(y) = \lambda$.
+In particular, if $p\ge10$, then $\lambda\ge 2n-2w$.
+\end{theorem}
+
+\begin{proof}
+As in the proof of Theorem~\ref{thm:intchannel}, Tan's theorem at prime-power order gives $\chi_{ut}(D) = \varepsilon\zeta^{uk'}\chi_u(D)$; a translate removes
+the part of $k'$ in $\{pz = 0\}$, and a sign $-1$, or a remaining twist seen as $-1$ on a class of elements of order dividing $4$, would give
+$n = p(A^2+B^2)$, which $n/p\equiv3\pmod4$ excludes. So a translate $f$ satisfies $f(tx) = f(x)$, and $t$ acts as a primitive root on $\mathbb{Z}_p$ and
+trivially on $\mathbb{Z}_w$, which gives the form. Then $f = \mathbb{Z}_p\otimes A + [0]\otimes X_0$, so every character nontrivial on $\mathbb{Z}_p$ takes the
+value of $X_0$, and $X_0$ has autocorrelation $n[g=0]$; $|X_0|\le2$ as $A$ and $A+X_0$ lie in $\{0,\pm1\}$. The autocorrelation of $f$ at $(1,0)$ is
+$\sum_y\bigl((p-2)A^2+2A(A+X_0)\bigr) = \lambda$. Each point contributes $(p-2)A^2+2A(A+X_0)\ge 2X_0^2-2$ when $p\ge10$ (if $A = 0$, then
+$X_0^2\le1$; if $A = \pm1$, the left side is at least $p-4\ge6$), and $\sum X_0^2 = n$.
+\end{proof}
+
+For $\lambda = 0$ this is Arasu and Ma's structure; the sign step for $n/p\equiv3\pmod4$, the count and the signed form are ours. A translate of $X_0$ is fixed
+by $p$ (Theorem~\ref{thm:mcfarland}), and a search over such $X_0$ finds none in \zrows{Z94} cases.
+
+\begin{theorem}\label{thm:dichotomy} % C84
+Let $D$ be a signed difference set, $\psi\colon G\to\mathbb{Z}_p\times\mathbb{Z}_r$ surjective with $p$, $r$ primes, $F$ the contraction along $\psi$ and $F_V$ its
+contraction to $\mathbb{Z}_r$. Let $t\equiv1\pmod p$, $t\not\equiv1\pmod r$, satisfy Tan's condition (Theorem~\ref{thm:tan}) and be a multiplier of $F_V$ in the
+sense of Theorem~\ref{thm:mcfarland}. Then either a translate of $F$ is fixed by $t$, or $F_V$ is constant modulo $p$, and in the second case $p^2\mid n$.
+\end{theorem}
+
+\begin{proof}
+Tan's theorem for the channel along $\mathbb{Z}_p$ gives $F(a,tw) = F(a,w-g')+C(w)$ with $C$ independent of $a$; summing over $a$,
+$F_V(tw) = F_V(w-g')+pC(w)$. Theorem~\ref{thm:mcfarland} gives $F_V(tw) = F_V(w-g'')$. If $g' = g''$, then $C = 0$, and as at the end of the proof of
+Lemma~\ref{lem:pointmass} a translate of $F$ is fixed by $t$. Otherwise $F_V(w-g')\equiv F_V(w-g'')\pmod p$ for all $w$, and $g'-g''$ generates $\mathbb{Z}_r$,
+so $F_V$ is constant modulo $p$. Then $\chi(F_V)\in p\,\mathbb{Z}[\zeta_r]$ for $\chi\neq1$, and $|\chi(F_V)|^2 = n$ gives $p^2\mid n$.
+\end{proof}
+
+Each case is closed by a search (Section~\ref{sec:method}); the dichotomy is ours, built on~\cite[Thm.~3.4]{tan} and Theorem~\ref{thm:mcfarland}. It settles
+\zrows{Z93} cases.
+
+\subsubsection*{Joins}
+
+For a surjection $G\to E\times V$ with $E$ an elementary abelian $2$-group and a character $\tau$ of $E$, let $X_\tau$ be the contraction to $V$ twisted by
+$\tau$ (so $X_1$ is the contraction). Fourier inversion on $E$ gives
+\begin{equation}\label{eq:join}
+  \sum_\tau\tau(e)\,X_\tau(h) = |E|\,a(e,h)\qquad(e\in E,\ h\in V),
+\end{equation}
+where $a$ is the contraction to $E\times V$, and each $X_\tau$ with $\tau\neq1$ has autocorrelation $n[g=0]$; when $\gcd(|V|,n) = 1$, Tan's theorem fixes a
+translate of each $X_\tau$ by the multipliers, and Theorem~\ref{thm:mcfarland} fixes one of $X_1$. Each $X_\tau$ then lies in a finite list, and a case dies
+when no choice from the lists, with independent translates, satisfies~\eqref{eq:join} with $|a|\le c$. This \emph{join} is Iiams, Liebler and Smith's
+inversion (Theorem~\ref{thm:ils}) with Tan's channels; we use it in five forms, all ours as complete tests:
+\begin{itemize}
+\item $|E| = 2$ (\zrows{Z99} cases); % C102
+\item $E = \mathbb{Z}_2^2$, with Ma's lemma modulo $4$ (\zrows{Z88} cases); % C74 (K)
+\item $E = \mathbb{Z}_2^3$ with all eight characters, and its analogue on $\mathbb{Z}_4\times\mathbb{Z}_2$ with two characters of order $4$ (\zrows{Z95} cases);
+  Tan~\cite[Thm.~4.3]{tan26} treats the kernel $\mathbb{Z}_4$; % C90
+\item the \emph{halved join}: on $G/\langle g'\rangle$ for an element $g'$ of order $2$, every Walsh component of $D$ is a halved vector
+  (Theorem~\ref{thm:halving}) fixed by $p$, and the components are coupled pointwise (\zrows{Z70} cases); % C98
+\item the \emph{odd-fibre split} on $\mathbb{Z}_2\times V$: the contraction and the twist must lift fibre by fibre, and if no channel of order $2$ is admissible
+  there is nothing to lift (\zrows{Z71} cases). % C99
+\end{itemize}
+For the halved join the halving is~\cite[Lemma~6.2]{schmidt-smith}; for the odd-fibre split the even branch is the Type~II construction of
+Arasu, Leung, Ma, Nabavi and Ray-Chaudhuri~\cite{almnr} for $\lambda = 0$ and~\cite[Thm.~3.1]{tan26}.
+
+\begin{proposition}\label{prop:twoadic} % C80
+Let $Y$ be an integer function on $U\times\mathbb{Z}_r$, $U$ a $2$-group on which $x\mapsto qx$ is $x\mapsto-x$, with autocorrelation $q^2[g=0]+\mu$, $q$ a prime,
+$\gcd(|U|r,q) = 1$, and some odd $e$ with $q^e\equiv1\pmod r$. Then a translate of $Y$ is fixed by $x\mapsto qx$; its contraction to $U$ is
+$b+\varepsilon q[h]$ with $h = -h$; centred at $h$ it satisfies $Y(-u,j) = Y(u,j)$, and each $Y(u,\cdot)$ is constant on the classes of $\langle q\rangle$ in
+$\mathbb{Z}_r$. For a real character $\psi$ of $U$ the channel $a_\psi(j) = \sum_u\psi(u)Y(u,j)$ has autocorrelation $q^2[h=0]+\mu\sum_u\psi(u)$ and sum $q$ for
+$\psi\neq1$, $|U|b+q$ for $\psi = 1$.
+\end{proposition}
+
+\begin{proof}
+Theorem~\ref{thm:mcfarland} for integer functions fixes a translate by $q$, and Theorem~\ref{thm:rigid} gives the rigid image; its point $h$ is fixed by $q$, which
+acts as $-1$, so $h = -h$. Applying the multiplier $e$ times, $q^e$ acts as $-1$ on $U$ and trivially on $\mathbb{Z}_r$, which gives the symmetry. The channel's
+autocorrelation is a direct computation with $\psi$ real, and its sum follows from the rigid image.
+\end{proof}
+
+With these three types of channel, subgroup integrality tests leave no join once $|U|$ exceeds a bound $T(q,r)$ when $r\nmid b$; this settles \zrows{Z89} cases
+and is ours.
+
+\begin{proposition}\label{prop:spike} % C100
+Let $G = \mathbb{Z}_2\times V$ with $V = P\times Q$, $|P| = p$ prime, $n = R^2$ with every prime of $R$ self-conjugate modulo $p$ and $2$ self-conjugate modulo
+$\exp Q$, and let $X$, $W$ be the contraction to $V$ and its twist. If for no signs $\sigma,e,\sigma',e'$ with $p\mid\sigma s-eR$ and $p\mid\sigma'R-e'R$ both
+$|\beta+\beta'+(e+e')R|\le2c$ and $|\beta-\beta'+(e-e')R|\le2c$ hold, where $\beta = (\sigma s-eR)/p$, $\beta' = (\sigma'R-e'R)/p$ and $c = |Q|$, then
+every fibre $\{(0,u),(1,u)\}$ has even weight.
+\end{proposition}
+
+\begin{proof}
+By Theorem~\ref{thm:rigid} both images on $P$ are rigid, $X^P = \beta+eR[h]$ and $W^P = \beta'+e'R[g]$. Theorem~\ref{thm:mcfarland} fixes translates of $X$ and $W$;
+on $P$ this pins $h$ and $g$, and the parity of $W$ is periodic along $d = (1-t)(b_X-b_W)$. If $h\neq g$, the image of $d$ in $P$ generates $P$, so the parity of
+$W$ is constant on the cosets of $Q$; $W^Q$ is even by Theorem~\ref{thm:turyn}, and $|P|$ is odd, so every fibre is even. If $h = g$, the two values at the
+spike, $(X^P\pm W^P)/2$, are the sums of $D$ over $\{0\}\times\ldots$ and $\{1\}\times\ldots$ of a fibre of $Q$-size, so $|X^P\pm W^P|\le2c$ there, which the
+hypothesis excludes.
+\end{proof}
+
+With every fibre even, Theorem~\ref{thm:halving} applies; the first step is the $\lambda = 0$ remark of~\cite{agz} and Theorem~\ref{thm:rigid}, the second
+McFarland's theorem~\cite[Thm.~3.4]{tan}; the rule is ours. It settles \zrows{Z72} cases.
 
 \subsection{A prime dividing $n$ once}\label{sec:res-slice}
 
