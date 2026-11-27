@@ -470,22 +470,145 @@ print; for $(81,16,3)$ on $\mathbb{Z}_3^4$ Lander's table~\cite[Table~6-1]{lande
 
 \subsection{Multipliers}\label{sec:res-multipliers}
 
-\todo{C65, C101, C81, C91, C97; the ramified multiplier theorem below}
+For a signed difference set $D$ and an integer $t$ prime to $v$ let $W = D^{(t)}D^{(-1)}-\lambda G$; then $\chi_0(W) = s^2-\lambda v = n$, and
+$\chi(W) = \chi(D^{(t)})\overline{\chi(D)}$ for $\chi\neq\chi_0$. The multiplier theorems divide $W$ by a part $n_1$ of $n$ and then
+need $W/n_1$ to be nonnegative. For difference sets nonnegativity comes from $D$ itself; for signed difference sets we take it from
+$G\mp D$, whose coefficients lie in $\{0,1,2\}$ and which satisfies
+\begin{equation}\label{eq:complement}
+  (G\mp D)(G\mp D)^{(-1)} = n + \mu' G,\qquad \mu' = v\mp 2s+\lambda .
+\end{equation}
+
+\begin{lemma}\label{lem:pointmass} % C65, C92 (the positivity step)
+Let $D$ be a signed difference set with $s\ge0$, $n = n_1m$, and $t$ prime to $v$ such that $n_1\mid W$. If $n_1> v-2s+\lambda$, then
+$D^{(t)} = [g]D$ for some $g\in(t-1)G$, and a translate of $D$ is fixed by $x\mapsto tx$.
+\end{lemma}
+
+\begin{proof}
+With $X = G-D\ge0$, $X^{(t)}X^{(-1)} = (v-2s)G + D^{(t)}D^{(-1)} = W + \mu'G$ by~\eqref{eq:complement}, so every coefficient of $W$ is at
+least $-\mu'>-n_1$. Hence $R = W/n_1$ has nonnegative integer coefficients, $\sum_gR(g) = n/n_1 = m$, and $RR^{(-1)} = WW^{(-1)}/n_1^2 = m^2$,
+so $\sum_gR(g)^2 = m^2 = (\sum_gR(g))^2$: $R = m[g]$. Then $D^{(t)}D^{(-1)} = n[g]+\lambda G$; multiplying by $D$ and using $D^{(-1)}D = n+\lambda G$ and
+$GD = sG = GD^{(t)}$ gives $D^{(t)} = [g]D$. Let $Q = G/(t-1)G$ and $b$ the contraction of $D$ to $Q$. Since $t$ acts trivially on $Q$, $b$ is
+invariant under the shift by the image $\bar g$ of $g$; if $\bar g\neq0$, the autocorrelation of $b$ at $\bar g$ would equal its value
+$n+\lambda c$ at $0$, while Lemma~\ref{lem:contraction} gives $\lambda c$. So $g = (t-1)x_0$, and $D(\cdot+x_0)$ is fixed by $t$.
+\end{proof}
+
+\begin{theorem}[the second multiplier theorem on $G-D$; Hall, Menon, see {\cite[Result~1.2]{leung-ma-schmidt14}}]\label{thm:defectmult} % C65
+Let $D$ be a signed difference set with $s\ge0$, $n = n_1m$ with $\gcd(v,n_1) = 1$, and $t$ prime to $v$ with $t\equiv p^{f_p}\pmod{\exp G}$
+for every prime $p\mid n_1$. If $n_1>v-2s+\lambda$, then a translate of $D$ is fixed by $x\mapsto tx$.
+\end{theorem}
+
+\begin{proof}
+As in the proof of McFarland's theorem~\cite[Thm.~5.1]{gordon}, $\sigma_t\colon\zeta\mapsto\zeta^t$ lies in the decomposition group of every prime above every
+$p\mid n_1$, so $v_{\mathfrak P}(\chi(W)) = v_{\mathfrak P}(\chi(D))+v_{\mathfrak P}(\overline{\chi(D)}) = v_{\mathfrak P}(n)$ for all $\chi\neq\chi_0$; by Fourier
+inversion and $\gcd(v,n_1) = 1$, $n_1\mid W$. Lemma~\ref{lem:pointmass} finishes.
+\end{proof}
+
+Unlike Theorem~\ref{thm:mcfarland}, this needs $\gcd(v,n_1)=1$ only for the part $n_1$ of $n$. On a fibre of a subgroup fixed by $t$, the
+Walsh transform over the $2$-part and Parseval then leave no admissible fibre data in \zrows{Z54} cases (Section~\ref{sec:method}); this
+last step is ours.
 
 \begin{theorem}[for difference sets Miller~{\cite[Thm.~7]{miller}}; for $\lambda=0$ Arasu and Xiang~\cite{arasu-xiang}]\label{thm:ramified} % C92
-Let $D$ be a signed difference set on $G$ with $|G| = qv'$, $q$ a prime, $q\nmid v'$, $n = q^En'$ with $E\ge 1$ and
-$q\nmid n'$, and $t$ prime to $v$ with $t\equiv q^f\pmod{v'}$. Then $q^{E-1}$ divides every coefficient of
-$D^{(t)}D^{(-1)}-\lambda G$. Let $n_1 = q^{E-1}r^e$, where $e=0$ or $r\neq q$ is a prime with $r\nmid v$, $r^e\mid n'$ and
-$t\equiv r^{f'}\pmod{\exp G}$. If
-\[
-  n_1 > v+\lambda-2|s|,
-\]
-then $t$ is a multiplier of $D$ and some translate of $D$ is fixed by $t$.
+Let $D$ be a signed difference set on $G$ with $|G| = qv'$, $q$ a prime, $q\nmid v'$, $n = q^En'$ with $E\ge 1$ and $q\nmid n'$, and $t$
+prime to $v$ with $t\equiv q^f\pmod{v'}$. Then $q^{E-1}$ divides every coefficient of $W$. Let $n_1 = q^{E-1}r^e$, where $e=0$ or $r\neq q$ is a
+prime with $r\nmid v$, $r^e\mid n'$ and $t\equiv r^{f'}\pmod{\exp G}$. If $n_1 > v+\lambda-2|s|$, then $t$ is a multiplier of $D$ and some
+translate of $D$ is fixed by $t$.
 \end{theorem}
-The condition comes from Menon's argument applied to $G\mp D$, whose coefficients lie in $\{0,1,2\}$ and whose
-autocorrelation is $n+(v+\lambda\mp 2s)G$; for difference sets Miller's condition $n_1/\gcd(n_1,v)>\lambda$ is the same
-argument applied to $D$ itself.
-\todo{proof}
+
+\begin{proof}
+Let $\mathfrak Q$ be a prime above $q$ in $\mathbb{Z}[\zeta_{qv'}]$. The automorphism $\sigma_t$ acts on $\mathbb{Q}(\zeta_{v'})$ as a power of the
+Frobenius at $q$, which fixes every prime above $q$ there, and $q$ is totally ramified in $\mathbb{Q}(\zeta_q)$; so $\sigma_t$ fixes $\mathfrak Q$.
+For $\chi\neq\chi_0$, $\chi(W) = \sigma_t(\chi(D))\overline{\chi(D)}$, hence
+$v_{\mathfrak Q}(\chi(W)) = v_{\mathfrak Q}(\chi(D))+v_{\mathfrak Q}(\overline{\chi(D)}) = v_{\mathfrak Q}(n)$, and $\chi_0(W) = n$. By Fourier inversion,
+$vW(g) = \sum_\chi\chi(W)\overline{\chi(g)}$ lies in every $\mathfrak Q^{v_{\mathfrak Q}(n)}$, so $q^E\mid qv'W(g)$ and $q^{E-1}\mid W(g)$, as $q\nmid v'$. The
+same argument at the primes above $r$, which do not divide $v$, gives $r^e\mid W$. Replace $D$ by $-D$ if $s<0$; then
+Lemma~\ref{lem:pointmass} applies with $n_1>v-2|s|+\lambda$.
+\end{proof}
+
+For difference sets Miller's condition $n_1/\gcd(n_1,v)>\lambda$ is the same argument applied to $D$ itself. Theorem~\ref{thm:ramified}, with an
+exhaustion over the orbits of $t$ (Section~\ref{sec:method}), settles \zrows{Z53} cases.
+
+\subsubsection*{Orbits and fibres of a multiplier}
+
+Let $D$ be fixed by a multiplier $t$. Then $D$ is constant on the orbits of $x\mapsto tx$, and every sum of $D$ over a $t$-invariant set
+is congruent, modulo the gcd of the orbit lengths there, to the sum over the fixed points (cf.~\cite[Lemma~1]{gordon20}). Three
+consequences are ours.
+
+\begin{proposition}\label{prop:fibreres} % C101
+Let $D$ be fixed by $t$, and $\varphi\colon G\to H$ surjective with kernel cyclic of order $q$, such that every fibre contains a point fixed by
+$t$ and $t$ permutes the other points of the kernel in cycles of length $f$. Then the coset sums satisfy
+$a(h)\equiv D(u_h)\in\{0,\pm1\}\pmod f$ for the fixed point $u_h$ of the fibre, and, with $N = |H|$ and $Q = k+\lambda(q-1)$,
+\[
+  \bigl(Na(h)-s'\bigr)^2\le N\bigl(NQ-s^2\bigr)\qquad(h\in H,\ s' = \textstyle\sum_ha(h)).
+\]
+\end{proposition}
+
+\begin{proof}
+The fibre is $u_h+\ker\varphi$, and $t$ maps $u_h+y$ to $u_h+ty$; off $u_h$ the values of $D$ come in $t$-cycles of length $f$. The
+inequality is $\sum_h(Na(h)-s')^2 = N(N\sum_ha(h)^2-s'^2) = N(NQ-s^2)$ (Lemma~\ref{lem:contraction}), bounded by one term.
+\end{proof}
+
+With the fixed translate of Theorem~\ref{thm:defectmult}, a residue-constrained search over the coset sums settles \zrows{Z59} cases.
+
+\begin{proposition}\label{prop:crosslink} % C81
+Let $D$ be fixed by the multiplier $t$, $F$ the fixed subgroup of $t$, and $C$ a $t$-invariant coset of a subgroup of $G$. Then
+$\sum_{x\in C}D(x)\equiv\sum_{x\in C\cap F}D(x)$ modulo the gcd of the $t$-orbit lengths on $C\setminus F$. In particular, if $n = m^2$ and the coset
+sums on a quotient $H$ are rigid, $b+\varepsilon m[h_0]$ (Theorem~\ref{thm:rigid}), the sums of $D$ over $C\cap F$ are congruent to $b$ or
+$b+\varepsilon m$.
+\end{proposition}
+
+\begin{proof}
+$C\setminus F$ is a union of $t$-orbits, on each of which $D$ is constant.
+\end{proof}
+
+Together with the congruences for $D$ on $F$ (Section~\ref{sec:multipliers}) and the bounds of Lemma~\ref{lem:contraction} on $G/F$, a search
+over the values of $D$ on the multiplier classes of $F$ settles \lrows{CrossLinkRows} cases. For $\lambda = 0$ the rigid image and its
+consequences are in~\cite[Thms.~4.6, 4.10]{tan} and~\cite[\S2--4]{agz}.
+
+\begin{proposition}\label{prop:ruleq} % C91
+Let $D$ be fixed by a group $M$ of multipliers, $g\in G$ of odd order $m$, $P = \langle g\rangle$, and call $x$ \emph{forced} if every
+$x+ig$ equals $ux$ for some $u\in M$. Then
+\[
+  m(m-1)\,n\le U\,(m^2-1),
+\]
+where $U$ is the number of elements that are not forced.
+\end{proposition}
+
+\begin{proof}
+Let $S(x) = \sum_{i<m}D(x+ig)$. Summing the autocorrelation over $P$ gives $\sum_xD(x)S(x) = k+(m-1)\lambda = n+m\lambda$, so
+$f(x) = mD(x)^2-D(x)S(x)$ has $\sum_xf(x) = mk-n-m\lambda = (m-1)n$. Over a coset $C$ of $P$, $\sum_Cf = mM_C-S_C^2$ with $M_C$ the number of
+nonzero values and $S_C$ the sum; this is $0$ if $D$ is constant on $C$, and at most $m^2-1$ otherwise, since $S_C\equiv M_C\pmod 2$ and $m$ is
+odd. A coset with a forced element is constant, so at most $U/m$ cosets contribute.
+\end{proof}
+
+The identity $\sum_xD(x)S(x) = n+m\lambda$ is the count of~\cite[(8) in Lemma~5.2]{gordon} and~\cite[Lemma~VI.5.4]{bjl}; orbit-pair counts are
+in~\cite{gordon20}. Refined by exact coset counts and a dynamic programme (Section~\ref{sec:method}), it settles \zrows{Z57} cases.
+
+\subsubsection*{The quadratic period pair}
+
+\begin{theorem}\label{thm:periodpair} % C97
+Let $G = F\times\mathbb{Z}_r$ with $3F = 0$ and $r\in\{7,11\}$, and let $D$ be a signed difference set on $G$ with $n = p$ a prime,
+$p\equiv1\pmod 3$, $\gcd(v,p) = 1$, whose powers modulo $r$ are the quadratic residues. Write $D_0,D_1,D_2$ for the values of the
+$p$-fixed translate of $D$ on $F\times\{0\}$, $F\times$(residues) and $F\times$(non-residues), and $z = 2D_0-D_1-D_2$, $v = D_1-D_2$ on $F$.
+For every character $\psi$ of $F$, with norms $N$ in $\mathbb{Z}[\omega]$,
+\[
+  N(\psi(z))+r\,N(\psi(v)) = 4p\quad\text{and}\quad N(\psi(z))\,N(\psi(v))\ \text{is a square}.
+\]
+Consequently there is no such $D$ if every solution has $4\mid N(\psi(v))$ (Q3a), or if every solution has $N(\psi(z))>16|F|$ (Q3b).
+\end{theorem}
+
+\begin{proof}
+By Theorem~\ref{thm:mcfarland} a translate of $D$ is fixed by $p$, which acts trivially on $F$ and as the quadratic residues on $\mathbb{Z}_r$; so
+$D(f,a)$ depends on $f$ and the quadratic class of $a$. For a nontrivial character $\theta$ of $\mathbb{Z}_r$ the Gauss periods are
+$(-1\pm\sqrt{-r})/2$ ($r\equiv3\pmod4$), so the character $\psi\otimes\theta$ of $G$ takes the value $\frac12(\psi(z)\pm\sqrt{-r}\,\psi(v))$, the sign
+depending on $\theta$. Both signs have absolute value squared $p$, so $|\psi(z)|^2+r|\psi(v)|^2 = 4p$ and $\psi(z)\overline{\psi(v)}$ is real, hence in
+$\mathbb{Z}[\omega]\cap\mathbb{R} = \mathbb{Z}$; its square is $N(\psi(z))N(\psi(v))$. For Q3b, Parseval gives $|F|\sum_fz(f)^2 = \sum_\psi N(\psi(z))>16|F|^2$,
+but $|z(f)|\le4$. For Q3a, $4\mid N(\psi(v))$ means $2\mid\psi(v)$, as $2$ is inert in $\mathbb{Z}[\omega]$; Fourier inversion and $|v(f)|\le2$ give
+$v = 0$ \todo{check: inversion gives $2\mid|F|v(f)$; the Lean (\lean{PeriodPair}) states $4\mid|F|v(f)$}, and then the trivial character of $F$
+gives $(\sum_fz(f))^2 = 4p$, which is not a square.
+\end{proof}
+
+The decomposition over the quadratic classes goes back to Mann (see~\cite{baumert}); rules Q3a and Q3b are ours. They settle
+\zrows{Z58} cases.
 
 \subsection{Field descent}\label{sec:res-descent}
 
