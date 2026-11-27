@@ -593,7 +593,8 @@ For every character $\psi$ of $F$, with norms $N$ in $\mathbb{Z}[\omega]$,
 \[
   N(\psi(z))+r\,N(\psi(v)) = 4p\quad\text{and}\quad N(\psi(z))\,N(\psi(v))\ \text{is a square}.
 \]
-Consequently there is no such $D$ if every solution has $4\mid N(\psi(v))$ (Q3a), or if every solution has $N(\psi(z))>16|F|$ (Q3b).
+Consequently there is no such $D$ if every element of $\mathbb{Z}[\omega]$ whose norm is an admissible value of $N(\psi(v))$ is divisible
+by $4$ (Q3a), or if every admissible value of $N(\psi(z))$ exceeds $16|F|$ (Q3b).
 \end{theorem}
 
 \begin{proof}
@@ -602,9 +603,8 @@ $D(f,a)$ depends on $f$ and the quadratic class of $a$. For a nontrivial charact
 $(-1\pm\sqrt{-r})/2$ ($r\equiv3\pmod4$), so the character $\psi\otimes\theta$ of $G$ takes the value $\frac12(\psi(z)\pm\sqrt{-r}\,\psi(v))$, the sign
 depending on $\theta$. Both signs have absolute value squared $p$, so $|\psi(z)|^2+r|\psi(v)|^2 = 4p$ and $\psi(z)\overline{\psi(v)}$ is real, hence in
 $\mathbb{Z}[\omega]\cap\mathbb{R} = \mathbb{Z}$; its square is $N(\psi(z))N(\psi(v))$. For Q3b, Parseval gives $|F|\sum_fz(f)^2 = \sum_\psi N(\psi(z))>16|F|^2$,
-but $|z(f)|\le4$. For Q3a, $4\mid N(\psi(v))$ means $2\mid\psi(v)$, as $2$ is inert in $\mathbb{Z}[\omega]$; Fourier inversion and $|v(f)|\le2$ give
-$v = 0$ \todo{check: inversion gives $2\mid|F|v(f)$; the Lean (\lean{PeriodPair}) states $4\mid|F|v(f)$}, and then the trivial character of $F$
-gives $(\sum_fz(f))^2 = 4p$, which is not a square.
+but $|z(f)|\le4$. For Q3a, every $\psi(v)$ is divisible by $4$, so Fourier inversion gives $4\mid|F|\,v(f)$; as $|F|$ is odd and
+$|v(f)|\le2$, $v = 0$, and then the trivial character of $F$ gives $(\sum_fz(f))^2 = 4p$, which is not a square.
 \end{proof}
 
 The decomposition over the quadratic classes goes back to Mann (see~\cite{baumert}); rules Q3a and Q3b are ours. They settle
