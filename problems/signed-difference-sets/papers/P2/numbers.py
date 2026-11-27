@@ -51,6 +51,8 @@ def main() -> None:
 
     out = [
         macro("tableRows", fmt(len(rows))),
+        macro("tableNone", fmt(sum(r["status"] == NONE for r in rows))),
+        macro("tableExists", fmt(sum(r["status"] == EXISTS for r in rows))),
         macro("sourceOpen", fmt(len(opened))),
         macro("heWuSettled", fmt(len(he_wu))),
         macro("openAfterHeWu", fmt(len(opened) - len(he_wu))),

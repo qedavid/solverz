@@ -1,7 +1,7 @@
 \section{Results by criterion}\label{sec:tables}
 
 Table~\ref{tab:settled} gives, for each criterion, the number of cases it settles: each of the \ourNone{} cases without a signed difference set is
-counted once, under the criterion whose Lean certificate settles it. \todo{reach column, from scratch/reach/reach.tsv, with its footnote}
+counted once, under the criterion whose Lean certificate settles it.
 
 \begingroup\small
 \begin{longtable}{@{}p{0.55\textwidth}p{0.25\textwidth}r@{}}
@@ -59,6 +59,16 @@ The slice lemma: rules P, W, R & Thm.~\ref{thm:slice}, Cors.~\ref{cor:ruleP}, \r
 \bottomrule
 \end{longtable}
 \endgroup
+
+Settling a case needs only one criterion, and Table~\ref{tab:settled} credits the first that did; many criteria reach much further.
+Table~\ref{tab:reach} gives, for each criterion whose test we could run on the whole table, the cases it settles in Table~\ref{tab:settled}
+and its \emph{reach}: the number of the table's \tableNone{} cases without a signed difference set that its test alone rules out. The
+reach is computed by our scripts, not certified case by case in Lean. Each script reproduces every case its criterion settles in Lean
+(with one exception, marked) and rules out none of the \tableExists{} cases that have a signed
+difference set; the scripts and their per-case results are in the repository (\texttt{papers/P2/data/reach-scan}). Criteria whose test is a
+search too slow for the whole table are left out.
+
+\input{sections/reach}
 
 \subsection*{Corrections to the repository}
 
