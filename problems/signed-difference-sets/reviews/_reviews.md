@@ -107,3 +107,4 @@ The refuter's reports that statuses here rest on, oldest first.
 | [R101](R101.md) | Last credit checks: N670–N677, C96, C69/C71/C73 | SURVIVES (C96's pointer corrected) | 2026-11-26 |
 | [R102](R102.md) | P2 §2's five open statements (C56, C72, C26/C37/C74, C60, C68 D, C92) | REFUTED as drafted (fixable; Lean stands; credit of C56, C60, C68 D, C72, C92 changes) | 2026-11-26 |
 | [R103](R103.md) | C18 and C30 as Lean theorems (RDS) | SURVIVES (C18 in conditional form; C30(2)(a) needs n ≡ 0 mod 4) | 2026-11-27 |
+| [R104](R104.md) | Literature on C12's NL family | UNCLEAR (open from m = 7; m = 6 is Kohnert 2007, m = 3, 4 Calderbank–Kantor) | 2026-11-27 |
