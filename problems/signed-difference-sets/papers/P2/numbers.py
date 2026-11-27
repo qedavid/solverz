@@ -2,6 +2,7 @@
 so a rebuild always gives the same numbers. latexmk runs it before every build; every number in the text comes from here."""
 import csv
 import io
+import math
 import re
 import subprocess
 from collections import Counter
@@ -68,6 +69,23 @@ def main() -> None:
     out += [keyed("zrows", z, fmt(c)) for z, c in sorted(Counter(r["solution"] for r in ours).items())]
     modules = Counter(r["lean"].split(".")[1] for r in ours if r["lean"].count(".") >= 2)
     out += [keyed("lrows", m, fmt(c)) for m, c in sorted(modules.items())]
+    # the open cases: by order, group type, and whether n is a square; the smallest ones
+    def parse(key: str):
+        m = re.match(r"SDS\((\d+),(-?\d+),(-?\d+),\[([\d,]+)\]\)", key)
+        v, k, lam, g = m.groups()
+        return int(v), int(k), int(lam), [int(x) for x in g.split(",")]
+    bands = [(0, 100), (100, 200), (200, 300), (300, 400), (400, 500)]
+    names = ["A", "B", "C", "D", "E"]
+    parsed = [parse(r["key"]) for r in still_open]
+    for name, (lo, hi) in zip(names, bands):
+        out.append(macro(f"openBand{name}", fmt(sum(1 for v, *_ in parsed if lo <= v < hi))))
+    out.append(macro("openCyclic", fmt(sum(1 for *_, g in parsed if len(g) == 1))))
+    out.append(macro("openNonCyclic", fmt(sum(1 for *_, g in parsed if len(g) > 1))))
+    out.append(macro("openGcd", fmt(sum(1 for v, k, lam, g in parsed if math.gcd(v, k - lam) > 1))))
+    out.append(macro("openSquare", fmt(sum(1 for v, k, lam, g in parsed if round((k - lam) ** 0.5) ** 2 == k - lam))))
+    smallest = sorted(parsed, key=lambda t: (t[0], t[1]))[:6]
+    out.append(macro("openSmallest", ", ".join(
+        f"$({v},{k},{lam})$ in " + r"$\mathbb{Z}_{" + "}\\times\\mathbb{Z}_{".join(map(str, g)) + "}$" for v, k, lam, g in smallest)))
     # the Lean library at the baseline: files and size
     tree = subprocess.run(["git", "ls-tree", "-r", "-l", BASELINE, "--", "lean/"], cwd=PROBLEM, check=True,
                           capture_output=True, encoding="utf-8").stdout.splitlines()

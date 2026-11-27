@@ -1,2 +1,26 @@
 \section{Open cases}\label{sec:open}
-\todo{what remains open}
+
+After this paper \stillOpen{} cases of~\cite{gordon-db} remain open. All have $v<500$; by order they are distributed as follows.
+
+\begin{center}\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+$v$ & $<100$ & $100$--$199$ & $200$--$299$ & $300$--$399$ & $400$--$499$\\
+\midrule
+open cases & \openBandA & \openBandB & \openBandC & \openBandD & \openBandE\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\openNonCyclic{} of them are in non-cyclic groups and \openCyclic{} in cyclic groups; in \openSquare{} the order $n = k-\lambda$ is a square. The
+smallest are \openSmallest.
+
+In \openGcd{} of them $\gcd(v,n)>1$, so McFarland's theorem (Theorem~\ref{thm:mcfarland}) does not apply to $G$ itself, and the other criteria
+leave too many candidate vectors for a search whose certificate Lean's kernel can check in reasonable memory. For some of them our searches
+find no signed difference set; we do not count these as settled, since we have no Lean certificate for them.
+
+One question about existence stays open as well. Theorem~\ref{thm:pds} gives a signed difference set with parameters
+$\bigl(n^2,\ (n+1)(n/2+1)+1,\ (n/2+1)(n/2+2)\bigr)$, $n = 2^m$, from a partial difference set of negative Latin square type
+$NL_n(n/2+1)$ in $\mathbb{Z}_2^{2m}$. For $m = 3$ and $m = 4$ we obtain them from the complement of a hyperoval and from cyclotomic classes of
+$\mathrm{GF}(256)$, and Lean checks the resulting sets (Section~\ref{sec:constructions}); for $m = 5$ the parameters appear in Brouwer's tables of
+strongly regular graphs \todo{cite Brouwer's tables}; whether such sets exist for all $m$ we do not know.
