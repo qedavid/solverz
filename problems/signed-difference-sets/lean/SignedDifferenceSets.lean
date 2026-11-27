@@ -281,6 +281,8 @@ public import SignedDifferenceSets.CirculantWeighing
 public import SignedDifferenceSets.Rds
 public import SignedDifferenceSets.RdsSds
 public import SignedDifferenceSets.Tests.RdsSds
+public import SignedDifferenceSets.O33.XorCube
+public import SignedDifferenceSets.O33.Set
 public import SignedDifferenceSets.Tests.MaComb
 public import SignedDifferenceSets.HalfRows
 public import SignedDifferenceSets.DescentRows
