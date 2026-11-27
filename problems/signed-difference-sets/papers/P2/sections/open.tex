@@ -20,7 +20,9 @@ leave too many candidate vectors for a search whose certificate Lean's kernel ca
 find no signed difference set; we do not count these as settled, since we have no Lean certificate for them.
 
 One question about existence stays open as well. Theorem~\ref{thm:pds} gives a signed difference set with parameters
-$\bigl(n^2,\ (n+1)(n/2+1)+1,\ (n/2+1)(n/2+2)\bigr)$, $n = 2^m$, from a partial difference set of negative Latin square type
-$NL_n(n/2+1)$ in $\mathbb{Z}_2^{2m}$. For $m = 3$ and $m = 4$ we obtain them from the complement of a hyperoval and from cyclotomic classes of
-$\mathrm{GF}(256)$, and Lean checks the resulting sets (Section~\ref{sec:constructions}); for $m = 5$ the parameters appear in Brouwer's tables of
-strongly regular graphs \todo{cite Brouwer's tables}; whether such sets exist for all $m$ we do not know.
+$\bigl(n^2,\ (n+1)(n/2+1)+1,\ (n/2+1)(n/2+2)\bigr)$, $n = 2^m$, from a partial difference set of negative Latin square type $NL_n(n/2+1)$ in
+$\mathbb{Z}_2^{2m}$. Such partial difference sets are known for $m = 3$ and $m = 4$ (Calderbank and Kantor~\cite{calderbank-kantor}: the hyperoval, and
+cyclotomic classes of $\mathrm{GF}(256)$; Lean checks the two resulting signed difference sets), for $m = 5$ (Dissett's search, as tabulated by
+Kohnert~\cite{kohnert}) and for $m = 6$ (Kohnert's search~\cite[Table~5]{kohnert}, as the complementary $NL_{64}(30)$). We know of no member for
+$m\ge7$, no construction covering infinitely many $m$, and no nonexistence result; the general constructions of these partial difference sets that
+we checked reach these parameters only for $m\le4$.
