@@ -357,7 +357,116 @@ bound~\cite[Thm.~4.33]{lander}.
 
 \subsection{Characters of $p$-group quotients}\label{sec:res-pgroup}
 
-\todo{C17, C19, C20 as one theorem; C22 (label thm:sylow); C93; C96 (label thm:cube)}
+Let $a$ be the contraction of a signed difference set $D$ to a quotient $H$ of order $N$, and $s' = \sum_h a(h) = \pm s$. For
+every character $\psi\neq1$ of $H$ we have $\psi(a)\overline{\psi(a)} = n$ (Lemma~\ref{lem:contraction}), and orthogonality gives
+\begin{equation}\label{eq:inversion}
+  N\,a(0) = \sum_\psi \psi(a) = s' + \sum_{\psi\neq1}\psi(a).
+\end{equation}
+On quotients of exponent $2$, $3$ or $4$ the values $\psi(a)$ lie in $\mathbb{Z}$, $\mathbb{Z}[\omega]$ or $\mathbb{Z}[i]$, and
+\eqref{eq:inversion} becomes a congruence on finitely many choices.
+
+\begin{theorem}\label{thm:smallexp} % C17, C19, C20
+Let $D$ be a signed difference set and $H$ a quotient of $G$ of order $N$.
+\begin{enumerate}
+\item If $H\cong\mathbb{Z}_2^r$, then $n = m^2$ and $2^ra(0) = s'+mT$ with $T$ odd and $|T|\le 2^r-1$.
+\item If $4H = 0$ and $n = m^2$, let $R$ be the number of characters of $H$ with values in $\{\pm1\}$. Then
+  $Na(0) = s' + m\sum_{j=1}^{R-1}\varepsilon_j + 2\sum_{j=1}^{(N-R)/2}x_j$ with $\varepsilon_j = \pm1$ and each $x_j$ an integer with
+  $n-x_j^2$ a square.
+\item If $3H = 0$, then $Na(0) = s' + \sum_{j=1}^{(N-1)/2}(2A_j-B_j)$ with integers $A_j,B_j$ such that $A_j^2-A_jB_j+B_j^2 = n$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+In part~1 every $\psi(a)$ is an integer with $\psi(a)^2 = n$, so $n = m^2$ and $\psi(a) = \pm m$; the $2^r-1$ signs sum to an odd $T$.
+In part~2, $\psi(a) = A+Bi$ with $A^2+B^2 = n$; a character with values $\pm1$ gives $\pm m$, and the others pair with their
+conjugates, $\psi(a)+\overline\psi(a) = 2A$. In part~3, $\psi(a) = A+B\omega$ with norm $n$, no nontrivial character is real, and
+$\psi(a)+\overline\psi(a) = 2A-B$. Substitute into~\eqref{eq:inversion}.
+\end{proof}
+
+A case dies when no choice satisfies the equation for $s' = \pm s$ and some admissible $a(0)$ (Section~\ref{sec:method}). Part~1
+with $r = 1$ is He and Wu's $\mathbb{Z}_2$-quotient obstruction~\cite[Thm.~4.2]{he-wu}, for difference sets Turyn~\cite[Thm.~2]{turyn};
+part~2 extends Turyn's Gaussian inversion~\cite[Lemma~8]{turyn} to every quotient of exponent $4$; for part~3 the divisibility is
+Turyn~\cite[Lemma~3]{turyn} and~\cite[Lemmas~4.35, 4.36]{lander}. The three parts settle \zrows{Z17}, \zrows{Z18} and
+\zrows{Z19} cases.
+
+\begin{theorem}\label{thm:sylow} % C22
+Let $D$ be a signed difference set, $p$ a prime, $H$ a quotient of $G$ that is a $p$-group of order $p^t$, and $e$ the exponent of
+$p$ in $n$.
+\begin{enumerate}
+\item If $p$ is odd, then $p^{\min(t,\lceil e/2\rceil)}\mid s$.
+\item If $p = 2$ and $t\ge1$, then $n = m^2$; with $w$ the exponent of $2$ in $m$, $2^{\min(t,w)}\mid s$, and if $w<t$, then
+  $2^{w+1}\nmid s$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Let $p^J = \exp H$, $\zeta$ a primitive $p^J$-th root of unity, $A = \mathbb{Z}[\zeta]$, $\pi = 1-\zeta$ and $\varphi = \varphi(p^J)$, so that
+$(p) = (\pi)^\varphi$ in $A$ and every character of $H$ takes values in $A$. Complex conjugation $\sigma$ maps $\pi$ to
+$1-\zeta^{-1} = -\zeta^{-1}\pi$, so it preserves the $\pi$-adic valuation $v_\pi$. For $\psi\neq1$, $\psi(a)\,\sigma(\psi(a)) = n$ gives
+$2v_\pi(\psi(a)) = v_\pi(n) = e\varphi$.
+
+For $p$ odd, $\varphi$ is even and $v_\pi(\psi(a)) = e\varphi/2\ge q\varphi+1$ with $q = \lceil e/2\rceil-1$. By~\eqref{eq:inversion} the
+integer $p^ta(0)-s'$ lies in $\pi^{q\varphi+1}A$, so its $p$-adic valuation is at least $q+1/\varphi$, hence at least $q+1 =
+\lceil e/2\rceil$. So $p^{\min(t,\lceil e/2\rceil)}$ divides $s'$, and $s$.
+
+For $p = 2$ and $t\ge1$ there is a character of order $2$, whose value is an integer with square $n$; so $n = m^2$ and $e = 2w$. The
+argument above with $q = w-1$ gives $2^{\min(t,w)}\mid s$. Let $w<t$. The characters with values $\pm1$ other than the trivial one are
+odd in number, $2^{t'}-1$ where $2^{t'}$ is the number of elements of order at most $2$ in $H$, and give $\pm m$. The others pair off
+with their conjugates; writing $\psi(a) = \pi^{w\varphi}\beta$ with $\beta\in A$, we have $\sigma(\pi)^{w\varphi} = (-\zeta^{-1})^{w\varphi}\pi^{w\varphi}$
+with $-\zeta^{-1}\equiv1\pmod\pi$, and $\sigma(\beta)\equiv\beta\pmod\pi$ since $\sigma$ acts trivially on $A/\pi A = \mathbb{F}_2$; so
+$\psi(a)+\sigma(\psi(a))\equiv 2\pi^{w\varphi}\beta\equiv0\pmod{\pi^{w\varphi+1}}$, and the integer $2^ta(0)-s'-mT$ has $2$-adic valuation at
+least $w+1$.
+Hence $2^ta(0)\equiv s'+mT\pmod{2^{w+1}}$ with $T$ odd. As $t\ge w+1$ and $mT\equiv 2^w\pmod{2^{w+1}}$, we get
+$s'\equiv 2^w\pmod{2^{w+1}}$.
+\end{proof}
+
+Part~2 contains part~1 of Theorem~\ref{thm:smallexp} as far as divisibility is concerned. The argument is Turyn's~\cite[Lemma~3]{turyn}
+at the ramified prime, with the half step for odd $e$ and the case $p = 2$; for difference sets the conclusion follows from Turyn's
+work~\cite[p.~334]{turyn}, and we found it stated for signed difference sets nowhere. It settles \zrows{Z25} cases.
+
+On $2$-groups with $n = 4^e$ the same ramification gives more: for a character $\chi$ of order $2^b$ the ideal $(\chi(D))$ is
+$(2^e)$, so $\chi(D) = \pm 2^e\zeta^i$ with a root of unity $\zeta^i$ (Turyn~\cite[Lemma~6, Thm.~8]{turyn}). In the basis
+$1,\zeta,\dots,\zeta^{\varphi-1}$ exactly one coordinate is nonzero, so along each direction exactly one slice of $D$ carries
+$\pm2^e$. The profiles of active slices must be consistent under the Galois group and fit the number $(k-s)/2$ of minus points;
+a search over them with a Lagrangian bound (Section~\ref{sec:method}) settles \zrows{Z73} cases. % C93
+
+\subsubsection*{The cube rule}
+
+\begin{theorem}\label{thm:cube} % C96
+Let $D$ be a signed difference set with $n = pm^2$, where $p\equiv1\pmod 3$ is a prime and every prime divisor of $m$ is
+$\equiv 2\pmod 3$, and write $p = a^2-ab+b^2$ with integers $a,b$. If $G$ has a quotient isomorphic to $\mathbb{Z}_3^r$, then
+\[
+  r\le 2w+1,\qquad w = v_3\bigl(ab(a-b)\bigr).
+\]
+\end{theorem}
+
+\begin{proof}
+Let $H\cong\mathbb{Z}_3^r$ be the quotient, $F$ the contraction, $\omega = e^{2\pi i/3}$ and $\pi = a+b\omega$, so $p = \pi\bar\pi$. For
+$\psi\neq1$, $\psi(F)\in\mathbb{Z}[\omega]$ has norm $pm^2$. The primes of $m$ are inert in $\mathbb{Z}[\omega]$, so
+$\psi(F) = u\,m\,\pi$ or $u\,m\,\bar\pi$ with a unit $u$; as $u^3 = \pm1$, $\psi(F)^3 = \pm c$ or $\pm\bar c$ with $c = m^3\pi^3$. Now
+$\pi^3 = (a^3+b^3-3ab^2) + 3ab(a-b)\,\omega$, so $c = x+y\omega$ with $x\equiv m^3(a+b)\not\equiv0\pmod 3$ (since
+$p\equiv(a+b)^2\pmod 3$ and $3\nmid m$) and $v_3(y) = j := w+1$.
+
+\emph{One sign.} Modulo $3$, $(A+B\omega)^3\equiv A^3+B^3\equiv A+B$, and $A+B\equiv\psi(F)\equiv s'\pmod{1-\omega}$; also
+$c\equiv\bar c\equiv x\pmod 3$. So $\psi(F)^3 = \varepsilon c$ or $\varepsilon\bar c$ with one sign $\varepsilon$ for all $\psi$, where
+$\varepsilon x\equiv s'\pmod 3$. Let $\tau(\psi) = 1$ in the first case and $-1$ in the second; then $\tau(\psi^{-1}) = -\tau(\psi)$.
+
+\emph{Frobenius.} In $\mathbb{F}_3[H]$, $F^3 = \sum_hF(h)^3[3h]$ is supported on $0$, since $3H = 0$; so the group-ring cube satisfies
+$F^3(g)\equiv0\pmod 3$ for $g\neq0$.
+
+\emph{Inversion.} $3^rF^3(g) = \sum_\psi\psi(F)^3\overline{\psi(g)}$. In $3^r(F^3(g)-F^3(-g))$ the trivial character and the terms with
+$x$ cancel, and pairing $\psi$ with $\psi^{-1}$ gives $3^r(F^3(g)-F^3(-g)) = 3\varepsilon y\,\beta_g$ with an integer $\beta_g$ that is a
+sum of $\pm1$ over the $3^{r-1}$ pairs with $\psi(g)\neq1$; so $\beta_g$ is odd for $g\neq 0$, and $\beta_0 = 0$. With Frobenius, $3^{r+1}$
+divides the left side, so $3^{r-j}\mid\beta_g$.
+
+\emph{Parseval.} The function $g\mapsto\beta_g$ is $(\omega-\omega^2)^{-1}$ times a sum of the $(3^r-1)/2$ orthogonal functions
+$\overline\psi-\psi$, one per pair; hence $3\sum_g\beta_g^2 = 3^r(3^r-1)$. As $\beta_g^2\ge 9^{r-j}$ for the $3^r-1$ elements $g\neq0$,
+$3\cdot 9^{r-j}\le 3^r$, that is $r\le 2j-1 = 2w+1$.
+\end{proof}
+
+The bound uses neither $k$ nor $\lambda$. The Paley sets of $\mathrm{GF}(27)$ and $\mathrm{GF}(243)$ attain it, and we found it nowhere in
+print; for $(81,16,3)$ on $\mathbb{Z}_3^4$ Lander's table~\cite[Table~6-1]{lander} uses intersection numbers instead. It settles
+\zrows{Z74} cases.
 
 \subsection{Multipliers}\label{sec:res-multipliers}
 
