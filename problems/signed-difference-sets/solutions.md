@@ -7,7 +7,7 @@ One row per rule, grouped by P2's 10 families (`scratch/theorem-map/fable/famili
 | Family | Rule (claims) | Solutions | Rows |
 |---|---|---|---|
 | **F1 Counting on the support and its complement** | Support parity (C8) | Z11 | 377 |
-| | Complement positivity, H2 (C48, C49) | Z47 | 66 |
+| | Complement positivity, H2 (C48, C49) | Z47 | 61 |
 | | Planar zero set (C60) | Z97 | 3 |
 | | k = v − 1 via a PDS (C68 D) | Z67 | 6 |
 | | Exhaustive search (C2) | Z1 | 1 |
@@ -17,11 +17,11 @@ One row per rule, grouped by P2's 10 families (`scratch/theorem-map/fable/famili
 | | Moments (C13) | Z9 | 2,213 |
 | | Box bound (C14) | Z10 | 1,387 |
 | | Several self-conjugate primes by CRT (C23) | Z22 | 132 |
-| | Marked counts per coset (C7) | Z16, Z38 | 237 |
+| | Marked counts per coset (C7) | Z16, Z38 | 236 + 1 |
 | | Rigid image without lift (C54) | Z60 | 6 |
 | | Descent D (C94) | Z61 | 6 |
 | | Self-conjugate value model (C58) | Z62 | 1 |
-| **F3 Characters of a p-group quotient** | Real, Gaussian, Eisenstein characters (C17, C19, C20) | Z17, Z18, Z19 | 654 |
+| **F3 Characters of a p-group quotient** | Real, Gaussian, Eisenstein characters (C17, C19, C20) | Z17, Z18, Z19 | 213 + 297 + 144 |
 | | Sylow divisibility (C22) | Z25 | 222 |
 | | SC2, 2-groups with n = 4^e (C93) | Z73 | 13 |
 | | The cube rule (C96) | Z74 | 26 |
@@ -29,9 +29,9 @@ One row per rule, grouped by P2's 10 families (`scratch/theorem-map/fable/famili
 | | Ma with an extra self-conjugate modulus (C29) | Z48 | 11 |
 | | Outside the SDS table: no CW(195, 100) (C31, via C29) | Z100 | 1 (CW table) |
 | | Ma at its edge (C33) | Z35 | 151 |
-| | Halving at Ma's edge (C26, C37, C74 H) | Z29, Z37, Z40, Z69 | 271 + 3 + 1 + 23 |
+| | Halving at Ma's edge (C26, C37, C74 H) | Z29, Z37, Z40, Z69 | 271 + 1 + 1 + 23 |
 | | Even contraction (C28) | Z32 | 7 |
-| | The divided contraction (C34, C36, C38, C39) | Z39, Z42, Z43, Z63 | 23 + 32 + 66 + 15 |
+| | The divided contraction (C34, C36, C38, C39) | Z39, Z42, Z43, Z63 | 22 + 32 + 66 + 15 |
 | | Rule E (C89) | Z68 | 25 |
 | | Edge splitting (C68 A) | Z66 | 45 |
 | | Coset types on a Ma quotient (C46, C63) | Z46, Z64 | 77 + 2 |
@@ -47,7 +47,7 @@ One row per rule, grouped by P2's 10 families (`scratch/theorem-map/fable/famili
 | | Rule Q (C91) | Z57 | 148 |
 | | Quadratic period pair (C97) | Z58 | 10 |
 | **F6 Field descent, Kronecker, inertia** | Field descent without ramification (C27) | Z30 | 259 |
-| | Schmidt's field descent, chains (C32, C35) | Z36 | 126 |
+| | Schmidt's field descent, chains (C32, C35) | Z36 | 83 |
 | | Arasu–Ma Kronecker descent (C51) | Z75 | 9 |
 | | Baumert, cyclic (C52) | Z76 | 11 |
 | | Inertia rule (C56) | Z77 | 44 |
@@ -74,8 +74,8 @@ One row per rule, grouped by P2's 10 families (`scratch/theorem-map/fable/famili
 | **F9 Mod-q vanishing; p ∥ n** | Mod-q split: exact, quotient, orbits (C47, C55, C62) | Z79, Z80, Z81 | 1 + 41 + 45 |
 | | Wilbrink at 2 (C59) | Z82 | 14 |
 | | The slice lemma, rules P, W, R (C69, C71, C73) | Z92 | 132 |
-| **F10 Constructions** | Single sets | Z3, Z4, Z5, Z6, Z7 | 5 |
-| | Exhaustive and orbit searches (E4, E7, E9, E10) | Z12, Z13, Z20 | 18 |
+| **F10 Constructions** | Single sets | Z3, Z4, Z5, Z6, Z7 | 1 + 1 + 1 + 1 + 1 |
+| | Exhaustive and orbit searches (E4, E7, E9, E10) | Z12, Z13, Z20 | 10 + 3 + 5 |
 | | From PDS, RDS, affine RDS (C11, I15, C18) | Z14, Z23, Z21 | 7 + 19 + 1 |
 | | Cyclotomy, transfers (E4), He–Chen–Ge | Z34, Z49 | 2 + 16 |
 | | The 11-15/17 rounds' sets | Z50, Z96, Z101 | 163 + 241 + 6 |
