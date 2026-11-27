@@ -158,25 +158,202 @@ Corollary~\ref{cor:fullweight} settles \lrows{FullWeightRows} cases.
 
 \subsection{Self-conjugacy and Ma's lemma}\label{sec:res-ma}
 
-\todo{C14, C54, C89, C68 (A), C46, C57 + C61; the halving theorem below with C26, C37a}
+Throughout this subsection $a$ is the contraction of a signed difference set $D$ with parameters $(v,k,\lambda)$ to a quotient
+$H$ of order $N$ with fibres of size $c = v/N$, so that Lemma~\ref{lem:contraction} applies.
 
-\begin{theorem}[signed form; for weighing matrices: Arasu~{\cite[Thm.~4]{arasu98}}; Schmidt and Smith~{\cite[proof of Lemma~6.2]{schmidt-smith}}; {\cite[proof of Thm.~4.22]{tan}}]\label{thm:halving} % C26, C37, C74
-Let $D$ be a signed difference set with parameters $(v,k,\lambda)$ on $G$, $a$ its contraction to a quotient $H$
-with fibres of size $c$, and $u\in H$ of order $2$ with $a(h+u)\equiv a(h)\pmod 2$ for all $h$ (by
-Theorem~\ref{thm:ma} with $p=2$, $b=1$ when $H=\mathbb{Z}_{2^j}\times K$ and $u$ is the element of order $2$ of
-$\mathbb{Z}_{2^j}$). Then $a = (1+[u])Z + (1-[u])T$ with $Z,T\in\mathbb{Z}[H]$. The contraction $\bar Z$ of $Z$ to
-$H/\langle u\rangle$, half the contraction of $D$, satisfies, with $k' = (k+\lambda)/4$ and $\lambda' = \lambda/2$,
+\subsubsection*{The box bound}
+
+Under the hypotheses of Theorem~\ref{thm:turyn} with $q = p^j$ the coset sums are $a(h) = t_0 + q\,y(h)$ with one residue
+$0\le t_0<q$ and integers $y(h)$. From Lemma~\ref{lem:contraction}, with $s' = \sum_h a(h) = \pm s$,
 \[
-  |\bar Z(h)|\le c,\quad \sum_h \bar Z(h) = \tfrac{s}{2},\quad \sum_h \bar Z(h)^2 = k'+\lambda'(c-1),\quad
-  \sum_h \bar Z(h)\bar Z(h+g) = \lambda'c\ (g\neq 0),
+  S_1 = \sum_h y(h) = \frac{s'-Nt_0}{q},\qquad S_2 = \sum_h y(h)^2 = \frac{k+\lambda(c-1) - 2t_0s' + Nt_0^2}{q^2}.
 \]
-and $\sum_h|\bar Z(h)|\le k/2$ with $\sum_h|\bar Z(h)|\equiv s/2\pmod 2$. If $c=1$, $\bar Z$ is a signed difference set
-with parameters $(v/2,k',\lambda')$; if moreover $G=\langle u\rangle\oplus K$, then $D(x)=Z(x)+T(x)$ and
-$D(x+u)=Z(x)-T(x)$ for $x\in K$, where $Z,T$ restricted to $K$ have disjoint supports and $T$ is a signed difference
-set with parameters $(v/2,(k-\lambda)/4,0)$ on $K$.
+
+\begin{proposition}\label{prop:box} % C14
+In this setting let $\ell = -\lfloor (c+t_0)/q\rfloor$ and $u = \lfloor (c-t_0)/q\rfloor$. Then
+$S_2\le (\ell+u)\,S_1 - N\ell u$.
+\end{proposition}
+
+\begin{proof}
+Since $|a(h)|\le c$, every $y(h)$ lies in $[\ell,u]$, so $(y(h)-\ell)(u-y(h))\ge0$; summing over $h$ gives the claim.
+\end{proof}
+
+This is the variance bound of Bhatia and Davis~\cite{bhatia-davis} applied to the divided coset sums. With the integrality and parity of $S_1, S_2$ (Section~\ref{sec:method}) it decides Turyn's test without a
+search; it settles \lrows{BoxRows} cases.
+
+\subsubsection*{Rigid images}
+
+\begin{theorem}\label{thm:rigid} % C54
+Let $a\colon H\to\mathbb{Z}$, $|H| = N\ge2$, have autocorrelation $q^2[g=0]+\mu$ and be constant modulo $q$. Then
+$a = b + \varepsilon q[h_0]$ for some $b\in\mathbb{Z}$, $h_0\in H$ and $\varepsilon = \pm1$. In particular, if $D$ is a signed
+difference set with $n = q^2$ and $H$ a quotient with $\gcd(|H|,q)=1$ such that every prime divisor of $q$ is self-conjugate modulo
+$\exp H$, then its coset sums on $H$ have this form, with $Nb+\varepsilon q = \pm s$.
 \end{theorem}
-The sources treat $\lambda=0$ and $c=1$; the signed form and general $c$ are ours.
-\todo{proof}
+
+\begin{proof}
+Write $a = a_0 + qT$ with $T\in\mathbb{Z}[H]$. Then $T$ has autocorrelation $[g=0]+\nu$, so with $t = \sum_h T(h)$ and
+$S = \sum_h T(h)^2$ we get $t^2 = S + (N-1)\nu$ and $S = 1+\nu$, hence $NS = t^2+N-1$. Equivalently,
+\[
+  \sum_{\{h,h'\}}\bigl(T(h)-T(h')\bigr)^2 = NS - t^2 = N-1,
+\]
+the sum over unordered pairs. If $T$ takes at least two values, the pairs with $T(h)\neq T(h')$ number at least $N-1$, with
+equality only if one value is taken exactly once; each contributes at least~$1$. So $T$ is constant except at one point, where
+it differs by $\pm1$: $a = b+\varepsilon q[h_0]$. For a signed difference set, Theorem~\ref{thm:turyn} for each prime of $q$ and the
+Chinese remainder theorem make $a$ constant modulo $q$, and Lemma~\ref{lem:contraction} gives the autocorrelation.
+\end{proof}
+
+For $\lambda = 0$ this is the remark after~\cite[Thm.~2.2]{agz} and~\cite[Thms.~4.6, 4.10]{tan}; the proof above uses no characters.
+With a multiplier fixing a translate of the coset sums on a larger quotient $\tilde H\to H$ (Theorem~\ref{thm:mcfarland}), the
+point $h_0$ is fixed by the multiplier, and a search over the vectors on $\tilde H$ whose fibre sums are $b+\varepsilon q[h_0]$
+(Section~\ref{sec:method}) settles \lrows{RigidRows} cases.
+
+\subsubsection*{Halving}
+
+\begin{theorem}[signed form; for weighing matrices with $c = 1$: Arasu~{\cite[Thm.~4]{arasu98}}; Schmidt and Smith~{\cite[proof of Lemma~6.2]{schmidt-smith}}; {\cite[proof of Thm.~4.22]{tan}}]\label{thm:halving} % C26, C37, C74
+Let $u\in H$ have order $2$ with $a(h+u)\equiv a(h)\pmod 2$ for all $h$; by Theorem~\ref{thm:ma} with $p = 2$ and $b = 1$ this holds
+when $4\mid n$, $H = \mathbb{Z}_{2^j}\times K$ with $2$ self-conjugate modulo $\exp K$, and $u$ is the element of order $2$ of
+$\mathbb{Z}_{2^j}$. Let $\bar a$ be the contraction of $D$ to $H/\langle u\rangle$ and $Z = \bar a/2$. Then $Z$ is integral, and with
+$k' = (k+\lambda)/4$, $\lambda' = \lambda/2$,
+\[
+  |Z(h)|\le c,\quad \sum_h Z(h) = \tfrac{s}{2},\quad \sum_h Z(h)^2 = k'+\lambda'(c-1),\quad
+  \sum_h Z(h)Z(h+g) = \lambda'c\ (g\neq 0),
+\]
+$\sum_h|Z(h)|\le k/2$ with $\sum_h|Z(h)|\equiv s/2\pmod 2$, and $8\mid 2s-(k+\lambda(2c-1))$. If $c = 1$, then $Z$ is a signed
+difference set with parameters $(v/2,k',\lambda')$; if moreover $G = \langle u\rangle\oplus K$, then $D(x) = Z(x)+T(x)$ and
+$D(x+u) = Z(x)-T(x)$ for $x\in K$, where $Z$ and $T$ have disjoint supports and $T$ is a signed difference set with parameters
+$(v/2,(k-\lambda)/4,0)$ on $K$.
+\end{theorem}
+
+\begin{proof}
+The fibre of $h\in H/\langle u\rangle$ is $\{h,h+u\}$ in $H$, and $a(h)+a(h+u)$ is even, so $Z$ is integral. The contraction
+$\bar a$ has fibres of size $2c$, and Lemma~\ref{lem:contraction} for $\bar a$ gives $|\bar a|\le 2c$, $\sum\bar a = s$,
+$\sum\bar a^2 = k+\lambda(2c-1)$, autocorrelation $2c\lambda$ and $\sum|\bar a|\le k$; dividing by $2$ and $4$ gives the displayed
+relations, as $k+\lambda(2c-1) = 4(k'+\lambda'(c-1))$, and $|x|\equiv x\pmod 2$ gives the parity. Summing $4Z-4Z^2 = -4Z(Z-1)\equiv 0
+\pmod 8$ over $H/\langle u\rangle$ gives $8\mid 2s-4(k'+\lambda'(c-1))$. For $c = 1$ the bound $|Z|\le 1$ makes $Z$ a signed
+difference set. If $G = \langle u\rangle\oplus K$, put $T(x) = (D(x)-D(x+u))/2$; then $Z\pm T\in\{0,\pm1\}$ forces one of $Z(x)$,
+$T(x)$ to vanish. Finally $2T$ is the contraction of $D$ to $K$ twisted by the character $\chi$ of order $2$ of
+$\langle u\rangle$; expanding its autocorrelation, the terms with $\lambda$ carry the factor $\sum_{e\in\langle u\rangle}\chi(e) = 0$, so
+$2T$ has autocorrelation $n[g=0]$ and $T$ has autocorrelation $(n/4)[g=0]$.
+\end{proof}
+
+The sources treat $\lambda = 0$ and $c = 1$; the signed form, general $c$ and the condition modulo $8$ are ours. The halved row
+must exist, and the condition modulo $8$ must hold, on every such quotient; together they settle
+\lrows{DescentRows}${}+{}$\lrows{HalfRows}${}+{}$\lrows{HalvingRows} cases. For $c = 1$ and $G = \langle u\rangle\oplus K$ the pair
+$(Z,T)$ can be searched directly:
+
+\begin{example}\label{ex:n464} % C37 (b)
+There is no signed difference set with parameters $(54,46,10)$ in $\mathbb{Z}_3\times\mathbb{Z}_{18}\cong\mathbb{Z}_2\oplus(\mathbb{Z}_3\times\mathbb{Z}_9)$:
+by Theorem~\ref{thm:halving} it would give signed difference sets $(27,14,5)$ and $(27,9,0)$ on $\mathbb{Z}_3\times\mathbb{Z}_9$ with
+disjoint supports, and an exhaustive search over the first, normalized, finds no such pair (\lrows{PairRows} case).
+\end{example}
+
+\subsubsection*{Edge splitting}
+
+Let the Sylow $2$-subgroup $U$ of $G$ have order $2^{\mathrm u}$ and exponent $2^j$, $V$ its complement, and $4^{\alpha}\mid n$ with
+$j = \mathrm u-\alpha+1$ (Ma's edge), $2$ self-conjugate modulo $\exp V$. Let $h\in 2^{j-1}U$ have order $2$.
+
+\begin{theorem}\label{thm:edge} % C68 (A)
+In this setting suppose there are $m = 2^{\alpha-1}$ surjections $\varphi_W\colon G\to\mathbb{Z}_{2^j}\times V$ with
+$\varphi_W(h) = (2^{j-1},0)$ such that, for every $t\in U$,
+\[
+  \sum_W\bigl([\varphi_W(t) = 0]-[\varphi_W(t-h) = 0]\bigr) = m\bigl([t=0]-[t=h]\bigr). \tag{A1}
+\]
+Then $D(x+h)\equiv D(x)\pmod 2$ for all $x$. Consequently the contraction of $D$ to $G/\langle h\rangle$, halved, is a signed
+difference set with parameters $(v/2,(k+\lambda)/4,\lambda/2)$, and in particular $2|s|\le k+\lambda$.
+\end{theorem}
+
+\begin{proof}
+Theorem~\ref{thm:ma} with $b = \alpha$ applied to each $\varphi_W$ gives $2^{\alpha}\mid a_W(\varphi_W(x)+\varphi_W(h))-a_W(\varphi_W(x))$
+for the coset sums $a_W$. Writing each coset sum as a sum of values of $D$ and summing over $W$, (A1) turns the sum of these
+differences into exactly $m\,(D(x+h)-D(x))$; as it is divisible by $2^{\alpha} = 2m$, we get $2\mid D(x+h)-D(x)$. Then Theorem~\ref{thm:halving} with $c = 1$ along $\langle h\rangle$ gives the halved
+set, and $|s/2|\le k'$ gives $2|s|\le k+\lambda$.
+\end{proof}
+
+We check (A1) for each case by a permutation of kernel lists; whether it holds for every non-cyclic $U$ at Ma's edge we have not
+decided. At the extreme $n = 4^{\alpha}$ the same maps give more.
+
+\begin{corollary}\label{cor:edgeblocks} % C68 (A, E4c)
+In Theorem~\ref{thm:edge} let $n = 4^{\alpha}$, and suppose that all the sets $\ker\varphi_W\cup(\ker\varphi_W+h)$ equal the kernel $S$
+of one surjection $\chi\colon G\to H'$. Then the coset sums of $D$ on $H'$ vanish on $m$ cosets, so
+$k+\lambda(v-1)\le(|H'|-m)\bigl(k+\lambda(2m-1)\bigr)$.
+\end{corollary}
+
+\begin{proof}
+At $n = 4^{\alpha}$, Theorem~\ref{thm:block} with $p = 2$ on each $\varphi_W$ gives $a_W(z)-a_W(z+u) = 2^{\alpha}g_W(z)$ with $g_W = \pm1$
+on exactly one pair $\{h_W,h_W+u\}$ and $0$ elsewhere. With (A1), $D(x)-D(x+h) = 2T(x)$ where $T = \sum_W g_W\circ\varphi_W$. Then
+$\sum_xT(x)^2 = n/2 = 2m^2 = \sum_x\sum_W|g_W(\varphi_W(x))|$, while $T(x)^2\le|T(x)|\le\sum_W|g_W(\varphi_W(x))|$ for every $x$; so the
+$m$ sets $\varphi_W^{-1}\{h_W,h_W+u\}$ are disjoint and $D(x)+D(x+h) = 0$ on them. These sets are $m$ distinct cosets of $S$, on which
+the coset sums vanish, and Cauchy--Schwarz on the remaining $|H'|-m$ coset sums, with Lemma~\ref{lem:contraction}, gives the
+inequality, since $s^2 = k+\lambda(v-1)$.
+\end{proof}
+
+Theorem~\ref{thm:edge} and Corollary~\ref{cor:edgeblocks} settle \lrows{EdgeSplitRows} cases; we found nothing like them in print.
+
+\subsubsection*{Rule E}
+
+\begin{theorem}\label{thm:rulee} % C89
+Let $G$ map onto $\mathbb{Z}_4\times\mathbb{Z}_8\times V$ with $|V|$ odd and $2$ self-conjugate modulo $\exp V$, and $4\mid n$. Then
+the contraction $a$ of $D$ to $H = (\mathbb{Z}_2\times\mathbb{Z}_2)\times V$ is even. If moreover $n = 4m^2$, every prime of $m$ is
+self-conjugate modulo $\exp H$ and $\gcd(|H|,m) = 1$, then $a/2 = b+\varepsilon m[h_0]$, so $|H|b+\varepsilon m = \pm s/2$ with
+$|b|,|b+\varepsilon m|\le c/2$, where $c = v/|H|$.
+\end{theorem}
+
+\begin{proof}
+Theorem~\ref{thm:ma} with $p = 2$, $b = 1$ on the two cyclic quotients $(x,y,w)\mapsto(y,w)$ and $(x,y,w)\mapsto(2x+y,w)$ of
+$\mathbb{Z}_4\times\mathbb{Z}_8\times V$ gives two parity relations between coset sums; their sum, an identity over $\mathbb{F}_2$, makes
+every coset sum on $H$ even. By Lemma~\ref{lem:contraction} the halved vector $a/2$ has autocorrelation $m^2[g=0]+\lambda c/4$;
+it is constant modulo $m$ by Theorem~\ref{thm:turyn} for each prime of $m$ ($m$ is odd, as $\gcd(|H|,m) = 1$), so
+Theorem~\ref{thm:rigid} applies, and $|a|\le c$ gives the box.
+\end{proof}
+
+We found this nowhere in print; it uses the method of Ma and Schmidt~\cite{ma-schmidt}. A case dies when no $b$ meets the box;
+this settles \lrows{RuleERows} cases.
+
+\subsubsection*{Coset types on a Ma quotient}
+
+\begin{theorem}[for $\lambda = 0$, $c = 1$, $n = p^{2r}$: Arasu and Ma~{\cite[Thm.~3.1]{arasu-ma01}}]\label{thm:defect} % C46
+Under the hypotheses of Theorem~\ref{thm:ma}, let $u$ generate $P$ and, for a coset $C = h+P$, let
+$\delta(C) = p\sum_{x\in C}a(x)^2-\bigl(\sum_{x\in C}a(x)\bigr)^2$. Then $\sum_C\delta(C) = (p-1)\,n$, and each $\delta(C)$ is $0$ or at
+least $(p-1)p^{2b}$. In particular at most $n/p^{2b}$ cosets of $P$ carry non-constant coset sums.
+\end{theorem}
+
+\begin{proof}
+By Lemma~\ref{lem:contraction} on $H$ and on $H/P$, $\sum_C p\sum_{x\in C}a(x)^2 = p(k+\lambda(c-1))$ and
+$\sum_C(\sum_{x\in C}a(x))^2 = k+\lambda(pc-1)$; their difference is $(p-1)(k-\lambda)$. Further
+$\delta(C) = \sum_{\{x,y\}\subseteq C}(a(x)-a(y))^2$, and by Theorem~\ref{thm:ma} every difference is a multiple of $p^b$; if one is
+nonzero, at least $p-1$ of the pairs differ, each by at least $p^b$.
+\end{proof}
+
+With the bounds of Lemma~\ref{lem:contraction} on $H$ and $H/P$ the cosets fall into finitely many types, and a case dies when the
+type counts admit no solution; we certify this by integer weights that make every admissible type nonnegative and the total
+negative (Section~\ref{sec:method}). This settles \lrows{MaCosetCountRows} cases. The identity is in~\cite[(4.2)--(4.3)]{he-wu}
+and~\cite[Lemma~5.2]{gordon} in another form; general $c$ and $\lambda$ are ours.
+
+\subsubsection*{The block structure at $n = p^{2a}$}
+
+\begin{theorem}\label{thm:block} % C57, C61
+Let $n = p^{2a}$, $p$ prime, $U$ the Sylow $p$-subgroup of $G$ and $V = G/U$, with $p$ self-conjugate modulo $\exp V$; let
+$\psi\colon G\to\mathbb{Z}_{rp}\times V$ be a surjection inducing the quotient map on $V$, $Y$ the contraction of $D$ along $\psi$,
+$P$ the subgroup of order $p$ of $\mathbb{Z}_{rp}$, and $S(h) = \sum_{x\in h+P}Y(x)$. Then $Z = (pY-S)/p^{a}$ is integral, and
+$Z = \eta\,(1_{h_0+P}-p[h_0])$ for some $h_0$ and $\eta\in\{\pm1\}$: the class $\psi$ contributes on one fibre of $V$, in one coset
+of $P$, with one sign.
+\end{theorem}
+
+\begin{proof}
+By Theorem~\ref{thm:ma} with $b = a$, the values of $Y$ on a coset $h+P$ agree modulo $p^a$; hence $pY(h)-S(h) = \sum_{e\in P}(Y(h)-Y(h+e))$
+is divisible by $p^a$, $Z$ sums to $0$ on each coset, and $Z(h+e)-Z(h) = p\,(Y(h+e)-Y(h))/p^a\equiv 0\pmod p$. By the identity in the
+proof of Theorem~\ref{thm:defect}, $\sum_h(pY(h)-S(h))^2 = p\sum_C\delta(C) = p(p-1)n$, so $\sum_h Z(h)^2 = p(p-1)$. On a coset where $Z$
+is not $0$, its values are congruent modulo $p$ and sum to $0$: if they are $\not\equiv0\pmod p$, all are nonzero and the sum of squares
+is at least $(p-1)+(p-1)^2 = p(p-1)$, with equality only for $\eta(1,\dots,1,-(p-1))$; if they are $\equiv 0$, at least two are nonzero
+multiples of $p$ and the sum of squares is at least $2p^2$. So exactly one coset carries $Z$, in the stated form.
+\end{proof}
+
+Fourier inversion, written as an identity over a subgroup and checked case by case, reassembles the fibres; on that structure
+three short arguments (an inversion modulo $27$, a count of differences in the special fibre of $1-D$, and a class count on
+$\mathbb{Z}_3^3$) and, on quotients, a congruence modulo $2^{a+2}$ with an exact cover of the fibres, settle
+\lrows{FibreRows}${}+{}$\lrows{FibreQuotRows} cases (Section~\ref{sec:method}). The divisibility is Ma's~\cite{ma-thesis,ma-schmidt};
+the block structure and the rules are ours. For difference sets these parameters are excluded by Turyn's exponent
+bound~\cite[Thm.~4.33]{lander}.
 
 \subsection{Characters of $p$-group quotients}\label{sec:res-pgroup}
 
