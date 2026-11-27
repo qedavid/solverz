@@ -612,15 +612,102 @@ The decomposition over the quadratic classes goes back to Mann (see~\cite{baumer
 
 \subsection{Field descent}\label{sec:res-descent}
 
-\todo{C27, C76; the two statements below}
+\begin{theorem}\label{thm:unram} % C27
+Let $D$ be a signed difference set, $\mathbb{Z}_m$ a quotient of $G$ with fibres of size $c$ and $\gcd(m,n) = 1$, and $m = Fd$ such that every
+$t = 1+Fu$ ($0\le u<d$) is prime to $m$ and congruent modulo $m$ to a power of each prime divisor of $n$. Then $\varphi(m)\,n\le m\,F\,c^2$.
+\end{theorem}
+
+\begin{proof}
+By Theorem~\ref{thm:mcfarland}, a translate $Y$ of the coset sums on $\mathbb{Z}_m$ is fixed by every such $t$; it has $|Y|\le c$ and autocorrelation
+$n[g=0]+\lambda c$. For a unit $a$ let $\chi_a(Y) = \sum_hY(h)\zeta^{ah}$, $\zeta = e^{2\pi i/m}$. Replacing $h$ by $th$ gives
+$\chi_a(Y) = \sum_hY(h)\zeta^{ah}w_h^u$ with $w_h = \zeta^{aFh}$, a $d$-th root of unity; averaging over $u<d$ keeps only the $h$ with $Fh = 0$, so
+$\chi_a(Y) = \chi_a(Y_S)$ with $S = \{h: Fh = 0\}$, $|S| = F$. Since $|\chi_a(Y)|^2 = n$ for the $\varphi(m)$ units $a$, Parseval gives
+$\varphi(m)\,n\le\sum_a|\chi_a(Y_S)|^2 = m\sum_{h\in S}Y(h)^2\le mFc^2$.
+\end{proof}
+
+For $\gcd(m,n)=1$ this is at least as strong as Schmidt's bound (Theorem~\ref{thm:fbound}): the descent is replaced by a multiplier, and the single
+fixed translate removes Schmidt's root-of-unity factor; on $\mathrm{SDS}(200,139,18)$ in $\mathbb{Z}_2\times\mathbb{Z}_{100}$ it gives $F = 10$ where
+$F(100,121) = 20$ decides nothing. It settles \zrows{Z30} cases.
+
+The next two results use Theorem~\ref{thm:leungschmidt} on $\mathbb{Z}_m$ itself ($c = 1$). For $P\le\mathbb{Z}_m$ of order $p$ and $f\colon\mathbb{Z}_m\to\{0,\pm1\}$ with
+autocorrelation $n[g=0]+\lambda$, summing the autocorrelation over $P$ gives, as in the proof of Proposition~\ref{prop:ruleq},
+\begin{equation}\label{eq:pcount}
+  \sum_x\sum_{z\in P}f(x)\bigl(f(x)-f(x+z)\bigr) = (p-1)\,n,
+\end{equation}
+where a coset of $P$ on which $f$ is constant contributes $0$ and any other at most $p^2-1$.
 
 \begin{theorem}\label{thm:confinement} % C72
-\todo{the bound $p(p-1)n\le(m/p)(p^2-1)$ on $\mathbb{Z}_{p^2w}$ with its Lean hypotheses (R102 item 1)}
+Let $D$ be a signed difference set on $\mathbb{Z}_m$, $m = p^2w$ with $p$ an odd prime and $\gcd(p,2w) = \gcd(n,w) = 1$, and let $t\equiv1\pmod w$,
+$t\not\equiv1\pmod m$, $t^p\equiv1\pmod m$, lie in the decomposition group of every prime divisor of $n$ on each level $\mathbb{Z}_{m/g}$,
+$g\mid w$. Kronecker descent on the level $g$ gives $\chi_{ut}(D) = \zeta^{uy_g}\chi_u(D)$ for the $u$ with $p\nmid u$ and $\gcd(u,w) = g$, with
+$py_g = 0$. If all $y_g$ are equal, then $p(p-1)\,n\le (m/p)(p^2-1)$.
 \end{theorem}
 
-\begin{theorem}\label{thm:inertia} % C56
-\todo{no signed difference set with $n=p$ contracting to $\mathbb{Z}_{pe}$ (R102 item 1: no condition on $t$ needed)}
+\begin{proof}
+If all $y_g$ equal $y$, a translate $f$ of $D$ has $\chi_{ut}(f) = \chi_u(f)$ for every $u$ with $p\nmid u$. These are the characters
+nontrivial on the subgroup $P$ of order $p$, so $f(t\,\cdot)-f$ is $P$-periodic. As $t = 1+jpw$ with $p\nmid j$, for $p\nmid x$ the map $x\mapsto tx$
+permutes $x+P$ in one cycle of length $p$; summing the constant $f(tx)-f(x)$ around it gives $0$, so $f$ is constant on every coset of $P$
+outside $p\mathbb{Z}_m$. In~\eqref{eq:pcount} only the $m/p^2$ cosets of $P$ inside $p\mathbb{Z}_m$ contribute, so $(p-1)n\le(m/p^2)(p^2-1)$.
+\end{proof}
+
+Whether the $y_g$ agree is decided by the integrality of $E(x) = \sum_af(a)f(ta-x)$, whose characters are $n\zeta^{uy_g}$; we check it per case by a
+finite computation (Section~\ref{sec:method}). The conclusion that $f$ is constant on those cosets is also part~1 of
+Theorem~\ref{thm:leungschmidt} when $p^2\nmid F(m,n)$; the bound is ours. It settles \lrows{ConfinementRows} cases, the analogue for $p = 2$
+with $t\equiv5\pmod{2^a}$ included.
+
+\begin{theorem}\label{thm:intchannel} % C76
+Let $m = pw$ with $p$ an odd prime, $p\nmid w$ and $\gcd(p-1,2w) = 2$, and let $t\equiv1\pmod w$ be a primitive root modulo $p$ that lies in the
+decomposition group of every prime divisor of $n$ on each level $\mathbb{Z}_{m/g}$, $g\mid w$. Kronecker descent on the level $g$ gives
+$\chi_{ut}(D) = \sigma_g\zeta^{uy_g}\chi_u(D)$ with $\sigma_g = \pm1$ and $py_g = 0$. If all $\sigma_g = 1$ and all $y_g$ are equal, then a signed
+difference set with parameters $(m,k,\lambda)$ on $\mathbb{Z}_m$ has $n\le 4w$.
 \end{theorem}
+
+\begin{proof}
+Under the hypothesis a translate $f$ of $D$ satisfies $f(tx) = f(x)$. Write $\mathbb{Z}_m = \mathbb{Z}_p\times\mathbb{Z}_w$; then $t$ acts as a primitive
+root on the first factor and trivially on the second, so on each coset $\mathbb{Z}_p\times\{b\}$ of $U = \{x: px = 0\}$ it fixes $(0,b)$ and permutes
+the other $p-1$ points in one cycle. Hence $f$ takes a value $\delta_b$ at $(0,b)$ and a constant value $\eta_b$ on the rest of the coset. In
+\eqref{eq:pcount} with $P = U$ such a coset contributes $p(\delta_b^2+(p-1)\eta_b^2)-(\delta_b+(p-1)\eta_b)^2 = (p-1)(\delta_b-\eta_b)^2\le4(p-1)$,
+and there are $w$ cosets; so $(p-1)n\le4(p-1)w$.
+\end{proof}
+
+The levels' signs are where the hypothesis $\gcd(p-1,2w) = 2$ enters: on a class $u\equiv u_V\pmod w$ with $4u_V = 0$, a sign $-1$ would give
+$n = p(A^2+B^2)$, so for $n/p\equiv3\pmod4$ every sign is $+1$; the shifts are then equal by the integrality of $E$, a check we carry out per
+case. For $n$ a power of $p$ the $t$-fixed translate is Leung and Schmidt's Theorem~B; the bound and the sign step are ours. It settles
+\lrows{IntegerChannelRows} cases.
+
+\begin{theorem}\label{thm:inertia} % C56
+Let $p\neq e$ be odd primes. No function $f\colon\mathbb{Z}_{pe}\to\mathbb{Z}$ has autocorrelation $p[g=0]+\mu$. In particular, no signed difference
+set with $n = p$ has a contraction onto $\mathbb{Z}_{pe}$.
+\end{theorem}
+
+\begin{proof}
+By the Chinese remainder theorem there is $t$ with $t\equiv1\pmod e$ that is a primitive root modulo $p$; it lies in the inertia group of every
+prime above $p$. For a unit $u$, $\chi_u(f)$ has absolute value squared $p$, so $\sigma_t$ fixes the ideal $(\chi_u(f))$ and $\chi_{ut}(f) =
+\varepsilon\zeta^{uz}\chi_u(f)$ for a translate of $f$, one sign $\varepsilon$ and some $z$ with $ez = 0$ (Kronecker descent, as in
+Theorem~\ref{thm:kronecker}). With $m = pe$, Fourier inversion splits
+\[
+  mf(x) = U(x) + e\,c_E(x) + p\,c_P(x) - s,
+\]
+where $U(x) = \sum_{u\in\mathbb{Z}_m^\times}\chi_u(f)\zeta^{-ux}$ is the unit part, $c_E(x)$ the sum of $f$ over the class of $x$ modulo $e$ and $c_P(x)$
+the sum over its class modulo $p$. The contraction $c_E$ to $\mathbb{Z}_e$ has autocorrelation $p[d=0]+\mu p$, and $c_P$ to $\mathbb{Z}_p$ has
+autocorrelation $p[d=0]+\mu e$.
+
+If $(\varepsilon,z)\neq(1,0)$, every $\varepsilon\zeta^{uz}$ is a $(p-1)$-th root of unity other than $1$, so $U$ vanishes at the points fixed by $t$,
+which are the $x$ with $p\mid x$. There $c_P(x) = c_P(0)$, so $e\,c_E(b) = pe\,f(x_b)-\kappa$ for every $b\in\mathbb{Z}_e$, with $x_b$ the point with
+$p\mid x_b$ over $b$ and $\kappa = pc_P(0)-s$. Hence $e\mid\kappa$ and $c_E\equiv-\kappa/e\pmod p$ is constant modulo $p$; its autocorrelation at
+$d\neq0$ is $\mu p\equiv0$, so $p\mid e(\kappa/e)^2$ and $p\mid c_E$. Writing $c_E = pc'$, the difference between the autocorrelations at $0$ and at
+$1$ gives $p^2(\sum c'^2-\sum c'c'(\cdot+1)) = p$, impossible.
+
+If $(\varepsilon,z) = (1,0)$, then $U(tx) = U(x)$, and $c_E(tx) = c_E(x)$ as $t\equiv1\pmod e$; comparing the decomposition at $x$ and $tx$ gives
+$c_P(tx)-c_P(x) = e(f(tx)-f(x))$, so $e\mid c_P(ga)-c_P(a)$ for the primitive root $g\equiv t\pmod p$. Kronecker descent on $\mathbb{Z}_p$ gives,
+for a translate, $R(gx) = \pm R(x)$ with $R = pc_P-s$, $\sum R = 0$ and $\sum R^2 = p^2(p-1)$. With $+$, $R$ is constant off $0$, and then
+$R(1)^2 = p$, impossible. With $-$, $R(0) = 0$ and $R = \pm p$ off $0$, alternating with the quadratic character; then the values of $c_P$ at $a$ and
+$ga$ differ by $1$ or $2$ for some $a$, and $e$ would divide $1$ or $2$.
+\end{proof}
+
+The Lean statement assumes such a $t$ and a $w$ with $(t-1)w\equiv1\pmod p$; both always exist (R102). For $D\ge0$, nonexistence at prime $n$ is
+Lander's conjecture at prime order~\cite{leung-schmidt}; Leung and Schmidt's Theorem~B gives the decomposition; the signed statement is ours.
+It settles \zrows{Z77} cases.
 
 \subsection{Lines and blocks on a non-cyclic Sylow subgroup}\label{sec:res-lines}
 
