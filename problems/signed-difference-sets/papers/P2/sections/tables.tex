@@ -1,2 +1,98 @@
 \section{Results by criterion}\label{sec:tables}
-\todo{settled and reach per criterion; corrections; remark rem:cw195}
+
+Table~\ref{tab:settled} gives, for each criterion, the number of cases it settles: each of the \ourNone{} cases without a signed difference set is
+counted once, under the criterion whose Lean certificate settles it. \todo{reach column, from scratch/reach/reach.tsv, with its footnote}
+
+\begingroup\small
+\begin{longtable}{@{}p{0.55\textwidth}p{0.25\textwidth}r@{}}
+\caption{Cases settled per criterion.}\label{tab:settled}\\
+\toprule
+Criterion & Statement & Cases\\
+\midrule
+\endfirsthead
+\toprule
+Criterion & Statement & Cases\\
+\midrule
+\endhead
+\multicolumn{3}{@{}l}{\emph{Counting on the support}}\\
+Support parity & Thm.~\ref{thm:parity} & \zrows{Z11}\\
+Complement positivity; the $(256,246,182)$ case & Thms.~\ref{thm:complement}, \ref{thm:twotorsion} & \zrows{Z47}\\
+Planar zero sets & Thm.~\ref{thm:planar} & \zrows{Z97}\\
+$k = v-1$ & Cor.~\ref{cor:fullweight} & \zrows{Z67}\\
+Small cases: exhaustion, contraction, lift & Lemma~\ref{lem:contraction}, \S\ref{sec:method} & $\zrows{Z1}+\zrows{Z2}+\zrows{Z26}+\zrows{Z41}+\zrows{Z33}$\\
+\multicolumn{3}{@{}l}{\emph{Self-conjugacy}}\\
+Turyn's congruence; moments; box; several moduli & Thm.~\ref{thm:turyn}, Prop.~\ref{prop:box} & $\zrows{Z8}+\zrows{Z9}+\zrows{Z10}+\zrows{Z22}$\\
+Marked counts per coset & Thm.~\ref{thm:turyn}, \S\ref{sec:method} & $\zrows{Z16}+\zrows{Z38}$\\
+Rigid images; descent; the value model & Thms.~\ref{thm:rigid}, \ref{thm:descent}, \ref{thm:selfconjvalue} & $\zrows{Z60}+\zrows{Z61}+\zrows{Z62}$\\
+\multicolumn{3}{@{}l}{\emph{Characters of $p$-group quotients}}\\
+Quotients of exponent $2$, $4$, $3$ & Thm.~\ref{thm:smallexp} & $\zrows{Z17}+\zrows{Z18}+\zrows{Z19}$\\
+Sylow divisibility & Thm.~\ref{thm:sylow} & \zrows{Z25}\\
+Slice profiles at $n = 4^e$; the cube rule & \S\ref{sec:res-pgroup}, Thm.~\ref{thm:cube} & $\zrows{Z73}+\zrows{Z74}$\\
+\multicolumn{3}{@{}l}{\emph{Ma's lemma}}\\
+Ma's lemma; with a second modulus; at its edge & Thm.~\ref{thm:ma} & $\zrows{Z24}+\zrows{Z48}+\zrows{Z35}$\\
+Halving; even contraction & Thm.~\ref{thm:halving}, Ex.~\ref{ex:n464} & $\zrows{Z29}+\zrows{Z37}+\zrows{Z40}+\zrows{Z69}+\zrows{Z32}$\\
+Divided contraction, one and two levels & Thm.~\ref{thm:ma}, \S\ref{sec:method} & $\zrows{Z39}+\zrows{Z42}+\zrows{Z43}+\zrows{Z63}$\\
+Rule E; edge splitting & Thms.~\ref{thm:rulee}, \ref{thm:edge} & $\zrows{Z68}+\zrows{Z66}$\\
+Coset types; the Ma tower; blocks & Thms.~\ref{thm:defect}, \ref{thm:block} & $\zrows{Z46}+\zrows{Z64}+\zrows{Z65}$\\
+\multicolumn{3}{@{}l}{\emph{Multipliers}}\\
+Orbit exhaustion on $G$ & Thm.~\ref{thm:mcfarland} & $\zrows{Z15}+\zrows{Z27}$\\
+Coset search on a quotient; self-conjugate exemption & Thms.~\ref{thm:mcfarland}, \ref{thm:exempt} & $\zrows{Z28}+\zrows{Z51}+\zrows{Z31}$\\
+Partial, ramified, second multipliers; fibre residues & Thms.~\ref{thm:partial}, \ref{thm:ramified}, \ref{thm:defectmult}, Prop.~\ref{prop:fibreres} & $\zrows{Z52}+\zrows{Z53}+\zrows{Z54}+\zrows{Z59}$\\
+Fixed subgroups and cross-link; orbit fibres & Prop.~\ref{prop:crosslink}, \S\ref{sec:multipliers} & $\zrows{Z55}+\zrows{Z56}$\\
+Rule Q; the quadratic period pair & Prop.~\ref{prop:ruleq}, Thm.~\ref{thm:periodpair} & $\zrows{Z57}+\zrows{Z58}$\\
+\multicolumn{3}{@{}l}{\emph{Field descent}}\\
+Unramified bound; Schmidt's bound & Thms.~\ref{thm:unram}, \ref{thm:fbound} & $\zrows{Z30}+\zrows{Z36}$\\
+Kronecker descent; Baumert & Thm.~\ref{thm:kronecker}, \S\ref{sec:method} & $\zrows{Z75}+\zrows{Z76}$\\
+Inertia rule; confinement and integer channels & Thms.~\ref{thm:inertia}, \ref{thm:confinement}, \ref{thm:intchannel} & $\zrows{Z77}+\zrows{Z78}$\\
+\multicolumn{3}{@{}l}{\emph{Lines and blocks}}\\
+Line tomography & Thm.~\ref{thm:ils} & $\zrows{Z44}+\zrows{Z90}$\\
+Tomography at $n = p^2$; the $\mathbb{Z}_2$-twist & Thms.~\ref{thm:tomosq}, \ref{thm:turyn} & \zrows{Z45}\\
+Line blocks; $\mathbb{Z}_3^2$ counts; ownership; rule D & Thms.~\ref{thm:lineblocks}, \ref{thm:z3z3}, Prop.~\ref{prop:ownership} & $\zrows{Z83}+\zrows{Z84}+\zrows{Z85}+\zrows{Z86}$\\
+\multicolumn{3}{@{}l}{\emph{Channels and joins}}\\
+Tan's channels; rule T; dichotomy; signed Arasu--Ma & Thms.~\ref{thm:tan}, \ref{thm:dichotomy}, \ref{thm:signedam} & $\zrows{Z91}+\zrows{Z98}+\zrows{Z87}+\zrows{Z93}+\zrows{Z94}$\\
+Joins & \eqref{eq:join} & $\zrows{Z99}+\zrows{Z88}+\zrows{Z95}+\zrows{Z70}+\zrows{Z71}$\\
+Channels over a $2$-group; the spike rule & Props.~\ref{prop:twoadic}, \ref{prop:spike} & $\zrows{Z89}+\zrows{Z72}$\\
+\multicolumn{3}{@{}l}{\emph{Mod-$q$ vanishing and $p\,\|\,n$}}\\
+Mod-$q$ split & Thm.~\ref{thm:modq} & $\zrows{Z79}+\zrows{Z80}+\zrows{Z81}$\\
+Wilbrink at $2$ & Thm.~\ref{thm:wilbrink} & \zrows{Z82}\\
+The slice lemma: rules P, W, R & Thm.~\ref{thm:slice}, Cors.~\ref{cor:ruleP}, \ref{cor:ruleW}, Thm.~\ref{thm:ruleR} & \zrows{Z92}\\
+\bottomrule
+\end{longtable}
+\endgroup
+
+\subsection*{Corrections to the repository}
+
+\correctionsOpen{} cases listed as open in~\cite{gordon-db} are settled by published constructions; we give a Lean-checked set for each. One
+case listed as existing, $(475,241,120)$ in $\mathbb{Z}_{475}$, has no signed difference set: it is settled by Lean, and the repository has since
+corrected it.
+
+\begingroup\small
+\begin{longtable}{@{}p{0.47\textwidth}p{0.47\textwidth}@{}}
+\caption{Corrections.}\label{tab:corrections}\\
+\toprule
+Cases & Construction\\
+\midrule
+$(211,106,51)$, $(223,112,54)$, $(239,120,58)$, $(251,126,61)$, $(263,132,64)$, $(271,136,66)$, $(419,210,103)$, cyclic; $(27,14,5)$ in $\mathbb{Z}_3^3$;
+$(243,122,59)$ in $\mathbb{Z}_3^5$; $(343,172,84)$ in $\mathbb{Z}_7^3$ & Paley sets with zero~\cite[Prop.~2.3]{gordon}\\
+$(27,17,8)$ in $\mathbb{Z}_3^3$; $(475,241,120)$ in $\mathbb{Z}_5\times\mathbb{Z}_{95}$ & prime power pairs~\cite[Thm.~4.1]{gordon}\\
+$(421,316,25)$, cyclic & quartic residue classes~\cite[Prop.~5.5(2)]{hcg}\\
+$(243,82,1)$ in $\mathbb{Z}_3^5$ & \cite[Thm.~4.1]{hcg} at $m = 2$ with $x_1 = 0$ (the printed Example~4.2 is not a signed set)\\
+\bottomrule
+\end{longtable}
+\endgroup
+
+\subsection*{A circulant weighing matrix}
+
+\begin{theorem}\label{thm:cw195} % C31
+There is no circulant weighing matrix $\mathrm{CW}(195,100)$, that is, no signed difference set with parameters $(195,100,0)$ in $\mathbb{Z}_{195}$.
+\end{theorem}
+
+\begin{proof}
+Contract a $\mathrm{CW}(195,100)$ to $Y$ on $H = \mathbb{Z}_{65}$: fibres of size $3$, $|Y|\le3$ and $YY^{(-1)} = 100$. As $2^6\equiv-1\pmod{65}$, the prime $2$ is
+self-conjugate and Theorem~\ref{thm:turyn} makes all values of $Y$ even; as $5^2\equiv-1\pmod{13}$, Theorem~\ref{thm:ma} gives
+$5\mid Y(h+13)-Y(h)$. The difference is even, divisible by $5$ and at most $6$ in absolute value, so it is $0$: $Y$ is constant on the cosets of the
+subgroup of order $5$, so $\chi(Y) = 0$ for every character nontrivial on that subgroup, against $|\chi(Y)|^2 = 100$.
+\end{proof}
+
+Arasu, Gordon and Zhang list $\mathrm{CW}(195,100)$ as open~\cite[Table~10]{agz}. The argument is Turyn's and Ma's; it also follows from the nonexistence of a
+$\mathrm{CW}(65,25)$~\cite[Thm.~4]{arasu98} by halving.
