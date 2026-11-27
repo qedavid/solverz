@@ -19,7 +19,7 @@
 | [C15](C15.md) | C9 for squarefree n: one translate fixed by every multiplier | C1, C2 | verified | `IsSDS.exists_translate_fixed` | — |
 | [C16](C16.md) | C10 for squarefree n: multiplier-fixed coset sums | C3, C15 | verified | `IsSDS.exists_translate_fixed_contract` | — |
 | [C17](C17.md) | Real characters on a C₂^r quotient: 2^r ∣ s′ + √n·T, T odd | C1, C3 | verified | `not_hasSDS_of_realChars` | — |
-| [C18](C18.md) | RDS minus its subgroup: cyclic SDS (n((n+1)²+1), (n+1)²+n, n), n+1 a prime power | — | proved (n ≥ 2) | — | — |
+| [C18](C18.md) | RDS minus its subgroup: R − N is an SDS iff q = (n+1)² (n ≥ 2) | — | verified (conditional form; Bose's existence: literature) | `exists_isSDS_rMinusN_affine_iff_sq` | — |
 | [C19](C19.md) | Gaussian characters on an exponent-4 quotient: N a₀ = s′ ± m… + 2Σx | C1, C3, C17 | verified | `not_hasSDS_of_gaussChars` | — |
 | [C20](C20.md) | Eisenstein characters on an exponent-3 quotient: N a₀ = s′ + Σ(2A − B) | C1, C3, C19 | verified | `not_hasSDS_of_eisensteinChars` | — |
 | [C21](C21.md) | Ma's lemma on a mixed quotient C_{p^j} × K: p^⌊e/2⌋ > 2c ⇒ no SDS | C3, C5 | verified | `maRule` | — |
@@ -31,7 +31,7 @@
 | [C27](C27.md) | Field descent without ramification: φ(m) n ≤ m F c² on ZMod m, gcd(m, n) = 1 | C10 | verified | `IsSDS.totient_mul_le` | — |
 | [C28](C28.md) | The even contraction (C26 at any c): halved coset sums on Z_(2r) × K meet no demands | C3, C26 | verified | `not_hasSDS_of_evenContraction` | — |
 | [C29](C29.md) | Ma's lemma with an extra self-conjugate modulus: p^b·Q > 2c ⇒ no SDS (C21 × C5) | C21, C5 | verified | `maCombRule` | — |
-| [C30](C30.md) | Signed combinations of a relative difference set: R − N, G − R − N, G − 2R − N, G − R − 2N (I15) | — | proved | — | — |
+| [C30](C30.md) | Signed combinations of a relative difference set: R − N, G − R − N, G − 2R − N, G − R − 2N (I15) | — | verified | `isSDS_rMinusN_semiregular`, `isSDS_gMinusRMinusN_semiregular`, `isSDS_gMinusTwoRMinusN_sq`, `isSDS_gMinusRMinusTwoN_sq` | — |
 | [C31](C31.md) | CW(195, 100) does not exist (no SDS (195, 100, 0) in ℤ₁₉₅) | C29 | verified | `cw195_100_not_hasSDS` | — |
 | [C32](C32.md) | Field descent, one step at an odd prime p (p² ∣ m, 1 + m/p ≡ q^e): φ(m) n ≤ m (m/p) c² (Schmidt; P18 M1) | C27 | verified | `IsSDS.totient_mul_le_of_descent` | — |
 | [C33](C33.md) | Ma's lemma at its edge: p ∣ λc on a C21 quotient with b ≥ 1 (cyclic Sylow p of order ≥ p², p² ∣ n ⇒ p ∣ λ) | C21, C3 | verified | `IsSDS.dvd_lam_mul_of_ma` | — |
