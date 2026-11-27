@@ -902,4 +902,76 @@ McFarland's theorem~\cite[Thm.~3.4]{tan}; the rule is ours. It settles \zrows{Z7
 
 \subsection{A prime dividing $n$ once}\label{sec:res-slice}
 
-\todo{the slice theorem C69 (label thm:slice) with rules W and R (C71, C73) as corollaries}
+Every abelian group of order $pm$ with $p\nmid m$ is $\mathbb{Z}_p\times V$ with $|V| = m$. For $a\colon\mathbb{Z}_p\times V\to\mathbb{Z}$ write $a_j = a(j,\cdot)$ for
+the \emph{slices} and $z_j = \sum_ya_j(y)$ for their sums.
+
+\begin{theorem}[the slice lemma]\label{thm:slice} % C69
+Let $p$ be a prime, $V$ a finite abelian group with $p\nmid|V|$, and $a\colon\mathbb{Z}_p\times V\to\mathbb{Z}$ with autocorrelation $n[g=0]+\mu$, where
+$p\mid n$ and $p^2\nmid n$. Then for all $i,j\in\mathbb{Z}_p$ and $g\in V$,
+\[
+  |V|\sum_ya_i(y+g)\,a_j(y)\equiv z_iz_j\pmod p .
+\]
+More generally, if $\sigma$ is the automorphism $y\mapsto p^fy$ of $V$, then $|V|\sum_ya_i(\sigma^{-1}(y+g))\,a_j(y)\equiv z_iz_j\pmod p$.
+\end{theorem}
+
+\begin{proof}
+Let $k$ be a field of characteristic $p$ containing the $|V|$-th roots of unity, and $\psi\neq1$ a character of $V$ into $k^\times$. Put
+$A_j = \sum_ya_j(y)\psi(y)$ and $B_j = \sum_ya_j(y)\psi(y)^{-1}$. Expanding, $\sum_jA_{j+i}B_j = \sum_{g}\psi(g)\,(n[(i,g) = 0]+\mu) = n[i=0] = 0$ in $k$, as
+$\psi\neq1$ and $p\mid n$. In the group algebra $k[\mathbb{Z}_p]$ this says $A\cdot\tilde B = 0$ with $\tilde B = \sum_jB_j[-j]$, and by Frobenius
+$\tilde B^p = (\sum_jB_j)^p[0]$. Multiplying by $\tilde B^{p-1}$ gives $(\sum_jB_j)^pA = 0$: if $\sum_jB_j\neq0$, then $A = 0$; symmetrically, if
+$\sum_jA_j\neq0$, then $B = 0$. Both sums vanish only if $\chi(b)$ and $\overline{\chi(b)}$ lie in one prime $\mathfrak p$ above $p$, for the contraction $b$ of
+$a$ to $V$ and the complex character $\chi$ lifting $\psi$ (Teichm\"uller); then $n = \chi(b)\overline{\chi(b)}\in\mathfrak p^2$, and as $p$ is unramified in
+$\mathbb{Q}(\zeta_{|V|})$, $p^2\mid n$, which is excluded. So $A_iB_j = 0$ for all $i,j$ and every $\psi\neq1$. Fourier inversion over $V$ gives
+$|V|\sum_ya_i(y+g)a_j(y) = z_iz_j+\sum_{\psi\neq1}A_iB_j\,\overline{\psi(g)}$, and reducing modulo $\mathfrak p$ proves the first claim. For the second,
+$\sum_ya_i(\sigma^{-1}y)\psi(y) = \sum_xa_i(x)\psi(x)^{p^f} = A_i^{p^f}$ in characteristic $p$, so the products still vanish.
+\end{proof}
+
+\begin{corollary}[rule P]\label{cor:ruleP} % C69 (P)
+If $|G| = pm$ with $p$ a prime, $p\nmid m$, $p\,\|\,n$, $m\ge3$ and $m+2\le p$, then $G$ has no signed difference set with parameters
+$(pm,k,\lambda)$.
+\end{corollary}
+
+\begin{proof}
+Write $G = \mathbb{Z}_p\times V$ and let $c_j(g) = \sum_ya_j(y+g)a_j(y)$ for $a = D$, and $k_j = c_j(0)$ the number of nonzero values of the slice $j$.
+Theorem~\ref{thm:slice} at $i = j$ gives $mc_j(g)\equiv z_j^2\equiv mk_j\pmod p$, so $c_j(g)\equiv k_j\pmod p$; as $|c_j(g)|\le k_j\le m<p-1$,
+$c_j(g)\in\{k_j,k_j-p\}$. Since $\sum_jc_j(g)$ is the autocorrelation at $(0,g)$, which is $\lambda\neq k$ for $g\neq0$, some slice $j$ and some $g_0\neq0$
+have $c_j(g_0) = k_j-p$. Let $H$ be the group of periods of $a_j$, the $g$ with $c_j(g) = k_j$. Every $c_j(g)$ and $k_j$ is a multiple of $|H|$, so
+$|H|$ divides $p$ and $m$, and $H = 0$. Then $c_j(g) = k_j-p$ for every $g\neq0$, and
+$z_j^2 = \sum_gc_j(g) = mk_j-(m-1)p\le m^2-(m-1)(m+2)<0$ for $m\ge3$.
+\end{proof}
+
+\begin{corollary}[slice weights]\label{cor:ruleW} % C71
+Let $D$ be a signed difference set on $\mathbb{Z}_p\times V$, $p$ an odd prime, $p\nmid m = |V|$, $p\,\|\,n$. A slice with sum $z$ and $\kappa$ nonzero values has
+$|z|\le\kappa\le m$, $\kappa\equiv z\pmod 2$ and $m\kappa\equiv z^2\pmod p$; so for a given $|z|$ the admissible $\kappa$ lie in one class modulo $2p$, and
+$k = \sum_j\kappa_j$.
+\end{corollary}
+
+\begin{proof}
+Theorem~\ref{thm:slice} with $i = j$ and $g = 0$, and $D(x)^2 = |D(x)|\equiv D(x)\pmod2$.
+\end{proof}
+
+With a translate of the contraction to $\mathbb{Z}_p$ fixed by a multiplier (Theorem~\ref{thm:kronecker}) and a budget for the deviation of each slice
+(Section~\ref{sec:method}), a search over the slice sums whose every leaf fails Corollary~\ref{cor:ruleW} settles \lrows{G3WRows} cases.
+
+\begin{theorem}[a ramified multiplier theorem for $p\,\|\,n$]\label{thm:ruleR} % C73
+Let $a\colon\mathbb{Z}_p\times V\to\mathbb{Z}$ be as in Theorem~\ref{thm:slice}, $n\neq0$, and let $t$ be prime to $p|V|$ with $t\equiv1\pmod p$, $tx = p^fx$ on $V$,
+and $tx = q^{f_q}x$ on $\mathbb{Z}_p\times V$ for every prime $q\neq p$ dividing $n$, where $q\nmid p|V|$. Then $a(x) = a(tx-g)$ for some $g$. If moreover $\sum a$
+is prime to $|V|$, one translate of $a$ along $V$ has every slice fixed by $y\mapsto ty$, for all such $t$ at once.
+\end{theorem}
+
+\begin{proof}
+Let $W = a^{(t)}a^{(-1)}-\mu G$. As $t$ acts trivially on $\mathbb{Z}_p$ and as $\sigma = p^f$ on $V$, $W(i,g)+\mu = \sum_j\sum_ya_{j+i}(\sigma^{-1}(y+g))\,a_j(y)$, which by
+Theorem~\ref{thm:slice} is $\equiv|V|^{-1}\sum_jz_{j+i}z_j = |V|^{-1}(n[i=0]+|V|\mu)\equiv\mu\pmod p$; so $p\mid W$. For the other primes $q$, $q^{v_q(n)}\mid W$
+as in McFarland's theorem~\cite[Thm.~5.1]{gordon}, since $q\nmid|G|$. So $n\mid W$, and $W/n$ is an integer function with $(W/n)(W/n)^{(-1)} = 1$, that is
+$\pm[g]$; the sign is $+$ because $\sum W = n$. Hence $a^{(t)} = [g]a$, i.e.\ $a(x) = a(tx-g)$. If $\sum a$ is prime to $|V|$, take the translate along $V$ whose
+contraction to $V$ has $\sum_yy\,b(y) = 0$; then the $V$-part of $g$ is $0$ for every $t$, and the $\mathbb{Z}_p$-part too, since a nonzero period would make the
+contraction to $\mathbb{Z}_p$ constant, against $n\neq0$.
+\end{proof}
+
+Unlike~\cite[Thm.~7]{miller} and Arasu and Xiang's theorem, Theorem~\ref{thm:ruleR} needs no condition relating $n$ and $v$ at $p$; on its hypotheses it is
+strictly stronger. Restricting the search of Corollary~\ref{cor:ruleW} to slices fixed by $y\mapsto ty$ settles \lrows{G3RRows} cases, and rule P settles
+\lrows{G3Rows} cases.
+
+For difference sets the decomposition of characters at a prime dividing $n$ once is in Leung, Ma and Schmidt~\cite{leung-ma-schmidt14} and Leung and
+Schmidt~\cite[Thm.~4.1]{leung-schmidt}, and its exclusivity in the unramified case goes back to Wilbrink~\cite{wilbrink}, Arasu~\cite{arasu-wilbrink} and
+Pott~\cite{pott}; we found neither the slice lemma nor its consequences in print, also after reading Lander's chapter~4~\cite{lander}.
