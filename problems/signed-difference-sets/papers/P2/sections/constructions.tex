@@ -1,2 +1,67 @@
 \section{Constructions}\label{sec:constructions}
-\todo{the new sets}
+
+We settle \ourExists{} cases by exhibiting a set; Lean checks each one by evaluating the definition (Section~\ref{sec:method}). We call a
+method a \emph{construction} only where Lean proves it as a general theorem; for every other set we say how it was found.
+
+\subsection{General constructions}
+
+\begin{example}\label{ex:pds} % C11
+Theorem~\ref{thm:pds}(1) turns a partial difference set $P = P^{(-1)}$, $0\notin P$, with $\lambda'-\mu = 2$ into the signed difference set
+$P-[0]$. This is the step in He and Wu's Theorem~5.3~\cite{he-wu}; applied to partial difference sets in groups not treated there, it gives
+\zrows{Z14} of our sets.
+\end{example}
+
+\todo{C18 and C30 as theorems, in the form the Lean agent proves (scratch/lean-c18-c30): R - H from an affine relative difference set
+(\zrows{Z21} set, Bose's RDS projected to $\mathbb{Z}_{300}$), and the signed combinations R - N, G - R - N, G - 2R - N, G - R - 2N
+(\zrows{Z23} sets)}
+
+\subsection{Sets found by search}
+
+Table~\ref{tab:sets} lists the sets by how they were found.
+
+\begingroup\small
+\begin{longtable}{@{}p{0.62\textwidth}r@{}}
+\caption{The sets, by how they were found.}\label{tab:sets}\\
+\toprule
+How found & Sets\\
+\midrule
+\endfirsthead
+\toprule
+How found & Sets\\
+\midrule
+\endhead
+Exhaustive search, including the smallest cases & $\zrows{Z3}+\zrows{Z5}+\zrows{Z6}+\zrows{Z12}$\\
+He, Chen and Ge's product construction~\cite[Thm.~4.1]{hcg} at $m = 1$, outside its stated range & \zrows{Z4}\\
+Search with a prescribed automorphism group (multiplier orbits) & $\zrows{Z13}+\zrows{Z20}$\\
+Octic cyclotomic classes of $\mathrm{GF}(361)$ & \zrows{Z7}\\
+From partial difference sets (Example~\ref{ex:pds}) & \zrows{Z14}\\
+From relative difference sets (C18, C30) & $\zrows{Z21}+\zrows{Z23}$\\
+Transfer through a cyclic quotient from sets on $\mathbb{Z}_7\times\mathbb{Z}_{49}$ & \zrows{Z34}\\
+Cyclotomy on products of fields, semilinear cyclotomy, and transported constructions & \zrows{Z49}\\
+Searches of 2026-11-15/17: transfers through cyclic quotients, orbit sets from the spectrum, norm-equation lists with a spectral decision,
+block structures, channel joins & $\zrows{Z50}+\zrows{Z96}+\zrows{Z101}$\\
+\bottomrule
+\end{longtable}
+\endgroup
+
+The methods in the last row are the following. A \emph{transfer} lifts a set on a group with a cyclic quotient to another group with the same
+quotient, fibre by fibre; for index $2$ this is Dillon's trick, and Hagita and Schmidt's folding~\cite{hagita-schmidt} covers
+some cases. An \emph{orbit set} prescribes a multiplier group and searches the unions of its orbits whose spectrum has absolute value $\sqrt n$, as
+in Gordon's searches~\cite[\S5]{gordon}. The \emph{norm-equation lists} solve $\alpha\bar\alpha = n$ in the cyclotomic integers for each character
+value and decide the set by its spectrum. \emph{Block structures} assemble a set from fibres with prescribed values, and \emph{channel joins} run the
+join~\eqref{eq:join} as a search for sets instead of an exclusion.
+
+As to credit: five of these sets are three-valued Gauss periods in the sense of Feng, Momihara and Xiang~\cite{fmx}, whose reading as signed difference sets is ours; one, $(363,122,1)$, comes from He, Chen and Ge's Theorem~4.1~\cite{hcg} with a
+different group; a family on $(399,\cdot,\cdot)$ combines a Singer set with Ipatov's ternary sequences \todo{cite Ipatov 1979}. Six sets $(64,22,6)$ on
+groups of order $64$ are not given by He and Wu's Theorem~5.3, since no $(64,21,8,6)$ partial difference set exists in these groups (we checked this
+by computation). For all other sets we found neither the set nor the existence of a signed difference set with these parameters on this group
+in print.
+
+\subsection{An example}
+
+The smallest set we found, a $(25,12,1)$ signed difference set in $\mathbb{Z}_5\times\mathbb{Z}_5$, is
+\[
+  D = \{(0,0),(1,4),(2,1),(3,0),(3,1),(3,3),(4,1),(4,3),(4,4)\}-\{(2,3),(2,4),(4,2)\},
+\]
+the first nine elements with sign $+1$ and the last three with sign $-1$; here $s = 6$ and $s^2 = 12+24$. All sets are in the repository, one file
+per set (its group, parameters and signed elements), with the Lean theorem that checks it.
