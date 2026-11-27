@@ -1,2 +1,73 @@
 \section{Searches, certificates and the Lean check}\label{sec:method}
-\todo{method}
+
+\subsection{Cases and normal forms}
+
+A case of~\cite{gordon-db} is a parameter set $(v,k,\lambda)$ with an abelian group of order $v$, given by its invariant factors. In Lean the group is
+the product of the corresponding $\mathbb{Z}_{d_i}$, a signed difference set is a map $D\colon G\to\{0,\pm1\}$ with exactly $k$ nonzero values and
+$\sum_xD(x)D(x+g) = \lambda$ for $g\neq0$ (the definition of Section~\ref{sec:intro}), and a settled case is a theorem
+\lean{HasSDS G k λ} or \lean{¬ HasSDS G k λ} with no hypotheses. Every search below may fix the sign of $s$ and a translate
+(Lemma~\ref{lem:translate}); where a multiplier group fixes a translate (Theorems~\ref{thm:mcfarland}, \ref{thm:kronecker}, \ref{thm:ramified},
+\ref{thm:ruleR}), the search runs over functions constant on its orbits.
+
+\subsection{Searches}
+
+Most nonexistence results reduce a case to a finite question: is there an integer vector on a quotient $H$ meeting the conditions of
+Lemma~\ref{lem:contraction} and the further conditions of the criterion? One engine answers it for all criteria. It assigns the coset sums orbit
+by orbit, keeps running sums of the values, squares, absolute values and of the autocorrelation at every shift, and cuts a branch when no
+completion can meet the targets; the surviving leaves are tested by the criterion's own condition. A search with no surviving leaf is a proof of
+nonexistence, and its tree is the certificate. Long searches are split into slices at a fixed depth and checked slice by slice.
+
+Table~\ref{tab:tests} lists the criterion-specific tests that run inside or after this search.
+
+\begingroup\small
+\begin{longtable}{@{}p{0.28\textwidth}p{0.47\textwidth}p{0.17\textwidth}@{}}
+\caption{Finite tests behind the criteria.}\label{tab:tests}\\
+\toprule
+Criterion & Finite test & Statement\\
+\midrule
+\endfirsthead
+\toprule
+Criterion & Finite test & Statement\\
+\midrule
+\endhead
+Self-conjugacy & residue class, moments and box bound on the divided coset sums, marked counts per coset, several moduli by CRT & Thm~\ref{thm:turyn}, Prop.~\ref{prop:box}\\
+Multipliers & orbit exhaustion on $G$; coset search on a quotient; fixed-subgroup congruences; orbit fibres on an image & Thm~\ref{thm:mcfarland}\\
+Partial and ramified multipliers & point-mass check of $W/n_1$; exhaustion over the orbits of $t$ & Thms~\ref{thm:partial}, \ref{thm:ramified}\\
+Second multiplier on $G-D$ & Walsh transform over the $2$-part of a fixed fibre with Parseval & Thm~\ref{thm:defectmult}\\
+Rule Q & exact coset counts per multiplier class, a dynamic programme over the box, its relaxation, the second-order count & Prop.~\ref{prop:ruleq}\\
+Fibre residues, cross-link & residue-constrained search; class-value search on $\mathrm{Fix}(t)$ & Props.~\ref{prop:fibreres}, \ref{prop:crosslink}\\
+Ma's lemma & divided contraction search; coset-type counts with an integer Farkas certificate; blocks: inversion modulo $27$, mass, class count, exact cover & Thms~\ref{thm:ma}, \ref{thm:defect}, \ref{thm:block}\\
+Halving & search for the halved row; pair search for $(Z,T)$ & Thm~\ref{thm:halving}\\
+Mod-$q$ vanishing & split into relations exact over $\mathbb{Z}$, branch search, verified Fincke--Pohst lattice enumeration & Thm~\ref{thm:modq}\\
+Field descent & Baumert's spectral levels on cyclic groups; Kronecker coset search; agreement of the level shifts and signs & Thms~\ref{thm:fbound}--\ref{thm:inertia}\\
+Lines and blocks & line certificates for tomography; fibre types; ownership certificate; rule D's knapsack and joined columns & Thms~\ref{thm:ils}, \ref{thm:lineblocks}\\
+Channels and joins & complete channel lists and the join~\eqref{eq:join}; subgroup integrality tests; $X_0$ search & Thm~\ref{thm:tan}, \eqref{eq:join}\\
+$p$-groups & residue reachability of character sums; slice profiles with a Lagrangian bound & Thms~\ref{thm:smallexp}, \ref{thm:sylow}\\
+Slices & slice-weight search over $t$-fixed contractions & Cor.~\ref{cor:ruleW}, Thm~\ref{thm:ruleR}\\
+Small cases & exhaustion of all sign patterns; contraction followed by a coset-by-coset lift with a symmetry cut & Lemma~\ref{lem:contraction}\\
+\bottomrule
+\end{longtable}
+\endgroup
+
+The sets of Section~\ref{sec:constructions} were found by searches with a prescribed automorphism group, by cyclotomy, and by transfers and
+combinations of known objects; a set needs no search certificate, since Lean checks it directly.
+
+\subsection{How Lean checks a case}
+
+Each criterion is a Lean theorem about every finite abelian group, proved once from the definitions in Mathlib~\cite{mathlib}. Its finite
+hypotheses are Boolean functions of the case's data (the group, the parameters, the quotient map, the multipliers, the search tree), and the
+soundness theorem says that if they evaluate to \lean{true}, the case has no signed difference set. The case file supplies the data and proves the
+hypotheses by \lean{decide +kernel}: Lean's kernel evaluates the functions itself. A set is checked the same way, by evaluating the definition.
+
+What a reader has to trust is therefore Lean's kernel and the definitions in the statement file, which are those of Section~\ref{sec:intro}. Every
+theorem behind a settled case depends only on the axioms \lean{propext}, \lean{Classical.choice} and \lean{Quot.sound}; no case uses
+\lean{native\_decide}, which would add the compiler to the trusted base, and no case uses \lean{sorry}. The library builds with warnings treated as
+errors. Not covered by Lean are the transcription of the repository's cases into Lean statements, which our scripts generate from the repository's
+keys and which independent reviews compared case by case, and the correspondence of our definition with Gordon's, which is immediate.
+
+\subsection{Reproduction}
+
+The library, the case files and the scripts that generate them are in the repository~\repo{} at the tag \texttt{signed-difference-sets/p2-baseline}.
+The library has \leanFiles{} Lean files (\leanMB~MB), most of them generated case files; \texttt{lake build SignedDifferenceSets}
+at the repository root checks every statement of this paper and every settled case, and \texttt{\#print axioms} on any of them shows the axioms
+above.

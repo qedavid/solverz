@@ -68,6 +68,12 @@ def main() -> None:
     out += [keyed("zrows", z, fmt(c)) for z, c in sorted(Counter(r["solution"] for r in ours).items())]
     modules = Counter(r["lean"].split(".")[1] for r in ours if r["lean"].count(".") >= 2)
     out += [keyed("lrows", m, fmt(c)) for m, c in sorted(modules.items())]
+    # the Lean library at the baseline: files and size
+    tree = subprocess.run(["git", "ls-tree", "-r", "-l", BASELINE, "--", "lean/"], cwd=PROBLEM, check=True,
+                          capture_output=True, encoding="utf-8").stdout.splitlines()
+    lean = [line.split() for line in tree if line.endswith(".lean")]
+    out += [macro("leanFiles", fmt(len(lean))),
+            macro("leanMB", f"{sum(int(f[3]) for f in lean) / 1e6:.0f}")]
     BUILD.mkdir(exist_ok=True)
     (BUILD / "numbers.tex").write_text("".join(out), encoding="utf-8", newline="\n")
 
