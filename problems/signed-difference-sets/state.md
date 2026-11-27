@@ -60,6 +60,7 @@ Tan's Thm 3.4 for u ≥ 3, 336 H139 rows, weeks; the order-2 join for |U| ≥ 4,
   at once and the watchdog kills a build when free RAM drops under 4 GB (MFRows Part03, SetRows Part02, JoinCosetRows Part08).
 
 **Running (2026-11-20, resumed 12:20).**
+- 2026-11-27: literature agent on the NL family (C12: NL_{2^m}(2^(m−1)+1) PDS in Z2^(2m) for all m, known / false / open), output `scratch/refuter/nl-family/report.md`. Side line: the user may make it the next research topic after P2; P2 has priority.
 - 2026-11-27: reach agent (27 mirrored A/B criteria rerun + 8 new scans with exists-row controls), output `scratch/reach/reach.tsv`, `report.md` (classification done: `scratch/reach/classification.md`).
 - 2026-11-27: Lean experiment on O33 (4096, 2146, 1122) in Z2^12 (NL_64(33) PDS), notes `scratch/o33-lean/progress.md`; stops with measurements if it does not fit.
 - Lean agents (briefs `scratch/w19/<name>-brief.md`, shared rules `scratch/w19/common.md`, progress `scratch/w19/<name>-progress.md`,
