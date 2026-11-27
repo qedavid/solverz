@@ -711,7 +711,97 @@ It settles \zrows{Z77} cases.
 
 \subsection{Lines and blocks on a non-cyclic Sylow subgroup}\label{sec:res-lines}
 
-\todo{C44, C64, C70, C75, C85}
+In this subsection $G$ maps onto $\mathbb{Z}_p\times\mathbb{Z}_p$, or contains it as a Sylow subgroup, and the \emph{lines} are the kernels of the
+$p+1$ surjections $\mathbb{Z}_p^2\to\mathbb{Z}_p$; the contraction of $D$ along such a map has the line sums as its values.
+
+\begin{theorem}\label{thm:tomosq} % C44
+Let $D$ be a signed difference set with $n = p^2$, $p$ a prime, and $\varphi\colon G\to\mathbb{Z}_p^2$ surjective with fibres of size $c$. Then
+$p\mid s$; write $s = pq$ after replacing $D$ by $-D$ if necessary. If $cp<q+p-1$ and $p\nmid q+1$, then $D$ does not exist.
+\end{theorem}
+
+\begin{proof}
+Since $s^2 = p^2+\lambda cp^2$, $p\mid s$. Let $Y$ be the contraction along a line map, a function on $\mathbb{Z}_p$ with fibres of size $cp$ and
+autocorrelation $p^2[g=0]+\lambda cp$. For $\chi\neq1$, $|\chi(Y)|^2 = p^2$ in $\mathbb{Z}[\zeta_p]$, where $p$ is totally ramified, so $p\mid\chi(Y)$.
+Hence $p(Y(x)-Y(y)) = \sum_{\chi\neq1}\chi(Y)(\overline{\chi(x)}-\overline{\chi(y)})$ lies in $p(1-\zeta_p)\mathbb{Z}[\zeta_p]\cap\mathbb{Z} = p^2\mathbb{Z}$: $Y$ is
+constant modulo $p$. By Parseval $\sum_xY(x)^2 = pq^2+p(p-1)$, so $d = Y-q$ has $\sum d = 0$ and $\sum d^2 = p(p-1)$, and $d\equiv\delta\pmod p$ for one
+$\delta$. Writing $d = \delta+pe$, $\sum e = -\delta$ and $\sum d^2 = p^2\sum e^2-p\delta^2$, so $p\sum e^2-\delta^2 = p-1$ and $\delta\equiv\pm1\pmod p$,
+with $\sum e^2 = 1$ for $\delta = \pm1$. For $\delta = -1$ some entry is $q+p-1>cp$, outside the box; so $Y\equiv q+1\pmod p$ on every line. Then
+Theorem~\ref{thm:ils} with $r = 2$ at $0$, $pW(0) = \sum_{j=0}^{p}Y_j(0)-s$, gives $0\equiv(p+1)(q+1)-pq\equiv q+1\pmod p$.
+\end{proof}
+
+For difference sets constancy modulo $p$ is Turyn's~\cite[Lemma~3]{turyn}; the bound and the signed form are ours. It settles
+\lrows{TomographySquareRows} cases.
+
+\begin{theorem}\label{thm:lineblocks} % C64
+Let $D$ be a signed difference set with $n = q^2$, $q$ an odd prime, and $G = \mathbb{Z}_q^2\times V$ with $\gcd(|V|,q) = 1$, $|V|\ge2$ and $q$
+self-conjugate modulo $\exp V$. For $c\in V$ let $q\Delta_c$ be the sum of $D$ over $\mathbb{Z}_q^2\times\{c\}$ and $k_c$ its number of nonzero values. Then
+each of the $q+1$ lines through $0$ is \emph{owned} by exactly one fibre $c$, with a sign, and with $a_c$, $b_c$ the numbers of lines owned by $c$ with
+sign $+1$ and $-1$,
+\[
+  k_c = \Delta_c^2+(q-1)(a_c+b_c),\qquad q\mid\Delta_c+a_c-b_c,\qquad \sum_c(a_c+b_c) = q+1 .
+\]
+Moreover $\Delta_c = t+\varepsilon[c = c_0]$ for integers $t$, $\varepsilon = \pm1$ and some $c_0$, so $k = q^2+|V|t^2+2\varepsilon t$.
+\end{theorem}
+
+\begin{proof}
+For a line $L$ through $0$, the map $\psi_L\colon G\to(\mathbb{Z}_q^2/L)\times V\cong\mathbb{Z}_q\times V$ is a class as in Theorem~\ref{thm:block} with $r = 1$, so its
+contribution $Z_L = (qY_L-S_L)/q$ is $\eta_L(1_{h+P}-q[h])$ on one fibre $c$: the line is owned by $c$ with sign $\eta_L$. On the fibre $c$, the characters
+of $\mathbb{Z}_q^2$ are the trivial one, with value $q\Delta_c$, and $q-1$ per line, with absolute value $q$ on the owned lines and $0$ on the others;
+Parseval on the fibre gives $q^2k_c = q^2\Delta_c^2+(q-1)q^2(a_c+b_c)$. Fourier inversion at the point $0$ of the fibre gives the congruence. The
+contraction to $V$ is $q\Delta$ with autocorrelation $q^2[g=0]+\lambda q^2$; it is constant modulo $q$ by Theorem~\ref{thm:turyn}, so
+Theorem~\ref{thm:rigid} gives $\Delta = t+\varepsilon[c=c_0]$, and summing $k_c$ gives $k$.
+\end{proof}
+
+The values $\pm1$ of $D$ restrict each fibre's line sums further; with these \emph{type} conditions (Section~\ref{sec:method}) the admissible
+values of $k$ form a short list, and a case whose $k$ is not on it dies. This is the Turyn--Ma method of Ma and Schmidt~\cite[Thm.~3.2]{ma-schmidt}
+in signed form; the classification and the list are ours. It settles \lrows{LineBlockRows} cases.
+
+\begin{theorem}\label{thm:z3z3} % C70
+Let $D$ be a signed difference set on $G = \mathbb{Z}_3^2\times W$ with $9\mid n$ and $3$ self-conjugate modulo $\exp W$. Let $u_j$ be the number of
+$w\in W$ whose fibre $\mathbb{Z}_3^2\times\{w\}$ has sum $\pm3j$. Then
+\[
+  u_1+4u_2+9u_3 = \frac{k+8\lambda}{9},\qquad k\le 8|W|+u_1-2u_2+u_3,\qquad |s|\le 3(u_1+2u_2+3u_3).
+\]
+\end{theorem}
+
+\begin{proof}
+By Theorem~\ref{thm:ma} with $p = 3$, $b = 1$, applied to the quotients along two line classes, the three parallel line sums of a class within a fibre
+are congruent modulo $3$; hence the fibre sum is $3\Delta$ with $|\Delta|\le3$. The contraction to $W$ has square sum $k+8\lambda$, which is the first
+equation. A fibre has $K\le9$ nonzero values with $K\equiv\Delta\pmod 2$; if $|\Delta| = 2$, say $\Delta = 2$, the three line sums of one class are
+$(2,2,2)$ or a permutation of $(3,3,0)$; in the first case every line has a zero, and in the second the lines of the other class have sums $2+x_j$ with
+$\sum x_j = 0$ and all $x_j$ congruent modulo $3$, so $x = 0$; either way $K\le6$. Summing $K\le8,9,6,9$ for $|\Delta| = 0,1,2,3$ gives the second
+inequality, and $|s|\le3\sum|\Delta|$ the third.
+\end{proof}
+
+The moment and box conditions are~\cite[Lemma~4.1]{he-wu}; the congruence of parallel line sums is Ma's lemma on the quotients, used for
+difference sets by McFarland~\cite{mcfarland89} and by Iiams, Liebler and Smith~\cite{ils}. The coset table and the count are ours.
+It settles \lrows{LineBudgetRows} cases.
+
+\begin{proposition}\label{prop:ownership} % C75
+Let $D$ be a signed difference set on $G = \mathbb{Z}_p^2\times W$ with $n = p^2n'$ and $p$ self-conjugate modulo $\exp W$. For a direction $j$, let
+$S_j\subseteq W$ be the set of fibres on which the line sums of direction $j$ are not constant. Then $|S_j|\le n'$, and no nonzero difference of
+elements of $S_j$ occurs exactly once.
+\end{proposition}
+
+\begin{proof}
+The line sums of direction $j$ form a function $\ell$ on $\mathbb{Z}_p\times W$ with autocorrelation $p^2n'[g=0]+\lambda p$, congruent modulo $p$ within
+each fibre (Theorem~\ref{thm:ma}). On a non-constant fibre the difference between the autocorrelations at $0$ and at a shift inside the fibre is at
+least $p^2$, which gives $|S_j|\le n'$. A difference of $S_j$ met once would make the cross-correlation of two non-constant vectors on $\mathbb{Z}_p$
+constant, which is impossible in $\mathbb{Z}[\zeta_p]$.
+\end{proof}
+
+When $|S_j| = n'$ a finite certificate (Section~\ref{sec:method}) leaves one fibre per direction carrying a $+p$ and a $-p$ line. Then two
+consequences follow: if $p+1>|W|$, two directions share a fibre, where a line with sum $p$ meets a line with sum $-p$, which is impossible; and
+otherwise every fibre is full, zero or $\pm$ the whole fibre, so $p^2\mid k$. For difference sets the line congruence is McFarland's~\cite{mcfarland89}
+and Iiams, Liebler and Smith's~\cite{ils}; the ownership argument is ours. It settles \lrows{CosetOwnershipRows} cases.
+
+Finally, on $\mathbb{Z}_p^2\times W$ with $n = p^2m^2$, $p\nmid m$, and $p$ and the primes of $m$ self-conjugate where needed, both the contraction to $W$
+and the image of every direction on $\mathbb{Z}_p$ are rigid (Theorem~\ref{thm:rigid}), with signs $\varepsilon_0$ and $\varepsilon_j$. The columns of
+line sums then have finitely many types, a knapsack over the fibres decides which signs $\varepsilon_j$ are feasible, and counting every point
+off $0$ once over the lines through $0$ gives $\sum_xD(x)\equiv pm\sum_j\varepsilon_j\pmod{p^2}$. A case dies when no feasible signs meet this
+congruence, or, at the special fibre, when the columns of all directions joined with Theorem~\ref{thm:ils} admit no choice (rule D,
+Section~\ref{sec:method}). The ingredients are Turyn's, Ma's and Iiams--Liebler--Smith's; the rule is ours, and it settles
+\lrows{RuleDRows}${}+{}$\lrows{RuleDVecRows} cases. % C85
 
 \subsection{Channels and joins}\label{sec:res-channels}
 
