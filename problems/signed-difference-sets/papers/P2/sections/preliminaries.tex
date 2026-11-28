@@ -183,15 +183,6 @@ translate of $a$ is fixed by $t$. In Theorem~\ref{thm:partial}, condition~(1) gi
 Lemma~\ref{lem:pointmass}, and condition~(2) then gives $S = n_2[g]$.
 \end{remark}
 
-For difference sets, Miller~\cite[Thm.~7]{miller} proves a multiplier theorem at a prime $q$ dividing both $v$
-and $n$; for $\lambda=0$ a version is due to Arasu and Xiang~\cite{arasu-xiang}. The signed form we use is
-Theorem~\ref{thm:ramified}. % C92
-
-A multiplier $t$ fixing $D$ makes $D$ constant on the orbits of $x\mapsto tx$. Counting modulo the orbit
-lengths gives congruences for the restriction of $D$ to the fixed subgroup of $t$ (cf.\ Lander~\cite{lander},
-Gordon~\cite{gordon20}), and the orbit structure of the coset sums on a quotient is the basis of the
-searches of Arasu, Gordon and Zhang~\cite[\S2]{agz} and Gordon~\cite[\S5]{gordon}. % C66, C67
-
 \subsection{Field descent}\label{sec:fielddescent}
 
 \begin{theorem}[Schmidt~{\cite[Thms.~2.2.8, 2.3.2]{schmidt-lnm}}; for signed difference sets {\cite[Result~2.12]{tan}}]\label{thm:fbound} % C32, C35
@@ -211,106 +202,10 @@ Then a translate of $a$ is fixed by $x\mapsto tx$.
 On cyclic groups, Baumert's spectral method~\cite{baumert} decides existence level by level over the
 divisors of $v$; we use it as a search (Section~\ref{sec:method}). % C52
 
-% Moves to section 3 with its rewrite (revision decision 32).
-\begin{theorem}[after Leung and Schmidt~\cite{leung-schmidt}; Remark~\ref{rem:leungschmidt}]\label{thm:leungschmidt} % C56, C72
-Let $p$ be an odd prime.
-\begin{enumerate}
-\item Let $e\neq p$ be an odd prime and $t\equiv1\pmod e$ a primitive root modulo $p$. Then no $f\colon\mathbb{Z}_{pe}\to\mathbb{Z}$
-  has autocorrelation $p[g=0]+\mu$.
-\item Let $p^2\mid u$, $f\colon\mathbb{Z}_u\to\{0,\pm1\}$ with autocorrelation $n[g=0]+\mu$, and $t\equiv1\pmod{u/p}$,
-  $t\not\equiv1\pmod u$. Write $\chi_z(f) = \sum_xf(x)\zeta^{zx}$ with $\zeta = e^{2\pi i/u}$. If some $y\in\mathbb{Z}_u$ with $py = 0$
-  has $\chi_{zt}(f) = \zeta^{zy}\chi_z(f)$ for every $z\in\mathbb{Z}_u$ with $p\nmid z$, then $p(p-1)\,n\le(u/p)(p^2-1)$.
-\end{enumerate}
-\end{theorem}
-
-A $t$ as in~(1) exists by the Chinese remainder theorem; Lean takes it, and an inverse of $t-1$ modulo $p$, as
-hypotheses. Both parts are ours, proved in Section~\ref{sec:res-descent} (Theorem~\ref{thm:inertia} and the proof of
-Theorem~\ref{thm:confinement}); Lean proves them by Kronecker descent, not through the theorem of Leung and Schmidt below.
-
-\begin{remark}[proved in~{\cite[Thms.~A, B]{leung-schmidt}}]\label{rem:leungschmidt}
-Let $G = \langle x_0\rangle\oplus H$ with $u_0 = o(x_0)$ and $w = \exp H$ coprime, $P_1,\dots,P_r$ the subgroups of prime order
-of $\langle x_0\rangle$, $n$ prime to $w$, and $D\in\mathbb{Z}[G]$ with $|\chi(D)|^2 = n$ for every character $\chi$ with
-$\chi(x_0)$ a primitive $u_0$-th root of unity. Let $F_{u_0} = \gcd(u_0, F(u_0w,n))$ with $F$ as in~\cite[Def.~2.6]{leung-schmidt}.
-\begin{enumerate}
-\item There are $g\in G$, $D_A\in\mathbb{Z}[A\oplus H]$ for the subgroup $A\le\langle x_0\rangle$ of order $F_{u_0}$,
-  and $X_i\in\mathbb{Z}[G]$ with $D = [g]D_A + \sum_i P_iX_i$.
-\item Let $p$ be an odd prime dividing $u_0$, and for each prime $q\mid n$ let $u_q$ be the largest divisor of
-  $u_0w$ prime to $pq$. If $p^2\nmid F(u_0w,n)$, and $\operatorname{ord}_p(q) = p-1$ and
-  $\gcd(\operatorname{ord}_{u_q}(q),p-1)=1$ for every prime $q\neq p$ dividing $n$, then
-  \[ D = [h]D_B\sum_{i=1}^{p-1}(-1)^{\ell i}[ig + t^ix_p] + \sum_i P_iX_i \]
-  for some $g,h\in G$ with $o(g)\mid p-1$, $\ell\in\{0,1\}$, $D_B\in\mathbb{Z}[B\oplus H]$ for the subgroup
-  $B\le\langle x_0\rangle$ of order $F_{u_0}/p$, and $X_i\in\mathbb{Z}[G]$; here $t$ is a primitive root modulo $p$
-  and $x_p$ has order $p$.
-\end{enumerate}
-The hypothesis on $\chi$ holds for a signed difference set and for each of its contractions. On $\mathbb{Z}_{p^2w}$ with
-$\gcd(n,w)=1$, if some $t\equiv 1\pmod{pw}$, $t\not\equiv 1\pmod{p^2w}$, lies in the decomposition group of every prime divisor
-of $n$, then $p^2\nmid F(p^2w,n)$, and part~1 makes a translate of $D$ constant on the cosets of the subgroup of order $p$
-outside $p\mathbb{Z}_{p^2w}$; Theorem~\ref{thm:leungschmidt}(2) is the bound we derive from this constancy. For $n = p$ and a
-quotient $\mathbb{Z}_{pe}$, part~2 applies with $\langle x_0\rangle = \mathbb{Z}_p$, $H = \mathbb{Z}_e$ and $B = 0$;
-Theorem~\ref{thm:leungschmidt}(1) is the nonexistence we derive, for every integer function.
-\end{remark}
-
-\subsection{Fourier analysis along subgroups}\label{sec:fourier}
-
-\begin{theorem}[Iiams, Liebler and Smith~{\cite[\S2]{ils}}; Iiams~{\cite[\S2]{iiams}}]\label{thm:ils} % C40, C41, C42, C43
-Let $\pi\colon G\to Q$ be a homomorphism, $D\colon G\to\{0,\pm1\}$, and $f_1,\dots,f_N\colon Q\to\mathbb{Z}_p$ homomorphisms such
-that every $z\in Q$ lies in the kernel of all of them or of exactly $\alpha$ of them. Let $Q_0 = \bigcap_i\ker f_i$ and, for
-$q\in Q$, $y_i(q) = \sum D(x)$ over the $x$ with $f_i(\pi(x)) = f_i(q)$ and $Z(q) = \sum D(x)$ over the $x$ with
-$\pi(x)-q\in Q_0$. Then
-\[
-  \sum_{i=1}^N y_i(q) = \alpha\,s + (N-\alpha)\,Z(q) \qquad (q\in Q).
-\]
-\end{theorem}
-
-\begin{remark}[proved in~{\cite[\S2]{ils}}]\label{rem:ils}
-For $\pi$ onto $Q = \mathbb{Z}_p^r$ and one nonzero linear form $f$ for each line of the dual, $N = (p^r-1)/(p-1)$, every
-$z\neq0$ lies in the kernel of $\alpha = (p^{r-1}-1)/(p-1)$ forms, $Q_0 = 0$, and $Z = W$ is the contraction to
-$\mathbb{Z}_p^r$. The identity becomes Iiams, Liebler and Smith's inversion formula
-\[
-  p^{r-1}\,W(q) = \sum_f y_f(f(q)) - \frac{p^{r-1}-1}{p-1}\,s ,
-\]
-with $y_f$ the contraction along $f\circ\pi$. Lean has the counts of forms only as the hypothesis of
-Theorem~\ref{thm:ils}, and the case $r=2$, $G = \mathbb{Z}_p^2$ also on its own.
-\end{remark}
-
-\begin{theorem}[Tan's channel multiplier theorem~{\cite[Thm.~3.4, Lemma~3.3]{tan}}]\label{thm:tan} % C53, C77, C79, C82, C83
-Let $a$ be the contraction of a signed difference set to $\mathbb{Z}_u$, $u = p^{b+1}w$ with $p$ a prime and $b\ge0$,
-$n>0$, $\gcd(n,w)=1$, and $T$ a unit modulo $u$ in the decomposition group of every prime divisor of $n$ modulo $u$.
-Then there are $\varepsilon\in\{\pm1\}$, $x_0\in\mathbb{Z}_u$ and $C\colon\mathbb{Z}_u\to\mathbb{Z}$ with period $u/p$ such that
-$a(Tx) = \varepsilon\,a(x-x_0)+C(x)$ for all $x$. If $u = pr$ with $r\neq p$ a prime, $r\nmid n$ and $T\equiv1\pmod p$, one
-may take $\varepsilon = 1$ and $rx_0 = 0$.
-\end{theorem}
-
-\begin{remark}[proved in~{\cite[Thm.~3.4]{tan}}]\label{rem:tan}
-Tan's theorem is stated on $G$: for $\psi\colon G\to H$ surjective with $\gcd(|H|,n)=1$, $\varepsilon\colon G\to\mathbb{Z}_{u'}$ a
-homomorphism nontrivial on $\ker\psi$, $\zeta$ a primitive $u'$-th root of unity, and the \emph{channel}
-$X = \sum_x D(x)\,\zeta^{\varepsilon(x)}[\psi(x)]\in\mathbb{Z}[\zeta][H]$, one has $XX^{(-1)} = n$, and every $t$ satisfying
-Tan's condition on the primes of $n$ has $X^{(t)} = \pm\zeta^{e}[g]\,X$ for some $e$ and $g\in H$. A function on
-$\mathbb{Z}_u$ has period $u/p$ exactly when it vanishes under the characters whose order is divisible by $p^{b+1}$; so
-Theorem~\ref{thm:tan} says that $x\mapsto a(Tx)$ has the values $\varepsilon\chi(x_0)\chi(a)$ under those characters $\chi$, which for $p\nmid w$ are the characters
-of the channels with $u' = p^{b+1}$, $H = \mathbb{Z}_w$ and $\psi$, $\varepsilon$ the projections.
-\end{remark}
-
-For circulant weighing matrices with $c=1$, Arasu~\cite[Thm.~4]{arasu98} and Schmidt and
-Smith~\cite[proof of Lemma~6.2]{schmidt-smith} (see also~\cite[proof of Thm.~4.22]{tan}) split $D$ as
-$(1+[u])Z+(1-[u])T$ along an element $u$ of order $2$; the signed form on a quotient is
-Theorem~\ref{thm:halving}. % C26, C37, C74
-
-% Moves to section 3 with its rewrite (revision decision 32).
-\begin{theorem}[Arasu and Ma~{\cite[Lemma~3.2, Thm.~3.1]{arasu-ma01}}]\label{thm:arasuma} % C88
-Let $D$ be a circulant weighing matrix ($\lambda = 0$) on $\mathbb{Z}_{pw}$, $p$ a prime with $p\nmid w$, of weight
-$n = p^e$ with $n/p\equiv3\pmod4$, and $t\equiv1\pmod w$ a primitive root modulo $p$. Suppose every $\delta\neq0$ in the
-ring $\mathbb{Z}_w$ with $(p-1)\delta = 0$ has some $x\in\mathbb{Z}_w$ with $4x = 0$ such that $x\delta$ has order $2$. Then
-there are $X_0,A\colon\mathbb{Z}_w\to\mathbb{Z}$ with $A$ and $A+X_0$ taking values in $\{0,\pm1\}$, $|X_0|\le2$, $X_0$ of
-autocorrelation $n[g=0]$, and $\sum_yA(y)\bigl(pA(y)+2X_0(y)\bigr) = 0$.
-\end{theorem}
-
-\begin{remark}[proved in~{\cite[Lemma~3.2, Thm.~3.1]{arasu-ma01}}]\label{rem:arasuma}
-Arasu and Ma prove, without the conditions on $n/p$ and on $\mathbb{Z}_w$, that a translate of $D$ is fixed by $t$ and
-$D = X_0+PA_1$, where $P$ is the subgroup of order $p$ and $X_0$ has coefficients bounded by $2$ and autocorrelation
-$n[g=0]$. The Lean form holds for every $\lambda$, with $\lambda$ on the right of the last equation; it is
-Theorem~\ref{thm:signedam}, proved there, whose sign step uses the two extra conditions.
-\end{remark}
+% Moved to section 3 (revision decisions 25b, 32): Leung and Schmidt's theorems (Remark rem:leungschmidt, next to the
+% inertia theorem), the Iiams-Liebler-Smith identity (thm:ils, lines), Tan's channel multiplier theorem (thm:tan, channels),
+% the halving credit (thm:halving), Arasu-Ma (folded into thm:signedam), Miller's theorem (thm:ramified) and the
+% orbit-counting paragraph (Orbits of a multiplier).
 
 \subsection{Wilbrink's theorem and partial difference sets}\label{sec:wilbrink}
 
@@ -338,7 +233,7 @@ Theorem~\ref{thm:pdsconverse}.
 \begin{remark}\label{rem:carryover}
 A proof for difference sets carries over unchanged to signed difference sets when it uses $D$ only through
 $DD^{(-1)} = n+\lambda G$, that is, through $|\chi(D)|^2 = n$ for $\chi\neq\chi_0$ and $\chi_0(D) = s$, and through the
-integrality of $D$. This covers every published result of this section: Turyn's congruences and the self-conjugate values,
+integrality of $D$. This covers every published result of this section and those quoted in Section~\ref{sec:results}: Turyn's congruences and the self-conjugate values,
 Ma's lemma, mod-$q$ vanishing, McFarland's descent and multiplier theorems with the self-conjugate exemption, the partial
 multiplier theorem up to its last step, field and Kronecker descent, Leung and Schmidt's decomposition, the Iiams--Liebler--Smith
 identity, Tan's channels and Wilbrink's theorem. Where a coefficient bound enters, the box $[-c,c]$ of

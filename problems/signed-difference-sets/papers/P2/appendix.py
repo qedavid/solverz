@@ -1,21 +1,22 @@
-"""Writes sections/appendix.tex: every numbered statement of the paper with its claims, their Lean names and its scope.
+"""Writes sections/appendix.tex: every numbered statement of the paper with its Lean names.
 
 A statement's claims are read from the `% C<n>` comment on its \\begin line (or on its \\label line); each claim's Lean names come
-from the Lean column of ../../claims/_claims.md, corrected by RENAME and preceded by the statement's own lemmas in CLOSER (not repeated; REPLACED:
-the claims' names are dropped, as they are not this statement's theorem). The scope (how the cited Lean relates to the statement as
-printed) comes from data/scope.tsv. Run it after a change to the statements, the claims or the scope.
+from the Lean column of ../../claims/_claims.md, corrected by RENAME and preceded by the statement's own theorems in CLOSER (not
+repeated; REPLACED: the claims' names are dropped, as they are not this statement's theorem). Every name is checked to be declared
+in the Lean library. Run it after a change to the statements or the claims. How the cited Lean relates to each printed statement is
+audited in data/scope.tsv (an internal file, not printed).
 """
-import csv
 import re
 from pathlib import Path
 
 HERE = Path(__file__).parent
 PROBLEM = HERE.parents[1]
-SECTIONS = ["preliminaries", "results", "constructions", "tables"]
+LEAN = PROBLEM / "lean" / "SignedDifferenceSets"
+SECTIONS = ["preliminaries", "results", "technical", "constructions", "tables"]
 ENVS = ("theorem", "lemma", "proposition", "corollary", "example")
 BEGIN = re.compile(r"\\begin\{(" + "|".join(ENVS) + r")\}(?:\[[^\n]*?\])?(?:\\label\{([^}]*)\})?\s*(?:%\s*(.*))?$")
-SCOPE = HERE / "data" / "scope.tsv"
-VERDICTS = ("as stated", "special form", "checker")
+GENERAL = "General."  # names of lean/SignedDifferenceSets/General/: committed, root import pending
+DECL = re.compile(r"^(?:@\[[^\]]*\]\s*)*(?:(?:private|protected|noncomputable|nonrec)\s+)*(?:theorem|lemma|def|abbrev)\s+(\S+)", re.M)
 
 # (claim, name in _claims.md) -> name in the namespace SignedDifferenceSets: ambiguous short names and a module used as namespace
 RENAME = {
@@ -25,7 +26,7 @@ RENAME = {
     ("C61", "not_hasSDS_of_quot"): "FibreQuot.not_hasSDS_of_quot",
     ("C83", "not_hasSDS_quot"): "RuleTQuot.not_hasSDS_quot",
 }
-# label -> the library lemmas closest to the statement as printed (data/scope.tsv judges them)
+# label -> the library theorems that state the statement as printed, the general form first
 CLOSER = {
     "lem:square": ["IsSDS.sum_sq"],
     "lem:translate": ["IsSDS.translate", "IsSDS.neg"],
@@ -41,42 +42,56 @@ CLOSER = {
     "thm:partial": ["MF.exists_multiplier_of_partial"],
     "thm:fbound": ["IsSDS.totient_mul_le_of_chain"],
     "thm:kronecker": ["IsSDS.exists_translate_fixed_of_prime"],
-    # General.* is not yet imported by the library root
-    "thm:leungschmidt": ["General.no_autocorr_inertia", "InertiaDescent.false_of_inertia", "Confinement.mul_le_of_confined"],
-    "thm:ils": ["TomographyFlat.sum_contract_flat", "Tomography.sum_contract_lines"],
-    "thm:tan": ["IsSDS.exists_channel_twist", "IsSDS.exists_channel_shift"],
-    "thm:arasuma": ["ArasuMa.exists_x0_of_a1Base"],
     "thm:wilbrink": ["IsSDS.wilbrink_two"],
     "thm:pds": ["IsPDS.isSDS_minusZero", "IsPDS.hasSDS"],
+    # section 3
     "thm:parity": ["IsSDS.exists_zeros_of_parity"],
-    "thm:complement": ["IsSDS.compBounds"],
+    "thm:complement": ["General.complement_bounds", "IsSDS.compBounds"],
     "thm:pdsconverse": ["FullWeight.e_neg", "FullWeight.e_add_N"],
-    "cor:fullweight": ["not_hasSDS_of_d2", "not_hasSDS_of_d3"],
+    "cor:fullweight": ["not_hasSDS_of_d2"],
+    "thm:slice": ["General.slice_lemma", "General.slice_lemma_twist", "Slice.slice_congr", "Ramified.slice_congr_twist"],
+    "cor:ruleW": ["General.slice_weights", "General.slice_weight_class", "SliceW.okK_marked"],
+    "thm:ruleR": ["General.ruleR_multiplier", "General.ruleR_slices_fixed", "Ramified.exists_multiplier_ram",
+                  "Ramified.exists_translate_slices_fixed"],
+    "thm:sylow": ["General.sylow_odd_quot", "General.exists_sq_of_two_quot", "General.sylow_two_dvd_quot",
+                  "General.sylow_two_not_dvd_quot"],
+    "thm:cube": ["General.cube_rule"],
+    "thm:inertia": ["General.no_autocorr_inertia", "General.IsSDS.no_contraction_inertia", "InertiaDescent.false_of_inertia"],
+    "thm:confinement": ["Confinement.mul_le_of_confined"],
     "thm:rigid": ["Rigid.eq_rigid", "FibreBlock.IsSDS.rigid_fibres"],
-    "thm:halving": ["halves_of_isSDS", "Halving.exists_halved", "hasSDS_half_of_parity"],
+    "thm:halving": ["hasSDS_half_of_parity", "halves_of_isSDS"],
+    "prop:divided": ["IsSDS.exists_divided", "IsSDS.exists_divided2", "Ma.dvd_contract_quot_sub", "IsSDS.prod_dvd_divided_sub"],
+    "thm:block": ["FibreBlock.IsSDS.block_cls"],
+    "lem:pointmass": ["General.pointmass", "General.exists_multiplier_of_dvd_W"],
+    "thm:defectmult": ["IsSDS.exists_fixed_of_defect"],
+    "thm:ramified": ["RM.pow_dvd_cross_ram", "General.pointmass"],
+    "prop:ruleq": ["RuleQ.mul_le_unforced"],
+    "thm:ils": ["TomographyFlat.sum_contract_flat", "Tomography.sum_contract_lines"],
+    "thm:tan": ["IsSDS.exists_channel_twist", "IsSDS.exists_channel_shift"],
+    "thm:signedam": ["ArasuMa.exists_x0_of_a1Base", "ArasuMa.two_mul_sub_le"],
+    "thm:dichotomy": ["CentreDichotomy.dichotomy", "CentreDichotomy.sq_dvd_of_const_mod"],
+    # the technical appendix
+    "prop:exp27": ["not_hasSDS_of_d3"],
     "thm:edge": ["IsSDS.two_dvd_sub_of_edge", "hasSDS_half_of_parity", "HasSDS.add_le_sq", "EdgeCert.not_hasSDS"],
     "cor:edgeblocks": ["EdgeBlocks.not_hasSDS_of_blocks", "BlockCert.not_hasSDS"],
     "thm:rulee": ["RuleE.even_contract"],
-    "thm:block": ["FibreBlock.IsSDS.block_cls"],
-    "lem:pointmass": ["RM.exists_multiplier_of_dvd", "RM.pointMass_zero", "Defect.exists_translate_fixed_of_shift"],
-    "thm:defectmult": ["IsSDS.exists_fixed_of_defect"],
-    "thm:ramified": ["RM.pow_dvd_cross_ram", "RM.exists_multiplier_of_dvd"],
-    "prop:ruleq": ["RuleQ.mul_le_unforced"],
-    "thm:confinement": ["Confinement.exists_level", "Confinement.uniform", "Confinement.mul_le_of_confined"],
+    "prop:blockB": ["false_of_blocking"],
+    "prop:blockM": ["false_of_mass"],
+    "prop:blockZ": ["false_of_count3"],
+    "prop:levels": ["Confinement.exists_level", "Confinement.uniform"],
     "thm:intchannel": ["IntegerChannel.exists_level_sign", "IntegerChannel.fixed_of_rel", "IntegerChannel.mul_le_of_fixed"],
-    "thm:inertia": ["InertiaDescent.false_of_inertia"],
     "thm:lineblocks": ["LineBlocks.IsSDS.fibreTypes", "FibreBlock.IsSDS.rigid_fibres"],
-    "thm:signedam": ["ArasuMa.exists_x0_of_a1Base", "ArasuMa.two_mul_sub_le"],
-    "thm:dichotomy": ["CentreDichotomy.dichotomy", "CentreDichotomy.sq_dvd_of_const_mod"],
+    "prop:join4": ["not_hasSDS_of_kleinJoinRow"],
+    "prop:join8": ["not_hasSDS_of_klein3Row", "not_hasSDS_of_z4z2Row"],
+    "prop:oddfibre": ["not_hasSDS_of_liftJoinRow", "not_hasSDS_of_noTwistRow"],
     "prop:twoadic": ["TwoAdicJoin.exists_normal"],
     "prop:spike": ["SpikeRule.even_of_spike"],
-    "thm:slice": ["Slice.slice_congr", "Ramified.slice_congr_twist"],
-    "cor:ruleW": ["SliceW.okK_marked"],
-    "thm:ruleR": ["Ramified.exists_multiplier_ram", "Ramified.exists_translate_slices_fixed"],
+    # constructions, tables
     "ex:pds": ["IsPDS.isSDS_minusZero"],
     "thm:rdsminus": ["IsRDS.isSDS_rMinusN_affine_sq"],
 }
-REPLACED = {"thm:pds", "thm:pdsconverse", "cor:fullweight", "thm:edge", "cor:edgeblocks", "thm:slice"}
+REPLACED = {"thm:pds", "thm:pdsconverse", "cor:fullweight", "prop:exp27", "thm:edge", "cor:edgeblocks", "thm:slice", "thm:block",
+            "prop:blockB", "prop:blockM", "prop:blockZ", "prop:join4", "prop:join8"}
 
 
 def lean_names() -> dict[str, list[str]]:
@@ -91,10 +106,13 @@ def lean_names() -> dict[str, list[str]]:
     return names
 
 
-def scope() -> dict[str, str]:
-    with SCOPE.open(encoding="utf-8", newline="") as f:
-        out = {r["label"]: r["verdict"] for r in csv.DictReader(f, delimiter="\t")}
-    assert set(out.values()) <= set(VERDICTS), set(out.values()) - set(VERDICTS)
+def declared(rows: bool) -> set[str]:
+    """The last components of every declaration of the library's files (General/ included); the case files only if `rows`."""
+    out = set()
+    for p in LEAN.rglob("*.lean"):
+        if any("Rows" in d for d in p.relative_to(LEAN).parts[:-1]) != rows:
+            continue
+        out.update(n.split(".")[-1] for n in DECL.findall(p.read_text(encoding="utf-8", errors="replace")))
     return out
 
 
@@ -122,8 +140,8 @@ def tex_lean(names: list[str]) -> str:
 
 
 def main() -> None:
-    names, verdicts = lean_names(), scope()
-    rows, labels = [], []
+    names, known = lean_names(), declared(rows=False)
+    rows, labels, missing = [], [], []
     for env, label, claims in statements():
         ref = {"theorem": "Thm.", "lemma": "Lemma", "proposition": "Prop.", "corollary": "Cor.", "example": "Ex."}[env]
         claims = list(dict.fromkeys(claims))
@@ -133,28 +151,32 @@ def main() -> None:
                 rest = [n for n in names.get(c, []) if n not in CLOSER.get(label, [])]
                 if rest or not names.get(c):
                     groups.append(rest)
-        lean = "; ".join(tex_lean(g) for g in groups)
-        rows.append(f"{ref}~\\ref{{{label}}} & {', '.join(claims)} & {lean} & {verdicts[label]}\\\\")
+        missing += [(label, n) for g in groups for n in g if n.split(".")[-1] not in known]
+        rows.append(f"{ref}~\\ref{{{label}}} & {'; '.join(tex_lean(g) for g in groups)}\\\\")
         labels.append(label)
-    assert set(labels) == set(verdicts) and len(labels) == len(set(labels)), set(labels) ^ set(verdicts)
-    assert set(CLOSER) <= set(labels) and REPLACED <= set(CLOSER)
+    if missing:  # a name of a single case lives in its case file
+        in_rows = declared(rows=True)
+        missing = [(label, n) for label, n in missing if n.split(".")[-1] not in in_rows]
+    assert not missing, missing
+    assert len(labels) == len(set(labels)), [l for l in labels if labels.count(l) > 1]
+    assert set(CLOSER) <= set(labels) and REPLACED <= set(CLOSER), (set(CLOSER) - set(labels), REPLACED - set(CLOSER))
     body = "\n".join(rows)
     (HERE / "sections" / "appendix.tex").write_text(r"""\section{Statements and their Lean names}\label{app:lean}
 
 Every statement of this paper that a case or a set rests on is a theorem of the library in~\repo{} at the tag
-\texttt{signed-difference-sets/p2-baseline}, namespace \lean{SignedDifferenceSets}. The table lists, for each numbered statement, the
-repository's claims behind it and their main Lean names, the lemmas closest to the statement first; the claim files give every auxiliary
-lemma, the tests and the case files. Its last column says how the cited Lean relates to the statement as printed: \emph{as stated} (up to
-harmless extra hypotheses such as $n>0$), \emph{special form} (a narrower or weaker statement, or one with a certificate or a
-per-case fact as hypothesis), or \emph{checker} (only the soundness of a check on a row's data); the repository's
-\texttt{papers/P2/data/scope.tsv} states each difference. Every settled case is a theorem \lean{¬ HasSDS G k λ} or \lean{HasSDS G k λ}
-in a case file, listed with the case in the repository's table \texttt{instances.csv}, which also records its Solution; every set is in
+\texttt{signed-difference-sets/p2-baseline}, namespace \lean{SignedDifferenceSets}. The table lists the Lean names of each numbered
+statement: first the theorems that state it as printed, then, after a semicolon, the tests and certificates that apply it to the
+cases. For a statement headed \emph{proved on paper} only the tests are in Lean. Names beginning with \lean{General.} are the general
+forms of the main theorems, in the library's folder \texttt{General}. Every settled case is a theorem \lean{¬ HasSDS G k λ} or
+\lean{HasSDS G k λ} in a case file, listed with the case in the repository's table \texttt{instances.csv}; every set is in
 \texttt{objects/}.
+% General/, root import pending: the modules of lean/SignedDifferenceSets/General/ are committed and build, but the library root
+% does not import them yet.
 
 \begingroup\small
-\begin{longtable}{@{}p{0.14\textwidth}p{0.11\textwidth}p{0.55\textwidth}p{0.10\textwidth}@{}}
+\begin{longtable}{@{}p{0.16\textwidth}p{0.80\textwidth}@{}}
 \toprule
-Statement & Claims & Lean & Scope\\
+Statement & Lean\\
 \midrule
 \endhead
 """ + body + r"""
@@ -162,8 +184,7 @@ Statement & Claims & Lean & Scope\\
 \end{longtable}
 \endgroup
 """, encoding="utf-8", newline="\n")
-    counts = ", ".join(f"{v}: {sum(1 for l in labels if verdicts[l] == v)}" for v in VERDICTS)
-    print(len(rows), "statements;", counts)
+    print(len(rows), "statements;", sum(1 for l in labels if any(n.startswith(GENERAL) for n in CLOSER.get(l, []))), "cite General/")
 
 
 if __name__ == "__main__":

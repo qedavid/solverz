@@ -1,0 +1,667 @@
+\section{Technical criteria}\label{app:technical}
+
+This appendix collects the criteria of Section~\ref{sec:results} that are certificate templates, that carry a hypothesis
+checked case by case, or that concern a single parameter set. The notation is that of Section~\ref{sec:results}; the
+subsections follow its subsections. A statement of the form \emph{if no \dots\ exists, then $G$ has no signed difference
+set} is a test: the case file supplies the finite data, and Lean evaluates the test (Section~\ref{sec:method}). Where the
+structure behind a test is proved on paper only, the text says so.
+
+\subsection{Counting on the support}
+
+\begin{theorem}\label{thm:twotorsion} % C49
+If $G$ has order $256$ and contains a subgroup isomorphic to $\mathbb{Z}_2^4$, then $G$ has no signed difference set
+with parameters $(256,246,182)$.
+\end{theorem}
+
+\begin{proof}
+Let $E\cong\mathbb{Z}_2^4$ be the subgroup. By Lemma~\ref{lem:square}, $s^2 = 246+182\cdot 255 = 216^2$; take $s=216$. Then $D$
+has $d = 10$ zeros and $k_- = 15$ minus points, and $\mu' = v-2s+\lambda = 6$. In the notation of the proof of
+Theorem~\ref{thm:complement}, write $c_Z(g)$, $c_{Z-}(g)$, $c_{-Z}(g)$, $c_-(g)$ for the numbers of pairs $(x,x+g)$ of the
+indicated kinds; then $c_Z + 2c_{Z-} + 2c_{-Z} + 4c_- = 6$ at every $g\neq0$.
+
+At $g\in E\setminus\{0\}$ we have $c_{Z-}(g) = c_{-Z}(g)$ and $c_-(g)$ even, so $c_-(g) = 0$ and $c_Z(g)+4c_{Z-}(g) = 6$. Hence
+each of the $16$ cosets of $E$ contains at most one minus point: $15$ cosets contain one, and one coset $R$ contains none.
+Summing $c_Z+4c_{Z-} = 6$ over $g\in E\setminus\{0\}$, and writing $w$ for the number of zeros outside $R$ and $z_C$ for the
+number of zeros in a coset $C\neq R$, gives $\sum_{C\neq R} z_C^2 = 16w-w^2$. With $M = \max_{C\neq R} z_C$ and
+$\sum_{C\neq R} z_C = w$ this forces $M^2\le 16w-w^2\le\min\bigl(wM,\ M^2+(w-M)^2\bigr)$, hence $w = 0$ or $w = M = 8$.
+
+If $w = 0$, all zeros lie in $R$. The $15\cdot 14 = 210$ differences of two minus points lie outside $E$ and, as
+$4c_-\le 6$, are pairwise distinct; since $|G\setminus E| = 240$, some $g\notin E$ is not such a difference. There
+$c_Z(g) = 0$ and $c_-(g)=0$, so $6 = 2c_{Z-}(g)+2c_{-Z}(g)$; but $R+g$ contains one minus point, so
+$c_{Z-}(g), c_{-Z}(g)\le 1$, a contradiction.
+
+If $w = M = 8$, one coset $C$ holds its minus point, $8$ zeros and $7$ plus points, and $R$ holds the remaining $2$ zeros.
+Identify $C$ with $E$ by the minus point, and let $S\subseteq E\setminus\{0\}$ be the set of zeros ($|S| = 8$) and $0, y_0$ the
+zeros of $R$ after a translation. The equation at $g\in E\setminus\{0\}$ reads
+$\sum_x 1_S(x)1_S(x+g) + 2[g=y_0] + 4\cdot 1_S(g) = 6$. Applying a character $\chi$ of $E$ with $\chi(y_0) = -1$ and writing
+$B = 1+\chi(S)$ gives $B^2+2B = 7$, that is $(B+1)^2 = 8$, which has no integer solution.
+\end{proof}
+
+Theorem~\ref{thm:twotorsion} settles \lrows{TwoTorsionRows} cases.
+
+\begin{proposition}\label{prop:exp27} % C68 (D3)
+If $G$ has order $243$, $27x = 0$ for all $x\in G$ and $G$ has an element of order at least $9$, then $G$ has no signed
+difference set with parameters $(243,242,161)$.
+\end{proposition}
+
+\begin{proof}
+$s^2 = 242\cdot 162 = 198^2$ gives $|E| = 22$ in Theorem~\ref{thm:pdsconverse} after the normalization of
+Lemma~\ref{lem:translate}, so $\beta/4 = 2$: $e(g)+N(g) = 2$ for $g\neq0$, hence $N\le 2$, and $e(2y) = e(y)$ by the proof of
+Corollary~\ref{cor:fullweight}, so $E$ is closed under doubling. Let $y\in G$ have order at least $9$. As $e(y)\le 1$,
+$N(y)\ge 1$: there is $x\in E$ with $x+y\in E$, and one of $x$, $x+y$, call it $z$, has $3z\neq0$. The order of $z$ is $9$ or
+$27$, and $2$ is a primitive root modulo $9$ and $27$, so $jz\in E$ for every $j$ prime to $3$. Then $z,2z,4z$ and
+$4z,5z,7z$ lie in $E$, and the three pairs $(z,4z)$, $(2z,5z)$, $(4z,7z)$ have the difference $g = 3z\neq 0$; they are
+distinct, so $N(3z)\ge 3$, a contradiction.
+\end{proof}
+
+This is the sporadic case of~\cite[Thm.~1.1]{ajmp}: a partial difference set with parameters $(243,22,1,2)$ exists in
+$\mathbb{Z}_3^5$~\cite{ajmp}, and we found no source that excludes it in the other groups.
+
+\subsection{Self-conjugacy and Ma's lemma}
+
+\begin{proposition}[marked counts]\label{prop:marked} % C7
+In the setting of Proposition~\ref{prop:box} let $Q = k+\lambda(c-1)$, and for $0\le t_0<q$ let $V_{t_0}$ be the set of
+integers $x$ with $|x|\le c$ and $x\equiv t_0\pmod q$, and $\bar m(x)$ the one of $c$, $c-1$ with the parity of $x$. Suppose
+that for each $s'\in\{s,-s\}$ and each $t_0$ either the conclusion of Proposition~\ref{prop:box} fails, or there are
+integers $\alpha,\beta,\gamma$ and $d\ge0$ with
+\[
+  \gamma+\beta x+\alpha x^2\le d\,|x|\ \ (x\in V_{t_0})\quad\text{and}\quad \gamma N+\beta s'+\alpha Q>dk,
+\]
+or with
+\[
+  d\,\bar m(x)\le\gamma+\beta x+\alpha x^2\ \ (x\in V_{t_0})\quad\text{and}\quad \gamma N+\beta s'+\alpha Q<dk .
+\]
+Then $G$ has no signed difference set with parameters $(v,k,\lambda)$.
+\end{proposition}
+
+\begin{proof}
+The coset of $h$ holds $m_h$ nonzero values of $D$ with $|a(h)|\le m_h\le c$, $m_h\equiv a(h)\pmod 2$ and $\sum_hm_h = k$; so
+$\sum_h|a(h)|\le k\le\sum_h\bar m(a(h))$. Summing the first pair of inequalities over the values $a(h)\in V_{t_0}$ gives
+$\gamma N+\beta s'+\alpha Q\le d\sum_h|a(h)|\le dk$, and the second gives the reverse bound.
+\end{proof}
+
+By linear programming duality such weights exist whenever no real counts of the values in $V_{t_0}$ with the moments $N$,
+$s'$, $Q$ meet both bounds. The test contains Turyn's congruence, the moments and the box bound; it settles
+$\zrows{Z16}+\zrows{Z38}$ cases and is ours.
+
+\begin{example}\label{ex:n464} % C37 (b)
+There is no signed difference set with parameters $(54,46,10)$ in
+$\mathbb{Z}_3\times\mathbb{Z}_{18}\cong\mathbb{Z}_2\oplus(\mathbb{Z}_3\times\mathbb{Z}_9)$: by Theorem~\ref{thm:halving} it would
+give signed difference sets $(27,14,5)$ and $(27,9,0)$ on $\mathbb{Z}_3\times\mathbb{Z}_9$ with disjoint supports, and an
+exhaustive search over the first, normalized, finds no such pair; Lean checks the search (\lrows{PairRows} case).
+\end{example}
+
+\subsubsection*{Edge splitting}
+
+Let the Sylow $2$-subgroup $U$ of $G$ have order $2^{\mathrm u}$ and exponent $2^j$, $V$ its complement, and
+$4^{\alpha}\mid n$ with $j = \mathrm u-\alpha+1$ (the edge of Theorem~\ref{thm:ma}), $2$ self-conjugate modulo $\exp V$. Let
+$h\in 2^{j-1}U$ have order $2$.
+
+\begin{theorem}[edge splitting]\label{thm:edge} % C68 (A)
+In this setting suppose there are $2^{\alpha-1}$ surjections $\pi_i\colon G\to\mathbb{Z}_{2^j}\times V$ with
+$\pi_i(h) = (2^{j-1},0)$ such that, for every $x\in U$,
+\[
+  \sum_i\bigl([\pi_i(x) = 0]-[\pi_i(x-h) = 0]\bigr) = 2^{\alpha-1}\bigl([x=0]-[x=h]\bigr). \tag{A1}
+\]
+Then $D(x+h)\equiv D(x)\pmod 2$ for all $x$. Consequently $G/\langle h\rangle$ has a signed difference set with parameters
+$(v/2,(k+\lambda)/4,\lambda/2)$, and in particular $2|s|\le k+\lambda$.
+\end{theorem}
+
+\begin{proof}
+Theorem~\ref{thm:ma} with $b = \alpha$ applied to each $\pi_i$ gives
+$2^{\alpha}\mid a_i(\pi_i(x)+\pi_i(h))-a_i(\pi_i(x))$ for the coset sums $a_i$. Writing each coset sum as a sum of values of
+$D$ and summing over $i$, (A1) turns the sum of these differences into exactly $2^{\alpha-1}(D(x+h)-D(x))$; as it is
+divisible by $2^{\alpha}$, we get $2\mid D(x+h)-D(x)$. Then Theorem~\ref{thm:halving} gives the halved set, and
+$|s/2|\le(k+\lambda)/4$ gives $2|s|\le k+\lambda$.
+\end{proof}
+
+Condition (A1) is checked for each case by a permutation of kernel lists; whether it holds for every non-cyclic $U$ at the
+edge we have not decided. At the extreme $n = 4^{\alpha}$ the same maps give more.
+
+\begin{corollary}\label{cor:edgeblocks} % C68 (A, E4c)
+In Theorem~\ref{thm:edge} let $n = 4^{\alpha}$, and suppose that all the sets $\ker\pi_i\cup(\ker\pi_i+h)$ equal the kernel
+of one surjection $G\to H'$. Then $k+\lambda(v-1)\le(|H'|-2^{\alpha-1})\bigl(k+\lambda(2^{\alpha}-1)\bigr)$.
+\end{corollary}
+
+\begin{proof}
+Write $m = 2^{\alpha-1}$ and $S$ for the common kernel. At $n = 4^{\alpha}$, Theorem~\ref{thm:block} with $p = 2$ on each
+$\pi_i$ gives $a_i(z)-a_i(z+u) = 2^{\alpha}g_i(z)$ with $g_i = \pm1$ on exactly one pair $\{h_i,h_i+u\}$ and $0$ elsewhere.
+With (A1), $D(x)-D(x+h) = 2T(x)$ where $T = \sum_i g_i\circ\pi_i$. Then
+$\sum_xT(x)^2 = n/2 = 2m^2 = \sum_x\sum_i|g_i(\pi_i(x))|$, while $T(x)^2\le|T(x)|\le\sum_i|g_i(\pi_i(x))|$ for every $x$; so the
+$m$ sets $\pi_i^{-1}\{h_i,h_i+u\}$ are disjoint and $D(x)+D(x+h) = 0$ on them. These sets are $m$ distinct cosets of $S$, on
+which the coset sums of $D$ on $H'$ vanish, and Cauchy--Schwarz on the remaining $|H'|-m$ coset sums, with
+Lemma~\ref{lem:contraction}, gives the inequality, since $s^2 = k+\lambda(v-1)$.
+\end{proof}
+
+Theorem~\ref{thm:edge} and Corollary~\ref{cor:edgeblocks} settle \lrows{EdgeSplitRows} cases; we found nothing like them in
+print.
+
+\subsubsection*{Even coset sums over $\mathbb{Z}_4\times\mathbb{Z}_8$ (rule E)}
+
+\begin{theorem}\label{thm:rulee} % C89
+Let $G$ map onto $\mathbb{Z}_4\times\mathbb{Z}_8\times V$ with $|V|$ odd and $2$ self-conjugate modulo $\exp V$, and $4\mid n$.
+Then the contraction $a$ of $D$ to $H = (\mathbb{Z}_2\times\mathbb{Z}_2)\times V$ is even.
+\end{theorem}
+
+\begin{proof}
+Theorem~\ref{thm:ma} with $p = 2$, $b = 1$ on the two cyclic quotients $(x,y,w)\mapsto(y,w)$ and $(x,y,w)\mapsto(2x+y,w)$ of
+$\mathbb{Z}_4\times\mathbb{Z}_8\times V$ gives two parity relations between coset sums; their sum, an identity over
+$\mathbb{F}_2$, makes every coset sum on $H$ even.
+\end{proof}
+
+If moreover $n = 4m^2$, every prime of $m$ is self-conjugate modulo $\exp H$ and $\gcd(|H|,m) = 1$, then by
+Lemma~\ref{lem:contraction} the halved vector $a/2$ has autocorrelation $m^2[g=0]+\lambda c/4$ with $c = v/|H|$; it is
+constant modulo $m$ by Theorem~\ref{thm:turyn}, so Theorem~\ref{thm:rigid} gives $a/2 = b+\varepsilon m[h_0]$, and
+$|H|b+\varepsilon m = s/2$ with $|b|,|b+\varepsilon m|\le c/2$. A case dies when no $b$ meets the box; this settles
+\lrows{RuleERows} cases. We found the rule nowhere in print; it uses the method of Ma and Schmidt~\cite{ma-schmidt}.
+
+\subsubsection*{Coset types}
+
+\begin{theorem}[coset-type weights]\label{thm:defect} % C46
+Under the hypotheses of Theorem~\ref{thm:ma} let $Q_0 = k+\lambda(c-1)$ and $Q_1 = k+\lambda(pc-1)$, and let $\bar m(x)$ be
+as in Proposition~\ref{prop:marked}. Suppose there are integers $w_0,w_1,w_2,w_3$ and $w_A,w_M\ge0$ such that
+\[
+  w_0+w_1S+w_2S^2+\sum_{i=1}^p\bigl(w_3y_i^2+w_A|y_i|-w_M\bar m(y_i)\bigr)\ \ge\ 0,\qquad S = \textstyle\sum_iy_i,
+\]
+for all integers $y_1,\dots,y_p\in[-c,c]$ that are congruent modulo $p^b$ and have
+$p\sum_iy_i^2-S^2\le pQ_0-Q_1$, and such that for an integer $s$ with $s^2 = k+\lambda(v-1)$
+\[
+  w_0\,|H/P|+w_1s+w_2Q_1+w_3Q_0+(w_A-w_M)\,k<0 .
+\]
+Then $G$ has no signed difference set with parameters $(v,k,\lambda)$.
+\end{theorem}
+
+\begin{proof}
+For a signed difference set with sum $s$ (else take $-D$ and the negated values), sum the first inequality over the cosets
+of $P$, with $y_1,\dots,y_p$ the coset sums on the coset: they are congruent modulo $p^b$ by Theorem~\ref{thm:ma}, and the
+defect of each coset is at most the total $pQ_0-Q_1 = (p-1)n$ (Remark~\ref{rem:defect}). The sum is
+$w_0|H/P|+w_1s+w_2Q_1+w_3Q_0+w_A\sum_h|a(h)|-w_M\sum_h\bar m(a(h))$, which is at most the left side of the second inequality
+by $\sum_h|a(h)|\le k\le\sum_h\bar m(a(h))$ (proof of Proposition~\ref{prop:marked}).
+\end{proof}
+
+\subsubsection*{Arguments on the block structure}
+
+Let $n = p^{2a}$ and $\rho\colon G\to V = G/U$ as in Theorem~\ref{thm:block}, and let $\psi_1,\dots,\psi_J$ be maps
+$\psi_i\colon G\to\mathbb{Z}_{r_ip}\times V$ as there, with $Y_i$, $S_i$ and $Z_i = \eta_i(1_{h_i+P}-p[h_i])$. The fibre of
+$V$ that contains $h_i$ \emph{owns} $\psi_i$. Let $t_y$ be the sum of $D$ over the fibre of $y\in V$, and for
+$x\in\ker\rho$
+\[
+  B(x) = 1+\sum_ir_i\bigl(p\,[\psi_i(x) = 0]-[p\,\psi_i(x) = 0]\bigr).
+\]
+Fourier inversion on $\ker\rho$ takes the integer form
+$\sum_{x\in\ker\rho}D(g+x)B(x) = t_{\rho(g)}+\sum_ir_i\,(pY_i-S_i)(\psi_i(g))$ for $g\in G$, which Lean proves; a case file
+checks the value of $B$ on its group.
+
+\begin{proposition}[pigeonhole on the owners]\label{prop:blockB} % C57 (B)
+In this setting suppose $p^{a+1}$ divides $B(x)$ for every $x\in\ker\rho$. Then every fibre $y$ with $p^{a+1}\nmid t_y$ owns
+some $\psi_i$ with $r_i = 1$; so the number of $i$ with $r_i = 1$ is at least the number of such fibres.
+\end{proposition}
+
+\begin{proof}
+Modulo $p^{a+1}$ the inversion formula reads $0\equiv t_{\rho(g)}+\sum_ir_ip^aZ_i(\psi_i(g))$; a term with $r_i>1$ vanishes,
+and a term with $r_i = 1$ is nonzero only on the fibre that owns $\psi_i$. Distinct fibres own distinct maps.
+\end{proof}
+
+\begin{proposition}[mass of a fibre]\label{prop:blockM} % C57 (M1)
+In this setting let $p = 2$, $a\ge2$ and $B(x) = |\ker\rho|\,[x=0]$. If some fibre of $V$ has $\sum(1-D) = 2^a$ over the
+fibre, then $v-2s+\lambda\ge2^a$.
+\end{proposition}
+
+\begin{proof}
+Let $X = 1-D$ and $S$ its support in the fibre $y_0$. For a map $\psi_i$ the fibre owns, the coset sums of $X$ along $\psi_i$
+jump by $2^a$ between $h_i$ and $h_i+u$, so one of them carries the whole mass: $\psi_i$ is constant on $S$. For a map it
+does not own, $pY_i-S_i$ vanishes on the fibre. Exact inversion then makes $D$ constant on $S$, equal to $1-\kappa$, and
+$S+(x_2-x_1)\subseteq S$ for $x_1,x_2\in S$; so a difference $x_2-x_1\neq0$ occurs with weight $\kappa^2|S| = \kappa 2^a\ge 2^a$
+in the autocorrelation of $X$, which is $v-2s+\lambda$; such a difference exists, as $|S| = 2^a/\kappa\ge2$.
+\end{proof}
+
+\begin{proposition}[class count on $\mathbb{Z}_3^3$]\label{prop:blockZ} % C57 (Z2)
+In this setting let $p = 3$, $a = 2$ and $U = \ker\rho\cong\mathbb{Z}_3^3$, let the $\psi_i$ be the $13$ maps with $r_i = 1$,
+one for each subgroup of index $3$ of $U$, and suppose the fibre sums $t_y$ are $18$ except for one fibre with sum $9$. Then
+$13\le|V|+2$.
+\end{proposition}
+
+\begin{proof}
+Multiplying the inversion formula by $D$ and summing over a fibre $y$ gives Parseval,
+$27\,k_y = t_y^2+162\,N_y$, with $k_y$ the number of nonzero values and $N_y$ the number of maps the fibre owns. A fibre with
+sum $18$ owns only maps with $\eta_i = 1$ (else a coset sum would be $12>9$), so $27\mid18+9N_y$ by inversion modulo $27$,
+and $27k_y = 324+162N_y\le27^2$ leaves $N_y = 1$. The special fibre owns at most $4$ by Parseval, and not $4$: then it has no
+zeros, so its coset sums are odd, but an owned map puts $(9+9\eta_i)/3\in\{0,6\}$ on a coset. Every map has one owner, so
+$13\le(|V|-1)+3$.
+\end{proof}
+
+\begin{proposition}[blocks on a quotient]\label{prop:blockquot} % C61
+In this setting let the $\psi_i$ be the maps of a quotient $U'$ of $U$, $N' = |U'|$ and
+$K_0 = \ker\rho\cap\bigcap_i\ker\psi_i$. Then for every $g\in G$,
+\[
+  N'\sum_{x\in K_0}D(g+x) = t_{\rho(g)}+\sum_ir_i\,p^aZ_i(\psi_i(g)),
+\]
+and the left side is $N'$ times an integer of absolute value at most $|K_0|$. If no assignment of owners and signs
+$(h_i,\eta_i)$ to the maps satisfies these congruences and bounds on every fibre, with each map owned once, then $G$ has no
+signed difference set.
+\end{proposition}
+
+Lean runs the last test as a search per fibre with an exact cover of the maps (Section~\ref{sec:method}); for $p = 2$ the
+congruences are those modulo $2^{a+2}$. The four propositions are ours.
+
+\subsection{Characters of \texorpdfstring{$p$}{p}-group quotients}
+
+\begin{proposition}[one active slice per direction; proved on paper]\label{prop:sc2} % C93
+Let $D$ be a signed difference set with $n = 4^e$ and $Y$ its contraction to a quotient $\mathbb{Z}_{2^l}$, $l\ge1$. Then
+$Y(j)-Y(j+2^{l-1})$ equals $\pm2^e$ for exactly one $j$ modulo $2^{l-1}$ and vanishes for the others.
+\end{proposition}
+
+\begin{proof}
+For a character $\chi$ of order $2^l$ the ideal $(\chi(Y))$ is $(2^e)$, as $2$ is totally ramified, so
+$\chi(Y) = \pm 2^e\zeta^i$ with a root of unity $\zeta^i$ (Turyn~\cite[Lemma~6, Thm.~8]{turyn}). In the basis
+$1,\zeta,\dots,\zeta^{2^{l-1}-1}$ the coordinates of $\chi(Y)$ are the differences $Y(j)-Y(j+2^{l-1})$, and exactly one is
+nonzero.
+\end{proof}
+
+On a $2$-group the profiles of active slices over all cyclic quotients must be consistent under the Galois group and fit the
+number $k_-$ of minus points; Lean checks a search over them with a Lagrangian bound (Section~\ref{sec:method}), which
+settles \zrows{Z73} cases.
+
+\subsection{Multipliers}
+
+Let $D$ be fixed by a multiplier $t$. Then every sum of $D$ over a $t$-invariant set is congruent, modulo the gcd of the
+orbit lengths there, to the sum over the fixed points (cf.~\cite[Lemma~1]{gordon20}). Applied to $D^2$, $D$ and
+$x\mapsto D(x)D(x+g)$ with $g\in\mathrm{Fix}(t)$, this gives congruences for the weight, the sum and the autocorrelation of
+the restriction of $D$ to $\mathrm{Fix}(t)$; a search over the values of $D$ on the multiplier classes of $\mathrm{Fix}(t)$
+that finds no solution settles \lrows{FixedSubgroupRows} cases. % C66
+
+\begin{proposition}[fibre residues]\label{prop:fibreres} % C101
+Let $D$ be fixed by $t$, and $\pi\colon G\to H$ surjective with kernel cyclic of order $q$, such that every fibre contains a
+point fixed by $t$ and $t$ permutes the other points of the kernel in cycles of length $f$. Then the coset sums satisfy
+$a(h)\equiv D(u_h)\in\{0,\pm1\}\pmod f$ for the fixed point $u_h$ of the fibre, and, with $N = |H|$ and
+$Q = k+\lambda(q-1)$,
+\[
+  \bigl(Na(h)-s\bigr)^2\le N\bigl(NQ-s^2\bigr)\qquad(h\in H).
+\]
+\end{proposition}
+
+\begin{proof}
+The fibre is $u_h+\ker\pi$, and $t$ maps $u_h+y$ to $u_h+ty$; off $u_h$ the values of $D$ come in $t$-cycles of length $f$.
+The inequality is $\sum_h(Na(h)-s)^2 = N(N\sum_ha(h)^2-s^2) = N(NQ-s^2)$ (Lemma~\ref{lem:contraction}), bounded by one term.
+\end{proof}
+
+With the fixed set of Theorem~\ref{thm:defectmult}, a residue-constrained search over the coset sums settles \zrows{Z59}
+cases; Lean proves the soundness of that search, in which the congruence and the inequality are steps.
+
+\begin{proposition}[cross-link]\label{prop:crosslink} % C81
+Let $D$ be fixed by the multiplier $t$, and $C$ a $t$-invariant coset of a subgroup of $G$. Then
+$\sum_{x\in C}D(x)\equiv\sum_{x\in C\cap\mathrm{Fix}(t)}D(x)$ modulo the gcd of the $t$-orbit lengths on
+$C\setminus\mathrm{Fix}(t)$. In particular, if $n = m^2$ and the coset sums on a quotient $H$ are rigid,
+$b+\varepsilon m[h_0]$ (Theorem~\ref{thm:rigid}), the sums of $D$ over $C\cap\mathrm{Fix}(t)$ are congruent to $b$ or
+$b+\varepsilon m$.
+\end{proposition}
+
+\begin{proof}
+$C\setminus\mathrm{Fix}(t)$ is a union of $t$-orbits, on each of which $D$ is constant.
+\end{proof}
+
+Together with the congruences for $D$ on $\mathrm{Fix}(t)$ above and the bounds of Lemma~\ref{lem:contraction} on
+$G/\mathrm{Fix}(t)$, a search over the values of $D$ on the multiplier classes of $\mathrm{Fix}(t)$ settles
+\lrows{CrossLinkRows} cases; Lean proves the soundness of the search. For $\lambda = 0$ the rigid image and its consequences
+are in~\cite[Thms.~4.6, 4.10]{tan} and~\cite[\S2--4]{agz}.
+
+\begin{proposition}[orbit fibres]\label{prop:orbitfibres} % C67, C78
+Let $D$ be a signed difference set with $n = q^2$ prime to $v$ that is fixed by a group $M$ of multipliers, $G\to K\to H$
+quotients with fibres of size $c'$ over $K$, and every prime of $q$ self-conjugate modulo $\exp H$, so that the coset sums on
+$H$ are $b+\varepsilon q[h_0]$ with $h_0$ fixed by $M$. For $h\in H$ let $\sigma_2(h)$ be the square sum of the coset sums on
+$K$ over $h$, and $\omega(h)$ the number of nonzero values of $D$ over $h$. Then $\sigma_2$ and $\omega$ are constant on the
+orbits $O$ of $M$ on $H$, and
+\[
+  \sum_O|O|\,\sigma_2(O) = q^2+\lambda c',\qquad \sum_O|O|\,\omega(O) = k .
+\]
+If no choice of values $(b+\varepsilon q[h = h_0],\sigma_2,\omega)$ that the orbits of $M$ on the fibres allow meets the two
+totals, then $G$ has no signed difference set with parameters $(v,k,\lambda)$.
+\end{proposition}
+
+\begin{proof}
+A multiplier maps the fibre over $h$ onto the fibre over $th$ and keeps its sum, its square sum on $K$ and its number of
+nonzero values. The totals are Lemma~\ref{lem:contraction} on $K$ and the definition of $k$. Within a fibre, $D$ is constant
+on the orbits of $M$, which restricts the triples.
+\end{proof}
+
+Lean computes the admissible triples as bit sets and the totals by a knapsack over the orbits; a second form enumerates
+the image on a chain of quotients instead of using rigidity. They settle
+\lrows{OrbitFibreRows}${}+{}$\lrows{OrbitImageRows} cases. The mechanism for $\lambda = 0$ is that of~\cite[\S2]{agz}
+and~\cite[\S5]{gordon}, case by case; the test is ours.
+
+\begin{theorem}[the quadratic period pair]\label{thm:periodpair} % C97
+Let $G = E\times\mathbb{Z}_r$ with $3E = 0$ and $r\in\{7,11\}$, and let $D$ be a signed difference set on $G$ with $n = p$ a
+prime, $p\equiv1\pmod 3$, $\gcd(v,p) = 1$, whose powers modulo $r$ are the quadratic residues. Write $D_0,D_1,D_2$ for the
+values of the $p$-fixed translate of $D$ on $E\times\{0\}$, $E\times$(residues) and $E\times$(non-residues), and
+$z = 2D_0-D_1-D_2$, $y = D_1-D_2$ on $E$. For every character $\psi$ of $E$, with norms $\mathrm N$ in $\mathbb{Z}[\omega]$,
+\[
+  \mathrm N(\psi(z))+r\,\mathrm N(\psi(y)) = 4p\quad\text{and}\quad \mathrm N(\psi(z))\,\mathrm N(\psi(y))\ \text{is a square}.
+\]
+Consequently there is no such $D$ if every element of $\mathbb{Z}[\omega]$ whose norm is an admissible value of
+$\mathrm N(\psi(y))$ is divisible by $4$, or if every admissible value of $\mathrm N(\psi(z))$ exceeds $16|E|$.
+\end{theorem}
+
+\begin{proof}
+By Theorem~\ref{thm:mcfarland} a translate of $D$ is fixed by $p$, which acts trivially on $E$ and as the quadratic residues
+on $\mathbb{Z}_r$; so $D(x,j)$ depends on $x$ and the quadratic class of $j$. For a nontrivial character $\theta$ of
+$\mathbb{Z}_r$ the Gauss periods are $(-1\pm\sqrt{-r})/2$ ($r\equiv3\pmod4$), so the character $\psi\otimes\theta$ of $G$ takes
+the value $\frac12(\psi(z)\pm\sqrt{-r}\,\psi(y))$, the sign depending on $\theta$. Both signs have absolute value squared $p$,
+so $|\psi(z)|^2+r|\psi(y)|^2 = 4p$ and $\psi(z)\overline{\psi(y)}$ is real, hence in $\mathbb{Z}[\omega]\cap\mathbb{R} = \mathbb{Z}$;
+its square is $\mathrm N(\psi(z))\mathrm N(\psi(y))$. For the second test, Parseval gives
+$|E|\sum_xz(x)^2 = \sum_\psi \mathrm N(\psi(z))>16|E|^2$, but $|z(x)|\le4$. For the first, every $\psi(y)$ is divisible by $4$,
+so Fourier inversion gives $4\mid|E|\,y(x)$; as $|E|$ is odd and $|y(x)|\le2$, $y = 0$, and then the trivial character of $E$
+gives $(\sum_xz(x))^2 = 4p$, which is not a square.
+\end{proof}
+
+The decomposition over the quadratic classes goes back to Mann (see~\cite{baumert}); the two tests are ours. They settle
+\zrows{Z58} cases. Lean proves the nonexistence under the two tests, for every $r$ with three classes; the norm identities
+are steps of its proof.
+
+\subsection{Field descent}
+
+\begin{proposition}[levels of the descent]\label{prop:levels} % C72
+Let $D$ be a signed difference set on $\mathbb{Z}_u$, $u = p^2w$ with $p$ an odd prime and $\gcd(p,2w) = \gcd(n,w) = 1$, and
+let $t\equiv1\pmod{pw}$, $t\not\equiv1\pmod u$, lie in the decomposition group of every prime divisor of $n$ on each level
+$\mathbb{Z}_{u/g}$, $g\mid w$. Then for each $g\mid w$ there is $y_g$ with $py_g = 0$ and
+$\chi_{zt}(D) = \zeta^{zy_g}\chi_z(D)$ for the $z$ with $p\nmid z$ and $\gcd(z,w) = g$. If all $y_g$ are equal,
+Theorem~\ref{thm:confinement} applies and $p(p-1)\,n\le (u/p)(p^2-1)$.
+\end{proposition}
+
+\begin{proof}
+On the level $g$ the characters $\chi_z$ with $\gcd(z,w) = g$ are those of order $u/g$ of the contraction to
+$\mathbb{Z}_{u/g}$; $\sigma_t$ fixes the ideal of each value, and Kronecker descent, as in Theorem~\ref{thm:kronecker}, gives
+the root of unity, which has order dividing $p$ because $t^p\equiv1\pmod u$.
+\end{proof}
+
+Whether the $y_g$ agree is decided by the integrality of $E(x) = \sum_jf(j)f(tj-x)$, whose characters are
+$n\zeta^{zy_g}$; a case file checks it by a finite computation (Section~\ref{sec:method}).
+
+\begin{theorem}[integer channels]\label{thm:intchannel} % C76
+Let $u = pw$ with $p$ an odd prime, $p\nmid w$ and $\gcd(p-1,2w) = 2$, and let $t\equiv1\pmod w$ be a primitive root modulo
+$p$ that lies in the decomposition group of every prime divisor of $n$ on each level $\mathbb{Z}_{u/g}$, $g\mid w$. For a
+signed difference set $D$ on $\mathbb{Z}_u$, Kronecker descent on the level $g$ gives
+$\chi_{zt}(D) = \sigma_g\zeta^{zy_g}\chi_z(D)$ with $\sigma_g = \pm1$ and $py_g = 0$. If all $\sigma_g = 1$ and all $y_g$ are
+equal, then $n\le 4w$.
+\end{theorem}
+
+\begin{proof}
+Under the hypothesis a translate $f$ of $D$ satisfies $f(tx) = f(x)$. Write $\mathbb{Z}_u = \mathbb{Z}_p\times\mathbb{Z}_w$; then
+$t$ acts as a primitive root on the first factor and trivially on the second, so on each coset $\mathbb{Z}_p\times\{b\}$ of
+$P = \{x: px = 0\}$ it fixes $(0,b)$ and permutes the other $p-1$ points in one cycle. Hence $f$ takes a value $\delta_b$ at
+$(0,b)$ and a constant value $\eta_b$ on the rest of the coset. In~\eqref{eq:pcount} such a coset contributes
+$p(\delta_b^2+(p-1)\eta_b^2)-(\delta_b+(p-1)\eta_b)^2 = (p-1)(\delta_b-\eta_b)^2\le4(p-1)$, and there are $w$ cosets; so
+$(p-1)n\le4(p-1)w$.
+\end{proof}
+
+The levels' signs are where the hypothesis $\gcd(p-1,2w) = 2$ enters: on a class $z\equiv z_V\pmod w$ with $4z_V = 0$, a sign
+$-1$ would give $n = p(A^2+B^2)$, so for $n/p\equiv3\pmod4$ every sign is $+1$; the shifts are then equal by the integrality
+of $E$, checked per case. For $n$ a power of $p$ the $t$-fixed translate is Theorem~B of Remark~\ref{rem:leungschmidt}; the
+bound and the sign step are ours.
+
+\subsection{Lines on a non-cyclic Sylow subgroup}
+
+In this subsection $G = \mathbb{Z}_p^2\times V$, the \emph{lines} are the kernels of the $p+1$ surjections
+$\mathbb{Z}_p^2\to\mathbb{Z}_p$, and the contraction of $D$ along such a map, a function on $\mathbb{Z}_p\times V$, has the line
+sums as its values.
+
+\begin{theorem}[line blocks]\label{thm:lineblocks} % C64
+Let $D$ be a signed difference set with $n = q^2$, $q$ an odd prime, and $G = \mathbb{Z}_q^2\times V$ with $\gcd(|V|,q) = 1$,
+$|V|\ge2$ and $q$ self-conjugate modulo $\exp V$. For $y\in V$ let $q\Delta_y$ be the sum of $D$ over
+$\mathbb{Z}_q^2\times\{y\}$ and $k_y$ its number of nonzero values. Then each of the $q+1$ lines through $0$ is \emph{owned} by
+exactly one fibre $y$, with a sign, and with $\alpha_y$, $\beta_y$ the numbers of lines owned by $y$ with sign $+1$ and $-1$,
+\[
+  k_y = \Delta_y^2+(q-1)(\alpha_y+\beta_y),\qquad q\mid\Delta_y+\alpha_y-\beta_y,\qquad \sum_y(\alpha_y+\beta_y) = q+1 .
+\]
+Moreover $\Delta_y = b+\varepsilon[y = y_0]$ for integers $b$, $\varepsilon = \pm1$ and some $y_0$, so
+$k = q^2+|V|b^2+2\varepsilon b$.
+\end{theorem}
+
+\begin{proof}
+For a line $L$ through $0$, the map $\psi_L\colon G\to(\mathbb{Z}_q^2/L)\times V\cong\mathbb{Z}_q\times V$ is as in
+Theorem~\ref{thm:block} with $r = 1$, so $Z_L = (qY_L-S_L)/q$ is $\eta_L(1_{h+P}-q[h])$ on one fibre $y$: the line is owned by
+$y$ with sign $\eta_L$. On the fibre $y$, the characters of $\mathbb{Z}_q^2$ are the trivial one, with value $q\Delta_y$, and
+$q-1$ per line, with absolute value $q$ on the owned lines and $0$ on the others; Parseval on the fibre gives
+$q^2k_y = q^2\Delta_y^2+(q-1)q^2(\alpha_y+\beta_y)$. Fourier inversion at the point $0$ of the fibre gives the congruence. The
+contraction to $V$ is $q\Delta$ with autocorrelation $q^2[g=0]+\lambda q^2$; it is constant modulo $q$ by
+Theorem~\ref{thm:turyn}, so Theorem~\ref{thm:rigid} gives $\Delta = b+\varepsilon[y=y_0]$, and summing $k_y$ gives $k$.
+\end{proof}
+
+The values $\pm1$ of $D$ restrict each fibre's line sums further; with these type conditions the admissible values of $k$
+form a short list, and a case whose $k$ is not on it dies. This is the Turyn--Ma method of Ma and
+Schmidt~\cite[Thm.~3.2]{ma-schmidt} in signed form; the classification and the list are ours. It settles
+\lrows{LineBlockRows} cases. Lean proves the fibre relations with the maps $\psi_L$ and the inversion identity of the case as
+hypotheses, and the form of $\Delta$ by Theorem~\ref{thm:rigid}.
+
+\begin{theorem}[coset counts on $\mathbb{Z}_3^2$]\label{thm:z3z3} % C70
+Let $G = \mathbb{Z}_3^2\times V$ with $9\mid n$ and $3$ self-conjugate modulo $\exp V$. If there are no integers
+$u_1,u_2,u_3\ge0$ with $u_1+u_2+u_3\le|V|$,
+\[
+  u_1+4u_2+9u_3 = \frac{k+8\lambda}{9},\qquad k\le 8|V|+u_1-2u_2+u_3,\qquad |s|\le 3(u_1+2u_2+3u_3),
+\]
+then $G$ has no signed difference set with parameters $(v,k,\lambda)$.
+\end{theorem}
+
+\begin{proof}
+For a signed difference set let $u_j$ be the number of $y\in V$ whose fibre $\mathbb{Z}_3^2\times\{y\}$ has sum $\pm3j$. By
+Theorem~\ref{thm:ma} with $p = 3$, $b = 1$, applied to the quotients along two line classes, the three parallel line sums of
+a class within a fibre are congruent modulo $3$; hence the fibre sum is $3\Delta$ with $|\Delta|\le3$. The contraction to $V$
+has square sum $k+8\lambda$, which is the first equation. A fibre has $\kappa\le9$ nonzero values with
+$\kappa\equiv\Delta\pmod 2$; if $|\Delta| = 2$, say $\Delta = 2$, the three line sums of one class are $(2,2,2)$ or a
+permutation of $(3,3,0)$; in the first case every line has a zero, and in the second the lines of the other class have sums
+$2+x_j$ with $\sum x_j = 0$ and all $x_j$ congruent modulo $3$, so $x = 0$; either way $\kappa\le6$. Summing
+$\kappa\le8,9,6,9$ for $|\Delta| = 0,1,2,3$ gives the second inequality, and $|s|\le3\sum|\Delta|$ the third.
+\end{proof}
+
+The moment and box conditions are~\cite[Lemma~4.1]{he-wu}; the coset table and the count are ours. It settles
+\lrows{LineBudgetRows} cases.
+
+\begin{proposition}[ownership]\label{prop:ownership} % C75
+Let $D$ be a signed difference set on $G = \mathbb{Z}_p^2\times V$ with $n = p^2n'$ and $p$ self-conjugate modulo $\exp V$.
+For a direction $j$, let $S_j\subseteq V$ be the set of fibres on which the line sums of direction $j$ are not constant. Then
+$|S_j|\le n'$, and no nonzero difference of elements of $S_j$ occurs exactly once.
+\end{proposition}
+
+\begin{proof}
+The line sums of direction $j$ form a function $\ell$ on $\mathbb{Z}_p\times V$ with autocorrelation $p^2n'[g=0]+\lambda p$,
+congruent modulo $p$ within each fibre (Theorem~\ref{thm:ma}). On a non-constant fibre the difference between the
+autocorrelations at $0$ and at a shift inside the fibre is at least $p^2$, which gives $|S_j|\le n'$. A difference of $S_j$
+met once would make the cross-correlation of two non-constant vectors on $\mathbb{Z}_p$ constant, which is impossible in
+$\mathbb{Z}[\zeta_p]$.
+\end{proof}
+
+When $|S_j| = n'$ a finite certificate leaves one fibre per direction carrying a $+p$ and a $-p$ line. Then two
+consequences follow, and these are what Lean proves: if $p+1>|V|$, two directions share a fibre, where a line with sum $p$
+meets a line with sum $-p$, which is impossible; and otherwise every fibre is full, zero or $\pm$ the whole fibre, so
+$p^2\mid k$. The ownership argument is ours; it settles \lrows{CosetOwnershipRows} cases.
+
+\begin{proposition}[line signs; rule D]\label{prop:ruleD} % C85
+Let $G = \mathbb{Z}_p^2\times V$ with $|V|\ge2$, $n = p^2m^2$, $m\ge1$, $p\nmid m$, $\gcd(|V|,pm) = 1$, $p$ self-conjugate
+modulo $\exp V$, and every prime of $m$ self-conjugate modulo $\exp V$ and modulo $p$. For a signed difference set $D$ on
+$G$:
+\begin{enumerate}
+\item the contraction to $V$ is $p\Delta$ with $\Delta = d_0+\varepsilon_0m[y = y_0]$;
+\item for each direction $j$ the line sums $F_j(i,y)$ satisfy $|F_j|\le p$, are congruent modulo $p$ within each fibre, sum
+  to $p\Delta(y)$ over $i$, and $\sum_{i,y}(F_j(i,y)-\Delta(y))^2 = C$ with $pC = p(k+\lambda(p-1))-(k+\lambda(p^2-1))$;
+\item the contraction of $F_j$ to $\mathbb{Z}_p$ is $b_j+\varepsilon_jpm[i = i_j]$, so $\sum_y(F_j(i_j,y)-\Delta(y)) =
+  \varepsilon_j(p-1)m$;
+\item $s\equiv pm\sum_{j=0}^p\varepsilon_j\pmod{p^2}$.
+\end{enumerate}
+If for each sign of $s$ and each $\varepsilon_0$ no sign $\varepsilon_j$ admits columns $(F_j(i,y))_i$ meeting 2 and 3, or
+only one does and 4 fails, then $G$ has no signed difference set with parameters $(v,k,\lambda)$.
+\end{proposition}
+
+\begin{proof}
+Parts~1 and~3 are Theorem~\ref{thm:rigid} on $V$ and on $\mathbb{Z}_p$; part~2 is Theorem~\ref{thm:ma} and
+Lemma~\ref{lem:contraction} on $\mathbb{Z}_p\times V$ and on $V$. For part~4, every point off $0$ of $\mathbb{Z}_p^2$ lies on one
+line through $0$, so $\sum_j$ of the contractions of $F_j$ at $0$ is $\equiv s\pmod p$ by Theorem~\ref{thm:ils}; with part~3 this
+gives the congruence. If only one sign is feasible, all $\varepsilon_j$ are equal.
+\end{proof}
+
+The columns have finitely many types, and a knapsack over the fibres decides which signs are feasible. In a second form the
+columns of all directions at the special fibre $y_0$ are joined with Theorem~\ref{thm:ils} on that fibre. The ingredients
+are Turyn's, Ma's and Iiams--Liebler--Smith's; the rule is ours, and it settles
+\lrows{RuleDRows}${}+{}$\lrows{RuleDVecRows} cases.
+
+\subsection{Channels and joins}
+
+\begin{proposition}[no channel on $\mathbb{Z}_p\times\mathbb{Z}_r$; rule T]\label{prop:ruleT} % C79, C83
+Let $\psi\colon G\to\mathbb{Z}_p\times\mathbb{Z}_r$ be surjective with fibres of size $c$, $p\neq r$ primes, $n>0$, $r\nmid n$,
+and $t$ prime to $pr$ with $t\equiv1\pmod p$, $t\not\equiv1\pmod r$, in the decomposition group of every prime divisor of $n$
+modulo $pr$. Let $q\ge1$ be such that the contraction $a$ of every signed difference set satisfies
+$q\mid a(i,w)-a(0,w)$ for all $i$, $w$ (by Theorem~\ref{thm:ma}, $q = p$ if $p^2\mid n$ and $p$ is self-conjugate modulo
+$r$; always $q = 1$), and let $B$ and $M$ be integers with $2c<q(B+1)$ and $q^2M = n$. Suppose there is no function
+$y\colon\mathbb{Z}_p\times\mathbb{Z}_r\to\mathbb{Z}$ with $y(0,w) = 0$ and
+\begin{enumerate}
+\item $y(i,tw) = y(i,w)$, $|y(i,w)|\le B$ and $|y(i,w)-y(i',w)|\le B$ for all $i,i',w$;
+\item $\sum_w\bigl(p\sum_iy(i,w)^2-(\sum_iy(i,w))^2\bigr) = (p-1)M$;
+\item $\sum_w\sum_i y(i,w)\bigl(y(i,w+g)-y(i+h,w+g)\bigr) = M\,[g=0]$ for all $g\in\mathbb{Z}_r$ and $h\neq0$.
+\end{enumerate}
+Then $G$ has no signed difference set with parameters $(v,k,\lambda)$.
+\end{proposition}
+
+\begin{proof}
+By Theorem~\ref{thm:tan}, $a(i,tw) = a(i,w-g')+C(w)$ for a signed difference set, so the deviations $a(i,w)-a(0,w)$ satisfy
+$a(i,tw)-a(0,tw) = a(i,w-g')-a(0,w-g')$. As $t\not\equiv1\pmod r$, the map $w\mapsto t(w+g')$ has a fixed point, and after a
+translation along $\mathbb{Z}_r$ the deviations are invariant under $w\mapsto tw$. Put $y = (a-a(0,\cdot))/q$; the bounds are
+$|a|\le c$, and conditions~2 and~3 are the differences of the autocorrelation of $a$ at $(0,g)$ and at $(h,g)$, in which
+$\lambda c$ cancels.
+\end{proof}
+% Lean: RuleT.not_hasSDS_sc, not_hasSDS_nsc on (Z_p x Z_p) x Z_r (c = p); RuleTQuot.not_hasSDS_quot(_sc) on any quotient.
+
+Lean runs through the assignments of values to the orbits of $t$ with the weight of condition~2 and checks that each
+misses a condition~3. The multiplier is Tan's~\cite[Thm.~3.4]{tan}; the test is ours and settles \zrows{Z87} cases.
+
+\subsubsection*{The five joins}
+
+In the following, $G\to H$ is a surjection, $\lambda\ge0$, $t$ is a multiplier of the coset sums on $H$ in the sense of
+Theorem~\ref{thm:mcfarland}, and for integers $c',k',\lambda',s'$ a list is \emph{complete for} $(c',k',\lambda',s')$ if it
+contains, up to sign and translation, every $t$-invariant $b\colon H\to\mathbb{Z}$ with $|b|\le c'$, $\sum b = s'$,
+autocorrelation $(k'-\lambda')[g=0]+\lambda'c'$ and the weight conditions of Lemma~\ref{lem:contraction}. Lean checks
+completeness by the search of Section~\ref{sec:method}. A \emph{channel} is a contraction twisted by a character of order
+$2$ that is nontrivial on the kernel; channels have autocorrelation $n[g=0]$, and $s_2$ denotes an integer with $s_2^2 = n$.
+
+\begin{proposition}[join for a kernel of order $2$]\label{prop:join2} % C102
+Let $\ker(G\to H) = \{0,u\}$, $L_c$ a complete list for $(2,k,\lambda,s)$ and $L_x$ a complete list for $(2,n,0,s_2)$.
+If there are no $P\in L_c$, $X\in L_x$, signs and a shift $\gamma\in H$ such that, with $X' = \pm X(\cdot+\gamma)$,
+$(P(h)\pm X'(h))/2\in\{0,\pm1\}$ for all $h$ and $\sum_h\max(|P(h)|,|X'(h)|) = k$, then $G$ has no signed difference set
+with parameters $(v,k,\lambda)$.
+\end{proposition}
+
+\begin{proof}
+The fibre of $h$ is $\{x,x+u\}$, the contraction is $P(h) = D(x)+D(x+u)$ and the channel is $X(h) = \pm(D(x)-D(x+u))$; so
+$\{D(x),D(x+u)\} = \{(P\pm X)/2\}$, and the fibre holds $\max(|P|,|X|)$ nonzero values. Theorem~\ref{thm:mcfarland} and
+Theorem~\ref{thm:tan} put translates of $P$ and $X$ in the lists.
+\end{proof}
+
+\begin{proposition}[join for a kernel $\mathbb{Z}_2^2$]\label{prop:join4} % C74 (K)
+Let $G\to H$ have fibres of size $4c$ and $\epsilon_1,\epsilon_2\colon G\to\mathbb{Z}_2$ be independent on the kernel, $L_0$ a
+complete list for $(4c,k,\lambda,s)$ and $L_1$ one for $(4c,n,0,s_2)$. If there are no $X_0\in L_0$ and signed translates
+$X_1,X_2,X_3$ of entries of $L_1$ such that for every $h$ the four numbers $X_0\pm X_1\pm X_2\pm X_3$ with an even number of
+minus signs are divisible by $4$ and at most $4c$ in absolute value, then $G$ has no signed difference set.
+\end{proposition}
+
+\begin{proposition}[joins for kernels of order $8$]\label{prop:join8} % C90
+Let $G\to H$ have fibres of size $8c$ and $\epsilon_1,\epsilon_2,\epsilon_3\colon G\to\mathbb{Z}_2$ be independent on the
+kernel, with lists as in Proposition~\ref{prop:join4} for $8c$. If there are no $X_0\in L_0$ and signed translates $X_\tau$
+($\tau\neq0$) of entries of $L_1$ such that $\sum_\tau(-1)^{\tau\cdot e}X_\tau(h)$ is divisible by $8$ and at most $8c$ in
+absolute value for all $e\in\mathbb{Z}_2^3$ and $h$, then $G$ has no signed difference set. The same holds for a surjection
+$G\to\mathbb{Z}_2\times\mathbb{Z}_{4w}$ over $H = \mathbb{Z}_w$, with the two channels of order $4$ in place of four of the
+$X_\tau$ and their differences along the element of order $2$ of $\mathbb{Z}_{4w}$ taken from a complete list.
+\end{proposition}
+
+Both are~\eqref{eq:join} with $E = \mathbb{Z}_2^2$ and $\mathbb{Z}_2^3$, where $|E|\,a(e,h)$ is a multiple of $|E|$ with
+$|a|\le c$; the channels lie in the lists by Theorems~\ref{thm:mcfarland} and~\ref{thm:tan}. For the kernel $\mathbb{Z}_4$
+see Tan~\cite[Thm.~4.3]{tan26}.
+
+\begin{proposition}[the halved join]\label{prop:halvedjoin} % C98
+Let $\psi\colon G\to\mathbb{Z}_{2r}\times K$ be surjective with fibres of size $c$ as in Theorem~\ref{thm:ma} with $p = 2$,
+$n = 4m^2$ with $m^2 = q^e$ for a prime $q\nmid 2r|K|$, and $\epsilon\colon G\to\mathbb{Z}_2$ nontrivial on $\ker\psi$. Let
+$Z^1$ and $Z^\epsilon$ be half the contraction and half the channel of $\epsilon$ on $\bar H = \mathbb{Z}_r\times K$. Then both are
+integral, $Z^1$ satisfies Proposition~\ref{prop:divided}, $Z^\epsilon$ has autocorrelation $m^2[g=0]$, and
+$|Z^1(y)|+|Z^\epsilon(y)|\le c$ for all $y$. If no entries of complete lists for the two, fixed by $x\mapsto qx$, and no
+relative shift meet this bound, then $G$ has no signed difference set.
+\end{proposition}
+
+\begin{proof}
+Theorem~\ref{thm:ma} holds for the coset sums and for the twisted coset sums, which makes both contractions to $\bar H$
+even. $Z^1\pm Z^\epsilon$ are the sums of $D$ over the two halves $\epsilon = 0$, $\epsilon = 1$ of a fibre of size $2c$. The
+integer form of Theorem~\ref{thm:mcfarland} fixes a translate of each by $q$.
+\end{proof}
+
+\begin{proposition}[the odd-fibre split]\label{prop:oddfibre} % C99
+Let $G\to V$ have kernel $\{0,u\}$ with $\gcd(|V|,n) = 1$, and let $L_c$ and $L_x$ be lists of all vectors as in
+Proposition~\ref{prop:join2}, complete without the restriction $\lambda\ge0$. If $L_x$ is empty, or if no pair and shift
+meet the conditions of Proposition~\ref{prop:join2}, then $G$ has no signed difference set.
+\end{proposition}
+
+The contraction $P$ and the channel $X$ agree modulo $2$, so the fibres with one nonzero value are those where $X$ is odd;
+if no channel exists there is nothing to lift. For the halved join the halving is~\cite[Lemma~6.2]{schmidt-smith}; for the
+odd-fibre split the even branch is the Type~II construction of Arasu, Leung, Ma, Nabavi and Ray-Chaudhuri~\cite{almnr} for
+$\lambda = 0$ and~\cite[Thm.~3.1]{tan26}. The five joins settle \zrows{Z99}, \zrows{Z88}, \zrows{Z95}, \zrows{Z70} and
+\zrows{Z71} cases.
+
+\begin{proposition}[channels over a $2$-group]\label{prop:twoadic} % C80
+Let $Y$ be an integer function on $U\times\mathbb{Z}_r$, $U$ a $2$-group with $|U|\ge2$ on which $x\mapsto qx$ is
+$x\mapsto-x$, with autocorrelation $q^2[g=0]+\mu$, $q$ a prime, $\gcd(|U|r,q) = 1$, and some $e$ with $q^e\equiv1\pmod r$ and
+$q^e = -1$ on $U$. Suppose $r\nmid b$ whenever $\sum Y = |U|b\pm q$. Then there are a translate $Z$ of $\pm Y$ and an
+integer $\beta$ with $r\nmid\beta$ such that $Z(-x,j) = Z(x,j)$, $Z(x,qj) = Z(x,j)$ and
+$\sum_jZ(x,j) = \beta+q[x=0]$ for all $x\in U$, $j\in\mathbb{Z}_r$.
+\end{proposition}
+
+\begin{proof}
+The integer form of Theorem~\ref{thm:mcfarland} fixes a translate by $q$, and Theorem~\ref{thm:rigid} gives the rigid
+contraction to $U$; its point $h$ is fixed by $q$, which acts as $-1$, so $h = -h$, and we centre at $h$. Applying the
+multiplier $e$ times, $q^e$ acts as $-1$ on $U$ and trivially on $\mathbb{Z}_r$, which gives the symmetry.
+\end{proof}
+
+For a real character $\psi$ of $U$ the channel $a_\psi(j) = \sum_x\psi(x)Z(x,j)$ then has autocorrelation
+$q^2[g=0]+\mu\sum_x\psi(x)$ and sum $q$ for $\psi\neq1$, $|U|\beta+q$ for $\psi = 1$, and is constant on the classes of
+$\langle q\rangle$ in $\mathbb{Z}_r$; so its residues modulo $|U|$ lie in finite lists. Integer combinations of channels that
+are contractions of $Z$ up to a factor $M$ must be divisible by $M$; a case dies when a search finds no residues passing
+every such test. In the cases of the table this happens once $|U|$ exceeds a bound depending on $q$ and $r$, which we
+observe but do not prove. The test settles \zrows{Z89} cases and is ours.
+
+\begin{proposition}[the spike rule]\label{prop:spike} % C100
+Let $G = \mathbb{Z}_2\times V$ with $V = P\times Q$, $|P| = p$ prime, $n = R^2$ with every prime of $R$ self-conjugate
+modulo $p$ and $2$ self-conjugate modulo $\exp Q$, and let $X$, $W$ be the contraction to $V$ and its twist. If for no signs
+$\sigma,e,\sigma',e'$ with $p\mid\sigma s-eR$ and $p\mid\sigma'R-e'R$ both
+$|\beta+\beta'+(e+e')R|\le2c$ and $|\beta-\beta'+(e-e')R|\le2c$ hold, where $\beta = (\sigma s-eR)/p$,
+$\beta' = (\sigma'R-e'R)/p$ and $c = |Q|$, then every fibre $\{(0,x),(1,x)\}$ has even weight.
+\end{proposition}
+
+\begin{proof}
+By Theorem~\ref{thm:rigid} both images on $P$ are rigid, $X^P = \beta+eR[h]$ and $W^P = \beta'+e'R[g]$.
+Theorem~\ref{thm:mcfarland} fixes translates of $X$ and $W$; on $P$ this pins $h$ and $g$, and the parity of $W$ is periodic
+along $d = (1-t)(b_X-b_W)$. If $h\neq g$, the image of $d$ in $P$ generates $P$, so the parity of $W$ is constant on the
+cosets of $Q$; $W^Q$ is even by Theorem~\ref{thm:turyn}, and $|P|$ is odd, so every fibre is even. If $h = g$, the two values
+at the spike, $(X^P\pm W^P)/2$, are the sums of $D$ over the two halves of a fibre of $P$, of size $|Q|$ each, so
+$|X^P\pm W^P|\le2c$ there, which the hypothesis excludes.
+\end{proof}
+
+With every fibre even, Theorem~\ref{thm:halving} applies; the first step is the $\lambda = 0$ remark of~\cite{agz} and
+Theorem~\ref{thm:rigid}, the second McFarland's theorem~\cite[Thm.~3.4]{tan}; the rule is ours. It settles \zrows{Z72}
+cases. Lean has the multipliers that the proof takes from Theorem~\ref{thm:mcfarland} as hypotheses.
+
+\subsection{Mod-\texorpdfstring{$q$}{q} vanishing}
+
+\begin{proposition}[the mod-$q$ split]\label{prop:modqsplit} % C47, C55, C62
+Let $q$ be a prime dividing $n$, $H$ a quotient of $G$ of order prime to $q$ with coset sums $a$, and
+$\psi_1,\dots,\psi_\ell$ homomorphisms from $H$ to the roots of unity of a field of characteristic $q$, one from each class
+under $\psi\mapsto\psi^q$ and $\psi\mapsto\psi^{-1}$, all nontrivial. Then for each $i$, $\psi_i(a) = 0$ or
+$\psi_i^{-1}(a) = 0$. Written in a basis over $\mathbb{F}_q$, each alternative is a system of congruences
+$\sum_hc_{i,j}(h)\,a(h)\equiv0\pmod q$ with integer coefficients. If for every choice of alternatives no integer vector on
+$H$ satisfies the chosen congruences together with the conditions of Lemma~\ref{lem:contraction}, then $G$ has no signed
+difference set with parameters $(v,k,\lambda)$.
+\end{proposition}
+
+\begin{proof}
+Theorem~\ref{thm:modq} for the coset sums on $H$, which satisfy $aa^{(-1)} = n+\lambda cH$; in a field one of the two
+factors vanishes, and $\psi(a) = 0$ implies $\psi^q(a) = \psi(a)^q = 0$.
+\end{proof}
+
+Lean closes a choice of alternatives in three ways. On a cyclic group with a multiplier, the vector lives on the orbits,
+and integer combinations of the congruences with coefficient sums below $q$ hold exactly over $\mathbb{Z}$ and force the
+vector to be constant (\zrows{Z79} case). On a quotient, and on the orbits of a multiplier, the congruences define a
+lattice, and a verified Fincke--Pohst enumeration lists its vectors of the right square sum and sum, none of which meets
+the conditions (\zrows{Z80} and \zrows{Z81} cases). The vanishing is Theorem~\ref{thm:modq}; the split and its closing are
+ours.
