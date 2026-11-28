@@ -18,20 +18,20 @@ Statement & Claims & Lean & Scope\\
 \endhead
 Lemma~\ref{lem:square} & C1 & \lean{IsSDS.sum\_sq} & as stated\\
 Lemma~\ref{lem:translate} & C2 & \lean{IsSDS.translate}, \lean{IsSDS.neg} & as stated\\
-Lemma~\ref{lem:contraction} & C3, C4 & \lean{IsSDS.contract\_sq}, \lean{sum\_fibre}; \lean{IsSDS.contract\_autocorr}, \lean{abs\_contract\_le}; \lean{IsSDS.sum\_abs\_contract\_le}, \lean{IsSDS.sum\_abs\_contract\_parity}, \lean{card\_fibre\_eq} & as stated\\
+Lemma~\ref{lem:contraction} & C3, C4 & \lean{abs\_contract\_le}, \lean{card\_fibre\_eq}, \lean{sum\_fibre}, \lean{IsSDS.contract\_sq}, \lean{IsSDS.contract\_autocorr}, \lean{IsSDS.sum\_abs\_contract\_le}, \lean{IsSDS.sum\_abs\_contract\_parity} & as stated\\
 Thm.~\ref{thm:turyn} & C5, C13, C45 & \lean{IsSDS.contract\_congr\_pow}; \lean{not\_hasSDS\_of\_selfConj}; \lean{not\_hasSDS\_of\_moments}; \lean{not\_hasSDS\_90\_18\_2}, \lean{not\_hasSDS\_90\_72\_8} & special form\\
-Thm.~\ref{thm:ma} & C21, C33 & \lean{maRule}; \lean{IsSDS.dvd\_lam\_mul\_of\_ma} & special form\\
+Thm.~\ref{thm:ma} & C21, C33 & \lean{Ma.dvd\_contract\_sub}, \lean{maRule}, \lean{IsSDS.dvd\_lam\_mul\_of\_ma} & special form\\
 Thm.~\ref{thm:modq} & C24 & \lean{IsSDS.charSum\_mul\_charSum\_neg}; \lean{IsSDS.charSum\_eq\_zero\_or} & as stated\\
 Thm.~\ref{thm:selfconjvalue} & C58 & \lean{ImageSearch.exists\_tv\_eq}; \lean{not\_hasSDS\_of\_imageSearch} & special form\\
 Thm.~\ref{thm:descent} & C94 & \lean{IsSDS.hasSDS\_divided} & special form\\
 Thm.~\ref{thm:mcfarland} & C9, C15 & \lean{IsSDS.exists\_translate\_fixed'}; \lean{IsSDS.exists\_translate\_fixed} & special form\\
 Thm.~\ref{thm:exempt} & C25, C86 & \lean{IsSDS.exists\_translate\_fixed\_contract\_selfConj}; \lean{not\_hasSDS\_sc\_exempt} & special form\\
 Thm.~\ref{thm:partial} & C50, C87 & \lean{MF.exists\_multiplier\_of\_partial}; \lean{not\_hasSDS\_of\_mfRow}; \lean{not\_hasSDS\_of\_mfgOrbitRow} & special form\\
-Thm.~\ref{thm:fbound} & C32, C35 & \lean{IsSDS.totient\_mul\_le\_of\_descent}; \lean{IsSDS.totient\_mul\_le\_of\_chain} & as stated\\
+Thm.~\ref{thm:fbound} & C32, C35 & \lean{IsSDS.totient\_mul\_le\_of\_chain}; \lean{IsSDS.totient\_mul\_le\_of\_descent} & as stated\\
 Thm.~\ref{thm:kronecker} & C51 & \lean{IsSDS.exists\_translate\_fixed\_of\_prime}; \lean{not\_hasSDS\_of\_rcosetRow} & as stated\\
-Thm.~\ref{thm:leungschmidt} & C56, C72 & \lean{InertiaDescent.false\_of\_inertia}, \lean{Confinement.mul\_le\_of\_confined}; \lean{not\_hasSDS\_of\_inertiaRow}; \lean{not\_hasSDS\_of\_confineRow} & special form\\
-Thm.~\ref{thm:ils} & C40, C41, C42, C43 & \lean{Tomography.sum\_contract\_lines}, \lean{TomographyFlat.sum\_contract\_flat}; \lean{Tomography.not\_hasSDS}, \lean{Tomography.not\_hasSDS\_prime}; \lean{Tomography.not\_hasSDS\_grp}, \lean{not\_hasSDS\_grp\_nc}; \lean{not\_hasSDS\_of\_kleinKills}, \lean{KleinCert.not\_hasSDS}; \lean{not\_hasSDS\_flat}, \lean{not\_hasSDS\_flat\_nc} & special form\\
-Thm.~\ref{thm:tan} & C53, C77, C79, C82, C83 & \lean{not\_hasSDS\_of\_twistRow}; \lean{IsSDS.exists\_channel\_shift}, \lean{IsSDS.shiftProfile}; \lean{not\_hasSDS\_sc}, \lean{not\_hasSDS\_nsc}; \lean{IsSDS.exists\_channel\_twist}, \lean{IsSDS.shiftProfilePow}; \lean{RuleTQuot.not\_hasSDS\_quot}, \lean{not\_hasSDS\_quot\_sc} & special form\\
+Thm.~\ref{thm:leungschmidt} & C56, C72 & \lean{General.no\_autocorr\_inertia}, \lean{InertiaDescent.false\_of\_inertia}, \lean{Confinement.mul\_le\_of\_confined}; \lean{not\_hasSDS\_of\_inertiaRow}; \lean{not\_hasSDS\_of\_confineRow} & special form\\
+Thm.~\ref{thm:ils} & C40, C41, C42, C43 & \lean{TomographyFlat.sum\_contract\_flat}, \lean{Tomography.sum\_contract\_lines}; \lean{Tomography.not\_hasSDS}, \lean{Tomography.not\_hasSDS\_prime}; \lean{Tomography.not\_hasSDS\_grp}, \lean{not\_hasSDS\_grp\_nc}; \lean{not\_hasSDS\_of\_kleinKills}, \lean{KleinCert.not\_hasSDS}; \lean{not\_hasSDS\_flat}, \lean{not\_hasSDS\_flat\_nc} & special form\\
+Thm.~\ref{thm:tan} & C53, C77, C79, C82, C83 & \lean{IsSDS.exists\_channel\_twist}, \lean{IsSDS.exists\_channel\_shift}; \lean{not\_hasSDS\_of\_twistRow}; \lean{IsSDS.shiftProfile}; \lean{not\_hasSDS\_sc}, \lean{not\_hasSDS\_nsc}; \lean{IsSDS.shiftProfilePow}; \lean{RuleTQuot.not\_hasSDS\_quot}, \lean{not\_hasSDS\_quot\_sc} & special form\\
 Thm.~\ref{thm:arasuma} & C88 & \lean{ArasuMa.exists\_x0\_of\_a1Base}; \lean{not\_hasSDS\_of\_a1Row} & special form\\
 Thm.~\ref{thm:wilbrink} & C59, C95 & \lean{IsSDS.wilbrink\_two}; \lean{not\_hasSDS\_of\_w2qRow} & as stated\\
 Thm.~\ref{thm:pds} & C11, C68 & \lean{IsPDS.isSDS\_minusZero}, \lean{IsPDS.hasSDS} & special form\\

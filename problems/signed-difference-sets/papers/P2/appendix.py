@@ -1,7 +1,7 @@
 """Writes sections/appendix.tex: every numbered statement of the paper with its claims, their Lean names and its scope.
 
 A statement's claims are read from the `% C<n>` comment on its \\begin line (or on its \\label line); each claim's Lean names come
-from the Lean column of ../../claims/_claims.md, corrected by RENAME and preceded by the statement's own lemmas in CLOSER (REPLACED:
+from the Lean column of ../../claims/_claims.md, corrected by RENAME and preceded by the statement's own lemmas in CLOSER (not repeated; REPLACED:
 the claims' names are dropped, as they are not this statement's theorem). The scope (how the cited Lean relates to the statement as
 printed) comes from data/scope.tsv. Run it after a change to the statements, the claims or the scope.
 """
@@ -27,15 +27,26 @@ RENAME = {
 }
 # label -> the library lemmas closest to the statement as printed (data/scope.tsv judges them)
 CLOSER = {
-    "lem:contraction": ["IsSDS.contract_sq", "sum_fibre"],
+    "lem:square": ["IsSDS.sum_sq"],
+    "lem:translate": ["IsSDS.translate", "IsSDS.neg"],
+    "lem:contraction": ["abs_contract_le", "card_fibre_eq", "sum_fibre", "IsSDS.contract_sq", "IsSDS.contract_autocorr",
+                        "IsSDS.sum_abs_contract_le", "IsSDS.sum_abs_contract_parity"],
     "thm:turyn": ["IsSDS.contract_congr_pow"],
+    "thm:ma": ["Ma.dvd_contract_sub", "maRule", "IsSDS.dvd_lam_mul_of_ma"],
     "thm:modq": ["IsSDS.charSum_mul_charSum_neg"],
     "thm:selfconjvalue": ["ImageSearch.exists_tv_eq"],
+    "thm:descent": ["IsSDS.hasSDS_divided"],
+    "thm:mcfarland": ["IsSDS.exists_translate_fixed'"],
+    "thm:exempt": ["IsSDS.exists_translate_fixed_contract_selfConj"],
     "thm:partial": ["MF.exists_multiplier_of_partial"],
+    "thm:fbound": ["IsSDS.totient_mul_le_of_chain"],
     "thm:kronecker": ["IsSDS.exists_translate_fixed_of_prime"],
-    "thm:leungschmidt": ["InertiaDescent.false_of_inertia", "Confinement.mul_le_of_confined"],
-    "thm:ils": ["Tomography.sum_contract_lines", "TomographyFlat.sum_contract_flat"],
+    # General.* is not yet imported by the library root
+    "thm:leungschmidt": ["General.no_autocorr_inertia", "InertiaDescent.false_of_inertia", "Confinement.mul_le_of_confined"],
+    "thm:ils": ["TomographyFlat.sum_contract_flat", "Tomography.sum_contract_lines"],
+    "thm:tan": ["IsSDS.exists_channel_twist", "IsSDS.exists_channel_shift"],
     "thm:arasuma": ["ArasuMa.exists_x0_of_a1Base"],
+    "thm:wilbrink": ["IsSDS.wilbrink_two"],
     "thm:pds": ["IsPDS.isSDS_minusZero", "IsPDS.hasSDS"],
     "thm:parity": ["IsSDS.exists_zeros_of_parity"],
     "thm:complement": ["IsSDS.compBounds"],
@@ -118,7 +129,10 @@ def main() -> None:
         claims = list(dict.fromkeys(claims))
         groups = [CLOSER[label]] if label in CLOSER else []
         if label not in REPLACED:
-            groups += [names.get(c, []) for c in claims]
+            for c in claims:  # a claim's names, without those CLOSER already cites
+                rest = [n for n in names.get(c, []) if n not in CLOSER.get(label, [])]
+                if rest or not names.get(c):
+                    groups.append(rest)
         lean = "; ".join(tex_lean(g) for g in groups)
         rows.append(f"{ref}~\\ref{{{label}}} & {', '.join(claims)} & {lean} & {verdicts[label]}\\\\")
         labels.append(label)
