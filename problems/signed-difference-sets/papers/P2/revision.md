@@ -56,6 +56,7 @@ Point 22 targets (the user, after the survey and the broad search): stage 2 runs
 - F16: one intro sentence (all genuinely signed, mostly without symmetry, mostly in no known family); methods and parameters tables in section 5; the structure picture in the discussion with the bias caveat, labelled computed.
 - F17: if its --wfail build and a review pass, a theorem in section 5 with credit to Davis-Jedwab plus one discussion sentence (explains 406 existence cases, reaches no open one); otherwise one discussion sentence; not in the intro.
 - F18: two items with exact parameters in the open-problems list (p-groups with n a power of p incl. the ten twins; the NL family from m = 7); NL also in section 7 as drafted; not in the intro.
+- F19: section 7 as drafted (both search labels, the worked case); half a sentence inside F10's intro sentence.
 - F1: intro, half a sentence inside the 'what carries over' message (F3), Hall as the example; discussion: the examples and the lambda = 0 product; a result once its Lean check passes.
 
 29. (2026-11-28, the user) The 87 open cases settled by C104-C106 (R105 SURVIVES) approved as new Solutions (one Z per criterion), the 3 C107 cases as corrections (literature: Delsarte-Goethals-Seidel 1971, Arasu-Jungnickel-Ma-Pott 1994); integrated (root import, instances.csv, solutions.md, corrections.md) after the build chain finishes. The doubling construction gets a general Lean theorem (agent, scratch/doubling/); the user allows agents again.
