@@ -33,5 +33,7 @@ Sources: scratch/p2-audit/completeness.md (audit) and referee.md (referee read),
 23. CW(195,100) gets its own short subsection ('beyond SDS', with point 22's hits); section 6 keeps only counts and tables; corrections their own subsection; the introduction's Organization paragraph names all.
 24. Tool errors Lean caught (R57, R60, R63): one or two sentences in P2's method section; the full account in the later AI/Lean write-up.
 25. Minor: (a) one remark in the preliminaries on which classical results carry over unchanged and which need the G-/+D step; (b) quoted results used once move to where they're used; (c) the Organization paragraph updated.
+A12 (2026-11-28, scratch/p2-work/a12/): (a) counterexample the (9,8,-1) set on Z3^2 (O5); its Lean check becomes a named theorem (now an unnamed example in Tests/Statement.lean); fix the Ma-Schmidt Lemma 2.3 citation (JCTA 70 (1995), not the DCC paper). (b) label 'a complete computer search ... not checked in Lean', without 'certificate too large'.
+Targets for point 22 (the user): Gordon's DS table (rules applied directly, and via the fold), Gordon's CW table (all rules), Arasu-Hollon's 68 non-cyclic weighing matrices; RDS and Hadamard sequences out. Plus a survey of where our theorems apply beyond SDS (scratch/crosstables2/theorems-beyond.md).
 
 Questions for Gordon: scratch/p2-notes.md (git-ignored) (the user decides whether anything is sent).
