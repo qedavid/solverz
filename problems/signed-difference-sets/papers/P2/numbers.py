@@ -11,6 +11,7 @@ from pathlib import Path
 PROBLEM = Path(__file__).resolve().parents[2]
 BASELINE = "signed-difference-sets/p2-baseline"  # git tag of the data the paper reports
 BUILD = Path(__file__).parent / "build"
+GORDON_UPDATE = Path(__file__).parent / "data" / "gordon-0363d5b.tsv"  # our Solution rows Gordon's 0363d5b decided (working file: not in BASELINE yet)
 OPEN_IN_SOURCE = "Open"
 HE_WU_MARKS = ("He-Wu", "He–Wu")
 NONE, EXISTS = "none", "exists"
@@ -67,6 +68,12 @@ def main() -> None:
         macro("correctionsOther", fmt(corr_other)),
         macro("gordonOwn", fmt(len(upstream_only))),
     ]
+    # our Solution rows that Gordon's database update 0363d5b (2026-11-12) also decided
+    decided = list(csv.DictReader(GORDON_UPDATE.open(encoding="utf-8"), delimiter="\t"))
+    decided_status = Counter(r["our_status"] for r in decided)
+    out += [macro("gordonDecided", fmt(len(decided))),
+            macro("gordonDecidedNone", fmt(decided_status[NONE])),
+            macro("gordonDecidedExists", fmt(decided_status[EXISTS]))]
     # rows per Solution and per Lean row module (the second component of the Lean name), our rows only
     out += [keyed("zrows", z, fmt(c)) for z, c in sorted(Counter(r["solution"] for r in ours).items())]
     modules = Counter(r["lean"].split(".")[1] for r in ours if r["lean"].count(".") >= 2)
