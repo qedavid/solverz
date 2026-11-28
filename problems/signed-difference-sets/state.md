@@ -60,6 +60,7 @@ Tan's Thm 3.4 for u ≥ 3, 336 H139 rows, weeks; the order-2 join for |U| ≥ 4,
   at once and the watchdog kills a build when free RAM drops under 4 GB (MFRows Part03, SetRows Part02, JoinCosetRows Part08).
 
 **Running (2026-11-20, resumed 12:20).**
+- 2026-11-28, P2 phase A (agent limit raised by the user for phase A, light agents only): A10a verification scope/stats -> scratch/p2-work/a10a/; A12 negative results -> a12/; A4+A5+A7 data edits (uncommitted, researcher commits) -> a457/; A8 existence side -> a8/; A9 open cases -> a9/.
 - 2026-11-28: cross-table inventory agent (stage 1 of point 22: every table of SDS-reducible objects, no downloads) -> scratch/crosstables2/inventory.md.
 - 2026-11-28: unbuilt-Lean agent (inventory of the 1,687 untracked Lean files; builds those settling open cases; claim draft for IndexQ) -> scratch/unbuilt/progress.md.
 - 2026-11-28: transfer-theorem agent (SDS moved between groups of the same order; Lean under lean/SignedDifferenceSets/Transfer/, not in the root) -> scratch/transfer/progress.md.
