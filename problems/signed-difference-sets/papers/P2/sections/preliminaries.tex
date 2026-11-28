@@ -1,10 +1,9 @@
 \section{Preliminaries}\label{sec:prelim}
 
-This section fixes notation and collects the known results we use. Each is stated in the form we
-need, for signed difference sets, with its source; we give no proofs, but we say where the step
-from the source to signed difference sets needs a remark. The comments \texttt{\%~C$n$} in the
-source of this paper name the repository's claim behind each statement; the appendix maps each
-statement to its Lean name.
+This section fixes notation and collects the known results we use. Each numbered statement is printed in the form
+Lean proves (Section~\ref{sec:method}; the appendix gives its Lean name); where the published result is more
+general, a remark after it states the published form with its source. We give no proofs of published results.
+Section~\ref{sec:carryover} says which classical arguments carry over to signed difference sets and which do not.
 
 \subsection{Notation and basic facts}\label{sec:basics}
 
@@ -16,6 +15,10 @@ $\chi(D) = \sum_x D(x)\chi(x)$; the defining equation $DD^{(-1)} = n+\lambda G$ 
 \[
   |\chi(D)|^2 = n \quad (\chi\neq\chi_0), \qquad \chi_0(D)^2 = s^2 = n+\lambda v .
 \]
+A map $a\colon H\to\mathbb{Z}$ has \emph{autocorrelation} $n[g=0]+\mu$ if $\sum_h a(h)a(h+g)$ equals $n+\mu$ for
+$g=0$ and $\mu$ for $g\neq0$. We keep $\mu$ for this constant term: it is $\lambda$ for $D$, $\lambda c$ for a
+contraction with fibres of size $c$ (Lemma~\ref{lem:contraction}) and $v\mp2s+\lambda$ for $G\mp D$
+(Section~\ref{sec:carryover}).
 
 \begin{lemma}[{\cite[Lemma~1.1]{gordon}}]\label{lem:square} % C1
 If $D$ is a signed difference set with parameters $(v,k,\lambda)$, then $s^2 = k+\lambda(v-1)$.
@@ -25,12 +28,12 @@ If $D$ is a signed difference set with parameters $(v,k,\lambda)$, then $s^2 = k
 If $D$ is a signed difference set, so are $x\mapsto D(x+t)$ for every $t\in G$ and $x\mapsto -D(x)$.
 \end{lemma}
 
-For a surjective homomorphism $\varphi\colon G\to H$ the \emph{contraction} of $D$ is
-$\varphi(D)(h) = \sum_{\varphi(x)=h} D(x)$; its values are the \emph{coset sums}.
+For a surjective homomorphism $\pi\colon G\to H$ the \emph{contraction} of $D$ is
+$\pi(D)(h) = \sum_{\pi(x)=h} D(x)$; its values are the \emph{coset sums}.
 
 \begin{lemma}[{\cite[Lemma~4.1]{he-wu}, \cite[Lemma~5.2]{gordon}; cf.\ \cite[Lemma~VI.5.4]{bjl}}]\label{lem:contraction} % C3, C4
-Let $D$ be a signed difference set with parameters $(v,k,\lambda)$ on $G$, $\varphi\colon G\to H$
-surjective with fibres of size $c = v/|H|$, and $a = \varphi(D)$. Then $|a(h)|\le c$,
+Let $D$ be a signed difference set with parameters $(v,k,\lambda)$ on $G$, $\pi\colon G\to H$
+surjective with fibres of size $c = v/|H|$, and $a = \pi(D)$. Then $|a(h)|\le c$,
 $\sum_h a(h) = s$, $\sum_h a(h)^2 = k+\lambda(c-1)$, $\sum_h a(h)a(h+g) = \lambda c$ for $g\neq 0$,
 and $\sum_h |a(h)| \le k$ with $k-\sum_h|a(h)|$ even.
 \end{lemma}
@@ -40,72 +43,142 @@ Lemma~\ref{lem:contraction} and the results below) that no integer vector on $H$
 
 \subsection{Characters and self-conjugacy}\label{sec:selfconj}
 
-A prime $p$ is \emph{self-conjugate modulo} $e$ if $p^i\equiv -1 \pmod{e'}$ for some $i\ge 0$, where
-$e'$ is the largest divisor of $e$ prime to $p$.
+Let $q$ be a prime and $e'$ the largest divisor of $e$ prime to $q$. An integer $t$ lies in the
+\emph{decomposition group} of $q$ modulo $e$ if $t\equiv q^f\pmod{e'}$ for some $f\ge0$; the prime $q$ is
+\emph{self-conjugate modulo} $e$ if $-1$ does.
 
 \begin{theorem}[Turyn~\cite{turyn}; see {\cite[Thms.~4.17, 4.33]{lander}}; for signed difference sets {\cite[Thm.~3.2]{he-wu}}]\label{thm:turyn} % C5, C13, C45
-Let $D$ be a signed difference set on $G$, $p$ a prime with $p^{2j}\mid n$, and $H$ a quotient of $G$
+Let $D$ be a signed difference set on $G$, $p$ a prime with $p^{2j}\mid n$, and $H\neq0$ a quotient of $G$
 with $p\nmid |H|$ such that $p$ is self-conjugate modulo $\exp H$. Then the coset sums $a$ on $H$
-satisfy $a(h)\equiv a(h')\pmod{p^j}$ for all $h,h'\in H$, and $|H|\,a(h)\equiv s\pmod{p^j}$.
+satisfy $a(h)\equiv a(h')\pmod{p^j}$ for all $h,h'\in H$.
 \end{theorem}
 
+Summing over $h'$ gives $|H|\,a(h)\equiv s\pmod{p^j}$ (Lemma~\ref{lem:contraction}).
+
 \begin{theorem}[Ma's lemma~\cite{ma-thesis}; see {\cite[Result~2.7]{tan}}, {\cite[Thm.~4.2]{arasu-hollon}}]\label{thm:ma} % C21, C33
-Let $D$ be a signed difference set on $G$, $p$ a prime with $p^{2b}\mid n$, and
-$H = \mathbb{Z}_{p^j}\times K$ a quotient of $G$ with $j\ge1$, $p\nmid|K|$, and $p$ self-conjugate
-modulo $\exp K$ (or $K$ trivial). Let $P$ be the subgroup of order $p$ of $\mathbb{Z}_{p^j}$. Then the
-coset sums on $H$ have the form $p^bX_1 + PX_2$ with $X_1,X_2\in\mathbb{Z}[H]$; in particular
-$a(h+u)\equiv a(h)\pmod{p^b}$ for $u\in P$.
+Let $D$ be a signed difference set on $G$, $p$ a prime with $p^{2b}\mid n$, and $H = \mathbb{Z}_{p^j}\times K$ a
+quotient of $G$ with fibres of size $c$, $j\ge1$, and $p$ self-conjugate modulo $\exp K$ ($K$ may be trivial).
+Let $u$ generate the subgroup $P$ of order $p$ of $\mathbb{Z}_{p^j}$, and assume
+\begin{itemize}
+\item[(C)] in every commutative ring, an element $x$ with $\Phi_{p^j}(x) = 0$ has $(x-1)^{\phi(p^j)}$ and $p$ dividing
+  each other.
+\end{itemize}
+Then the coset sums satisfy $a(h+u)\equiv a(h)\pmod{p^b}$ for all $h\in H$. Hence $p^b\le 2c$ if $n\neq0$, and
+$p\mid\lambda c$ if $b\ge1$ and $H\neq\mathbb{Z}_p$.
 \end{theorem}
+
+Condition~(C) holds for all $p$ and $j$, as $p$ and $(\zeta-1)^{\phi(p^j)}$ are associates in $\mathbb{Z}[\zeta_{p^j}]$;
+Lean proves it for each pair $(p,j)$ it uses, by a polynomial identity in $\mathbb{Z}[x]$.
+
+\begin{remark}[proved in~{\cite[Lemma~5.2]{ma-thesis}}]\label{rem:ma-general}
+Ma's lemma states more: if the Sylow $p$-subgroup of $H$ is cyclic and $z\in\mathbb{Z}[H]$ has $\chi(z)\equiv0\pmod{p^b}$ for
+every $\chi\neq\chi_0$, then $z = p^bX_1+PX_2$ with $X_1,X_2\in\mathbb{Z}[H]$. Under the hypotheses of Theorem~\ref{thm:ma}
+the coset sums satisfy this (Turyn's argument), and the congruence is the part of this form that we use.
+\end{remark}
 
 Applied level by level, Theorem~\ref{thm:ma} divides the contraction to $H/P$ by $p^b$; this is the
 layered form of Ma and Schmidt~\cite[Lemma~2.3]{ma-schmidt-jcta} and the repeated descent of Arasu and
 Ma~\cite[Prop.~2.3, Thm.~3.11]{arasu-ma01}. For $p=2$ and $c=1$ it is Arasu's reduction
 theorem~\cite[Thm.~4]{arasu98}. % C28, C29, C34, C36, C63
 
+\begin{remark}\label{rem:ma-cyclic}
+The cyclic factor $\mathbb{Z}_{p^j}$ in Theorem~\ref{thm:ma} cannot be replaced by a non-cyclic $p$-group: Ma's lemma
+needs a cyclic Sylow $p$-subgroup~\cite[Lemma~5.2]{ma-thesis}, \cite[Result~2.7]{tan}, and this cannot be dropped for signed
+difference sets. The signed difference set $D$ with parameters $(9,8,-1)$ on $\mathbb{Z}_3^2$ with rows $(-1,-1,1)$,
+$(-1,-1,1)$, $(1,1,0)$ (\lean{Tests.sds981}\todo{named theorem}) has $\chi(D) = \pm3\omega^i$ for every $\chi\neq\chi_0$, so
+$3\mid\chi(D)$; yet for each of the four subgroups $P$ of order $3$, every coset of $P$ carries values of $D$ that are not
+congruent modulo $3$. A form $D = 3X_1+PX_2$ would make $D$ constant on the cosets of $P$, since $|D(x)-D(y)|\le 2$, and then
+$\chi(D) = 0$ for the characters nontrivial on $P$. In general, applying Theorem~\ref{thm:ma} with the whole Sylow subgroup $S$
+in place of $\mathbb{Z}_{p^j}$ would rule out every case with $p^b > 2v/(|S|\,|K|)$, among them \todo{macro from numbers.py}
+cases that have a set. The published form for non-cyclic Sylow subgroups, by Ma and Schmidt~\cite[Lemma~3.2]{ma-schmidt}
+(see~\cite[Lemma~4.2]{schmidt-jaco}), needs divisibility by $|S|/\exp S$ and a set $D\ge 0$, and the non-cyclic exponent
+bounds built on it or on the $\pm1$ array $G-2D$ of a Hadamard difference set do not apply to signed difference sets.
+\end{remark}
+
 \begin{theorem}[{\cite[Prop.~1.2.16]{pott}}; cf.\ {\cite[\S4.2]{lander}}]\label{thm:modq} % C24
-Let $D$ be a signed difference set on $G$, $q$ a prime dividing $n$, $K$ a field of characteristic $q$,
-and $\psi\colon G\to K^\times$ a homomorphism with $\sum_x\psi(x)=0$. Then $\psi(D)\,\psi(D^{(-1)}) = 0$
-in $K$.
+Let $D$ be a signed difference set on $G$, $q$ a prime dividing $n$, $\mathbb{F}$ a field of characteristic $q$,
+and $\psi\colon G\to \mathbb{F}^\times$ a homomorphism with $\sum_x\psi(x)=0$. Then $\psi(D)\,\psi(D^{(-1)}) = 0$
+in $\mathbb{F}$.
 \end{theorem}
 
 \begin{theorem}[Turyn~\cite{turyn}; {\cite[Result~2.3]{tan}}]\label{thm:selfconjvalue} % C58
-Let $D$ be a signed difference set on $G$ with $n=m^2$, and $Q$ a quotient of $G$ such that $-1$ lies in
-the decomposition group of every prime divisor of $m$ modulo $\exp Q$. Then $\chi(a) = \pm m\,\zeta$
-for every nontrivial character $\chi$ of $Q$, where $a$ is the contraction to $Q$ and $\zeta$ a root of
-unity.
+Let $D$ be a signed difference set on $G$ with $n=m^2$, $m\ge1$, $a$ its contraction to a quotient $Q$, and
+$\psi\colon Q\to\mathbb{Z}_d$ surjective with $d>1$ such that every prime divisor of $m$ is self-conjugate modulo $d$.
+Then there are $\varepsilon\in\{\pm1\}$ and $i\in\mathbb{Z}_d$ such that, for every primitive $d$-th root of unity $\zeta$,
+the character $\chi = \zeta^{\psi(\cdot)}$ has $\chi(a) = \varepsilon m\,\zeta^i$.
 \end{theorem}
 
+Lean states the conclusion as the equivalent identity, on $\mathbb{Z}_d$, between the projections of $a$ and of
+$\varepsilon m[i]$ onto the characters of order $d$.
+
+\begin{remark}[proved in~{\cite{turyn}}, {\cite[Result~2.3]{tan}}]\label{rem:selfconjvalue}
+The published form takes all nontrivial characters $\chi$ of $Q$ at once: if $-1$ lies in the decomposition group of every
+prime divisor of $m$ modulo $\exp Q$, then $\chi(a) = \pm m\,\zeta$ with $\zeta$ a root of unity. Theorem~\ref{thm:selfconjvalue}
+asks the condition only modulo the order $d$ of the characters, and gives one sign and one $i$ for all of them.
+\end{remark}
+
 \begin{theorem}[McFarland~\cite{mcfarland90}; see {\cite[\S3]{miller}}]\label{thm:descent} % C94
-Let $a$ be the contraction of a signed difference set to a quotient $H$ with fibres of size $c$,
-$n = m^2n_1$, and suppose $a(h)\equiv b\pmod m$ for all $h$. If every value of $a$ lies within $m$ of
-$b$, then $(a-b)/m$ is a signed difference set on $H$ with $n_1$ in place of $n$.
+Let $a$ be the contraction of a signed difference set to a quotient $H\neq0$ with fibres of size $c$, $q$ a prime with
+$q\nmid|H|$ that is self-conjugate modulo $\exp H$, and $m = q^j$ with $n = m^2n_1$. Let $b$ be an integer with
+$m\mid s-|H|b$ such that every integer $y$ with $|y|\le c$ and $y\equiv b\pmod m$ has $|y-b|\le m$. Then there is a signed
+difference set on $H$ with parameters $(|H|,n_1+\lambda',\lambda')$, where $m^2\lambda' = \lambda c+|H|b^2-2bs$.
 \end{theorem}
+
+\begin{remark}[proved in~\cite{mcfarland90}; see {\cite[\S3]{miller}}]\label{rem:descent}
+McFarland's descent holds for every $m$ with $n = m^2n_1$: if $a(h)\equiv b\pmod m$ for all $h$ and every value of $a$ lies
+within $m$ of $b$, then $(a-b)/m$ is a signed difference set on $H$ with $n_1$ in place of $n$. In
+Theorem~\ref{thm:descent} the congruence comes from Theorem~\ref{thm:turyn}, which is why $m$ is a power of a self-conjugate
+prime; the set the proof builds is $(a-b)/m$.
+\end{remark}
 
 \subsection{Multipliers}\label{sec:multipliers}
 
 \begin{theorem}[McFarland~{\cite[Thm.~9.1]{mcfarland-thesis}}; stated for {$\mathbb{Z}[G]$} in {\cite[Thm.~5.1]{gordon}}, {\cite[Result~3.2]{tan}}]\label{thm:mcfarland} % C9, C15
-Let $D\in\mathbb{Z}[G]$ satisfy $DD^{(-1)}\equiv n\pmod G$ with $\gcd(v,n)=1$, $e=\exp G$, and let $t$ be an
-integer prime to $v$ with $t\equiv p_i^{f_i}\pmod e$ for every prime $p_i\mid n$. Then $t$ is a
-multiplier of $D$, and some translate of $D$ is fixed by $t$.
+Let $D$ be a signed difference set on $G$ with $n\neq0$ and $\gcd(v,n)=1$. Then some translate of $D$ is fixed by every
+integer $t$ prime to $v$ with $t\equiv p^{f_p}\pmod{\exp G}$ for every prime $p\mid n$.
 \end{theorem}
 
-For a signed difference set $\gcd(s,v)=1$ when $\gcd(v,n)=1$, since $s^2 = n+\lambda v$; then the
-translate with $\sum_x D(x)\,x = 0$ is fixed by all such $t$ at once (Lander~\cite[Thm.~5.10]{lander};
-cf.\ McFarland and Rice~\cite{mcfarland-rice}). Applied to the contraction to a quotient $H$ with
-$\gcd(|H|,n)=1$ this is the contracted multiplier theorem~\cite[Thm.~5.6]{lander}, used for weighing
-matrices in~\cite[Thm.~4.1]{agz}. % C10, C16
+\begin{remark}[proved in~{\cite[Thm.~9.1]{mcfarland-thesis}}; see {\cite[Thm.~5.10]{lander}}]\label{rem:mcfarland}
+McFarland's theorem holds for every $D\in\mathbb{Z}[G]$ with $DD^{(-1)}\equiv n\pmod G$ and $\gcd(v,n)=1$: each such $t$ is a
+multiplier. One translate is fixed by all of them at once because $\gcd(s,v)=1$, which follows from $s^2 = n+\mu v$: it is
+the translate with $\sum_x D(x)\,x = 0$ (Lander~\cite[Thm.~5.10]{lander}; cf.\ McFarland and Rice~\cite{mcfarland-rice}).
+\end{remark}
+
+The same holds for the coset sums on a quotient $H$ with $\gcd(|H|,n)=1$: a translate is fixed by every $t$ prime to $|H|$
+with $t\equiv p^{f_p}\pmod{\exp H}$ for every prime $p\mid n$. This is the contracted multiplier
+theorem~\cite[Thm.~5.6]{lander}, used for weighing matrices in~\cite[Thm.~4.1]{agz}. % C10, C16
 
 \begin{theorem}[{\cite[proof of Thm.~3.1]{gordon-schmidt}}, Arasu and Xiang~\cite{arasu-xiang}]\label{thm:exempt} % C25, C86
-In Theorem~\ref{thm:mcfarland} applied to the contraction to $H$, the condition on a prime $p_i\mid n$
-may be dropped when $p_i$ is self-conjugate modulo $\exp H$.
+Let $a$ be the contraction of a signed difference set to $H$ with $n\neq0$ and $\gcd(|H|,n)=1$. Then some translate of $a$
+is fixed by every $t$ prime to $|H|$ such that every prime $p\mid n$ satisfies $t\equiv p^{f_p}\pmod{\exp H}$, or is
+self-conjugate modulo $\exp H$ and divides $n$ to an even power.
 \end{theorem}
 
+\begin{remark}[proved in~{\cite[proof of Thm.~3.1]{gordon-schmidt}}, \cite{arasu-xiang}]\label{rem:exempt}
+The published form drops the condition at a self-conjugate prime without the parity hypothesis. For $H\neq0$ the parity
+is automatic: every prime ideal above such a $p$ is unramified and fixed by complex conjugation, so $|\chi(a)|^2 = n$ gives
+an even exponent.
+\end{remark}
+
 \begin{theorem}[partial multiplier theorem: McFarland~\cite{mcfarland-thesis}; {\cite[Thm.~1.4]{leung-ma-schmidt14}}, {\cite[Thm.~3.1]{gordon-schmidt}}]\label{thm:partial} % C50, C87
-Let $a$ be the contraction of a signed difference set to $H$ with $\gcd(|H|,n)=1$ and fibres of size $c$,
-$n = n_1m$, and $t$ prime to $|H|$ with $t\equiv p^{f_p}\pmod{\exp H}$ for every prime $p\mid n_1$. Then
-$S = (a^{(t)}a^{(-1)} - \lambda c H)/n_1$ lies in $\mathbb{Z}[H]$ and $SS^{(-1)} = m^2$; if $S = \pm m[g]$,
-a translate of $a$ is fixed by $t$.
+Let $a\colon H\to\mathbb{Z}$ have autocorrelation $n[g=0]+\mu$ with $n\neq0$ and $\gcd(|H|,n)=1$, $|a(h)|\le c$ for all
+$h$ and $\sum_h a(h) = s$. Let $n = n_1n_2$ with $n_1>0$, and $t$ prime to $|H|$ with $t\equiv p^{f_p}\pmod{\exp H}$ for every
+prime $p\mid n_1$. Suppose that for some integer $L$
+\begin{enumerate}
+\item $c^2|H|-2cs+\mu < n_1(L+1)$, and
+\item every $w\colon H\to\mathbb{Z}$ with autocorrelation $n_2^2[g=0]$, $\sum_h w(h) = n_2$ and $w\ge -L$ equals $n_2[g]$ for
+  some $g\in H$.
+\end{enumerate}
+Then there is $g\in H$ with $a(x) = a(tx-g)$ for all $x$.
 \end{theorem}
+
+We apply it to the coset sums of a signed difference set, with $\mu = \lambda c$.
+
+\begin{remark}[proved in~\cite{mcfarland-thesis}, {\cite[Thm.~1.4]{leung-ma-schmidt14}}, {\cite[Thm.~3.1]{gordon-schmidt}}]\label{rem:partial}
+In the published form, $S = (a^{(t)}a^{(-1)}-\mu H)/n_1$ lies in $\mathbb{Z}[H]$ and $SS^{(-1)} = n_2^2$; if $S = \pm n_2[g]$, a
+translate of $a$ is fixed by $t$. In Theorem~\ref{thm:partial}, condition~(1) gives $S\ge -L$ from $c-a\ge0$, as in
+Lemma~\ref{lem:pointmass}, and condition~(2) then gives $S = n_2[g]$.
+\end{remark}
 
 For difference sets, Miller~\cite[Thm.~7]{miller} proves a multiplier theorem at a prime $q$ dividing both $v$
 and $n$; for $\lambda=0$ a version is due to Arasu and Xiang~\cite{arasu-xiang}. The signed form we use is
@@ -119,78 +192,120 @@ searches of Arasu, Gordon and Zhang~\cite[\S2]{agz} and Gordon~\cite[\S5]{gordon
 \subsection{Field descent}\label{sec:fielddescent}
 
 \begin{theorem}[Schmidt~{\cite[Thms.~2.2.8, 2.3.2]{schmidt-lnm}}; for signed difference sets {\cite[Result~2.12]{tan}}]\label{thm:fbound} % C32, C35
-Let $a$ be the contraction of a signed difference set to $\mathbb{Z}_m$ with fibres of size $c$, and
-$m = d_0, d_1,\dots,d_r = F$ with $d_{i+1} = d_i/p_i$ for primes $p_i$ such that $p_i^2\mid d_i$ ($8\mid d_i$
-if $p_i = 2$), $\operatorname{rad} m\mid d_{i+1}$, and for every prime $q\mid n$ there is a unit
-$t\equiv 1+d_i/p_i\pmod{d_i}$ with $t\equiv q^{e}$ modulo the $q$-free part of $m$. Then
-$\varphi(m)\,n\le m\,F\,c^2$.
+Let $a$ be the contraction of a signed difference set to $\mathbb{Z}_u$ with fibres of size $c$, and
+$u = d_0, d_1,\dots,d_r = F$ with $d_{i+1} = d_i/p_i$ for primes $p_i$ such that $p_i^2\mid d_i$ ($8\mid d_i$
+if $p_i = 2$), $\operatorname{rad} u\mid d_{i+1}$, and for every prime $q\mid n$ there is a unit
+$t\equiv 1+d_i/p_i\pmod{d_i}$ with $t\equiv q^{f}$ modulo the $q$-free part of $u$. Then
+$\phi(u)\,n\le u\,F\,c^2$.
 \end{theorem}
 
 \begin{theorem}[Arasu and Ma~{\cite[Lemma~1]{arasu-ma98}}; {\cite[Result~2.5]{leung-schmidt}}]\label{thm:kronecker} % C51
 Let $a$ be the contraction of a signed difference set to $\mathbb{Z}_p$, $p$ an odd prime, and $t\neq 1$
-of odd order modulo $p$ such that every prime $q\mid n$ equals $p$ or satisfies $t\equiv q^e\pmod p$.
+of odd order modulo $p$ such that every prime $q\mid n$ equals $p$ or satisfies $t\equiv q^f\pmod p$.
 Then a translate of $a$ is fixed by $x\mapsto tx$.
 \end{theorem}
 
 On cyclic groups, Baumert's spectral method~\cite{baumert} decides existence level by level over the
 divisors of $v$; we use it as a search (Section~\ref{sec:method}). % C52
 
-\begin{theorem}[Leung and Schmidt~{\cite[Thms.~A, B]{leung-schmidt}}]\label{thm:leungschmidt} % C56, C72
-Let $G = \langle a\rangle\oplus H$ with $u = o(a)$ and $w = \exp H$ coprime, $P_1,\dots,P_r$ the subgroups of
-prime order of $\langle a\rangle$, $n$ prime to $w$, and $D\in\mathbb{Z}[G]$ with $|\chi(D)|^2 = n$ for every
-character $\chi$ with $\chi(a)$ a primitive $u$-th root of unity. Let $F_u = \gcd(u, F(uw,n))$ with $F$ as
-in~\cite[Def.~2.6]{leung-schmidt}.
+\begin{theorem}[after Leung and Schmidt~\cite{leung-schmidt}; Remark~\ref{rem:leungschmidt}]\label{thm:leungschmidt} % C56, C72
+Let $p$ be an odd prime.
 \begin{enumerate}
-\item There are $g\in G$, $D_A\in\mathbb{Z}[A\oplus H]$ for the subgroup $A\le\langle a\rangle$ of order $F_u$,
-  and $X_i\in\mathbb{Z}[G]$ with $D = [g]D_A + \sum_i P_iX_i$.
-\item Let $p$ be an odd prime dividing $u$, and for each prime $q\mid n$ let $m(q)$ be the largest divisor of
-  $uw$ prime to $pq$. If $p^2\nmid F(uw,n)$, and $\operatorname{ord}_p(q) = p-1$ and
-  $\gcd(\operatorname{ord}_{m(q)}(q),p-1)=1$ for every prime $q\neq p$ dividing $n$, then
-  \[ D = [h]D_B\sum_{i=1}^{p-1}(-1)^{\ell i}[ig + t^ia_p] + \sum_i P_iX_i \]
-  for some $g,h\in G$ with $o(g)\mid p-1$, $\ell\in\{0,1\}$, $D_B\in\mathbb{Z}[B\oplus H]$ for the subgroup
-  $B\le\langle a\rangle$ of order $F_u/p$, and $X_i\in\mathbb{Z}[G]$; here $t$ is a primitive root modulo $p$
-  and $a_p$ has order $p$.
+\item Let $e\neq p$ be an odd prime and $t\equiv1\pmod e$ a primitive root modulo $p$. Then no $f\colon\mathbb{Z}_{pe}\to\mathbb{Z}$
+  has autocorrelation $p[g=0]+\mu$.
+\item Let $p^2\mid u$, $f\colon\mathbb{Z}_u\to\{0,\pm1\}$ with autocorrelation $n[g=0]+\mu$, and $t\equiv1\pmod{u/p}$,
+  $t\not\equiv1\pmod u$. Write $\chi_z(f) = \sum_xf(x)\zeta^{zx}$ with $\zeta = e^{2\pi i/u}$. If some $y\in\mathbb{Z}_u$ with $py = 0$
+  has $\chi_{zt}(f) = \zeta^{zy}\chi_z(f)$ for every $z\in\mathbb{Z}_u$ with $p\nmid z$, then $p(p-1)\,n\le(u/p)(p^2-1)$.
 \end{enumerate}
 \end{theorem}
 
-The hypothesis on $\chi$ holds for a signed difference set and for each of its contractions. We use
-the theorem twice. On $\mathbb{Z}_m$, $m = p^2w$ with $p$ odd and $\gcd(n,w)=1$: if some $t\equiv 1\pmod{m/p}$,
-$t\not\equiv 1\pmod m$, lies in the decomposition group modulo $m$ of every prime divisor of $n$, then
-$p^2\nmid F(m,n)$, and part~1 makes a translate of $D$ constant on the cosets of the subgroup of order $p$
-outside $p\mathbb{Z}_m$; the bound $p(p-1)n\le (m/p)(p^2-1)$ we derive from this is
-Theorem~\ref{thm:confinement}. For $n = p$ and a quotient $\mathbb{Z}_{pe}$, $e\neq p$ an odd prime, part~2
-applies with $\langle a\rangle = \mathbb{Z}_p$, $H = \mathbb{Z}_e$ and $B = 0$; that no such signed
-difference set exists is Theorem~\ref{thm:inertia}.
+A $t$ as in~(1) exists by the Chinese remainder theorem; Lean takes it, and an inverse of $t-1$ modulo $p$, as
+hypotheses. Both parts are ours, proved in Section~\ref{sec:res-descent} (Theorem~\ref{thm:inertia} and the proof of
+Theorem~\ref{thm:confinement}); Lean proves them by Kronecker descent, not through the theorem of Leung and Schmidt below.
+
+\begin{remark}[proved in~{\cite[Thms.~A, B]{leung-schmidt}}]\label{rem:leungschmidt}
+Let $G = \langle x_0\rangle\oplus H$ with $u_0 = o(x_0)$ and $w = \exp H$ coprime, $P_1,\dots,P_r$ the subgroups of prime order
+of $\langle x_0\rangle$, $n$ prime to $w$, and $D\in\mathbb{Z}[G]$ with $|\chi(D)|^2 = n$ for every character $\chi$ with
+$\chi(x_0)$ a primitive $u_0$-th root of unity. Let $F_{u_0} = \gcd(u_0, F(u_0w,n))$ with $F$ as in~\cite[Def.~2.6]{leung-schmidt}.
+\begin{enumerate}
+\item There are $g\in G$, $D_A\in\mathbb{Z}[A\oplus H]$ for the subgroup $A\le\langle x_0\rangle$ of order $F_{u_0}$,
+  and $X_i\in\mathbb{Z}[G]$ with $D = [g]D_A + \sum_i P_iX_i$.
+\item Let $p$ be an odd prime dividing $u_0$, and for each prime $q\mid n$ let $u_q$ be the largest divisor of
+  $u_0w$ prime to $pq$. If $p^2\nmid F(u_0w,n)$, and $\operatorname{ord}_p(q) = p-1$ and
+  $\gcd(\operatorname{ord}_{u_q}(q),p-1)=1$ for every prime $q\neq p$ dividing $n$, then
+  \[ D = [h]D_B\sum_{i=1}^{p-1}(-1)^{\ell i}[ig + t^ix_p] + \sum_i P_iX_i \]
+  for some $g,h\in G$ with $o(g)\mid p-1$, $\ell\in\{0,1\}$, $D_B\in\mathbb{Z}[B\oplus H]$ for the subgroup
+  $B\le\langle x_0\rangle$ of order $F_{u_0}/p$, and $X_i\in\mathbb{Z}[G]$; here $t$ is a primitive root modulo $p$
+  and $x_p$ has order $p$.
+\end{enumerate}
+The hypothesis on $\chi$ holds for a signed difference set and for each of its contractions. On $\mathbb{Z}_{p^2w}$ with
+$\gcd(n,w)=1$, if some $t\equiv 1\pmod{pw}$, $t\not\equiv 1\pmod{p^2w}$, lies in the decomposition group of every prime divisor
+of $n$, then $p^2\nmid F(p^2w,n)$, and part~1 makes a translate of $D$ constant on the cosets of the subgroup of order $p$
+outside $p\mathbb{Z}_{p^2w}$; Theorem~\ref{thm:leungschmidt}(2) is the bound we derive from this constancy. For $n = p$ and a
+quotient $\mathbb{Z}_{pe}$, part~2 applies with $\langle x_0\rangle = \mathbb{Z}_p$, $H = \mathbb{Z}_e$ and $B = 0$;
+Theorem~\ref{thm:leungschmidt}(1) is the nonexistence we derive, for every integer function.
+\end{remark}
 
 \subsection{Fourier analysis along subgroups}\label{sec:fourier}
 
 \begin{theorem}[Iiams, Liebler and Smith~{\cite[\S2]{ils}}; Iiams~{\cite[\S2]{iiams}}]\label{thm:ils} % C40, C41, C42, C43
-Let $\varphi\colon G\to\mathbb{Z}_p^r$ be surjective, $W$ the contraction of $D$ to $\mathbb{Z}_p^r$, and
-$y_f$ the contraction along $f\circ\varphi$ for each nonzero linear form $f$ up to scalars. Then
+Let $\pi\colon G\to Q$ be a homomorphism, $D\colon G\to\{0,\pm1\}$, and $f_1,\dots,f_N\colon Q\to\mathbb{Z}_p$ homomorphisms such
+that every $z\in Q$ lies in the kernel of all of them or of exactly $\alpha$ of them. Let $Q_0 = \bigcap_i\ker f_i$ and, for
+$q\in Q$, $y_i(q) = \sum D(x)$ over the $x$ with $f_i(\pi(x)) = f_i(q)$ and $Z(q) = \sum D(x)$ over the $x$ with
+$\pi(x)-q\in Q_0$. Then
 \[
-  p^{r-1}\,W(q) = \sum_f y_f(f(q)) - \frac{p^{r-1}-1}{p-1}\,s \qquad (q\in\mathbb{Z}_p^r).
+  \sum_{i=1}^N y_i(q) = \alpha\,s + (N-\alpha)\,Z(q) \qquad (q\in Q).
 \]
 \end{theorem}
 
+\begin{remark}[proved in~{\cite[\S2]{ils}}]\label{rem:ils}
+For $\pi$ onto $Q = \mathbb{Z}_p^r$ and one nonzero linear form $f$ for each line of the dual, $N = (p^r-1)/(p-1)$, every
+$z\neq0$ lies in the kernel of $\alpha = (p^{r-1}-1)/(p-1)$ forms, $Q_0 = 0$, and $Z = W$ is the contraction to
+$\mathbb{Z}_p^r$. The identity becomes Iiams, Liebler and Smith's inversion formula
+\[
+  p^{r-1}\,W(q) = \sum_f y_f(f(q)) - \frac{p^{r-1}-1}{p-1}\,s ,
+\]
+with $y_f$ the contraction along $f\circ\pi$. Lean has the counts of forms only as the hypothesis of
+Theorem~\ref{thm:ils}, and the case $r=2$, $G = \mathbb{Z}_p^2$ also on its own.
+\end{remark}
+
 \begin{theorem}[Tan's channel multiplier theorem~{\cite[Thm.~3.4, Lemma~3.3]{tan}}]\label{thm:tan} % C53, C77, C79, C82, C83
-Let $\psi\colon G\to H$ be surjective with $\gcd(|H|,n)=1$, $\varepsilon\colon G\to\mathbb{Z}_u$ a homomorphism
-nontrivial on $\ker\psi$, $\zeta$ a primitive $u$-th root of unity, and
-$X = \sum_x D(x)\,\zeta^{\varepsilon(x)}[\psi(x)]\in\mathbb{Z}[\zeta][H]$ the \emph{channel} of $D$. Then
-$XX^{(-1)} = n$, and for every $t$ satisfying Tan's condition on the primes of $n$ there are $e$ and
-$g\in H$ with $X^{(t)} = \pm\zeta^{e}[g]\,X$.
+Let $a$ be the contraction of a signed difference set to $\mathbb{Z}_u$, $u = p^{b+1}w$ with $p$ a prime and $b\ge0$,
+$n>0$, $\gcd(n,w)=1$, and $T$ a unit modulo $u$ in the decomposition group of every prime divisor of $n$ modulo $u$.
+Then there are $\varepsilon\in\{\pm1\}$, $x_0\in\mathbb{Z}_u$ and $C\colon\mathbb{Z}_u\to\mathbb{Z}$ with period $u/p$ such that
+$a(Tx) = \varepsilon\,a(x-x_0)+C(x)$ for all $x$. If $u = pr$ with $r\neq p$ a prime, $r\nmid n$ and $T\equiv1\pmod p$, one
+may take $\varepsilon = 1$ and $rx_0 = 0$.
 \end{theorem}
+
+\begin{remark}[proved in~{\cite[Thm.~3.4]{tan}}]\label{rem:tan}
+Tan's theorem is stated on $G$: for $\psi\colon G\to H$ surjective with $\gcd(|H|,n)=1$, $\varepsilon\colon G\to\mathbb{Z}_{u'}$ a
+homomorphism nontrivial on $\ker\psi$, $\zeta$ a primitive $u'$-th root of unity, and the \emph{channel}
+$X = \sum_x D(x)\,\zeta^{\varepsilon(x)}[\psi(x)]\in\mathbb{Z}[\zeta][H]$, one has $XX^{(-1)} = n$, and every $t$ satisfying
+Tan's condition on the primes of $n$ has $X^{(t)} = \pm\zeta^{e}[g]\,X$ for some $e$ and $g\in H$. A function on
+$\mathbb{Z}_u$ has period $u/p$ exactly when it vanishes under the characters whose order is divisible by $p^{b+1}$; so
+Theorem~\ref{thm:tan} says that $x\mapsto a(Tx)$ has the values $\varepsilon\chi(x_0)\chi(a)$ under those characters $\chi$, which for $p\nmid w$ are the characters
+of the channels with $u' = p^{b+1}$, $H = \mathbb{Z}_w$ and $\psi$, $\varepsilon$ the projections.
+\end{remark}
 
 For circulant weighing matrices with $c=1$, Arasu~\cite[Thm.~4]{arasu98} and Schmidt and
 Smith~\cite[proof of Lemma~6.2]{schmidt-smith} (see also~\cite[proof of Thm.~4.22]{tan}) split $D$ as
 $(1+[u])Z+(1-[u])T$ along an element $u$ of order $2$; the signed form on a quotient is
 Theorem~\ref{thm:halving}. % C26, C37, C74
 
-\begin{theorem}[Arasu and Ma~\cite{arasu-ma01}]\label{thm:arasuma} % C88
-Let $D$ be a circulant weighing matrix on $\mathbb{Z}_{pw}$ with weight $n = p^e$, $p\nmid w$, and $t$ primitive
-modulo $p$ with $t\equiv 1\pmod w$. Then a translate of $D$ is fixed by $t$ and $D = X_0 + PA_1$, where $P$ is the
-subgroup of order $p$ and $X_0$ has coefficients bounded by $2$ and autocorrelation $n[g=0]$. The signed form
-for $\lambda\neq 0$ is in Section~\ref{sec:results}.
+\begin{theorem}[Arasu and Ma~{\cite[Lemma~3.2, Thm.~3.1]{arasu-ma01}}]\label{thm:arasuma} % C88
+Let $D$ be a circulant weighing matrix ($\lambda = 0$) on $\mathbb{Z}_{pw}$, $p$ a prime with $p\nmid w$, of weight
+$n = p^e$ with $n/p\equiv3\pmod4$, and $t\equiv1\pmod w$ a primitive root modulo $p$. Suppose every $\delta\neq0$ in the
+ring $\mathbb{Z}_w$ with $(p-1)\delta = 0$ has some $x\in\mathbb{Z}_w$ with $4x = 0$ such that $x\delta$ has order $2$. Then
+there are $X_0,A\colon\mathbb{Z}_w\to\mathbb{Z}$ with $A$ and $A+X_0$ taking values in $\{0,\pm1\}$, $|X_0|\le2$, $X_0$ of
+autocorrelation $n[g=0]$, and $\sum_yA(y)\bigl(pA(y)+2X_0(y)\bigr) = 0$.
 \end{theorem}
+
+\begin{remark}[proved in~{\cite[Lemma~3.2, Thm.~3.1]{arasu-ma01}}]\label{rem:arasuma}
+Arasu and Ma prove, without the conditions on $n/p$ and on $\mathbb{Z}_w$, that a translate of $D$ is fixed by $t$ and
+$D = X_0+PA_1$, where $P$ is the subgroup of order $p$ and $X_0$ has coefficients bounded by $2$ and autocorrelation
+$n[g=0]$. The Lean form holds for every $\lambda$, with $\lambda$ on the right of the last equation; it is
+Theorem~\ref{thm:signedam}, proved there, whose sign step uses the two extra conditions.
+\end{remark}
 
 \subsection{Wilbrink's theorem and partial difference sets}\label{sec:wilbrink}
 
@@ -199,13 +314,38 @@ Let $D$ be a signed difference set with $v$ odd, $n\equiv 2\pmod 4$, $\gcd(v,n)=
 in the sense of Theorem~\ref{thm:mcfarland}. Then $2k+1=v$ or $2k=v+1$.
 \end{theorem}
 
+A partial difference set $P$ with parameters $(v,k_P,\lambda_P,\mu_P)$ has $|P| = k_P$, and every $g\neq0$ is a difference of
+two elements of $P$ exactly $\lambda_P$ times if $g\in P$ and $\mu_P$ times otherwise.
 
-\begin{theorem}[{\cite[proof of Thm.~5.3]{he-wu}}; Hollon, Rangaswamy and Setlur~{\cite[Thm.~4]{hrs}}; {\cite[Lemma~3.1]{hcg}}]\label{thm:pds} % C11, C68 (D)
-Let $P$ be a partial difference set in $G$ with $P = P^{(-1)}$, $0\notin P$ and parameters $(v,k_P,\lambda',\mu)$.
-\begin{enumerate}
-\item If $\lambda'-\mu = 2$, then $P-[0]$ is a signed difference set with parameters $(v,k_P+1,\mu)$.
-\item If $\lambda'-\mu = -1$, then $P-(G-P-[0])$ is a signed difference set with parameters $(v,v-1,v-4k_P+4\mu-2)$.
-\end{enumerate}
+\begin{theorem}[{\cite[proof of Thm.~5.3]{he-wu}}]\label{thm:pds} % C11, C68 (D)
+Let $P$ be a partial difference set in $G$ with $P = P^{(-1)}$, $0\notin P$ and parameters $(v,k_P,\lambda_P,\mu_P)$. If
+$\lambda_P-\mu_P = 2$, then $P-[0]$ is a signed difference set with parameters $(v,k_P+1,\mu_P)$.
 \end{theorem}
-Part~1 is the computation in~\cite[Thm.~5.3]{he-wu}, part~2 is~\cite[Thm.~4]{hrs} and~\cite[Lemma~3.1]{hcg}; a converse
-for $k=v-1$ is Theorem~\ref{thm:pdsconverse}.
+
+\begin{remark}[proved in~{\cite[Thm.~4]{hrs}}, {\cite[Lemma~3.1]{hcg}}]\label{rem:pds}
+Hollon, Rangaswamy and Setlur~\cite[Thm.~4]{hrs} and~\cite[Lemma~3.1]{hcg}: if $\lambda_P-\mu_P = -1$, then $P-(G-P-[0])$ is a
+signed difference set with parameters $(v,v-1,v-4k_P+4\mu_P-2)$. This is not in Lean. A converse for $k=v-1$ is
+Theorem~\ref{thm:pdsconverse}.
+\end{remark}
+
+\subsection{What carries over to signed difference sets}\label{sec:carryover}
+
+\begin{remark}\label{rem:carryover}
+A proof for difference sets carries over unchanged to signed difference sets when it uses $D$ only through
+$DD^{(-1)} = n+\lambda G$, that is, through $|\chi(D)|^2 = n$ for $\chi\neq\chi_0$ and $\chi_0(D) = s$, and through the
+integrality of $D$. This covers every published result of this section: Turyn's congruences and the self-conjugate values,
+Ma's lemma, mod-$q$ vanishing, McFarland's descent and multiplier theorems with the self-conjugate exemption, the partial
+multiplier theorem up to its last step, field and Kronecker descent, Leung and Schmidt's decomposition, the Iiams--Liebler--Smith
+identity, Tan's channels and Wilbrink's theorem. Where a coefficient bound enters, the box $[-c,c]$ of
+Lemma~\ref{lem:contraction} replaces $[0,c]$, and bounds of the form $p^b>c$ become $p^b>2c$, as in Theorem~\ref{thm:ma}.
+
+What does not carry over is any step that uses $D\ge0$: Hall's multiplier theorem and the second multiplier theorem,
+which need a prime $p>\lambda$ and a divisor $n_1>\lambda$ of $n$; Miller's multiplier theorem at a prime dividing $v$ and $n$; the last step of the partial multiplier
+theorem, which shows $S = n_2[g]$; and the published forms of Ma's lemma for non-cyclic Sylow subgroups
+(Remark~\ref{rem:ma-cyclic}). For a signed difference set, nonnegativity is available only for $G\mp D$: its coefficients lie
+in $\{0,1,2\}$, and it has autocorrelation $n[g=0]+\mu'$ with $\mu' = v\mp2s+\lambda$~\eqref{eq:complement}. A step that needs
+$n_1>\lambda$ for a difference set needs $n_1>\mu'$ here, so it helps only when $|s|$ is large. Section~\ref{sec:results}
+takes this route in Lemma~\ref{lem:pointmass}, the second multiplier theorem on $G-D$ (Theorem~\ref{thm:defectmult}), the
+ramified multiplier theorem (Theorem~\ref{thm:ramified}), and the bounds on the minus points from $1-D$
+(Theorem~\ref{thm:complement}).
+\end{remark}
