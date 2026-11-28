@@ -251,6 +251,8 @@ Results only in scratch (git-ignored):
 - The **main folder's** `problems/signed-difference-sets/scratch/` (the overnight work of 2026-11-06, outside the worktree; copy it into the worktree's scratch before citing it there): the refuter's working folders of that night (recorded as [R4](reviews/R4.md)–[R9](reviews/R9.md)) and of paper P1 ([R33](reviews/R33.md)), with the downloaded papers they opened (not redistributed); `e8/` (exploration: the all-rows contraction passes, the orbit search, `turyn.py`, README); `other-session/` (another session's hand-off, N735 and N17201). Keep.
 
 ## Needs the user
+
+- Approved 2026-11-28: the 87 open cases of C104-C106 as Solutions, the 3 of C107 as corrections (R105); to integrate after the build chain.
 - **New results pending Lean (2026-11-21):** R75's fixed-subgroup congruences kill 12 rows that nothing decided before (N37358, N39145, N41608 and 9 more in `scratch/ideator/l1/brauer_open.tsv`); once Lean-checked they are candidate Solutions: the user decides.
 - **More new results pending Lean (2026-11-21):** R76's edge splitting (angle A) kills 19 undecided rows (list in `scratch/refuter/G6-ACD-2026-11-21-1121.md`, A-2); same: the user decides once Lean-checked.
 
