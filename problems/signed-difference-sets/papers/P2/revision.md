@@ -71,4 +71,6 @@ Point 22 targets (the user, after the survey and the broad search): stage 2 runs
 31. (2026-11-28) Appendix: no scope column. Every numbered statement is printed as what Lean proves (default: in Lean); exceptions are marked inline (remarks 'proved in [source]' / 'proved on paper', computed results per 5d). data/scope.tsv stays as an internal audit file for the refuter pass (statement = Lean theorem).
 32. (Moved with the section 3 rewrite, the user 2026-11-28.) Duplicates: Leung-Schmidt becomes a remark next to the inertia theorem in section 3; Arasu-Ma folds into the signed Arasu-Ma theorem; each result stated once.
 
+33. (2026-11-28) Section 2's vague 'divides the contraction to H/P by p^b' sentence becomes a pointer; the divided contraction is stated precisely in section 3 with its Lean theorem and exact credits (Ma-Schmidt Lemma 2.3, Arasu-Ma Prop. 2.3/Thm. 3.11, Arasu's reduction Thm. 4 for p = 2, c = 1).
+
 Questions for Gordon: scratch/p2-notes.md (git-ignored) (the user decides whether anything is sent).
