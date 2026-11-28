@@ -40,6 +40,8 @@ Point 22 targets (the user, after the survey and the broad search): stage 2 runs
 
 ## Findings placement (with the user, one by one; drafts/findings.md)
 - F2: intro sentence ('our methods also settle an open case of the classical CW table') + own 'beyond signed difference sets' subsection with the proof sketch and stage-2 hits.
+- F3: intro paragraph as the central message (F1 inside), the precise remark in the preliminaries, the full picture in the discussion.
+- F4: remark with the (9,8,-1) example after Ma's lemma; discussion as the reason the non-cyclic open cases resist; not in the intro.
 - F1: intro, half a sentence inside the 'what carries over' message (F3), Hall as the example; discussion: the examples and the lambda = 0 product; a result once its Lean check passes.
 
 29. (2026-11-28, the user) The 87 open cases settled by C104-C106 (R105 SURVIVES) approved as new Solutions (one Z per criterion), the 3 C107 cases as corrections (literature: Delsarte-Goethals-Seidel 1971, Arasu-Jungnickel-Ma-Pott 1994); integrated (root import, instances.csv, solutions.md, corrections.md) after the build chain finishes. The doubling construction gets a general Lean theorem (agent, scratch/doubling/); the user allows agents again.
