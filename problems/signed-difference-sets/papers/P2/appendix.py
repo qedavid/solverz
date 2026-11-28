@@ -42,7 +42,7 @@ CLOSER = {
     "thm:pdsconverse": ["FullWeight.e_neg", "FullWeight.e_add_N"],
     "cor:fullweight": ["not_hasSDS_of_d2", "not_hasSDS_of_d3"],
     "thm:rigid": ["Rigid.eq_rigid", "FibreBlock.IsSDS.rigid_fibres"],
-    "thm:halving": ["Halving.exists_halved", "hasSDS_half_of_parity"],
+    "thm:halving": ["halves_of_isSDS", "Halving.exists_halved", "hasSDS_half_of_parity"],
     "thm:edge": ["IsSDS.two_dvd_sub_of_edge", "hasSDS_half_of_parity", "HasSDS.add_le_sq", "EdgeCert.not_hasSDS"],
     "cor:edgeblocks": ["EdgeBlocks.not_hasSDS_of_blocks", "BlockCert.not_hasSDS"],
     "thm:rulee": ["RuleE.even_contract"],
