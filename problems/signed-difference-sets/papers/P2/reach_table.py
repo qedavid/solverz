@@ -21,21 +21,21 @@ def main() -> None:
         if r["own"] != r["settled"]:
             mark += r"\textsuperscript{$\dagger$}"
             notes.append(rf"$^\dagger$\,Reproduces {fmt(int(r['own']))} of its {fmt(int(r['settled']))} cases; the others need an orbit search.")
-        body.append(f"{r['name']} & {ref} & {fmt(int(r['settled']))} & {fmt(int(r['reach']))}{mark}\\\\")
+        body.append(f"{r['name']} & {ref} & {fmt(int(r['settled']))} & {fmt(int(r['reach']))}{mark} & {fmt(int(r['unique']))}\\\\")
     (HERE / "sections" / "reach.tex").write_text(r"""\begingroup\small
-\begin{longtable}{@{}p{0.46\textwidth}p{0.2\textwidth}rr@{}}
+\begin{longtable}{@{}p{0.42\textwidth}p{0.2\textwidth}rrr@{}}
 \caption{Reach of each criterion alone (computed, not Lean-certified).}\label{tab:reach}\\
 \toprule
-Criterion & Statement & Settled & Reach\\
+Criterion & Statement & Settled & Reach & Unique\\
 \midrule
 \endfirsthead
 \toprule
-Criterion & Statement & Settled & Reach\\
+Criterion & Statement & Settled & Reach & Unique\\
 \midrule
 \endhead
 """ + "\n".join(body) + r"""
 \bottomrule
-\multicolumn{4}{@{}p{0.95\textwidth}@{}}{\footnotesize $^*$\,Lower bound: the scan ran out of time on a few cases. """ + " ".join(notes) + r"""}
+\multicolumn{5}{@{}p{0.95\textwidth}@{}}{\footnotesize Unique: the cases this criterion kills and no other criterion of the table does. $^*$\,Lower bound: the scan ran out of time on a few cases. """ + " ".join(notes) + r"""}
 \end{longtable}
 \endgroup
 """, encoding="utf-8", newline="\n")

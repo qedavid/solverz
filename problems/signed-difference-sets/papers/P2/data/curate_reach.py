@@ -1,6 +1,11 @@
-"""Curate (run from anywhere) the complete reach scans into papers/P2/data/reach.tsv: statement label, criterion name, settled, reach, note."""
+"""Curate (run from anywhere) the complete reach scans into papers/P2/data/reach.tsv: statement label, criterion name, settled, reach, note,
+own, unique (the `none` cases this criterion kills and no other curated criterion does)."""
 import csv
+import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent / "reach-scan"))
+import analyze  # noqa: E402
 
 
 SRC = Path(__file__).parent / "reach-scan" / "reach.tsv"
@@ -43,15 +48,25 @@ LABEL = {  # criterion name in reach.tsv -> (paper label, paper name, settled ov
     "SC2 (2-groups, n = 4^e)": ("sec:res-pgroup", "Slice profiles at $n = 4^e$", None),
 }
 rows = list(csv.DictReader(SRC.open(encoding="utf-8"), delimiter="\t"))
-out = ["label\tname\tsettled\treach\tnote\town"]
+# kills per curated criterion: the union of its rule files' KILL rows on `none` cases (as analyze.py); only complete scans count
+RULES = {name: rfiles for name, _, _, rfiles, _, _ in analyze.CRITERIA}
+kills = {}
+for crit in LABEL:
+    data = [analyze.load(f) for f in RULES[crit]]
+    assert all(d is not None and d["done"] for d in data), crit
+    kills[crit] = set().union(*[d["kills"] for d in data])
+out = ["label\tname\tsettled\treach\tnote\town\tunique"]
 for r in rows:
     if r["criterion"] not in LABEL:
         continue
     label, name, settled = LABEL[r["criterion"]]
     reach = r["reach_none"].split()[0]
     note = "timeouts" if "timeout" in r["reach_none"] else ""
-    assert reach.isdigit(), r
-    out.append(f"{label}\t{name}\t{settled if settled is not None else r['settled']}\t{reach}\t{note}\t{r['reproduces_own'].split()[0]}")
+    assert reach.isdigit() and int(reach) == len(kills[r["criterion"]]), r
+    others = set().union(*[k for c, k in kills.items() if c != r["criterion"]])
+    unique = len(kills[r["criterion"]] - others)
+    out.append(f"{label}\t{name}\t{settled if settled is not None else r['settled']}\t{reach}\t{note}\t{r['reproduces_own'].split()[0]}"
+               f"\t{unique}")
 missing = set(LABEL) - {r["criterion"] for r in rows}
 assert not missing, missing
 DST.parent.mkdir(exist_ok=True)
