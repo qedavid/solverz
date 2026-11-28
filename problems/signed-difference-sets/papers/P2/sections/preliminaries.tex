@@ -121,8 +121,9 @@ asks the condition only modulo the order $d$ of the characters, and gives one si
 \begin{theorem}[McFarland~\cite{mcfarland90}; see {\cite[\S3]{miller}}]\label{thm:descent} % C94
 Let $a$ be the contraction of a signed difference set to a quotient $H\neq0$ with fibres of size $c$, $q$ a prime with
 $q\nmid|H|$ that is self-conjugate modulo $\exp H$, and $m = q^j$ with $n = m^2n_1$. Let $b$ be an integer with
-$m\mid s-|H|b$ such that every integer $y$ with $|y|\le c$ and $y\equiv b\pmod m$ has $|y-b|\le m$. Then there is a signed
-difference set on $H$ with parameters $(|H|,n_1+\lambda',\lambda')$, where $m^2\lambda' = \lambda c+|H|b^2-2bs$.
+$m\mid s-|H|b$ such that every integer $y$ with $|y|\le c$ and $y\equiv b\pmod m$ has $|y-b|\le m$, and let $\lambda'$ and
+$k'\ge0$ be integers with $m^2\lambda' = \lambda c+|H|b^2-2bs$ and $k' = n_1+\lambda'$. Then there is a signed difference
+set on $H$ with parameters $(|H|,k',\lambda')$.
 \end{theorem}
 
 \begin{remark}[proved in~\cite{mcfarland90}; see {\cite[\S3]{miller}}]\label{rem:descent}
@@ -143,6 +144,7 @@ integer $t$ prime to $v$ with $t\equiv p^{f_p}\pmod{\exp G}$ for every prime $p\
 McFarland's theorem holds for every $D\in\mathbb{Z}[G]$ with $DD^{(-1)}\equiv n\pmod G$ and $\gcd(v,n)=1$: each such $t$ is a
 multiplier. One translate is fixed by all of them at once because $\gcd(s,v)=1$, which follows from $s^2 = n+\mu v$: it is
 the translate with $\sum_x D(x)\,x = 0$ (Lander~\cite[Thm.~5.10]{lander}; cf.\ McFarland and Rice~\cite{mcfarland-rice}).
+This integer form, with the common translate, is also a Lean theorem (\lean{exists\_translate\_fixed\_of\_autocorr'}).
 \end{remark}
 
 The same holds for the coset sums on a quotient $H$ with $\gcd(|H|,n)=1$: a translate is fixed by every $t$ prime to $|H|$
@@ -193,7 +195,7 @@ searches of Arasu, Gordon and Zhang~\cite[\S2]{agz} and Gordon~\cite[\S5]{gordon
 \subsection{Field descent}\label{sec:fielddescent}
 
 \begin{theorem}[Schmidt~{\cite[Thms.~2.2.8, 2.3.2]{schmidt-lnm}}; for signed difference sets {\cite[Result~2.12]{tan}}]\label{thm:fbound} % C32, C35
-Let $a$ be the contraction of a signed difference set to $\mathbb{Z}_u$ with fibres of size $c$, and
+Let $a$ be the contraction of a signed difference set with $n>0$ to $\mathbb{Z}_u$ with fibres of size $c$, and
 $u = d_0, d_1,\dots,d_r = F$ with $d_{i+1} = d_i/p_i$ for primes $p_i$ such that $p_i^2\mid d_i$ ($8\mid d_i$
 if $p_i = 2$), $\operatorname{rad} u\mid d_{i+1}$, and for every prime $q\mid n$ there is a unit
 $t\equiv 1+d_i/p_i\pmod{d_i}$ with $t\equiv q^{f}$ modulo the $q$-free part of $u$. Then
@@ -201,7 +203,7 @@ $\phi(u)\,n\le u\,F\,c^2$.
 \end{theorem}
 
 \begin{theorem}[Arasu and Ma~{\cite[Lemma~1]{arasu-ma98}}; {\cite[Result~2.5]{leung-schmidt}}]\label{thm:kronecker} % C51
-Let $a$ be the contraction of a signed difference set to $\mathbb{Z}_p$, $p$ an odd prime, and $t\neq 1$
+Let $a$ be the contraction of a signed difference set with $n>0$ to $\mathbb{Z}_p$, $p$ an odd prime, and $t\neq 1$
 of odd order modulo $p$ such that every prime $q\mid n$ equals $p$ or satisfies $t\equiv q^f\pmod p$.
 Then a translate of $a$ is fixed by $x\mapsto tx$.
 \end{theorem}
