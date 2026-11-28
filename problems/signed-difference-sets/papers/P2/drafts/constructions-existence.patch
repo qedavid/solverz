@@ -1,0 +1,406 @@
+diff --git a/problems/signed-difference-sets/papers/P2/appendix.py b/problems/signed-difference-sets/papers/P2/appendix.py
+index bf0e770..eb761b1 100644
+--- a/problems/signed-difference-sets/papers/P2/appendix.py
++++ b/problems/signed-difference-sets/papers/P2/appendix.py
+@@ -147,6 +147,8 @@ Statement & Claims & Lean & Scope\\
+ \bottomrule
+ \end{longtable}
+ \endgroup
++
++\input{build/existence-triples} % the parameters of our sets (existence.py)
+ """, encoding="utf-8", newline="\n")
+     counts = ", ".join(f"{v}: {sum(1 for l in labels if verdicts[l] == v)}" for v in VERDICTS)
+     print(len(rows), "statements;", counts)
+diff --git a/problems/signed-difference-sets/papers/P2/existence.py b/problems/signed-difference-sets/papers/P2/existence.py
+new file mode 100644
+index 0000000..a648aa2
+--- /dev/null
++++ b/problems/signed-difference-sets/papers/P2/existence.py
+@@ -0,0 +1,363 @@
++"""Writes the existence side of the paper into build/ from data/existence/ (copied from the A8 work, 2026-11-28) and
++data/gordon-0363d5b.tsv: build/existence.tex (macros), build/existence-methods.tex (sets per method),
++build/existence-credits.tex (known constructions behind our sets), build/existence-triples.tex (the parameter triples
++with their groups). latexmk runs it with numbers.py. The structure counts are computed here, not Lean-checked."""
++import collections
++import csv
++import math
++import re
++from pathlib import Path
++
++HERE = Path(__file__).parent
++DATA = HERE / "data" / "existence"
++GORDON_UPDATE = HERE / "data" / "gordon-0363d5b.tsv"
++BUILD = HERE / "build"
++
++EXISTS = "exists"
++YES = "yes"
++SIGNED = "signed"
++OTHER_SUPPORT = "other"
++NO_PART = "-"
++OBJECT_NONE = "—"
++TRIVIAL_M = "1"
++FLAG = "1"
++SEP_CLASSES = "; "
++
++# method class in methods.tsv -> (macro key, table name); grouped as in the table
++LEAN, KNOWN, SEARCH = "lean", "known", "search"
++GROUP_TITLE = {
++    LEAN: "Constructions proved in Lean",
++    KNOWN: "Known constructions and frameworks, applied or carried over",
++    SEARCH: "Searches",
++}
++CLASSES = [
++    (LEAN, "P - {0} of a partial difference set", "pds",
++     r"$P-[0]$ of a partial difference set (Thm.~\ref{thm:pds}, Ex.~\ref{ex:pds})"),
++    (LEAN, "signed combination of a relative difference set", "rds",
++     r"Signed combinations of a relative difference set (Thms.~\ref{thm:rdsminus}, \ref{thm:rdscomb})"),
++    (KNOWN, "doubling with a weighing matrix (ALMNR 2006 Thm 2.3, extended)", "doubling",
++     r"Doubling with a weighing matrix (Remark~\ref{rem:doubling})"),
++    (KNOWN, "He-Chen-Ge product construction (Thm 4.1), at m = 1 or transported", "hcg",
++     r"He, Chen and Ge's product construction, at $m = 1$ or transported"),
++    (KNOWN, "three-valued Gauss periods (FMX 2015)", "fmx", r"Three-valued Gauss periods~\cite{fmx}"),
++    (KNOWN, "cyclotomy (cyclotomic classes, generalized and semilinear cyclotomy)", "cyclotomy",
++     "Cyclotomic, generalized cyclotomic and semilinear cyclotomic classes"),
++    (KNOWN, "Singer + Ipatov + Legendre combination (family S)", "singeripatov",
++     "A Singer set, an Ipatov sequence and the Legendre symbol"),
++    (SEARCH, "transfer through a quotient (index 2: Dillon's trick)", "transfer", "Transfer through a quotient"),
++    (SEARCH, "orbit ansatz under a prescribed automorphism group (spectral meet in the middle)", "orbit",
++     "Orbit sets under a prescribed automorphism group"),
++    (SEARCH, "channel join", "join", "Channel joins"),
++    (SEARCH, "norm-equation lists with a spectral decision", "norm", "Norm-equation lists with a spectral decision"),
++    (SEARCH, "block structures (libraries, line-block and cylinder families, block switching, block MILP)", "block",
++     "Block structures"),
++    (SEARCH, "exhaustive backtracking search", "exhaustive", "Exhaustive search"),
++    (SEARCH, "spectral annealing", "annealing", "Spectral annealing"),
++    (SEARCH, "search on multiplier orbits", "multorbit", "Search on the orbits of a multiplier group"),
++    (SEARCH, "iterated projections (RRR) or integer program on the spectrum", "rrr",
++     "Iterated projections, or an integer program, on the spectrum"),
++    (SEARCH, "product with a weighing element, coset switch", "weighprod",
++     "Product with a weighing element; coset switch"),
++    (SEARCH, "inertia descent (weighing circulant + coset lift)", "inertia", "Inertia descent"),
++    (SEARCH, "fibre transfer to another complement of the same order", "fibre", "Fibre transfer to another complement"),
++]
++# sub-counts of the transfer class, by the quotient named in the method text
++TRANSFER_KINDS = [("transferTwo", "cyclic quotient of order 2"), ("transferThree", "cyclic quotient of order 3"),
++                  ("transferFour", "cyclic quotient of order 4"), ("transferNoncyclic", "non-cyclic quotient"),
++                  ("transferSeven", "m = 7")]
++SOLUTION_RDS_MINUS, SOLUTION_RDS_COMB = "Z21", "Z23"  # Theorem rdsminus / rdscomb sets
++GORDON_SINGER = "Singer projection"  # Gordon's comment for the sets his update builds from Singer difference sets
++HE_WU_TRIPLE = (64, 22, 6)  # the parameters of He and Wu's Thm 5.3 at m = 3; our sets with them not from a PDS
++DAGGER = r"\textsuperscript{$\dagger$}"
++STAR = r"$^\ast$"
++
++
++def fmt(n: int) -> str:
++    return f"{n:,}".replace(",", "{,}")
++
++
++def macro(name: str, value: str) -> str:
++    return f"\\newcommand{{\\{name}}}{{{value}}}\n"
++
++
++def keyed(prefix: str, key: str, value: str) -> str:
++    return f"\\expandafter\\def\\csname {prefix}{key}\\endcsname{{{value}}}\n"
++
++
++def read(path: Path) -> list[dict]:
++    with path.open(encoding="utf-8") as f:
++        return list(csv.DictReader(f, delimiter="\t"))
++
++
++def shape_of(name: str) -> list[int]:
++    """'C2 x C2 x C4' or 'C2xC2xC4' -> [2, 2, 4]."""
++    return [int(x) for x in re.findall(r"C(\d+)", name)]
++
++
++def group_tex(shape: list[int]) -> str:
++    """[2, 2, 4, 4] -> $\\mathbb{Z}_{2}^{2}\\times\\mathbb{Z}_{4}^{2}$."""
++    parts = []
++    for a, c in sorted(collections.Counter(shape).items()):
++        parts.append(rf"\mathbb{{Z}}_{{{a}}}" + (f"^{{{c}}}" if c > 1 else ""))
++    return "$" + r"\times".join(parts) + "$"
++
++
++def triple_tex(v, k, lam) -> str:
++    return f"$({v},{k},{lam})$"
++
++
++def exponent(shape: list[int]) -> int:
++    return math.lcm(*shape)
++
++
++def main() -> None:
++    methods = read(DATA / "methods.tsv")
++    triples = read(DATA / "triples.tsv")
++    structure = {r["object"]: r for r in read(DATA / "structure.tsv")}
++    primes = read(DATA / "prime_detail.tsv")
++    credits = read(DATA / "credits.tsv")
++    gordon_rows = [r for r in read(GORDON_UPDATE) if r["our_status"] == EXISTS]
++    gordon = {r["id"] for r in gordon_rows}
++    by_id = {r["id"]: r for r in methods}
++    cls = {c: (grp, key, name) for grp, c, key, name in CLASSES}
++    unknown = {r["method_class"] for r in methods} - set(cls)
++    assert not unknown, f"method classes without a table row: {unknown}"
++    assert gordon <= set(by_id), "Gordon-decided rows that are not our sets"
++    BUILD.mkdir(exist_ok=True)
++    out = []
++
++    # --- sets per method
++    taken = collections.Counter(r["method_class"] for r in methods)
++    found = collections.Counter()
++    for r in methods:
++        found[r["method_class"]] += 1
++        for c in filter(None, r["also_classes"].split(SEP_CLASSES)):
++            if c in cls and c != r["method_class"]:
++                found[c] += 1
++    gordon_by = collections.Counter(by_id[i]["method_class"] for i in gordon)
++    he_wu = [r for r in methods if (int(r["v"]), int(r["k"]), int(r["lam"])) == HE_WU_TRIPLE]
++    out += [macro("exHeWuOther", fmt(sum(cls[r["method_class"]][1] != "pds" for r in he_wu)))]
++    out += [macro("exSets", fmt(len(methods))),
++            macro("exSetsCyclic", fmt(sum(r["cyclic"] == YES for r in methods))),
++            macro("exGordonDecided", fmt(len(gordon))),
++            macro("exGordonSinger", fmt(sum(GORDON_SINGER in r["gordon_comment"] for r in gordon_rows))),
++            macro("exMethods", fmt(len(taken)))]
++    out += [r"\providecommand{\excount}[1]{\csname excount#1\endcsname}" + "\n"]
++    for c, (grp, key, name) in cls.items():
++        out.append(keyed("excount", key, fmt(taken[c])))
++        out.append(keyed("excount", key + "Found", fmt(found[c])))
++    transfer = [r for r in methods if cls[r["method_class"]][1] == "transfer"]
++    for key, needle in TRANSFER_KINDS:
++        out.append(keyed("excount", key, fmt(sum(needle in r["method"] for r in transfer))))
++    sol = collections.Counter(r["solution"] for r in methods)
++    out += [keyed("excount", "rdsMinus", fmt(sol[SOLUTION_RDS_MINUS])),
++            keyed("excount", "rdsComb", fmt(sol[SOLUTION_RDS_COMB]))]
++    for grp in (LEAN, KNOWN, SEARCH):
++        out.append(keyed("excount", "group" + grp, fmt(sum(taken[c] for c, v in cls.items() if v[0] == grp))))
++
++    body = []
++    for grp in (LEAN, KNOWN, SEARCH):
++        body.append(rf"\multicolumn{{4}}{{@{{}}l}}{{\emph{{{GROUP_TITLE[grp]}}}}}\\")
++        for c, (g, key, name) in cls.items():
++            if g == grp:
++                body.append(f"\\quad {name} & {fmt(taken[c])} & {fmt(found[c])} & {fmt(gordon_by[c]) if gordon_by[c] else ''}\\\\")
++    body.append(r"\midrule")
++    body.append(f"All & {fmt(len(methods))} & & {fmt(len(gordon))}\\\\")
++    (BUILD / "existence-methods.tex").write_text(r"""% generated by existence.py from data/existence/methods.tsv; do not edit
++\begingroup\small
++\begin{longtable}{@{}p{0.7\textwidth}rrr@{}}
++\caption{Our sets, by the method that produced the stored set.}\label{tab:methods}\\
++\toprule
++Method & Sets & Found & Gordon\\
++\midrule
++\endfirsthead
++\toprule
++Method & Sets & Found & Gordon\\
++\midrule
++\endhead
++""" + "\n".join(body) + r"""
++\bottomrule
++\multicolumn{4}{@{}p{0.95\textwidth}@{}}{\footnotesize Sets: the sets credited to the method. Found: the sets the method
++produced, including those another method produced first. Gordon: sets of the first column that the update of Gordon's
++repository of 2026-11-12 also decides~\citeM{gordon-db-0363d5b}.}
++\end{longtable}
++\endgroup
++""", encoding="utf-8", newline="\n")
++
++    # --- credits
++    rows, credited = [], set()
++    for c in credits:
++        ids = c["ids"].split()
++        missing = [i for i in ids if i not in by_id]
++        assert not missing, f"credit {c['key']}: not our sets {missing}"
++        credited |= set(ids)
++        sets = r"\newline ".join(
++            triple_tex(by_id[i]["v"], by_id[i]["k"], by_id[i]["lam"]) + " in " + group_tex(shape_of(by_id[i]["group"]))
++            + (DAGGER if i in gordon else "")
++            for i in sorted(ids, key=lambda i: (int(by_id[i]["v"]), int(by_id[i]["k"]), by_id[i]["group"])))
++        rows.append(f"{sets} & {c['construction']} & {c['ours']}\\\\")
++    out += [macro("exCredited", fmt(len(credited))), macro("exCreditRows", fmt(len(credits)))]
++    (BUILD / "existence-credits.tex").write_text(r"""% generated by existence.py from data/existence/credits.tsv and methods.tsv; do not edit
++\begingroup\small
++\begin{longtable}{@{}p{0.25\textwidth}p{0.42\textwidth}p{0.29\textwidth}@{}}
++\caption{Known constructions and frameworks behind our sets, and our part.}\label{tab:credits}\\
++\toprule
++Sets & Construction & Ours\\
++\midrule
++\endfirsthead
++\toprule
++Sets & Construction & Ours\\
++\midrule
++\endhead
++""" + "\n\\addlinespace\n".join(rows) + r"""
++\bottomrule
++\multicolumn{3}{@{}p{0.95\textwidth}@{}}{\footnotesize $^\dagger$\,Also decided by the update of Gordon's repository of
++2026-11-12~\citeM{gordon-db-0363d5b}. Every set is checked in Lean as a set.}
++\end{longtable}
++\endgroup
++""", encoding="utf-8", newline="\n")
++
++    # --- triples
++    def groups_of(cell: str):
++        """'C3 x C3 x C3 (N61); C3 x C9 (N62)' -> [([3, 3, 3], 'N61'), ([3, 9], 'N62')]."""
++        return [(shape_of(g), i) for g, i in re.findall(r"([C\d x]+) \((N\d+)\)", cell)]
++
++    trows, elsewhere = [], []
++    for t in triples:
++        ours = groups_of(t["our_groups (row)"])
++        other = groups_of(t["exists_not_ours_on (row: status exists, no Solution of ours)"])
++        assert all(i in by_id for _, i in ours), t
++        if other:
++            elsewhere.append(t)
++        gs = ", ".join(group_tex(s) + (DAGGER if i in gordon else "") for s, i in ours)
++        trows.append(f"{t['v']} & {t['k']} & {t['lambda']}{STAR if other else ''} & {t['n']} & {gs}\\\\")
++    assert sum(len(groups_of(t["our_groups (row)"])) for t in triples) == len(methods)
++    new_gordon = sum(not groups_of(t["exists_not_ours_on (row: status exists, no Solution of ours)"])
++                     and any(i in gordon for _, i in groups_of(t["our_groups (row)"])) for t in triples)
++    lam_neg = sum(int(t["lambda"]) < 0 for t in triples)
++    admits_ds = sum(int(t["k"]) * (int(t["k"]) - 1) == int(t["lambda"]) * (int(t["v"]) - 1) for t in triples)
++    out += [macro("exTriples", fmt(len(triples))),
++            macro("exTriplesNew", fmt(len(triples) - len(elsewhere))),
++            macro("exTriplesNewGordon", fmt(new_gordon)),
++            macro("exTriplesElsewhere", fmt(len(elsewhere))),
++            macro("exTriplesElsewhereList", ", ".join(triple_tex(t["v"], t["k"], t["lambda"]) for t in elsewhere)),
++            macro("exTriplesCyclic", fmt(sum(t["cyclic_among_ours"] == YES for t in triples))),
++            macro("exTriplesNegLam", fmt(lam_neg)),
++            macro("exTriplesAdmitDS", fmt(admits_ds))]
++    assert admits_ds == 0 and lam_neg == 0, "the text says no triple admits an ordinary DS or has lambda < 0"
++    (BUILD / "existence-triples.tex").write_text(r"""% generated by existence.py from data/existence/triples.tsv; do not edit
++\begingroup\footnotesize
++\begin{longtable}{@{}rrrrp{0.72\textwidth}@{}}
++\caption{The parameters of our sets, with the groups we have a set in.}\label{tab:triples}\\
++\toprule
++$v$ & $k$ & $\lambda$ & $n$ & Groups\\
++\midrule
++\endfirsthead
++\toprule
++$v$ & $k$ & $\lambda$ & $n$ & Groups\\
++\midrule
++\endhead
++""" + "\n".join(trows) + r"""
++\bottomrule
++\multicolumn{5}{@{}p{0.95\textwidth}@{}}{$^\ast$\,A set with these parameters is also known on another group.
++$^\dagger$\,Also decided by the update of Gordon's repository of 2026-11-12~\citeM{gordon-db-0363d5b}.}
++\end{longtable}
++\endgroup
++""", encoding="utf-8", newline="\n")
++
++    # --- structure of our stored sets (computed, not Lean-checked)
++    S = [structure[r["object"]] for r in methods if r["object"] in structure]
++    assert all(r["object"] in structure or r["object"] == OBJECT_NONE for r in methods)
++    ours_obj = {s["object"] for s in S}
++    assert all(s["valid"] == FLAG for s in S)
++    m_trivial = sum(s["M_size"] == TRIVIAL_M for s in S)
++    minus1 = [s for s in S if s["minus1_mult"] == FLAG]
++    # Johnsen 1964 for ordinary abelian DS with -1 a multiplier: Thm 3.1 (v, lambda even), Cor 3.6 (Sylow 2-subgroup
++    # not cyclic), Thm 3.4 (n = m^2, m | gcd(v, k, lambda)), Thm 3.5 (2^s1 >= k/lambda + 1, s1 the 2-rank)
++    j_parity = j_gcd = j_rank = 0
++    for s in minus1:
++        v, k, lam = int(s["v"]), int(s["k"]), int(s["lam"])
++        assert k < v - 1 and lam > 0
++        sh = shape_of(s["group"])
++        s1 = sum(a % 2 == 0 for a in sh)
++        if v % 2 == 0 and lam % 2 == 0 and s1 >= 2:
++            j_parity += 1
++        m = math.isqrt(k - lam)
++        if m * m != k - lam or math.gcd(v, k, lam) % m:
++            j_gcd += 1
++        if 2 ** s1 < k / lam + 1:
++            j_rank += 1
++    coprime = [s for s in S if s["mcf_ok"] != ""]
++    # the text says "all" for these three
++    assert all(s["kind"] == SIGNED for s in S) and j_parity == len(minus1)
++    assert all(s["mcf_ok"] == "True" for s in coprime)
++    no_feature = sum(s["M_size"] == TRIVIAL_M and s["plus_part"] == NO_PART and s["support"] == OTHER_SUPPORT for s in S)
++    out += [macro("exStored", fmt(len(S))),
++            macro("exSigned", fmt(sum(s["kind"] == SIGNED for s in S))),
++            macro("exMTrivial", fmt(m_trivial)),
++            macro("exMNontrivial", fmt(len(S) - m_trivial)),
++            macro("exMinusOne", fmt(len(minus1))),
++            macro("exJohnsenParity", fmt(j_parity)),
++            macro("exJohnsenGcd", fmt(j_gcd)),
++            macro("exJohnsenRank", fmt(j_rank)),
++            macro("exCoprime", fmt(len(coprime))),
++            macro("exMcFarlandHolds", fmt(sum(s["mcf_ok"] == "True" for s in coprime))),
++            macro("exNoFeature", fmt(no_feature))]
++    # multiplier-conjecture analogue: every prime p | n with p not dividing v (p not 1 mod exp G) is a multiplier
++    P = [p for p in primes if p["object"] in ours_obj]
++    pop = sorted({p["object"] for p in P})
++    fails = sorted({p["object"] for p in P if p["multiplier"] != FLAG}, key=lambda o: int(structure[o]["v"]))
++    fails_coprime = [o for o in fails if structure[o]["gcd_v_n"] == "1"]
++    fmt_pop = sorted({p["object"] for p in P if p["p_gt_abs_lam"] == FLAG})
++    fmt_fail = [o for o in fails if any(p["object"] == o and p["p_gt_abs_lam"] == FLAG and p["multiplier"] != FLAG
++                                        for p in P)]
++    two = [p for p in P if p["p"] == "2"]
++    odd = [p for p in P if p["p"] != "2"]
++
++    def listing(objs):
++        items = [triple_tex(structure[o]["v"], structure[o]["k"], structure[o]["lam"]) + " in "
++                 + group_tex(shape_of(structure[o]["group"])) for o in objs]
++        return ", ".join(items[:-1]) + (" and " if len(items) > 1 else "") + (items[-1] if items else "")
++
++    def nonmult(o):
++        return ", ".join(sorted({p["p"] for p in P if p["object"] == o and p["multiplier"] != FLAG}, key=int))
++
++    out += [macro("exMultPop", fmt(len(pop))), macro("exMultTests", fmt(len(P))),
++            macro("exMultFail", fmt(len(fails))),
++            macro("exMultPopCoprime", fmt(sum(structure[o]["gcd_v_n"] == "1" for o in pop))),
++            macro("exMultFailCoprime", fmt(len(fails_coprime))),
++            macro("exMultFailCoprimeList", listing(fails_coprime)),
++            macro("exFMTPop", fmt(len(fmt_pop))), macro("exFMTFail", fmt(len(fmt_fail))),
++            macro("exFMTFailList", listing(fmt_fail)),
++            macro("exMultTwoTests", fmt(len(two))), macro("exMultTwoFail", fmt(sum(p["multiplier"] != FLAG for p in two))),
++            macro("exMultTwoSupport", fmt(sum(p["multiplier"] != FLAG and p["support_multiplier"] == FLAG for p in two))),
++            macro("exMultOddTests", fmt(len(odd))), macro("exMultOddFail", fmt(sum(p["multiplier"] != FLAG for p in odd)))]
++    # the multiplier fails, one row each (computed; a Lean check is pending)
++    frows = [f"{structure[o]['v']} & {structure[o]['k']} & {structure[o]['lam']} & {group_tex(shape_of(structure[o]['group']))}"
++             f" & {structure[o]['n']} & {structure[o]['gcd_v_n']} & {nonmult(o)}\\\\" for o in fails]
++    (BUILD / "existence-nonmult.tex").write_text(r"""% generated by existence.py from data/existence/structure.tsv, prime_detail.tsv; do not edit
++\begingroup\small
++\begin{longtable}{@{}rrrlrrl@{}}
++\caption{Our sets with a prime $p\mid n$, $p\nmid v$, that is not a numerical multiplier (computed).}\label{tab:nonmult}\\
++\toprule
++$v$ & $k$ & $\lambda$ & Group & $n$ & $\gcd(v,n)$ & $p$\\
++\midrule
++\endfirsthead
++\toprule
++$v$ & $k$ & $\lambda$ & Group & $n$ & $\gcd(v,n)$ & $p$\\
++\midrule
++\endhead
++""" + "\n".join(frows) + r"""
++\bottomrule
++\end{longtable}
++\endgroup
++""", encoding="utf-8", newline="\n")
++
++    (BUILD / "existence.tex").write_text("% generated by existence.py; do not edit\n" + "".join(out),
++                                         encoding="utf-8", newline="\n")
++    print(f"sets {len(methods)}, triples {len(triples)}, credited {len(credited)} in {len(credits)} rows, "
++          f"stored {len(S)}, multiplier fails {len(fails)}")
++
++
++if __name__ == "__main__":
++    main()
+diff --git a/problems/signed-difference-sets/papers/P2/latexmkrc b/problems/signed-difference-sets/papers/P2/latexmkrc
+index 1551912..3a0a5d0 100644
+--- a/problems/signed-difference-sets/papers/P2/latexmkrc
++++ b/problems/signed-difference-sets/papers/P2/latexmkrc
+@@ -2,6 +2,7 @@
+ # listings); everything generated goes to build/. On an error LaTeX stops instead of
+ # waiting for keyboard input.
+ system('python numbers.py') == 0 or die "numbers.py failed\n";
++system('python existence.py') == 0 or die "existence.py failed\n";
+ $pdf_mode = 4;
+ $lualatex = 'lualatex -interaction=nonstopmode -halt-on-error -file-line-error -synctex=1 %O %S';
+ $out_dir = 'build';
+diff --git a/problems/signed-difference-sets/papers/P2/main.tex b/problems/signed-difference-sets/papers/P2/main.tex
+index 261cc7f..e7afa6d 100644
+--- a/problems/signed-difference-sets/papers/P2/main.tex
++++ b/problems/signed-difference-sets/papers/P2/main.tex
+@@ -11,6 +11,7 @@
+ \usepackage[hidelinks]{hyperref}
+ 
+ \input{build/numbers}
++\input{build/existence}       % existence.py: sets per method, credits, parameters, structure
+ \emergencystretch=1.5em % room for lines with long Lean names
+ \newcommand{\repo}{\url{https://github.com/qedavid/solverz}}
+ \newcommand{\lean}[1]{\texttt{#1}}

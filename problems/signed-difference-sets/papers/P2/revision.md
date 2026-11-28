@@ -38,4 +38,8 @@ Point 22 targets (the user, after the survey and the broad search): stage 2 runs
 26. Lean scope (A10a, scratch/p2-work/a10a/scope.md: 15 of 64 statements as stated, 18 special form, 31 checker soundness only): every theorem is printed as what Lean proves (special form or per-case criterion), the general version as a remark proved on paper; the main new theorems get their general form formalized where feasible; the appendix gets an as-stated/special/checker column; citations go to the closest lemma; the appendix defects (C64 escape, ambiguous names, shared C68 names, fullweight (2)) fixed.
 27. The open cases with an exhaustive search (648; A9, scratch/p2-work/a9/searches.md) stay computation: no Lean conversion; P2 labels them per decision 5d.
 
+## Findings placement (with the user, one by one; drafts/findings.md)
+- F2: intro sentence ('our methods also settle an open case of the classical CW table') + own 'beyond signed difference sets' subsection with the proof sketch and stage-2 hits.
+- F1: intro, half a sentence inside the 'what carries over' message (F3), Hall as the example; discussion: the examples and the lambda = 0 product; a result once its Lean check passes.
+
 Questions for Gordon: scratch/p2-notes.md (git-ignored) (the user decides whether anything is sent).
