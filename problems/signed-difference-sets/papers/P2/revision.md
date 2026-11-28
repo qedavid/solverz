@@ -68,4 +68,7 @@ Point 22 targets (the user, after the survey and the broad search): stage 2 runs
 29. (2026-11-28, the user) The 87 open cases settled by C104-C106 (R105 SURVIVES) approved as new Solutions (one Z per criterion), the 3 C107 cases as corrections (literature: Delsarte-Goethals-Seidel 1971, Arasu-Jungnickel-Ma-Pott 1994); integrated (root import, instances.csv, solutions.md, corrections.md) after the build chain finishes. The doubling construction gets a general Lean theorem (agent, scratch/doubling/); the user allows agents again.
 30. Beyond SDS (R106): one short remark in P2: the slice lemma also holds over Z[zeta_h] (proof sketch), crediting the public Butson result (github.com/acprk/butson-hadamard-prime-once); nothing else from E1/E2/E4.
 
+31. (2026-11-28) Appendix: no scope column. Every numbered statement is printed as what Lean proves (default: in Lean); exceptions are marked inline (remarks 'proved in [source]' / 'proved on paper', computed results per 5d). data/scope.tsv stays as an internal audit file for the refuter pass (statement = Lean theorem).
+32. Duplicates: Leung-Schmidt becomes a remark next to the inertia theorem in section 3; Arasu-Ma folds into the signed Arasu-Ma theorem; each result stated once.
+
 Questions for Gordon: scratch/p2-notes.md (git-ignored) (the user decides whether anything is sent).
