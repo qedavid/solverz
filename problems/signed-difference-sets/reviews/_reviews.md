@@ -110,3 +110,4 @@ The refuter's reports that statuses here rest on, oldest first.
 | [R104](R104.md) | Literature on C12's NL family | UNCLEAR (open from m = 7; m = 6 is Kohnert 2007, m = 3, 4 Calderbank–Kantor) | 2026-11-27 |
 | [R105](R105.md) | C104–C107 (IndexQ, IndexQSign, IndexQSplit, OneZero; 90 open rows) | SURVIVES all four; C107's content is known (Delsarte–Goethals–Seidel 1971 Thm 2.1 + Arasu–Jungnickel–Ma–Pott 1994) | 2026-11-28 |
 | [R106](R106.md) | E1, E2, E4 and the slice lemma over Z[ζ_h] (theorems-beyond survey) | REFUTED (energy rule and E1's near-Butson clause as stated, v = p); S_h SURVIVES; E1 Butson part true but not ours; E2 SURVIVES, reach overstated; E4 FLAWED (vacuous) | 2026-11-28 |
+| [R107](R107.md) | Literature: Leung–Ma–Schmidt 2009 Thm 1.3 (i), (ii) | STILL OPEN | 2026-11-28 |
