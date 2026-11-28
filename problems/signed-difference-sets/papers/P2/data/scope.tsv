@@ -1,0 +1,65 @@
+label	verdict	difference
+lem:square	as stated	—
+lem:translate	as stated	—
+lem:contraction	as stated	—
+thm:turyn	special form	only the first congruence (IsSDS.contract_congr_pow, H nontrivial); |H|a(h) ≡ s has no own lemma
+thm:ma	special form	MaRule only says: no SDS when 2c < p^b; dvd_lam_mul_of_ma only p ∣ λc. Quotient Z_{rp} x K with hypothesis CycloFacts p r (proved per (p,r) by a polynomial certificate MaCert), not Z_{p^j} in general; the decomposition p^b X1 + P X2 and a(h+u) ≡ a(h) are not stated
+thm:modq	as stated	q need not be prime in Lean (CharP K q)
+thm:selfconjvalue	special form	per class of characters of order d through a hom table (HomOK), the decomposition condition as DecompTD; values as class vectors tvF = ±m·ram
+thm:descent	special form	m must be a prime power q^j with q self-conjugate on H and q ∤ |H| (this supplies the congruence); 'values within m of b' replaced by a box condition on every y with |y| ≤ c, y ≡ b; extra m ∣ s-|H|b; conclusion HasSDS H k' λ' with λ' fixed by m²λ' = λc+|H|b²-2bs
+thm:mcfarland	special form	only for D an SDS (values 0,±1), not any D in Z[G] with DD^(-1) ≡ n mod G; conclusion is the common fixed translate (stronger part of the paper's remark). C15 adds n squarefree
+thm:exempt	special form	extra hypothesis for each dropped prime: p^(2j) ∥ n (SelfConjEven); not_hasSDS_sc_exempt is a kill rule on (Z_p x Z_p) x Z_r with a search (SearchOK)
+thm:partial	special form	translate fixed by t under PointMass G m L and the bound c²|G| − 2cs + μ < n1(L+1) in place of S = ±m[g]; S ∈ Z[H], SS^(-1) = m² not stated
+thm:fbound	as stated	_of_chain with DescentChain = the paper's chain (p² ∣ d, p odd or 8 ∣ d, rad m ∣ d/p, unit t ≡ 1+d/p mod d and ≡ q^e mod m/q^a); extra n > 0, m > 1. _of_descent is the one-step odd-p case
+thm:kronecker	as stated	extra n > 0
+thm:leungschmidt	special form	Thms A, B are not in Lean in general; only two consequences: no integer f on Z_pe with autocorrelation p[g=0]+μ given an inertia element, and the confinement bound
+thm:ils	special form	r = 2 for D itself (Tomography.sum_contract_lines); general r as an incidence identity with the incidence counts of the forms as a hypothesis (TomographyFlat.sum_contract_flat)
+thm:tan	special form	only cyclic quotients Z_m with ε the projection onto the p-part: m = pr (r prime, channel order p) or m = p·p^b·w (channel order p^(b+1)); stated on the contraction F(Tx) = ±F(x-k') + periodic; XX^(-1) = n not stated; the rest are kill rules / searches
+thm:arasuma	special form	under the per-row certificate A1Base: X0 and A on Z_w with |X0| ≤ 2, autocorrelation n[g=0], pΣA² + 2ΣAX0 = λ; the form D = X0 + PA1 of the translate not stated
+thm:wilbrink	as stated	wilbrink_two literal; w2qRow is the quotient form as a row check
+thm:pds	special form	part 1 as stated (IsPDS.isSDS_minusZero); part 2 (λ'−μ = −1, P−(G−P−[0])) is not in Lean
+thm:parity	special form	at least once, not an odd number of times (IsSDS.exists_zeros_of_parity); d(d−1) ≥ v−1 as a kill rule; the planar case not stated
+thm:planar	special form	stated for the zero set of an SDS with v odd and λ even, not for any planar difference set; gcd(v, d-1) = 1 explicit (automatic when v = d²-d+1); order dividing 3
+thm:complement	as stated	—
+thm:twotorsion	as stated	V = Fin 4 → ZMod 2 embedded by an injective hom
+thm:pdsconverse	special form	E = −E (e_neg) and the PDS count e(g) + N(g) = μ (e_add_N); that G−E−[0] is a PDS and D is Theorem pds(2)'s set are not stated
+cor:fullweight	as stated	(2): Lean needs only exponent dividing 27 with an element of order ≥ 9 (stronger)
+prop:box	special form	kill rule: no SDS when BoxOk fails for both signs s' = ±s and every residue t0; the bound S2 ≤ (ℓ+u)S1 - Nℓu sits inside BoxOk
+thm:rigid	as stated	second sentence extra |H| ≥ 2
+thm:halving	special form	the halved demands only on Z_{2r} × K with CycloFacts 2 r (Halving.exists_halved); c = 1: halved SDS (hasSDS_half_of_parity); the (Z,T) split only via the C37 pair check
+ex:n464	as stated	—
+thm:edge	special form	Z_{2r} × K with CycloFacts 2 r (proved per r by a certificate), not every j
+cor:edgeblocks	special form	kill form of the bound (EdgeBlocks.not_hasSDS_of_blocks), CycloFacts 2 r per r; the vanishing on m cosets not stated
+thm:rulee	special form	first sentence only (RuleE.even_contract); a/2 = b + εm[h0] not stated
+thm:defect	checker	integer weights passing typesOk = true with negative total (Farkas certificate); Σδ(C) = (p-1)n and the gap are not stated
+thm:block	special form	for a class Cls with CycloFacts p r (proved per (p,r) by a certificate), not every r
+thm:smallexp	special form	kill rules only (no SDS when the decomposition is impossible: explicit test / GaussKills / EisKills); in (1) n = m² is a hypothesis, not a conclusion
+thm:sylow	special form	kill rules (contrapositive); exponent via q with 2(qφ+1) ≤ eφ, φ = (p-1)r (gives ⌈e/2⌉ at best); extra hypothesis hcert (CycloFacts-type ring fact, proved per case); in (2) n = m² is a hypothesis
+thm:cube	special form	hypotheses in the form 'every A,B with A²-AB+B² = n has CubeIn x (3^j u) A B' and 3^r < 3·9^(r-j) (i.e. r ≥ 2j gives False) instead of n = pm², p ≡ 1 (3), m's primes ≡ 2 (3), w = v_3(ab(a-b))
+lem:pointmass	as stated	c = 1, L = 0 (RM.pointMass_zero); n1 ∣ W as n1 ∣ W(g) for all g
+thm:defectmult	special form	concludes some SDS with the same parameters fixed by t (a translate of ±D, not stated as such); extra m > 0
+thm:ramified	special form	first sentence as stated (RM.pow_dvd_cross_ram); second: exists_multiplier_of_dvd takes n1 ∣ W as a hypothesis, the r^e part has no own lemma; rows via RMHyps
+prop:fibreres	checker	resSearch = true for s and -s, OrderOK; the congruence and the inequality are not stated
+prop:crosslink	checker	row predicate LinkRow; the congruence is not stated
+prop:ruleq	as stated	M given as a list of multipliers fixing D
+thm:periodpair	special form	only the nonexistence conclusion via PairKills (Q3a/Q3b) under class-count hypotheses hM, hM'; general r with three classes, not r ∈ {7,11}; the norm identities are not stated
+thm:unram	as stated	extra m > 1, n ≠ 0
+thm:confinement	special form	the conditions on t enter as identities for T = t − 1 (T² = pT = T(m/p) = 0, Tb0 = m/p, generation); values in {0, ±1}
+thm:intchannel	special form	the conditions on t enter as hypotheses (t fixes V, its powers carry w onto U∖0); values in {0, ±1}
+thm:inertia	special form	needs the inertia element t and w as hypotheses (they exist by CRT, not proved in Lean); the SDS consequence not stated
+thm:tomosq	special form	p ∣ s is not stated: s = pq is a hypothesis
+thm:lineblocks	special form	classes and bracket identity as hypotheses, CycloFacts q 1 (LineBlocks.IsSDS.fibreTypes); Δ_c = t + ε[c = c0] via FibreBlock.IsSDS.rigid_fibres
+thm:z3z3	checker	excluded(...) = true on the parameters plus MapOk/SurjCert; the three relations are not stated
+prop:ownership	checker	kill rules with certificates SupportCert, LocalOk; |S_j| ≤ n' and the difference property are not stated
+thm:signedam	special form	under the per-row certificate A1Base; the translate's form f(i,y) = A(y) not stated; λ ≥ 2n − 2w via ArasuMa.two_mul_sub_le
+thm:dichotomy	as stated	extra r ∤ n, n > 0; p² ∣ n is CentreDichotomy.sq_dvd_of_const_mod
+prop:twoadic	special form	extra hypothesis r ∤ b; channel autocorrelations not stated
+prop:spike	special form	the sign condition as spikeOK = true; extra multiplier hypotheses
+thm:slice	as stated	—
+cor:ruleP	as stated	—
+cor:ruleW	as stated	—
+thm:ruleR	as stated	—
+ex:pds	as stated	—
+thm:rdsminus	as stated	—
+thm:rdscomb	as stated	—
+thm:cw195	as stated	—
