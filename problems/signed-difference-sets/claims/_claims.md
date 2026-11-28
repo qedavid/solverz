@@ -105,3 +105,7 @@
 | [C101](C101.md) | Fibre residues under a defect multiplier | C3, C65 | verified | `false_of_resSearch_fixed` | — |
 | [C102](C102.md) | The join of the contraction and an order-2 channel for \|U\| = 2 | C3, C10, C53 | verified | `not_hasSDS_of_join1Row` | — |
 | [C103](C103.md) | Contraction, then lift: an exhaustive search organised by a quotient | C1, C2, C3, C4 | verified | `not_hasSDS_of_lift` | — |
+| [C104](C104.md) | IndexQ: 2n ≤ 4·#{x : t x ≠ x + p₀ ∀ t ∈ T} for a multiplier-fixed SDS (forced zeros at one shift) | C2, C9 | verified | `IndexQ.not_hasSDS_of_forcedRow` | — |
+| [C105](C105.md) | IndexQSign: 2n ≤ #free + 3(k − s), the forced-zero count with minus points | C1, C2, C9, C104 | proved (not in the root) | `IndexQ.not_hasSDS_of_forcedSignRow` | — |
+| [C106](C106.md) | IndexQSplit: w = D − D(· + p), 2p = 0, on a complement has \|W\| ≤ 2, autocorrelation nδ; split search on L × K | C2, C9, C104 | proved (not in the root) | `IndexQSplit.false_of_splitCheck`, `IndexQRows.not_hasSDS_z140` | — |
+| [C107](C107.md) | OneZero: an SDS (v, v − 1, λ) with n ≡ 1 (mod 4) has s = 0, or n = m² with m \| s | C1, C2, C48 | proved (not in the root) | `IsSDS.sum_eq_zero_or`, `OneZero.not_hasSDS_of_oneZeroRow` | — |
