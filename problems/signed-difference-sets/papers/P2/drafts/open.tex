@@ -1,0 +1,182 @@
+% Draft (decisions 16, 5d, 19, 27 of revision.md): replaces sections/open.tex.
+% Numbers: drafts/numbers_open.py -> build/numbers_open.tex (to be merged into numbers.py; then drop the \input below).
+% \opentype{<type>}{<field>} reads a keyed macro of numbers_open.py, as \zrows does; move the definition to main.tex.
+\input{build/numbers_open}
+\providecommand{\opentype}[2]{\csname opentype#1#2\endcsname}
+
+\section{Open cases}\label{sec:open}
+
+After this paper \stillOpen{} cases of~\cite{gordon-db} remain open. All have $v<500$; by order they are distributed as follows.
+
+\begin{center}\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+$v$ & $<100$ & $100$--$199$ & $200$--$299$ & $300$--$399$ & $400$--$499$\\
+\midrule
+open cases & \openBandA & \openBandB & \openBandC & \openBandD & \openBandE\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\openNonCyclic{} of them are in non-cyclic groups and \openCyclic{} in cyclic groups; in \openSquare{} the order $n = k-\lambda$ is a square. The
+smallest are \openSmallest.
+
+\todo{decision 17: \openRuleFires{} of these cases are ruled out by our implementation of a criterion that Lean proves, and \openLeanOutside{} more
+have a Lean case file that is not yet in the library; once these are built they leave this section and every count here changes.}
+
+\subsection{Why they are open}\label{sec:open-why}
+
+We sort the open cases by the first hypothesis of our tools that fails. The first split is $\gcd(v,n)$: McFarland's theorem
+(Theorem~\ref{thm:mcfarland}) needs $\gcd(v,n)=1$, which holds in \openCoprime{} of the cases and fails in \openGcd. Table~\ref{tab:opentypes}
+lists the types, the smallest case of each, and what our searches (Section~\ref{sec:open-search}) found.
+
+\begin{table}[ht]\small
+\caption{The open cases by type. E: an exhaustive computer search finds none; not checked in Lean. N: our search found none, but we have no
+proof that none exists.}\label{tab:opentypes}
+\begin{tabular}{@{}lrlrr@{}}
+\toprule
+Type & Cases & Smallest case & E & N\\
+\midrule
+\multicolumn{5}{@{}l}{$\gcd(v,n) = 1$}\\
+\quad trivial multiplier group & \opentype{TrivialMult}{cases} & \opentype{TrivialMult}{smallest} & \opentype{TrivialMult}{exh} & \opentype{TrivialMult}{noproof}\\
+\quad no self-conjugate prime & \opentype{NoSelfConj}{cases} & \opentype{NoSelfConj}{smallest} & \opentype{NoSelfConj}{exh} & \opentype{NoSelfConj}{noproof}\\
+\quad self-conjugate primes, even exponents & \opentype{SelfConjEven}{cases} & \opentype{SelfConjEven}{smallest} & \opentype{SelfConjEven}{exh} & \opentype{SelfConjEven}{noproof}\\
+\multicolumn{5}{@{}l}{$\gcd(v,n) > 1$; $p$ a prime dividing both, $p^e\,\|\,n$}\\
+\quad two primes divide $\gcd(v,n)$ & \opentype{TwoPrimes}{cases} & \opentype{TwoPrimes}{smallest} & \opentype{TwoPrimes}{exh} & \opentype{TwoPrimes}{noproof}\\
+\quad $e = 1$ & \opentype{PSimple}{cases} & \opentype{PSimple}{smallest} & \opentype{PSimple}{exh} & \opentype{PSimple}{noproof}\\
+\quad $e = 2$, Sylow $p$-subgroup cyclic & \opentype{PSquareCyclic}{cases} & \opentype{PSquareCyclic}{smallest} & \opentype{PSquareCyclic}{exh} & \opentype{PSquareCyclic}{noproof}\\
+\quad $e = 2$, Sylow $p$-subgroup not cyclic & \opentype{PSquareRank}{cases} & \opentype{PSquareRank}{smallest} & \opentype{PSquareRank}{exh} & \opentype{PSquareRank}{noproof}\\
+\quad $e\ge 4$ even & \opentype{PHighEven}{cases} & \opentype{PHighEven}{smallest} & \opentype{PHighEven}{exh} & \opentype{PHighEven}{noproof}\\
+\quad $e\ge 3$ odd & \opentype{PHighOdd}{cases} & \opentype{PHighOdd}{smallest} & \opentype{PHighOdd}{exh} & \opentype{PHighOdd}{noproof}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsubsection*{Coprime cases}
+If $\gcd(v,n) = 1$, Theorem~\ref{thm:mcfarland} makes every $t$ in $M = \bigcap_{q\mid n}\langle q\rangle\le(\mathbb{Z}/e\mathbb{Z})^\times$,
+$e = \exp G$, a multiplier, and one translate of $D$ is fixed by all of $M$; a search may then run over functions constant on the $M$-orbits.
+The other tools for these cases need a self-conjugate prime (Theorem~\ref{thm:turyn}, Proposition~\ref{prop:box}, Theorem~\ref{thm:rigid}).
+\begin{itemize}
+\item \emph{Trivial multiplier group.} $M = \{1\}$: in \openTrivialMultFixed{} cases some prime $q\mid n$ has $q\equiv 1\pmod e$, in the other
+  \openTrivialMultMeet{} the groups $\langle q\rangle$ meet only in $1$. Every orbit search then runs on all of $G$ (median order
+  \opentype{TrivialMult}{orbits}).
+\item \emph{No self-conjugate prime.} $M\neq\{1\}$, but no prime divisor of $n$ is self-conjugate modulo a divisor $w>2$ of $e$, so the
+  self-conjugacy results give no condition. What is left is a search over the $M$-orbits (median number of orbits \opentype{NoSelfConj}{orbits}).
+\item \emph{Self-conjugate primes with even exponents.} Some prime divisor of $n$ is self-conjugate modulo a divisor $w>2$ of $e$, but each such
+  prime divides $n$ to an even power, so the congruences of Theorem~\ref{thm:turyn} can be met and the image on the self-conjugate quotient
+  exists; lifting it to $G$ is a search (median \opentype{SelfConjEven}{orbits} orbits). An odd power is excluded by the argument behind
+  Theorem~\ref{thm:turyn}, and no open case has one.
+\end{itemize}
+
+\subsubsection*{Cases with $\gcd(v,n)>1$}
+If a prime $p$ divides both $v$ and $n$, no multiplier theorem applies to $G$ itself. Theorem~\ref{thm:mcfarland} still applies to the
+contraction to $G/U$, where $U$ is the product of the Sylow subgroups of $G$ at the primes dividing $\gcd(v,n)$, since $\gcd(|G/U|,n) = 1$; it
+gives a nontrivial multiplier there in \openGcdQuotientMult{} of these cases, but the open part is the lift from $G/U$ to $G$. The $p$-local
+tools (Ma's lemma, Theorem~\ref{thm:ma}, and what is built on it in Section~\ref{sec:res-ma}; the $p$-group quotients of
+Section~\ref{sec:res-pgroup}; the lines of Section~\ref{sec:res-lines}) need the $p$-part of $n$ to be large against the Sylow
+$p$-subgroup. With $p^e\,\|\,n$:
+\begin{itemize}
+\item \emph{Two primes divide $\gcd(v,n)$.} Each prime leaves $G$ without a multiplier theorem, and the $p$-local results, which treat one
+  prime at a time, do not decide these cases.
+\item \emph{$e = 1$.} Ma's lemma needs $p^2\mid n$ and says nothing. These are the cases that the results of Section~\ref{sec:res-slice}, made
+  for a prime dividing $n$ once, leave open.
+\item \emph{$e = 2$, Sylow $p$-subgroup cyclic.} Ma's lemma gives its weakest conclusion, congruences modulo $p$ on a single chain of cyclic
+  quotients.
+\item \emph{$e = 2$, Sylow $p$-subgroup not cyclic.} Again only congruences modulo $p$, now on many cyclic quotients; the line results apply
+  wherever $G$ maps onto $\mathbb{Z}_p\times\mathbb{Z}_p$, but do not decide these cases.
+\item \emph{$e\ge4$ even} and \emph{$e\ge3$ odd.} Ma's lemma gives congruences modulo $p^{\lfloor e/2\rfloor}$; on these cases they have
+  solutions, and so do the conditions built on them.
+\end{itemize}
+
+\subsection{Searches on the open cases}\label{sec:open-search}
+
+Our searches (Section~\ref{sec:method}) ran on \openSearched{} of the open cases, among them all \openCoprime{} with $\gcd(v,n) = 1$. We count a
+search that finds no set as a computer proof of nonexistence only if it is complete, runs in exact arithmetic (or its floating-point run was
+repeated in exact arithmetic by an independent program on the same case), and every reduction it uses is a Lean theorem, a published result or
+was examined in a recorded independent review. Each case gets one of two labels:
+\begin{description}
+\item[E] an exhaustive computer search finds none; not checked in Lean;
+\item[N] our search found none, but we have no proof that none exists.
+\end{description}
+No case of either kind counts as settled in this paper. % decision 27: the E cases stay computation
+
+\begin{center}\small
+\begin{tabular}{@{}lp{0.55\textwidth}rr@{}}
+\toprule
+Label & Outcome & Cases & $\gcd(v,n)=1$\\
+\midrule
+E & a search with the properties above finds none & \openSearchExh & \openSearchExhCoprime\\
+N & a complete search finds none, but in floating point only or with a reduction not checked & \openSearchNoProof & \openSearchNoProofCoprime\\
+N & searches stopped at a time or node limit, or searches for a set that found none & \openSearchCut & \openSearchCutCoprime\\
+-- & not searched & \openSearchNever & \openSearchNeverCoprime\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+For the cases labelled E we estimated the kernel time a Lean certificate of the search would need: at most \openCertSmallHours~hour for
+\openExhCertSmall{} cases, up to \openCertLargeHours~hours for \openExhCertMid, more than \openCertLargeHours~hours for \openExhCertLarge{}
+(certificate too large), not measured for \openExhCertUnmeasured. We have not built these certificates. Every search and its label, per case, is
+in the repository~\repo{} (\texttt{papers/P2/data/open/}).
+
+\subsection{A worked case}\label{sec:open-worked}
+
+The smallest open case, $(\wkV,\wkK,\wkLam)$ in $G = \wkGroup$, shows where each tool stops. Here $n = \wkN$ is prime and
+$s^2 = n+\lambda v = \wkSsq$, so $s = \pm\wkS$; for $s = \wkS$ the set has \wkPlus{} entries $+1$ and \wkMinus{} entries $-1$. The exponent of $G$
+is $e = \wkExp$, and $\gcd(v,n) = 1$.
+
+\emph{Multipliers.} Since $\wkN\equiv1\pmod{\wkExp}$, the group $M$ of Theorem~\ref{thm:mcfarland} is trivial, and every orbit search runs on
+all \wkOrbits{} elements of $G$.
+
+\emph{Self-conjugacy.} For the same reason $\langle\wkN\rangle$ is trivial modulo \wkDivisors: $\wkN$ is self-conjugate modulo no divisor
+$w>2$ of $e$, and it splits completely in $\mathbb{Q}(\zeta_{\wkExp})$, into \wkSplit{} prime ideals. Theorem~\ref{thm:turyn},
+Proposition~\ref{prop:box} and Theorem~\ref{thm:rigid} need a self-conjugate prime, and Theorem~\ref{thm:selfconjvalue} needs $n$ to be a square;
+none applies.
+
+\emph{$p$-local tools.} Ma's lemma and the results of Sections~\ref{sec:res-ma} and~\ref{sec:res-slice} need a prime dividing both $v$ and $n$;
+there is none. Wilbrink's theorem (Theorem~\ref{thm:wilbrink}) needs $n\equiv2\pmod4$, and the quotients of exponent $2$ and $4$ of
+Theorem~\ref{thm:smallexp} need $v$ even.
+
+\emph{Quotients.} Integer vectors with the properties of Lemma~\ref{lem:contraction} exist on every quotient we enumerated: \wkImgThree{} on
+$\wkQuotThree$ (fibres of size \wkFibThree; for instance $\wkExThree$), \wkImgFive{} on $\wkQuotFive$ (fibres of size \wkFibFive) and
+\wkImgNine{} on $\wkQuotNine$ (fibres of size \wkFibNine). The line identity of Theorem~\ref{thm:ils} on
+$\wkQuotNine$ holds for the line images of any of them, so it cannot exclude the case either. Our implementations of the
+criteria of Table~\ref{tab:reach}, run on this case, find no contradiction.
+
+\emph{Searches on $G$.} What is left is a search on $G$ itself. The exhaustive search that settles the smallest cases (a contraction followed by a
+coset-by-coset lift, Section~\ref{sec:method}) has not finished at this order without a multiplier to reduce it. A search through the
+mod-$\wkN$ branch tree of Theorem~\ref{thm:modq} with lattice closing was stopped \wkCutRuns{} times at its time limit, the longest run after
+\wkCutSeconds~s and $\wkCutNodes$ nodes. The same engine with a spectral metric ($\wkMetricNodes$ nodes), and a spectral decision over all
+quotients of $G$ in the manner of Baumert (\wkSpecLattices{} lattices of rank \wkSpecRank, \wkSpecSeconds~s), both report none, but both in
+floating point and neither repeated in exact arithmetic: our search found none, but we have no proof that none exists. A Lean certificate along
+the spectral route would need about \wkCertHours~hours of kernel time, but the spectral decision is a Lean theorem only on cyclic groups, and
+$G$ is not cyclic. Its twin $(\wkV,\wkTwinK,\wkTwinLam)$, in the same group and with the same $n$, has the same multiplier and self-conjugacy
+structure and is open as well.
+
+\subsection{An open existence question}\label{sec:open-nl}
+
+Theorem~\ref{thm:pds} gives a signed difference set with parameters
+$\bigl(n^2,\ (n+1)(n/2+1)+1,\ (n/2+1)(n/2+2)\bigr)$, $n = 2^m$, from a partial difference set of negative Latin square type $NL_n(n/2+1)$ in
+$\mathbb{Z}_2^{2m}$. Such partial difference sets are known for $m = 3$ and $m = 4$ (Calderbank and Kantor~\cite{calderbank-kantor}: the
+hyperoval, and cyclotomic classes of $\mathrm{GF}(256)$; Lean checks the two resulting signed difference sets), for $m = 5$ (Dissett's search,
+as tabulated by Kohnert~\cite{kohnert}) and for $m = 6$ (Kohnert's search~\cite[Table~5]{kohnert}, as the complementary $NL_{64}(30)$). For
+$m = 6$ we also have a set of our own, a union of norm classes of $\mathrm{GF}(2^{12})$, which Lean checks (\lean{O33.hasSDS}); whether it is
+equivalent to Kohnert's is unknown. We know of no member for $m\ge7$, no construction covering infinitely many $m$, and no nonexistence result;
+the general constructions of these partial difference sets that we checked reach these parameters only for $m\le4$. % C11, C12
+
+% ---------------------------------------------------------------------------------------------------------------------------
+% FOR THE DISCUSSION SECTION (decision 16): open problems arising. Not part of this section; move when the discussion exists.
+% ---------------------------------------------------------------------------------------------------------------------------
+\subsection*{Open problems}
+	odo{move to the discussion section}
+\begin{enumerate}
+\item A multiplier theorem for signed difference sets when two primes divide $\gcd(v,n)$, or a criterion that combines the $p$-local
+  conditions of two primes; this is the largest type of open case.
+\item A criterion that reads $D$ on $G$ itself when the multiplier group is trivial and no prime of $n$ is self-conjugate, as for
+  $(\wkV,\wkK,\wkLam)$: a lift from a quotient to $G$ with a certificate Lean's kernel can check at orders beyond the smallest cases.
+\item The spectral decision on non-cyclic groups as a Lean theorem, in exact arithmetic; it would turn the cheapest floating-point searches of
+  Section~\ref{sec:open-search} into checkable certificates.
+\item Smaller certificates for exhaustive searches, so that the cases labelled E whose estimated kernel time is large can be checked.
+\item Conditions modulo $p$ that go beyond Ma's lemma when $p^2\,\|\,n$ and the Sylow $p$-subgroup is not cyclic.
+\item For $m\ge7$, does $\mathbb{Z}_2^{2m}$ contain a partial difference set of type $NL_{2^m}(2^{m-1}+1)$? Is the $m = 6$ set above
+  equivalent to Kohnert's?
+\end{enumerate}
