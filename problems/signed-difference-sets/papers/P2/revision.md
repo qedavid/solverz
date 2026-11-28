@@ -62,6 +62,7 @@ Point 22 targets (the user, after the survey and the broad search): stage 2 runs
 - F22: 1-2 sentences in the method section (decision 24); the full account in the later AI/method write-up; not in the intro.
 - F23: statistics in the method section; one discussion sentence (for part of the open cases certificate size, not a missing idea, is the limit); not in the intro.
 - F24: as decision 30 (one remark on the slice lemma over Z[zeta_h], crediting the public Butson result).
+- F25 (corrected: H0 is NOT proved): one sentence in the problems list (a general form of our spike rule would imply case (i) of Leung-Ma-Schmidt 2009 Thm 1.3, an open case of Lander's conjecture; we prove only restricted forms). Lander case on the main candidates list (own/lander-lms-2009).
 - F1: intro, half a sentence inside the 'what carries over' message (F3), Hall as the example; discussion: the examples and the lambda = 0 product; a result once its Lean check passes.
 
 29. (2026-11-28, the user) The 87 open cases settled by C104-C106 (R105 SURVIVES) approved as new Solutions (one Z per criterion), the 3 C107 cases as corrections (literature: Delsarte-Goethals-Seidel 1971, Arasu-Jungnickel-Ma-Pott 1994); integrated (root import, instances.csv, solutions.md, corrections.md) after the build chain finishes. The doubling construction gets a general Lean theorem (agent, scratch/doubling/); the user allows agents again.
