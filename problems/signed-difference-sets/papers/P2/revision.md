@@ -59,6 +59,7 @@ Point 22 targets (the user, after the survey and the broad search): stage 2 runs
 - F19: section 7 as drafted (both search labels, the worked case); half a sentence inside F10's intro sentence.
 - F20: the agreement (Gordon's independent update decided 105 of our cases, agrees on all) in the intro flow table and caption; the 14 + 1 corrections plus the 3 OneZero ones in their own subsection.
 - F21: one precise intro sentence (every case and set a Lean theorem; N criteria as stated, the rest in the certificates' form with reviewed paper proofs; every theorem printed as Lean proves it), counts from data; the abstract's 'formally verified' refers to the results; details in the method section and the appendix column.
+- F22: 1-2 sentences in the method section (decision 24); the full account in the later AI/method write-up; not in the intro.
 - F1: intro, half a sentence inside the 'what carries over' message (F3), Hall as the example; discussion: the examples and the lambda = 0 product; a result once its Lean check passes.
 
 29. (2026-11-28, the user) The 87 open cases settled by C104-C106 (R105 SURVIVES) approved as new Solutions (one Z per criterion), the 3 C107 cases as corrections (literature: Delsarte-Goethals-Seidel 1971, Arasu-Jungnickel-Ma-Pott 1994); integrated (root import, instances.csv, solutions.md, corrections.md) after the build chain finishes. The doubling construction gets a general Lean theorem (agent, scratch/doubling/); the user allows agents again.
