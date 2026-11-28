@@ -73,4 +73,6 @@ Point 22 targets (the user, after the survey and the broad search): stage 2 runs
 
 33. (2026-11-28) Section 2's vague 'divides the contraction to H/P by p^b' sentence becomes a pointer; the divided contraction is stated precisely in section 3 with its Lean theorem and exact credits (Ma-Schmidt Lemma 2.3, Arasu-Ma Prop. 2.3/Thm. 3.11, Arasu's reduction Thm. 4 for p = 2, c = 1).
 
+34. (2026-11-28) Section 2: Ma's lemma drops condition (C) once General (cyclo_cert) is imported; Fbound and Kronecker state Lean's n > 0; the McFarland remark cites the integer-form Lean theorem exists_translate_fixed_of_autocorr'; the inertia part of Leung-Schmidt cites General.no_autocorr_inertia (with the import). McFarland's descent: wording pending the user's question on a stronger Lean proof.
+
 Questions for Gordon: scratch/p2-notes.md (git-ignored) (the user decides whether anything is sent).
