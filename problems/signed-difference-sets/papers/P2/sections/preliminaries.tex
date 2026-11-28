@@ -85,11 +85,11 @@ theorem~\cite[Thm.~4]{arasu98}. % C28, C29, C34, C36, C63
 The cyclic factor $\mathbb{Z}_{p^j}$ in Theorem~\ref{thm:ma} cannot be replaced by a non-cyclic $p$-group: Ma's lemma
 needs a cyclic Sylow $p$-subgroup~\cite[Lemma~5.2]{ma-thesis}, \cite[Result~2.7]{tan}, and this cannot be dropped for signed
 difference sets. The signed difference set $D$ with parameters $(9,8,-1)$ on $\mathbb{Z}_3^2$ with rows $(-1,-1,1)$,
-$(-1,-1,1)$, $(1,1,0)$ (\lean{Tests.sds981}\todo{named theorem}) has $\chi(D) = \pm3\omega^i$ for every $\chi\neq\chi_0$, so
+$(-1,-1,1)$, $(1,1,0)$ (\lean{Tests.sds981\_isSDS}) has $\chi(D) = \pm3\omega^i$ for every $\chi\neq\chi_0$, so
 $3\mid\chi(D)$; yet for each of the four subgroups $P$ of order $3$, every coset of $P$ carries values of $D$ that are not
 congruent modulo $3$. A form $D = 3X_1+PX_2$ would make $D$ constant on the cosets of $P$, since $|D(x)-D(y)|\le 2$, and then
 $\chi(D) = 0$ for the characters nontrivial on $P$. In general, applying Theorem~\ref{thm:ma} with the whole Sylow subgroup $S$
-in place of $\mathbb{Z}_{p^j}$ would rule out every case with $p^b > 2v/(|S|\,|K|)$, among them \todo{macro from numbers.py}
+in place of $\mathbb{Z}_{p^j}$ would rule out every case with $p^b > 2v/(|S|\,|K|)$, among them \noLossExists{}
 cases that have a set. The published form for non-cyclic Sylow subgroups, by Ma and Schmidt~\cite[Lemma~3.2]{ma-schmidt}
 (see~\cite[Lemma~4.2]{schmidt-jaco}), needs divisibility by $|S|/\exp S$ and a set $D\ge 0$, and the non-cyclic exponent
 bounds built on it or on the $\pm1$ array $G-2D$ of a Hadamard difference set do not apply to signed difference sets.

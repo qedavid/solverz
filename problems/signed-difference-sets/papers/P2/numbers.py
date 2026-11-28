@@ -11,6 +11,7 @@ from pathlib import Path
 PROBLEM = Path(__file__).resolve().parents[2]
 BASELINE = "signed-difference-sets/p2-baseline"  # git tag of the data the paper reports
 BUILD = Path(__file__).parent / "build"
+NOLOSS = Path(__file__).parent / "data" / "noloss"  # the no-loss Ma test (D14x), reused unchanged
 GORDON_UPDATE = Path(__file__).parent / "data" / "gordon-0363d5b.tsv"  # our Solution rows Gordon's 0363d5b decided (working file: not in BASELINE yet)
 OPEN_IN_SOURCE = "Open"
 HE_WU_MARKS = ("He-Wu", "He–Wu")
@@ -74,6 +75,15 @@ def main() -> None:
     out += [macro("gordonDecided", fmt(len(decided))),
             macro("gordonDecidedNone", fmt(decided_status[NONE])),
             macro("gordonDecidedExists", fmt(decided_status[EXISTS]))]
+    # cases with a set that a non-cyclic Ma lemma without loss would wrongly exclude (section 2, the remark after Ma's lemma)
+    import sys
+    sys.path.insert(0, str(NOLOSS))
+    from noloss import KEY, analyse
+    def noloss_fires(r):
+        m = KEY.match(r["key"])
+        v, k, lam = map(int, m.group(1, 2, 3))
+        return max((x[7] for x in analyse(v, k, lam, list(map(int, m.group(4).split(","))))), default=0.0) > 1
+    out.append(macro("noLossExists", fmt(sum(1 for r in rows if r["status"] == EXISTS and noloss_fires(r)))))
     # rows per Solution and per Lean row module (the second component of the Lean name), our rows only
     out += [keyed("zrows", z, fmt(c)) for z, c in sorted(Counter(r["solution"] for r in ours).items())]
     modules = Counter(r["lean"].split(".")[1] for r in ours if r["lean"].count(".") >= 2)
