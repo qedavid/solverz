@@ -1,0 +1,106 @@
+% Draft (2026-11-28): the short Method section of P2 (revision decisions 11, 20, 24, 26). Replaces sections/method.tex;
+% its Searches subsection and Table tab:tests move to the appendix (see drafts/method-notes.md). Macros: numbers.py and
+% drafts/numbers_method.py (to be merged into numbers.py).
+\section{Verification}\label{sec:method}
+
+Every case this paper counts as settled, and every statement such a case rests on, is checked by the Lean~4 proof
+assistant~\cite{lean4} with its library Mathlib~\cite{mathlib}. This section says what exactly is proved in Lean and what is only
+computed, how one case is certified, how the case statements are tied to the database~\cite{gordon-db}, and how large the check is.
+
+\subsection{What Lean proves, and what is only computed}
+
+\emph{Definitions.} The statement file of the library defines \lean{IsSDS} and \lean{HasSDS} as in Section~\ref{sec:intro}: a map
+$D\colon G\to\{0,\pm1\}$ with exactly $k$ nonzero values and $\sum_x D(x)D(x+g)=\lambda$ for every $g\neq0$. A case of the database,
+with key $(v,k,\lambda)$ and invariant factors $m_1,\dots,m_r$, is read in the group \lean{Grp ms} of the list \lean{ms} of these
+factors, a reducible definition that unfolds to $\mathbb{Z}_{m_1}\times\dots\times\mathbb{Z}_{m_r}$.
+
+\emph{Cases and sets.} Each of the \ourRows{} cases we settle is a Lean theorem without hypotheses: \lean{¬~HasSDS~G~k~λ} for the
+\ourNone{} cases without a set, such as \lean{¬ HasSDS (ZMod 2 × ZMod 188) 304 108}, and \lean{HasSDS~G~k~λ} for the \ourExists{}
+with one. For a set, the proof names the function $D$ and the kernel evaluates the definition on it.
+
+\emph{Criteria.} Of the \scopeStatements{} numbered statements, \scopeAsStated{} are Lean theorems as stated (up to harmless extra
+hypotheses such as $n>0$), \scopeSpecial{} are in Lean in a special form (a narrower class of groups, a fact about the case or a
+certificate as hypothesis, or only the nonexistence consequence), and \scopeChecker{} only as the soundness of a check on a case's
+data; the last column of the table in Appendix~\ref{app:lean} gives the form for each, and the repository states each difference.
+Of the \scopeKnown{} known results of Section~\ref{sec:prelim}, \scopeKnownAsStated{} are formalized as stated. Each statement
+of this paper is printed in the form Lean proves; where a more general version holds, it follows as a remark with a proof on paper,
+and no case uses it.
+
+\emph{Computed only.} Not checked in Lean, and not counted as settled: the reach of each criterion (Table~\ref{tab:reach}), computed
+by scripts that re-implement the \reachCriteria{} criteria and were validated by reproducing every case each criterion settles in
+Lean and by never firing on a case with a known set; the searches on open cases, labelled in Section~\ref{sec:open} as a complete
+search or not; the statistics on the structure of the known sets; and the way a set was found.
+
+\emph{Axioms.} Every theorem behind a settled case depends only on the axioms \lean{propext}, \lean{Classical.choice} and
+\lean{Quot.sound}, as \lean{\#print axioms} shows. No proof uses \lean{sorry}, an added axiom, or \lean{native\_decide}, which would
+add Lean's compiler to the trusted base; the library builds with warnings treated as errors. A reader therefore has to trust Lean's
+kernel, the definitions above, and the step from the database's keys to the statements (Section~\ref{sec:method-db}).
+\todo{all-constants axiom check rerun at the baseline tag}
+
+\subsection{How a case is certified}
+
+Each nonexistence criterion becomes a decidable predicate on a case's row (the invariant factors, $k$, $\lambda$) and a certificate
+(a quotient, a prime, multipliers, a search tree), with a soundness theorem, proved once for all rows: if the predicate holds, the
+group of the row has no signed difference set. A case file lists rows with their certificates and proves the predicate for all of
+them by \lean{decide +kernel}, so that Lean's kernel evaluates it. The programs that find the certificates are not trusted: a wrong
+certificate makes the predicate false and the build fail. Long searches are split into slices that the kernel checks one by one;
+Table~\ref{tab:tests} lists the finite tests behind the criteria.
+
+\emph{An example.} The case $(v,k,\lambda)=(45,37,21)$ in $G=\mathbb{Z}_3\times\mathbb{Z}_{15}$ has $n=16$ and $s=31$
+($s^2=37+21\cdot44$). Its statement \lean{¬~HasSDS (ZMod 3 × ZMod 15) 37 21} is the instance of
+\lean{BoxRows.part01\_not\_hasSDS} at one entry (\certExBytes{} bytes, one of \certExRows{}) of the list \lean{BoxRows.part01}:
+\[
+  \texttt{(⟨290, [3, 15], 37, 21⟩, ⟨2, 2, 1, [3, 3], 31⟩)},
+\]
+the row (database id, invariant factors, $k$, $\lambda$) and the certificate: the prime $p=2$ with $p^{2j}=16\mid n$, the quotient
+$H=\mathbb{Z}_3\times\mathbb{Z}_3$, on which $p^i=2$ acts as $-1$, and $s$. Then $N=|H|=9$, $c=5$, $q=p^j=4$ and $k+\lambda(c-1)=121$.
+The theorem \lean{part01\_kills : ∀ x ∈ part01, x.2.BoxKills x.1} is proved by \lean{decide +kernel} for all \certExRows{} rows at
+once, in \certExSeconds~s. For this row the kernel checks that $2$ is prime (by trial division), that each factor of $H$ divides
+the factor of $G$ below it and divides $2^1+1$, that $2\nmid 9$, $16\mid 37-21$ and $31^2=37+21\cdot44$; and that for both
+$s'=\pm31$ and every residue $t_0\in\{0,1,2,3\}$ the divided coset sums of Proposition~\ref{prop:box} fail either the moments test
+(integrality of $S_1,S_2$, $S_1\equiv S_2\pmod 2$, and $\sum_h(y(h)-m)^2\ge\sum_h(y(h)-m)$ with $m=\lfloor S_1/N\rfloor$, the left side nonzero) or the box bound
+$S_2\le(\ell+u)S_1-N\ell u$. Six of the eight pairs already fail $q\mid s'-Nt_0$. The other two pass the moments test and fail the box
+bound: $s'=31$, $t_0=3$ gives $S_1=S_2=1$, $\ell=-2$, $u=0$ and the bound $-2$; $s'=-31$, $t_0=1$ gives $S_1=-10$, $S_2=12$,
+$\ell=-1$, $u=1$ and the bound $9$.
+
+The soundness theorem \lean{ScCert.not\_hasSDS\_of\_boxKills} turns these facts into the hypotheses of \lean{not\_hasSDS\_of\_box},
+proved for every finite abelian group: if $D$ existed, its coset sums $a$ on $H$ would be congruent modulo $q$
+(Theorem~\ref{thm:turyn}), satisfy $|a(h)|\le c$, $\sum_ha(h)^2=121$ and $\sum_ha(h)=\pm s$ (Lemma~\ref{lem:contraction}), and so
+pass both tests for $s'=\sum_ha(h)$ and $t_0=a(0)\bmod q$, which the kernel has just refuted.
+
+\subsection{From the database to the statements}\label{sec:method-db}
+
+The rows are written by our scripts from the database's keys, such as \texttt{SDS(45,37,21,[3,15])}; the repository's table
+\texttt{instances.csv} lists every case with its key, its status and the Lean theorem that settles it. This step is outside Lean:
+an error there would prove a true theorem about the wrong group or parameters. The reviews of the generated batches compared the
+rows with the keys using their own parsers. \todo{pending (decision 20): a Lean-side cross-check}
+A Lean file will hold the database's key strings verbatim, with a parser written in Lean, and the kernel will check that every
+case's row equals its parsed key and that its factors form an invariant-factor list (each dividing the next) with product $v$.
+That our \lean{HasSDS} is Gordon's notion is immediate from the definitions.
+
+\subsection{Size of the check}
+
+At the tag below the library has \leanFiles{} Lean files (\leanMB~MB); its root imports \leanRootModules{} modules
+(\leanRootMB~MB), \leanRowModules{} of them case files. The \ourRows{} cases cite \leanCaseTheorems{} distinct theorems, since one
+theorem covers a whole list of rows. The data specific to one case (its list entries and its own declarations) has a median of
+\certMedianBytes{} bytes, is below \certNinetyBytes{} bytes for nine cases in ten, and is largest, \certMaxKB~kB, for
+\certMaxCase{} (measured on the \certCases{} cases whose data can be attributed to them alone). The build logs time
+\buildTimedModules{} of the modules: together \buildHours{} hours of machine time (a lower bound), median \buildMedianSeconds~s.
+The longest module takes \buildLongestHours{} hours for a single case, \buildLongestCase{}; the largest search tree checked by the
+kernel has \searchMaxNodes{} nodes, for \searchMaxCase{}, and takes \searchMaxMinutes{} minutes.
+
+\subsection{What the check caught}
+
+Our own tools did err: reviews found a search program that reported ``none'' on inputs violating its hypotheses, an agreement of
+two programs that both read the same input files, and integer programmes decided in floating point; and the kernel refused a
+generated certificate that cited a proof which did not apply, for exactly the cases where a signed difference set exists. None of
+these reached a settled case, since a criterion's predicate tests every hypothesis on the case's data and the kernel checks it.
+
+\subsection{Reproduction}
+
+Everything is in the repository~\repo{} at the tag \texttt{signed-difference-sets/p2-baseline} (commit \texttt{\baselineCommit}):
+the library, the case files, \texttt{instances.csv}, the scripts that generate the rows and those that compute every number of
+this paper. With Lean~\leanVersion{} and Mathlib~\mathlibRev{} (pinned there), \texttt{lake exe cache get} followed by
+\texttt{lake build --wfail SignedDifferenceSets} at the repository root checks every settled case and every statement of this
+paper, and \lean{\#print axioms} on any of them shows the three axioms above. The database is pinned at commit
+\texttt{\dbCommit}. \todo{archived snapshot with DOI (decision 20b), when the user archives it}
