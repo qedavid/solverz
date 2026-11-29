@@ -195,3 +195,11 @@ those without a reach test), replaces the single `tab:overview`; the introductio
    the full statement after §10.
 7. Relation to prior work: Gordon's database and update, He–Wu, Tan, Arasu et al.; what is theirs, what is ours.
 8. Organization.
+
+### Abstract (≈ 150–200 words, plain text; decided 2026-11-29; written last, from §1)
+
+1. The object: SDS, generalizing difference sets and circulant weighing matrices. 2. We carry the classical nonexistence
+theory over: most results hold with changed hypotheses; Hall's multiplier theorems and Johnsen's restrictions fail (explicit
+sets). 3. New criteria in a few words (a prime dividing n once, Sylow divisibility, halving and doubling, a transfer
+theorem). 4. Applied to Gordon's database: 19,082 of the 22,459 cases left open after He and Wu decided; 3,334 remain.
+5. Every statement and decided case formally verified in the Lean proof assistant. No AI mention in the abstract.
