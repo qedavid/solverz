@@ -213,7 +213,7 @@ Each step: state → done (commit). Status lives here.
   Pott 1995; review of the transfer theorem (F17, `Transfer/Basic`).
 - [x] A2 (see commit below). Fixes in the sources: Hall's First Multiplier Theorem cited as Hall–Ryser 1951 (refs.bib); Johnsen counts
   60/60/49/10 (or "exp G > 2").
-- [ ] A3. Optional: Lean proof of the signed Johnsen gcd condition m | gcd(v, s) (R110's proof), making it a Proposition.
+- [x] A3. Deferred (the user, 2026-11-29): the signed Johnsen gcd condition stays a Remark proved on paper; on list L.
 
 **B. Scripts**
 - [ ] B1. The sieve script for §9's census by family (each settled case to the first family in section order).
@@ -233,3 +233,14 @@ Each step: state → done (commit). Status lives here.
 - [ ] D2. Fresh axiom check at the final tag.
 - [ ] D3. The user's read-through and approval (P2 → checked → approved).
 - [ ] D4. The cover email to Gordon (the user decides when).
+
+**L. Proved on paper; Lean only if time and agents allow** (printed as remarks "proved on paper" until then)
+- Signed Johnsen gcd condition: −1 a multiplier, n = m² ⇒ m | gcd(v, s) (R110) — would become a Proposition in §6.
+- C111 (a): a pair of quotients adds a kill only if K₁ ∩ K₂ = 0 and K₁ + K₂ ≠ G (R110).
+- `rem:parity`: the equality case d(d − 1) = v − 1 (planar zero set).
+- `rem:sliceh`: the slice lemma over Z[ζ_h] (R106).
+- `rem:skewpds`: skew Hadamard difference set minus a PDS with λ − μ = −1.
+- `rem:ramified`: the ramified theorem at a second prime.
+- `rem:defect`: coset defects (App. B).
+- `rem:sc2`: one active slice per direction at n = 4^e (App. B).
+- `rem:halving`: k′, λ′ always exist.
