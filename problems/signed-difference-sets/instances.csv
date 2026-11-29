@@ -7764,8 +7764,8 @@ N7762,"SDS(180,146,10,[3,60])",Open@e3bf810,none,He-Wu Thm 3.2: n=136; p=2; m=3;
 N7763,"SDS(180,146,10,[6,30])",Open@e3bf810,none,He-Wu Thm 3.2: n=136; p=2; m=3; j=1,,
 N7764,"SDS(180,146,10,[180])",Open@e3bf810,none,He-Wu Thm 3.2: n=136; p=2; m=3; j=1,,
 N7765,"SDS(180,147,98,[2,90])",Open@e3bf810,none,"A7 (C10, C10 (I13)); CosetRows Part44",SignedDifferenceSets.CosetRows.n7765_not_hasSDS,Z51
-N7766,"SDS(180,147,98,[3,60])",Open@e3bf810,open,,,
-N7767,"SDS(180,147,98,[6,30])",Open@e3bf810,open,,,
+N7766,"SDS(180,147,98,[3,60])",Open@e3bf810,none,"RL (O2's rigidity lemma and lift; Review R60); checked in Lean, RigidRows Part10",SignedDifferenceSets.RigidRows.n7766_not_hasSDS,Z105
+N7767,"SDS(180,147,98,[6,30])",Open@e3bf810,none,"RL (O2's rigidity lemma and lift; Review R60); checked in Lean, RigidRows Part07",SignedDifferenceSets.RigidRows.n7767_not_hasSDS,Z105
 N7768,"SDS(180,147,98,[180])",No@e3bf810,none,Gordon: Orbit Exhaust,,
 N7769,"SDS(180,149,68,[2,90])",Open@e3bf810,none,C21; MaRows part01,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01,Z24
 N7770,"SDS(180,149,68,[3,60])",Open@e3bf810,none,C20; EisensteinCharsRows 1,SignedDifferenceSets.eisensteinCharsRows1_not_hasSDS,Z19
@@ -7827,7 +7827,7 @@ N7825,"SDS(181,61,13,[181])",Open@e3bf810,none,C5; SelfConjugacyRows part02,Sign
 N7826,"SDS(181,61,19,[181])",Open@e3bf810,none,He-Wu Thm 3.2: n=42; p=2; m=181; j=90,,
 N7827,"SDS(181,64,4,[181])",Open@e3bf810,none,C14; BoxRows part01,SignedDifferenceSets.BoxRows.part01_not_hasSDS,Z10
 N7828,"SDS(181,64,21,[181])",No@e3bf810,none,Gordon: Orbit Exhaust,,
-N7829,"SDS(181,76,1,[181])",Open@e3bf810,open,,,
+N7829,"SDS(181,76,1,[181])",Open@e3bf810,none,E10/E11; I13 (C9 for every n); I5 orbit exhaustion in slices; OrbitRows Part135,SignedDifferenceSets.OrbitRows.n7829_not_hasSDS,Z108
 N7830,"SDS(181,76,6,[181])",Open@e3bf810,none,He-Wu Thm 3.2: n=70; p=2; m=181; j=90,,
 N7831,"SDS(181,76,17,[181])",Open@e3bf810,open,,,
 N7832,"SDS(181,76,30,[181])",Open@e3bf810,none,He-Wu Thm 3.2: n=46; p=2; m=181; j=90,,
@@ -15412,7 +15412,7 @@ N15410,"SDS(245,117,1,[7,35])",Open@e3bf810,none,He-Wu Thm 3.2: n=116; p=29; m=5
 N15411,"SDS(245,117,1,[245])",Open@e3bf810,none,He-Wu Thm 3.2: n=116; p=29; m=5; j=1,,
 N15412,"SDS(245,117,43,[7,35])",Open@e3bf810,none,He-Wu Thm 3.2: n=74; p=2; m=5; j=2,,
 N15413,"SDS(245,117,43,[245])",Open@e3bf810,none,He-Wu Thm 3.2: n=74; p=2; m=5; j=2,,
-N15414,"SDS(245,121,50,[7,35])",Open@e3bf810,open,,,
+N15414,"SDS(245,121,50,[7,35])",Open@e3bf810,none,C41 (line tomography on a Z_p × Z_p quotient); TomographyQuotRows,SignedDifferenceSets.TomographyQuotRows.N15414.not_hasSDS,Z109
 N15415,"SDS(245,121,50,[245])",Open@e3bf810,none,C27; UnramifiedRows,SignedDifferenceSets.unramifiedRows1_not_hasSDS,Z30
 N15416,"SDS(245,125,11,[7,35])",Open@e3bf810,none,He-Wu Thm 3.2: n=114; p=2; m=5; j=2,,
 N15417,"SDS(245,125,11,[245])",Open@e3bf810,none,He-Wu Thm 3.2: n=114; p=2; m=5; j=2,,
@@ -19409,7 +19409,7 @@ N19407,"SDS(270,231,26,[270])",Open@e3bf810,none,He-Wu Thm 3.2: n=205; p=5; m=2;
 N19408,"SDS(270,232,72,[3,3,30])",Open@e3bf810,none,He-Wu Thm 3.2: n=160; p=2; m=3; j=1,,
 N19409,"SDS(270,232,72,[3,90])",Open@e3bf810,none,He-Wu Thm 3.2: n=160; p=2; m=3; j=1,,
 N19410,"SDS(270,232,72,[270])",Open@e3bf810,none,He-Wu Thm 3.2: n=160; p=2; m=3; j=1,,
-N19411,"SDS(270,233,184,[3,3,30])",Open@e3bf810,open,,,
+N19411,"SDS(270,233,184,[3,3,30])",Open@e3bf810,none,"RL (O2's rigidity lemma and lift; Review R60); checked in Lean, RigidRows Part08",SignedDifferenceSets.RigidRows.n19411_not_hasSDS,Z105
 N19412,"SDS(270,233,184,[3,90])",Open@e3bf810,none,"A7 (C10, C10 (I13)); CosetRows Part44",SignedDifferenceSets.CosetRows.n19412_not_hasSDS,Z51
 N19413,"SDS(270,233,184,[270])",Open@e3bf810,none,"A7 (C10, C10 (I13)); CosetRows Part40",SignedDifferenceSets.CosetRows.n19413_not_hasSDS,Z28
 N19414,"SDS(270,235,6,[3,3,30])",Open@e3bf810,none,He-Wu Thm 3.2: n=229; p=229; m=2; j=1,,
@@ -19855,7 +19855,7 @@ N19853,"SDS(273,81,2,[273])",Open@e3bf810,open,,,
 N19854,"SDS(273,84,3,[273])",Open@e3bf810,exists,"O447 (set found in the 2026-11-15/17 rounds: F1); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N19854.hasSDS,Z96
 N19855,"SDS(273,84,5,[273])",Open@e3bf810,open,,,
 N19856,"SDS(273,89,1,[273])",Open@e3bf810,none,He-Wu Thm 3.2: n=88; p=2; m=3; j=1,,
-N19857,"SDS(273,89,10,[273])",Open@e3bf810,open,,,
+N19857,"SDS(273,89,10,[273])",Open@e3bf810,none,"I25 mod-79 split on the quotient ZMod 21 (C3, C24 on H), every branch closed by a verified Fincke-Pohst enumeration (QuotSplit); lean/SignedDifferenceSets/QuotSplitRows/Part27.lean; also CosetRowsI25 Part22 (SignedDifferenceSets.CosetRowsI25.n19857_not_hasSDS)",SignedDifferenceSets.QuotSplitRows.Part27.n19857_not_hasSDS,Z106
 N19858,"SDS(273,89,25,[273])",Open@e3bf810,none,"A7 (C10, C10 (I13)); CosetRows Part40",SignedDifferenceSets.CosetRows.n19858_not_hasSDS,Z28
 N19859,"SDS(273,100,12,[273])",Open@e3bf810,none,He-Wu Thm 3.2: n=88; p=2; m=3; j=1,,
 N19860,"SDS(273,100,22,[273])",Open@e3bf810,none,He-Wu Thm 3.2: n=78; p=2; m=3; j=1,,
@@ -35515,7 +35515,7 @@ N35513,"SDS(360,302,122,[360])",Open@e3bf810,none,He-Wu Thm 3.2: n=180; p=5; m=2
 N35514,"SDS(360,303,14,[2,2,90])",Open@e3bf810,none,C5; SelfConjugacyRows part06,SignedDifferenceSets.SelfConjugacyRows.part06_not_hasSDS,Z8
 N35515,"SDS(360,303,14,[2,6,30])",Open@e3bf810,none,C5; SelfConjugacyRows part06,SignedDifferenceSets.SelfConjugacyRows.part06_not_hasSDS,Z8
 N35516,"SDS(360,303,14,[2,180])",Open@e3bf810,none,C13; SelfConjugacyRows part06,SignedDifferenceSets.SelfConjugacyRows.part06_not_hasSDS,Z9
-N35517,"SDS(360,303,14,[3,120])",Open@e3bf810,open,,,
+N35517,"SDS(360,303,14,[3,120])",Open@e3bf810,none,"RL (O2's rigidity lemma and lift; Review R60); checked in Lean, RigidRows Part15",SignedDifferenceSets.RigidRows.n35517_not_hasSDS,Z105
 N35518,"SDS(360,303,14,[6,60])",Open@e3bf810,none,C13; SelfConjugacyRows part06,SignedDifferenceSets.SelfConjugacyRows.part06_not_hasSDS,Z9
 N35519,"SDS(360,303,14,[360])",Open@e3bf810,open,,,
 N35520,"SDS(360,306,2,[2,2,90])",Open@e3bf810,none,He-Wu Thm 3.2: n=304; p=19; m=2; j=1,,
@@ -35545,7 +35545,7 @@ N35543,"SDS(360,320,176,[360])",Open@e3bf810,none,"C33 (Ma's lemma at its edge, 
 N35544,"SDS(360,321,272,[2,2,90])",Open@e3bf810,none,"A7 (C10, C10 (I13)); CosetRows Part44",SignedDifferenceSets.CosetRows.n35544_not_hasSDS,Z51
 N35545,"SDS(360,321,272,[2,6,30])",Open@e3bf810,none,"R83 L2 round-2 Angle 2 (channel join over a rigid 2-group): C9 q-fixed translate of the contraction onto Grp [2, 2, 2] x Z3, rigid U-part (C54) centred at its 2-torsion spike, symmetric by q^e; real-character channels have autocorrelation q^2[h=0] and lie in finite residue lists mod |U|; r does not divide b for every sign; no residue assignment passes the subgroup integrality tests (TwoAdicJoin.joinCheck, shape q7r3b, sliced dfs); lean/SignedDifferenceSets/TwoAdicJoinRows/Part03.lean",SignedDifferenceSets.TwoAdicJoinRows.Part03.N35545.not_hasSDS,Z89
 N35546,"SDS(360,321,272,[2,180])",Open@e3bf810,none,"A7 (C10, C10 (I13)); CosetRows Part44",SignedDifferenceSets.CosetRows.n35546_not_hasSDS,Z51
-N35547,"SDS(360,321,272,[3,120])",Open@e3bf810,open,,,
+N35547,"SDS(360,321,272,[3,120])",Open@e3bf810,none,"RL (O2's rigidity lemma and lift; Review R60); checked in Lean, RigidRows Part09",SignedDifferenceSets.RigidRows.n35547_not_hasSDS,Z105
 N35548,"SDS(360,321,272,[6,60])",Open@e3bf810,none,"R83 L2 round-2 Angle 2 (channel join over a rigid 2-group): C9 q-fixed translate of the contraction onto Grp [2, 4] x Z3, rigid U-part (C54) centred at its 2-torsion spike, symmetric by q^e; real-character channels have autocorrelation q^2[h=0] and lie in finite residue lists mod |U|; r does not divide b for every sign; no residue assignment passes the subgroup integrality tests (TwoAdicJoin.joinCheck, shape q7r3a, sliced dfs); lean/SignedDifferenceSets/TwoAdicJoinRows/Part03.lean",SignedDifferenceSets.TwoAdicJoinRows.Part03.N35548.not_hasSDS,Z89
 N35549,"SDS(360,321,272,[360])",Open@e3bf810,none,"A7 (C10, C10 (I13)); CosetRows Part44",SignedDifferenceSets.CosetRows.n35549_not_hasSDS,Z51
 N35550,"SDS(360,328,4,[2,2,90])",Open@e3bf810,none,C13; SelfConjugacyRows part06,SignedDifferenceSets.SelfConjugacyRows.part06_not_hasSDS,Z9
@@ -36165,7 +36165,7 @@ N36163,"SDS(363,281,80,[11,33])",Open@e3bf810,open,,,
 N36164,"SDS(363,281,80,[363])",Open@e3bf810,open,,,
 N36165,"SDS(363,281,100,[11,33])",Open@e3bf810,none,C41 (line tomography on a Z_p × Z_p quotient); TomographyQuotRows,SignedDifferenceSets.TomographyQuotRows.N36165.not_hasSDS,Z44
 N36166,"SDS(363,281,100,[363])",Open@e3bf810,none,E10/E11; C15; OrbitSearch,SignedDifferenceSets.OrbitRows.n36166_not_hasSDS,Z15
-N36167,"SDS(363,282,39,[11,33])",Open@e3bf810,open,,,
+N36167,"SDS(363,282,39,[11,33])",Open@e3bf810,none,C41 (line tomography on a Z_p × Z_p quotient); TomographyQuotRows,SignedDifferenceSets.TomographyQuotRows.N36167.not_hasSDS,Z109
 N36168,"SDS(363,282,39,[363])",Open@e3bf810,exists,"O505 (set found in the 2026-11-15/17 rounds: F1); checked in Lean, SetRows",SignedDifferenceSets.SetRows.N36168.hasSDS,Z96
 N36169,"SDS(363,282,161,[11,33])",Open@e3bf810,none,"S8 line blocks on Z_q^2 x V: C57 block lemma per line class + exact inversion give fibre types (line sums, parity), rigid fibre sums; k = 282 is not in the k-list (row check `excluded`); lean/SignedDifferenceSets/LineBlockRows/Part03.lean",SignedDifferenceSets.LineBlockRows.Part03.N36169.not_hasSDS,Z83
 N36170,"SDS(363,282,161,[363])",Open@e3bf810,none,C21; MaRows part04,SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part04,Z24
@@ -44144,7 +44144,7 @@ N44142,"SDS(399,301,138,[399])",Open@e3bf810,open,,,
 N44143,"SDS(399,302,13,[399])",Open@e3bf810,none,C13; SelfConjugacyRows part08,SignedDifferenceSets.SelfConjugacyRows.part08_not_hasSDS,Z9
 N44144,"SDS(399,303,71,[399])",Open@e3bf810,none,He-Wu Thm 3.2: n=232; p=2; m=3; j=1,,
 N44145,"SDS(399,303,131,[399])",Open@e3bf810,open,,,
-N44146,"SDS(399,305,28,[399])",Open@e3bf810,open,,,
+N44146,"SDS(399,305,28,[399])",Open@e3bf810,none,"I25 mod-277 split on the quotient ZMod 21 (C3, C24 on H), every branch closed by a verified Fincke-Pohst enumeration (QuotSplit); lean/SignedDifferenceSets/QuotSplitRows/Part27.lean",SignedDifferenceSets.QuotSplitRows.Part27.n44146_not_hasSDS,Z106
 N44147,"SDS(399,305,212,[399])",Open@e3bf810,none,He-Wu Thm 3.2: n=93; p=3; m=7; j=3,,
 N44148,"SDS(399,310,43,[399])",Open@e3bf810,none,He-Wu Thm 3.2: n=267; p=3; m=7; j=3,,
 N44149,"SDS(399,310,177,[399])",Open@e3bf810,none,He-Wu Thm 3.2: n=133; p=19; m=7; j=3,,
@@ -44167,7 +44167,7 @@ N44165,"SDS(399,323,181,[399])",Open@e3bf810,none,He-Wu Thm 3.2: n=142; p=2; m=3
 N44166,"SDS(399,325,58,[399])",Open@e3bf810,none,He-Wu Thm 3.2: n=267; p=3; m=7; j=3,,
 N44167,"SDS(399,325,150,[399])",Open@e3bf810,none,"G3 rule T6 (R ramified multiplier + R-fix: slices are unions of u-cycles on V, vs the contraction to ZMod 7, p ∥ n; R77); G3RRows Part04",SignedDifferenceSets.G3RRows.n44167_not_hasSDS,Z92
 N44168,"SDS(399,327,3,[399])",Open@e3bf810,none,C5; SelfConjugacyRows part08,SignedDifferenceSets.SelfConjugacyRows.part08_not_hasSDS,Z8
-N44169,"SDS(399,329,52,[399])",Open@e3bf810,open,,,
+N44169,"SDS(399,329,52,[399])",Open@e3bf810,none,"I25 mod-277 split on the quotient ZMod 21 (C3, C24 on H), every branch closed by a verified Fincke-Pohst enumeration (QuotSplit); lean/SignedDifferenceSets/QuotSplitRows/Part27.lean",SignedDifferenceSets.QuotSplitRows.Part27.n44169_not_hasSDS,Z106
 N44170,"SDS(399,329,160,[399])",Open@e3bf810,none,C5; SelfConjugacyRows part08,SignedDifferenceSets.SelfConjugacyRows.part08_not_hasSDS,Z8
 N44171,"SDS(399,330,77,[399])",Open@e3bf810,none,He-Wu Thm 3.2: n=253; p=11; m=3; j=1,,
 N44172,"SDS(399,330,123,[399])",Open@e3bf810,none,He-Wu Thm 3.2: n=207; p=23; m=3; j=1,,
@@ -48647,7 +48647,7 @@ N48645,"SDS(416,319,30,[2,2,104])",Open@e3bf810,none,C5; SelfConjugacyRows part0
 N48646,"SDS(416,319,30,[2,4,52])",Open@e3bf810,none,C5; SelfConjugacyRows part09,SignedDifferenceSets.SelfConjugacyRows.part09_not_hasSDS,Z8
 N48647,"SDS(416,319,30,[2,208])",Open@e3bf810,none,C5; SelfConjugacyRows part09,SignedDifferenceSets.SelfConjugacyRows.part09_not_hasSDS,Z8
 N48648,"SDS(416,319,30,[4,104])",Open@e3bf810,none,C5; SelfConjugacyRows part09,SignedDifferenceSets.SelfConjugacyRows.part09_not_hasSDS,Z8
-N48649,"SDS(416,319,30,[416])",Open@e3bf810,open,,,
+N48649,"SDS(416,319,30,[416])",Open@e3bf810,none,"RL (O2's rigidity lemma and lift; Review R60); checked in Lean, RigidRows Part11",SignedDifferenceSets.RigidRows.n48649_not_hasSDS,Z105
 N48650,"SDS(416,324,52,[2,2,2,2,26])",Open@e3bf810,none,He-Wu Thm 3.2: n=272; p=17; m=2; j=1,,
 N48651,"SDS(416,324,52,[2,2,2,52])",Open@e3bf810,none,He-Wu Thm 3.2: n=272; p=17; m=2; j=1,,
 N48652,"SDS(416,324,52,[2,2,104])",Open@e3bf810,none,He-Wu Thm 3.2: n=272; p=17; m=2; j=1,,
@@ -52948,7 +52948,7 @@ N52946,"SDS(432,418,222,[3,3,48])",Open@e3bf810,none,C26 (parity of the halved c
 N52947,"SDS(432,418,222,[3,6,24])",Open@e3bf810,open,,,
 N52948,"SDS(432,418,222,[3,12,12])",Open@e3bf810,open,,,
 N52949,"SDS(432,418,222,[3,144])",Open@e3bf810,none,C26 (parity of the halved coset sums); DescentRows chunk 4,SignedDifferenceSets.descentRows4_not_hasSDS,Z29
-N52950,"SDS(432,418,222,[4,108])",Open@e3bf810,open,,,
+N52950,"SDS(432,418,222,[4,108])",Open@e3bf810,none,"G2 real level (R74, R80): contraction and three channels of order 2 on C2 x C2 x V, fixed lists (C10, Tan u = 2) admit no choice; lean/SignedDifferenceSets/KleinJoinRows/Part12.lean",SignedDifferenceSets.KleinJoinRows.n52950_not_hasSDS,Z107
 N52951,"SDS(432,418,222,[6,6,12])",Open@e3bf810,open,,,
 N52952,"SDS(432,418,222,[6,72])",Open@e3bf810,open,,,
 N52953,"SDS(432,418,222,[12,36])",Open@e3bf810,open,,,
