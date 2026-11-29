@@ -1,0 +1,6 @@
+closure of SignedDifferenceSets: 2933 modules; untracked among them: 0
+closure hits (rule + extra tokens, comments/strings stripped): 0; info counts {'opaque': 0, 'partial': 0}
+closure files with "sorry" anywhere in the raw text (incl. comments): 1
+all tracked .lean under lean/: 3045 files; hits: 0; info counts {'opaque': 0, 'partial': 0}
+tokens: sorry admit native_decide axiom implemented_by extern unsafe ofReduceBool ofReduceNat trustCompiler skipKernelTC addDecl run_cmd run_tac run_elab macro_rules elab initialize builtin_initialize
+RAW-SORRY lean/SignedDifferenceSets.lean

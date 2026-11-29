@@ -1,0 +1,12 @@
+problems/signed-difference-sets/scratch/overnight/a5/AxAll.lean:15:8: warning: declaration uses `sorry`
+controls ok: std #[propext, Classical.choice, Quot.sound], sorry #[sorryAx], native_decide #[A5Control.withNative._native.native_decide.ax_1_1]
+library modules loaded: 2933; constants in them: 114731 (89667 theorems)
+of these outside the SignedDifferenceSets namespace: 0
+SignedDifferenceSets-namespace constants from other modules: 0
+axioms in their union: [Quot.sound, Classical.choice, propext]
+constants with axioms outside propext, Classical.choice, Quot.sound (incl. sorryAx): 0
+axiom declarations / unsafe / opaque / extern / implemented_by constants: 0
+
+real	0m42.206s
+user	0m0.061s
+sys	0m0.186s
