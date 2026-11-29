@@ -79,3 +79,13 @@ results | signed versions | our new results | cases settled) replaces Table know
    The non-cyclic Ma forms are open for SDS, not a failure (R110).
 
 Gordon's table: two sentences in §1, in full in §9 (not §2). The known results §2 states now move to §4–§6.
+
+### §3 Counting conditions (≈ 1.5 pp; decided 2026-11-29)
+
+1. Support parity (`thm:parity`, ours: signed form of Wallis–Whiteman's λ = 0 condition), `rem:parity`, `ex:parity` (47,41,20).
+2. Complement bounds (`thm:complement`, ours; first use of positivity via the complement, as §2's principle says),
+   `ex:complement` (54,52,16).
+
+To App. B: `thm:planar` + `rem:planar`, `thm:pdsconverse` + `rem:pdsconverse` + `cor:fullweight`, `thm:twotorsion`,
+`prop:exp27`, C106 (split search). Forced zeros (C104, C105) move to §6 beside rule Q (they need McFarland's theorem);
+their credit (Lander 1983, Pott 1995) is still to be confirmed by a refuter before they print as ours.
