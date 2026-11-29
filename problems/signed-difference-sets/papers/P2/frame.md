@@ -127,3 +127,14 @@ then the repair: `lem:pointmass`, `thm:defectmult` (ours: Second Multiplier Theo
 
 To App. B: `thm:confinement` + `prop:levels`, `thm:intchannel`, `prop:fibreres`, `prop:crosslink` (with C66),
 `prop:orbitfibres`, `thm:periodpair`. Baumert's spectral method to §9 (searches).
+
+### §7 Lines and channels (≈ 3 pp; decided 2026-11-29)
+
+(a) Lines: `thm:ils` + `rem:ils` (Result; Iiams–Liebler–Smith) with line tomography as our global search (Figure lines);
+`thm:tomosq` + `ex:tomosq` (ours); `thm:lineblocks` (ours, moved up from App. B: closed form, all 75 cases only-it).
+(b) Channels: `thm:tan` + `rem:tan` (Result; Tan); `thm:signedam` + `rem:arasuma` (ours: signed form of Arasu–Ma 2001,
+kept as a signed classical result); the join idea (`eq:join` and its paragraph, no numbered statement).
+
+To App. B: `thm:z3z3`, `prop:ownership`, `prop:ruleD`, `thm:dichotomy`, `prop:ruleT`, the five joins (`prop:join2`,
+`join4`, `join8`, `halvedjoin`, `oddfibre`), `prop:twoadic`, `prop:spike` (its link to the open Lander case, F25, goes to
+§9's open problems).
