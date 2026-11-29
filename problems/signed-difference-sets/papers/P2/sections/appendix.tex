@@ -7,8 +7,6 @@ cases. For a statement headed \emph{proved on paper} only the tests are in Lean.
 forms of the main theorems, in the library's folder \texttt{General}. Every settled case is a theorem \lean{¬ HasSDS G k λ} or
 \lean{HasSDS G k λ} in a case file, listed with the case in the repository's table \texttt{instances.csv}; every set is in
 \texttt{objects/}.
-% General/, root import pending: the modules of lean/SignedDifferenceSets/General/ are committed and build, but the library root
-% does not import them yet.
 
 \begingroup\small
 \begin{longtable}{@{}p{0.16\textwidth}p{0.80\textwidth}@{}}
@@ -50,7 +48,7 @@ Prop.~\ref{prop:box} & \lean{not\_hasSDS\_of\_box}\\
 Cor.~\ref{cor:macomb} & \lean{maCombRule}\\
 Thm.~\ref{thm:rigid} & \lean{Rigid.eq\_rigid}, \lean{FibreBlock.IsSDS.rigid\_fibres}; \lean{not\_hasSDS\_of\_rigidRow}\\
 Thm.~\ref{thm:halving} & \lean{hasSDS\_half\_of\_parity}, \lean{halves\_of\_isSDS}; \lean{DescentCert.not\_hasSDS}, \lean{HalfCert.not\_hasSDS}; \lean{n464\_not\_hasSDS}; \lean{HalvingCert.not\_hasSDS}, \lean{not\_hasSDS\_of\_kleinJoinRow}\\
-Prop.~\ref{prop:divided} & \lean{IsSDS.exists\_divided}, \lean{IsSDS.exists\_divided2}, \lean{Ma.dvd\_contract\_quot\_sub}, \lean{IsSDS.prod\_dvd\_divided\_sub}; \lean{not\_hasSDS\_of\_evenContraction}; \lean{IsSDS.false\_of\_maDivided}; \lean{IsSDS.false\_of\_maDivided2}; \lean{IsSDS.false\_of\_maDividedRes}; \lean{DividedDemands.false\_of\_anyCountsMag}\\
+Prop.~\ref{prop:divided} & \lean{General.ma\_exists\_divided}, \lean{General.ma\_exists\_divided2}, \lean{General.ma\_dvd\_contract\_quot\_sub}, \lean{IsSDS.exists\_divided}, \lean{IsSDS.exists\_divided2}, \lean{Ma.dvd\_contract\_quot\_sub}, \lean{IsSDS.prod\_dvd\_divided\_sub}; \lean{not\_hasSDS\_of\_evenContraction}; \lean{IsSDS.false\_of\_maDivided}; \lean{IsSDS.false\_of\_maDivided2}; \lean{IsSDS.false\_of\_maDividedRes}; \lean{DividedDemands.false\_of\_anyCountsMag}\\
 Cor.~\ref{cor:mod8} & \lean{DescentCert.not\_hasSDS}, \lean{HalfCert.not\_hasSDS}\\
 Thm.~\ref{thm:block} & \lean{FibreBlock.IsSDS.block\_cls}\\
 Lemma~\ref{lem:pointmass} & \lean{General.pointmass}, \lean{General.exists\_multiplier\_of\_dvd\_W}; \lean{G2Cert.not\_hasSDS}; \lean{not\_hasSDS\_of\_rmRow}\\
@@ -74,26 +72,25 @@ Prop.~\ref{prop:blockB} & \lean{false\_of\_blocking}\\
 Prop.~\ref{prop:blockM} & \lean{false\_of\_mass}\\
 Prop.~\ref{prop:blockZ} & \lean{false\_of\_count3}\\
 Prop.~\ref{prop:blockquot} & \lean{FibreQuot.not\_hasSDS\_of\_quot}, \lean{not\_hasSDS\_of\_quotRes}\\
-Prop.~\ref{prop:sc2} & \lean{not\_hasSDS\_of\_sc2Row}\\
 Prop.~\ref{prop:fibreres} & \lean{false\_of\_resSearch\_fixed}\\
 Prop.~\ref{prop:crosslink} & \lean{not\_hasSDS\_of\_linkRow}\\
-Prop.~\ref{prop:orbitfibres} & \lean{OrbitFibres.not\_hasSDS\_of\_row}; \lean{OrbitImage.not\_hasSDS\_of\_f2Row}\\
+Prop.~\ref{prop:orbitfibres} & \lean{OrbitFibres.not\_hasSDS\_of\_row}, \lean{OrbitImage.not\_hasSDS\_of\_f2Row}\\
 Thm.~\ref{thm:periodpair} & \lean{PeriodPair.not\_hasSDS\_pair}\\
 Prop.~\ref{prop:levels} & \lean{Confinement.exists\_level}, \lean{Confinement.uniform}; \lean{not\_hasSDS\_of\_confineRow}\\
 Thm.~\ref{thm:intchannel} & \lean{IntegerChannel.exists\_level\_sign}, \lean{IntegerChannel.fixed\_of\_rel}, \lean{IntegerChannel.mul\_le\_of\_fixed}; \lean{not\_hasSDS\_of\_channelRow}\\
 Thm.~\ref{thm:lineblocks} & \lean{LineBlocks.IsSDS.fibreTypes}, \lean{FibreBlock.IsSDS.rigid\_fibres}; \lean{LineBlocks.not\_hasSDS\_data}\\
 Thm.~\ref{thm:z3z3} & \lean{LineBudgets.not\_hasSDS\_data}\\
 Prop.~\ref{prop:ownership} & \lean{not\_hasSDS\_pigeon}, \lean{not\_hasSDS\_of\_not\_dvd}\\
-Prop.~\ref{prop:ruleD} & \lean{RuleD.not\_hasSDS}\\
+Prop.~\ref{prop:ruleD} & \lean{RuleD.not\_hasSDS}, \lean{RuleD.not\_hasSDS\_joint}, \lean{RuleD.not\_hasSDS\_vec}\\
 Prop.~\ref{prop:ruleT} & \lean{not\_hasSDS\_sc}, \lean{not\_hasSDS\_nsc}; \lean{RuleTQuot.not\_hasSDS\_quot}, \lean{not\_hasSDS\_quot\_sc}\\
 Prop.~\ref{prop:join2} & \lean{not\_hasSDS\_of\_join1Row}\\
 Prop.~\ref{prop:join4} & \lean{not\_hasSDS\_of\_kleinJoinRow}\\
 Prop.~\ref{prop:join8} & \lean{not\_hasSDS\_of\_klein3Row}, \lean{not\_hasSDS\_of\_z4z2Row}\\
-Prop.~\ref{prop:halvedjoin} & \lean{HalfPairCert.not\_hasSDS}\\
+Prop.~\ref{prop:halvedjoin} & \lean{HalvedJoin.exists\_halfPair}, \lean{HalfPairCert.not\_hasSDS}\\
 Prop.~\ref{prop:oddfibre} & \lean{not\_hasSDS\_of\_liftJoinRow}, \lean{not\_hasSDS\_of\_noTwistRow}\\
 Prop.~\ref{prop:twoadic} & \lean{TwoAdicJoin.exists\_normal}; \lean{TwoAdicJoin.not\_hasSDS\_of\_row}\\
 Prop.~\ref{prop:spike} & \lean{SpikeRule.even\_of\_spike}; \lean{not\_hasSDS\_of\_spikeNoTRow}\\
-Prop.~\ref{prop:modqsplit} & \lean{not\_hasSDS\_of\_modQ}; \lean{QuotSplit.not\_hasSDS\_of\_quot}; \lean{not\_hasSDS\_of\_orbLat}\\
+Prop.~\ref{prop:modqsplit} & \lean{ModQSplit.not\_hasSDS\_of\_modQ}; \lean{QuotSplit.not\_hasSDS\_of\_quot}; \lean{OrbitLattice.not\_hasSDS\_of\_orbLat}\\
 Ex.~\ref{ex:pds} & \lean{IsPDS.isSDS\_minusZero}; \lean{IsPDS.hasSDS}\\
 Thm.~\ref{thm:rdsminus} & \lean{IsRDS.isSDS\_rMinusN\_affine\_sq}; \lean{exists\_isSDS\_rMinusN\_affine\_iff\_sq}\\
 Thm.~\ref{thm:rdscomb} & \lean{isSDS\_rMinusN\_semiregular}, \lean{isSDS\_gMinusRMinusN\_semiregular}, \lean{isSDS\_gMinusTwoRMinusN\_sq}, \lean{isSDS\_gMinusRMinusTwoN\_sq}\\

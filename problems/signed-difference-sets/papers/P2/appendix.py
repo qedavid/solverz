@@ -15,7 +15,7 @@ LEAN = PROBLEM / "lean" / "SignedDifferenceSets"
 SECTIONS = ["preliminaries", "results", "technical", "constructions", "tables"]
 ENVS = ("theorem", "lemma", "proposition", "corollary", "example")
 BEGIN = re.compile(r"\\begin\{(" + "|".join(ENVS) + r")\}(?:\[[^\n]*?\])?(?:\\label\{([^}]*)\})?\s*(?:%\s*(.*))?$")
-GENERAL = "General."  # names of lean/SignedDifferenceSets/General/: committed, root import pending
+GENERAL = "General."  # names of lean/SignedDifferenceSets/General/
 DECL = re.compile(r"^(?:@\[[^\]]*\]\s*)*(?:(?:private|protected|noncomputable|nonrec)\s+)*(?:theorem|lemma|def|abbrev)\s+(\S+)", re.M)
 
 # (claim, name in _claims.md) -> name in the namespace SignedDifferenceSets: ambiguous short names and a module used as namespace
@@ -25,6 +25,8 @@ RENAME = {
     ("C55", "not_hasSDS_of_quot"): "QuotSplit.not_hasSDS_of_quot",
     ("C61", "not_hasSDS_of_quot"): "FibreQuot.not_hasSDS_of_quot",
     ("C83", "not_hasSDS_quot"): "RuleTQuot.not_hasSDS_quot",
+    ("C47", "not_hasSDS_of_modQ"): "ModQSplit.not_hasSDS_of_modQ",
+    ("C62", "not_hasSDS_of_orbLat"): "OrbitLattice.not_hasSDS_of_orbLat",
 }
 # label -> the library theorems that state the statement as printed, the general form first
 CLOSER = {
@@ -61,7 +63,8 @@ CLOSER = {
     "thm:confinement": ["Confinement.mul_le_of_confined"],
     "thm:rigid": ["Rigid.eq_rigid", "FibreBlock.IsSDS.rigid_fibres"],
     "thm:halving": ["hasSDS_half_of_parity", "halves_of_isSDS"],
-    "prop:divided": ["IsSDS.exists_divided", "IsSDS.exists_divided2", "Ma.dvd_contract_quot_sub", "IsSDS.prod_dvd_divided_sub"],
+    "prop:divided": ["General.ma_exists_divided", "General.ma_exists_divided2", "General.ma_dvd_contract_quot_sub",
+                     "IsSDS.exists_divided", "IsSDS.exists_divided2", "Ma.dvd_contract_quot_sub", "IsSDS.prod_dvd_divided_sub"],
     "thm:block": ["FibreBlock.IsSDS.block_cls"],
     "lem:pointmass": ["General.pointmass", "General.exists_multiplier_of_dvd_W"],
     "thm:defectmult": ["IsSDS.exists_fixed_of_defect"],
@@ -85,6 +88,9 @@ CLOSER = {
     "prop:join4": ["not_hasSDS_of_kleinJoinRow"],
     "prop:join8": ["not_hasSDS_of_klein3Row", "not_hasSDS_of_z4z2Row"],
     "prop:oddfibre": ["not_hasSDS_of_liftJoinRow", "not_hasSDS_of_noTwistRow"],
+    "prop:orbitfibres": ["OrbitFibres.not_hasSDS_of_row", "OrbitImage.not_hasSDS_of_f2Row"],
+    "prop:ruleD": ["RuleD.not_hasSDS", "RuleD.not_hasSDS_joint", "RuleD.not_hasSDS_vec"],
+    "prop:halvedjoin": ["HalvedJoin.exists_halfPair", "HalfPairCert.not_hasSDS"],
     "prop:twoadic": ["TwoAdicJoin.exists_normal"],
     "prop:spike": ["SpikeRule.even_of_spike"],
     # constructions, tables
@@ -171,8 +177,6 @@ cases. For a statement headed \emph{proved on paper} only the tests are in Lean.
 forms of the main theorems, in the library's folder \texttt{General}. Every settled case is a theorem \lean{¬ HasSDS G k λ} or
 \lean{HasSDS G k λ} in a case file, listed with the case in the repository's table \texttt{instances.csv}; every set is in
 \texttt{objects/}.
-% General/, root import pending: the modules of lean/SignedDifferenceSets/General/ are committed and build, but the library root
-% does not import them yet.
 
 \begingroup\small
 \begin{longtable}{@{}p{0.16\textwidth}p{0.80\textwidth}@{}}

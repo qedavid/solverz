@@ -103,8 +103,9 @@ $\pi_i(h) = (2^{j-1},0)$ such that, for every $x\in U$,
 \[
   \sum_i\bigl([\pi_i(x) = 0]-[\pi_i(x-h) = 0]\bigr) = 2^{\alpha-1}\bigl([x=0]-[x=h]\bigr). \tag{A1}
 \]
-Then $D(x+h)\equiv D(x)\pmod 2$ for all $x$. Consequently $G/\langle h\rangle$ has a signed difference set with parameters
-$(v/2,(k+\lambda)/4,\lambda/2)$, and in particular $2|s|\le k+\lambda$.
+Then $D(x+h)\equiv D(x)\pmod 2$ for all $x$. Consequently, for integers $k'\ge0$ and $\lambda'$ with $4k' = k+\lambda$ and
+$2\lambda' = \lambda$ (they exist, Remark~\ref{rem:halving}), $G/\langle h\rangle$ has a signed difference set with
+parameters $(v/2,k',\lambda')$, and in particular $2|s|\le k+\lambda$.
 \end{theorem}
 
 \begin{proof}
@@ -193,13 +194,14 @@ $\sum_{x\in\ker\rho}D(g+x)B(x) = t_{\rho(g)}+\sum_ir_i\,(pY_i-S_i)(\psi_i(g))$ f
 checks the value of $B$ on its group.
 
 \begin{proposition}[pigeonhole on the owners]\label{prop:blockB} % C57 (B)
-In this setting suppose $p^{a+1}$ divides $B(x)$ for every $x\in\ker\rho$. Then every fibre $y$ with $p^{a+1}\nmid t_y$ owns
-some $\psi_i$ with $r_i = 1$; so the number of $i$ with $r_i = 1$ is at least the number of such fibres.
+In this setting let each $r_i$ be $1$ or divisible by $p$, and suppose $p^{a+1}$ divides $B(x)$ for every $x\in\ker\rho$ and
+$p^{a+1}\nmid t_y$ for every $y\in V$. Then at least $|V|$ of the maps $\psi_i$ have $r_i = 1$.
 \end{proposition}
 
 \begin{proof}
-Modulo $p^{a+1}$ the inversion formula reads $0\equiv t_{\rho(g)}+\sum_ir_ip^aZ_i(\psi_i(g))$; a term with $r_i>1$ vanishes,
-and a term with $r_i = 1$ is nonzero only on the fibre that owns $\psi_i$. Distinct fibres own distinct maps.
+Modulo $p^{a+1}$ the inversion formula reads $0\equiv t_{\rho(g)}+\sum_ir_ip^aZ_i(\psi_i(g))$; a term with $p\mid r_i$
+vanishes, and a term with $r_i = 1$ is nonzero only on the fibre that owns $\psi_i$. So every fibre $y$, as
+$p^{a+1}\nmid t_y$, owns some $\psi_i$ with $r_i = 1$, and distinct fibres own distinct maps.
 \end{proof}
 
 \begin{proposition}[mass of a fibre]\label{prop:blockM} % C57 (M1)
@@ -231,14 +233,16 @@ $13\le(|V|-1)+3$.
 \end{proof}
 
 \begin{proposition}[blocks on a quotient]\label{prop:blockquot} % C61
-In this setting let the $\psi_i$ be the maps of a quotient $U'$ of $U$, $N' = |U'|$ and
-$K_0 = \ker\rho\cap\bigcap_i\ker\psi_i$. Then for every $g\in G$,
+In this setting let $K_0 = \ker\rho\cap\bigcap_i\ker\psi_i$, and suppose $B(x) = N'[x\in K_0]$ for $x\in\ker\rho$, with an
+integer $N'\ge0$ (a case file checks it). Then for every $g\in G$,
 \[
   N'\sum_{x\in K_0}D(g+x) = t_{\rho(g)}+\sum_ir_i\,p^aZ_i(\psi_i(g)),
 \]
-and the left side is $N'$ times an integer of absolute value at most $|K_0|$. If no assignment of owners and signs
-$(h_i,\eta_i)$ to the maps satisfies these congruences and bounds on every fibre, with each map owned once, then $G$ has no
-signed difference set.
+and the left side is $N'$ times an integer of absolute value at most $|K_0|$. Let $\gcd(|V|,p) = 1$ and $|V|\ge2$. If for
+each $s\ge0$ with $s^2 = k+\lambda(v-1)$ and each rigid form $t_y = b+\varepsilon p^a[y = y_0]$ of the fibre sums with
+$|V|b+\varepsilon p^a = s$ (Theorem~\ref{thm:rigid}) no assignment of owners and signs $(h_i,\eta_i)$ to the maps, with
+each map owned once, satisfies these congruences and bounds at the chosen points of every fibre, then $G$ has no signed
+difference set.
 \end{proposition}
 
 Lean runs the last test as a search per fibre with an exact cover of the maps (Section~\ref{sec:method}); for $p = 2$ the
@@ -246,20 +250,17 @@ congruences are those modulo $2^{a+2}$. The four propositions are ours.
 
 \subsection{Characters of \texorpdfstring{$p$}{p}-group quotients}
 
-\begin{proposition}[one active slice per direction; proved on paper]\label{prop:sc2} % C93
+\begin{remark}[one active slice per direction; proved on paper]\label{rem:sc2} % C93
 Let $D$ be a signed difference set with $n = 4^e$ and $Y$ its contraction to a quotient $\mathbb{Z}_{2^l}$, $l\ge1$. Then
-$Y(j)-Y(j+2^{l-1})$ equals $\pm2^e$ for exactly one $j$ modulo $2^{l-1}$ and vanishes for the others.
-\end{proposition}
-
-\begin{proof}
-For a character $\chi$ of order $2^l$ the ideal $(\chi(Y))$ is $(2^e)$, as $2$ is totally ramified, so
+$Y(j)-Y(j+2^{l-1})$ equals $\pm2^e$ for exactly one $j$ modulo $2^{l-1}$ and vanishes for the others. Indeed, for a character $\chi$ of order $2^l$ the ideal $(\chi(Y))$ is $(2^e)$, as $2$ is totally ramified, so
 $\chi(Y) = \pm 2^e\zeta^i$ with a root of unity $\zeta^i$ (Turyn~\cite[Lemma~6, Thm.~8]{turyn}). In the basis
 $1,\zeta,\dots,\zeta^{2^{l-1}-1}$ the coordinates of $\chi(Y)$ are the differences $Y(j)-Y(j+2^{l-1})$, and exactly one is
 nonzero.
-\end{proof}
+\end{remark}
 
 On a $2$-group the profiles of active slices over all cyclic quotients must be consistent under the Galois group and fit the
-number $k_-$ of minus points; Lean checks a search over them with a Lagrangian bound (Section~\ref{sec:method}), which
+number $k_-$ of minus points; Lean checks a search over them with a Lagrangian bound (Section~\ref{sec:method};
+\lean{not\_hasSDS\_of\_sc2Row}), which
 settles \zrows{Z73} cases.
 
 \subsection{Multipliers}
@@ -271,79 +272,100 @@ the restriction of $D$ to $\mathrm{Fix}(t)$; a search over the values of $D$ on 
 that finds no solution settles \lrows{FixedSubgroupRows} cases. % C66
 
 \begin{proposition}[fibre residues]\label{prop:fibreres} % C101
-Let $D$ be fixed by $t$, and $\pi\colon G\to H$ surjective with kernel cyclic of order $q$, such that every fibre contains a
-point fixed by $t$ and $t$ permutes the other points of the kernel in cycles of length $f$. Then the coset sums satisfy
-$a(h)\equiv D(u_h)\in\{0,\pm1\}\pmod f$ for the fixed point $u_h$ of the fibre, and, with $N = |H|$ and
-$Q = k+\lambda(q-1)$,
-\[
-  \bigl(Na(h)-s\bigr)^2\le N\bigl(NQ-s^2\bigr)\qquad(h\in H).
-\]
+Let $\pi\colon G\to H$ be surjective with kernel cyclic of order $q$, and $t$, $t'$ integers prime to $v$ such that every
+fibre contains a point fixed by $t'$ and $t'$ permutes the nonzero points of the kernel in cycles of length $f$. Suppose
+that for $s' = \pm s$ no integer vector $a$ on $H$ has $a(h)\equiv0,\pm1\pmod f$ for all $h$, $a(th) = a(h)$ for the
+pairs $(h,th)$ of a chosen list, $\sum_ha(h) = s'$ and the conditions of Lemma~\ref{lem:contraction} for fibres of size
+$q$. Then no signed difference set on $G$ with parameters $(v,k,\lambda)$ is fixed by $t$ and $t'$.
 \end{proposition}
 
 \begin{proof}
-The fibre is $u_h+\ker\pi$, and $t$ maps $u_h+y$ to $u_h+ty$; off $u_h$ the values of $D$ come in $t$-cycles of length $f$.
-The inequality is $\sum_h(Na(h)-s)^2 = N(N\sum_ha(h)^2-s^2) = N(NQ-s^2)$ (Lemma~\ref{lem:contraction}), bounded by one term.
+Let $a$ be the coset sums of such a set. The fibre of $h$ is $u_h+\ker\pi$ with $u_h$ fixed by $t'$, and $t'$ maps $u_h+y$
+to $u_h+t'y$; off $u_h$ the values of $D$ come in $t'$-cycles of length $f$, so $a(h)\equiv D(u_h)\in\{0,\pm1\}\pmod f$. As
+$D$ is fixed by $t$, $a(th) = a(h)$; the rest is Lemma~\ref{lem:contraction}. With $N = |H|$ and $Q = k+\lambda(q-1)$ it
+also gives $\sum_h(Na(h)-s)^2 = N(NQ-s^2)$, so $(Na(h)-s)^2\le N(NQ-s^2)$ for every $h$.
 \end{proof}
 
-With the fixed set of Theorem~\ref{thm:defectmult}, a residue-constrained search over the coset sums settles \zrows{Z59}
-cases; Lean proves the soundness of that search, in which the congruence and the inequality are steps.
+With the fixed set of Theorem~\ref{thm:defectmult}, Lean decides the hypothesis by a search over the coset sums, which
+settles \zrows{Z59} cases.
 
 \begin{proposition}[cross-link]\label{prop:crosslink} % C81
-Let $D$ be fixed by the multiplier $t$, and $C$ a $t$-invariant coset of a subgroup of $G$. Then
-$\sum_{x\in C}D(x)\equiv\sum_{x\in C\cap\mathrm{Fix}(t)}D(x)$ modulo the gcd of the $t$-orbit lengths on
-$C\setminus\mathrm{Fix}(t)$. In particular, if $n = m^2$ and the coset sums on a quotient $H$ are rigid,
-$b+\varepsilon m[h_0]$ (Theorem~\ref{thm:rigid}), the sums of $D$ over $C\cap\mathrm{Fix}(t)$ are congruent to $b$ or
-$b+\varepsilon m$.
+Let $n = m^2$ with $m\ge1$ and $\gcd(v,n) = 1$, $M$ a set of integers as in Theorem~\ref{thm:mcfarland} with $t\in M$, $F = \mathrm{Fix}(t)$ of index $q'$,
+$g$ an integer dividing the length of every $t$-orbit off $F$, and $H_1,\dots,H_r$ quotients of $G$ of order at least $2$
+and prime to $m$, on which every prime of $m$ is self-conjugate, with integers $g_j$ dividing the length of every $t$-orbit
+off $F$ on the cosets of $\ker(G\to H_j)$ that meet $F$. Suppose that for each sign of $s$ and each choice of rigid coset
+sums $b_j+\varepsilon_jm[h = h_j]$ on $H_j$ ($|H_j|b_j+\varepsilon_jm = s$, $|b_j|,|b_j+\varepsilon_jm|\le v/|H_j|$, $h_j$
+fixed by $M$) no values of $D$ on $F$, constant on the classes of $M$, satisfy:
+\begin{enumerate}
+\item $\sum_{C\cap F}D$ is congruent modulo $g_j$ to the coset sum of $C$, for every $j$ and every coset $C$ of
+  $\ker(G\to H_j)$ that meets $F$;
+\item $\sum_FD\equiv s$, $\sum_FD^2\equiv k$ and $\sum_{x\in F}D(x)D(x+y)\equiv\lambda$ modulo $g$, for the $y\neq0$ of a
+  chosen list in $F$;
+\item $(q'-1)\sigma^2+(s-\sigma)^2\le(q'-1)(n+\lambda|F|)$ for $\sigma = \sum_FD$.
+\end{enumerate}
+Then $G$ has no signed difference set with parameters $(v,k,\lambda)$.
 \end{proposition}
 
 \begin{proof}
-$C\setminus\mathrm{Fix}(t)$ is a union of $t$-orbits, on each of which $D$ is constant.
+By Theorem~\ref{thm:mcfarland} a translate of $D$ is fixed by every element of $M$. For a $t$-invariant set $C$, the set
+$C\setminus F$ is a union of $t$-orbits, on each of which $D$ is constant; so $\sum_CD\equiv\sum_{C\cap F}D$ modulo every
+common divisor of their lengths. Applied to the cosets of $\ker(G\to H_j)$ that meet $F$, whose sums are rigid by
+Theorem~\ref{thm:rigid}, this gives~1; applied to $D$, $D^2$ and $x\mapsto D(x)D(x+y)$ on $G$ (the last
+is $t$-invariant as $ty = y$), it gives~2. Condition~3 is Cauchy--Schwarz on the $q'-1$ cosets of $F$ other than $F$ and
+Lemma~\ref{lem:contraction} on $G/F$.
 \end{proof}
 
-Together with the congruences for $D$ on $\mathrm{Fix}(t)$ above and the bounds of Lemma~\ref{lem:contraction} on
-$G/\mathrm{Fix}(t)$, a search over the values of $D$ on the multiplier classes of $\mathrm{Fix}(t)$ settles
-\lrows{CrossLinkRows} cases; Lean proves the soundness of the search. For $\lambda = 0$ the rigid image and its consequences
+A search over the values of $D$ on the classes of $M$ in $F$ decides the hypothesis; it settles \lrows{CrossLinkRows}
+cases. For $\lambda = 0$ the rigid image and its consequences
 are in~\cite[Thms.~4.6, 4.10]{tan} and~\cite[\S2--4]{agz}.
 
 \begin{proposition}[orbit fibres]\label{prop:orbitfibres} % C67, C78
-Let $D$ be a signed difference set with $n = q^2$ prime to $v$ that is fixed by a group $M$ of multipliers, $G\to K\to H$
-quotients with fibres of size $c'$ over $K$, and every prime of $q$ self-conjugate modulo $\exp H$, so that the coset sums on
-$H$ are $b+\varepsilon q[h_0]$ with $h_0$ fixed by $M$. For $h\in H$ let $\sigma_2(h)$ be the square sum of the coset sums on
-$K$ over $h$, and $\omega(h)$ the number of nonzero values of $D$ over $h$. Then $\sigma_2$ and $\omega$ are constant on the
-orbits $O$ of $M$ on $H$, and
+Let $n = q^2$ with $q\ge1$ and $\gcd(v,q) = 1$, $s\ge0$ with $s^2 = k+\lambda(v-1)$, $M$ the integers of
+Theorem~\ref{thm:mcfarland}, and $G\to K\to H$ quotients with $|H|\ge2$, fibres of size $c'$ over $K$ and every prime of $q$
+self-conjugate modulo $\exp H$. Let $H$ be partitioned into classes $O$, each made of images $th$ ($t\in M$) of a
+representative $h$. Split the fibre of $K$ over each representative into groups of points, and the points of $G$ over a
+group into blocks $\{tx\}$ ($t\in M$), each meeting every point of its group equally often. For values in $\{0,\pm1\}$ on
+the blocks over $h$, let $\sigma_2(O)$ be the square sum of the resulting coset sums on $K$ over $h$ and $\omega(O)$ the
+number of nonzero values. If for each sign $\varepsilon$ with $|H|\mid s-\varepsilon q$, $b = (s-\varepsilon q)/|H|$, and
+each $h_0$ fixed by a chosen list of elements of $M$, no choice of such values, with sum $b+\varepsilon q[h = h_0]$ over
+each representative $h$, gives
 \[
-  \sum_O|O|\,\sigma_2(O) = q^2+\lambda c',\qquad \sum_O|O|\,\omega(O) = k .
+  \sum_O|O|\,\sigma_2(O) = q^2+\lambda c'\quad\text{and}\quad \sum_O|O|\,\omega(O) = k ,
 \]
-If no choice of values $(b+\varepsilon q[h = h_0],\sigma_2,\omega)$ that the orbits of $M$ on the fibres allow meets the two
-totals, then $G$ has no signed difference set with parameters $(v,k,\lambda)$.
+then $G$ has no signed difference set with parameters $(v,k,\lambda)$.
 \end{proposition}
 
 \begin{proof}
-A multiplier maps the fibre over $h$ onto the fibre over $th$ and keeps its sum, its square sum on $K$ and its number of
-nonzero values. The totals are Lemma~\ref{lem:contraction} on $K$ and the definition of $k$. Within a fibre, $D$ is constant
-on the orbits of $M$, which restricts the triples.
+By Theorem~\ref{thm:mcfarland} a translate of $D$ (or of $-D$, so that $\sum D = s\ge0$) is fixed by $M$, and by
+Theorem~\ref{thm:rigid} its coset sums on $H$ are $b+\varepsilon q[h = h_0]$ with $h_0$ fixed by $M$. A multiplier maps the
+fibre over $h$ onto the fibre over $th$ and keeps its sum, its square sum on $K$ and its number of nonzero values, so these
+are constant on the classes; $D$ is constant on each block. The totals are Lemma~\ref{lem:contraction} on $K$ and the
+definition of $k$.
 \end{proof}
 
-Lean computes the admissible triples as bit sets and the totals by a knapsack over the orbits; a second form enumerates
-the image on a chain of quotients instead of using rigidity. They settle
+Lean computes the admissible values as bit sets and the totals by a knapsack over the classes. A second form,
+\lean{OrbitImage.not\_hasSDS\_of\_f2Row}, needs only $n>0$ prime to $v$ and one $t$ as in Theorem~\ref{thm:mcfarland}: on a
+chain of quotients, each a quotient of the next, it searches the $t$-invariant coset sums with the conditions of
+Lemma~\ref{lem:contraction} whose values and weights are signed and unsigned sums of the sizes of the pieces into which the
+$t$-cycles of $G$ cut each coset, each level consistent with a surviving image of the level below; if no image survives the
+last level, $G$ has no signed difference set. They settle
 \lrows{OrbitFibreRows}${}+{}$\lrows{OrbitImageRows} cases. The mechanism for $\lambda = 0$ is that of~\cite[\S2]{agz}
 and~\cite[\S5]{gordon}, case by case; the test is ours.
 
 \begin{theorem}[the quadratic period pair]\label{thm:periodpair} % C97
-Let $G = E\times\mathbb{Z}_r$ with $3E = 0$ and $r\in\{7,11\}$, and let $D$ be a signed difference set on $G$ with $n = p$ a
-prime, $p\equiv1\pmod 3$, $\gcd(v,p) = 1$, whose powers modulo $r$ are the quadratic residues. Write $D_0,D_1,D_2$ for the
-values of the $p$-fixed translate of $D$ on $E\times\{0\}$, $E\times$(residues) and $E\times$(non-residues), and
-$z = 2D_0-D_1-D_2$, $y = D_1-D_2$ on $E$. For every character $\psi$ of $E$, with norms $\mathrm N$ in $\mathbb{Z}[\omega]$,
-\[
-  \mathrm N(\psi(z))+r\,\mathrm N(\psi(y)) = 4p\quad\text{and}\quad \mathrm N(\psi(z))\,\mathrm N(\psi(y))\ \text{is a square}.
-\]
-Consequently there is no such $D$ if every element of $\mathbb{Z}[\omega]$ whose norm is an admissible value of
-$\mathrm N(\psi(y))$ is divisible by $4$, or if every admissible value of $\mathrm N(\psi(z))$ exceeds $16|E|$.
+Let $G = E\times\mathbb{Z}_r$ with $3E = 0$ and $r\in\{7,11\}$, and let $n = p$ be a prime with $p\equiv1\pmod 3$,
+$\gcd(v,p) = 1$ and whose powers modulo $r$ are the quadratic residues. Call an integer $b\ge0$ \emph{admissible} if
+$rb\le4p$ and $(4p-rb)\,b$ is a square. If every element of $\mathbb{Z}[\omega]$ whose norm is admissible is divisible by
+$4$, or if $4p-rb>16|E|$ for every admissible $b$, then $G$ has no signed difference set with parameters $(v,k,\lambda)$.
 \end{theorem}
 
 \begin{proof}
-By Theorem~\ref{thm:mcfarland} a translate of $D$ is fixed by $p$, which acts trivially on $E$ and as the quadratic residues
-on $\mathbb{Z}_r$; so $D(x,j)$ depends on $x$ and the quadratic class of $j$. For a nontrivial character $\theta$ of
+By Theorem~\ref{thm:mcfarland} a translate of a signed difference set $D$ is fixed by $p$, which acts trivially on $E$ and as
+the quadratic residues on $\mathbb{Z}_r$; so $D(x,j)$ depends on $x$ and the quadratic class of $j$. Write $D_0,D_1,D_2$ for
+its values on $E\times\{0\}$, $E\times$(residues) and $E\times$(non-residues), and $z = 2D_0-D_1-D_2$, $y = D_1-D_2$ on
+$E$. We show that for every character $\psi$ of $E$, with norms $\mathrm N$ in $\mathbb{Z}[\omega]$,
+$\mathrm N(\psi(z))+r\,\mathrm N(\psi(y)) = 4p$ and $\mathrm N(\psi(z))\,\mathrm N(\psi(y))$ is a square; so
+$\mathrm N(\psi(y))$ is admissible and $\mathrm N(\psi(z)) = 4p-r\,\mathrm N(\psi(y))$. For a nontrivial character $\theta$ of
 $\mathbb{Z}_r$ the Gauss periods are $(-1\pm\sqrt{-r})/2$ ($r\equiv3\pmod4$), so the character $\psi\otimes\theta$ of $G$ takes
 the value $\frac12(\psi(z)\pm\sqrt{-r}\,\psi(y))$, the sign depending on $\theta$. Both signs have absolute value squared $p$,
 so $|\psi(z)|^2+r|\psi(y)|^2 = 4p$ and $\psi(z)\overline{\psi(y)}$ is real, hence in $\mathbb{Z}[\omega]\cap\mathbb{R} = \mathbb{Z}$;
@@ -406,22 +428,23 @@ sums as its values.
 
 \begin{theorem}[line blocks]\label{thm:lineblocks} % C64
 Let $D$ be a signed difference set with $n = q^2$, $q$ an odd prime, and $G = \mathbb{Z}_q^2\times V$ with $\gcd(|V|,q) = 1$,
-$|V|\ge2$ and $q$ self-conjugate modulo $\exp V$. For $y\in V$ let $q\Delta_y$ be the sum of $D$ over
-$\mathbb{Z}_q^2\times\{y\}$ and $k_y$ its number of nonzero values. Then each of the $q+1$ lines through $0$ is \emph{owned} by
-exactly one fibre $y$, with a sign, and with $\alpha_y$, $\beta_y$ the numbers of lines owned by $y$ with sign $+1$ and $-1$,
+$|V|\ge2$ and $q$ self-conjugate modulo $\exp V$. Then there are integers $\Delta_y$ and $\alpha_y,\beta_y\ge0$ ($y\in V$)
+with $q\Delta_y$ the sum of $D$ over $\mathbb{Z}_q^2\times\{y\}$,
 \[
-  k_y = \Delta_y^2+(q-1)(\alpha_y+\beta_y),\qquad q\mid\Delta_y+\alpha_y-\beta_y,\qquad \sum_y(\alpha_y+\beta_y) = q+1 .
+  q\mid\Delta_y+\alpha_y-\beta_y,\qquad \alpha_y+\beta_y\le q+1,\qquad \Delta_y^2+(q-1)(\alpha_y+\beta_y)\le q^2,
 \]
-Moreover $\Delta_y = b+\varepsilon[y = y_0]$ for integers $b$, $\varepsilon = \pm1$ and some $y_0$, so
-$k = q^2+|V|b^2+2\varepsilon b$.
+$\sum_y(\alpha_y+\beta_y) = q+1$ and $k = \sum_y\bigl(\Delta_y^2+(q-1)(\alpha_y+\beta_y)\bigr)$. Moreover
+$\Delta_y = b+\varepsilon[y = y_0]$ for integers $b$, $\varepsilon = \pm1$ and some $y_0$, so $k = q^2+|V|b^2+2\varepsilon b$.
 \end{theorem}
 
 \begin{proof}
 For a line $L$ through $0$, the map $\psi_L\colon G\to(\mathbb{Z}_q^2/L)\times V\cong\mathbb{Z}_q\times V$ is as in
-Theorem~\ref{thm:block} with $r = 1$, so $Z_L = (qY_L-S_L)/q$ is $\eta_L(1_{h+P}-q[h])$ on one fibre $y$: the line is owned by
-$y$ with sign $\eta_L$. On the fibre $y$, the characters of $\mathbb{Z}_q^2$ are the trivial one, with value $q\Delta_y$, and
+Theorem~\ref{thm:block} with $r = 1$, so $Z_L = (qY_L-S_L)/q$ is $\eta_L(1_{h+P}-q[h])$ on one fibre $y$: the line is
+\emph{owned} by $y$ with sign $\eta_L$. Let $\alpha_y$, $\beta_y$ be the numbers of lines owned by $y$ with sign $+1$ and
+$-1$, and $k_y$ the number of nonzero values of $D$ on the fibre $y$; every line has one owner, so
+$\sum_y(\alpha_y+\beta_y) = q+1$. On the fibre $y$, the characters of $\mathbb{Z}_q^2$ are the trivial one, with value $q\Delta_y$, and
 $q-1$ per line, with absolute value $q$ on the owned lines and $0$ on the others; Parseval on the fibre gives
-$q^2k_y = q^2\Delta_y^2+(q-1)q^2(\alpha_y+\beta_y)$. Fourier inversion at the point $0$ of the fibre gives the congruence. The
+$q^2k_y = q^2\Delta_y^2+(q-1)q^2(\alpha_y+\beta_y)$, and $k_y\le q^2$. Fourier inversion at the point $0$ of the fibre gives the congruence. The
 contraction to $V$ is $q\Delta$ with autocorrelation $q^2[g=0]+\lambda q^2$; it is constant modulo $q$ by
 Theorem~\ref{thm:turyn}, so Theorem~\ref{thm:rigid} gives $\Delta = b+\varepsilon[y=y_0]$, and summing $k_y$ gives $k$.
 \end{proof}
@@ -433,7 +456,7 @@ Schmidt~\cite[Thm.~3.2]{ma-schmidt} in signed form; the classification and the l
 hypotheses, and the form of $\Delta$ by Theorem~\ref{thm:rigid}.
 
 \begin{theorem}[coset counts on $\mathbb{Z}_3^2$]\label{thm:z3z3} % C70
-Let $G = \mathbb{Z}_3^2\times V$ with $9\mid n$ and $3$ self-conjugate modulo $\exp V$. If there are no integers
+Let $G = \mathbb{Z}_3^2\times V$ with $3\nmid|V|$, $9\mid n$ and $3$ self-conjugate modulo $\exp V$. If there are no integers
 $u_1,u_2,u_3\ge0$ with $u_1+u_2+u_3\le|V|$,
 \[
   u_1+4u_2+9u_3 = \frac{k+8\lambda}{9},\qquad k\le 8|V|+u_1-2u_2+u_3,\qquad |s|\le 3(u_1+2u_2+3u_3),
@@ -476,29 +499,35 @@ $p^2\mid k$. The ownership argument is ours; it settles \lrows{CosetOwnershipRow
 
 \begin{proposition}[line signs; rule D]\label{prop:ruleD} % C85
 Let $G = \mathbb{Z}_p^2\times V$ with $|V|\ge2$, $n = p^2m^2$, $m\ge1$, $p\nmid m$, $\gcd(|V|,pm) = 1$, $p$ self-conjugate
-modulo $\exp V$, and every prime of $m$ self-conjugate modulo $\exp V$ and modulo $p$. For a signed difference set $D$ on
-$G$:
-\begin{enumerate}
-\item the contraction to $V$ is $p\Delta$ with $\Delta = d_0+\varepsilon_0m[y = y_0]$;
-\item for each direction $j$ the line sums $F_j(i,y)$ satisfy $|F_j|\le p$, are congruent modulo $p$ within each fibre, sum
-  to $p\Delta(y)$ over $i$, and $\sum_{i,y}(F_j(i,y)-\Delta(y))^2 = C$ with $pC = p(k+\lambda(p-1))-(k+\lambda(p^2-1))$;
-\item the contraction of $F_j$ to $\mathbb{Z}_p$ is $b_j+\varepsilon_jpm[i = i_j]$, so $\sum_y(F_j(i_j,y)-\Delta(y)) =
-  \varepsilon_j(p-1)m$;
-\item $s\equiv pm\sum_{j=0}^p\varepsilon_j\pmod{p^2}$.
-\end{enumerate}
-If for each sign of $s$ and each $\varepsilon_0$ no sign $\varepsilon_j$ admits columns $(F_j(i,y))_i$ meeting 2 and 3, or
-only one does and 4 fails, then $G$ has no signed difference set with parameters $(v,k,\lambda)$.
+modulo $\exp V$, and every prime of $m$ self-conjugate modulo $\exp V$ and modulo $p$; let $pC = p(k+\lambda(p-1))-(k+\lambda(p^2-1))$.
+A \emph{column of mean $d$} is a vector $(F(i))_{i\in\mathbb{Z}_p}$ with $|F(i)|\le p$, all entries congruent modulo $p$
+and $\sum_iF(i) = pd$. Suppose that for each sign of $s$ and each $\varepsilon_0 = \pm1$ for which
+$d_0 = (s-\varepsilon_0pm)/(|V|p)$ is an integer, with $\Delta(y) = d_0+\varepsilon_0m[y = y_0]$ for a fixed $y_0\in V$,
+either no sign $\varepsilon$ admits columns $F(\cdot,y)$ of mean $\Delta(y)$, one for each $y\in V$, and positions $i_y$ with
+\[
+  \sum_{i,y}\bigl(F(i,y)-\Delta(y)\bigr)^2 = C\quad\text{and}\quad\sum_y\bigl(F(i_y,y)-\Delta(y)\bigr) = \varepsilon(p-1)m,
+\]
+or only one sign $\varepsilon$ does and $s\not\equiv\varepsilon pm(p+1)\pmod{p^2}$. Then $G$ has no signed difference set
+with parameters $(v,k,\lambda)$.
 \end{proposition}
 
 \begin{proof}
-Parts~1 and~3 are Theorem~\ref{thm:rigid} on $V$ and on $\mathbb{Z}_p$; part~2 is Theorem~\ref{thm:ma} and
-Lemma~\ref{lem:contraction} on $\mathbb{Z}_p\times V$ and on $V$. For part~4, every point off $0$ of $\mathbb{Z}_p^2$ lies on one
-line through $0$, so $\sum_j$ of the contractions of $F_j$ at $0$ is $\equiv s\pmod p$ by Theorem~\ref{thm:ils}; with part~3 this
-gives the congruence. If only one sign is feasible, all $\varepsilon_j$ are equal.
+For a signed difference set $D$: (1) its contraction to $V$ is $p\Delta$ with $\Delta = d_0+\varepsilon_0m[y = y_0]$
+(Theorem~\ref{thm:rigid} on $V$); (2) for each direction $j$ the line sums $F_j(\cdot,y)$ are columns of mean $\Delta(y)$
+with $\sum_{i,y}(F_j(i,y)-\Delta(y))^2 = C$ (Theorem~\ref{thm:ma} and Lemma~\ref{lem:contraction} on $\mathbb{Z}_p\times V$
+and on $V$); (3) the contraction of $F_j$ to $\mathbb{Z}_p$ is $b_j+\varepsilon_jpm[i = i_j]$ (Theorem~\ref{thm:rigid} on
+$\mathbb{Z}_p$), so the positions $i_y = i_j$ give $\sum_y(F_j(i_j,y)-\Delta(y)) = \varepsilon_j(p-1)m$; (4)
+$s\equiv pm\sum_{j=0}^p\varepsilon_j\pmod{p^2}$: every point off $0$ of $\mathbb{Z}_p^2$ lies on one line through $0$, so
+$\sum_j$ of the contractions of $F_j$ at $0$ is $\equiv s\pmod p$ by Theorem~\ref{thm:ils}, and (3) gives the congruence. So
+each $\varepsilon_j$ is a feasible sign; if only one sign is feasible, all $\varepsilon_j$ equal it and (4) reads
+$s\equiv\varepsilon pm(p+1)\pmod{p^2}$.
 \end{proof}
 
-The columns have finitely many types, and a knapsack over the fibres decides which signs are feasible. In a second form the
-columns of all directions at the special fibre $y_0$ are joined with Theorem~\ref{thm:ils} on that fibre. The ingredients
+The columns have finitely many types, and a knapsack over the fibres decides which signs are feasible. In a second form,
+\lean{RuleD.not\_hasSDS\_joint}, the columns of all directions at the special fibre $y_0$ are joined with
+Theorem~\ref{thm:ils} on that fibre. A third, \lean{RuleD.not\_hasSDS\_vec}, for cyclic $V$ drops the self-conjugacy of the
+primes of $m$ modulo $\exp V$, $\gcd(|V|,pm) = 1$ and $|V|\ge2$, and enumerates the vectors $\Delta$ with $|\Delta|\le p$,
+sum $\pm s/p$, square sum $(k+\lambda(p^2-1))/p^2$ and autocorrelation $\lambda$ off $0$ instead of using their rigid form. The ingredients
 are Turyn's, Ma's and Iiams--Liebler--Smith's; the rule is ours, and it settles
 \lrows{RuleDRows}${}+{}$\lrows{RuleDVecRows} cases.
 
@@ -533,10 +562,12 @@ misses a condition~3. The multiplier is Tan's~\cite[Thm.~3.4]{tan}; the test is 
 
 \subsubsection*{The five joins}
 
-In the following, $G\to H$ is a surjection, $\lambda\ge0$, $t$ is a multiplier of the coset sums on $H$ in the sense of
-Theorem~\ref{thm:mcfarland}, and for integers $c',k',\lambda',s'$ a list is \emph{complete for} $(c',k',\lambda',s')$ if it
-contains, up to sign and translation, every $t$-invariant $b\colon H\to\mathbb{Z}$ with $|b|\le c'$, $\sum b = s'$,
-autocorrelation $(k'-\lambda')[g=0]+\lambda'c'$ and the weight conditions of Lemma~\ref{lem:contraction}. Lean checks
+In the following, $G\to H$ is a surjection, $\lambda\ge0$, $n>0$ and $\gcd(|H|,n) = 1$, $t$ is an integer prime to $|H|$
+with $t\equiv p^{f_p}\pmod{\exp H}$ for every prime $p\mid n$ (a multiplier of the coset sums on $H$ in the sense of
+Theorem~\ref{thm:mcfarland}), and for integers $c',k',\lambda',s'$ a list is \emph{complete for} $(c',k',\lambda',s')$ if it
+contains every $t$-invariant $b\colon H\to\mathbb{Z}$ with $|b|\le c'$, $\sum b = s'$, autocorrelation
+$(k'-\lambda')[g=0]+\lambda'c'$, $\sum_h|b(h)|\le k'\le\sum_h\bar m(b(h))$ and $k'-\sum_h|b(h)|$ even, with $\bar m$ as in
+Proposition~\ref{prop:marked} for $c'$. Lean checks
 completeness by the search of Section~\ref{sec:method}. A \emph{channel} is a contraction twisted by a character of order
 $2$ that is nontrivial on the kernel; channels have autocorrelation $n[g=0]$, and $s_2$ denotes an integer with $s_2^2 = n$.
 
@@ -565,8 +596,15 @@ Let $G\to H$ have fibres of size $8c$ and $\epsilon_1,\epsilon_2,\epsilon_3\colo
 kernel, with lists as in Proposition~\ref{prop:join4} for $8c$. If there are no $X_0\in L_0$ and signed translates $X_\tau$
 ($\tau\neq0$) of entries of $L_1$ such that $\sum_\tau(-1)^{\tau\cdot e}X_\tau(h)$ is divisible by $8$ and at most $8c$ in
 absolute value for all $e\in\mathbb{Z}_2^3$ and $h$, then $G$ has no signed difference set. The same holds for a surjection
-$G\to\mathbb{Z}_2\times\mathbb{Z}_{4w}$ over $H = \mathbb{Z}_w$, with the two channels of order $4$ in place of four of the
-$X_\tau$ and their differences along the element of order $2$ of $\mathbb{Z}_{4w}$ taken from a complete list.
+$(\epsilon,\phi)\colon G\to\mathbb{Z}_2\times\mathbb{Z}_{4w}$ with fibres of size $c$ and $w$ odd, over $H = \mathbb{Z}_w$,
+in the following form. Let $X_0\in L_0$ and $X_1,X_2,X_3$ be signed translates of entries of $L_1$ (for $8c$), standing for
+the contraction and its twists by $(-1)^{\phi}$, $(-1)^{\epsilon}$ and their product. Let $\Delta_1,\Delta_2$ be translates
+of entries of a list containing a translate of every $\Delta\colon\mathbb{Z}_{4w}\to\mathbb{Z}$ with $|\Delta|\le4c$,
+$\sum\Delta = 0$, $\Delta(y+2w) = -\Delta(y)$, autocorrelation $2n([g=0]-[g=2w])$ and the relations of
+Theorem~\ref{thm:tan} (for the differences $F(y+2w)-F(y)$ of the contractions $F$ along $\phi$ and $\phi+2w\epsilon$). If no
+such choice meets the condition of Proposition~\ref{prop:join4} for $2c$ on $H$ and, for every $y\in\mathbb{Z}_{4w}$ with
+$\sigma = (-1)^y$ and the $X_\tau$ read at $y\bmod w$, has both numbers $X_0+\sigma X_1\pm(X_2+\sigma X_3)-2\Delta_1(y)\mp
+2\Delta_2(y)$ divisible by $8$ and at most $8c$ in absolute value, then $G$ has no signed difference set.
 \end{proposition}
 
 Both are~\eqref{eq:join} with $E = \mathbb{Z}_2^2$ and $\mathbb{Z}_2^3$, where $|E|\,a(e,h)$ is a multiple of $|E|$ with
@@ -575,11 +613,14 @@ see Tan~\cite[Thm.~4.3]{tan26}.
 
 \begin{proposition}[the halved join]\label{prop:halvedjoin} % C98
 Let $\psi\colon G\to\mathbb{Z}_{2r}\times K$ be surjective with fibres of size $c$ as in Theorem~\ref{thm:ma} with
-$p = 2$ (so $|K|$ odd), $n = 4m^2$ with $m^2 = q^e$ for a prime $q\nmid 2r|K|$, and $\epsilon\colon G\to\mathbb{Z}_2$
-nontrivial on $\ker\psi$. Let $Z^1$ and $Z^\epsilon$ be half the contraction and half the channel of $\epsilon$ on
-$\bar H = \mathbb{Z}_r\times K$. Then both are integral, $Z^1$ satisfies Proposition~\ref{prop:divided}, $Z^\epsilon$ has autocorrelation $m^2[g=0]$, and
-$|Z^1(y)|+|Z^\epsilon(y)|\le c$ for all $y$. If no entries of complete lists for the two, fixed by $x\mapsto qx$, and no
-relative shift meet this bound, then $G$ has no signed difference set.
+$p = 2$ (so $|K|$ odd), $n = 4m^2$ with $m^2 = q^e$ for a prime $q\nmid r|K|$, and $\epsilon\colon G\to\mathbb{Z}_2$
+nontrivial on $\ker\psi$. Then there are integer functions $Z^1$, $Z^\epsilon$ on $\bar H = \mathbb{Z}_r\times K$ (by the
+proof half the contraction and half the channel of $\epsilon$) with sums $\pm s/2$ and $\pm m$, autocorrelations
+$m^2[g=0]+\lambda c/2$ and $m^2[g=0]$, $2\sum|Z^1|\le k$, $2\sum|Z^\epsilon|\le k$, and $|Z^1(y)|+|Z^\epsilon(y)|\le c$ for
+all $y$. Let $L^1$ contain every $Z$ on $\bar H$ fixed by $x\mapsto qx$ with $|Z|\le c$, $\sum Z = s/2$, autocorrelation
+$m^2[g=0]+\lambda c/2$ and $2\sum|Z|\le k$, and $L^\epsilon$ every such $Z$ with $\sum Z = m$ and autocorrelation
+$m^2[g=0]$. If no $Z^1\in L^1$ and translate of an entry of $L^\epsilon$ meet this bound, then $G$ has no signed difference
+set.
 \end{proposition}
 
 \begin{proof}
@@ -589,8 +630,9 @@ integer form of Theorem~\ref{thm:mcfarland} fixes a translate of each by $q$.
 \end{proof}
 
 \begin{proposition}[the odd-fibre split]\label{prop:oddfibre} % C99
-Let $G\to V$ have kernel $\{0,u\}$ with $\gcd(|V|,n) = 1$, and let $L_c$ and $L_x$ be lists of all vectors as in
-Proposition~\ref{prop:join2}, complete without the restriction $\lambda\ge0$. If $L_x$ is empty, or if no pair and shift
+Let $G\to V$ have kernel $\{0,u\}$ with $\gcd(|V|,n) = 1$, and let $L_c$ and $L_x$ be lists complete for $(2,k,\lambda,s)$
+and $(2,n,0,s_2)$ as in Proposition~\ref{prop:join2} but without the condition $k'\le\sum_h\bar m(b(h))$, for $\lambda$ of
+either sign. If $L_x$ is empty, or if no pair and shift
 meet the conditions of Proposition~\ref{prop:join2}, then $G$ has no signed difference set.
 \end{proposition}
 
@@ -603,8 +645,9 @@ $\lambda = 0$ and~\cite[Thm.~3.1]{tan26}. The five joins settle \zrows{Z99}, \zr
 \begin{proposition}[channels over a $2$-group]\label{prop:twoadic} % C80
 Let $Y$ be an integer function on $U\times\mathbb{Z}_r$, $U$ a $2$-group with $|U|\ge2$ on which $x\mapsto qx$ is
 $x\mapsto-x$, with autocorrelation $q^2[g=0]+\mu$, $q$ a prime, $\gcd(|U|r,q) = 1$, and some $e$ with $q^e\equiv1\pmod r$ and
-$q^e = -1$ on $U$. Suppose $r\nmid b$ whenever $\sum Y = |U|b\pm q$. Then there are a translate $Z$ of $\pm Y$ and an
-integer $\beta$ with $r\nmid\beta$ such that $Z(-x,j) = Z(x,j)$, $Z(x,qj) = Z(x,j)$ and
+$q^e = -1$ on $U$. Suppose $r\nmid b$ whenever $\sum Y = |U|b\pm q$. Then there are $Z\colon U\times\mathbb{Z}_r\to\mathbb{Z}$
+with autocorrelation $q^2[g=0]+\mu$ (by the proof a translate of $\pm Y$) and an integer $\beta$ with $r\nmid\beta$ such
+that $Z(-x,j) = Z(x,j)$, $Z(x,qj) = Z(x,j)$ and
 $\sum_jZ(x,j) = \beta+q[x=0]$ for all $x\in U$, $j\in\mathbb{Z}_r$.
 \end{proposition}
 
@@ -622,8 +665,10 @@ every such test. In the cases of the table this happens once $|U|$ exceeds a bou
 observe but do not prove. The test settles \zrows{Z89} cases and is ours.
 
 \begin{proposition}[the spike rule]\label{prop:spike} % C100
-Let $G = \mathbb{Z}_2\times V$ with $V = P\times Q$, $|P| = p$ prime, $n = R^2$ with every prime of $R$ self-conjugate
-modulo $p$ and $2$ self-conjugate modulo $\exp Q$, and let $X$, $W$ be the contraction to $V$ and its twist. If for no signs
+Let $G = \mathbb{Z}_2\times V$ with $V = P\times Q$, $|P| = p$ prime, $|Q|>1$ prime to $p$, $\gcd(|V|,n) = 1$, $n = R^2$
+with $R$ even, every prime of $R$ self-conjugate modulo $p$ and $2$ self-conjugate modulo $\exp Q$, and $t\not\equiv1\pmod p$
+an integer prime to $|V|$ with $t\equiv\ell^{f_\ell}\pmod{\exp V}$ for every prime $\ell\mid n$; let $X$, $W$ be the
+contraction to $V$ and its twist. If for no signs
 $\sigma,e,\sigma',e'$ with $p\mid\sigma s-eR$ and $p\mid\sigma'R-e'R$ both
 $|\beta+\beta'+(e+e')R|\le2c$ and $|\beta-\beta'+(e-e')R|\le2c$ hold, where $\beta = (\sigma s-eR)/p$,
 $\beta' = (\sigma'R-e'R)/p$ and $c = |Q|$, then every fibre $\{(0,x),(1,x)\}$ has even weight.
@@ -640,23 +685,28 @@ $|X^P\pm W^P|\le2c$ there, which the hypothesis excludes.
 
 With every fibre even, Theorem~\ref{thm:halving} applies; the first step is the $\lambda = 0$ remark of~\cite{agz} and
 Theorem~\ref{thm:rigid}, the second McFarland's theorem~\cite[Thm.~3.4]{tan}; the rule is ours. It settles \zrows{Z72}
-cases. Lean has the multipliers that the proof takes from Theorem~\ref{thm:mcfarland} as hypotheses.
+cases.
 
 \subsection{Mod-\texorpdfstring{$q$}{q} vanishing}
 
 \begin{proposition}[the mod-$q$ split]\label{prop:modqsplit} % C47, C55, C62
-Let $q$ be a prime dividing $n$, $H$ a quotient of $G$ of order prime to $q$ with coset sums $a$, and
+Let $q$ be a prime dividing $n$, $H$ a quotient of $G$ with coset sums $a$, and
 $\psi_1,\dots,\psi_\ell$ homomorphisms from $H$ to the roots of unity of a field of characteristic $q$, one from each class
 under $\psi\mapsto\psi^q$ and $\psi\mapsto\psi^{-1}$, all nontrivial. Then for each $i$, $\psi_i(a) = 0$ or
 $\psi_i^{-1}(a) = 0$. Written in a basis over $\mathbb{F}_q$, each alternative is a system of congruences
-$\sum_hc_{i,j}(h)\,a(h)\equiv0\pmod q$ with integer coefficients. If for every choice of alternatives no integer vector on
-$H$ satisfies the chosen congruences together with the conditions of Lemma~\ref{lem:contraction}, then $G$ has no signed
-difference set with parameters $(v,k,\lambda)$.
+$\sum_hc_{i,j}(h)\,a(h)\equiv0\pmod q$ with integer coefficients. If for every choice of alternatives (the alternative of
+$\psi_1$ may be fixed) no integer vector $a$ on $H$ with $\sum_ha(h) = s$ satisfies the chosen congruences together with
+the conditions of Lemma~\ref{lem:contraction}, then $G$ has no signed difference set with parameters $(v,k,\lambda)$; when
+$H = G$ is cyclic and $\gcd(v,n) = 1$, $a$ may in addition be taken fixed by an integer $t$ as in
+Theorem~\ref{thm:mcfarland}.
 \end{proposition}
 
 \begin{proof}
 Theorem~\ref{thm:modq} for the coset sums on $H$, which satisfy $aa^{(-1)} = n+\lambda cH$; in a field one of the two
-factors vanishes, and $\psi(a) = 0$ implies $\psi^q(a) = \psi(a)^q = 0$.
+factors vanishes, and $\psi(a) = 0$ implies $\psi^q(a) = \psi(a)^q = 0$. Replacing $D$ by $-D$, by $x\mapsto D(-x)$ (which
+exchanges $\psi_1(a)$ and $\psi_1^{-1}(a)$) and, in the cyclic case, first by a translate fixed by $t$
+(Theorem~\ref{thm:mcfarland}) gives a signed difference set with the same parameters and $\sum_ha(h) = s$, the chosen
+alternative for $\psi_1$ and $a$ fixed by $t$.
 \end{proof}
 
 Lean closes a choice of alternatives in three ways. On a cyclic group with a multiplier, the vector lives on the orbits,
