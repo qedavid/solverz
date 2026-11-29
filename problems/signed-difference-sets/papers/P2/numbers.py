@@ -9,7 +9,7 @@ from collections import Counter
 from pathlib import Path
 
 PROBLEM = Path(__file__).resolve().parents[2]
-BASELINE = "signed-difference-sets/p2-baseline-2"  # git tag of the data the paper reports
+BASELINE = "signed-difference-sets/p2-baseline-3"  # git tag of the data the paper reports
 BUILD = Path(__file__).parent / "build"
 NOLOSS = Path(__file__).parent / "data" / "noloss"  # the no-loss Ma test (D14x), reused unchanged
 GORDON_UPDATE = Path(__file__).parent / "data" / "gordon-0363d5b.tsv"  # our Solution rows Gordon's 0363d5b decided (working file: not in BASELINE yet)
