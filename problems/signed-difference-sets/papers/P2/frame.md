@@ -89,3 +89,18 @@ Gordon's table: two sentences in §1, in full in §9 (not §2). The known result
 To App. B: `thm:planar` + `rem:planar`, `thm:pdsconverse` + `rem:pdsconverse` + `cor:fullweight`, `thm:twotorsion`,
 `prop:exp27`, C106 (split search). Forced zeros (C104, C105) move to §6 beside rule Q (they need McFarland's theorem);
 their credit (Lander 1983, Pott 1995) is still to be confirmed by a refuter before they print as ours.
+
+### §4 Characters and self-conjugacy (≈ 6.5 pp, one section, three subsections; decided 2026-11-29)
+
+(a) Turyn's congruence: `thm:turyn` (Result; Turyn, He–Wu) with one sentence for C23 (composite modulus, ours with the
+box); `prop:box` (ours); `thm:selfconjvalue`, `thm:descent` (Results, with their remarks); `thm:rigid` (ours: signed form).
+(b) Ma's lemma: `thm:ma` (Result) with `rem:ma-general`; C33 split off as our Proposition (Ma at its edge; credit vs Pott
+1995 to be checked by a refuter); the (9,8,−1) set as an Example (Lean: `Tests.MaNonCyclic.*`) and a Remark (breaks the
+single-subgroup form, has Ma–Schmidt's form, open for SDS; R110 wording); `cor:macomb` as Result (Turyn Thm 6, R96);
+`thm:halving` (ours: signed form), `rem:halving`, `ex:halving`, `cor:mod8`; `prop:divided` (ours).
+(c) p-group quotients: `thm:smallexp` (ours; exponent 2 extends He–Wu), `rem:smallexp`; `thm:sylow`, `ex:sylow`;
+`thm:cube`, `ex:cube`.
+
+To App. B: `prop:marked`, `thm:defect` (with a row in §4's reach table: 1,008 only-it), `thm:block` + `rem:defect` +
+`prop:blockB/M/Z/quot`, `thm:rulee`, `thm:edge` + `cor:edgeblocks`, `rem:sc2`, `ex:n464`, C63 (one sentence; Lean name to
+confirm).
