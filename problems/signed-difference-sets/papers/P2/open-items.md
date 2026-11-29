@@ -101,3 +101,39 @@ access until at least year end). Now also: our cross-table hits on his DS/CW tab
 - Remote Control: interrupting a turn from the app stops all background agents (observed several times).
 - Main folder has uncommitted changes of another session (CW problem setup) plus our two candidate rows.
 - state.md "Running" list is out of date (the overnight session updates it).
+
+## 7. Agent results index (every run of 2026-11-27/28: result, what is open, where the full report is)
+
+Paths are relative to the problem folder; scratch/ is git-ignored but stays on disk.
+
+| Agent run | Result in short | Still open | Full record |
+|---|---|---|---|
+| Completeness audit | FLAWED: credits (Gordon update, N2996), counts not closing (25 rows), doubling absent, open cases unexplained, no-loss Ma, unstated big criteria, invalid stored sets, construction credits | all turned into decisions 1–25 | papers/P2/reviews/completeness.md |
+| Senior referee read | main result is a count, §3 a catalogue, new criteria's share unshown, existence thin, open cases unanalysed, scope beyond SDS, verification scope, no figures; minor: undefined macro, CW(195,100) "halving", accounting, notation | all turned into decisions; points 6 (beyond SDS) and the "length" remain topics | papers/P2/reviews/referee.md |
+| NL-family literature (R104) | open from m = 7; m = 3, 4 Calderbank–Kantor, m = 5 Dissett, m = 6 Kohnert 2007 | research topic (candidates) | reviews/R104.md, R104/ |
+| O33 Lean | (4096,2146,1122) SDS on Z₂¹² in Lean (O33.hasSDS) via XorCube (8 s kernel) | equality with Kohnert's set unknown | lean/…/O33/, scratch/o33-lean/ |
+| Reach scan | reach per criterion, 34 complete scans; no firing on exists rows | 4 partial scans (C91S, RuleT ×2, halved row with orbit search) | papers/P2/data/reach-scan/ (report.md) |
+| A4/A5/A7 | N2996 out of Z50; 105 cases Gordon's update also decided (87 none, 18 exist); unique-reach column | — | scratch/p2-work/a457/progress.md |
+| A8 existence side | methods per set (477), 162 triples (25 cyclic), structure: all signed, 348/475 trivial multiplier, −1 multiplier of 44; multiplier conjecture and Hall fail (O63, O448, O500); Johnsen half carries over; literature: partly known (λ = 0 by CW product), λ ≠ 0 examples not in print | — (placed as F1, F7, F16) | scratch/p2-work/a8/ (structure.md, literature.md), papers/P2/data/existence/ |
+| A9 open cases | typology (3 types for gcd 1, 6 for gcd > 1), searches by kind (648 exhaustive, 494 no proof), worked case N280 (45,33,2); 72 open rows hit by validated rules (70 with Lean outside the root) | decision 27: searches stay computation | scratch/p2-work/a9/, papers/P2/data/open/ |
+| A10a verification scope | 15/18/31 (as stated/special/checker) of 64; stats (2,934 files, ≥ 80.5 h, median certificate 81 B, longest 2.8 h); worked certificate N290 | decision 26 | scratch/p2-work/a10a/ (scope.md, stats.md, certificate.tex) |
+| A12 negative results | no-loss Ma false ((9,8,−1), 441 exists rows); quotient pairs too weak (hand proof + exhaustive, 13 cases) | — (placed F4, F9) | scratch/p2-work/a12/ (progress.md, drafts.tex) |
+| Appendix fixes | citations fixed, closer lemmas cited (15/18/31 → 24/35/5), 153 names checked | scope column dropped (decision 31) | scratch/p2-work/appendix-fix/progress.md |
+| Formalization (General/) | all 8 main theorems in general form in Lean (slice, rule W, rule R, Sylow, cube, inertia, point mass, complement) + cyclo_cert for all p, J | root import (integration); wording points applied in §3 | scratch/p2-work/general/progress.md |
+| Non-multiplier Lean | O63 (2), O448 (2, 7), O500 (2), CW(91,36) (2, 3) not multipliers; also not up to sign | root import | scratch/p2-work/nonmult/progress.md, lean/…/Multipliers/ |
+| Doubling Lean | isSDS_double (general; covers twisted), quot, prod, hasSDS_prod_iff; all 8 doubled sets meet it; N448 derived | root import; §5 Remark → Theorem with the wording points | scratch/doubling/progress.md |
+| Transfer Lean | signed building-set transfer; 406 exists rows explained, 0 open; could certify N669, N3242, N16937; random transfer search found nothing on open rows | review (F17), root import, Tests file to Tests/ | scratch/transfer/progress.md |
+| Claims C104–C107 + R105 | all SURVIVE; C107 known (Delsarte–Goethals–Seidel 1971, Arasu–Jungnickel–Ma–Pott 1994) → its 3 rows are corrections | integration | claims/C104–C107.md, reviews/R105.md |
+| Unbuilt Lean files | 90 open rows built and axiom-clean (IndexQ 64, IndexQSign 23, OneZero 3); more built (RigidRows, QuotSplit Part27, OrbitRows 134/135), axiom check pending; N16721, N41357 no Lean | §2 of this list | scratch/unbuilt/progress.md, claims-draft.md |
+| Cross-table stage 0 (2026-11-23) | carried settled cases over: CW(195,100), 4 RDS(469,…) | RDS(469) on the Gordon list | main folder scratch/crosstables/work/ (notes.md, hits/summary.md) |
+| Inventory (stage 1) | tables reducing to SDS; 68 Arasu–Hollon weighing matrices best; boundary list | — | scratch/crosstables2/inventory.md |
+| Survey "theorems beyond SDS" | what each proof uses; slice lemma over Z[ζ_h]; E1/E2/E4 | refuted/deflated (R106) | scratch/crosstables2/theorems-beyond.md |
+| Broad web search | 27 finds (G1–G27): BH(Z_n,h) 2,687 open (Duc), Golay transversals ~44, Legendre pairs, … | — | scratch/crosstables2/broad-search.md |
+| R106 E1/E2/E4 | S_h SURVIVES; energy rule and near-Butson REFUTED at v = p (fix |V| ≥ 2); E1 Butson true but not ours (public, stronger); E2 survives, reach overstated (2 leftover cases); E4 vacuous | decision 30 (one remark) | reviews/R106.md, R106/ |
+| Stage 2 scans | §3 of this list | rest of the scans | scratch/crosstables2/stage2/ (progress.md, t1–t5 summary.txt) |
+| Findings draft | F1–F25 with paper sentence, plain explanation, evidence, status | all placed (revision.md); F25 corrected (H0 unproved) | papers/P2/drafts/findings.md |
+| Drafts §4, §5, §7 | method, constructions (+ patch), open cases | to merge | papers/P2/drafts/*.tex, *-notes.md |
+| §2 rewrite + its Lean check | statements as Lean proves them; 17 match, 2 stronger, 1 mismatch (descent, fixed) | 2 changes after the import | drafts/prelims-notes.md, prelims-lean.md |
+| §3 rewrite (Fable xhigh) | tiered, General/ names, rules stated, examples, technical appendix | §1 of this list | drafts/results-notes.md |
+| Lander literature (R107) | LMS 2010 Thm 1.3 (i), (ii) still open; case (i) = 2 ∥ λ; where the proof stops = H0's W | research topic | reviews/R107.md, R107/ |
+| §3 first attempt, transfer/unbuilt earlier runs, stage 2 first runs | stopped (Remote Control) or superseded | — | their progress files above |
