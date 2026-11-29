@@ -53,3 +53,23 @@ label, done / skipped (why), final text (or where it is).
 - **appendix.py** — CLOSER `prop:fibreres`: `FibreResidue.false_of_resSearch_fixed`, `FibreResidue.false_of_varCheck` (each grep-checked: one declaration, namespace `SignedDifferenceSets.FibreResidue`); RENAME (C101, `false_of_resSearch_fixed`) → the full name, so it is not repeated. `python appendix.py`: 81 statements, 11 cite General/.
 - **Build** — `latexmk`: OK, no undefined references, no warnings; box messages unchanged (36 Underfull, 3 Overfull, the same lines as before).
 - **For the researcher (not changed):** (1) prop:fibreres's numbered statement prints "every fibre contains a point fixed by t′"; both Lean theorems take one integer a with φ(ax) = φ(x) and t′(ax) = ax for all x (`haφ`, `hat`), which is stronger, so the printed hypothesis is weaker than Lean's (printed stronger); the sentence inherits it through "as above". (2) `data/scope.tsv` rows prop:ownership and prop:fibreres describe the old texts.
+
+## Decision 39 (2026-11-29): R108's wording fixes
+
+Lean re-read before each edit (R108's lines): `FibreResidue.false_of_resSearch_fixed` (FibreResidueSearch.lean:284-296), `resGo` leaf (:33-34), `FibreResidue.false_of_varCheck` (FibreResidue.lean:102-109), `OrbitCert` (FixedFibre.lean:33-35), `LinkRow` (CrossLink.lean:436-443), `quot`/`Dvds` (Rows.lean:62-85), `OFRow` (OrbitFibres.lean:1028-1034), `gStepB` (:232-234), `chainRun` (OrbitImage.lean:804-813), `not_hasSDS_pigeon`/`not_hasSDS_of_not_dvd` (`[Fact p.Prime]`), Table reach (no rule T row). All in `sections/technical.tex` unless noted.
+
+- **1. Coordinatewise quotients** — done. prop:crosslink: "and, for $G = \prod_i\mathbb{Z}_{m_i}$, $H_1,\dots,H_r$ quotients $\prod_i\mathbb{Z}_{d_{ji}}$ ($d_{ji}\mid m_i$, each factor reduced modulo $d_{ji}$) of order at least $2$ and prime to $m$, …". prop:orbitfibres: "and, for $G = \prod_i\mathbb{Z}_{m_i}$, quotients $G\to K = \prod_i\mathbb{Z}_{e_i}\to H = \prod_i\mathbb{Z}_{d_i}$ ($d_i\mid e_i\mid m_i$, each factor reduced) with $|H|\ge2$, …". f2Row sentence: "on a chain of quotients of this kind, each a quotient of the next, …".
+- **2. prop:fibreres** — done. Lean's `a` is printed as $r$ ($a$ is the coset-sum vector, $c$ the fibre size of Lemma contraction). Statement:
+  ```latex
+  Let $\pi\colon G\to H$ be surjective with kernel cyclic of order $q$, $t$ an integer prime to $v$, and $t'$, $r$ integers
+  with $\pi(rx) = \pi(x)$ and $t'rx = rx$ for all $x\in G$ (so every fibre contains a point fixed by $t'$), such that $t'$
+  permutes the nonzero points of the kernel in cycles whose lengths $f$ divides. Suppose that for $s' = \pm s$ no integer
+  vector $a$ on $H$ has $a(h)\equiv0,\pm1\pmod f$ for all $h$, $a(th) = a(h)$ for the pairs $(h,th)$ of a chosen list,
+  $\sum_ha(h) = s'$ and the other conditions of Lemma~\ref{lem:contraction} for fibres of size $q$. Then no signed difference set on $G$ with parameters $(v,k,\lambda)$ is fixed by $t$ and $t'$.
+  ```
+  Proof, to match: "off $u_h$ the values of $D$ come in $t'$-cycles of lengths divisible by $f$". varCheck sentence: "if $t'$ and $r$ are as above, $N = |H|$, …" (the parenthesis "it need not be prime to $v$" dropped: the statement no longer asks it). "permutes" kept: for $f\ge2$ `OrbitCert` forces it (R108 F2.3); for $f = 1$ it is narrower than Lean, so the print stays a corollary.
+- **3. prop:orbitfibres, ω** — done: "and $\omega(O)$ the number of points of $G$ over $h$ with a nonzero value".
+- **4. prop:ownership** — done: "Let $G = \mathbb{Z}_p^2\times V$ with $p$ prime, $n = p^2n'$ …".
+- **5. ex:ruleR** (`sections/results.tex`) — done. Last sentences: "So rules R and W together settle the case; rule T (Proposition~\ref{prop:ruleT}) also settles it, by a search. No criterion of Table~\ref{tab:reach} excludes it."
+- **appendix.py** — not run: no cited name changed.
+- **Build** — `latexmk`: OK, no undefined references, no warnings; box messages identical to the build before.
