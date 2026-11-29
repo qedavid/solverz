@@ -5,7 +5,7 @@
   constructions leave 22,459 open (README, reproduced by the importer). On 2026-11-07 the table
   is 91.03% settled, 6,331 open (journal); our Lean-checked rules and objects settle 16,101 rows
   Gordon lists Open (`solutions.md`, Z1–Z33).
-- Every `none` rule so far is local: one quotient H, one prime p, a congruence modulus
+- Until I23 every `none` rule was local (tomography, C40–C44, is the global exception): one quotient H, one prime p, a congruence modulus
   (p^(e/2) from self-conjugacy C5/C13/C14/C23, Ma's lemma C21, the Sylow trace C22, the
   character rules C17/C19/C20) or a multiplier orbit structure (C9/C10 for every n, I13; the
   orbit search I5; coset sums A7, widened by self-conjugate primes C25; field descent C27)
@@ -64,8 +64,9 @@ folder `scratch/ideator/2026-11-06-core-{none,exists}.md`):
   without search when no value counts exist (C39), this reaches about 140 more rows, mostly p = 2 and class C/D2. Counting
   the plain coset sums adds nothing (C7's LP already has it; `x_counts`, 0 kills on 3,428 rows).
 - All quotients at once can decide a group no single quotient can: on Z_p × Z_p the p + 1 line contractions determine D
-  (Σᵢ Yᵢ(πᵢx) = pD(x) + s), and integrality mod p kills all 52 open Z_p² rows (I23, exploration; C40 in Lean for nine so
-  far; pairs of quotients are provably too weak, D15x). It is the first global argument that reaches core rows, and it
+  (Σᵢ Yᵢ(πᵢx) = pD(x) + s), and the line search kills all 52 open Z_p² rows (I23, exploration; integrality mod p alone for 49, the {0,±1} values for N3066,
+  N35724, N35796; in Lean via C40/C41). Pairs of quotients do not kill the 107 D15x rows (C111: a hand lemma for 94, an
+  unreviewed exhaustive search for 13; not 'most core rows'). It is the first global argument that reaches core rows, and it
   carries over: on any Z_p² quotient (175 more rows, 160 through Z_7²), through hyperplanes of Z_p^r (48), on Z_p² × Z_m (69,
   unchecked). It is strong where p is large (p(p − 1)/2 conditions mod p) and weak at p = 3, 5 alone; Z_{p^a} × Z_p gave
   nothing. The cost moves to listing the line vectors (multipliers, lattices for p ≥ 11).
