@@ -111,3 +111,19 @@ Classical first: `thm:modq` (Result; Pott, Lander), `thm:wilbrink` (Result; Wilb
 signed form; C95 one sentence). Then ours: `thm:slice`, `cor:ruleP` + `ex:ruleP`, `cor:ruleW`, `thm:ruleR` + `ex:ruleR`,
 `rem:sliceh` (proved on paper; the Butson part credited as known, R106). To App. B: `prop:modqsplit`. Inertia stays in §6
 (method: field descent); §5 is the one section organized by hypothesis, because p ∥ n is where §4 fails.
+
+### §6 Field descent and multipliers (≈ 5.5 pp, one section, three subsections; decided 2026-11-29)
+
+(a) Field descent: `thm:fbound` (Result; Schmidt), `thm:unram` (ours), `thm:kronecker` (Result), `thm:inertia` (ours) +
+`ex:inertia`, `rem:leungschmidt` shrunk to two sentences.
+(b) Multipliers, told as survives → fails → repaired: `thm:mcfarland` + `rem:mcfarland` (Result); the contracted multiplier
+theorem numbered (Result; Lean names of C10); the failures as Lean Examples right after McFarland: Hall's First Multiplier
+Theorem (Hall–Ryser 1951, not Hall 1947; (343,99,1), and CW(91,36) at λ = 0, Arasu–Seberry Cor. 1), Hall's Second
+((285,213,17), t = 7), the multiplier conjecture ((217,112,12)), Johnsen ((36,11,2), (64,22,6); counts 60/60/49/10, labelled
+computed); the signed Johnsen gcd condition m | gcd(v, s) as a Remark proved on paper (a Proposition if Lean proves it);
+then the repair: `lem:pointmass`, `thm:defectmult` (ours: Second Multiplier Theorem on G − D), `thm:ramified` +
+`rem:ramified`; `thm:exempt` + `rem:exempt`, `thm:partial` + `rem:partial` (Results in signed form).
+(c) Orbit counting: `prop:ruleq` (ours on Arasu, Gordon); forced zeros C104 + C105 (from §3; credit to be checked).
+
+To App. B: `thm:confinement` + `prop:levels`, `thm:intchannel`, `prop:fibreres`, `prop:crosslink` (with C66),
+`prop:orbitfibres`, `thm:periodpair`. Baumert's spectral method to §9 (searches).
