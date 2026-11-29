@@ -34,7 +34,7 @@ cor:macomb	as stated	maCombRule on Z_{rp} × K with CycloFacts p r (r = p^(j−1
 thm:rigid	as stated	self-conjugacy as ∃ i > 0, p^i x = −x on H
 thm:halving	as stated	G/⟨h⟩ as a surjection χ: G → H with |G| = 2|H|, χh = 0; k′, λ′, k″ hypotheses as printed; in (2) Lean's 2^i x = −x on K, printed with |K| odd
 prop:divided	as stated	General.ma_dvd_contract_quot_sub, ma_exists_divided, ma_exists_divided2 on ZMod (p^J) × K; part 1's pΣZ = s via p²(ΣZ)² = s² and sum_fibre; part 2: Lean gives p⁴(ΣZ₂)² = s², the sign by −Z₂
-cor:mod8	as stated	the appendix cites only the row certificates (DescentCert.not_hasSDS; HalfCert.not_hasSDS belongs to halving); the general form not_hasSDS_of_maDescent tests s′ = ±s, equivalent as s is even here
+cor:mod8	as stated	not_hasSDS_of_maDescent on Z_{2r} × K with CycloFacts 2 r (r = 2^(j−1); General.cycloFacts_pow), b = 1 (4 ∣ n), self-conjugacy as 2^i x = −x on K; its test runs over s′ = ±s, equivalent as s is even here (s² = n + λv, v even, 4 ∣ n)
 thm:block	as stated	FibreBlock.IsSDS.block_cls for any r > 0 with CycloFacts p r (General.cycloFacts_pow for r a power of p) and any p′-group V with p^i x = −x; pY − S = p^a·η(1_{h₀+P} − p[h₀]) verbatim
 lem:pointmass	as stated	General.pointmass; W(g) is the coefficient of D^(t)D^(−1) − λG at g
 thm:defectmult	as stated	—

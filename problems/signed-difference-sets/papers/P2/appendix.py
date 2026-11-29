@@ -66,6 +66,7 @@ CLOSER = {
     "thm:halving": ["hasSDS_half_of_parity", "halves_of_isSDS"],
     "prop:divided": ["General.ma_exists_divided", "General.ma_exists_divided2", "General.ma_dvd_contract_quot_sub",
                      "IsSDS.exists_divided", "IsSDS.exists_divided2", "Ma.dvd_contract_quot_sub", "IsSDS.prod_dvd_divided_sub"],
+    "cor:mod8": ["not_hasSDS_of_maDescent", "DescentCert.not_hasSDS"],  # C26's HalfCert.not_hasSDS is thm:halving's
     "thm:block": ["FibreBlock.IsSDS.block_cls"],
     "lem:pointmass": ["General.pointmass", "General.exists_multiplier_of_dvd_W"],
     "thm:defectmult": ["IsSDS.exists_fixed_of_defect"],
@@ -100,7 +101,7 @@ CLOSER = {
     "thm:rdsminus": ["IsRDS.isSDS_rMinusN_affine_sq"],
 }
 REPLACED = {"thm:pds", "thm:pdsconverse", "cor:fullweight", "prop:exp27", "thm:edge", "cor:edgeblocks", "thm:slice", "thm:block",
-            "prop:blockB", "prop:blockM", "prop:blockZ", "prop:join4", "prop:join8"}
+            "prop:blockB", "prop:blockM", "prop:blockZ", "prop:join4", "prop:join8", "cor:mod8"}
 
 
 def lean_names() -> dict[str, list[str]]:
