@@ -143,7 +143,7 @@ Paths are relative to the problem folder; scratch/ is git-ignored but stays on d
 | Batch 35/37 | (a), (b1–b13), (c), (d1–d7) applied; General wrappers for prop:divided; appendix.py cites new names; build clean; ownership skipped | cor:mod8 CLOSER, optional wordings (not decided) | drafts/batch35-log.md, 288a58f3 |
 | Ownership/fibreres writer (decision 38) | prop:ownership in the exact form of its two Lean theorems; prop:fibreres cites false_of_varCheck | data/scope.tsv rows of both stale | drafts/batch35-log.md "Decision 38", 78a2c631 |
 | Refuter R108 | FLAWED in wording only: crosslink, orbitfibres (coordinatewise quotients), fibreres (Lean's single a, t′ need not be prime to v, f divides cycle lengths), ω counts points; ownership and ex:ruleR SURVIVE (rules R and W settle it; rule T also does) | fixes → decision 39 | reviews/R108.md, R108/ (ef8d9e31) |
-| R108 fix writer | **running** (2026-11-29): applies decision 39 | its result | — |
+| R108 fix writer | done (2026-11-29, ca1a29d1): decision 39 applied; Lean integer a printed as r (a is the coset-sum vector) | — | drafts/batch35-log.md |
 | §3 first attempt, transfer/unbuilt earlier runs, stage 2 first runs | stopped (Remote Control) or superseded | — | their progress files above |
 
 ## 8. Overnight session 2026-11-29 (log)
