@@ -144,6 +144,9 @@ Paths are relative to the problem folder; scratch/ is git-ignored but stays on d
 | Ownership/fibreres writer (decision 38) | prop:ownership in the exact form of its two Lean theorems; prop:fibreres cites false_of_varCheck | data/scope.tsv rows of both stale | drafts/batch35-log.md "Decision 38", 78a2c631 |
 | Refuter R108 | FLAWED in wording only: crosslink, orbitfibres (coordinatewise quotients), fibreres (Lean's single a, t′ need not be prime to v, f divides cycle lengths), ω counts points; ownership and ex:ruleR SURVIVE (rules R and W settle it; rule T also does) | fixes → decision 39 | reviews/R108.md, R108/ (ef8d9e31) |
 | R108 fix writer | done (2026-11-29, ca1a29d1): decision 39 applied; Lean integer a printed as r (a is the coset-sum vector) | — | drafts/batch35-log.md |
+| Tables (decision 40) | done (2026-11-29, 62f2d05d): tab:known in §2 (23 rows), tab:overview in §3 (27 rows, absorbs tab:reach), overview.py | inertia: reach.tsv 45 vs \zrows{Z77} 44 (table uses 44), find why; overview ~2.5 pages, the user to judge | drafts/tables-log.md |
+| Figures (decision 40) | done (2026-11-29, 9535d66a): fig:contraction (§2, checked CW(6,4)), fig:lines (§3), fig:open (end §3, may move to §1), figures.py | the text has no Figure~ef to them yet | drafts/figures-log.md |
+| Stale pointers | done (2026-11-29, 82b3214b): aselineTag, labels in tab:settled/tab:tests, scope.tsv and reach.tsv current, 205 \lean names exist | drafts/method.tex prints '0 … special form'; drafts/numbers_method.py needs stats.py rerun at p2-baseline-3; cor:mod8 cites HalfCert.not_hasSDS; refs.bib: 21 entries miss pages/publisher | drafts/pointers-log.md |
 | §3 first attempt, transfer/unbuilt earlier runs, stage 2 first runs | stopped (Remote Control) or superseded | — | their progress files above |
 
 ## 8. Overnight session 2026-11-29 (log)
