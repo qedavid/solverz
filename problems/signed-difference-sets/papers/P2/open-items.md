@@ -2,12 +2,11 @@
 
 The single list to go through with the user. Decisions so far: [revision.md](revision.md) (1–34, findings F1–F25 placed);
 plan: [plan.md](plan.md). Status markers: **[user]** needs the user's decision; **[work]** work with a decided outcome;
-**[night]** started in the overnight session (results in the files named).
+**[night]** in the overnight session of 2026-11-29 (only: unbuilt builds + axiom checks, integration build, stage 2 cheap rules, §3 Lean-match check, full axiom check).
 
 ## 1. Paper sections
 
 - **§1 Introduction, abstract, discussion: not written yet.** Placements decided (revision.md, findings F1–F25).
-  [night] drafts in drafts/intro.tex, drafts/discussion.tex (not merged).
 - **§2 Preliminaries: done**, user read it ("looks good for now"). Two changes wait for the integration build:
   Ma's lemma drops condition (C) once General/ (cyclo_cert) is imported; the inertia part cites General.no_autocorr_inertia
   (now in §3). Statement → Lean table: drafts/prelims-lean.md.
@@ -38,7 +37,7 @@ plan: [plan.md](plan.md). Status markers: **[user]** needs the user's decision; 
   plus 3 OneZero: N15206, N15360, N15361), "beyond SDS" subsection (CW(195,100) + cross-table hits after review), flow table
   (decision 4), F20 agreement in the caption.
 - **§7 Open cases**: draft drafts/open.tex (to merge); counts change after the integration.
-- **Figures** (decision 21): table map, reach chart, lines-and-fibres diagram. [night] drafts in drafts/figures/.
+- **Figures** (decision 21): table map, reach chart, lines-and-fibres diagram.
 - **AI statement**: short (decision 11) — the user's input wanted.
 - **Layout**: EJC style (decision 11b) at the end.
 - **Then**: the refuter's full pass (D1), the user's approval.
@@ -69,7 +68,7 @@ plan: [plan.md](plan.md). Status markers: **[user]** needs the user's decision; 
 - **Arasu–Hollon's 68 open group-invariant weighing matrices: 14 hit** (t1/summary.txt): [2,2,17] k=36 (C5, C14, C7, C23,
   C29, RuleT); [3,5,5] k=16 (C14, C7, C91S); [2,3,16] k=49 (C14, C7); C91L0: [2,2,2,9], [2,3,9], [2,4,9], [3,3,9] k=49;
   C91S only: [2,16] k=25, [2,32] k=25, [2,2,2,11] k=81, [2,4,11] k=81, [2,3,3,5] k=49, [3,3,11] k=49, [3,3,5] k=16.
-  The strongest candidates (published open list). [night] refuter review.
+  The strongest candidates (published open list); review not started.
 - **Gordon's CW table: 1,176 of 2,622 open hit** (t2/summary.txt); 80 by cheap reviewed rules alone (e.g. CW(155,12) by C8);
   most rest on C91S/RuleT/C26halfOrb (need review). Belongs also to the CW problem.
 - **Gordon's DS table directly (t4, v ≤ 100k): 3,771 open hit** by cheap rules (C13/C14 2,712, C23 1,243, C21 555, C7 242
