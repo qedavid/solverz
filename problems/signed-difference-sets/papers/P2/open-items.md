@@ -176,5 +176,10 @@ Paths are relative to the problem folder; scratch/ is git-ignored but stays on d
   are in the root but still `open` in instances.csv (await approval). The two §2 changes waiting for the import (Ma's (C),
   the inertia citation) are not applied yet: Ma's statement also has the new p ∤ |K| question (results-lean.md) — decide
   together.
-- **A5 full axiom check: running** (scratch/overnight/a5/).
+- **A5 full axiom check: done, clean** (scratch/overnight/a5/result.md; committed copy papers/P2/data/method/axioms/):
+  114,731 constants (89,667 theorems) in 2,933 modules at p2-baseline-2, axioms only propext, Classical.choice, Quot.sound;
+  0 sorryAx, 0 axiom/unsafe/opaque/extern/implemented_by declarations; detection tested on sorry and native_decide
+  probes; source scan of all 3,045 tracked .lean files clean. Resolves the method draft's 	odo (drafts/method.tex l. 38).
+- **Overnight session finished** (A1–A5 all done). Not done (out of scope or need the user): heavy cross-table rules,
+  t5 C19 rows 33,000+, Klein3Rows 12–14 (need more RAM), stage 3, all [user] items above.
 - **Next: A2 integration build, then A5 full axiom check** (after A1b).
