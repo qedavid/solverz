@@ -173,7 +173,7 @@ def main() -> None:
     (HERE / "sections" / "appendix.tex").write_text(r"""\section{Statements and their Lean names}\label{app:lean}
 
 Every statement of this paper that a case or a set rests on is a theorem of the library in~\repo{} at the tag
-\texttt{signed-difference-sets/p2-baseline}, namespace \lean{SignedDifferenceSets}. The table lists the Lean names of each numbered
+\texttt{\baselineTag}, namespace \lean{SignedDifferenceSets}. The table lists the Lean names of each numbered
 statement: first the theorems that state it as printed, then, after a semicolon, the tests and certificates that apply it to the
 cases. For a statement headed \emph{proved on paper} only the tests are in Lean. Names beginning with \lean{General.} are the general
 forms of the main theorems, in the library's folder \texttt{General}. Every settled case is a theorem \lean{¬ HasSDS G k λ} or

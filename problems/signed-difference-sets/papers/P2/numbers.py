@@ -52,6 +52,7 @@ def main() -> None:
     upstream_only = [r for r in opened if r["status"] != "open" and not r["lean"] and r not in he_wu]
 
     out = [
+        macro("baselineTag", BASELINE),
         macro("tableRows", fmt(len(rows))),
         macro("tableNone", fmt(sum(r["status"] == NONE for r in rows))),
         macro("tableExists", fmt(sum(r["status"] == EXISTS for r in rows))),
