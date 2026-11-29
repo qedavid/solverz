@@ -162,3 +162,19 @@ open problems at the end: the ten twins (F18), the Lander case H0 (F25, with the
 for SDS (e.g. Ma–Schmidt's non-cyclic form, R110).
 No separate discussion section: its items live in §2 (carry-over), §9 (local/global, reach chart, open problems), §10
 (method findings).
+
+### §10 Formalization (≈ 2 pp, no numbered statements; decided 2026-11-29)
+
+From `drafts/method.tex`: what Lean proves and what is only computed (with the two search labels); how a case is
+certified, with one tiny worked certificate; from the database to the statements; the size of the check; what the check
+caught (one or two sentences); reproduction (tags, database commit, archive). The AI statement follows §10 as a short
+unnumbered section before the references; written last (depends on the co-author and the journal).
+
+### Appendices and tables (decided 2026-11-29)
+
+A: the Lean map (every numbered statement → its Lean names). B: special criteria by family, B.1 (§3) … B.5 (§7), in the
+main sections' order; its opening says what qualifies (a certificate template, a per-case hypothesis, a narrow family,
+a single case); `thm:lineblocks` and `thm:signedam` are not in B (§7). C (new): searches (exhaustion, contraction then
+lift C103, Baumert's spectral method C52, orbit searches) and the table of the 163 new triples.
+One reach table per family section, at its end (main results, then its B criteria in a lower block, with Settled for
+those without a reach test), replaces the single `tab:overview`; the introduction's family table summarizes them.
