@@ -12,7 +12,7 @@ from pathlib import Path
 HERE = Path(__file__).parent
 PROBLEM = HERE.parents[1]
 LEAN = PROBLEM / "lean" / "SignedDifferenceSets"
-SECTIONS = ["preliminaries", "moved-from-s2", "results", "technical", "constructions", "tables"]
+SECTIONS = ["preliminaries", "counting", "moved-from-s2", "results", "moved-to-appB", "technical", "constructions", "tables"]
 ENVS = ("theorem", "lemma", "proposition", "corollary", "example", "result")
 BEGIN = re.compile(r"\\begin\{(" + "|".join(ENVS) + r")\}(?:\[[^\n]*?\])?(?:\\label\{([^}]*)\})?\s*(?:%\s*(.*))?$")
 GENERAL = "General."  # names of lean/SignedDifferenceSets/General/

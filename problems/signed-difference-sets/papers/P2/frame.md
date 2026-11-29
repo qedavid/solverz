@@ -87,7 +87,7 @@ Gordon's table: two sentences in §1, in full in §9 (not §2). The known result
    `ex:complement` (54,52,16).
 
 To App. B: `thm:planar` + `rem:planar`, `thm:pdsconverse` + `rem:pdsconverse` + `cor:fullweight`, `thm:twotorsion`,
-`prop:exp27`, C106 (split search). Forced zeros (C104, C105) move to §6 beside rule Q (they need McFarland's theorem);
+`prop:exp27` (C106, the split search, goes to App. B.4 with the forced zeros, not B.1; `overview.py` still lists it in family 3: move it at C5). Forced zeros (C104, C105) move to §6 beside rule Q (they need McFarland's theorem);
 their credit is in §6 (c) (R111).
 
 ### §4 Characters and self-conjugacy (≈ 6.5 pp, one section, three subsections; decided 2026-11-29)
@@ -229,7 +229,7 @@ Each step: state → done (commit). Status lives here.
 
 **C. The rewrite, section by section along this frame**
 - [x] C1. §2 rewritten (pp. 2–5; log `drafts/c1-log.md`): Result environment added; known results held in `sections/moved-from-s2.tex` (input at the start of results) until C3–C5 place them; pick-ups for later steps in the log (rem:ma-cyclic wording vs §2.4 at C3; failure pointer to §6 at C5; stale 'Section 2' sentences at C11; drafts' Result references at C7–C9).
-- [ ] C2. §3. C3. §4. C4. §5. C5. §6. C6. §7 (moving and relabelling; new idea paragraphs; the §6 multiplier story).
+- [x] C2. §3 (pp. 5–7, `sections/counting.tex`, log `drafts/c2-log.md`). [ ] C3. §4. C4. §5. C5. §6. C6. §7 (moving and relabelling; new idea paragraphs; the §6 multiplier story).
 - [ ] C7. §8 (from `drafts/constructions.tex` + patch). C8. §9 (from `tables.tex`, `open.tex`, `drafts/open.tex`).
   C9. §10 (from `drafts/method.tex`); the `drafts/drafts-lean.md` fixes applied as each is merged.
 - [ ] C10. Appendices A, B (by family), C (searches, triples).
@@ -265,3 +265,4 @@ refuter passes, section by section or finer)
 - §2: table `tab:carryover` hard to read (row labels in words, a reading sentence, a caption that states the conclusion);
   the fold (`rem:fold`): credit and Lean; §2.4's lists of what transfers, fails and is open against Lean and R109/R110,
   and its credit wording (synthesis, partly folklore); the self-conjugacy and D^(t) conventions against the Lean definitions.
+- §3: `ex:complement` prints (9,8,1) first and (54,52,16) as the certificate case; the user chose (54,52,16) as the example (decision 41): lead with it.

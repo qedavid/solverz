@@ -1,0 +1,80 @@
+% Holding file (rewrite step C2, 2026-11-30): the special criteria of the counting family that Section 3.1 of the old
+% draft stated, moved verbatim with their labels, proofs and remarks. They go to Appendix B.1 in step C10 (frame.md,
+% Section contents, Section 3); until then technical.tex inputs this file at its start, so every label resolves.
+% thm:twotorsion and prop:exp27 are in technical.tex already.
+
+\subsection*{Counting conditions: special criteria (from Section~\ref{sec:family3}; to be placed in step C10)}
+
+% --- planar zero sets (after rem:parity in the old draft)
+
+\begin{theorem}[planar zero sets]\label{thm:planar} % C60
+Let $D$ be a signed difference set on $G$ with $v$ odd, $\lambda$ even and $d(d-1) = v-1$, where $d\ge 2$ and $3\nmid d$,
+and suppose $2\equiv p^{f_p}\pmod{\exp G}$ for every prime $p\mid d-1$. If for some $j$ the map $\sigma\colon x\mapsto 2^jx$
+satisfies $\sigma^3 = 1$ on $G$ and has no nonzero fixed point, then $D$ does not exist.
+\end{theorem}
+
+\begin{proof}
+By Remark~\ref{rem:parity}, $Z$ is a planar difference set with $v = d^2-d+1$. Since $\gcd(v,d-1) = \gcd(d^2-d+1,d-1) = 1$,
+Theorem~\ref{thm:mcfarland} in its integer form (Remark~\ref{rem:mcfarland}) gives a translate $Z'$ of $Z$ fixed by
+$x\mapsto 2x$, hence by $\sigma$. The orbits of $\sigma$ have sizes $1$ and $3$, and $0$ is the only
+fixed point; as $3\nmid d$, the set $Z'$ contains a fixed point, so $0\in Z'$. For $x\in Z'\setminus\{0\}$ also
+$2x\in Z'$, and the pairs $(0,x)$ and $(x,2x)$ both have difference $x$, while a planar set has each nonzero
+difference once; the two pairs differ because $x\neq0$.
+\end{proof}
+% Lean (IsSDS.false_of_planarZeros) takes gcd(v, d - 1) = 1 as a hypothesis; it follows from d(d - 1) = v - 1.
+
+\begin{remark}[proved on paper]\label{rem:planar}
+The proof uses $D$ only through $Z$: no planar difference set $Z\subseteq G$ with $|Z| = d\ge2$, $3\nmid d$, has $2$ as a
+multiplier in this sense together with such a $\sigma$. This is the counting of Hall~\cite{hall47} and
+Mann~\cite[Thm.~4.3]{baumert}; the published results for planar sets with multipliers $2$ and $3$
+(\cite[Cor.~4.4]{baumert}) and for $2\| n$ or $3\| n$ (Wilbrink~\cite{wilbrink}; see~\cite[\S5.2]{pott}) are different
+statements.
+\end{remark}
+
+Theorem~\ref{thm:planar} settles \lrows{PlanarZerosRows} cases.
+
+% --- full weight (the old unnumbered subsubsection "Full weight")
+
+For $k = v-1$ the zero set is a single point, and the minus set $E$ determines $D$; expanding $DD^{(-1)}$ gives a converse
+of Result~\ref{thm:pds} and Remark~\ref{rem:pds}. For $v$ odd and $\lambda\equiv v-2\pmod 4$, so that $\lambda$ is odd and
+Theorem~\ref{thm:parity} does not apply, a parity count on $E$ restricts $|E|$ (Corollary~\ref{cor:fullweight}).
+
+\begin{theorem}\label{thm:pdsconverse} % C68 (D)
+Let $D$ be a signed difference set with parameters $(v,v-1,\lambda)$ and $D(0)=0$, and $E$ the set where $D=-1$. If
+$\lambda\equiv v-2\pmod 4$, then $E=E^{(-1)}$, and $E$ is a partial difference set with parameters
+$(v,|E|,\mu_P-1,\mu_P)$, $\mu_P = |E|+(\lambda-v+2)/4$.
+\end{theorem}
+
+\begin{proof}
+Write $D = G-[0]-2E$. For $g\neq0$ let $e(g) = 1_E(g)$ and $N(g)$ the number of $x\in E$ with $x+g\in E$.
+Expanding $DD^{(-1)}$ at $g$ gives $2(e(g)+e(-g)) + 4N(g) = \beta$ with $\beta = \lambda-v+2+4|E|$. If $4\mid\lambda-v+2$, then
+$e(g)+e(-g)$ is even, so $e(g)=e(-g)$ and $E = E^{(-1)}$; then $e(g)+N(g) = \beta/4 = \mu_P$ for every $g\neq0$, which says
+that $E$ is a partial difference set with $\lambda_P-\mu_P = -1$.
+\end{proof}
+
+\begin{remark}[proved on paper]\label{rem:pdsconverse}
+Under the hypotheses of Theorem~\ref{thm:pdsconverse} also $P = G-[0]-E$ is a partial difference set with
+$\lambda_P-\mu_P = -1$, and $D = P-(G-P-[0])$ is the set of Remark~\ref{rem:pds} built from it: using $E = E^{(-1)}$,
+$GE = |E|G$ and $E^2 = |E|[0]+(\mu_P-1)E+\mu_P(G-[0]-E)$, a direct computation gives
+$PP^{(-1)} = \alpha G + \beta'[0] - P$ for integers $\alpha,\beta'$, and writing $G = [0]+P+(G-[0]-P)$ shows that $P$ has
+the parameters $\lambda_P = \alpha-1$, $\mu_P = \alpha$. Without $\lambda\equiv v-2\pmod 4$ the converse fails: for the
+Paley set $(7,6,-1)$ the set $E$ is skew.
+\end{remark}
+
+\begin{corollary}\label{cor:fullweight} % C68 (D2)
+Let $G$ have odd order $v$ and $\lambda\equiv v-2\pmod 4$. If every integer $0\le t\le v$ with
+$(v-1-2t)^2 = (v-1)(1+\lambda)$ has $(\lambda-v+2+4t)/4$ odd and $2t\neq v-1$, then $G$ has no signed difference set with
+parameters $(v,v-1,\lambda)$.
+\end{corollary}
+
+\begin{proof}
+A translate has $D(0) = 0$; let $t = |E|$, so that $s = v-1-2t$ and $s^2 = (v-1)(1+\lambda)$. In
+Theorem~\ref{thm:pdsconverse}, $e(g)+N(g) = \beta/4$. Pairing $x\mapsto 2y-x$ in $E$ gives $N(2y)\equiv e(y)\pmod 2$, so
+$e(y)+e(2y)\equiv\beta/4\pmod 2$. If $\beta/4$ is odd, $x\mapsto 2x$ (a bijection, as $v$ is odd) maps $E$ onto the complement
+of $E$ in $G\setminus\{0\}$, so $2t = v-1$.
+\end{proof}
+
+The corollary also follows from Theorem~\ref{thm:pdsconverse} and the theorem of Arasu, Jungnickel, Ma and
+Pott~\cite[Thm.~1.1]{ajmp}: an abelian partial difference set with $\lambda_P-\mu_P=-1$ is, up to complementation, of Paley
+type or has parameters $(243,22,1,2)$. For that sporadic case see Proposition~\ref{prop:exp27}. Together they settle
+\lrows{FullWeightRows} cases.

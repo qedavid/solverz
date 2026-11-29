@@ -35,8 +35,8 @@ KEY = re.compile(r"SDS\((\d+),(-?\d+),(-?\d+),\[([\d,]+)\]\)")
 EXAMPLE_CASE = re.compile(r"parameters \$\((\d+),(-?\d+),(-?\d+)\)\$ in \$([^$]*)\$")
 GROUP_FACTOR = re.compile(r"\\mathbb\{Z\}_\{?(\d+)\}?(?:\^\{?(\d+)\}?)?")
 LABEL = re.compile(r"\\label\{([^}]*)\}")
-LEAN_TEXT = ("preliminaries", "moved-from-s2", "results", "technical")  # sections whose text may name a Lean name (lean_ok)
-LABEL_TEXT = ("preliminaries", "moved-from-s2", "results", "technical", "constructions", "tables")  # sections whose labels a row may cite
+LEAN_TEXT = ("preliminaries", "counting", "moved-from-s2", "results", "moved-to-appB", "technical")  # sections whose text may name a Lean name (lean_ok)
+LABEL_TEXT = ("preliminaries", "counting", "moved-from-s2", "results", "moved-to-appB", "technical", "constructions", "tables")  # sections whose labels a row may cite
 
 
 @dataclass(frozen=True)
@@ -241,8 +241,8 @@ def parse_key(key: str) -> tuple[int, int, int, list[int]]:
 
 
 def example_case(label: str, rows: list[dict]) -> tuple[int, int, int, list[int]]:
-    """The first case of the Example `label` in results.tex, found in the baseline table with no set."""
-    text = (HERE / "sections" / "results.tex").read_text(encoding="utf-8")
+    """The first case of the Example `label` in the sections, found in the baseline table with no set."""
+    text = "".join((HERE / "sections" / f"{s}.tex").read_text(encoding="utf-8") for s in LABEL_TEXT)
     body = re.search(r"\\begin\{example\}\\label\{" + re.escape(label) + r"\}(.*?)\\end\{example\}", text, re.S).group(1)
     m = EXAMPLE_CASE.search(body)
     v, k, lam = map(int, m.group(1, 2, 3))
@@ -636,6 +636,12 @@ def paper_labels() -> set[str]:
     return {m for s in LABEL_TEXT for m in LABEL.findall((HERE / "sections" / f"{s}.tex").read_text(encoding="utf-8"))}
 
 
+def reach_inputs() -> set[int]:
+    """The family sections whose reach table the paper inputs."""
+    text = "".join(p.read_text(encoding="utf-8") for p in (HERE / "sections").glob("*.tex"))
+    return {int(n) for n in re.findall(r"\\input\{build/reach-s(\d+)\}", text)}
+
+
 def reach_table(f: Family, ours: list[dict], rows: list[dict], reach: dict[str, dict], known: set[str], in_rows: set[str],
                 labels: set[str]) -> str:
     body, notes = [], []
@@ -660,17 +666,23 @@ def reach_table(f: Family, ours: list[dict], rows: list[dict], reach: dict[str, 
                 lean = ", ".join(tex_lean(n) for n in c.lean)
             else:
                 assert not c.lean and not c.example, (c.name, "Example and Lean name only for main rows")
-            body.append(tex_row([f"{c.name}, {ref(c.label)}", c.hypothesis, nums.fmt(len(mine)), *cells, example, lean],
+            name = f"{c.name}, {ref(c.label)}" if c.label in labels else c.name  # a PLANNED label: no \ref yet
+            body.append(tex_row([name, c.hypothesis, nums.fmt(len(mine)), *cells, example, lean],
                                 OVERVIEW))
             body += [tex_row([r"\quad " + t.sub, "", "", *reach_cells(reach[t.name], notes), "", ""], OVERVIEW)
                      for t in c.tests if t.sub]
     head = r"Criterion & Hypothesis & Settled & Reach & Only it & Example & Lean name\\"
     cols = r"@{}p{0.15\textwidth}p{0.235\textwidth}rrrp{0.16\textwidth}p{0.17\textwidth}@{}"
     first = FAMILIES[0].section
+    tabled = [g.section for g in FAMILIES if g.main or g.appendix]
+    if set(tabled) <= reach_inputs():
+        tests = rf"Tables~\ref{{tab:reach-s{tabled[0]}}}--\ref{{tab:reach-s{tabled[-1]}}}"
+    else:  # until the rewrite inputs every reach table: the old overview table lists the same tests
+        tests = r"Table~\ref{tab:reach}"
     if f.section == first:
         legend = (r"""Settled: the cases whose Lean certificate is this criterion's (each case counted once,
 Section~\ref{sec:tables}). Reach: the cases without a set that its test alone rules out; Only it: those that no other test of
-Tables~\ref{tab:reach-s3}--\ref{tab:reach-s7} rules out; both computed, not Lean-certified; ---: the test is a search too slow
+""" + tests + r""" rules out; both computed, not Lean-certified; ---: the test is a search too slow
 for the whole table. Example: the case of its Example, else the smallest case it settles. Lean name: the general form first;
 all in Appendix~\ref{app:lean}.""")
     else:

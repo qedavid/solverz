@@ -1,0 +1,98 @@
+\section{Counting conditions}\label{sec:family3}
+
+A signed difference set takes only the values $0$ and $\pm1$, and its autocorrelation is $\lambda$ at every $g\neq0$. The
+criteria of this section count the pairs $(x,x+g)$ by the values at their two ends; they use no characters. For $v$ odd and
+$\lambda$ even, parity forces the zeros to cover every difference (Theorem~\ref{thm:parity}); the nonnegativity of $1-D$
+bounds the minus points (Theorem~\ref{thm:complement}). Both are ours: the first is the signed form of a classical
+condition on weighing matrices, and we found no earlier statement of the second. They settle cases with few zeros or with
+large $s$; Table~\ref{tab:reach-s3}, at the end of the section, gives the cases each settles and its reach.
+
+For a signed difference set $D$ let $Z$ be its zero set, $d = v-k = |Z|$, and $k_- = (k-s)/2$ the number of $x$ with
+$D(x) = -1$.
+
+\subsection{Support parity}\label{sec:parity}
+
+\begin{theorem}[support parity; signed form of the condition of Wallis and Whiteman for $\lambda=0$, cf.~{\cite[\S2]{wallis-whiteman}}]\label{thm:parity} % C8
+Let $D$ be a signed difference set with parameters $(v,k,\lambda)$, $v$ odd and $\lambda$ even. Then every $g\neq 0$ is a
+difference of two elements of $Z$; in particular $d(d-1)\ge v-1$.
+\end{theorem}
+
+\begin{proof}
+For $g\neq0$, $D(x)D(x+g)$ is odd exactly when $x$ and $x+g$ both lie outside $Z$. By inclusion and
+exclusion their number is $v-2d+u(g)$, where $u(g)$ counts the $x$ with $x,x+g\in Z$. So
+$\lambda\equiv v-2d+u(g)\equiv 1+u(g)\pmod 2$, and $u(g)$ is odd, hence at least~$1$. Summing over
+$g\neq0$ gives $d(d-1) = \sum_{g\neq0}u(g)\ge v-1$.
+\end{proof}
+
+\begin{remark}[proved on paper]\label{rem:parity}
+The proof gives more than Lean states: every $g\neq0$ is a difference of two elements of $Z$ an odd number of times, and if
+$d(d-1) = v-1$, then $u(g) = 1$ for every $g\neq0$, so $Z$ is a planar difference set: $1_Z$ has autocorrelation
+$(d-1)[g=0]+1$.
+\end{remark}
+
+For $\lambda=0$ this is the classical bound for weighing matrices of odd order (Wallis and
+Whiteman~\cite[\S2]{wallis-whiteman}, who credit Geramita, Geramita and Wallis; Arasu and
+Seberry~\cite[Thm.~1(iii)]{arasu-seberry}), and the parity argument is Eades' proof as given by Seberry; we found it
+stated for $\lambda\neq0$ nowhere. Its case $d=1$ is~\cite[Cor.~4.5]{he-wu}. The bound settles \lrows{ParityRows} cases.
+
+\begin{example}\label{ex:parity}
+There is no signed difference set with parameters $(47,41,20)$ in $\mathbb{Z}_{47}$: here $d = 6$ and $d(d-1) = 30 < 46$.
+The smallest case of the table that only this bound excludes is $(11,9,4)$ in $\mathbb{Z}_{11}$, with $d = 2$; the
+database had settled it by a search.
+\end{example}
+
+Remark~\ref{rem:parity} is the starting point of a special criterion: under further hypotheses on $G$ and $d$ the equality
+case $d(d-1) = v-1$ is excluded (Theorem~\ref{thm:planar} in Appendix~\ref{app:technical}).
+
+\subsection{Complement bounds}\label{sec:complement}
+
+The second criterion is the first use of the route through $G\mp D$ of Section~\ref{sec:carryover}. As a function on $G$,
+the element $G-D$ is $1-D$: it is nonnegative, and by~\eqref{eq:complement} its autocorrelation is $n[g=0]+\mu'$ with
+$\mu' = v-2s+\lambda$. For $g\in G$ let $c_-(g)$ be the number of $x$ with $D(x)=D(x+g)=-1$.
+
+\begin{theorem}[complement bounds]\label{thm:complement} % C48
+% Lean: General.complement_bounds (General/)
+Let $D$ be a signed difference set with parameters $(v,k,\lambda)$, and $E\le G$ a subgroup of order $e$ with $2x=0$
+for all $x\in E$. Then
+\[
+  k_-(k_--1)\le (v-e)\Big\lfloor\frac{\mu'}{4}\Big\rfloor + (e-1)\cdot 2\Big\lfloor\frac{\mu'}{8}\Big\rfloor
+  \quad\text{and}\quad
+  2r\,e\,k_- - v\,r(r+1) \le e(e-1)\cdot 2\Big\lfloor\frac{\mu'}{8}\Big\rfloor \quad (r\in\mathbb{Z}).
+\]
+\end{theorem}
+
+\begin{proof}
+The function $X = 1-D$ takes the value $0$ on the plus points, $1$ on the zeros and $2$ on the minus points, and
+$\sum_x X(x)X(x+g) = v-2s+\lambda = \mu'$ for $g\neq0$. Expanding by the values, $\mu'$ is a sum of nonnegative pair
+counts in which the minus--minus pairs carry weight $4$, so $4c_-(g)\le\mu'$. If $2g=0$, the minus pairs at
+difference $g$ come in pairs $\{x,x+g\}$ counted twice, so $c_-(g)$ is even and $c_-(g)\le 2\lfloor\mu'/8\rfloor$. Since
+$\sum_{g\neq0}c_-(g) = k_-(k_--1)$, the first inequality follows by splitting the sum into $g\notin E$ and
+$g\in E\setminus\{0\}$. For the second, let $f_y$ be the number of minus points in $y+E$. Counting pairs of minus points
+with difference in $E$ gives $e\sum_{g\in E}c_-(g) = \sum_{y\in G}f_y^2$, and $\sum_y f_y = ek_-$. From
+$(f_y-r)(f_y-r-1)\ge0$ we get $\sum_y f_y^2\ge (2r+1)ek_- - vr(r+1)$; with $c_-(0) = k_-$ and the bound on $E\setminus\{0\}$
+this is the second inequality.
+\end{proof}
+
+The bounds hold for both signs of $s$; they bite when $s>0$ is large, so that $\mu'$ is small
+(Section~\ref{sec:carryover}). We found no earlier statement of them. The nonexistence of $\mathrm{CW}(88,81)$ by Arasu,
+Bayes and Nabavi~\cite[Thm.~3.4]{abn}, the nearest counting argument we know, contracts to $\mathbb{Z}_{44}$ and counts how
+the zeros pair up under the multiplier orbits; it does not use $1-D$. Theorem~\ref{thm:complement} settles
+\lrows{ComplementRows} cases; one further parameter set needs a longer count of the same kind
+(Theorem~\ref{thm:twotorsion} in Appendix~\ref{app:technical}).
+
+\begin{example}\label{ex:complement}
+There is no signed difference set with parameters $(9,8,1)$ in $\mathbb{Z}_3^2$: $s^2 = 16$; for $s = 4$ we get $k_- = 2$ and
+$\mu' = 2$, and the first bound with $E = 0$ reads $2\le 0$. This is the smallest case that only
+Theorem~\ref{thm:complement} excludes among the criteria of Table~\ref{tab:reach}; Lean settles it by a direct check. The
+smallest case whose Lean certificate is the bound is $(54,52,16)$ in $\mathbb{Z}_3\times\mathbb{Z}_{18}$ and in
+$\mathbb{Z}_3^2\times\mathbb{Z}_6$: $s = 30$, $k_- = 11$, $\mu' = 10$, and $110\le 53\cdot 2$ fails.
+\end{example}
+
+\subsection*{The reach of the counting conditions}
+
+Table~\ref{tab:reach-s3} lists the two criteria of this section and, in its lower block, the special criteria of this
+family, which are in Appendix~\ref{app:technical}: the planar zero sets of Theorem~\ref{thm:planar}; the case $k = v-1$,
+where the minus set is a partial difference set (Theorem~\ref{thm:pdsconverse}, Corollary~\ref{cor:fullweight} and
+Proposition~\ref{prop:exp27}); and the parameters $(256,246,182)$ (Theorem~\ref{thm:twotorsion}).
+
+\input{build/reach-s3}

@@ -18,6 +18,8 @@ Result~\ref{lem:square} & \lean{IsSDS.sum\_sq}\\
 Result~\ref{lem:translate} & \lean{IsSDS.translate}, \lean{IsSDS.neg}\\
 Result~\ref{lem:contraction} & \lean{abs\_contract\_le}, \lean{card\_fibre\_eq}, \lean{sum\_fibre}, \lean{IsSDS.contract\_sq}, \lean{IsSDS.contract\_autocorr}, \lean{IsSDS.sum\_abs\_contract\_le}, \lean{IsSDS.sum\_abs\_contract\_parity}\\
 Result~\ref{thm:pds} & \lean{IsPDS.isSDS\_minusZero}, \lean{IsPDS.hasSDS}\\
+Thm.~\ref{thm:parity} & \lean{IsSDS.exists\_zeros\_of\_parity}; \lean{not\_hasSDS\_of\_supportParity}\\
+Thm.~\ref{thm:complement} & \lean{General.complement\_bounds}, \lean{IsSDS.compBounds}; \lean{CompRow.not\_hasSDS}\\
 Thm.~\ref{thm:turyn} & \lean{IsSDS.contract\_congr\_pow}; \lean{not\_hasSDS\_of\_selfConj}; \lean{not\_hasSDS\_of\_moments}; \lean{not\_hasSDS\_90\_18\_2}, \lean{not\_hasSDS\_90\_72\_8}\\
 Thm.~\ref{thm:ma} & \lean{General.ma\_dvd\_contract\_sub}, \lean{General.ma\_le}, \lean{General.ma\_dvd\_lam\_mul}, \lean{Ma.dvd\_contract\_sub}, \lean{maRule}, \lean{IsSDS.dvd\_lam\_mul\_of\_ma}\\
 Thm.~\ref{thm:modq} & \lean{IsSDS.charSum\_mul\_charSum\_neg}; \lean{IsSDS.charSum\_eq\_zero\_or}\\
@@ -29,11 +31,6 @@ Thm.~\ref{thm:partial} & \lean{MF.exists\_multiplier\_of\_partial}; \lean{not\_h
 Thm.~\ref{thm:fbound} & \lean{IsSDS.totient\_mul\_le\_of\_chain}; \lean{IsSDS.totient\_mul\_le\_of\_descent}\\
 Thm.~\ref{thm:kronecker} & \lean{IsSDS.exists\_translate\_fixed\_of\_prime}; \lean{not\_hasSDS\_of\_rcosetRow}\\
 Thm.~\ref{thm:wilbrink} & \lean{IsSDS.wilbrink\_two}; \lean{not\_hasSDS\_of\_w2qRow}\\
-Thm.~\ref{thm:parity} & \lean{IsSDS.exists\_zeros\_of\_parity}; \lean{not\_hasSDS\_of\_supportParity}\\
-Thm.~\ref{thm:planar} & \lean{IsSDS.false\_of\_planarZeros}\\
-Thm.~\ref{thm:complement} & \lean{General.complement\_bounds}, \lean{IsSDS.compBounds}; \lean{CompRow.not\_hasSDS}\\
-Thm.~\ref{thm:pdsconverse} & \lean{FullWeight.e\_neg}, \lean{FullWeight.e\_add\_N}\\
-Cor.~\ref{cor:fullweight} & \lean{not\_hasSDS\_of\_d2}\\
 Thm.~\ref{thm:slice} & \lean{General.slice\_lemma}, \lean{General.slice\_lemma\_twist}, \lean{Slice.slice\_congr}, \lean{Ramified.slice\_congr\_twist}\\
 Cor.~\ref{cor:ruleP} & \lean{Slice.not\_hasSDS\_of\_large\_prime}\\
 Cor.~\ref{cor:ruleW} & \lean{General.slice\_weights}, \lean{General.slice\_weight\_class}, \lean{SliceW.okK\_marked}; \lean{not\_hasSDS\_of\_wRow}\\
@@ -60,6 +57,9 @@ Thm.~\ref{thm:tomosq} & \lean{Tomography.not\_hasSDS\_sq}, \lean{not\_hasSDS\_gr
 Thm.~\ref{thm:tan} & \lean{IsSDS.exists\_channel\_twist}, \lean{IsSDS.exists\_channel\_shift}; \lean{not\_hasSDS\_of\_twistRow}; \lean{IsSDS.shiftProfile}; \lean{not\_hasSDS\_sc}, \lean{not\_hasSDS\_nsc}; \lean{IsSDS.shiftProfilePow}; \lean{RuleTQuot.not\_hasSDS\_quot}, \lean{not\_hasSDS\_quot\_sc}\\
 Thm.~\ref{thm:signedam} & \lean{ArasuMa.exists\_x0\_of\_a1Base}, \lean{ArasuMa.two\_mul\_sub\_le}; \lean{not\_hasSDS\_of\_a1Row}\\
 Thm.~\ref{thm:dichotomy} & \lean{CentreDichotomy.dichotomy}, \lean{CentreDichotomy.sq\_dvd\_of\_const\_mod}; \lean{not\_hasSDS\_dich}\\
+Thm.~\ref{thm:planar} & \lean{IsSDS.false\_of\_planarZeros}\\
+Thm.~\ref{thm:pdsconverse} & \lean{FullWeight.e\_neg}, \lean{FullWeight.e\_add\_N}\\
+Cor.~\ref{cor:fullweight} & \lean{not\_hasSDS\_of\_d2}\\
 Thm.~\ref{thm:twotorsion} & \lean{TwoTorsion.not\_hasSDS}\\
 Prop.~\ref{prop:exp27} & \lean{not\_hasSDS\_of\_d3}\\
 Prop.~\ref{prop:marked} & \lean{not\_hasSDS\_of\_marked}\\
