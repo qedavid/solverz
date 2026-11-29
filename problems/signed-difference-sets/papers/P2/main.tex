@@ -1,4 +1,4 @@
-% P2: the full paper on our signed difference set work (baseline tag signed-difference-sets/p2-baseline).
+% P2: the full paper on our signed difference set work (baseline tag: numbers.py's BASELINE).
 % Build: latexmk (see latexmkrc); the PDF is build/main.pdf.
 \documentclass[11pt]{amsart}
 
@@ -8,9 +8,15 @@
 \usepackage{booktabs}
 \usepackage{longtable}
 \usepackage[margin=2.5cm]{geometry}
+\usepackage{pgfplots} % loads TikZ; the figures in figures/
+\pgfplotsset{compat=1.18}
+\usetikzlibrary{arrows.meta,calc,shapes.geometric}
+\definecolor{figBlue}{HTML}{0072B2}\definecolor{figOrange}{HTML}{E69F00} % Okabe-Ito, distinct in colour-blind vision
+\definecolor{figGreen}{HTML}{009E73}\definecolor{figRed}{HTML}{D55E00}
 \usepackage[hidelinks]{hyperref}
 
 \input{build/numbers}
+\input{build/figures} % figures.py
 \emergencystretch=1.5em % room for lines with long Lean names
 \newcommand{\repo}{\url{https://github.com/qedavid/solverz}}
 \newcommand{\lean}[1]{\texttt{#1}}
@@ -50,7 +56,7 @@ new nonexistence criteria and constructions, formally verified in Lean}
 \input{sections/results}        % extensions and new theorems with proofs, by technique
 \input{sections/method}         % searches and certificates; how Lean checks a row
 \input{sections/constructions}  % the new sets
-\input{sections/tables}         % counts: settled and reach per theorem; corrections; CW(195,100)
+\input{sections/tables}         % counts: settled per theorem (reach: Table tab:overview, section 3); corrections; CW(195,100)
 \input{sections/open}           % what stays open
 \input{sections/ai}             % how the work was done (AI tools, verification)
 

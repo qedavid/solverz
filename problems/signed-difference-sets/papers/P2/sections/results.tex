@@ -13,6 +13,18 @@ settles; a case settled by several criteria is counted once, under the one its L
 (Section~\ref{sec:tables}). The short names \emph{rule P}, \emph{rule W}, \emph{rule R}, \emph{rule Q}, \emph{rule D},
 \emph{rule E} and \emph{rule T} label rows of the tables; each is introduced with its statement.
 
+Table~\ref{tab:overview} lists the criteria with the shape of their hypotheses, the cases each settles, its example and
+its Lean name. Settling a case needs only one criterion, and many criteria reach much further: for each criterion whose test
+we could run on the whole table, Table~\ref{tab:overview} also gives its \emph{reach}, the number of the table's
+\tableNone{} cases without a signed difference set that its test alone rules out, and how many of them no other test of the
+table rules out. The reach is computed by our scripts, not certified case by case in Lean. Each script reproduces every case
+its criterion settles in Lean (with one exception, marked) and rules out none of the \tableExists{} cases that have a signed
+difference set; the scripts and their per-case results are in the repository (\texttt{papers/P2/data/reach-scan}). The
+table ends with the tests of the criteria of Section~\ref{sec:prelim} and Appendix~\ref{app:technical}, against which
+\emph{only it} is counted too.
+
+\input{build/overview}
+
 \subsection{Counting on the support}\label{sec:res-support}
 
 The simplest criteria count pairs of points by their values. For a signed difference set $D$ let $Z$ be its zero set,
@@ -77,7 +89,7 @@ The next bound uses the nonnegative function $1-D$. Write $\mu' = v-2s+\lambda$,
 number of $x$ with $D(x)=D(x+g)=-1$.
 
 \begin{theorem}[complement bounds]\label{thm:complement} % C48
-% Lean: General.complement_bounds (General/, root import pending)
+% Lean: General.complement_bounds (General/)
 Let $D$ be a signed difference set with parameters $(v,k,\lambda)$, and $E\le G$ a subgroup of order $e$ with $2x=0$
 for all $x\in E$. Then
 \[
@@ -166,7 +178,7 @@ $a\colon\mathbb{Z}_p\times V\to\mathbb{Z}$ write $a_j = a(j,\cdot)$ for the \emp
 sums.
 
 \begin{theorem}[the slice lemma]\label{thm:slice} % C69
-% Lean: General.slice_lemma, General.slice_lemma_twist (General/, root import pending)
+% Lean: General.slice_lemma, General.slice_lemma_twist (General/)
 Let $p$ be a prime, $V$ a finite abelian group with $p\nmid|V|$, and $a\colon\mathbb{Z}_p\times V\to\mathbb{Z}$ with
 autocorrelation $n[g=0]+\mu$, where $p\,\|\,n$. Then for all $i,j\in\mathbb{Z}_p$ and $g\in V$,
 \[
@@ -216,7 +228,7 @@ $(35,15,1)$ in $\mathbb{Z}_{35}$ ($n = 14$, $p = 7$, $w = 5$).
 \end{example}
 
 \begin{corollary}[slice weights; rule W]\label{cor:ruleW} % C71
-% Lean: General.slice_weights, General.slice_weight_class (General/, root import pending)
+% Lean: General.slice_weights, General.slice_weight_class (General/)
 Let $D$ be a signed difference set on $\mathbb{Z}_p\times V$, $p$ a prime, $p\nmid w = |V|$, $p\,\|\,n$. A slice with sum
 $z$ and $\kappa$ nonzero values has $|z|\le\kappa\le w$, $\kappa\equiv z\pmod 2$ and $w\kappa\equiv z^2\pmod p$, and
 $k = \sum_j\kappa_j$. If $p$ is odd, the weights $\kappa$ admissible for a given $|z|$ lie in one class modulo $2p$.
@@ -231,7 +243,7 @@ deviation of each slice (Section~\ref{sec:method}), a search over the slice sums
 Corollary~\ref{cor:ruleW} settles \lrows{G3WRows} cases.
 
 \begin{theorem}[a multiplier theorem for $p\,\|\,n$; rule R]\label{thm:ruleR} % C73
-% Lean: General.ruleR_multiplier, General.ruleR_slices_fixed (General/, root import pending)
+% Lean: General.ruleR_multiplier, General.ruleR_slices_fixed (General/)
 Let $a\colon\mathbb{Z}_p\times V\to\mathbb{Z}$ be as in Theorem~\ref{thm:slice}, $n\neq0$, and let $t$ be prime to $p|V|$ with
 $t\equiv1\pmod p$, $ty = p^fy$ for all $y\in V$, and $tx = q^{f_q}x$ for all $x\in\mathbb{Z}_p\times V$ and every prime
 $q\neq p$ dividing $n$; each such $q$ is prime to $p|V|$. Then $a(x) = a(tx-g)$ for some $g$. If moreover $\sum_x a(x)$ is
@@ -296,7 +308,7 @@ gives
 \end{equation}
 
 \begin{theorem}[Sylow divisibility]\label{thm:sylow} % C22
-% Lean: General.sylow_odd_quot, General.exists_sq_of_two_quot, General.sylow_two_dvd_quot, General.sylow_two_not_dvd_quot (General/, root import pending)
+% Lean: General.sylow_odd_quot, General.exists_sq_of_two_quot, General.sylow_two_dvd_quot, General.sylow_two_not_dvd_quot (General/)
 Let $D$ be a signed difference set, $p$ a prime and $H$ a quotient of $G$ of order $p^t$.
 \begin{enumerate}
 \item If $p$ is odd and $p^e\mid n$, then $p^{\min(t,\lceil e/2\rceil)}\mid s$.
@@ -338,7 +350,7 @@ $n = 5^3$ and the quotient $\mathbb{Z}_5^2$ give $25\mid s$, but $s = \pm20$.
 \end{example}
 
 \begin{theorem}[the cube rule]\label{thm:cube} % C96
-% Lean: General.cube_rule (General/, root import pending)
+% Lean: General.cube_rule (General/)
 Let $D$ be a signed difference set with $n = pm^2$, where $p\equiv1\pmod 3$ is a prime and every prime divisor of $m$ is
 $\equiv 2\pmod 3$, and write $p = a^2-ab+b^2$ with integers $a,b$. If $G$ has a quotient isomorphic to $\mathbb{Z}_3^r$, then
 \[
@@ -444,7 +456,7 @@ $\mathbb{Z}_2\times\mathbb{Z}_{100}$ it gives $F = 10$ where Schmidt's $F(100,12
 \zrows{Z30} cases.
 
 \begin{theorem}[the inertia theorem]\label{thm:inertia} % C56
-% Lean: General.no_autocorr_inertia, General.IsSDS.no_contraction_inertia (General/, root import pending)
+% Lean: General.no_autocorr_inertia, General.IsSDS.no_contraction_inertia (General/)
 Let $p\neq e$ be odd primes. No function $f\colon\mathbb{Z}_{pe}\to\mathbb{Z}$ has autocorrelation $p[g=0]+\mu$. In
 particular, no signed difference set with $n = p$ has a contraction onto $\mathbb{Z}_{pe}$.
 \end{theorem}
@@ -739,7 +751,7 @@ are congruent modulo $p$ and sum to $0$: if they are $\not\equiv0\pmod p$, all a
 least $(p-1)+(p-1)^2 = p(p-1)$, with equality only for $\eta(1,\dots,1,-(p-1))$; if they are $\equiv 0$, at least two are
 nonzero multiples of $p$ and the sum of squares is at least $2p^2$. So exactly one coset carries $Z$, in the stated form.
 \end{proof}
-% Lean (FibreBlock.IsSDS.block_cls) takes the cyclotomic fact (C) for the pair (p, r) as a hypothesis, for any r > 0.
+% Lean (FibreBlock.IsSDS.block_cls) takes CycloFacts p r as a hypothesis, for any r > 0; for r a power of p it is General.cycloFacts_pow.
 
 The divisibility is Ma's~\cite{ma-thesis,ma-schmidt}; the block structure is ours. Fourier inversion, written as an identity
 over a subgroup and checked case by case, reassembles the fibres of $V$ from the maps $\psi$; on that structure four short
@@ -760,7 +772,7 @@ itself; for signed difference sets we take it from $G\mp D$, whose coefficients 
 \end{equation}
 
 \begin{lemma}[the point-mass lemma]\label{lem:pointmass} % C65, C92 (the positivity step)
-% Lean: General.pointmass, General.exists_multiplier_of_dvd_W (General/, root import pending)
+% Lean: General.pointmass, General.exists_multiplier_of_dvd_W (General/)
 Let $D$ be a signed difference set, $n = n_1n_2$ with integers $n_1,n_2$, and $t$ prime to $v$ such that $n_1$ divides every
 coefficient of $W$. If $n_1> v-2s+\lambda$, then $D^{(t)} = [g]D$ for some $g\in(t-1)G$, and a translate of $D$ is fixed by
 $x\mapsto tx$.
@@ -802,7 +814,7 @@ For difference sets, Miller~\cite[Thm.~7]{miller} proves a multiplier theorem at
 $\lambda=0$ a version is due to Arasu and Xiang~\cite{arasu-xiang}. Its divisibility step holds for every integer function.
 
 \begin{theorem}[divisibility at a ramified prime; for difference sets Miller~{\cite[Thm.~7]{miller}}]\label{thm:ramified} % C92
-% Lean: General.pointmass (General/, root import pending)
+% Lean: General.pointmass (General/)
 Let $a\colon G\to\mathbb{Z}$ have autocorrelation $n[g=0]+\mu$, where $|G| = qv'$ with $q$ a prime, $q\nmid v'$, and
 $n = q^En'$ with $q\nmid n'$. Let $t$ be prime to $|G|$ with $t\equiv q^f\pmod{v'}$. Then $q^{E-1}$ divides every coefficient
 of $a^{(t)}a^{(-1)}-\mu G$. In particular, if $D$ is a signed difference set on $G$ and $q^{E-1}>v-2s+\lambda$, then $t$ is
@@ -894,6 +906,8 @@ satisfy $\sum_jY_j = s+p\,W$. Each $Y_j$ is restricted by the criteria for the c
 when no choice of one admissible vector per line makes $\sum_jY_j-s$ divisible by $p$ with quotient in the box; we call this
 \emph{line tomography}. As a search over the line contractions it settles $\zrows{Z44}+\zrows{Z90}$ cases
 (Section~\ref{sec:method}). At $n = p^2$ no search is needed.
+
+\input{figures/lines}
 
 \begin{theorem}[tomography at $n = p^2$]\label{thm:tomosq} % C44
 Let $p$ be a prime, $\pi\colon G\to\mathbb{Z}_p^2$ surjective with fibres of size $c$, $n = p^2$, and $s = pq$ an integer
@@ -1032,3 +1046,5 @@ translates, satisfies~\eqref{eq:join} with $|a|\le c$. This \emph{join} is Iiams
 Propositions~\ref{prop:join2}--\ref{prop:oddfibre}, all ours as complete tests. Two further criteria on $2$-groups and on
 $\mathbb{Z}_2\times V$ are Propositions~\ref{prop:twoadic} and~\ref{prop:spike}, and the split of the mod-$q$ vanishing of
 Theorem~\ref{thm:modq} into exact relations is Proposition~\ref{prop:modqsplit}.
+
+\input{figures/open} % the totals before and after; may move to the introduction

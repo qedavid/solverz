@@ -1,9 +1,14 @@
 \section{Preliminaries}\label{sec:prelim}
 
-This section fixes notation and collects the known results we use. Each numbered statement is printed in the form
+This section fixes notation and collects the known results we use; those that only one technique needs (the
+identity of Iiams, Liebler and Smith, Tan's channel theorem, the theorems of Leung and Schmidt and of Arasu and Ma)
+are quoted in Section~\ref{sec:results}, next to their use. Each numbered statement is printed in the form
 Lean proves (Section~\ref{sec:method}; the appendix gives its Lean name); where the published result is more
 general, a remark after it states the published form with its source. We give no proofs of published results.
 Section~\ref{sec:carryover} says which classical arguments carry over to signed difference sets and which do not.
+Table~\ref{tab:known} lists the results of this section with their sources and Lean names.
+
+\input{build/known}
 
 \subsection{Notation and basic facts}\label{sec:basics}
 
@@ -40,6 +45,8 @@ and $\sum_h |a(h)| \le k$ with $k-\sum_h|a(h)|$ even.
 
 Most of our nonexistence arguments end in the same way: a list of conditions on $a$ (from
 Lemma~\ref{lem:contraction} and the results below) that no integer vector on $H$ satisfies.
+
+\input{figures/contraction}
 
 \subsection{Characters and self-conjugacy}\label{sec:selfconj}
 

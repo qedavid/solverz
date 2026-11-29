@@ -2,6 +2,8 @@
 # listings); everything generated goes to build/. On an error LaTeX stops instead of
 # waiting for keyboard input.
 system('python numbers.py') == 0 or die "numbers.py failed\n";
+system('python overview.py') == 0 or die "overview.py failed\n"; # the tables of the criteria (§3) and the known results (§2)
+system('python figures.py') == 0 or die "figures.py failed\n"; # after numbers.py: checks its totals against build/numbers.tex
 $pdf_mode = 4;
 $lualatex = 'lualatex -interaction=nonstopmode -halt-on-error -file-line-error -synctex=1 %O %S';
 $out_dir = 'build';

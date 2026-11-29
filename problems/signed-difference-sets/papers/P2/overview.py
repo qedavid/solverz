@@ -1,0 +1,368 @@
+"""Writes build/overview.tex (Table tab:overview, the criteria of Section 3, which absorbs the reach table tab:reach) and
+build/known.tex (Table tab:known, the known results of Section 2). latexmk runs it after numbers.py.
+
+Counts come from instances.csv and data/reach.tsv at the baseline tag (numbers.py); a reach test is matched by its name, its
+reference read from the working data/reach.tsv. Lean names are those appendix.py lists for the statement, each checked to be
+declared; an Example's case is read from its environment in sections/results.tex and checked against the baseline table.
+"""
+import csv
+import importlib.util
+import io
+import re
+from dataclasses import dataclass
+from pathlib import Path
+
+import appendix
+
+HERE = Path(__file__).parent
+_spec = importlib.util.spec_from_file_location("p2_numbers", HERE / "numbers.py")  # `numbers` is a stdlib module
+nums = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(nums)
+
+REACH = "papers/P2/data/reach.tsv"  # relative to the problem folder, as at the baseline
+REF = {"thm": "Thm.", "prop": "Prop.", "cor": "Cor.", "lem": "Lemma", "rem": "Rem.", "ex": "Ex.", "sec": r"\S"}
+TIMEOUTS = "timeouts"
+OVERVIEW, KNOWN_COLS = "pprrrpp", "pppp"  # column kinds of the two tables
+NOT_IN_LEAN = "not in Lean"
+SOLUTION = re.compile(r"Z\d+")
+KEY = re.compile(r"SDS\((\d+),(-?\d+),(-?\d+),\[([\d,]+)\]\)")
+EXAMPLE_CASE = re.compile(r"parameters \$\((\d+),(-?\d+),(-?\d+)\)\$ in \$([^$]*)\$")
+GROUP_FACTOR = re.compile(r"\\mathbb\{Z\}_\{?(\d+)\}?(?:\^\{?(\d+)\}?)?")
+
+
+@dataclass(frozen=True)
+class Test:
+    """A test of data/reach.tsv, by its name there; `sub` labels it on a row of its own under its criterion."""
+    name: str
+    sub: str | None = None
+
+
+@dataclass(frozen=True)
+class Criterion:
+    name: str
+    label: str
+    hypothesis: str
+    settles: tuple[str, ...]  # the Solutions (Z<n>) or Lean row modules whose rows the section counts for it
+    lean: tuple[str, ...]  # names appendix.py lists for `label`
+    example: str | None = None  # label of its Example in results.tex
+    tests: tuple[Test, ...] = ()
+
+
+@dataclass(frozen=True)
+class Known:
+    name: str
+    label: str | None  # its statement or remark in Section 2; None for a result stated in the text only
+    statement: str
+    cites: tuple[str, ...]
+    lean: tuple[str, ...]  # () when not in Lean
+    claims: tuple[str, ...] = ()  # claims whose Lean names it may use besides its statement's (text without a label)
+    indent: bool = False  # a form of the result above it
+
+
+CRITERIA = (
+    Criterion("Support parity", "thm:parity", r"$v$ odd, $\lambda$ even; the zero count $d = v-k$",
+              ("ParityRows",), ("IsSDS.exists_zeros_of_parity",), "ex:parity", (Test("Support parity"),)),
+    Criterion("Planar zero sets", "thm:planar",
+              r"$v$ odd, $\lambda$ even, $d(d-1) = v-1$; $x\mapsto 2^jx$ of order $3$ without fixed points",
+              ("PlanarZerosRows",), ("IsSDS.false_of_planarZeros",), None, (Test("Planar zero sets"),)),
+    Criterion("Complement bounds", "thm:complement", r"$s$ large: minus points counted on $1-D\ge0$",
+              ("ComplementRows",), ("General.complement_bounds",), "ex:complement", (Test("Complement positivity"),)),
+    Criterion("Full weight", "cor:fullweight", r"$k = v-1$, $v$ odd, $\lambda\equiv v-2\pmod 4$",
+              ("FullWeightRows",), ("not_hasSDS_of_d2",)),
+    Criterion("Rule P", "cor:ruleP", r"$v = pw$, $p\nmid w$, $p\,\|\,n$, $3\le w\le p-2$",
+              ("G3Rows",), ("Slice.not_hasSDS_of_large_prime",), "ex:ruleP", (Test("Rule P"),)),
+    Criterion("Rule W", "cor:ruleW", r"$p\,\|\,n$, $p\,\|\,v$: slice weights; a search",
+              ("G3WRows",), ("General.slice_weights",)),
+    Criterion("Rule R", "thm:ruleR", r"$p\,\|\,n$, $p\,\|\,v$: a multiplier at $p$; a search",
+              ("G3RRows",), ("General.ruleR_multiplier",), "ex:ruleR"),
+    Criterion("Sylow divisibility", "thm:sylow", r"a quotient of order $p^t$, $p^e\mid n$",
+              ("Z25",), ("General.sylow_odd_quot",), "ex:sylow", (Test("Sylow divisibility"),)),
+    Criterion("Cube rule", "thm:cube",
+              r"$n = pm^2$, $p\equiv1$, primes of $m\equiv2\pmod3$; a quotient $\mathbb{Z}_3^r$",
+              ("Z74",), ("General.cube_rule",), "ex:cube", (Test("Cube rule"),)),
+    Criterion("Characters of small exponent", "thm:smallexp", r"a quotient of exponent $2$, $4$ or $3$",
+              ("Z17", "Z18", "Z19"), ("not_hasSDS_of_realChars", "not_hasSDS_of_gaussChars", "not_hasSDS_of_eisensteinChars"),
+              None, (Test("Characters of exponent $2$", "exponent $2$"), Test("Characters of exponent $4$", "exponent $4$"),
+                     Test("Characters of exponent $3$", "exponent $3$"))),
+    Criterion("Unramified descent", "thm:unram", r"a quotient $\mathbb{Z}_u$, $\gcd(u,n) = 1$, multipliers $1+Fj$",
+              ("Z30",), ("IsSDS.totient_mul_le",), None, (Test("Unramified field descent"),)),
+    Criterion("Inertia", "thm:inertia", r"$n = p$; a quotient $\mathbb{Z}_{pe}$, $p\neq e$ odd primes",
+              ("Z77",), ("General.no_autocorr_inertia",), "ex:inertia", (Test("Inertia rule"),)),
+    Criterion("Confinement", "thm:confinement", r"$p^2\mid u$; a translate fixed modulo $P$, checked by levels",
+              ("ConfinementRows",), ("Confinement.mul_le_of_confined",), None, (Test("Confinement"),)),
+    Criterion("Box bound", "prop:box", r"Turyn's congruence modulo $p^j$ in the box $|a|\le c$",
+              ("BoxRows",), ("not_hasSDS_of_box",), None, (Test("Box bound"),)),
+    Criterion("Ma with self-conjugate moduli", "cor:macomb", r"Ma's setting and self-conjugate $q_i$ with $q_i^{2j_i}\mid n$",
+              ("Z48",), ("maCombRule",), None, (Test("Ma's lemma with a second modulus"),)),
+    Criterion("Rigid images", "thm:rigid", r"$n = q^2$, primes of $q$ self-conjugate; a search on a lift",
+              ("RigidRows",), ("Rigid.eq_rigid",)),
+    Criterion("Halving", "thm:halving", r"an involution $h$ with $D(x+h)\equiv D(x)\pmod 2$",
+              ("Z29", "Z37", "Z40", "Z69", "Z32"), ("hasSDS_half_of_parity",), "ex:halving",
+              (Test("Halving, parity form", "parity form"), Test("Halving, the halved row", "the halved row"))),
+    Criterion("Divided contraction", "prop:divided", r"Ma's setting with $b\ge1$: coset sums divided by $p$",
+              ("Z39", "Z42", "Z43", "Z63"), ("General.ma_exists_divided",), None,
+              (Test("Divided contraction, value counts", "value counts"),)),
+    Criterion("Block structure", "thm:block", r"$n = p^{2a}$, $p$ self-conjugate modulo $\exp(G/U)$",
+              ("FibreRows", "FibreQuotRows"), ("FibreBlock.IsSDS.block_cls",)),
+    Criterion("Second multiplier theorem on $G-D$", "thm:defectmult", r"a part $n_1>v-2s+\lambda$ of $n$, $\gcd(v,n_1) = 1$",
+              ("Z54",), ("IsSDS.exists_fixed_of_defect",)),
+    Criterion("Ramified multipliers", "thm:ramified", r"$q\,\|\,v$, $q^E\,\|\,n$, $q^{E-1}>v-2s+\lambda$",
+              ("Z53",), ("RM.pow_dvd_cross_ram",)),
+    Criterion("Rule Q", "prop:ruleq", r"multipliers fixing $D$; forced cosets of an element of odd order",
+              ("Z57",), ("RuleQ.mul_le_unforced",), None, (Test("Rule Q, the bound", "the bound alone"),)),
+    Criterion("Line tomography", "thm:ils", r"a quotient $\mathbb{Z}_p^2$: one vector per line; a search",
+              ("Z44", "Z90"), ("TomographyFlat.sum_contract_flat",)),
+    Criterion("Tomography at $n = p^2$", "thm:tomosq", r"a quotient $\mathbb{Z}_p^2$, $n = p^2$, $cp<q+p-1$, $p\nmid q+1$",
+              ("TomographySquareRows",), ("Tomography.not_hasSDS_sq",), "ex:tomosq", (Test("Tomography at $n = p^2$"),)),
+    Criterion("Tan's channels", "thm:tan", r"a quotient $\mathbb{Z}_{p^{b+1}w}$, $\gcd(n,w) = 1$; lists of channels",
+              ("Z91", "Z98"), ("IsSDS.exists_channel_twist",)),
+    Criterion("Signed Arasu--Ma", "thm:signedam", r"$\mathbb{Z}_{pw}$, $n = p^e$, $n/p\equiv3\pmod4$",
+              ("Z94",), ("ArasuMa.exists_x0_of_a1Base",)),
+    Criterion("Centre dichotomy", "thm:dichotomy", r"a quotient $\mathbb{Z}_p\times\mathbb{Z}_r$, $r\nmid n$",
+              ("Z93",), ("CentreDichotomy.dichotomy",)),
+)
+
+KNOWN = (
+    Known("Square sum", "lem:square", r"$s^2 = k+\lambda(v-1)$.", ("gordon",), ("IsSDS.sum_sq",)),
+    Known("Contraction", "lem:contraction",
+          r"Coset sums: $|a|\le c$, sum $s$, square sum $k+\lambda(c-1)$, autocorrelation $\lambda c$.",
+          ("he-wu", "gordon", "bjl"), ("IsSDS.contract_sq", "IsSDS.contract_autocorr")),
+    Known("Turyn", "thm:turyn", r"$p$ self-conjugate modulo $\exp H$, $p^{2j}\mid n$: coset sums agree modulo $p^j$.",
+          ("turyn", "lander", "he-wu"), ("IsSDS.contract_congr_pow",)),
+    Known("Ma's lemma", "thm:ma", r"On $\mathbb{Z}_{p^j}\times K$, $p^{2b}\mid n$: $a(h+u)\equiv a(h)\pmod{p^b}$, so $p^b\le 2c$.",
+          ("ma-thesis", "tan", "arasu-hollon"), ("General.ma_dvd_contract_sub",)),
+    Known("published form", "rem:ma-general", r"$z = p^bX_1+PX_2$ for a cyclic Sylow $p$-subgroup.", ("ma-thesis",), (),
+          indent=True),
+    Known("Mod-$q$ vanishing", "thm:modq", r"$q\mid n$, $\psi$ into characteristic $q$ with $\sum_x\psi(x) = 0$: $\psi(D)\psi(D^{(-1)}) = 0$.",
+          ("pott", "lander"), ("IsSDS.charSum_mul_charSum_neg",)),
+    Known("Self-conjugate values", "thm:selfconjvalue",
+          r"$n = m^2$, primes of $m$ self-conjugate modulo $d$: order-$d$ characters give $\varepsilon m\zeta^i$.",
+          ("turyn", "tan"), ("ImageSearch.exists_tv_eq",)),
+    Known("published form", "rem:selfconjvalue", r"All nontrivial characters, the condition modulo $\exp Q$.",
+          ("turyn", "tan"), (), indent=True),
+    Known("McFarland's descent", "thm:descent", r"$m = q^j$, $q$ self-conjugate: $(a-b)/m$ is a signed difference set on $H$.",
+          ("mcfarland90", "miller"), ("IsSDS.hasSDS_divided",)),
+    Known("published form", "rem:descent", r"Every $m$ with $m^2\mid n$, given $a\equiv b\pmod m$ within $m$ of $b$.",
+          ("mcfarland90", "miller"), (), indent=True),
+    Known("McFarland's multipliers", "thm:mcfarland",
+          r"$\gcd(v,n) = 1$: a translate is fixed by every $t\equiv p^{f_p}\pmod{\exp G}$, $p\mid n$.",
+          ("mcfarland-thesis", "gordon", "tan"), ("IsSDS.exists_translate_fixed'",)),
+    Known("integer form", "rem:mcfarland", r"Every $D\in\mathbb{Z}[G]$ with $DD^{(-1)}\equiv n\pmod G$.",
+          ("mcfarland-thesis", "lander"), ("exists_translate_fixed_of_autocorr'",), indent=True),
+    Known("contracted form", None, r"The same for coset sums on $H$ with $\gcd(|H|,n) = 1$.",
+          ("lander", "agz"), ("IsSDS.exists_translate_fixed_contract'",), ("C10", "C16"), indent=True),
+    Known("Self-conjugate exemption", "thm:exempt",
+          r"No condition at a self-conjugate $p$ dividing $n$ to an even power.",
+          ("gordon-schmidt", "arasu-xiang"), ("IsSDS.exists_translate_fixed_contract_selfConj",)),
+    Known("published form", "rem:exempt", r"Without the parity hypothesis.", ("gordon-schmidt", "arasu-xiang"), (),
+          indent=True),
+    Known("Partial multipliers", "thm:partial",
+          r"$n = n_1n_2$, $t\equiv p^{f_p}$ for $p\mid n_1$, a size bound and a point-mass test: $a$ fixed by $t$.",
+          ("mcfarland-thesis", "leung-ma-schmidt14", "gordon-schmidt"), ("MF.exists_multiplier_of_partial",)),
+    Known("published form", "rem:partial", r"$S = (a^{(t)}a^{(-1)}-\mu H)/n_1$ has $SS^{(-1)} = n_2^2$.",
+          ("mcfarland-thesis", "leung-ma-schmidt14", "gordon-schmidt"), (), indent=True),
+    Known("Schmidt's bound", "thm:fbound", r"Field descent on $\mathbb{Z}_u$ along a chain to $F$: $\phi(u)\,n\le uFc^2$.",
+          ("schmidt-lnm", "tan"), ("IsSDS.totient_mul_le_of_chain",)),
+    Known("Kronecker descent", "thm:kronecker",
+          r"On $\mathbb{Z}_p$: a translate is fixed by $t$ of odd order with $t\equiv q^f$ for the primes $q\neq p$ of $n$.",
+          ("arasu-ma98", "leung-schmidt"), ("IsSDS.exists_translate_fixed_of_prime",)),
+    Known("Baumert's method", None, r"Spectral decision on cyclic groups, level by level; a search.",
+          ("baumert",), ("not_hasSDS_of_cycSearch",), ("C52",)),
+    Known("Wilbrink", "thm:wilbrink", r"$v$ odd, $n\equiv2\pmod4$, $\gcd(v,n) = 1$, $2$ a multiplier: $2k+1 = v$ or $2k = v+1$.",
+          ("wilbrink", "arasu-wilbrink"), ("IsSDS.wilbrink_two",)),
+    Known("Partial difference sets", "thm:pds", r"$P = P^{(-1)}$, $0\notin P$, $\lambda_P-\mu_P = 2$: $P-[0]$ is a signed difference set.",
+          ("he-wu",), ("IsPDS.isSDS_minusZero",)),
+    Known("the case $-1$", "rem:pds", r"$\lambda_P-\mu_P = -1$: $P-(G-P-[0])$ is a signed difference set.", ("hrs", "hcg"), (),
+          indent=True),
+)
+
+
+def tex_row(cells: list[str], kinds: str) -> str:
+    """A table row; a cell of a p column is set ragged right (without the array package)."""
+    return " & ".join(r"\raggedright " + c if f == "p" and c else c for c, f in zip(cells, kinds)) + r"\tabularnewline"
+
+
+def tex_lean(name: str) -> str:
+    """A Lean name in \\lean{}, breakable after its dots and underscores."""
+    return r"\lean{" + name.replace("_", r"\_\allowbreak ").replace(".", r".\allowbreak ") + "}"
+
+
+def ref(label: str) -> str:
+    return REF[label.split(":")[0]] + r"~\ref{" + label + "}"
+
+
+def primary(factors: list[int]) -> list[int]:
+    """The prime-power factors of the abelian group with these cyclic factors, sorted."""
+    out = []
+    for m in factors:
+        p = 2
+        while m > 1:
+            q = 1
+            while m % p == 0:
+                m, q = m // p, q * p
+            if q > 1:
+                out.append(q)
+            p += 1
+    return sorted(out)
+
+
+def tex_group(factors: list[int]) -> str:
+    parts, i = [], 0
+    while i < len(factors):
+        j = i
+        while j < len(factors) and factors[j] == factors[i]:
+            j += 1
+        m = str(factors[i]) if factors[i] < 10 else "{" + str(factors[i]) + "}"
+        parts.append(r"\mathbb{Z}_" + m + (f"^{j - i}" if j - i > 1 else ""))
+        i = j
+    return "$" + r"\times".join(parts) + "$"
+
+
+def tex_case(v: int, k: int, lam: int, g: list[int]) -> str:
+    return f"$({v},{k},{lam})$, " + tex_group(g)
+
+
+def parse_key(key: str) -> tuple[int, int, int, list[int]]:
+    v, k, lam, g = KEY.match(key).groups()
+    return int(v), int(k), int(lam), [int(x) for x in g.split(",")]
+
+
+def example_case(label: str, rows: list[dict]) -> tuple[int, int, int, list[int]]:
+    """The first case of the Example `label` in results.tex, found in the baseline table with no set."""
+    text = (HERE / "sections" / "results.tex").read_text(encoding="utf-8")
+    body = re.search(r"\\begin\{example\}\\label\{" + re.escape(label) + r"\}(.*?)\\end\{example\}", text, re.S).group(1)
+    m = EXAMPLE_CASE.search(body)
+    v, k, lam = map(int, m.group(1, 2, 3))
+    group = m.group(4).split("=")[0]
+    want = primary([int(f) for f, e in GROUP_FACTOR.findall(group) for _ in range(int(e or 1))])
+    found = [parse_key(r["key"]) for r in rows if KEY.match(r["key"])]
+    hits = [c for c, r in zip(found, rows) if c[:3] == (v, k, lam) and primary(c[3]) == want and r["status"] == nums.NONE]
+    assert len(hits) == 1, (label, v, k, lam, want, hits)
+    return hits[0]
+
+
+def lean_ok(label: str | None, names: tuple[str, ...], claims: tuple[str, ...], known: set[str], in_rows: set[str]) -> None:
+    """Each name is one appendix.py lists for `label` (or one of `claims`, or one the section text names), and is declared."""
+    listed = set(appendix.CLOSER.get(label, [])) if label else set()
+    cl = appendix.lean_names()
+    stmt_claims = next((c for _, lab, c in appendix.statements() if label and lab == label), [])
+    for c in (*stmt_claims, *claims):
+        listed.update(cl.get(c, []))
+    text = "".join((HERE / "sections" / f"{s}.tex").read_text(encoding="utf-8") for s in ("preliminaries", "results"))
+    for n in names:
+        named = n.replace("_", r"\_") in text
+        assert n in listed or named, (label, n, "not listed by appendix.py or the section")
+        assert n.split(".")[-1] in known | in_rows, (label, n, "not declared")
+
+
+def reach_rows() -> dict[str, dict]:
+    """The reach tests by name: numbers at the baseline, the label from the working file."""
+    base = {r["name"]: r for r in csv.DictReader(io.StringIO(nums.baseline_text(REACH)), delimiter="\t")}
+    work = {r["name"]: r for r in csv.DictReader((HERE / "data" / "reach.tsv").open(encoding="utf-8"), delimiter="\t")}
+    assert set(base) == set(work), set(base) ^ set(work)
+    for name, r in base.items():
+        r["label"] = work[name]["label"]
+    return base
+
+
+def reach_cells(r: dict, notes: list[str]) -> list[str]:
+    mark = r"\textsuperscript{$*$}" if r["note"] == TIMEOUTS else ""
+    if r["own"] != r["settled"]:
+        mark += r"\textsuperscript{$\dagger$}"
+        notes.append(rf"$^\dagger$\,Reproduces {nums.fmt(int(r['own']))} of its {nums.fmt(int(r['settled']))} cases; the others "
+                     "need an orbit search.")
+    return [f"{nums.fmt(int(r['reach']))}{mark}", nums.fmt(int(r["unique"]))]
+
+
+def overview(rows: list[dict], reach: dict[str, dict], known: set[str], in_rows: set[str]) -> str:
+    ours = [r for r in rows if r["source"].startswith(nums.OPEN_IN_SOURCE) and r["lean"] and r["solution"]]
+    used = [t.name for c in CRITERIA for t in c.tests]
+    assert len(used) == len(set(used)) and set(used) <= set(reach), set(used) - set(reach)
+    body, notes = [], []
+    for c in CRITERIA:
+        lean_ok(c.label, c.lean, (), known, in_rows)
+        mine = [r for r in ours if r["solution"] in c.settles or (r["lean"].count(".") >= 2 and r["lean"].split(".")[1] in c.settles)]
+        assert mine and all(SOLUTION.fullmatch(s) or any(r["lean"].split(".")[1] == s for r in ours) for s in c.settles), c.name
+        if c.example:
+            case = tex_case(*example_case(c.example, rows)) + r" (Ex.~\ref{" + c.example + "})"
+        else:
+            case = tex_case(*min(parse_key(r["key"]) for r in mine))
+        inline = [t for t in c.tests if t.sub is None]
+        assert len(inline) <= 1 and (not inline or len(c.tests) == 1), c.name
+        nums_cells = reach_cells(reach[inline[0].name], notes) if inline else ["", ""] if c.tests else ["---", "---"]
+        lean = ", ".join(tex_lean(n) for n in c.lean)
+        body.append(tex_row([f"{c.name}, {ref(c.label)}", c.hypothesis, nums.fmt(len(mine)), *nums_cells, case, lean], OVERVIEW))
+        body += [tex_row([r"\quad " + t.sub, "", "", *reach_cells(reach[t.name], notes), "", ""], OVERVIEW)
+                 for t in c.tests if t.sub]
+    others = sorted((r for name, r in reach.items() if name not in used), key=lambda r: -int(r["reach"]))
+    body.append(r"\midrule" + "\n" + r"\multicolumn{7}{@{}l}{\emph{Other criteria: Section~\ref{sec:prelim} and Appendix~\ref{app:technical}}}\\")
+    body += [r"\multicolumn{2}{@{}l}{" + f"{r['name']}, {ref(r['label'])}" + "} & "
+             + tex_row([nums.fmt(int(r["settled"])), *reach_cells(r, notes), "", ""], OVERVIEW[2:]) for r in others]
+    head = r"Criterion & Hypothesis & Settled & Reach & Only it & Example & Lean name\\"
+    cols = r"@{}p{0.15\textwidth}p{0.235\textwidth}rrrp{0.16\textwidth}p{0.17\textwidth}@{}"
+    return (r"""\begingroup\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{longtable}{""" + cols + r"""}
+\caption{The criteria of this section and their reach.}\label{tab:overview}\label{tab:reach}\\
+\toprule
+""" + head + r"""
+\midrule
+\endfirsthead
+\toprule
+""" + head + r"""
+\midrule
+\endhead
+""" + "\n".join(body) + r"""
+\bottomrule
+\multicolumn{7}{@{}p{\textwidth}@{}}{Settled: the cases whose Lean certificate is this criterion's (each case counted once,
+Section~\ref{sec:tables}). Reach: the cases without a set that its test alone rules out; Only it: those that no other test of
+the table rules out; both computed, not Lean-certified; ---: the test is a search too slow for the whole table.
+Example: the case of its Example, else the smallest case it settles. Lean name: the general form first; all in
+Appendix~\ref{app:lean}. $^*$\,Lower bound: the scan ran out of time on a few cases. """ + " ".join(dict.fromkeys(notes)) + r"""}
+\end{longtable}
+\endgroup
+""")
+
+
+def known_table(known: set[str], in_rows: set[str]) -> str:
+    keys = set(re.findall(r"^@\w+\{([^,]+),", (HERE / "refs.bib").read_text(encoding="utf-8"), re.M))
+    body = []
+    for k in KNOWN:
+        assert set(k.cites) <= keys, (k.name, set(k.cites) - keys)
+        lean_ok(k.label, k.lean, k.claims, known, in_rows)
+        name = (r"\quad " if k.indent else "") + k.name + (", " + ref(k.label) if k.label else "")
+        lean = ", ".join(tex_lean(n) for n in k.lean) or NOT_IN_LEAN
+        body.append(tex_row([name, k.statement, r"\cite{" + ",".join(k.cites) + "}", lean], KNOWN_COLS))
+    head = r"Result & Statement & Source & Lean name\\"
+    cols = r"@{}p{0.2\textwidth}p{0.43\textwidth}p{0.12\textwidth}p{0.21\textwidth}@{}"
+    return (r"""\begingroup\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{longtable}{""" + cols + r"""}
+\caption{The known results we use.}\label{tab:known}\\
+\toprule
+""" + head + r"""
+\midrule
+\endfirsthead
+\toprule
+""" + head + r"""
+\midrule
+\endhead
+""" + "\n".join(body) + r"""
+\bottomrule
+\multicolumn{4}{@{}p{\textwidth}@{}}{Indented rows: a form of the result above it; a remark headed \emph{proved in} gives the
+published form, proved on paper only. Lean name: the theorem that states it as printed (for a search, its certificate); all in
+Appendix~\ref{app:lean}.}
+\end{longtable}
+\endgroup
+""")
+
+
+def main() -> None:
+    rows = list(csv.DictReader(io.StringIO(nums.baseline_text("instances.csv"))))
+    known, in_rows = appendix.declared(rows=False), appendix.declared(rows=True)
+    nums.BUILD.mkdir(exist_ok=True)
+    (nums.BUILD / "overview.tex").write_text(overview(rows, reach_rows(), known, in_rows), encoding="utf-8", newline="\n")
+    (nums.BUILD / "known.tex").write_text(known_table(known, in_rows), encoding="utf-8", newline="\n")
+    print(len(CRITERIA), "criteria;", len(KNOWN), "known results")
+
+
+if __name__ == "__main__":
+    main()
