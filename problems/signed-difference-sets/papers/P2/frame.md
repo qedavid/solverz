@@ -259,3 +259,9 @@ Each step: state → done (commit). Status lives here.
 - Hagita–Schmidt, DCC 24(3) 2001 243–254: read it to settle whether transfer parts (b), (c)(i) are ours (R111).
 - FLSS, J. Algebra 403 (2014): check the theorem number of the G/P step in the journal version (R111 read the preprint).
 - C106: credit still open from R96.
+
+**Before the section refuters** (the user, 2026-11-30: each section is approved "for now", then checked together before the
+refuter passes, section by section or finer)
+- §2: table `tab:carryover` hard to read (row labels in words, a reading sentence, a caption that states the conclusion);
+  the fold (`rem:fold`): credit and Lean; §2.4's lists of what transfers, fails and is open against Lean and R109/R110,
+  and its credit wording (synthesis, partly folklore); the self-conjugacy and D^(t) conventions against the Lean definitions.
