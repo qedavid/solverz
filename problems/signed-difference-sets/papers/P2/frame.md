@@ -148,3 +148,17 @@ paper). Reporting: the methods and credits tables; the (25,12,1) set in Z5² as 
 (64,22,6) credit sentence with the computed-search label; at the end, labelled computed: the sets are genuinely signed,
 most without symmetry. The 163-triples table goes to an appendix; the comparison with Gordon's update to §9 (one sentence
 here). The multiplier and Johnsen paragraphs and the non-multiplier table move to §6.
+
+### §9 Census and open cases (≈ 6 pp; decided 2026-11-29)
+
+(a) Gordon's table (contents, counting, normal forms; from §2 and `method.tex`); the census by family: each settled case
+credited to the first family in section order (§3 → §8) that settles it (the sieve; computed by a script still to be
+written; the per-case Lean theorem in the data file), regrouping `tab:settled` (add Z105–Z109) and the reach chart; the flow
+22,459 → 19,082 → corrections → 43 elsewhere → 3,334 (headline in §1); corrections (17), with C107 as a Result
+(Delsarte–Goethals–Seidel, AJMP); the comparison with Gordon's 2026-11-12 update (105 agree); beyond SDS: `thm:cw195`.
+(b) The open cases: by order and by type (`tab:opentypes`); searches with the two labels (exhaustive: 648; non-exhaustive:
+494); the worked case (45,33,2); C111 as a Remark (lemma (a) proved on paper, (b) computed); the NL question (O33);
+open problems at the end: the ten twins (F18), the Lander case H0 (F25, with the spike rule), which classical results hold
+for SDS (e.g. Ma–Schmidt's non-cyclic form, R110).
+No separate discussion section: its items live in §2 (carry-over), §9 (local/global, reach chart, open problems), §10
+(method findings).
