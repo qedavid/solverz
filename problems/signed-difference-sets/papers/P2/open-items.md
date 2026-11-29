@@ -1,0 +1,103 @@
+# P2: everything open (written 2026-11-29 before the overnight session)
+
+The single list to go through with the user. Decisions so far: [revision.md](revision.md) (1–34, findings F1–F25 placed);
+plan: [plan.md](plan.md). Status markers: **[user]** needs the user's decision; **[work]** work with a decided outcome;
+**[night]** started in the overnight session (results in the files named).
+
+## 1. Paper sections
+
+- **§1 Introduction, abstract, discussion: not written yet.** Placements decided (revision.md, findings F1–F25).
+  [night] drafts in drafts/intro.tex, drafts/discussion.tex (not merged).
+- **§2 Preliminaries: done**, user read it ("looks good for now"). Two changes wait for the integration build:
+  Ma's lemma drops condition (C) once General/ (cyclo_cert) is imported; the inertia part cites General.no_autocorr_inertia
+  (now in §3). Statement → Lean table: drafts/prelims-lean.md.
+- **§3 New results: rewritten (commit cf284b97), to go through with the user point by point** (drafts/results-notes.md):
+  1. [user/work] The unsure list: 14 rules written from module doc-strings (marked counts, block B/M/Z/quot, orbit fibres,
+     rule D, rule T (condition 3 = reading of "gaps"), joins 2/4/8 (Z4×Z2 sentence vague), halved join, odd fibre, mod-q
+     split); 11 statements printed as structure where Lean has search soundness or special hypotheses (fibreres, crosslink,
+     ownership, periodpair, sc2, levels, intchannel, lineblocks, spike, edge, edgeblocks); test forms (box: MomentsOk not
+     read; smallexp: reachMod/gaussX/eisTraces not read); combinations/narrowings (ramified last sentence, planar drops a
+     derivable gcd hypothesis, mod8 reads DescentCert.Kills, block narrower than Cls, halving part 2 needs K odd order,
+     divided prints pΣZ = s vs Lean's squared form). [night] a check agent compares each with its Lean (like §2's).
+  2. [work] Stale pointers: data/scope.tsv (thm:leungschmidt, thm:arasuma gone; new labels missing); tables.tex,
+     method.tex and data/reach.tsv point to old places (§4; thm:turyn/thm:ma for marked counts and divided contraction);
+     appendix intro says "at the tag p2-baseline" while General/ is not imported; §2's intro says quoted results live in §2
+     (Tan, ILS, Leung–Schmidt are now quoted in §3).
+  3. [user] Length: §3 is pages 5–19, not shorter (examples, remarks, newly stated rules offset the moves).
+  4. [user] The doubling is only pointed to from the halving text; F14 places it in §5 (now a Lean theorem, isSDS_double).
+  5. Examples chosen per main theorem (drafts/results-notes.md table) — to confirm with the user.
+- **§4 Verification**: draft drafts/method.tex (to merge); todos: fresh full axiom check at the new tag, the Lean-side
+  cross-check of case statements vs database keys (A10b), the archive DOI (user).
+- **§5 Constructions**: draft drafts/constructions.tex + patch (to merge). Doubling is now a Lean theorem (isSDS_double,
+  isSDS_double_quot, isSDS_double_prod, hasSDS_prod_iff; Doubling.N448.hasSDS): Remark → Theorem; wording points in the
+  doubling report (integrality: Lean takes k', λ', k'' with 4k' = k+λ, 2λ' = λ, 4k'' = k−λ; ρ any onto map with kernel ⟨u⟩;
+  only the needed direction of the split). Transfer theorem now a Lean theorem (Transfer.isSDS_comp_symm,
+  hasSDS_of_quotientEquiv, hasSDS_of_flat): explains 406 exists rows, 0 open; F17: §5 theorem with Davis–Jedwab credit
+  if reviewed [work: review]. It could certify 3 exists rows without Lean: N669, N3242, N16937.
+- **§6 Results**: settled table + reach table with unique column (done); to restructure: corrections subsection (14 + 1,
+  plus 3 OneZero: N15206, N15360, N15361), "beyond SDS" subsection (CW(195,100) + cross-table hits after review), flow table
+  (decision 4), F20 agreement in the caption.
+- **§7 Open cases**: draft drafts/open.tex (to merge); counts change after the integration.
+- **Figures** (decision 21): table map, reach chart, lines-and-fibres diagram. [night] drafts in drafts/figures/.
+- **AI statement**: short (decision 11) — the user's input wanted.
+- **Layout**: EJC style (decision 11b) at the end.
+- **Then**: the refuter's full pass (D1), the user's approval.
+
+## 2. Lean and data
+
+- **Integration build** [work, approved decision 29]: import into the root: the 87 C104–C106 rows (IndexQRows/,
+  IndexQSignRows/, IndexQSign.lean, IndexQSplit.lean) and OneZero (3 corrections), General/ (10 modules),
+  Doubling/General + N448, Transfer/Basic (+ move Transfer/Tests.lean to Tests/), Multipliers/ (5), Tests.sds981_isSDS
+  (built); one root build (`lean-slot.sh root`, alone); then instances.csv (87 Solutions in three Z entries, 3 corrections),
+  solutions.md, corrections.md; new baseline tag (A13); numbers.py regenerated.
+- **Unbuilt row files** (scratch/unbuilt/progress.md, "Paused (fourth agent)"): built clean, axiom check written not run:
+  RigidRows Parts 07–11 and 15 (S00–S20) (N7766, N35547, N7767, N19411, N48649; N35517 needs S21–S25 + Part15),
+  QuotSplitRows.Part27 (N19857, N44146, N44169), OrbitRows Part134/135 (N7829). To build: chainB3.txt (S21–S25, Part15,
+  TomographyQuotRows.N36167 at 10 GB), chainC2.txt (TomographyQuotRows.N15414 if its log is not clean, Klein3Rows Parts
+  13, 14, 12 at 9 GB, CosetRowsI25.Part22). One lane unless ≥ 16 GB free. KleinJoinRows.Part12 (N52950) fails --wfail only
+  on 19 maxHeartbeats-linter warnings (needs `-- reason` comments). QuotSplitRows.Part30 (7 open cases, ~10 GB) skipped.
+  New Solutions from these: **[user]** approval after their axiom check (criteria all have claims).
+- **Not attempted** (reasons in progress.md): JoinCosetRows Part36/37 (broken generated files), KleinJoinRows Part05
+  (N58697 certificate false), several too heavy (ImageRows, FibreQuotRows P07, RMRows P15/P16, KleinJoinRows P06/P15, …).
+- **N16721, N41357**: only a RuleT script kill, no Lean file.
+- **1,290 untracked Lean files** for already-settled cases (leftovers; nothing deleted) **[user]** whether to clean up.
+- **A10b**: Lean-side check that case statements match database keys (decision 20) [work].
+- **Fresh full axiom check** at the new baseline [work].
+
+## 3. Cross-table results (decision 22; stage 2 paused, scratch/crosstables2/stage2/progress.md "PAUSED 2026-11-28 23:31")
+
+- **Arasu–Hollon's 68 open group-invariant weighing matrices: 14 hit** (t1/summary.txt): [2,2,17] k=36 (C5, C14, C7, C23,
+  C29, RuleT); [3,5,5] k=16 (C14, C7, C91S); [2,3,16] k=49 (C14, C7); C91L0: [2,2,2,9], [2,3,9], [2,4,9], [3,3,9] k=49;
+  C91S only: [2,16] k=25, [2,32] k=25, [2,2,2,11] k=81, [2,4,11] k=81, [2,3,3,5] k=49, [3,3,11] k=49, [3,3,5] k=16.
+  The strongest candidates (published open list). [night] refuter review.
+- **Gordon's CW table: 1,176 of 2,622 open hit** (t2/summary.txt); 80 by cheap reviewed rules alone (e.g. CW(155,12) by C8);
+  most rest on C91S/RuleT/C26halfOrb (need review). Belongs also to the CW problem.
+- **Gordon's DS table directly (t4, v ≤ 100k): 3,771 open hit** by cheap rules (C13/C14 2,712, C23 1,243, C21 555, C7 242
+  partial, C96 143, …) + C91L0 19 on t4h (DS(343,171,85,[7,49]) smallest; DS(675,337,168), DS(1029,257,64), …).
+  Hand-checked: DS(416,166,66,[2,2,104]). C7 scanned only to row 7,600 (times out above). Left: t4h heavy rules.
+- **DS fold (t5): 2,832 open hit** so far (C21 2,415, C29 325, C35 244, C32 82, C27 24, C89 6); 2,300 with v > 100k;
+  25 new only via the fold (DS(2484,573,132,[2,1242]), …). Left: 8 cheap rules, t5h heavy.
+- **Small lists**: Golay transversals don't reduce; (v,k,3) DS no hits; DDGs: 219 of 239 abelian (G,N) ruled out.
+- **Duc's BH list** downloaded (data/duc/, 2,687 pairs; a = h, b = n). E1 is not ours (R106), so no use planned.
+- **[user]** The agent fetched Gordon 2021 (arXiv 2007.07292) for the (v,k,3) table — outside the download approval.
+- **[user]** Stage 3 (Lean for hits) needs the user's go after review; and how to present: in P2 ("beyond SDS"), to the
+  CW problem, a separate note, or to Gordon.
+
+## 4. Gordon (the user decides whether anything is sent; scratch/p2-notes.md)
+
+Reference and title of his forthcoming paper and which of the 105 cases it proves; his 148 failing stored sets; the
+RDS(469,…) cases; N63319/N14604/N31832; CW(195,100); possibly involvement and an arXiv endorsement; P1 sent 2026-11-09,
+promised write-up "by end of next week" on 2026-11-19 (he is fine with "the next few weeks"; retires 2026-12-04, keeps
+access until at least year end). Now also: our cross-table hits on his DS/CW tables (after review).
+
+## 5. Research topics for later (main folder problems.md / candidates.md, uncommitted there)
+
+- own/nl-pds-family: NL family open from m = 7 (R104).
+- own/lander-lms-2009: the Lander case behind the full spike rule H0 (R107: still open).
+- Cross-table follow-up as its own project (CW, DS, weighing matrices) if P2 doesn't take it.
+
+## 6. Housekeeping
+
+- Remote Control: interrupting a turn from the app stops all background agents (observed several times).
+- Main folder has uncommitted changes of another session (CW problem setup) plus our two candidate rows.
+- state.md "Running" list is out of date (the overnight session updates it).
