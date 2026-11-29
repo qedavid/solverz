@@ -26,7 +26,8 @@ _spec.loader.exec_module(nums)
 
 REACH = "papers/P2/data/reach.tsv"  # relative to the problem folder, as at the baseline
 REF = {"thm": "Thm.", "prop": "Prop.", "cor": "Cor.", "lem": "Lemma", "rem": "Rem.", "ex": "Ex.", "sec": r"\S"}
-RESULTS = {"lem:square", "lem:translate", "lem:contraction", "thm:pds"}  # printed in the Result environment (Section 2)
+RESULTS = {"lem:square", "lem:translate", "lem:contraction", "thm:pds",  # printed in the Result environment (Section 2)
+           "thm:turyn", "thm:selfconjvalue", "thm:descent", "thm:ma", "cor:macomb"}  # Section 4
 TIMEOUTS = "timeouts"
 OVERVIEW, KNOWN_COLS = "pprrrpp", "pppp"  # column kinds of the two tables
 NOT_IN_LEAN = "not in Lean"
@@ -35,8 +36,8 @@ KEY = re.compile(r"SDS\((\d+),(-?\d+),(-?\d+),\[([\d,]+)\]\)")
 EXAMPLE_CASE = re.compile(r"parameters \$\((\d+),(-?\d+),(-?\d+)\)\$ in \$([^$]*)\$")
 GROUP_FACTOR = re.compile(r"\\mathbb\{Z\}_\{?(\d+)\}?(?:\^\{?(\d+)\}?)?")
 LABEL = re.compile(r"\\label\{([^}]*)\}")
-LEAN_TEXT = ("preliminaries", "counting", "moved-from-s2", "results", "moved-to-appB", "technical")  # sections whose text may name a Lean name (lean_ok)
-LABEL_TEXT = ("preliminaries", "counting", "moved-from-s2", "results", "moved-to-appB", "technical", "constructions", "tables")  # sections whose labels a row may cite
+LEAN_TEXT = ("preliminaries", "counting", "characters", "moved-from-s2", "results", "moved-to-appB", "technical")  # sections whose text may name a Lean name (lean_ok)
+LABEL_TEXT = ("preliminaries", "counting", "characters", "moved-from-s2", "results", "moved-to-appB", "technical", "constructions", "tables")  # sections whose labels a row may cite
 
 
 @dataclass(frozen=True)
@@ -372,7 +373,6 @@ Appendix~\ref{app:lean}.}
 
 # Labels of statements frame.md adds that the paper does not have yet; the rewrite creates them (until then \ref prints ??).
 PLANNED = {
-    "prop:maedge": "C33, Ma at its edge (frame §4 (b))",
     "prop:forced": "C104 + C105, forced zeros (frame §6 (c))",
     "thm:contracted": "C10, C16, the contracted multiplier theorem (frame §6 (b))",
     "prop:splitsearch": "C106, the split search (frame §3, App. B.1)",
@@ -458,7 +458,7 @@ FAMILIES = (
                crit("Ma's lemma", "thm:ma", r"$\mathbb{Z}_{p^j}\times K$, $p^{2b}\mid n$, $p$ self-conjugate modulo $\exp K$",
                  ("Z24",), ("General.ma_dvd_contract_sub",), tests=(Test("Ma's lemma"),)),
                crit("Ma at its edge", "prop:maedge", r"Ma's setting, cyclic Sylow $p$-subgroup of order $\ge p^2$, $p^2\mid n$",
-                 ("Z35",), ("General.ma_dvd_lam_mul",), lean_label="thm:ma", claims=("C33",),
+                 ("Z35",), ("General.ma_dvd_lam_mul",),
                  tests=(Test("Ma's lemma at its edge"),)),
                crit("Ma with self-conjugate moduli", "cor:macomb", r"Ma's setting and self-conjugate $q_i$ with $q_i^{2j_i}\mid n$",
                  ("Z48",), ("maCombRule",), tests=(Test("Ma's lemma with a second modulus"),)),

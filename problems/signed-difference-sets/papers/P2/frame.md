@@ -229,7 +229,7 @@ Each step: state → done (commit). Status lives here.
 
 **C. The rewrite, section by section along this frame**
 - [x] C1. §2 rewritten (pp. 2–5; log `drafts/c1-log.md`): Result environment added; known results held in `sections/moved-from-s2.tex` (input at the start of results) until C3–C5 place them; pick-ups for later steps in the log (rem:ma-cyclic wording vs §2.4 at C3; failure pointer to §6 at C5; stale 'Section 2' sentences at C11; drafts' Result references at C7–C9).
-- [x] C2. §3 (pp. 5–7, `sections/counting.tex`, log `drafts/c2-log.md`). [ ] C3. §4. C4. §5. C5. §6. C6. §7 (moving and relabelling; new idea paragraphs; the §6 multiplier story).
+- [x] C2. §3 (pp. 5–7, `sections/counting.tex`, log `drafts/c2-log.md`). [x] C3. §4 (pp. 8–16, `sections/characters.tex`, log `drafts/c3-log.md`). [ ] C4. §5. C5. §6. C6. §7 (moving and relabelling; new idea paragraphs; the §6 multiplier story).
 - [ ] C7. §8 (from `drafts/constructions.tex` + patch). C8. §9 (from `tables.tex`, `open.tex`, `drafts/open.tex`).
   C9. §10 (from `drafts/method.tex`); the `drafts/drafts-lean.md` fixes applied as each is merged.
 - [ ] C10. Appendices A, B (by family), C (searches, triples).
@@ -266,3 +266,4 @@ refuter passes, section by section or finer)
   the fold (`rem:fold`): credit and Lean; §2.4's lists of what transfers, fails and is open against Lean and R109/R110,
   and its credit wording (synthesis, partly folklore); the self-conjugacy and D^(t) conventions against the Lean definitions.
 - §3: `ex:complement` prints (9,8,1) first and (54,52,16) as the certificate case; the user chose (54,52,16) as the example (decision 41): lead with it.
+- §4: FLSS theorem number for `prop:maedge` (printed without a number); C23's credit (C23.md names Leung–Schmidt Result 2.5, which `thm:kronecker` cites for a different result: check both); the 'ours' wording of `thm:rigid` ('the form for every λ') and of the §4.3 opening; R111's 'for difference sets the hypotheses cannot hold' was rewritten as 'coefficients 0 and 1 force D = PZ, which is impossible' (check); the C63 row still cites `prop:divided`; §4 is ≈ 7 pp against ≈ 6.5.

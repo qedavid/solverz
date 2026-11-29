@@ -78,3 +78,62 @@ The corollary also follows from Theorem~\ref{thm:pdsconverse} and the theorem of
 Pott~\cite[Thm.~1.1]{ajmp}: an abelian partial difference set with $\lambda_P-\mu_P=-1$ is, up to complementation, of Paley
 type or has parameters $(243,22,1,2)$. For that sporadic case see Proposition~\ref{prop:exp27}. Together they settle
 \lrows{FullWeightRows} cases.
+
+% --- Holding block of step C3 (2026-11-30): the special criteria of the character family that Section 3.5 of the old
+% draft stated, moved verbatim with their labels and proofs (results.tex, "Coset types and blocks"). They go to Appendix
+% B.2 in step C10. prop:marked, ex:n464, thm:edge, cor:edgeblocks, thm:rulee, thm:defect, prop:blockB/M/Z/quot and rem:sc2
+% are in technical.tex already.
+
+\subsection*{Characters and self-conjugacy: special criteria (from Section~\ref{sec:family4}; to be placed in step C10)}
+
+\subsubsection*{Coset types and blocks}
+
+The last criteria of this subsection ask on how many cosets of $P$ the coset sums can vary. Each such coset costs a fixed
+share of a total of $(p-1)\,n$, which bounds their number; at $n = p^{2a}$ a single coset varies, and it carries a fixed
+shape.
+
+\begin{remark}[coset defects; proved on paper; for $\lambda = 0$, $c = 1$, $n = p^{2r}$: Arasu and Ma~{\cite[Thm.~3.1]{arasu-ma01}}]\label{rem:defect}
+Under the hypotheses of Result~\ref{thm:ma}, for a coset $C = h+P$ let
+$\delta(C) = p\sum_{x\in C}a(x)^2-\bigl(\sum_{x\in C}a(x)\bigr)^2$. Then $\sum_C\delta(C) = (p-1)\,n$, and each $\delta(C)$ is
+$0$ or at least $(p-1)p^{2b}$; in particular at most $n/p^{2b}$ cosets of $P$ carry non-constant coset sums. Indeed, by
+Result~\ref{lem:contraction} on $H$ and on $H/P$, $\sum_C p\sum_{x\in C}a(x)^2 = p(k+\lambda(c-1))$ and
+$\sum_C(\sum_{x\in C}a(x))^2 = k+\lambda(pc-1)$; their difference is $(p-1)(k-\lambda)$. Further
+$\delta(C) = \sum_{\{x,y\}\subseteq C}(a(x)-a(y))^2$, and by Result~\ref{thm:ma} every difference is a multiple of $p^b$; if
+one is nonzero, at least $p-1$ of the pairs differ, each by at least $p^b$. The identity is in~\cite[(4.2)--(4.3)]{he-wu}
+and~\cite[Lemma~5.2]{gordon} in another form; general $c$ and $\lambda$ are ours.
+\end{remark}
+
+With the bounds of Result~\ref{lem:contraction} on $H$ and $H/P$ the cosets fall into finitely many types, and a case dies
+when the type counts admit no solution; Lean checks this in the form of Theorem~\ref{thm:defect}, which settles
+\lrows{MaCosetCountRows} cases. At $n = p^{2a}$ the defect sits on a single coset.
+
+\begin{theorem}[the block structure at $n = p^{2a}$]\label{thm:block} % C57, C61
+Let $n = p^{2a}$, $p$ prime, $U$ the Sylow $p$-subgroup of $G$ and $V = G/U$, with $p$ self-conjugate modulo $\exp V$; let
+$\psi\colon G\to\mathbb{Z}_{rp}\times V$ be a surjection inducing the quotient map on $V$, with $r$ a power of $p$, $Y$ the
+contraction of $D$ along $\psi$, $P$ the subgroup of order $p$ of $\mathbb{Z}_{rp}$, and $S(h) = \sum_{x\in h+P}Y(x)$. Then
+$Z = (pY-S)/p^{a}$ is integral, and $Z = \eta\,(1_{h_0+P}-p[h_0])$ for some $h_0$ and $\eta\in\{\pm1\}$: the map $\psi$
+contributes on one fibre of $V$, in one coset of $P$, with one sign.
+\end{theorem}
+
+\begin{proof}
+By Result~\ref{thm:ma} with $b = a$, the values of $Y$ on a coset $h+P$ agree modulo $p^a$; hence
+$pY(h)-S(h) = \sum_{e\in P}(Y(h)-Y(h+e))$ is divisible by $p^a$, $Z$ sums to $0$ on each coset, and
+$Z(h+e)-Z(h) = p\,(Y(h+e)-Y(h))/p^a\equiv 0\pmod p$. By the identity of Remark~\ref{rem:defect},
+$\sum_h(pY(h)-S(h))^2 = p\sum_C\delta(C) = p(p-1)n$, so $\sum_h Z(h)^2 = p(p-1)$. On a coset where $Z$ is not $0$, its values
+are congruent modulo $p$ and sum to $0$: if they are $\not\equiv0\pmod p$, all are nonzero and the sum of squares is at
+least $(p-1)+(p-1)^2 = p(p-1)$, with equality only for $\eta(1,\dots,1,-(p-1))$; if they are $\equiv 0$, at least two are
+nonzero multiples of $p$ and the sum of squares is at least $2p^2$. So exactly one coset carries $Z$, in the stated form.
+\end{proof}
+% Lean (FibreBlock.IsSDS.block_cls) takes CycloFacts p r as a hypothesis, for any r > 0; for r a power of p it is General.cycloFacts_pow.
+
+The divisibility is Ma's~\cite{ma-thesis,ma-schmidt}; the block structure is ours. Fourier inversion, written as an identity
+over a subgroup and checked case by case, reassembles the fibres of $V$ from the maps $\psi$; on that structure four short
+arguments (Propositions~\ref{prop:blockB}--\ref{prop:blockquot}) settle \lrows{FibreRows}${}+{}$\lrows{FibreQuotRows} cases.
+For difference sets these parameters are excluded by Turyn's exponent bound~\cite[Thm.~4.33]{lander}. Three further criteria
+of this subsection carry hypotheses checked case by case: a count of marked values (Proposition~\ref{prop:marked}), the
+splitting at Ma's edge for a non-cyclic Sylow $2$-subgroup (Theorem~\ref{thm:edge}) and even coset sums over
+$\mathbb{Z}_4\times\mathbb{Z}_8$ (Theorem~\ref{thm:rulee}).
+
+% --- the Ma tower (C63; new sentence of step C3, frame.md Section 4 "To App. B")
+Repeating Result~\ref{thm:ma} up the tower of quotients $\mathbb{Z}_{p^m}\times K$, $m\le j$, with a list of admissible
+coset sums at each level, settles \zrows{Z64} cases (\lean{MaTowerCert.not\_hasSDS}); the test is ours. % C63

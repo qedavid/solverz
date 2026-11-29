@@ -12,7 +12,7 @@ from pathlib import Path
 HERE = Path(__file__).parent
 PROBLEM = HERE.parents[1]
 LEAN = PROBLEM / "lean" / "SignedDifferenceSets"
-SECTIONS = ["preliminaries", "counting", "moved-from-s2", "results", "moved-to-appB", "technical", "constructions", "tables"]
+SECTIONS = ["preliminaries", "counting", "characters", "moved-from-s2", "results", "moved-to-appB", "technical", "constructions", "tables"]
 ENVS = ("theorem", "lemma", "proposition", "corollary", "example", "result")
 BEGIN = re.compile(r"\\begin\{(" + "|".join(ENVS) + r")\}(?:\[[^\n]*?\])?(?:\\label\{([^}]*)\})?\s*(?:%\s*(.*))?$")
 GENERAL = "General."  # names of lean/SignedDifferenceSets/General/
@@ -36,8 +36,10 @@ CLOSER = {
     "lem:contraction": ["abs_contract_le", "card_fibre_eq", "sum_fibre", "IsSDS.contract_sq", "IsSDS.contract_autocorr",
                         "IsSDS.sum_abs_contract_le", "IsSDS.sum_abs_contract_parity"],
     "thm:turyn": ["IsSDS.contract_congr_pow"],
-    "thm:ma": ["General.ma_dvd_contract_sub", "General.ma_le", "General.ma_dvd_lam_mul", "Ma.dvd_contract_sub", "maRule",
-               "IsSDS.dvd_lam_mul_of_ma"],
+    "thm:ma": ["General.ma_dvd_contract_sub", "General.ma_le", "Ma.dvd_contract_sub", "maRule"],
+    "prop:maedge": ["General.ma_dvd_lam_mul", "IsSDS.dvd_lam_mul_of_ma"],  # split off thm:ma (step C3)
+    "ex:ma-noncyclic": ["Tests.sds981_isSDS", "Tests.MaNonCyclic.sds981_ma_noncyclic_fails",
+                        "Tests.MaNonCyclic.sds981_not_modEq_on_coset", "Tests.MaNonCyclic.sds981_chi"],
     "thm:modq": ["IsSDS.charSum_mul_charSum_neg"],
     "thm:selfconjvalue": ["ImageSearch.exists_tv_eq"],
     "thm:descent": ["IsSDS.hasSDS_divided"],
@@ -48,7 +50,7 @@ CLOSER = {
     "thm:kronecker": ["IsSDS.exists_translate_fixed_of_prime"],
     "thm:wilbrink": ["IsSDS.wilbrink_two"],
     "thm:pds": ["IsPDS.isSDS_minusZero", "IsPDS.hasSDS"],
-    # section 3
+    # sections 3 and 4
     "thm:parity": ["IsSDS.exists_zeros_of_parity"],
     "thm:complement": ["General.complement_bounds", "IsSDS.compBounds"],
     "thm:pdsconverse": ["FullWeight.e_neg", "FullWeight.e_add_N"],
