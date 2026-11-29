@@ -57,18 +57,15 @@ Summing over $h'$ gives $|H|\,a(h)\equiv s\pmod{p^j}$ (Lemma~\ref{lem:contractio
 
 \begin{theorem}[Ma's lemma~\cite{ma-thesis}; see {\cite[Result~2.7]{tan}}, {\cite[Thm.~4.2]{arasu-hollon}}]\label{thm:ma} % C21, C33
 Let $D$ be a signed difference set on $G$, $p$ a prime with $p^{2b}\mid n$, and $H = \mathbb{Z}_{p^j}\times K$ a
-quotient of $G$ with fibres of size $c$, $j\ge1$, and $p$ self-conjugate modulo $\exp K$ ($K$ may be trivial).
-Let $u$ generate the subgroup $P$ of order $p$ of $\mathbb{Z}_{p^j}$, and assume
-\begin{itemize}
-\item[(C)] in every commutative ring, an element $x$ with $\Phi_{p^j}(x) = 0$ has $(x-1)^{\phi(p^j)}$ and $p$ dividing
-  each other.
-\end{itemize}
-Then the coset sums satisfy $a(h+u)\equiv a(h)\pmod{p^b}$ for all $h\in H$. Hence $p^b\le 2c$ if $n\neq0$, and
-$p\mid\lambda c$ if $b\ge1$ and $H\neq\mathbb{Z}_p$.
+quotient of $G$ with fibres of size $c$, $j\ge1$, $p\nmid|K|$ and $p$ self-conjugate modulo $\exp K$ ($K$ may be
+trivial). Let $u$ generate the subgroup $P$ of order $p$ of $\mathbb{Z}_{p^j}$. Then the coset sums satisfy
+$a(h+u)\equiv a(h)\pmod{p^b}$ for all $h\in H$. Hence $p^b\le 2c$ if $n\neq0$, and $p\mid\lambda c$ if $b\ge1$ and
+$H\neq\mathbb{Z}_p$.
 \end{theorem}
 
-Condition~(C) holds for all $p$ and $j$, as $p$ and $(\zeta-1)^{\phi(p^j)}$ are associates in $\mathbb{Z}[\zeta_{p^j}]$;
-Lean proves it for each pair $(p,j)$ it uses, by a polynomial identity in $\mathbb{Z}[x]$.
+The proof needs that in every commutative ring an element $x$ with $\Phi_{p^j}(x) = 0$ has $(x-1)^{\phi(p^j)}$ and $p$
+dividing each other, as $p$ and $(\zeta-1)^{\phi(p^j)}$ are associates in $\mathbb{Z}[\zeta_{p^j}]$; Lean proves this for all
+$p$ and $j$ (\lean{General.cyclo\_cert}), and with it the theorem (\lean{General.ma\_dvd\_contract\_sub}).
 
 \begin{remark}[proved in~{\cite[Lemma~5.2]{ma-thesis}}]\label{rem:ma-general}
 Ma's lemma states more: if the Sylow $p$-subgroup of $H$ is cyclic and $z\in\mathbb{Z}[H]$ has $\chi(z)\equiv0\pmod{p^b}$ for

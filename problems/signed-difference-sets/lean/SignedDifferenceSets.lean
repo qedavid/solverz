@@ -1779,6 +1779,7 @@ public import SignedDifferenceSets.General.Complement
 public import SignedDifferenceSets.General.Cube
 public import SignedDifferenceSets.General.Cyclo
 public import SignedDifferenceSets.General.Inertia
+public import SignedDifferenceSets.General.Ma
 public import SignedDifferenceSets.General.PointMass
 public import SignedDifferenceSets.General.Slice
 public import SignedDifferenceSets.General.Sylow

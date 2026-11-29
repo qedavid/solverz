@@ -158,8 +158,8 @@ $|H|b+\varepsilon m = s/2$ with $|b|,|b+\varepsilon m|\le c/2$. A case dies when
 \subsubsection*{Coset types}
 
 \begin{theorem}[coset-type weights]\label{thm:defect} % C46
-Under the hypotheses of Theorem~\ref{thm:ma} let $Q_0 = k+\lambda(c-1)$ and $Q_1 = k+\lambda(pc-1)$, and let $\bar m(x)$ be
-as in Proposition~\ref{prop:marked}. Suppose there are integers $w_0,w_1,w_2,w_3$ and $w_A,w_M\ge0$ such that
+Under the hypotheses of Theorem~\ref{thm:ma} (so $p\nmid|K|$) let $Q_0 = k+\lambda(c-1)$ and $Q_1 = k+\lambda(pc-1)$, and
+let $\bar m(x)$ be as in Proposition~\ref{prop:marked}. Suppose there are integers $w_0,w_1,w_2,w_3$ and $w_A,w_M\ge0$ such that
 \[
   w_0+w_1S+w_2S^2+\sum_{i=1}^p\bigl(w_3y_i^2+w_A|y_i|-w_M\bar m(y_i)\bigr)\ \ge\ 0,\qquad S = \textstyle\sum_iy_i,
 \]
@@ -574,10 +574,10 @@ $|a|\le c$; the channels lie in the lists by Theorems~\ref{thm:mcfarland} and~\r
 see Tan~\cite[Thm.~4.3]{tan26}.
 
 \begin{proposition}[the halved join]\label{prop:halvedjoin} % C98
-Let $\psi\colon G\to\mathbb{Z}_{2r}\times K$ be surjective with fibres of size $c$ as in Theorem~\ref{thm:ma} with $p = 2$,
-$n = 4m^2$ with $m^2 = q^e$ for a prime $q\nmid 2r|K|$, and $\epsilon\colon G\to\mathbb{Z}_2$ nontrivial on $\ker\psi$. Let
-$Z^1$ and $Z^\epsilon$ be half the contraction and half the channel of $\epsilon$ on $\bar H = \mathbb{Z}_r\times K$. Then both are
-integral, $Z^1$ satisfies Proposition~\ref{prop:divided}, $Z^\epsilon$ has autocorrelation $m^2[g=0]$, and
+Let $\psi\colon G\to\mathbb{Z}_{2r}\times K$ be surjective with fibres of size $c$ as in Theorem~\ref{thm:ma} with
+$p = 2$ (so $|K|$ odd), $n = 4m^2$ with $m^2 = q^e$ for a prime $q\nmid 2r|K|$, and $\epsilon\colon G\to\mathbb{Z}_2$
+nontrivial on $\ker\psi$. Let $Z^1$ and $Z^\epsilon$ be half the contraction and half the channel of $\epsilon$ on
+$\bar H = \mathbb{Z}_r\times K$. Then both are integral, $Z^1$ satisfies Proposition~\ref{prop:divided}, $Z^\epsilon$ has autocorrelation $m^2[g=0]$, and
 $|Z^1(y)|+|Z^\epsilon(y)|\le c$ for all $y$. If no entries of complete lists for the two, fixed by $x\mapsto qx$, and no
 relative shift meet this bound, then $G$ has no signed difference set.
 \end{proposition}

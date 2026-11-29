@@ -574,8 +574,8 @@ refinement that also counts the nonzero values of $D$ in each coset is Propositi
 Theorems~\ref{thm:turyn} and~\ref{thm:ma} combine over coprime moduli.
 
 \begin{corollary}[Ma's lemma with self-conjugate moduli]\label{cor:macomb} % C29
-Under the hypotheses of Theorem~\ref{thm:ma} let $n\neq0$, and let $q_1,\dots,q_\ell$ be distinct primes not dividing $|H|$,
-each self-conjugate modulo $\exp H$, with $q_i^{2j_i}\mid n$. Then $p^b\prod_iq_i^{j_i}\le 2c$.
+Under the hypotheses of Theorem~\ref{thm:ma} (so $p\nmid|K|$) let $n\neq0$, and let $q_1,\dots,q_\ell$ be distinct
+primes not dividing $|H|$, each self-conjugate modulo $\exp H$, with $q_i^{2j_i}\mid n$. Then $p^b\prod_iq_i^{j_i}\le 2c$.
 \end{corollary}
 
 \begin{proof}
@@ -662,7 +662,7 @@ Below a quotient to which Ma's lemma applies, the coset sums are divisible by $p
 vector with known moments.
 
 \begin{proposition}[the divided contraction]\label{prop:divided} % C28, C34, C36, C38, C39
-Under the hypotheses of Theorem~\ref{thm:ma} with $b\ge1$, let $\bar a$ be the contraction of $D$ to
+Under the hypotheses of Theorem~\ref{thm:ma} (so $p\nmid|K|$) with $b\ge1$, let $\bar a$ be the contraction of $D$ to
 $\bar H = H/P = \mathbb{Z}_{p^{j-1}}\times K$, with fibres of size $pc$.
 \begin{enumerate}
 \item For $h\in H$ with image $\bar h$, $\bar a(\bar h)\equiv p\,a(h)\pmod{p^b}$. So $p$ divides $\bar a$, and
@@ -672,7 +672,7 @@ $\bar H = H/P = \mathbb{Z}_{p^{j-1}}\times K$, with fibres of size $pc$.
     p^2\sum_yZ(y)Z(y+g) = \lambda pc\ (g\neq0),
   \]
   $p\sum_y|Z(y)|\le k$ and $k-p\sum_y|Z(y)|$ even.
-\item If $b\ge2$ and $j\ge2$, and (C) also holds for $p^{j-1}$, then there is a function $Z_2$ on
+\item If $b\ge2$ and $j\ge2$, then there is a function $Z_2$ on
   $\mathbb{Z}_{p^{j-2}}\times K$ that satisfies the relations of part~1 with $p^2$ in place of $p$.
 \item If $q_1,\dots,q_\ell\neq p$ are distinct primes not dividing $|\bar H|$, each self-conjugate modulo $\exp\bar H$, with
   $q_i^{2j_i}\mid n$, then $Z$ is constant modulo $\prod_iq_i^{j_i}$.
@@ -696,7 +696,7 @@ already when no multiset of values has the right size, sum, square sum and absol
 is one more condition.
 
 \begin{corollary}[the condition modulo $8$]\label{cor:mod8} % C26
-Under the hypotheses of Theorem~\ref{thm:ma} with $p = 2$ and $b\ge1$, $8$ divides $2s-(k+\lambda(2c-1))$.
+Under the hypotheses of Theorem~\ref{thm:ma} with $p = 2$ (so $|K|$ odd) and $b\ge1$, $8$ divides $2s-(k+\lambda(2c-1))$.
 \end{corollary}
 
 \begin{proof}
