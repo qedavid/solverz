@@ -178,3 +178,20 @@ a single case); `thm:lineblocks` and `thm:signedam` are not in B (§7). C (new):
 lift C103, Baumert's spectral method C52, orbit searches) and the table of the 163 new triples.
 One reach table per family section, at its end (main results, then its B criteria in a lower block, with Settled for
 those without a reach test), replaces the single `tab:overview`; the introduction's family table summarizes them.
+
+### §1 Introduction (≈ 4 pp; decided 2026-11-29)
+
+1. The object and why it matters: SDS generalize DS (no −1) and circulant weighing matrices (λ = 0); Gordon's database;
+   He and Wu settled most open cases.
+2. The main claim (the two sentences above), with Figure 3 (open cases by v, before and after).
+3. The flow: 22,459 open after He and Wu → 19,082 here → corrections → 43 elsewhere → 3,334 open.
+4. The results table by family: family | classical results | signed versions | our new results | cases settled
+   (replaces Table known).
+5. Two lists with pointers: our new results (≈ 10: slice lemma with rules P and R, Sylow divisibility, cube rule, inertia,
+   halving and doubling, Ma at its edge, box bound, divided contraction, line tomography, transfer theorem); the failures
+   (Hall's First and Second Multiplier Theorems, the multiplier conjecture, Johnsen), each with its counterexample.
+6. Verification: every numbered statement and settled case is a Lean theorem; trust base in §10; data and library.
+   One sentence on AI here ("developed with substantial AI assistance; every statement formally verified in Lean"),
+   the full statement after §10.
+7. Relation to prior work: Gordon's database and update, He–Wu, Tan, Arasu et al.; what is theirs, what is ours.
+8. Organization.
