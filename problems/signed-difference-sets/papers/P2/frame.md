@@ -203,3 +203,33 @@ theory over: most results hold with changed hypotheses; Hall's multiplier theore
 sets). 3. New criteria in a few words (a prime dividing n once, Sylow divisibility, halving and doubling, a transfer
 theorem). 4. Applied to Gordon's database: 19,082 of the 22,459 cases left open after He and Wu decided; 3,334 remain.
 5. Every statement and decided case formally verified in the Lean proof assistant. No AI mention in the abstract.
+
+## Rewrite plan (agreed 2026-11-29; done one by one with the user, who says what to batch)
+
+Each step: state → done (commit). Status lives here.
+
+**A. Checks and small Lean work**
+- [ ] A1. Refuter on credits: C33 (Ma at its edge) vs Pott 1995 Thm 4.1.3; C104/C105 (forced zeros) vs Lander 1983,
+  Pott 1995; review of the transfer theorem (F17, `Transfer/Basic`).
+- [ ] A2. Fixes in the sources: Hall's First Multiplier Theorem cited as Hall–Ryser 1951 (refs.bib); Johnsen counts
+  60/60/49/10 (or "exp G > 2").
+- [ ] A3. Optional: Lean proof of the signed Johnsen gcd condition m | gcd(v, s) (R110's proof), making it a Proposition.
+
+**B. Scripts**
+- [ ] B1. The sieve script for §9's census by family (each settled case to the first family in section order).
+- [ ] B2. `overview.py` → one reach table per family section (main rows, then its App. B rows).
+- [ ] B3. `tab:settled` / census data with Z105–Z109.
+
+**C. The rewrite, section by section along this frame**
+- [ ] C1. §2 (notation, basics, SDS beside DS/CW/PDS with bridges, the carry-over principle).
+- [ ] C2. §3. C3. §4. C4. §5. C5. §6. C6. §7 (moving and relabelling; new idea paragraphs; the §6 multiplier story).
+- [ ] C7. §8 (from `drafts/constructions.tex` + patch). C8. §9 (from `tables.tex`, `open.tex`, `drafts/open.tex`).
+  C9. §10 (from `drafts/method.tex`); the `drafts/drafts-lean.md` fixes applied as each is merged.
+- [ ] C10. Appendices A, B (by family), C (searches, triples).
+- [ ] C11. Introduction, then abstract; the AI statement after §10.
+
+**D. After the draft**
+- [ ] D1. Full refuter pass: every numbered statement against its Lean, every number against its file.
+- [ ] D2. Fresh axiom check at the final tag.
+- [ ] D3. The user's read-through and approval (P2 → checked → approved).
+- [ ] D4. The cover email to Gordon (the user decides when).
