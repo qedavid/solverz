@@ -79,7 +79,8 @@ plan: [plan.md](plan.md). Status markers: **[user]** needs the user's decision; 
 - **Small lists**: Golay transversals don't reduce; (v,k,3) DS no hits; DDGs: 219 of 239 abelian (G,N) ruled out.
 - **Duc's BH list** downloaded (data/duc/, 2,687 pairs; a = h, b = n). E1 is not ours (R106), so no use planned.
 - **[user]** The agent fetched Gordon 2021 (arXiv 2007.07292) for the (v,k,3) table — outside the download approval.
-- **[user]** Stage 3 (Lean for hits) needs the user's go after review; and how to present: in P2 ("beyond SDS"), to the
+- **Stage 3 planned for 2026-11-29 after A5 (the user):** bridge lemmas (DS → SDS, group-invariant weighing matrix → SDS λ = 0, the fold; ~3–5 h), then the 14 Arasu–Hollon cases (~1–2 h), then a sample of ~100 DS hits (~1–2 h); all DS hits (~6,600) only if the sample holds (~3–6 h more); CW: only the ~80 cheap-rule hits. Nothing in the other tables is proven yet (Python runs only).
+- **[user]** Stage 3's go is given for tomorrow; and how to present: in P2 ("beyond SDS"), to the
   CW problem, a separate note, or to Gordon.
 
 ## 4. Gordon (the user decides whether anything is sent; scratch/p2-notes.md)
