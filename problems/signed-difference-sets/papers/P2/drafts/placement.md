@@ -59,7 +59,7 @@ carry-over 1.5–2 pp: **≈ 4–4.5 pp**.
 | `cor:fullweight` (results) | parity count on E for k = v−1, v odd | ours (C68 D2) | Corollary | **B** | 6 / — / — (Z67) | `not_hasSDS_of_d2` | one family, 6 cases (decision 43) |
 | `thm:twotorsion` (technical) | no (256,246,182) on a group with Z2⁴ | ours (C49) | Theorem | B | 4 / 12 / 4 | `TwoTorsion.not_hasSDS` | single parameter set |
 | `prop:exp27` (technical) | no (243,242,161) in exponent 27 | ours with AJMP (C68 D3) | Proposition | B | 1 (in C68 D3; ⚑ not a separate Z) | `not_hasSDS_of_d3` | single case |
-| C104 (record, not in P2) | forced zeros: 2n ≤ 4·#free at one shift of a multiplier-fixed translate | SDS form of partly known (R96 n07; Lander 1983, Pott 1995 not checked); the count with several multipliers ours | Proposition (ours ⚑ credit) | main | 62 (Z102) / — / — | `IndexQ.not_hasSDS_of_forcedRow` | frame.md puts "forced zeros" in §3; simple, general, 62 cases |
+| C104 (record, not in P2) | forced zeros: 2n ≤ 4·#free at one shift of a multiplier-fixed translate | structure Arasu–Ma 2001 Prop. 2.3 (odd q), DS bound Arasu–Ma 2001 Thm 2, Miller 2025; the signed counting forms ours; no Lander or Pott (R111) | Proposition (ours; credit R111) | main | 62 (Z102) / — / — | `IndexQ.not_hasSDS_of_forcedRow` | frame.md puts "forced zeros" in §3; simple, general, 62 cases |
 | C105 (record) | the same with minus points: 2n ≤ #free + 3(k − s) | ours (no DS counterpart) | part (2) of the C104 Proposition | main | 23 (Z103) | `IndexQ.not_hasSDS_of_forcedSignRow` | one statement with C104; uses the signs, so a clean "signed" item |
 | C106 (record) | split at an involution: w = D − D(·+p), \|W\| ≤ 2; split search | ours | Proposition | B | 2 (Z104) | `IndexQSplit.false_of_splitCheck` | 2 cases, a search |
 
@@ -92,7 +92,7 @@ subgroups, and what follows from it; (c) characters of p-group quotients.
 | `thm:rigid` (results) | n = q², a constant mod q ⇒ a = b + εq[h₀] | CW (AGZ, λ = 0); λ ≠ 0 ours (C54) | Theorem (ours: signed form) | main | 12 / — / — (Z60 + Z105) | `Rigid.eq_rigid` | used 11 times in B; general structural lemma |
 | *(b) Ma* | | | | | | | |
 | `thm:ma` (prelim), first two conclusions | Ma's lemma: a(h+u) ≡ a(h) mod p^b; hence p^b ≤ 2c | DS/CW (Ma thesis L5.2; Tan R2.7; Arasu–Hollon 4.2); 2c for c: signed (C21) | Result | main | 1,457 / 4,607 / 9 | `General.ma_dvd_contract_sub`, `General.ma_le` | the family's base |
-| C33 = `thm:ma`'s last clause | cyclic Sylow ≥ p², p² ∣ n ⇒ p ∣ λc ("Ma at its edge") | ours (SDS form; RDS form Pott 1995 Thm 4.1.3; method Ma + FLSS G/P step) | Proposition (ours), split off `thm:ma` | main | 151 / 2,020 / 80 | `General.ma_dvd_lam_mul`, `IsSDS.dvd_lam_mul_of_ma` | decision 44/inventory: now presented as if known; ⚑ the Pott RDS credit is from the hand-over check, unreviewed |
+| C33 = `thm:ma`'s last clause | cyclic Sylow ≥ p², p² ∣ n ⇒ p ∣ λc ("Ma at its edge") | ours (method Ma's lemma + FLSS G/P step; no Pott credit, R111) | Proposition (ours), split off `thm:ma` | main | 151 / 2,020 / 80 | `General.ma_dvd_lam_mul`, `IsSDS.dvd_lam_mul_of_ma` | decision 44/inventory: now presented as if known; credit checked by R111 (Pott 1995 Thm 4.1.3 unsupported, dropped) |
 | `rem:ma-general` (prelim) | Ma's full form z = p^bX₁ + PX₂ | DS (Ma L5.2) | Remark (proved in) | main | — | — | states what the failure below limits |
 | `rem:ma-cyclic` (prelim) + C110 | the (9,8,−1) set on Z3² breaks the single-subgroup extension of Ma's lemma to a non-cyclic Sylow subgroup; the no-loss form would exclude 441 cases with a set; the set has Ma–Schmidt's form Σ U X_U, so **no published theorem fails**; whether Ma–Schmidt's form holds for SDS is open | the example and counts ours (C110, R110 SURVIVES for the single-subgroup form); non-cyclic form Ma–Schmidt 1995 L3.2 = Schmidt 1997 L4.2 | **Remark** (not a failure; decision 50), with R110's wording for its last sentences | main, right after `thm:ma` | — (441 computed) | `Tests.MaNonCyclic.sds981_ma_noncyclic_fails`, `…sds981_not_modEq_on_coset`, `…sds981_chi`, `Tests.sds981_isSDS` (cited in the text; a Remark has no Lean row) | decision 50, frame.md. ⚑ To give it a Lean row, print the Lean part as an Example and the Ma–Schmidt comparison as a Remark |
 | `cor:macomb` (results) | Ma's lemma with extra self-conjugate moduli | DS (Turyn Thm 6, Lander) per R96 (C29) | Result ⚑ (now Corollary) | main | 11 / 763 / 6 | `maCombRule` | the argument behind CW(195,100) (§9); ⚑ credit moved to known, so "Result" or "Corollary, by Turyn's Thm 6" |
@@ -226,7 +226,7 @@ Source: `drafts/constructions.tex` (replaces `sections/constructions.tex`; its t
 
 | Now | What | Origin | New label | Place | S / R / O | Lean | Why |
 |---|---|---|---|---|---|---|---|
-| (new, F17) transfer theorem | lifting a set through a cyclic quotient (signed Dillon / Davis–Jedwab; Hagita–Schmidt folding) | DS (Dillon 1985, Davis–Jedwab, Hagita–Schmidt Thm 4.6) + ours | Theorem if its `--wfail` build and review pass, else one sentence ⚑ | main | 142 index-2 sets (draft); explains 406 existence cases, no open one | ⚑ pending (scratch/transfer/) | frame.md lists it first in §8; status to check |
+| (new, F17) transfer theorem | lifting a set through a cyclic quotient (signed Dillon / Davis–Jedwab; Hagita–Schmidt folding) | DS (Dillon 1985, Davis–Jedwab, Hagita–Schmidt Thm 4.6) + ours | Theorem if its `--wfail` build and review pass, else one sentence ⚑ | main | transfer class 142 sets (109 order 2, 24 order 3, 1 order 4, 6 non-cyclic, 2 foldings) from the E4 search, the theorem reaches 116; it carries a stored set to 330 other existence cases, no open one (computed; not in Lean; R111) | ⚑ pending (scratch/transfer/) | frame.md lists it first in §8; status to check |
 | `ex:pds` (constructions, draft) | Theorem `thm:pds` applied to PDS in new groups | earlier SDS (He–Wu Thm 5.3's step); the groups ours (C11) | Example | main | 7 (Z14) | `IsPDS.isSDS_minusZero` | the PDS bridge at work |
 | `thm:rdsminus` (constructions, draft) | affine RDS: R − N is an SDS iff q = (n+1)² | ours on Bose's RDS (C18; three of Gordon's sporadic cyclic sets) | Theorem | main | 1 (Z21) | `IsRDS.isSDS_rMinusN_affine_sq` | general, an iff |
 | `thm:rdscomb` (constructions, draft) | four signed combinations of an RDS | ours (C30; He–Wu Thm 5.6 is shape 1) | Theorem | main | 19 sets (Z23) | `isSDS_rMinusN_semiregular`, … | general family |
@@ -359,8 +359,8 @@ items**; the paper goes from 115 to about 125–127.
   placed as "Theorem if it lands, else Remark / sentence".
 - **Counts not settled here:** `prop:exp27` (1 case, no Z of its own); `thm:exempt`'s Z31 / Z51 split; Z105–Z109
   (13 cases, decision 36) are in `overview.tex` for rigid images but missing from `tables.tex`.
-- **Credit still open:** C33's Pott 1995 Thm 4.1.3 (RDS form, from the hand-over check), C104–C106 (R96 "to be confirmed
-  by the refuter"), C109 and the signed gcd (R110 SURVIVES; literature not exhaustive), `cor:macomb` (R96 moved it to
+- **Credit still open:** C106 (R96 "to be confirmed by the refuter"; C33, C104, C105 settled by R111: Pott credit
+  dropped), the transfer theorem's (b) and (c)(i) until Hagita–Schmidt 2001 is read (R111), C109 and the signed gcd (R110 SURVIVES; literature not exhaustive), `cor:macomb` (R96 moved it to
   known: Result or Corollary?).
 - **No home in decision 49's outline:** the discussion of decision 6 (F12 reach chart, F15, parts of F16); `tab:known`;
   `tab:triples`; the searches appendix and `tab:tests`; the AI statement.

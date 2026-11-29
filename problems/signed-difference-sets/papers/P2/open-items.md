@@ -37,7 +37,7 @@ plan: [plan.md](plan.md). Status markers: **[user]** needs the user's decision; 
   isSDS_double_quot, isSDS_double_prod, hasSDS_prod_iff; Doubling.N448.hasSDS): Remark → Theorem; wording points in the
   doubling report (integrality: Lean takes k', λ', k'' with 4k' = k+λ, 2λ' = λ, 4k'' = k−λ; ρ any onto map with kernel ⟨u⟩;
   only the needed direction of the split). Transfer theorem now a Lean theorem (Transfer.isSDS_comp_symm,
-  hasSDS_of_quotientEquiv, hasSDS_of_flat): explains 406 exists rows, 0 open; F17: §5 theorem with Davis–Jedwab credit
+  hasSDS_of_quotientEquiv, hasSDS_of_flat): carries a stored set to 330 other exists rows (R111; 406 counted a set's own row), 0 open; F17: §5 theorem with Davis–Jedwab credit
   if reviewed [work: review]. It could certify 3 exists rows without Lean: N669, N3242, N16937.
 - **§6 Results**: settled table + reach table with unique column (done); to restructure: corrections subsection (14 + 1,
   plus 3 OneZero: N15206, N15360, N15361), "beyond SDS" subsection (CW(195,100) + cross-table hits after review), flow table
@@ -123,7 +123,7 @@ Paths are relative to the problem folder; scratch/ is git-ignored but stays on d
 | Formalization (General/) | all 8 main theorems in general form in Lean (slice, rule W, rule R, Sylow, cube, inertia, point mass, complement) + cyclo_cert for all p, J | — (root import done, 425657c9; wording points applied in §3) | scratch/p2-work/general/progress.md |
 | Non-multiplier Lean | O63 (2), O448 (2, 7), O500 (2), CW(91,36) (2, 3) not multipliers; also not up to sign | — (root import done, 425657c9) | scratch/p2-work/nonmult/progress.md, lean/…/Multipliers/ |
 | Doubling Lean | isSDS_double (general; covers twisted), quot, prod, hasSDS_prod_iff; all 8 doubled sets meet it; N448 derived | §5 Remark → Theorem with the wording points (root import done, 425657c9) | scratch/doubling/progress.md |
-| Transfer Lean | signed building-set transfer; 406 exists rows explained, 0 open; could certify N669, N3242, N16937; random transfer search found nothing on open rows | review (F17) (root import and Tests/Transfer.lean done, 425657c9) | scratch/transfer/progress.md |
+| Transfer Lean | signed building-set transfer; carries a stored set to 330 other exists rows, 0 open (computed; R111); could certify N669, N3242, N16937; random transfer search found nothing on open rows | reviewed: R111 FLAWED in counts only (root import and Tests/Transfer.lean done, 425657c9); read Hagita–Schmidt 2001 before (b), (c)(i) count as ours | scratch/transfer/progress.md |
 | Claims C104–C107 + R105 | all SURVIVE; C107 known (Delsarte–Goethals–Seidel 1971, Arasu–Jungnickel–Ma–Pott 1994) → its 3 rows are corrections | — (integration done: Z102–Z104, C107 a correction, ad6e054b) | claims/C104–C107.md, reviews/R105.md |
 | Unbuilt Lean files | 90 open rows built and axiom-clean (IndexQ 64, IndexQSign 23, OneZero 3); more built (RigidRows, QuotSplit Part27, OrbitRows 134/135), axiom check pending; N16721, N41357 no Lean | 13 more done as Z105–Z109 (291ccac5); Klein3Rows 12–14 (§2 of this list) | scratch/unbuilt/progress.md, claims-draft.md |
 | Cross-table stage 0 (2026-11-23) | carried settled cases over: CW(195,100), 4 RDS(469,…) | RDS(469) on the Gordon list | main folder scratch/crosstables/work/ (notes.md, hits/summary.md) |

@@ -88,14 +88,15 @@ Gordon's table: two sentences in §1, in full in §9 (not §2). The known result
 
 To App. B: `thm:planar` + `rem:planar`, `thm:pdsconverse` + `rem:pdsconverse` + `cor:fullweight`, `thm:twotorsion`,
 `prop:exp27`, C106 (split search). Forced zeros (C104, C105) move to §6 beside rule Q (they need McFarland's theorem);
-their credit (Lander 1983, Pott 1995) is still to be confirmed by a refuter before they print as ours.
+their credit is in §6 (c) (R111).
 
 ### §4 Characters and self-conjugacy (≈ 6.5 pp, one section, three subsections; decided 2026-11-29)
 
 (a) Turyn's congruence: `thm:turyn` (Result; Turyn, He–Wu) with one sentence for C23 (composite modulus, ours with the
 box); `prop:box` (ours); `thm:selfconjvalue`, `thm:descent` (Results, with their remarks); `thm:rigid` (ours: signed form).
-(b) Ma's lemma: `thm:ma` (Result) with `rem:ma-general`; C33 split off as our Proposition (Ma at its edge; credit vs Pott
-1995 to be checked by a refuter); the (9,8,−1) set as an Example (Lean: `Tests.MaNonCyclic.*`) and a Remark (breaks the
+(b) Ma's lemma: `thm:ma` (Result) with `rem:ma-general`; C33 split off as our Proposition (Ma at its edge; ours: Ma's
+lemma plus the G/P passage of Feng–Leung–Schmidt–Smith, with the autocorrelation of the contraction for their 0/1 step; no
+Pott credit; R111); the (9,8,−1) set as an Example (Lean: `Tests.MaNonCyclic.*`) and a Remark (breaks the
 single-subgroup form, has Ma–Schmidt's form, open for SDS; R110 wording); `cor:macomb` as Result (Turyn Thm 6, R96);
 `thm:halving` (ours: signed form), `rem:halving`, `ex:halving`, `cor:mod8`; `prop:divided` (ours).
 (c) p-group quotients: `thm:smallexp` (ours; exponent 2 extends He–Wu), `rem:smallexp`; `thm:sylow`, `ex:sylow`;
@@ -123,7 +124,9 @@ Theorem (Hall–Ryser 1951, not Hall 1947; (343,99,1), and CW(91,36) at λ = 0, 
 computed); the signed Johnsen gcd condition m | gcd(v, s) as a Remark proved on paper (a Proposition if Lean proves it);
 then the repair: `lem:pointmass`, `thm:defectmult` (ours: Second Multiplier Theorem on G − D), `thm:ramified` +
 `rem:ramified`; `thm:exempt` + `rem:exempt`, `thm:partial` + `rem:partial` (Results in signed form).
-(c) Orbit counting: `prop:ruleq` (ours on Arasu, Gordon); forced zeros C104 + C105 (from §3; credit to be checked).
+(c) Orbit counting: `prop:ruleq` (ours on Arasu, Gordon); forced zeros C104 + C105 (from §3; R111: the structure is
+Arasu–Ma 2001 Prop. 2.3, odd q only, the DS bound Arasu–Ma 2001 Thm 2 and Miller 2025; the signed counting forms are ours; no
+Lander or Pott citation).
 
 To App. B: `thm:confinement` + `prop:levels`, `thm:intchannel`, `prop:fibreres`, `prop:crosslink` (with C66),
 `prop:orbitfibres`, `thm:periodpair`. Baumert's spectral method to §9 (searches).
@@ -141,8 +144,12 @@ To App. B: `thm:z3z3`, `prop:ownership`, `prop:ruleD`, `thm:dichotomy`, `prop:ru
 
 ### §8 Constructions (≈ 4.5 pp; decided 2026-11-29)
 
-Numbered: the transfer theorem (ours on Dillon, Davis–Jedwab, Hagita–Schmidt; Lean `Transfer/Basic`, in the root; printed
-after its review, F17); `thm:rdsminus` and `thm:rdscomb` (ours); doubling as a Theorem (ours: signed form of ALMNR 2006; Lean
+Numbered: the transfer theorem (Lean `Transfer/Basic`, in the root; reviewed R111, F17), stated in three parts as R111 §3e
+gives it: (a) the coset-sum identity, (b) the carried form along β, (c) (i) same N and quotient, (ii) flat coset sums; heading
+"signed form of Davis–Jedwab's building sets; cf. Dillon, Hagita–Schmidt"; open: (b) and (c)(i) count as ours only after
+someone reads Hagita–Schmidt, DCC 24(3) (2001) 243–254; with the remark |N|² ≥ n (proved on paper; list L); its uses as
+R111 counts them: it carries a stored set to 330 other existence cases and reaches no open case (computed; not checked in
+Lean), and the 142 transfer-class sets come from the E4 search (it reaches 116 of them); `thm:rdsminus` and `thm:rdscomb` (ours); doubling as a Theorem (ours: signed form of ALMNR 2006; Lean
 `Doubling/General`, in the root; the converse of halving, §4); `ex:pds` (the PDS bridge at work); `rem:skewpds` (proved on
 paper). Reporting: the methods and credits tables; the (25,12,1) set in Z5² as an Example (`Answer.N49.hasSDS`); the
 (64,22,6) credit sentence with the computed-search label; at the end, labelled computed: the sets are genuinely signed,
@@ -209,7 +216,7 @@ theorem). 4. Applied to Gordon's database: 19,082 of the 22,459 cases left open 
 Each step: state → done (commit). Status lives here.
 
 **A. Checks and small Lean work**
-- [ ] A1. Refuter on credits: C33 (Ma at its edge) vs Pott 1995 Thm 4.1.3; C104/C105 (forced zeros) vs Lander 1983,
+- [x] A1 (R111). Refuter on credits: C33 (Ma at its edge) vs Pott 1995 Thm 4.1.3; C104/C105 (forced zeros) vs Lander 1983,
   Pott 1995; review of the transfer theorem (F17, `Transfer/Basic`).
 - [x] A2 (see commit below). Fixes in the sources: Hall's First Multiplier Theorem cited as Hall–Ryser 1951 (refs.bib); Johnsen counts
   60/60/49/10 (or "exp G > 2").
@@ -244,3 +251,5 @@ Each step: state → done (commit). Status lives here.
 - `rem:defect`: coset defects (App. B).
 - `rem:sc2`: one active slice per direction at n = 4^e (App. B).
 - `rem:halving`: k′, λ′ always exist.
+- Transfer theorem remark: for an SDS with n > 0 cross-constant over N ≠ 0, each nontrivial character of N is nonzero on
+  exactly one coset piece, so |N|² ≥ n (R111 §3b) — §8.

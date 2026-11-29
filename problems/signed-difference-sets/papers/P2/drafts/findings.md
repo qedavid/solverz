@@ -34,8 +34,8 @@ search hugely. Nonnegativity (D ≥ 0): difference sets have it, SDS lack it; ma
 13. F13. Counting on the support: parity d(d−1) ≥ v−1, planar zero sets, complement positivity. Lean; Paper+R (R11, R55, R102). Intro item + discussion.
 14. F14. Halving and doubling (ALMNR 2006, extended to λ ≠ 0). Lean; Paper+R (R28, R29, R34). Discussion; near the halving theorem.
 15. F15. A rule's edge is a rich source (Ma at equality, W/p, self-conjugate primes inside the multiplier group). Lean; Paper+R (R40, R42, R43, R46, R30). Discussion.
-16. F16. The new sets: all genuinely signed (no triple admits a DS); 356 of 524 only the trivial multiplier; mostly index-2 transfer (142) and orbit ansatz (133); 325 no known family. Sets Lean; structure computed; unreviewed. Section 5 + discussion.
-17. F17. Transfer theorem (signed Davis–Jedwab) explains 406 multi-group existence cases and is saturated: 0 open cases settled. Lean pending (`--wfail` build); unreviewed. Section 5 only if Lean-proved.
+16. F16. The new sets: all genuinely signed (no triple admits a DS); 356 of 524 only the trivial multiplier; mostly transfer through a quotient (142: 109 of order 2, 24 of order 3, 1 of order 4, 6 non-cyclic, 2 Hagita–Schmidt foldings; R111) and orbit ansatz (133); 325 no known family. Sets Lean; structure computed; unreviewed. Section 5 + discussion.
+17. F17. Transfer theorem (signed Davis–Jedwab) carries a stored set to 330 other existence cases and is saturated: it reaches no open case (computed; not checked in Lean). Lean (in the root, axioms standard); R111 FLAWED in the counts only (corrected here). Section 5 only if Lean-proved.
 18. F18. Existence frontier: p-groups with n a power of p (~350; ten twins of the semilinear-cyclotomy sets); NL family open from m = 7. Literature (R104 UNCLEAR); counts computed. Problems list.
 19. F19. Searches on open cases: 648 exhaustive none (not Lean), 494 no-proof; worked case (45,33,2). Computed. Open section.
 20. F20. "Open" often meant "never searched": 14 + 1 corrections; Gordon's update agrees with all 105 of our cases it decided (87 none, 18 exist). Corrections Lean + R7; agreement computed. Intro flow table.
@@ -185,19 +185,22 @@ equality, self-conjugate primes inside the multiplier group (26), the divided ve
 
 ### F16. The new sets
 **Paper.** All 475 sets behind our cases are genuinely signed, and none of the 162 new triples satisfies k(k−1) = λ(v−1).
-356 of the 524 stored sets have only the trivial multiplier. Methods: index-2 transfer through a quotient 142, orbit ansatz
+356 of the 524 stored sets have only the trivial multiplier. Methods: transfer through a quotient 142 (109 of order 2, 24 of order 3, 1 of order 4, 6 non-cyclic, 2 Hagita–Schmidt
+foldings; found by the E4 search, which carries a set over and checks it directly; R111), orbit ansatz
 133, channel joins 38, norm-equation lists 36, block structures 31, …; 325 sets show no recognizable family.
 **Evidence.** a8/methods_summary.tsv, methods.tsv (0 unknown), structure.md §1–3, triples.tsv; bias caveat (orbit unions).
 **Status.** Sets Lean; methods from logs; structure computed; unreviewed. **Place.** Section 5 + discussion.
 
 ### F17. The transfer theorem, and why it is saturated
 **Paper.** If D is cross-constant over N (cross-correlations of distinct cosets constant on N), its autocorrelation off N
-depends only on its pieces in N and coset sums on G/N, so D transfers to every H with N' ≅ N and H/N' ≅ G/N (and, with flat
-coset sums, to every H with a subgroup ≅ N of the same index): a signed Davis–Jedwab building-set transfer. It reaches 406
-existing cases (e.g. (32,20,4) in six groups) and no open case.
+depends only on its coset sums on G/N (its pieces in N matter only for shifts in N; R111 3b), so D transfers to every H with
+N' ≅ N and H/N' ≅ G/N (and, with flat coset sums, to every H with a subgroup ≅ N of the same index): a signed Davis–Jedwab
+building-set transfer. It carries a stored set to 330 other existence cases (e.g. (32,20,4) in six groups) and reaches no
+open case (computed; not checked in Lean). The 142 transfer-class sets of F16 come from the E4 search, not from the
+theorem; the theorem reaches 116 of them (R111 3c).
 **Evidence.** scratch/transfer/progress.md; Transfer/Basic.lean (`isSDS_comp_symm`, `hasSDS_of_quotientEquiv`,
-`hasSDS_of_flat`), clean under lake env lean, `--wfail` pending; prior work Davis–Jedwab (L74), toolbox T1394.
-**Status.** Lean pending; unreviewed. **Place.** Section 5 only if Lean-proved; discussion.
+`hasSDS_of_flat`), clean under lake env lean, `--wfail` pending; prior work Davis–Jedwab (L74), toolbox T1394; [R111](../../../reviews/R111.md) (counts, independent re-derivation for v ≤ 64, the order-256/384 gap closed).
+**Status.** Lean in the library root, axioms standard (R111); reviewed: R111 FLAWED in the counts only, corrected here. **Place.** Section 5 only if Lean-proved; discussion.
 
 ### F18. The existence frontier
 **Paper.** p-groups with n a power of p (~350 cases, incl. the ten twins of the semilinear-cyclotomy sets) and the NL family

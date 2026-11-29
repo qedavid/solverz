@@ -54,7 +54,7 @@ Point 22 targets (the user, after the survey and the broad search): stage 2 runs
 - F14: halving a theorem in section 3; doubling in section 5 (a theorem if its Lean proof lands, else a remark); one discussion sentence on the symmetry; not in the intro.
 - F15: short discussion paragraph (2-3 sentences, the examples); not in the intro; also for the later AI/method write-up.
 - F16: one intro sentence (all genuinely signed, mostly without symmetry, mostly in no known family); methods and parameters tables in section 5; the structure picture in the discussion with the bias caveat, labelled computed.
-- F17: if its --wfail build and a review pass, a theorem in section 5 with credit to Davis-Jedwab plus one discussion sentence (explains 406 existence cases, reaches no open one); otherwise one discussion sentence; not in the intro.
+- F17: if its --wfail build and a review pass, a theorem in section 5 with credit to Davis-Jedwab plus one discussion sentence (carries a stored set to 330 other existence cases, reaches no open one; counts per R111, was "406"); otherwise one discussion sentence; not in the intro.
 - F18: two items with exact parameters in the open-problems list (p-groups with n a power of p incl. the ten twins; the NL family from m = 7); NL also in section 7 as drafted; not in the intro.
 - F19: section 7 as drafted (both search labels, the worked case); half a sentence inside F10's intro sentence.
 - F20: the agreement (Gordon's independent update decided 105 of our cases, agrees on all) in the intro flow table and caption; the 14 + 1 corrections plus the 3 OneZero ones in their own subsection.
