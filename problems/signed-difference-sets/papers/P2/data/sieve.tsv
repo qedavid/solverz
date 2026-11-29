@@ -1,20 +1,20 @@
 id	key	status	family	criterion	label	basis	lean_family	lean_criterion	scan_families	scan_criteria	reach_families	scanned	solution	lean
-N3	SDS(9,8,1,[3,3])	none	3	contraction	lem:contraction	both	3	contraction	3	complement	3	yes	Z1	SignedDifferenceSets.Answer.N3.not_hasSDS
+N3	SDS(9,8,1,[3,3])	none	3	complement	thm:complement	scan	C	exhaustive	3	complement	3,C	yes	Z1	SignedDifferenceSets.Answer.N3.not_hasSDS
 N30	SDS(20,11,2,[2,10])	none	4	turyn	thm:turyn	both	4	turyn	4	turyn,box,marked	4	yes	Z8	SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS
-N32	SDS(20,17,8,[2,10])	none	3	contraction	lem:contraction	both	3	contraction	3,4	complement,turyn,box,marked	3,4	yes	Z2	SignedDifferenceSets.Answer.N32.not_hasSDS
+N32	SDS(20,17,8,[2,10])	none	3	complement	thm:complement	scan	C	contraction	3,4	complement,turyn,box,marked	3,4,C	yes	Z2	SignedDifferenceSets.Answer.N32.not_hasSDS
 N46	SDS(24,18,2,[2,2,6])	none	4	smallexp2	thm:smallexp	both	4	smallexp2	4	smallexp2,sylow	4	yes	Z17	SignedDifferenceSets.realCharsRows_not_hasSDS
 N47	SDS(24,18,2,[2,12])	none	4	smallexp4	thm:smallexp	both	4	smallexp4	4	smallexp4,sylow	4	yes	Z18	SignedDifferenceSets.gaussCharsRows1_not_hasSDS
 N49	SDS(25,12,1,[5,5])	exists	8	sets	sec:constructions	set	8	sets			8	yes	Z3	SignedDifferenceSets.Answer.N49.hasSDS
 N61	SDS(27,10,1,[3,3,3])	exists	8	sets	sec:constructions	set	8	sets			8	yes	Z4	SignedDifferenceSets.Answer.N61.hasSDS
 N62	SDS(27,10,1,[3,9])	exists	8	sets	sec:constructions	set	8	sets			8	yes	Z5	SignedDifferenceSets.Answer.N62.hasSDS
 N68	SDS(27,14,5,[3,9])	exists	8	sets	sec:constructions	set	8	sets			8	yes	Z6	SignedDifferenceSets.Answer.N68.hasSDS
-N70	SDS(27,17,4,[3,3,3])	none	3	contraction	lem:contraction	lean	3	contraction			3	yes	Z33	SignedDifferenceSets.LiftRows.n70_not_hasSDS
+N70	SDS(27,17,4,[3,3,3])	none	C	lift	C103	lean	C	lift			C	yes	Z33	SignedDifferenceSets.LiftRows.n70_not_hasSDS
 N71	SDS(27,17,4,[3,9])	none	6	mcfarland	thm:mcfarland	both	6	mcfarland	6	ruleqplain	6	yes	Z15	SignedDifferenceSets.OrbitRows.n71_not_hasSDS
 N75	SDS(27,17,8,[27])	none	4	ma	thm:ma	both	4	ma	4,6	ma,maedge,defect,fboundchain	4,6	yes	Z24	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01
-N76	SDS(27,22,3,[3,3,3])	none	3	contraction	lem:contraction	lean	3	contraction			3	yes	Z33	SignedDifferenceSets.LiftRows.n76_not_hasSDS
-N77	SDS(27,22,3,[3,9])	none	3	contraction	lem:contraction	lean	3	contraction			3	yes	Z33	SignedDifferenceSets.LiftRows.n77_not_hasSDS
-N79	SDS(27,22,9,[3,3,3])	none	3	contraction	lem:contraction	lean	3	contraction			3	yes	Z26	SignedDifferenceSets.Answer.N79.not_hasSDS
-N80	SDS(27,22,9,[3,9])	none	3	contraction	lem:contraction	lean	3	contraction	6	ruleqplain	3,6	yes	Z26	SignedDifferenceSets.Answer.N80.not_hasSDS
+N76	SDS(27,22,3,[3,3,3])	none	C	lift	C103	lean	C	lift			C	yes	Z33	SignedDifferenceSets.LiftRows.n76_not_hasSDS
+N77	SDS(27,22,3,[3,9])	none	C	lift	C103	lean	C	lift			C	yes	Z33	SignedDifferenceSets.LiftRows.n77_not_hasSDS
+N79	SDS(27,22,9,[3,3,3])	none	C	contraction	C3	lean	C	contraction			C	yes	Z26	SignedDifferenceSets.Answer.N79.not_hasSDS
+N80	SDS(27,22,9,[3,9])	none	6	ruleqplain	prop:ruleq	scan	C	contraction	6	ruleqplain	6,C	yes	Z26	SignedDifferenceSets.Answer.N80.not_hasSDS
 N89	SDS(27,25,16,[3,9])	none	3	parity	thm:parity	both	3	parity	3,4	parity,complement,defect	3,4	yes	Z11	SignedDifferenceSets.ParityRows.parityRows_not_hasSDS
 N90	SDS(27,25,16,[27])	none	3	parity	thm:parity	both	3	parity	3,4,6	parity,complement,ma,maedge,defect,fboundchain	3,4,6	yes	Z11	SignedDifferenceSets.ParityRows.parityRows_not_hasSDS
 N93	SDS(28,13,4,[2,14])	none	4	turyn	thm:turyn	both	4	turyn	4	turyn,box,marked	4	yes	Z8	SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS
@@ -27,11 +27,11 @@ N130	SDS(32,20,4,[2,4,4])	exists	8	sets	sec:constructions	set	8	sets			8	yes	Z12
 N131	SDS(32,20,4,[2,16])	exists	8	sets	sec:constructions	set	8	sets			8	yes	Z12	SignedDifferenceSets.Answer.N131.hasSDS
 N132	SDS(32,20,4,[4,8])	exists	8	sets	sec:constructions	set	8	sets			8	yes	Z12	SignedDifferenceSets.Answer.N132.hasSDS
 N133	SDS(32,20,4,[32])	none	4	ma	thm:ma	both	4	ma	4,6	ma,halving,dividedcounts,defect,fboundchain	4,6	yes	Z24	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01
-N134	SDS(32,28,12,[2,2,2,2,2])	none	3	contraction	lem:contraction	both	3	contraction	3	complement	3	yes	Z33	SignedDifferenceSets.LiftRows.n134_not_hasSDS
-N135	SDS(32,28,12,[2,2,2,4])	none	3	contraction	lem:contraction	both	3	contraction	3	complement	3	yes	Z33	SignedDifferenceSets.LiftRows.n135_not_hasSDS
-N136	SDS(32,28,12,[2,2,8])	none	3	contraction	lem:contraction	lean	3	contraction			3	yes	Z33	SignedDifferenceSets.LiftRows.n136_not_hasSDS
+N134	SDS(32,28,12,[2,2,2,2,2])	none	3	complement	thm:complement	scan	C	lift	3	complement	3,C	yes	Z33	SignedDifferenceSets.LiftRows.n134_not_hasSDS
+N135	SDS(32,28,12,[2,2,2,4])	none	3	complement	thm:complement	scan	C	lift	3	complement	3,C	yes	Z33	SignedDifferenceSets.LiftRows.n135_not_hasSDS
+N136	SDS(32,28,12,[2,2,8])	none	C	lift	C103	lean	C	lift			C	yes	Z33	SignedDifferenceSets.LiftRows.n136_not_hasSDS
 N137	SDS(32,28,12,[2,4,4])	exists	8	sets	sec:constructions	set	8	sets			8	yes	Z12	SignedDifferenceSets.Answer.N137.hasSDS
-N138	SDS(32,28,12,[2,16])	none	3	contraction	lem:contraction	lean	3	contraction	4	defect,sc2	3,4	yes	Z33	SignedDifferenceSets.LiftRows.n138_not_hasSDS
+N138	SDS(32,28,12,[2,16])	none	4	defect	thm:defect	scan	C	lift	4	defect,sc2	4,C	yes	Z33	SignedDifferenceSets.LiftRows.n138_not_hasSDS
 N139	SDS(32,28,12,[4,8])	exists	8	sets	sec:constructions	set	8	sets			8	yes	Z12	SignedDifferenceSets.Answer.N139.hasSDS
 N140	SDS(32,28,12,[32])	none	4	ma	thm:ma	both	4	ma	4,6	ma,halving,dividedcounts,defect,fboundchain	4,6	yes	Z24	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01
 N168	SDS(36,11,2,[2,18])	none	4	ma	thm:ma	both	4	ma	4	ma,maedge,defect	4	yes	Z24	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01
@@ -41,8 +41,8 @@ N172	SDS(36,29,4,[2,18])	none	4	turyn	thm:turyn	both	4	turyn	4,6	turyn,box,marke
 N173	SDS(36,29,4,[3,12])	none	4	turyn	thm:turyn	both	4	turyn	4	turyn,box,marked	4	yes	Z8	SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS
 N174	SDS(36,29,4,[6,6])	none	4	turyn	thm:turyn	both	4	turyn	4	turyn,box,marked	4	yes	Z8	SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS
 N176	SDS(36,29,20,[2,18])	none	4	ma	thm:ma	both	4	ma	4	ma,maedge,defect	4	yes	Z24	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01
-N177	SDS(36,29,20,[3,12])	none	3	contraction	lem:contraction	lean	3	contraction	7	lineblocks,z3z3	3,7	yes	Z33	SignedDifferenceSets.LiftRows.n177_not_hasSDS
-N178	SDS(36,29,20,[6,6])	none	3	contraction	lem:contraction	lean	3	contraction	7	lineblocks,z3z3	3,7	yes	Z33	SignedDifferenceSets.LiftRows.n178_not_hasSDS
+N177	SDS(36,29,20,[3,12])	none	7	lineblocks	thm:lineblocks	scan	C	lift	7	lineblocks,z3z3	7,C	yes	Z33	SignedDifferenceSets.LiftRows.n177_not_hasSDS
+N178	SDS(36,29,20,[6,6])	none	7	lineblocks	thm:lineblocks	scan	C	lift	7	lineblocks,z3z3	7,C	yes	Z33	SignedDifferenceSets.LiftRows.n178_not_hasSDS
 N194	SDS(37,36,8,[37])	none	3	parity	thm:parity	scan	4	box	3,4	parity,box,marked	3,4	yes	Z10	SignedDifferenceSets.BoxRows.part01_not_hasSDS
 N204	SDS(39,17,4,[39])	none	5	ruleP	cor:ruleP	scan	6	baumert	5,6	ruleP,inertia	5,6	yes	Z76	SignedDifferenceSets.CycRows.n204_not_hasSDS
 N205	SDS(39,20,8,[39])	none	7	dichotomy	thm:dichotomy	lean	7	dichotomy			7	yes	Z93	SignedDifferenceSets.DichotomyRows.n205_not_hasSDS
@@ -1249,8 +1249,8 @@ N4518	SDS(140,116,80,[2,70])	none	4	box	prop:box	both	4	box	4	box,marked	4	yes	Z
 N4519	SDS(140,116,80,[140])	none	4	marked	prop:marked	both	4	marked	4	marked	4	yes	Z16	SignedDifferenceSets.MarkedCountsRows.part01_not_hasSDS
 N4527	SDS(140,124,60,[140])	none	7	tan	thm:tan	lean	7	tan			7	yes	Z98	SignedDifferenceSets.ChanPowRows.n4527_not_hasSDS
 N4528	SDS(140,125,44,[2,70])	none	4	turyn	thm:turyn	both	4	turyn	4	turyn,box,marked	4	yes	Z9	SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS
-N4531	SDS(140,127,6,[140])	none	3	splitsearch	C106	lean	3	splitsearch			3	no	Z104	SignedDifferenceSets.IndexQRows.n4531_not_hasSDS
-N4535	SDS(140,131,10,[140])	none	3	splitsearch	C106	lean	3	splitsearch			3	no	Z104	SignedDifferenceSets.IndexQRows.n4535_not_hasSDS
+N4531	SDS(140,127,6,[140])	none	6	splitsearch	C106	lean	6	splitsearch			6	no	Z104	SignedDifferenceSets.IndexQRows.n4531_not_hasSDS
+N4535	SDS(140,131,10,[140])	none	6	splitsearch	C106	lean	6	splitsearch			6	no	Z104	SignedDifferenceSets.IndexQRows.n4535_not_hasSDS
 N4538	SDS(140,137,56,[2,70])	none	4	turyn	thm:turyn	both	4	turyn	4	turyn,box,marked	4	yes	Z9	SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS
 N4540	SDS(141,29,1,[141])	none	6	mcfarland	thm:mcfarland	lean	6	mcfarland			6	yes	Z27	SignedDifferenceSets.OrbitRows.n4540_not_hasSDS
 N4542	SDS(141,36,8,[141])	none	6	mcfarland	thm:mcfarland	lean	6	mcfarland			6	yes	Z27	SignedDifferenceSets.OrbitRows.n4542_not_hasSDS
@@ -1918,7 +1918,7 @@ N6948	SDS(171,149,10,[3,57])	none	6	mcfarland	thm:mcfarland	lean	6	mcfarland			6
 N6966	SDS(171,154,15,[3,57])	none	6	mcfarland	thm:mcfarland	lean	6	mcfarland			6	yes	Z15	SignedDifferenceSets.OrbitRows.n6966_not_hasSDS
 N6968	SDS(171,154,81,[3,57])	none	6	contracted	C10	lean	6	contracted			6	yes	Z28	SignedDifferenceSets.CosetRows.n6968_not_hasSDS
 N6969	SDS(171,154,81,[171])	none	6	contracted	C10	lean	6	contracted			6	yes	Z28	SignedDifferenceSets.CosetRows.n6969_not_hasSDS
-N6970	SDS(171,154,135,[3,57])	none	3	contraction	lem:contraction	lean	3	contraction	5,6	ruleP,inertia	3,5,6	yes	Z41	SignedDifferenceSets.Answer.N6970.not_hasSDS
+N6970	SDS(171,154,135,[3,57])	none	5	ruleP	cor:ruleP	scan	C	contraction	5,6	ruleP,inertia	5,6,C	yes	Z41	SignedDifferenceSets.Answer.N6970.not_hasSDS
 N6971	SDS(171,154,135,[171])	none	5	ruleP	cor:ruleP	both	5	ruleP	5	ruleP	5	yes	Z92	SignedDifferenceSets.G3Rows.n6971_not_hasSDS
 N6972	SDS(171,155,11,[3,57])	none	4	turyn	thm:turyn	both	4	turyn	4	turyn,box,macomb,marked	4	yes	Z8	SignedDifferenceSets.SelfConjugacyRows.part02_not_hasSDS
 N6973	SDS(171,155,11,[171])	none	4	turyn	thm:turyn	both	4	turyn	4	turyn,box,ma,maedge,macomb,marked,defect	4	yes	Z8	SignedDifferenceSets.SelfConjugacyRows.part02_not_hasSDS

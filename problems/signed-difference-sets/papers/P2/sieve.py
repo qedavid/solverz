@@ -1,5 +1,5 @@
-"""The census sieve (Section 9): each case we settle is credited to the first method family, in section order (§3 → §8),
-that settles it, counting both the family of its Lean proof and every family whose complete reach scan
+"""The census sieve (Section 9): each case we settle is credited to the first method family, in section order (§3 → §7, then
+the direct searches of App. C, then §8), that settles it, counting both the family of its Lean proof and every family whose complete reach scan
 (data/reach-scan/matrix) kills it. Exists cases go to §8. Writes data/sieve.tsv (one row per case) and build/sieve.tex
 (macros, the waterfall table, the flow). latexmk runs it after numbers.py; its totals are checked against build/numbers.tex.
 The counts are computed: a scan kill is not a Lean proof; each case's Lean theorem is the one in instances.csv."""
@@ -27,26 +27,34 @@ ROW_MODULE_SUFFIX = re.compile(r"\d*_not_hasSDS$")  # SignedDifferenceSets.sylow
 
 
 class Family(IntEnum):
-    """The method families; the value is the section number, so the order is section order."""
-    COUNTING = 3
-    CHARACTERS = 4
-    PRIME_ONCE = 5
-    DESCENT = 6
-    LINES = 7
-    CONSTRUCTIONS = 8
+    """The method families; the value is the sieve order (section order, the searches of App. C before §8)."""
+    COUNTING = 1
+    CHARACTERS = 2
+    PRIME_ONCE = 3
+    DESCENT = 4
+    LINES = 5
+    SEARCH = 6
+    CONSTRUCTIONS = 7
 
 
+FAMILY_SECTION = {  # where the family sits in the paper; data/sieve.tsv's family columns
+    Family.COUNTING: "3", Family.CHARACTERS: "4", Family.PRIME_ONCE: "5", Family.DESCENT: "6", Family.LINES: "7",
+    Family.SEARCH: "C", Family.CONSTRUCTIONS: "8",
+}
+FAMILY_HEAD = {f: rf"\S{sec}" for f, sec in FAMILY_SECTION.items() if sec.isdigit()} | {Family.SEARCH: "App.~C"}
 FAMILY_TITLE = {
     Family.COUNTING: "Counting conditions",
     Family.CHARACTERS: "Characters and self-conjugacy",
     Family.PRIME_ONCE: "A prime dividing $n$ once",
     Family.DESCENT: "Field descent and multipliers",
     Family.LINES: "Lines and channels",
+    Family.SEARCH: "Direct search",
     Family.CONSTRUCTIONS: "Constructions",
 }
 FAMILY_MACRO = {  # macro stem per family (letters only)
     Family.COUNTING: "Counting", Family.CHARACTERS: "Characters", Family.PRIME_ONCE: "PrimeOnce",
-    Family.DESCENT: "Descent", Family.LINES: "Lines", Family.CONSTRUCTIONS: "Constructions",
+    Family.DESCENT: "Descent", Family.LINES: "Lines", Family.SEARCH: "Search",
+    Family.CONSTRUCTIONS: "Constructions",
 }
 
 
@@ -73,8 +81,6 @@ CRITERIA = [Criterion(*c) for c in [
     ("planar", "thm:planar", Family.COUNTING),
     ("fullweight", "cor:fullweight", Family.COUNTING),
     ("twotorsion", "thm:twotorsion", Family.COUNTING),
-    ("splitsearch", "C106", Family.COUNTING),  # frame §3: C106 to App. B.1
-    ("contraction", "lem:contraction", Family.COUNTING),  # exhaustive and contraction searches (C2, C3, C103), §2's lemma
     ("turyn", "thm:turyn", Family.CHARACTERS),  # C5 or C13
     ("composite", "C23", Family.CHARACTERS),
     ("box", "prop:box", Family.CHARACTERS),
@@ -122,6 +128,7 @@ CRITERIA = [Criterion(*c) for c in [
     ("ruleqplain", "prop:ruleq", Family.DESCENT),  # the plain bound L0, as scanned
     ("ruleq", "prop:ruleq", Family.DESCENT),  # signed, relaxed, bitset, Q2 forms
     ("forcedzeros", "C104", Family.DESCENT),  # C104 and C105 (frame: §6 beside rule Q)
+    ("splitsearch", "C106", Family.DESCENT),  # the split at an involution, with McFarland's multipliers
     ("confinement", "thm:confinement", Family.DESCENT),
     ("intchannel", "thm:intchannel", Family.DESCENT),
     ("fibreres", "prop:fibreres", Family.DESCENT),
@@ -146,6 +153,9 @@ CRITERIA = [Criterion(*c) for c in [
     ("oddfibre", "prop:oddfibre", Family.LINES),
     ("twoadic", "prop:twoadic", Family.LINES),
     ("spike", "prop:spike", Family.LINES),
+    ("exhaustive", "C2", Family.SEARCH),  # the whole group
+    ("contraction", "C3", Family.SEARCH),  # contraction to a quotient, then a search
+    ("lift", "C103", Family.SEARCH),  # contraction, then a lift coset by coset
     ("pds", "ex:pds", Family.CONSTRUCTIONS),
     ("rdsminus", "thm:rdsminus", Family.CONSTRUCTIONS),
     ("rdscomb", "thm:rdscomb", Family.CONSTRUCTIONS),
@@ -194,7 +204,7 @@ SCANS = {
 
 # The criterion of each Solution's Lean proof (solutions.md, claims/); a dict splits a Solution by its Lean row module.
 LEAN = {
-    "Z1": "contraction", "Z2": "contraction", "Z26": "contraction", "Z41": "contraction", "Z33": "contraction",
+    "Z1": "exhaustive", "Z2": "contraction", "Z26": "contraction", "Z41": "contraction", "Z33": "lift",
     "Z11": "parity", "Z97": "planar", "Z67": "fullweight", "Z104": "splitsearch",
     "Z47": {"ComplementRows": "complement", "TwoTorsionRows": "twotorsion"},
     "Z8": "turyn", "Z9": "turyn", "Z22": "composite", "Z10": "box", "Z62": "selfconjvalue", "Z61": "descent",
@@ -279,9 +289,9 @@ def sieve(r: dict, kills: set[str]) -> dict:
 
 
 def tsv_line(r: dict, s: dict, scanned: bool) -> str:
-    nums = lambda fs: ",".join(str(int(f)) for f in fs)  # noqa: E731
-    cells = [r["id"], r["key"], r["status"], str(int(s["family"])), s["criterion"], s["label"], s["basis"],
-             str(int(s["lean_family"])), s["lean_criterion"], nums(s["scan_families"]), ",".join(s["scan_criteria"]),
+    nums = lambda fs: ",".join(FAMILY_SECTION[f] for f in fs)  # noqa: E731
+    cells = [r["id"], r["key"], r["status"], FAMILY_SECTION[s["family"]], s["criterion"], s["label"], s["basis"],
+             FAMILY_SECTION[s["lean_family"]], s["lean_criterion"], nums(s["scan_families"]), ",".join(s["scan_criteria"]),
              nums(s["reach_families"]), "yes" if scanned else "no", r["solution"], r["lean"]]
     return "\t".join(cells)
 
@@ -292,7 +302,7 @@ def waterfall(start: int, settled: dict[Family, int], elsewhere: int) -> str:
     left = start
     for f in Family:
         left -= settled[f]
-        lines.append(rf"\S{int(f)} {FAMILY_TITLE[f]} & {nb.fmt(settled[f])} & {nb.fmt(left)} \\")
+        lines.append(rf"{FAMILY_HEAD[f]} {FAMILY_TITLE[f]} & {nb.fmt(settled[f])} & {nb.fmt(left)} \\")
     lines += [r"\midrule", rf"Ours in all & {nb.fmt(sum(settled.values()))} & {nb.fmt(left)} \\",
               rf"Decided elsewhere & {nb.fmt(elsewhere)} & {nb.fmt(left - elsewhere)} \\", r"\bottomrule",
               r"\end{tabular}"]
