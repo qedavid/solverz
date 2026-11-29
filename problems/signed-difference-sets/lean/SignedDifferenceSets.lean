@@ -1751,6 +1751,7 @@ public import SignedDifferenceSets.Answer.N55268
 public import SignedDifferenceSets.Answer.N68249
 public import SignedDifferenceSets.Answer.N70360
 public import SignedDifferenceSets.Tests.Statement
+public import SignedDifferenceSets.Tests.MaNonCyclic
 public import SignedDifferenceSets.Tests.Checks
 public import SignedDifferenceSets.IndexQSign
 public import SignedDifferenceSets.IndexQSplit
