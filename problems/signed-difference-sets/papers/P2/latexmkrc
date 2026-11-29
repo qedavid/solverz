@@ -2,7 +2,7 @@
 # listings); everything generated goes to build/. On an error LaTeX stops instead of
 # waiting for keyboard input.
 system('python numbers.py') == 0 or die "numbers.py failed\n";
-system('python overview.py') == 0 or die "overview.py failed\n"; # the tables of the criteria (§3) and the known results (§2)
+system('python overview.py') == 0 or die "overview.py failed\n"; # reach tables per family (§3–§7), the family table (§1); old: overview, known
 system('python figures.py') == 0 or die "figures.py failed\n"; # after numbers.py: checks its totals against build/numbers.tex
 system('python sieve.py') == 0 or die "sieve.py failed\n"; # the census by family (§9); after numbers.py, checks its totals
 $pdf_mode = 4;

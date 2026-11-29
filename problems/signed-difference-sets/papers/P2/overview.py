@@ -1,9 +1,14 @@
-"""Writes build/overview.tex (Table tab:overview, the criteria of Section 3, which absorbs the reach table tab:reach) and
-build/known.tex (Table tab:known, the known results of Section 2). latexmk runs it after numbers.py.
+"""Writes the criteria tables. latexmk runs it after numbers.py.
+
+Reframed paper (frame.md): build/reach-s3.tex ... build/reach-s7.tex (Table tab:reach-s<n>, one per family section, its
+main-text criteria, then its Appendix-B criteria) and build/families.tex (Table tab:families, the introduction's results by
+family; its "cases settled" are the sieve's macros from build/sieve.tex, SIEVE, with placeholders where it lacks one).
+Old draft, until the rewrite: build/overview.tex (tab:overview = tab:reach) and build/known.tex (tab:known).
 
 Counts come from instances.csv and data/reach.tsv at the baseline tag (numbers.py); a reach test is matched by its name, its
 reference read from the working data/reach.tsv. Lean names are those appendix.py lists for the statement, each checked to be
 declared; an Example's case is read from its environment in sections/results.tex and checked against the baseline table.
+Rows keep the order of frame.md's section contents; every reach test and every settled case sits in exactly one row.
 """
 import csv
 import importlib.util
@@ -28,6 +33,9 @@ SOLUTION = re.compile(r"Z\d+")
 KEY = re.compile(r"SDS\((\d+),(-?\d+),(-?\d+),\[([\d,]+)\]\)")
 EXAMPLE_CASE = re.compile(r"parameters \$\((\d+),(-?\d+),(-?\d+)\)\$ in \$([^$]*)\$")
 GROUP_FACTOR = re.compile(r"\\mathbb\{Z\}_\{?(\d+)\}?(?:\^\{?(\d+)\}?)?")
+LABEL = re.compile(r"\\label\{([^}]*)\}")
+LEAN_TEXT = ("preliminaries", "results", "technical")  # sections whose text may name a Lean name (lean_ok)
+LABEL_TEXT = ("preliminaries", "results", "technical", "constructions", "tables")  # sections whose labels a row may cite
 
 
 @dataclass(frozen=True)
@@ -46,6 +54,9 @@ class Criterion:
     lean: tuple[str, ...]  # names appendix.py lists for `label`
     example: str | None = None  # label of its Example in results.tex
     tests: tuple[Test, ...] = ()
+    where: str | None = None  # a regex the row key must match (splits one Solution between two criteria)
+    lean_label: str | None = None  # the statement appendix.py now lists the Lean names under, if not `label`
+    claims: tuple[str, ...] = ()  # claims whose Lean names it may use (a statement not yet in the paper)
 
 
 @dataclass(frozen=True)
@@ -248,7 +259,7 @@ def lean_ok(label: str | None, names: tuple[str, ...], claims: tuple[str, ...], 
     stmt_claims = next((c for _, lab, c in appendix.statements() if label and lab == label), [])
     for c in (*stmt_claims, *claims):
         listed.update(cl.get(c, []))
-    text = "".join((HERE / "sections" / f"{s}.tex").read_text(encoding="utf-8") for s in ("preliminaries", "results"))
+    text = "".join((HERE / "sections" / f"{s}.tex").read_text(encoding="utf-8") for s in LEAN_TEXT)
     for n in names:
         named = n.replace("_", r"\_") in text
         assert n in listed or named, (label, n, "not listed by appendix.py or the section")
@@ -355,13 +366,408 @@ Appendix~\ref{app:lean}.}
 """)
 
 
+# --- The reframed paper: one reach table per family section, and the introduction's table by family --------------------
+
+# Labels of statements frame.md adds that the paper does not have yet; the rewrite creates them (until then \ref prints ??).
+PLANNED = {
+    "prop:maedge": "C33, Ma at its edge (frame §4 (b))",
+    "prop:forced": "C104 + C105, forced zeros (frame §6 (c))",
+    "thm:contracted": "C10, C16, the contracted multiplier theorem (frame §6 (b))",
+    "prop:splitsearch": "C106, the split search (frame §3, App. B.1)",
+    "thm:doubling": "doubling, signed form of ALMNR 2006 (frame §8)",
+    "thm:transfer": "the transfer theorem, F17 (frame §8)",
+}
+# Our "none" Solutions no family section settles: small cases (Lemma contraction, exhaustion, lift; §2, §10) and
+# Baumert's spectral search (§9, searches).
+UNPLACED = ("Z1", "Z2", "Z26", "Z33", "Z41", "Z76")
+# Cases settled per family: the macros of build/sieve.tex (sieve.py), by section
+SIEVE = {3: "sieveCounting", 4: "sieveCharacters", 5: "sievePrimeOnce", 6: "sieveDescent", 7: "sieveLines",
+         8: "sieveConstructions"}
+FAMILY_COLS = "ppppr"
+SIEVE_PLACEHOLDER = r"\todo{sieve}"
+NOT_243 = r"SDS\((?!243,242,161,)"  # Z67 without the exponent-27 rows
+
+
+@dataclass(frozen=True)
+class Item:
+    """A statement named in the introduction's family table: a short name, its label, its classical source."""
+    name: str
+    label: str | None = None
+    cites: tuple[str, ...] = ()
+
+
+@dataclass(frozen=True)
+class Family:
+    section: int
+    title: str
+    main: tuple[Criterion, ...]  # its reach table, upper block: the section's criteria
+    appendix: tuple[Criterion, ...]  # lower block: its criteria in Appendix B
+    classical: tuple[Item, ...]  # the Results it states (cited)
+    signed: tuple[Item, ...]  # ours: signed forms of classical results
+    new: tuple[Item, ...]  # ours
+    fails: tuple[Item, ...] = ()  # classical results that fail for signed difference sets
+
+
+def crit(name, label, hypothesis, settles, lean=(), **kw) -> Criterion:
+    return Criterion(name, label, hypothesis, settles, lean, **kw)
+
+
+FAMILIES = (
+    Family(3, "Counting conditions",
+           main=(
+               crit("Support parity", "thm:parity", r"$v$ odd, $\lambda$ even; the zero count $d = v-k$",
+                 ("Z11",), ("IsSDS.exists_zeros_of_parity",), example="ex:parity", tests=(Test("Support parity"),)),
+               crit("Complement bounds", "thm:complement", r"$s$ large: minus points counted on $1-D\ge0$",
+                 ("ComplementRows",), ("General.complement_bounds",), example="ex:complement",
+                 tests=(Test("Complement positivity"),)),
+           ),
+           appendix=(
+               crit("Planar zero sets", "thm:planar",
+                 r"$v$ odd, $\lambda$ even, $d(d-1) = v-1$; $x\mapsto 2^jx$ of order $3$ without fixed points",
+                 ("Z97",), tests=(Test("Planar zero sets"),)),
+               crit("Full weight", "cor:fullweight", r"$k = v-1$, $v$ odd, $\lambda\equiv v-2\pmod 4$", ("Z67",), where=NOT_243),
+               crit("Exponent $27$", "prop:exp27", r"$(243,242,161)$; $27G = 0$, an element of order $\ge9$", ("Z67",),
+                 where=r"SDS\(243,242,161,"),
+               crit("The $(256,246,182)$ case", "thm:twotorsion", r"$(256,246,182)$; a subgroup $\mathbb{Z}_2^4$",
+                 ("TwoTorsionRows",), tests=(Test("The $(256,246,182)$ case"),)),
+               crit("Split search", "prop:splitsearch", r"an involution $p$: $D-D(\cdot+p)$ on a complement; a search",
+                 ("Z104",)),
+           ),
+           classical=(Item(r"Wallis and Whiteman's support condition for $\lambda = 0$", None, ("wallis-whiteman",)),),
+           signed=(Item("support parity", "thm:parity"),),
+           new=(Item("complement bounds", "thm:complement"),)),
+    Family(4, "Characters and self-conjugacy",
+           main=(
+               crit("Turyn's congruence", "thm:turyn", r"$p^{2j}\mid n$, $p$ self-conjugate modulo $\exp H$; moments",
+                 ("Z8", "Z9", "TwistSelfConjRows"), ("IsSDS.contract_congr_pow",),
+                 tests=(Test("Turyn's congruence; moments"),)),
+               crit("Several self-conjugate primes", "thm:turyn", r"Turyn's congruences joined by CRT, in the box",
+                 ("Z22",), ("not_hasSDS_of_compositeModulus",), claims=("C23",),
+                 tests=(Test("Several self-conjugate primes"),)),
+               crit("Box bound", "prop:box", r"Turyn's congruence modulo $p^j$ in the box $|a|\le c$",
+                 ("Z10",), ("not_hasSDS_of_box",), tests=(Test("Box bound"),)),
+               crit("Self-conjugate values", "thm:selfconjvalue",
+                 r"$n = m^2$, primes of $m$ self-conjugate modulo $d$; a search on images",
+                 ("Z62",), ("ImageSearch.exists_tv_eq",)),
+               crit("McFarland's descent", "thm:descent", r"$m = q^j$, $q$ self-conjugate, $m^2\mid n$: a smaller set",
+                 ("Z61",), ("IsSDS.hasSDS_divided",)),
+               crit("Rigid images", "thm:rigid", r"$n = q^2$, primes of $q$ self-conjugate; a search on a lift",
+                 ("Z60", "Z105"), ("Rigid.eq_rigid",)),
+               crit("Ma's lemma", "thm:ma", r"$\mathbb{Z}_{p^j}\times K$, $p^{2b}\mid n$, $p$ self-conjugate modulo $\exp K$",
+                 ("Z24",), ("General.ma_dvd_contract_sub",), tests=(Test("Ma's lemma"),)),
+               crit("Ma at its edge", "prop:maedge", r"Ma's setting, cyclic Sylow $p$-subgroup of order $\ge p^2$, $p^2\mid n$",
+                 ("Z35",), ("General.ma_dvd_lam_mul",), lean_label="thm:ma", claims=("C33",),
+                 tests=(Test("Ma's lemma at its edge"),)),
+               crit("Ma with self-conjugate moduli", "cor:macomb", r"Ma's setting and self-conjugate $q_i$ with $q_i^{2j_i}\mid n$",
+                 ("Z48",), ("maCombRule",), tests=(Test("Ma's lemma with a second modulus"),)),
+               crit("Halving", "thm:halving", r"an involution $h$ with $D(x+h)\equiv D(x)\pmod 2$",
+                 ("Z29", "Z37", "Z40", "Z69", "Z32"), ("hasSDS_half_of_parity",), example="ex:halving",
+                 tests=(Test("Halving, parity form", "parity form"), Test("Halving, the halved row", "the halved row"))),
+               crit("Divided contraction", "prop:divided", r"Ma's setting with $b\ge1$: coset sums divided by $p$",
+                 ("Z39", "Z42", "Z43", "Z63"), ("General.ma_exists_divided",),
+                 tests=(Test("Divided contraction, value counts", "value counts"),)),
+               crit("Characters of small exponent", "thm:smallexp", r"a quotient of exponent $2$, $4$ or $3$",
+                 ("Z17", "Z18", "Z19"),
+                 ("not_hasSDS_of_realChars", "not_hasSDS_of_gaussChars", "not_hasSDS_of_eisensteinChars"),
+                 tests=(Test("Characters of exponent $2$", "exponent $2$"), Test("Characters of exponent $4$", "exponent $4$"),
+                        Test("Characters of exponent $3$", "exponent $3$"))),
+               crit("Sylow divisibility", "thm:sylow", r"a quotient of order $p^t$, $p^e\mid n$",
+                 ("Z25",), ("General.sylow_odd_quot",), example="ex:sylow", tests=(Test("Sylow divisibility"),)),
+               crit("Cube rule", "thm:cube", r"$n = pm^2$, $p\equiv1$, primes of $m\equiv2\pmod3$; a quotient $\mathbb{Z}_3^r$",
+                 ("Z74",), ("General.cube_rule",), example="ex:cube", tests=(Test("Cube rule"),)),
+           ),
+           appendix=(
+               crit("Marked counts per coset", "prop:marked", r"the box's setting; a linear certificate per residue class",
+                 ("Z16", "Z38"), tests=(Test("Marked counts per coset"),)),
+               crit("Coset types on a Ma quotient", "thm:defect", r"Ma's setting; a linear certificate on coset-type weights",
+                 ("Z46",), tests=(Test("Coset types on a Ma quotient"),)),
+               crit("Block structure", "thm:block", r"$n = p^{2a}$, $p$ self-conjugate modulo $\exp(G/U)$; rules B, M, Z",
+                 ("Z65",)),
+               crit("Rule E", "thm:rulee", r"a quotient $\mathbb{Z}_4\times\mathbb{Z}_8\times V$, $|V|$ odd, $4\mid n$",
+                 ("Z68",), tests=(Test("Rule E"),)),
+               crit("Edge splitting", "thm:edge", r"a non-cyclic Sylow $2$-subgroup; surjections with (A1); block bound",
+                 ("Z66",)),
+               crit("Slice profiles at $n = 4^e$", "rem:sc2", r"$n = 4^e$, a quotient $\mathbb{Z}_{2^l}$: one active slice",
+                 ("Z73",), tests=(Test("Slice profiles at $n = 4^e$"),)),
+               crit("The Ma tower", "prop:divided", r"Ma's lemma repeated up $\mathbb{Z}_{p^m}\times K$; value lists", ("Z64",)),
+           ),
+           classical=(Item("Turyn's congruence", "thm:turyn", ("turyn",)),
+                      Item("self-conjugate values", "thm:selfconjvalue", ("turyn",)),
+                      Item("McFarland's descent", "thm:descent", ("mcfarland90",)),
+                      Item("Ma's lemma", "thm:ma", ("ma-thesis",)),
+                      Item("Ma with self-conjugate moduli", "cor:macomb", ("turyn",))),
+           signed=(Item("rigid images", "thm:rigid", ("agz",)),
+                   Item("halving", "thm:halving", ("arasu98", "schmidt-smith"))),
+           new=(Item("box bound", "prop:box"), Item("Ma at its edge", "prop:maedge"),
+                Item("divided contraction", "prop:divided"), Item("characters of small exponent", "thm:smallexp"),
+                Item("Sylow divisibility", "thm:sylow"), Item("cube rule", "thm:cube"))),
+    Family(5, r"A prime dividing $n$ once",
+           main=(
+               crit("Wilbrink at $2$", "thm:wilbrink", r"$v$ odd, $n\equiv2\pmod4$, $\gcd(v,n) = 1$, $2$ a multiplier",
+                 ("Z82",), ("IsSDS.wilbrink_two",), tests=(Test("Wilbrink at $2$"),)),
+               crit("Rule P", "cor:ruleP", r"$v = pw$, $p\nmid w$, $p\,\|\,n$, $3\le w\le p-2$",
+                 ("G3Rows",), ("Slice.not_hasSDS_of_large_prime",), example="ex:ruleP", tests=(Test("Rule P"),)),
+               crit("Rule W", "cor:ruleW", r"$p\,\|\,n$, $p\,\|\,v$: slice weights; a search", ("G3WRows",), ("General.slice_weights",)),
+               crit("Rule R", "thm:ruleR", r"$p\,\|\,n$, $p\,\|\,v$: a multiplier at $p$; a search",
+                 ("G3RRows",), ("General.ruleR_multiplier",), example="ex:ruleR"),
+           ),
+           appendix=(
+               crit("Mod-$q$ split", "prop:modqsplit", r"$q\mid n$: mod-$q$ vanishing as exact relations; a lattice search",
+                 ("Z79", "Z80", "Z81", "Z106")),
+           ),
+           classical=(Item("mod-$q$ vanishing", "thm:modq", ("pott",)),
+                      Item("Wilbrink's theorem", "thm:wilbrink", ("wilbrink", "arasu-wilbrink"))),
+           signed=(),
+           new=(Item("the slice lemma", "thm:slice"), Item("rule P", "cor:ruleP"), Item("rule W", "cor:ruleW"),
+                Item("rule R", "thm:ruleR"))),
+    Family(6, "Field descent and multipliers",
+           main=(
+               crit("Schmidt's bound", "thm:fbound", r"a quotient $\mathbb{Z}_u$; field descent along a chain to $F$",
+                 ("Z36",), ("IsSDS.totient_mul_le_of_chain",),
+                 tests=(Test("Schmidt's bound, one step", "one step"), Test("Schmidt's bound, chains", "chains"))),
+               crit("Unramified descent", "thm:unram", r"a quotient $\mathbb{Z}_u$, $\gcd(u,n) = 1$, multipliers $1+Fj$",
+                 ("Z30",), ("IsSDS.totient_mul_le",), tests=(Test("Unramified field descent"),)),
+               crit("Kronecker descent", "thm:kronecker", r"a quotient $\mathbb{Z}_p$; $t$ of odd order, $t\equiv q^f$ for $q\mid n$, $q\neq p$",
+                 ("Z75",), ("IsSDS.exists_translate_fixed_of_prime",)),
+               crit("Inertia", "thm:inertia", r"$n = p$; a quotient $\mathbb{Z}_{pe}$, $p\neq e$ odd primes",
+                 ("Z77",), ("General.no_autocorr_inertia",), example="ex:inertia", tests=(Test("Inertia rule"),)),
+               crit("McFarland's multipliers", "thm:mcfarland", r"$\gcd(v,n) = 1$: a fixed translate; orbit exhaustion",
+                 ("Z15", "Z27", "Z108"), ("IsSDS.exists_translate_fixed'",)),
+               crit("Contracted multipliers", "thm:contracted", r"a quotient $H$, $\gcd(|H|,n) = 1$; a coset search",
+                 ("Z28", "Z51"), ("IsSDS.exists_translate_fixed_contract'",), claims=("C10", "C16")),
+               crit("Self-conjugate exemption", "thm:exempt", r"self-conjugate $p\mid n$ to an even power exempt",
+                 ("Z31",), ("IsSDS.exists_translate_fixed_contract_selfConj",)),
+               crit("Partial multipliers", "thm:partial", r"$n = n_1n_2$, $t\equiv p^{f_p}$ for $p\mid n_1$; a size bound",
+                 ("Z52",), ("MF.exists_multiplier_of_partial",)),
+               crit("Second multiplier theorem on $G-D$", "thm:defectmult", r"a part $n_1>v-2s+\lambda$ of $n$, $\gcd(v,n_1) = 1$",
+                 ("Z54",), ("IsSDS.exists_fixed_of_defect",)),
+               crit("Ramified multipliers", "thm:ramified", r"$q\,\|\,v$, $q^E\,\|\,n$, $q^{E-1}>v-2s+\lambda$",
+                 ("Z53",), ("RM.pow_dvd_cross_ram",)),
+               crit("Rule Q", "prop:ruleq", r"multipliers fixing $D$; forced cosets of an element of odd order",
+                 ("Z57",), ("RuleQ.mul_le_unforced",), tests=(Test("Rule Q, the bound", "the bound alone"),)),
+               crit("Forced zeros", "prop:forced", r"a multiplier-fixed translate: free points at one shift",
+                 ("Z102", "Z103"), ("IndexQ.not_hasSDS_of_forcedRow", "IndexQ.not_hasSDS_of_forcedSignRow"),
+                 claims=("C104", "C105")),
+           ),
+           appendix=(
+               crit("Confinement", "thm:confinement", r"$p^2\mid u$; a translate fixed modulo $P$, checked by levels",
+                 ("ConfinementRows",), tests=(Test("Confinement"),)),
+               crit("Integer channels", "thm:intchannel", r"$\mathbb{Z}_{pw}$, $t\equiv1\pmod w$ a primitive root modulo $p$",
+                 ("IntegerChannelRows",), tests=(Test("Integer channels"),)),
+               crit("Fibre residues", "prop:fibreres", r"a defect multiplier; fibre sums modulo the cycle length; a search",
+                 ("Z59",)),
+               crit("Cross-link", "prop:crosslink", r"$n = m^2$, $\gcd(v,n) = 1$; congruences on $\mathrm{Fix}(t)$, linked",
+                 ("Z55",)),
+               crit("Orbit fibres", "prop:orbitfibres", r"$n = q^2$, $\gcd(v,q) = 1$; orbit fibres on an image chain", ("Z56",)),
+               crit("Quadratic period pair", "thm:periodpair", r"$E\times\mathbb{Z}_r$, $3E = 0$, $r\in\{7,11\}$, $n = p\equiv1\pmod3$",
+                 ("Z58",)),
+           ),
+           classical=(Item("Schmidt's bound", "thm:fbound", ("schmidt-lnm",)),
+                      Item("Kronecker descent", "thm:kronecker", ("arasu-ma98",)),
+                      Item("McFarland's multiplier theorem", "thm:mcfarland", ("mcfarland-thesis",)),
+                      Item("contracted multipliers", "thm:contracted", ("lander",)),
+                      Item("self-conjugate exemption", "thm:exempt", ("gordon-schmidt", "arasu-xiang")),
+                      Item("partial multipliers", "thm:partial", ("mcfarland-thesis", "leung-ma-schmidt14"))),
+           signed=(Item("point-mass lemma", "lem:pointmass"),
+                   Item("second multiplier theorem on $G-D$", "thm:defectmult"),
+                   Item("ramified multipliers", "thm:ramified", ("miller",))),
+           new=(Item("unramified descent", "thm:unram"), Item("inertia", "thm:inertia"), Item("rule Q", "prop:ruleq"),
+                Item("forced zeros", "prop:forced")),
+           fails=(Item("Hall's First Multiplier Theorem", None, ("hall-ryser51",)),
+                  Item("Hall's Second Multiplier Theorem"), Item("the multiplier conjecture"),
+                  Item("Johnsen's theorem on $-1$", None, ("johnsen64",)))),
+    Family(7, "Lines and channels",
+           main=(
+               crit("Line tomography", "thm:ils", r"a quotient $\mathbb{Z}_p^2$: one vector per line; a search",
+                 ("Z44", "Z90", "Z109"), ("TomographyFlat.sum_contract_flat",)),
+               crit("Tomography at $n = p^2$", "thm:tomosq", r"a quotient $\mathbb{Z}_p^2$, $n = p^2$, $cp<q+p-1$, $p\nmid q+1$",
+                 ("TomographySquareRows",), ("Tomography.not_hasSDS_sq",), example="ex:tomosq",
+                 tests=(Test("Tomography at $n = p^2$"),)),
+               crit("Line blocks", "thm:lineblocks", r"$\mathbb{Z}_q^2\times V$, $n = q^2$, $q$ self-conjugate modulo $\exp V$",
+                 ("Z83",), ("LineBlocks.IsSDS.fibreTypes",), tests=(Test("Line blocks"),)),
+               crit("Tan's channels", "thm:tan", r"a quotient $\mathbb{Z}_{p^{b+1}w}$, $\gcd(n,w) = 1$; lists of channels",
+                 ("Z91", "Z98"), ("IsSDS.exists_channel_twist",)),
+               crit("Signed Arasu--Ma", "thm:signedam", r"$\mathbb{Z}_{pw}$, $n = p^e$, $n/p\equiv3\pmod4$",
+                 ("Z94",), ("ArasuMa.exists_x0_of_a1Base",)),
+           ),
+           appendix=(
+               crit("$\\mathbb{Z}_3^2$ coset counts", "thm:z3z3", r"$\mathbb{Z}_3^2\times V$, $9\mid n$, $3$ self-conjugate modulo $\exp V$",
+                 ("Z84",), tests=(Test("$\\mathbb{Z}_3^2$ coset counts"),)),
+               crit("Ownership", "prop:ownership", r"$\mathbb{Z}_p^2\times V$, $p^2\mid n$; a pigeonhole on the owners of lines",
+                 ("Z85",)),
+               crit("Rule D", "prop:ruleD", r"$\mathbb{Z}_p^2\times V$, $n = p^2m^2$; line signs; a search", ("Z86",)),
+               crit("Centre dichotomy", "thm:dichotomy", r"a quotient $\mathbb{Z}_p\times\mathbb{Z}_r$, $r\nmid n$", ("Z93",)),
+               crit("Rule T", "prop:ruleT", r"a quotient $\mathbb{Z}_p\times\mathbb{Z}_r$, $r\nmid n$: no channel; a search",
+                 ("Z87",)),
+               crit("Join, kernel of order $2$", "prop:join2", r"complete lists of contractions and channels", ("Z99",)),
+               crit("Join, kernel $\\mathbb{Z}_2^2$", "prop:join4", r"complete lists; four channels joined", ("Z88", "Z107")),
+               crit("Joins, kernels of order $8$", "prop:join8", r"$\mathbb{Z}_2^3$ or $\mathbb{Z}_2\times\mathbb{Z}_{4w}$; complete lists",
+                 ("Z95",)),
+               crit("Halved join", "prop:halvedjoin", r"Ma's setting at $p = 2$, $n = 4m^2$, $m^2 = q^e$", ("Z70",)),
+               crit("Odd-fibre split", "prop:oddfibre", r"a kernel $\{0,u\}$, $\gcd(|V|,n) = 1$; complete lists", ("Z71",)),
+               crit("Channels over a $2$-group", "prop:twoadic", r"$U\times\mathbb{Z}_r$, $U$ a $2$-group, $n = q^2$", ("Z89",)),
+               crit("Spike rule", "prop:spike", r"$\mathbb{Z}_2\times V$, $n = R^2$, $R$ even, $\gcd(|V|,n) = 1$", ("Z72",)),
+           ),
+           classical=(Item("Iiams--Liebler--Smith", "thm:ils", ("ils",)), Item("Tan's channels", "thm:tan", ("tan",))),
+           signed=(Item("Arasu--Ma", "thm:signedam", ("arasu-ma01",)),),
+           new=(Item("tomography at $n = p^2$", "thm:tomosq"), Item("line blocks", "thm:lineblocks"))),
+    Family(8, "Constructions", main=(), appendix=(),
+           classical=(Item("partial difference sets", "thm:pds", ("he-wu",)),),
+           signed=(Item("doubling", "thm:doubling", ("almnr06",)),),
+           new=(Item("transfer theorem", "thm:transfer", ("dillon85", "hagita-schmidt")),
+                Item("affine $R-N$", "thm:rdsminus"), Item("signed combinations of an RDS", "thm:rdscomb"))),
+)
+
+
+def module(r: dict) -> str | None:
+    """The Lean row module of a row (the second component of its Lean name), if any."""
+    return r["lean"].split(".")[1] if r["lean"].count(".") >= 2 else None
+
+
+def credited(c: Criterion, ours: list[dict]) -> list[dict]:
+    """Our rows whose Solution or Lean row module `c` settles, restricted to `c.where`."""
+    return [r for r in ours if (r["solution"] in c.settles or module(r) in c.settles)
+            and (c.where is None or re.match(c.where, r["key"]))]
+
+
+def paper_labels() -> set[str]:
+    return {m for s in LABEL_TEXT for m in LABEL.findall((HERE / "sections" / f"{s}.tex").read_text(encoding="utf-8"))}
+
+
+def reach_table(f: Family, ours: list[dict], rows: list[dict], reach: dict[str, dict], known: set[str], in_rows: set[str],
+                labels: set[str]) -> str:
+    body, notes = [], []
+    for block, crits in (("main", f.main), ("appendix", f.appendix)):
+        if block == "appendix":
+            body.append(r"\midrule" + "\n" + r"\multicolumn{7}{@{}l}{\emph{In Appendix~\ref{app:technical}}}\\")
+        for c in crits:
+            assert c.label in labels or c.label in PLANNED, (c.name, c.label, "no such label")
+            mine = credited(c, ours)
+            assert mine, c.name
+            inline = [t for t in c.tests if t.sub is None]
+            assert len(inline) <= 1 and (not inline or len(c.tests) == 1), c.name
+            cells = reach_cells(reach[inline[0].name], notes) if inline else ["", ""] if c.tests else ["---", "---"]
+            example = lean = ""
+            if block == "main":
+                lean_ok(c.lean_label or c.label, c.lean, c.claims, known, in_rows)
+                assert c.lean, c.name
+                if c.example:
+                    example = tex_case(*example_case(c.example, rows)) + r" (Ex.~\ref{" + c.example + "})"
+                else:
+                    example = tex_case(*min(parse_key(r["key"]) for r in mine))
+                lean = ", ".join(tex_lean(n) for n in c.lean)
+            else:
+                assert not c.lean and not c.example, (c.name, "Example and Lean name only for main rows")
+            body.append(tex_row([f"{c.name}, {ref(c.label)}", c.hypothesis, nums.fmt(len(mine)), *cells, example, lean],
+                                OVERVIEW))
+            body += [tex_row([r"\quad " + t.sub, "", "", *reach_cells(reach[t.name], notes), "", ""], OVERVIEW)
+                     for t in c.tests if t.sub]
+    head = r"Criterion & Hypothesis & Settled & Reach & Only it & Example & Lean name\\"
+    cols = r"@{}p{0.15\textwidth}p{0.235\textwidth}rrrp{0.16\textwidth}p{0.17\textwidth}@{}"
+    first = FAMILIES[0].section
+    if f.section == first:
+        legend = (r"""Settled: the cases whose Lean certificate is this criterion's (each case counted once,
+Section~\ref{sec:tables}). Reach: the cases without a set that its test alone rules out; Only it: those that no other test of
+Tables~\ref{tab:reach-s3}--\ref{tab:reach-s7} rules out; both computed, not Lean-certified; ---: the test is a search too slow
+for the whole table. Example: the case of its Example, else the smallest case it settles. Lean name: the general form first;
+all in Appendix~\ref{app:lean}.""")
+    else:
+        legend = r"Columns as in Table~\ref{tab:reach-s" + str(first) + "}."
+    marks = (r" $^*$\,Lower bound: the scan ran out of time on a few cases." if any("$*$" in b for b in body) else "")
+    return (r"""\begingroup\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{longtable}{""" + cols + r"""}
+\caption{""" + f.title + r""": the criteria and their reach.}\label{tab:reach-s""" + str(f.section) + r"""}\\
+\toprule
+""" + head + r"""
+\midrule
+\endfirsthead
+\toprule
+""" + head + r"""
+\midrule
+\endhead
+""" + "\n".join(body) + r"""
+\bottomrule
+\multicolumn{7}{@{}p{\textwidth}@{}}{""" + legend + marks + "".join(" " + n for n in dict.fromkeys(notes)) + r"""}
+\end{longtable}
+\endgroup
+""")
+
+
+def tex_items(items: tuple[Item, ...], keys: set[str], labels: set[str]) -> str:
+    out = []
+    for it in items:
+        assert set(it.cites) <= keys, (it.name, set(it.cites) - keys)
+        assert it.label is None or it.label in labels or it.label in PLANNED, (it.name, it.label, "no such label")
+        out.append(it.name + (r"~\cite{" + ",".join(it.cites) + "}" if it.cites else "")
+                   + (r" (\ref{" + it.label + "})" if it.label else ""))
+    return "; ".join(out) or "---"
+
+
+def families_table(labels: set[str]) -> str:
+    keys = set(re.findall(r"^@\w+\{([^,]+),", (HERE / "refs.bib").read_text(encoding="utf-8"), re.M))
+    body = []
+    for f in FAMILIES:
+        signed = tex_items(f.signed, keys, labels) if f.signed else ""
+        if f.fails:
+            signed = (signed + "; " if signed else "") + r"\emph{fail:} " + tex_items(f.fails, keys, labels)
+        new = tex_items(f.new, keys, labels)
+        if f.appendix:
+            n = len(f.appendix)
+            new += f"; Appendix~\\ref{{app:technical}}: {n} {'criterion' if n == 1 else 'criteria'}"
+        body.append(tex_row([rf"\S\ref{{sec:family{f.section}}} {f.title}", tex_items(f.classical, keys, labels),
+                             signed or "---", new, "\\" + SIEVE[f.section]], FAMILY_COLS))
+    placeholders = "".join(rf"\providecommand{{\{SIEVE[f.section]}}}{{{SIEVE_PLACEHOLDER}}}" + "\n" for f in FAMILIES)
+    head = r"Family & Classical results & Signed versions & Our new results & Cases settled\\"
+    cols = r"@{}p{0.12\textwidth}p{0.23\textwidth}p{0.21\textwidth}p{0.26\textwidth}r@{}"
+    return (r"""% The introduction's results by family (overview.py). Cases settled: the sieve's macros (build/sieve.tex, sieve.py,
+% the census of section 9); \input it before this file. Where it does not define one, the placeholder below prints
+% \todo{sieve}. Sections are \ref{sec:family<n>} (labels the rewrite creates).
+""" + placeholders + r"""\begin{table}[t]
+\caption{The results by method family.}\label{tab:families}
+\begingroup\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{""" + cols + r"""}
+\toprule
+""" + head + r"""
+\midrule
+""" + "\n".join(body) + r"""
+\bottomrule
+\end{tabular}
+\endgroup
+\end{table}
+""")
+
+
+def check_placement(ours: list[dict], reach: dict[str, dict]) -> None:
+    """Every reach test in one row; every case without a set of ours credited to one row, or to UNPLACED."""
+    crits = [c for f in FAMILIES for c in (*f.main, *f.appendix)]
+    used = [t.name for c in crits for t in c.tests]
+    assert len(used) == len(set(used)) and set(used) == set(reach), (set(used) ^ set(reach))
+    seen: dict[str, str] = {}
+    for c in crits:
+        for r in credited(c, ours):
+            assert r["status"] == nums.NONE and r["id"] not in seen, (c.name, r["id"], seen.get(r["id"]))
+            seen[r["id"]] = c.name
+    rest = {r["solution"] for r in ours if r["status"] == nums.NONE and r["id"] not in seen}
+    assert rest == set(UNPLACED), (rest ^ set(UNPLACED))
+
+
 def main() -> None:
     rows = list(csv.DictReader(io.StringIO(nums.baseline_text("instances.csv"))))
     known, in_rows = appendix.declared(rows=False), appendix.declared(rows=True)
+    reach = reach_rows()
     nums.BUILD.mkdir(exist_ok=True)
-    (nums.BUILD / "overview.tex").write_text(overview(rows, reach_rows(), known, in_rows), encoding="utf-8", newline="\n")
+    (nums.BUILD / "overview.tex").write_text(overview(rows, reach, known, in_rows), encoding="utf-8", newline="\n")
     (nums.BUILD / "known.tex").write_text(known_table(known, in_rows), encoding="utf-8", newline="\n")
-    print(len(CRITERIA), "criteria;", len(KNOWN), "known results")
+    ours = [r for r in rows if r["source"].startswith(nums.OPEN_IN_SOURCE) and r["lean"] and r["solution"]]
+    check_placement(ours, reach)
+    labels = paper_labels()
+    for f in FAMILIES:
+        if f.main or f.appendix:
+            (nums.BUILD / f"reach-s{f.section}.tex").write_text(reach_table(f, ours, rows, reach, known, in_rows, labels),
+                                                                encoding="utf-8", newline="\n")
+    (nums.BUILD / "families.tex").write_text(families_table(labels), encoding="utf-8", newline="\n")
+    print(len(CRITERIA), "criteria;", len(KNOWN), "known results;",
+          sum(len(f.main) + len(f.appendix) for f in FAMILIES), "rows in", sum(bool(f.main) for f in FAMILIES), "reach tables")
 
 
 if __name__ == "__main__":

@@ -224,7 +224,7 @@ Each step: state → done (commit). Status lives here.
 
 **B. Scripts**
 - [x] B1 (a61c64b2, 67212290). The sieve script `sieve.py`: each settled case to the first family in section order; rows §3, §4, §5, §6, §7, App. C direct search (5), §8; C106 counted in §6 with the forced zeros (so C106 goes to App. B.4, not B.1).
-- [ ] B2. `overview.py` → one reach table per family section (main rows, then its App. B rows).
+- [x] B2. `overview.py` → `build/reach-s3.tex` … `reach-s7.tex` (`tab:reach-s<n>`) and `build/families.tex` (`tab:families`, cases from the sieve macros; input `sieve.tex` first); old `overview.tex`/`known.tex` kept until the rewrite. Labels the rewrite must create: `prop:maedge`, `prop:forced`, `thm:contracted`, `prop:splitsearch`, `thm:doubling`, `thm:transfer`, `sec:family3`…`sec:family8`.
 - [ ] B3. `tab:settled` / census data with Z105–Z109.
 
 **C. The rewrite, section by section along this frame**
