@@ -163,5 +163,11 @@ Paths are relative to the problem folder; scratch/ is git-ignored but stays on d
   Code's reaper killed the lane wrapper); the researcher SUSPENDED it (lean PID 7712; killing was refused by the auto-mode
   classifier). Then A1 stopped it (its own build) and recorded it "too big for this PC (> 12.9 GB)"; Klein3Rows Parts 12–14 skipped (need ~16+ GB free for Lean).** The resource monitor was stopped by Claude Code's low-memory reaper and, per its note, not restarted; AxRigid must be run from scratch (A1's partial run was stopped). explorer.exe held ~9.8 GB (the
   user's machine; a restart of Explorer would free it).
-- **A1b axiom checks** (AxRigid.lean, AxChainD.lean): running (scratch/unbuilt/progress.md).
+- **A1b axiom checks: both clean** (AxRigid 18 theorems, AxChainD 1000; scratch/unbuilt/progress.md "Axiom checks (sixth agent)").
+  **13 more open cases with a clean Lean proof, [user] approve as Solutions:** N7767, N19411, N35547, N7766, N48649, N35517
+  (RigidRows), N19857 (CosetRowsI25 and QuotSplitRows), N44146, N44169 (QuotSplitRows.Part27), N52950 (KleinJoinRows.Part12),
+  N7829 (OrbitRows.Part135), N15414, N36167 (TomographyQuotRows). Still open (Klein3Rows, need more RAM): N37218, N37219,
+  N58697, N69551, N69552, N69576, N69577, N69686, N69687, N69736, N69737.
+- **A2 integration build: running** (scratch/overnight/a2.md): root imports incl. the 13 modules; data only for the approved
+  87 + 3; the 13 stay unchanged in instances.csv until approved.
 - **Next: A2 integration build, then A5 full axiom check** (after A1b).
