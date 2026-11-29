@@ -1,0 +1,38 @@
+% Figure (revision decision 40, item 4): the contraction of Lemma lem:contraction for a real signed difference set on Z_6;
+% the values come from build/figures.tex (figures.py checks the set and the lemma).
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1.9cm,y=1cm,
+    elt/.style={draw,rounded corners=2pt,minimum width=1.1cm,minimum height=.62cm,font=\small},
+    fibre/.style={draw=black!45,dashed,rounded corners=5pt},
+    quo/.style={draw,circle,minimum size=.8cm,font=\small}]
+  % G = Z_6: column h holds the fibre {h, h+3} of pi: x -> x mod 3
+  \foreach \x/\d in \figContrD {
+    \pgfmathtruncatemacro\h{mod(\x,3)}
+    \pgfmathtruncatemacro\r{\x/3}
+    \node[elt] (g\x) at (\h,2.6-.85*\r) {$\ifnum\d>0 +\fi\d$};
+    \node[font=\scriptsize,black!60,anchor=east] at (g\x.west) {$\x$};
+  }
+  \foreach \h in {0,1,2} {
+    \pgfmathtruncatemacro\hh{\h+3}
+    \draw[fibre] ($(g\hh.south west)+(-.32,-.15)$) rectangle ($(g\h.north east)+(.12,.15)$);
+    \node[font=\scriptsize,black!60,anchor=south] at ($(g\h.north)+(0,.15)$) {$\pi^{-1}(\h)$};
+  }
+  % H = Z_3 with the coset sums
+  \foreach \h/\a in \figContrA {
+    \pgfmathtruncatemacro\hh{\h+3}
+    \node[quo] (h\h) at (\h,.15) {$\a$};
+    \node[font=\scriptsize,black!60,anchor=east] at (h\h.west) {$\h$};
+    \draw[-{Stealth},black!60] ($(g\hh.south)+(0,-.17)$) -- (h\h.north);
+  }
+  \node[anchor=west,font=\small] at (2.55,2.17) {$D$ on $G = \mathbb{Z}_6$};
+  \node[anchor=west,font=\small] at (2.55,.98) {$\pi\colon x\mapsto x\bmod 3$};
+  \node[anchor=west,font=\small] at (2.55,.15) {$a = \pi(D)$ on $H = \mathbb{Z}_3$};
+  \node[font=\small] at (1,-.6) {$a(h) = \sum_{\pi(x)=h} D(x)$};
+\end{tikzpicture}
+\caption{The contraction of Lemma~\ref{lem:contraction} for $\pi\colon\mathbb{Z}_6\to\mathbb{Z}_3$, with fibres $\pi^{-1}(h) =
+\{h,h+3\}$ of size $c = 2$ (small numbers: the elements). $D = [0]+[1]+[3]-[4]$ is a signed difference set with parameters
+$(6,4,0)$, so $s = 2$; its coset sums $a = (2,0,0)$ have $\sum_ha(h) = s$, $\sum_ha(h)^2 = k+\lambda(c-1) = 4$ and
+$\sum_ha(h)a(h+g) = \lambda c = 0$ for $g\neq0$.}
+\label{fig:contraction}
+\end{figure}
