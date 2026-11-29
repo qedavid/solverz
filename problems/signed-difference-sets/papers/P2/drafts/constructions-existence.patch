@@ -16,7 +16,7 @@ new file mode 100644
 index 0000000..a648aa2
 --- /dev/null
 +++ b/problems/signed-difference-sets/papers/P2/existence.py
-@@ -0,0 +1,363 @@
+@@ -0,0 +1,370 @@
 +"""Writes the existence side of the paper into build/ from data/existence/ (copied from the A8 work, 2026-11-28) and
 +data/gordon-0363d5b.tsv: build/existence.tex (macros), build/existence-methods.tex (sets per method),
 +build/existence-credits.tex (known constructions behind our sets), build/existence-triples.tex (the parameter triples
@@ -40,6 +40,7 @@ index 0000000..a648aa2
 +OBJECT_NONE = "—"
 +TRIVIAL_M = "1"
 +FLAG = "1"
++MINUS1_IDENTITY = "trivial"  # structure.tsv minus1_mult when exp G = 2: -1 is the identity, so a multiplier
 +SEP_CLASSES = "; "
 +
 +# method class in methods.tsv -> (macro key, table name); grouped as in the table
@@ -290,10 +291,13 @@ index 0000000..a648aa2
 +    ours_obj = {s["object"] for s in S}
 +    assert all(s["valid"] == FLAG for s in S)
 +    m_trivial = sum(s["M_size"] == TRIVIAL_M for s in S)
-+    minus1 = [s for s in S if s["minus1_mult"] == FLAG]
++    # -1 is a multiplier, also where it is the identity (exp G = 2): Johnsen's theorems do not exclude that case
++    minus1 = [s for s in S if s["minus1_mult"] in (FLAG, MINUS1_IDENTITY)]
++    minus1_identity = [s for s in minus1 if s["minus1_mult"] == MINUS1_IDENTITY]
++    assert all(set(shape_of(s["group"])) == {2} for s in minus1_identity)
 +    # Johnsen 1964 for ordinary abelian DS with -1 a multiplier: Thm 3.1 (v, lambda even), Cor 3.6 (Sylow 2-subgroup
 +    # not cyclic), Thm 3.4 (n = m^2, m | gcd(v, k, lambda)), Thm 3.5 (2^s1 >= k/lambda + 1, s1 the 2-rank)
-+    j_parity = j_gcd = j_rank = 0
++    j_parity = j_gcd = j_rank = j_rank_only = 0
 +    for s in minus1:
 +        v, k, lam = int(s["v"]), int(s["k"]), int(s["lam"])
 +        assert k < v - 1 and lam > 0
@@ -302,10 +306,12 @@ index 0000000..a648aa2
 +        if v % 2 == 0 and lam % 2 == 0 and s1 >= 2:
 +            j_parity += 1
 +        m = math.isqrt(k - lam)
-+        if m * m != k - lam or math.gcd(v, k, lam) % m:
-+            j_gcd += 1
-+        if 2 ** s1 < k / lam + 1:
-+            j_rank += 1
++        gcd_fails = m * m != k - lam or math.gcd(v, k, lam) % m != 0
++        rank_fails = 2 ** s1 < k / lam + 1
++        j_gcd += gcd_fails
++        j_rank += rank_fails
++        j_rank_only += rank_fails and not gcd_fails
++    assert j_rank_only == 0, "the text says every rank failure is also a gcd failure"
 +    coprime = [s for s in S if s["mcf_ok"] != ""]
 +    # the text says "all" for these three
 +    assert all(s["kind"] == SIGNED for s in S) and j_parity == len(minus1)
@@ -316,6 +322,7 @@ index 0000000..a648aa2
 +            macro("exMTrivial", fmt(m_trivial)),
 +            macro("exMNontrivial", fmt(len(S) - m_trivial)),
 +            macro("exMinusOne", fmt(len(minus1))),
++            macro("exMinusOneIdentity", fmt(len(minus1_identity))),
 +            macro("exJohnsenParity", fmt(j_parity)),
 +            macro("exJohnsenGcd", fmt(j_gcd)),
 +            macro("exJohnsenRank", fmt(j_rank)),

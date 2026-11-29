@@ -38,7 +38,7 @@ weighprod 3, inertia 1, fibre 1), `\excount{transferTwo|Three|Four|Noncyclic|Sev
 `\excount{rdsMinus|rdsComb}` 1/19, `\excount{group<lean|known|search>}` 27/28/422, `\exCredited` 48,
 `\exCreditRows` 19, `\exHeWuOther` 6, `\exTriples` 162, `\exTriplesNew` 156, `\exTriplesNewGordon` 9,
 `\exTriplesElsewhere` 6 (+ `List`), `\exTriplesCyclic` 25, `\exTriplesNegLam` 0, `\exTriplesAdmitDS` 0, `\exStored` 475,
-`\exSigned` 475, `\exMTrivial` 348, `\exMNontrivial` 127, `\exMinusOne` 44, `\exJohnsenParity` 44, `\exJohnsenGcd` 36,
+`\exSigned` 475, `\exMTrivial` 348, `\exMNontrivial` 127, `\exMinusOne` 60, `\exMinusOneIdentity` 16, `\exJohnsenParity` 60, `\exJohnsenGcd` 49,
 `\exJohnsenRank` 10, `\exCoprime` 19, `\exMcFarlandHolds` 19, `\exNoFeature` 319, `\exMultPop` 40, `\exMultTests` 43,
 `\exMultFail` 12, `\exMultPopCoprime` 18, `\exMultFailCoprime` 2 (+ `List`), `\exFMTPop` 4, `\exFMTFail` 1 (+ `List`),
 `\exMultTwoTests` 17, `\exMultTwoFail` 12, `\exMultTwoSupport` 3, `\exMultOddTests` 26, `\exMultOddFail` 1.

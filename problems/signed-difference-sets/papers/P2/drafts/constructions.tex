@@ -203,17 +203,19 @@ parameters: none of the \exTriples{} triples satisfies $k(k-1) = \lambda(v-1)$, 
 \exNoFeature{} show none of the structures we tested for (a nontrivial multiplier, a difference set or partial difference
 set as the part of one sign, a support that is a union of cosets of a subgroup or the complement of one coset).
 
-\emph{$-1$ as a multiplier.} $-1$ is a multiplier of \exMinusOne{} sets. For an ordinary abelian difference set with
+\emph{$-1$ as a multiplier.} $-1$ is a multiplier of \exMinusOne{} sets, \exMinusOneIdentity{} of them in elementary
+abelian $2$-groups, where $-1$ is the identity. For an ordinary abelian difference set with
 $0<\lambda<k<v-1$ Johnsen~\citeM{johnsen64} shows that this forces $v$ and $\lambda$ even and a non-cyclic Sylow
 $2$-subgroup (Thm.~3.1, Cor.~3.6), $n = m^2$ with $m\mid\gcd(v,k,\lambda)$ (Thm.~3.4) and $2^{s_1}\ge k/\lambda+1$ for the
 $2$-rank $s_1$ (Thm.~3.5). All \exJohnsenParity{} sets meet the parity conditions, but \exJohnsenGcd{} violate
-$m\mid\gcd(v,k,\lambda)$ and \exJohnsenRank{} violate the rank bound: Johnsen's character counts use nonnegative
-coefficients.
+$m\mid\gcd(v,k,\lambda)$ and \exJohnsenRank{} violate the rank bound, each of these also the gcd condition: Johnsen's
+character counts use nonnegative coefficients.
 
 \emph{The multiplier conjecture fails for signed difference sets} (\leanpending). Among the \exMultPop{} sets with a
 prime $p\mid n$, $p\nmid v$, $p\not\equiv1\pmod{\exp G}$ (\exMultTests{} such primes), \exMultFail{} have such a prime that
 is not a numerical multiplier (Table~\ref{tab:nonmult}), \exMultFailCoprime{} of them with $\gcd(v,n) = 1$:
-\exMultFailCoprimeList. Hall's First Multiplier Theorem~\cite{hall47} fails as well: for \exFMTFailList{} the prime
+\exMultFailCoprimeList. Hall and Ryser's First Multiplier Theorem~\cite[Thm.~3.1]{hall-ryser51}, in its abelian
+form~\cite[Thm.~5.3]{lander}, fails as well: for \exFMTFailList{} the prime
 $p = 2>\lambda$ is not a multiplier, the only failure among the \exFMTPop{} sets with such a $p>|\lambda|$. The failures
 are at $p = 2$ in \exMultTwoFail{} of \exMultTwoTests{} tests (in \exMultTwoSupport{} of them $2$ still maps the support
 to a translate, and only the signs disagree), and at odd $p$ in \exMultOddFail{} of \exMultOddTests{}. For $\lambda = 0$

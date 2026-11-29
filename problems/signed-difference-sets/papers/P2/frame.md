@@ -211,7 +211,7 @@ Each step: state → done (commit). Status lives here.
 **A. Checks and small Lean work**
 - [ ] A1. Refuter on credits: C33 (Ma at its edge) vs Pott 1995 Thm 4.1.3; C104/C105 (forced zeros) vs Lander 1983,
   Pott 1995; review of the transfer theorem (F17, `Transfer/Basic`).
-- [ ] A2. Fixes in the sources: Hall's First Multiplier Theorem cited as Hall–Ryser 1951 (refs.bib); Johnsen counts
+- [x] A2 (see commit below). Fixes in the sources: Hall's First Multiplier Theorem cited as Hall–Ryser 1951 (refs.bib); Johnsen counts
   60/60/49/10 (or "exp G > 2").
 - [ ] A3. Optional: Lean proof of the signed Johnsen gcd condition m | gcd(v, s) (R110's proof), making it a Proposition.
 
