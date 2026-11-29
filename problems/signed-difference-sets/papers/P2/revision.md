@@ -75,4 +75,6 @@ Point 22 targets (the user, after the survey and the broad search): stage 2 runs
 
 34. (2026-11-28) Section 2: Ma's lemma drops condition (C) once General (cyclo_cert) is imported; Fbound and Kronecker state Lean's n > 0; the McFarland remark cites the integer-form Lean theorem exists_translate_fixed_of_autocorr'; the inertia part of Leung-Schmidt cites General.no_autocorr_inertia (with the import). McFarland's descent: the divisibility and k' >= 0 stated as hypotheses, as in Lean (the user).
 
+35. (2026-11-29) §3 Lean-check fixes (drafts/results-lean.md), applied in one batch after the Ma agent: (a) thm:halving (2) gets "with |K| odd"; (b1) thm:edge: the proposed wording (k', λ' as hypotheses, Remark rem:halving shows they exist).
+
 Questions for Gordon: scratch/p2-notes.md (git-ignored) (the user decides whether anything is sent).
