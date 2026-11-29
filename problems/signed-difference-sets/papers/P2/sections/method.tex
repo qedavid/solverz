@@ -6,13 +6,13 @@ A case of~\cite{gordon-db} is a parameter set $(v,k,\lambda)$ with an abelian gr
 the product of the corresponding $\mathbb{Z}_{d_i}$, a signed difference set is a map $D\colon G\to\{0,\pm1\}$ with exactly $k$ nonzero values and
 $\sum_xD(x)D(x+g) = \lambda$ for $g\neq0$ (the definition of Section~\ref{sec:intro}), and a settled case is a theorem
 \lean{HasSDS G k λ} or \lean{¬ HasSDS G k λ} with no hypotheses. Every search below may fix the sign of $s$ and a translate
-(Lemma~\ref{lem:translate}); where a multiplier group fixes a translate (Theorems~\ref{thm:mcfarland}, \ref{thm:kronecker}, \ref{thm:ramified},
+(Result~\ref{lem:translate}); where a multiplier group fixes a translate (Theorems~\ref{thm:mcfarland}, \ref{thm:kronecker}, \ref{thm:ramified},
 \ref{thm:ruleR}), the search runs over functions constant on its orbits.
 
 \subsection{Searches}
 
 Most nonexistence results reduce a case to a finite question: is there an integer vector on a quotient $H$ meeting the conditions of
-Lemma~\ref{lem:contraction} and the further conditions of the criterion? One engine answers it for all criteria. It assigns the coset sums orbit
+Result~\ref{lem:contraction} and the further conditions of the criterion? One engine answers it for all criteria. It assigns the coset sums orbit
 by orbit, keeps running sums of the values, squares, absolute values and of the autocorrelation at every shift, and cuts a branch when no
 completion can meet the targets; the surviving leaves are tested by the criterion's own condition. A search with no surviving leaf is a proof of
 nonexistence, and its tree is the certificate. Long searches are split into slices at a fixed depth and checked slice by slice.
@@ -44,7 +44,7 @@ Lines and blocks & line certificates for tomography; fibre types; ownership cert
 Channels and joins & complete channel lists and the join~\eqref{eq:join}; subgroup integrality tests; $X_0$ search & {\raggedright Thms~\ref{thm:tan}, \ref{thm:signedam}, \eqref{eq:join}, Props.~\ref{prop:join2}--\ref{prop:oddfibre}, \ref{prop:twoadic}\par}\\
 $p$-groups & residue reachability of character sums; slice profiles with a Lagrangian bound & {\raggedright Thms~\ref{thm:smallexp}, \ref{thm:sylow}, Rem.~\ref{rem:sc2}\par}\\
 Slices & slice-weight search over $t$-fixed contractions & Cor.~\ref{cor:ruleW}, Thm~\ref{thm:ruleR}\\
-Small cases & exhaustion of all sign patterns; contraction followed by a coset-by-coset lift with a symmetry cut & Lemma~\ref{lem:contraction}\\
+Small cases & exhaustion of all sign patterns; contraction followed by a coset-by-coset lift with a symmetry cut & Result~\ref{lem:contraction}\\
 \bottomrule
 \end{longtable}
 \endgroup

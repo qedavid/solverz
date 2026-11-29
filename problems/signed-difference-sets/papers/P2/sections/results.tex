@@ -1,5 +1,7 @@
 \section{New nonexistence criteria}\label{sec:results}
 
+\input{sections/moved-from-s2} % holding file (step C1): the known results of the old Section 2, until C3-C5 place them
+
 This section proves the criteria that are not in the literature in the form we need. The subsections follow the
 ideas; each states its general theorems with their proofs, and each main new theorem is followed by a small example:
 the smallest case of~\cite{gordon-db} that was open, that the theorem's own Lean certificate settles and that no other
@@ -135,7 +137,7 @@ $\mathbb{Z}_3^2\times\mathbb{Z}_6$: $s = 30$, $k_- = 11$, $\mu' = 10$, and $110\
 \subsubsection*{Full weight}
 
 For $k = v-1$ the zero set is a single point, and the minus set $E$ determines $D$; expanding $DD^{(-1)}$ gives a converse
-of Theorem~\ref{thm:pds} and Remark~\ref{rem:pds}. For $v$ odd and $\lambda\equiv v-2\pmod 4$, so that $\lambda$ is odd and
+of Result~\ref{thm:pds} and Remark~\ref{rem:pds}. For $v$ odd and $\lambda\equiv v-2\pmod 4$, so that $\lambda$ is odd and
 Theorem~\ref{thm:parity} does not apply, a parity count on $E$ restricts $|E|$ (Corollary~\ref{cor:fullweight}).
 
 \begin{theorem}\label{thm:pdsconverse} % C68 (D)
@@ -324,7 +326,7 @@ a finite list of choices (Theorem~\ref{thm:smallexp}). The tests use only the pa
 over coset sums (Table~\ref{tab:overview}).
 
 Let $a$ be the contraction of a signed difference set $D$ to a quotient $H$ of order $N$. For
-every character $\psi\neq1$ of $H$ we have $\psi(a)\overline{\psi(a)} = n$ (Lemma~\ref{lem:contraction}), and orthogonality
+every character $\psi\neq1$ of $H$ we have $\psi(a)\overline{\psi(a)} = n$ (Result~\ref{lem:contraction}), and orthogonality
 gives
 \begin{equation}\label{eq:inversion}
   N\,a(0) = \sum_\psi \psi(a) = s + \sum_{\psi\neq1}\psi(a).
@@ -592,22 +594,22 @@ $t\equiv5\pmod{2^b}$ included.
 When $p^2\mid n$ for a prime $p$ that is self-conjugate modulo the exponent of a quotient, or of its part prime to $p$, the
 coset sums on that quotient are congruent modulo a power of $p$: all of them by Turyn's theorem (Theorem~\ref{thm:turyn}), those along the subgroup $P$ of order $p$ by Ma's lemma
 (Theorem~\ref{thm:ma}). A signed difference set fails to exist when no coset sums meet these congruences together with
-their moments (Lemma~\ref{lem:contraction}) and the box $|a|\le c$. The criteria of this subsection test this in turn: by a
+their moments (Result~\ref{lem:contraction}) and the box $|a|\le c$. The criteria of this subsection test this in turn: by a
 variance bound in the box, by combining coprime moduli, by the rigid shape at $n = q^2$, by halving at $p = 2$, by dividing
 the coset sums by $p$, and by counting the cosets of $P$ on which they vary (Table~\ref{tab:overview}).
 
 Throughout this subsection $a$ is the contraction of a signed difference set $D$ with parameters $(v,k,\lambda)$ to a
-quotient $H$ of order $N$ with fibres of size $c = v/N$, so that Lemma~\ref{lem:contraction} applies.
+quotient $H$ of order $N$ with fibres of size $c = v/N$, so that Result~\ref{lem:contraction} applies.
 
 \subsubsection*{The box bound}
 
 The first test asks whether coset sums that are congruent modulo $q$ can have the moments of
-Lemma~\ref{lem:contraction} and still lie in the box $|a|\le c$. Under the hypotheses of Theorem~\ref{thm:turyn} with
+Result~\ref{lem:contraction} and still lie in the box $|a|\le c$. Under the hypotheses of Theorem~\ref{thm:turyn} with
 $q = p^j$ the coset sums are $a(h) = t_0 + q\,y(h)$ with one residue $0\le t_0<q$ and integers $y(h)$. For $s'\in\{s,-s\}$ put
 \[
   S_1 = \frac{s'-Nt_0}{q},\qquad S_2 = \frac{k+\lambda(c-1) - 2t_0s' + Nt_0^2}{q^2},
 \]
-so that $S_1 = \sum_hy(h)$ and $S_2 = \sum_hy(h)^2$ for $s' = s$ (Lemma~\ref{lem:contraction}).
+so that $S_1 = \sum_hy(h)$ and $S_2 = \sum_hy(h)^2$ for $s' = s$ (Result~\ref{lem:contraction}).
 
 \begin{proposition}[box bound]\label{prop:box} % C14
 In this setting let $n\neq0$. Then for $s' = s$ or $s' = -s$ and some residue $0\le t_0<q$ the numbers $S_1$ and $S_2$ are
@@ -660,7 +662,7 @@ and $S = \sum_h T(h)^2$ we get $\tau^2 = S + (N-1)\nu$ and $S = 1+\nu$, hence $N
 the sum over unordered pairs. If $T$ takes at least two values, the pairs with $T(h)\neq T(h')$ number at least $N-1$, with
 equality only if one value is taken exactly once; each contributes at least~$1$. So $T$ is constant except at one point,
 where it differs by $\pm1$: $a = b+\varepsilon q[h_0]$. For a signed difference set, Theorem~\ref{thm:turyn} for each prime of
-$q$ and the Chinese remainder theorem make $a$ constant modulo $q$, and Lemma~\ref{lem:contraction} gives the
+$q$ and the Chinese remainder theorem make $a$ constant modulo $q$, and Result~\ref{lem:contraction} gives the
 autocorrelation.
 \end{proof}
 
@@ -687,7 +689,7 @@ $(v/2,k'',0)$ on $K$, with disjoint supports, such that $D(0,y) = Z(y)+T(y)$ and
 
 \begin{proof}
 Let $\bar a$ be the contraction of $D$ to $G/\langle h\rangle$. The fibre of $y$ is $\{x,x+h\}$, and $D(x)+D(x+h)$ is even,
-so $Z = \bar a/2$ is integral with $|Z|\le1$. Lemma~\ref{lem:contraction} for $\bar a$ (fibres of size $2$) gives
+so $Z = \bar a/2$ is integral with $|Z|\le1$. Result~\ref{lem:contraction} for $\bar a$ (fibres of size $2$) gives
 $\sum\bar a^2 = k+\lambda$ and autocorrelation $2\lambda$; dividing by $4$, $Z$ has $k'$ nonzero values and autocorrelation
 $\lambda'$ off $0$. If $G = \mathbb{Z}_2\times K$, Theorem~\ref{thm:ma} with $p = 2$, $b = 1$ and $H = G$ gives the parity
 condition for $h = (1,0)$. Put $T(y) = (D(0,y)-D(1,y))/2$; then $Z\pm T\in\{0,\pm1\}$ forces one of $Z(y)$, $T(y)$ to vanish.
@@ -741,7 +743,7 @@ $\bar H = H/P = \mathbb{Z}_{p^{j-1}}\times K$, with fibres of size $pc$.
 
 \begin{proof}
 The fibre of $\bar h$ in $H$ is $h+P$, so $\bar a(\bar h) = \sum_{e\in P}a(h+e)\equiv p\,a(h)\pmod{p^b}$ by
-Theorem~\ref{thm:ma}. The relations are those of Lemma~\ref{lem:contraction} for $\bar a$, divided by $p$ and $p^2$. For
+Theorem~\ref{thm:ma}. The relations are those of Result~\ref{lem:contraction} for $\bar a$, divided by $p$ and $p^2$. For
 part~2, $\bar H$ is again a quotient as in Theorem~\ref{thm:ma}; applying part~1 twice, the contraction two levels down is
 $\equiv p^2a(h)\pmod{p^b}$, hence divisible by $p^2$; $Z_2$ is its quotient by $p^2$. Part~3 is Theorem~\ref{thm:turyn} on $\bar H$ for $\bar a = pZ$, as $q_i\neq p$.
 \end{proof}
@@ -774,14 +776,14 @@ shape.
 Under the hypotheses of Theorem~\ref{thm:ma}, for a coset $C = h+P$ let
 $\delta(C) = p\sum_{x\in C}a(x)^2-\bigl(\sum_{x\in C}a(x)\bigr)^2$. Then $\sum_C\delta(C) = (p-1)\,n$, and each $\delta(C)$ is
 $0$ or at least $(p-1)p^{2b}$; in particular at most $n/p^{2b}$ cosets of $P$ carry non-constant coset sums. Indeed, by
-Lemma~\ref{lem:contraction} on $H$ and on $H/P$, $\sum_C p\sum_{x\in C}a(x)^2 = p(k+\lambda(c-1))$ and
+Result~\ref{lem:contraction} on $H$ and on $H/P$, $\sum_C p\sum_{x\in C}a(x)^2 = p(k+\lambda(c-1))$ and
 $\sum_C(\sum_{x\in C}a(x))^2 = k+\lambda(pc-1)$; their difference is $(p-1)(k-\lambda)$. Further
 $\delta(C) = \sum_{\{x,y\}\subseteq C}(a(x)-a(y))^2$, and by Theorem~\ref{thm:ma} every difference is a multiple of $p^b$; if
 one is nonzero, at least $p-1$ of the pairs differ, each by at least $p^b$. The identity is in~\cite[(4.2)--(4.3)]{he-wu}
 and~\cite[Lemma~5.2]{gordon} in another form; general $c$ and $\lambda$ are ours.
 \end{remark}
 
-With the bounds of Lemma~\ref{lem:contraction} on $H$ and $H/P$ the cosets fall into finitely many types, and a case dies
+With the bounds of Result~\ref{lem:contraction} on $H$ and $H/P$ the cosets fall into finitely many types, and a case dies
 when the type counts admit no solution; Lean checks this in the form of Theorem~\ref{thm:defect}, which settles
 \lrows{MaCosetCountRows} cases. At $n = p^{2a}$ the defect sits on a single coset.
 
@@ -817,10 +819,8 @@ $\mathbb{Z}_4\times\mathbb{Z}_8$ (Theorem~\ref{thm:rulee}).
 For a signed difference set $D$ and an integer $t$ prime to $v$ let $W = D^{(t)}D^{(-1)}-\lambda G$; then
 $\chi_0(W) = s^2-\lambda v = n$, and $\chi(W) = \chi(D^{(t)})\overline{\chi(D)}$ for $\chi\neq\chi_0$. The multiplier theorems
 divide $W$ by a part $n_1$ of $n$ and then need $W/n_1$ to be nonnegative. For difference sets nonnegativity comes from $D$
-itself; for signed difference sets we take it from $G\mp D$, whose coefficients lie in $\{0,1,2\}$ and which satisfies
-\begin{equation}\label{eq:complement}
-  (G\mp D)(G\mp D)^{(-1)} = n + \mu' G,\qquad \mu' = v\mp 2s+\lambda .
-\end{equation}
+itself; for signed difference sets we take it from $G\mp D$, whose coefficients lie in $\{0,1,2\}$ and which
+satisfies~\eqref{eq:complement}: $(G\mp D)(G\mp D)^{(-1)} = n + \mu' G$ with $\mu' = v\mp 2s+\lambda$.
 The point-mass lemma below takes this step once, for $n_1>v-2s+\lambda$; so the multiplier theorems of this subsection
 apply when $s$ is large. A translate of $D$ is then fixed by $t$, and the orbits of $t$ restrict $D$ further
 (Table~\ref{tab:overview}).
@@ -840,7 +840,7 @@ and $RR^{(-1)} = WW^{(-1)}/n_1^2 = n_2^2$, so $\sum_gR(g)^2 = n_2^2 = (\sum_gR(g
 $D^{(t)}D^{(-1)} = n[g]+\lambda G$; multiplying by $D$ and using $D^{(-1)}D = n+\lambda G$ and $GD = sG = GD^{(t)}$ gives
 $D^{(t)} = [g]D$. Let $Q = G/(t-1)G$ and $b$ the contraction of $D$ to $Q$. Since $t$ acts trivially on $Q$, $b$ is
 invariant under the shift by the image $\bar g$ of $g$; if $\bar g\neq0$, the autocorrelation of $b$ at $\bar g$ would equal
-its value $n+\lambda c$ at $0$, while Lemma~\ref{lem:contraction} gives $\lambda c$. So $g = (t-1)x_0$, and $D(\cdot+x_0)$ is
+its value $n+\lambda c$ at $0$, while Result~\ref{lem:contraction} gives $\lambda c$. So $g = (t-1)x_0$, and $D(\cdot+x_0)$ is
 fixed by $t$.
 \end{proof}
 

@@ -14,7 +14,7 @@ with parameters $(256,246,182)$.
 \end{theorem}
 
 \begin{proof}
-Let $E\cong\mathbb{Z}_2^4$ be the subgroup. By Lemma~\ref{lem:square}, $s^2 = 246+182\cdot 255 = 216^2$; take $s=216$. Then $D$
+Let $E\cong\mathbb{Z}_2^4$ be the subgroup. By Result~\ref{lem:square}, $s^2 = 246+182\cdot 255 = 216^2$; take $s=216$. Then $D$
 has $d = 10$ zeros and $k_- = 15$ minus points, and $\mu' = v-2s+\lambda = 6$. In the notation of the proof of
 Theorem~\ref{thm:complement}, write $c_Z(g)$, $c_{Z-}(g)$, $c_{-Z}(g)$, $c_-(g)$ for the numbers of pairs $(x,x+g)$ of the
 indicated kinds; then $c_Z + 2c_{Z-} + 2c_{-Z} + 4c_- = 6$ at every $g\neq0$.
@@ -46,7 +46,7 @@ difference set with parameters $(243,242,161)$.
 
 \begin{proof}
 $s^2 = 242\cdot 162 = 198^2$ gives $|E| = 22$ in Theorem~\ref{thm:pdsconverse} after the normalization of
-Lemma~\ref{lem:translate}, so $\beta/4 = 2$: $e(g)+N(g) = 2$ for $g\neq0$, hence $N\le 2$, and $e(2y) = e(y)$ by the proof of
+Result~\ref{lem:translate}, so $\beta/4 = 2$: $e(g)+N(g) = 2$ for $g\neq0$, hence $N\le 2$, and $e(2y) = e(y)$ by the proof of
 Corollary~\ref{cor:fullweight}, so $E$ is closed under doubling. Let $y\in G$ have order at least $9$. As $e(y)\le 1$,
 $N(y)\ge 1$: there is $x\in E$ with $x+y\in E$, and one of $x$, $x+y$, call it $z$, has $3z\neq0$. The order of $z$ is $9$ or
 $27$, and $2$ is a primitive root modulo $9$ and $27$, so $jz\in E$ for every $j$ prime to $3$. Then $z,2z,4z$ and
@@ -131,7 +131,7 @@ With (A1), $D(x)-D(x+h) = 2T(x)$ where $T = \sum_i g_i\circ\pi_i$. Then
 $\sum_xT(x)^2 = n/2 = 2m^2 = \sum_x\sum_i|g_i(\pi_i(x))|$, while $T(x)^2\le|T(x)|\le\sum_i|g_i(\pi_i(x))|$ for every $x$; so the
 $m$ sets $\pi_i^{-1}\{h_i,h_i+u\}$ are disjoint and $D(x)+D(x+h) = 0$ on them. These sets are $m$ distinct cosets of $S$, on
 which the coset sums of $D$ on $H'$ vanish, and Cauchy--Schwarz on the remaining $|H'|-m$ coset sums, with
-Lemma~\ref{lem:contraction}, gives the inequality, since $s^2 = k+\lambda(v-1)$.
+Result~\ref{lem:contraction}, gives the inequality, since $s^2 = k+\lambda(v-1)$.
 \end{proof}
 
 Theorem~\ref{thm:edge} and Corollary~\ref{cor:edgeblocks} settle \lrows{EdgeSplitRows} cases; we found nothing like them in
@@ -151,7 +151,7 @@ $\mathbb{F}_2$, makes every coset sum on $H$ even.
 \end{proof}
 
 If moreover $n = 4m^2$, every prime of $m$ is self-conjugate modulo $\exp H$ and $\gcd(|H|,m) = 1$, then by
-Lemma~\ref{lem:contraction} the halved vector $a/2$ has autocorrelation $m^2[g=0]+\lambda c/4$ with $c = v/|H|$; it is
+Result~\ref{lem:contraction} the halved vector $a/2$ has autocorrelation $m^2[g=0]+\lambda c/4$ with $c = v/|H|$; it is
 constant modulo $m$ by Theorem~\ref{thm:turyn}, so Theorem~\ref{thm:rigid} gives $a/2 = b+\varepsilon m[h_0]$, and
 $|H|b+\varepsilon m = s/2$ with $|b|,|b+\varepsilon m|\le c/2$. A case dies when no $b$ meets the box; this settles
 \lrows{RuleERows} cases. We found the rule nowhere in print; it uses the method of Ma and Schmidt~\cite{ma-schmidt}.
@@ -276,13 +276,13 @@ Let $\pi\colon G\to H$ be surjective with kernel cyclic of order $q$, $t$ an int
 with $\pi(rx) = \pi(x)$ and $t'rx = rx$ for all $x\in G$ (so every fibre contains a point fixed by $t'$), such that $t'$
 permutes the nonzero points of the kernel in cycles whose lengths $f$ divides. Suppose that for $s' = \pm s$ no integer
 vector $a$ on $H$ has $a(h)\equiv0,\pm1\pmod f$ for all $h$, $a(th) = a(h)$ for the pairs $(h,th)$ of a chosen list,
-$\sum_ha(h) = s'$ and the other conditions of Lemma~\ref{lem:contraction} for fibres of size $q$. Then no signed difference set on $G$ with parameters $(v,k,\lambda)$ is fixed by $t$ and $t'$.
+$\sum_ha(h) = s'$ and the other conditions of Result~\ref{lem:contraction} for fibres of size $q$. Then no signed difference set on $G$ with parameters $(v,k,\lambda)$ is fixed by $t$ and $t'$.
 \end{proposition}
 
 \begin{proof}
 Let $a$ be the coset sums of such a set. The fibre of $h$ is $u_h+\ker\pi$ with $u_h$ fixed by $t'$, and $t'$ maps $u_h+y$
 to $u_h+t'y$; off $u_h$ the values of $D$ come in $t'$-cycles of lengths divisible by $f$, so $a(h)\equiv D(u_h)\in\{0,\pm1\}\pmod f$. As
-$D$ is fixed by $t$, $a(th) = a(h)$; the rest is Lemma~\ref{lem:contraction}. With $N = |H|$ and $Q = k+\lambda(q-1)$ it
+$D$ is fixed by $t$, $a(th) = a(h)$; the rest is Result~\ref{lem:contraction}. With $N = |H|$ and $Q = k+\lambda(q-1)$ it
 also gives $\sum_h(Na(h)-s)^2 = N(NQ-s^2)$, so $(Na(h)-s)^2\le N(NQ-s^2)$ for every $h$.
 \end{proof}
 
@@ -315,7 +315,7 @@ $C\setminus F$ is a union of $t$-orbits, on each of which $D$ is constant; so $\
 common divisor of their lengths. Applied to the cosets of $\ker(G\to H_j)$ that meet $F$, whose sums are rigid by
 Theorem~\ref{thm:rigid}, this gives~1; applied to $D$, $D^2$ and $x\mapsto D(x)D(x+y)$ on $G$ (the last
 is $t$-invariant as $ty = y$), it gives~2. Condition~3 is Cauchy--Schwarz on the $q'-1$ cosets of $F$ other than $F$ and
-Lemma~\ref{lem:contraction} on $G/F$.
+Result~\ref{lem:contraction} on $G/F$.
 \end{proof}
 
 A search over the values of $D$ on the classes of $M$ in $F$ decides the hypothesis; it settles \lrows{CrossLinkRows}
@@ -343,14 +343,14 @@ then $G$ has no signed difference set with parameters $(v,k,\lambda)$.
 By Theorem~\ref{thm:mcfarland} a translate of $D$ (or of $-D$, so that $\sum D = s\ge0$) is fixed by $M$, and by
 Theorem~\ref{thm:rigid} its coset sums on $H$ are $b+\varepsilon q[h = h_0]$ with $h_0$ fixed by $M$. A multiplier maps the
 fibre over $h$ onto the fibre over $th$ and keeps its sum, its square sum on $K$ and its number of nonzero values, so these
-are constant on the classes; $D$ is constant on each block. The totals are Lemma~\ref{lem:contraction} on $K$ and the
+are constant on the classes; $D$ is constant on each block. The totals are Result~\ref{lem:contraction} on $K$ and the
 definition of $k$.
 \end{proof}
 
 Lean computes the admissible values as bit sets and the totals by a knapsack over the classes. A second form,
 \lean{OrbitImage.not\_hasSDS\_of\_f2Row}, needs only $n>0$ prime to $v$ and one $t$ as in Theorem~\ref{thm:mcfarland}: on a
 chain of quotients of this kind, each a quotient of the next, it searches the $t$-invariant coset sums with the conditions of
-Lemma~\ref{lem:contraction} whose values and weights are signed and unsigned sums of the sizes of the pieces into which the
+Result~\ref{lem:contraction} whose values and weights are signed and unsigned sums of the sizes of the pieces into which the
 $t$-cycles of $G$ cut each coset, each level consistent with a surviving image of the level below; if no image survives the
 last level, $G$ has no signed difference set. They settle
 \lrows{OrbitFibreRows}${}+{}$\lrows{OrbitImageRows} cases. The mechanism for $\lambda = 0$ is that of~\cite[\S2]{agz}
@@ -528,7 +528,7 @@ with parameters $(v,k,\lambda)$.
 \begin{proof}
 For a signed difference set $D$: (1) its contraction to $V$ is $p\Delta$ with $\Delta = d_0+\varepsilon_0m[y = y_0]$
 (Theorem~\ref{thm:rigid} on $V$); (2) for each direction $j$ the line sums $F_j(\cdot,y)$ are columns of mean $\Delta(y)$
-with $\sum_{i,y}(F_j(i,y)-\Delta(y))^2 = C$ (Theorem~\ref{thm:ma} and Lemma~\ref{lem:contraction} on $\mathbb{Z}_p\times V$
+with $\sum_{i,y}(F_j(i,y)-\Delta(y))^2 = C$ (Theorem~\ref{thm:ma} and Result~\ref{lem:contraction} on $\mathbb{Z}_p\times V$
 and on $V$); (3) the contraction of $F_j$ to $\mathbb{Z}_p$ is $b_j+\varepsilon_jpm[i = i_j]$ (Theorem~\ref{thm:rigid} on
 $\mathbb{Z}_p$), so the positions $i_y = i_j$ give $\sum_y(F_j(i_j,y)-\Delta(y)) = \varepsilon_j(p-1)m$; (4)
 $s\equiv pm\sum_{j=0}^p\varepsilon_j\pmod{p^2}$: every point off $0$ of $\mathbb{Z}_p^2$ lies on one line through $0$, so
@@ -710,7 +710,7 @@ under $\psi\mapsto\psi^q$ and $\psi\mapsto\psi^{-1}$, all nontrivial. Then for e
 $\psi_i^{-1}(a) = 0$. Written in a basis over $\mathbb{F}_q$, each alternative is a system of congruences
 $\sum_hc_{i,j}(h)\,a(h)\equiv0\pmod q$ with integer coefficients. If for every choice of alternatives (the alternative of
 $\psi_1$ may be fixed) no integer vector $a$ on $H$ with $\sum_ha(h) = s$ satisfies the chosen congruences together with
-the conditions of Lemma~\ref{lem:contraction}, then $G$ has no signed difference set with parameters $(v,k,\lambda)$; when
+the conditions of Result~\ref{lem:contraction}, then $G$ has no signed difference set with parameters $(v,k,\lambda)$; when
 $H = G$ is cyclic and $\gcd(v,n) = 1$, $a$ may in addition be taken fixed by an integer $t$ as in
 Theorem~\ref{thm:mcfarland}.
 \end{proposition}

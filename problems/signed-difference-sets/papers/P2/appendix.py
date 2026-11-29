@@ -12,8 +12,8 @@ from pathlib import Path
 HERE = Path(__file__).parent
 PROBLEM = HERE.parents[1]
 LEAN = PROBLEM / "lean" / "SignedDifferenceSets"
-SECTIONS = ["preliminaries", "results", "technical", "constructions", "tables"]
-ENVS = ("theorem", "lemma", "proposition", "corollary", "example")
+SECTIONS = ["preliminaries", "moved-from-s2", "results", "technical", "constructions", "tables"]
+ENVS = ("theorem", "lemma", "proposition", "corollary", "example", "result")
 BEGIN = re.compile(r"\\begin\{(" + "|".join(ENVS) + r")\}(?:\[[^\n]*?\])?(?:\\label\{([^}]*)\})?\s*(?:%\s*(.*))?$")
 GENERAL = "General."  # names of lean/SignedDifferenceSets/General/
 DECL = re.compile(r"^(?:@\[[^\]]*\]\s*)*(?:(?:private|protected|noncomputable|nonrec)\s+)*(?:theorem|lemma|def|abbrev)\s+(\S+)", re.M)
@@ -153,7 +153,7 @@ def main() -> None:
     names, known = lean_names(), declared(rows=False)
     rows, labels, missing = [], [], []
     for env, label, claims in statements():
-        ref = {"theorem": "Thm.", "lemma": "Lemma", "proposition": "Prop.", "corollary": "Cor.", "example": "Ex."}[env]
+        ref = {"theorem": "Thm.", "lemma": "Lemma", "proposition": "Prop.", "corollary": "Cor.", "example": "Ex.", "result": "Result"}[env]
         claims = list(dict.fromkeys(claims))
         groups = [CLOSER[label]] if label in CLOSER else []
         if label not in REPLACED:

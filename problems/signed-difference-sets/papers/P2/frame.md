@@ -228,7 +228,7 @@ Each step: state → done (commit). Status lives here.
 - [x] B3. Absorbed: the census by criterion is replaced by the sieve and the reach tables (Z105–Z109 counted there); the existence script's row order is fixed with the §8 merge (C7).
 
 **C. The rewrite, section by section along this frame**
-- [ ] C1. §2 (notation, basics, SDS beside DS/CW/PDS with bridges, the carry-over principle).
+- [x] C1. §2 rewritten (pp. 2–5; log `drafts/c1-log.md`): Result environment added; known results held in `sections/moved-from-s2.tex` (input at the start of results) until C3–C5 place them; pick-ups for later steps in the log (rem:ma-cyclic wording vs §2.4 at C3; failure pointer to §6 at C5; stale 'Section 2' sentences at C11; drafts' Result references at C7–C9).
 - [ ] C2. §3. C3. §4. C4. §5. C5. §6. C6. §7 (moving and relabelling; new idea paragraphs; the §6 multiplier story).
 - [ ] C7. §8 (from `drafts/constructions.tex` + patch). C8. §9 (from `tables.tex`, `open.tex`, `drafts/open.tex`).
   C9. §10 (from `drafts/method.tex`); the `drafts/drafts-lean.md` fixes applied as each is merged.
@@ -251,6 +251,7 @@ Each step: state → done (commit). Status lives here.
 - `rem:defect`: coset defects (App. B).
 - `rem:sc2`: one active slice per direction at n = 4^e (App. B).
 - `rem:halving`: k′, λ′ always exist.
+- `rem:fold` (§2): folding a difference set over a Z₂ factor gives an SDS (v/2, k − λ, 0); checked on 5,553 sets, not reviewed.
 - Transfer theorem remark: for an SDS with n > 0 cross-constant over N ≠ 0, each nontrivial character of N is nonzero on
   exactly one coset piece, so |N|² ≥ n (R111 §3b) — §8.
 
