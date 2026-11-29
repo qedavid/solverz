@@ -161,7 +161,7 @@ Paths are relative to the problem folder; scratch/ is git-ignored but stays on d
   OrbitRows.Part135 (N7829). **Failed (RAM):** Klein3Rows Part13, Part14 (watchdog at ~10.5 GB; need ~16 GB free).
   **Klein3Rows.Part12 (N37218, N37219, N58697): grew to 12.9 GB with only 1.9 GB free at ~10:10, its watchdog gone (Claude
   Code's reaper killed the lane wrapper); the researcher SUSPENDED it (lean PID 7712; killing was refused by the auto-mode
-  classifier). [user] decide: kill it (frees its memory) or resume it on a quiet machine.** explorer.exe held ~9.8 GB (the
+  classifier). Then A1 stopped it (its own build) and recorded it "too big for this PC (> 12.9 GB)"; Klein3Rows Parts 12–14 skipped (need ~16+ GB free for Lean).** The resource monitor was stopped by Claude Code's low-memory reaper and, per its note, not restarted; AxRigid must be run from scratch (A1's partial run was stopped). explorer.exe held ~9.8 GB (the
   user's machine; a restart of Explorer would free it).
 - **A1b axiom checks** (AxRigid.lean, AxChainD.lean): running (scratch/unbuilt/progress.md).
 - **Next: A2 integration build, then A5 full axiom check** (after A1b).
