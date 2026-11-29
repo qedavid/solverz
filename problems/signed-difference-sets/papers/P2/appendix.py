@@ -27,6 +27,7 @@ RENAME = {
     ("C83", "not_hasSDS_quot"): "RuleTQuot.not_hasSDS_quot",
     ("C47", "not_hasSDS_of_modQ"): "ModQSplit.not_hasSDS_of_modQ",
     ("C62", "not_hasSDS_of_orbLat"): "OrbitLattice.not_hasSDS_of_orbLat",
+    ("C101", "false_of_resSearch_fixed"): "FibreResidue.false_of_resSearch_fixed",
 }
 # label -> the library theorems that state the statement as printed, the general form first
 CLOSER = {
@@ -88,6 +89,7 @@ CLOSER = {
     "prop:join4": ["not_hasSDS_of_kleinJoinRow"],
     "prop:join8": ["not_hasSDS_of_klein3Row", "not_hasSDS_of_z4z2Row"],
     "prop:oddfibre": ["not_hasSDS_of_liftJoinRow", "not_hasSDS_of_noTwistRow"],
+    "prop:fibreres": ["FibreResidue.false_of_resSearch_fixed", "FibreResidue.false_of_varCheck"],
     "prop:orbitfibres": ["OrbitFibres.not_hasSDS_of_row", "OrbitImage.not_hasSDS_of_f2Row"],
     "prop:ruleD": ["RuleD.not_hasSDS", "RuleD.not_hasSDS_joint", "RuleD.not_hasSDS_vec"],
     "prop:halvedjoin": ["HalvedJoin.exists_halfPair", "HalfPairCert.not_hasSDS"],

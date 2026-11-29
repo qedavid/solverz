@@ -286,8 +286,11 @@ $D$ is fixed by $t$, $a(th) = a(h)$; the rest is Lemma~\ref{lem:contraction}. Wi
 also gives $\sum_h(Na(h)-s)^2 = N(NQ-s^2)$, so $(Na(h)-s)^2\le N(NQ-s^2)$ for every $h$.
 \end{proof}
 
-With the fixed set of Theorem~\ref{thm:defectmult}, Lean decides the hypothesis by a search over the coset sums, which
-settles \zrows{Z59} cases.
+With the fixed set of Theorem~\ref{thm:defectmult}, Lean decides the hypothesis by a search over the coset sums. A second
+form, \lean{FibreResidue.false\_of\_varCheck}, uses one multiplier and no search: if $t'$ is as above (it need not be prime
+to $v$), $N = |H|$, $Q = k+\lambda(q-1)$, and every integer $x$ with $|x|\le q$ and $x\equiv0,\pm1\pmod f$ has
+$(Nx-s)^2>NQ-s^2$ and $(Nx+s)^2>NQ-s^2$, then no signed difference set on $G$ with parameters $(v,k,\lambda)$ is fixed by
+$t'$, since by the identity in the proof some $h$ has $(Na(h)-s)^2\le NQ-s^2$. Together they settle \zrows{Z59} cases.
 
 \begin{proposition}[cross-link]\label{prop:crosslink} % C81
 Let $n = m^2$ with $m\ge1$ and $\gcd(v,n) = 1$, $M$ a set of integers as in Theorem~\ref{thm:mcfarland} with $t\in M$, $F = \mathrm{Fix}(t)$ of index $q'$,
@@ -479,23 +482,33 @@ The moment and box conditions are~\cite[Lemma~4.1]{he-wu}; the coset table and t
 \lrows{LineBudgetRows} cases.
 
 \begin{proposition}[ownership]\label{prop:ownership} % C75
-Let $D$ be a signed difference set on $G = \mathbb{Z}_p^2\times V$ with $n = p^2n'$ and $p$ self-conjugate modulo $\exp V$.
-For a direction $j$, let $S_j\subseteq V$ be the set of fibres on which the line sums of direction $j$ are not constant. Then
-$|S_j|\le n'$, and no nonzero difference of elements of $S_j$ occurs exactly once.
+Let $G = \mathbb{Z}_p^2\times V$ with $n = p^2n'$ for an integer $n'\ge0$, $p\nmid|V|$ and $p$ self-conjugate modulo
+$\exp V$. Suppose that every $S\subseteq V$ with $2\le|S|\le n'$ has some $g\neq0$ with $y+g\in S$ for exactly one $y\in S$,
+or has $|S| = n'$ and, for every $T\subseteq S$, some $g\neq0$ with $\sum_{y\in V}\sigma_T(y)\sigma_T(y+g)\not\equiv0\pmod p$,
+where $\sigma_T$ is $1$ on $T$, $-1$ on $S\setminus T$ and $0$ off $S$. Call $\ell\colon\mathbb{Z}_p\to\mathbb{Z}$
+\emph{admissible} if $|\ell(a)|\le p$ and $\ell(a)\equiv\ell(0)\pmod p$ for all $a$, and
+$\sum_a\ell(a)^2-\sum_a\ell(a)\ell(a+t) = p^2n'$ for all $t\neq0$. If $n'\ge1$, $|V|<p+1$ and every admissible $\ell$ takes
+the values $p$ and $-p$, or if every admissible $\ell$ takes only the values $\pm p$ and $p^2\nmid k$, then $G$ has no
+signed difference set with parameters $(v,k,\lambda)$.
 \end{proposition}
 
 \begin{proof}
-The line sums of direction $j$ form a function $\ell$ on $\mathbb{Z}_p\times V$ with autocorrelation $p^2n'[g=0]+\lambda p$,
-congruent modulo $p$ within each fibre (Theorem~\ref{thm:ma}). On a non-constant fibre the difference between the
-autocorrelations at $0$ and at a shift inside the fibre is at least $p^2$, which gives $|S_j|\le n'$. A difference of $S_j$
-met once would make the cross-correlation of two non-constant vectors on $\mathbb{Z}_p$ constant, which is impossible in
-$\mathbb{Z}[\zeta_p]$.
+Let $D$ be one. The line sums of a direction $j$ form a function $\ell$ on $\mathbb{Z}_p\times V$ with autocorrelation
+$p^2n'[g=0]+\lambda p$, congruent modulo $p$ within each fibre (Theorem~\ref{thm:ma}); let $S_j\subseteq V$ be the set of
+fibres on which they are not constant. For $t\neq0$ the differences between the autocorrelations at $0$ and at $t$ of the
+fibres in $S_j$ sum to $p^2n'$, and each is at least $p^2$; so $|S_j|\le n'$, and $S_j\neq\emptyset$ if $n'\ge1$. A nonzero
+difference met exactly once in $S_j$ would make the cross-correlation of two non-constant vectors on $\mathbb{Z}_p$
+constant, which is impossible in $\mathbb{Z}[\zeta_p]$. If $|S_j| = n'$, the sums $\sigma(y)$ of $(\ell(a,y)-\ell(0,y))/p$
+over $a$ have $\sigma(y)^2\equiv1\pmod p$ on $S_j$, vanish off $S_j$ and have $\sum_y\sigma(y)\sigma(y+g)\equiv0\pmod p$ for
+$g\neq0$. So the hypothesis on the sets $S$ leaves $|S_j|\le1$, and if $S_j = \{y\}$ the line sums of direction $j$ on the
+fibre $y$ are admissible. In the first case each of the $p+1$ directions has such a fibre; as $|V|<p+1$, two directions
+share one, where a line with sum $p$ meets a line with sum $-p$, which is impossible. In the second case $D = \pm1$ on a fibre
+that lies in some $S_j$, and $D$ is constant on a fibre that lies in none (Theorem~\ref{thm:ils}); so each fibre adds a
+multiple of $p^2$ to $k = \sum_x|D(x)|$, and $p^2\mid k$.
 \end{proof}
 
-When $|S_j| = n'$ a finite certificate leaves one fibre per direction carrying a $+p$ and a $-p$ line. Then two
-consequences follow, and these are what Lean proves: if $p+1>|V|$, two directions share a fibre, where a line with sum $p$
-meets a line with sum $-p$, which is impossible; and otherwise every fibre is full, zero or $\pm$ the whole fibre, so
-$p^2\mid k$. The ownership argument is ours; it settles \lrows{CosetOwnershipRows} cases.
+Both hypotheses are finite checks, which Lean runs. The ownership argument is ours; it settles \lrows{CosetOwnershipRows}
+cases.
 
 \begin{proposition}[line signs; rule D]\label{prop:ruleD} % C85
 Let $G = \mathbb{Z}_p^2\times V$ with $|V|\ge2$, $n = p^2m^2$, $m\ge1$, $p\nmid m$, $\gcd(|V|,pm) = 1$, $p$ self-conjugate

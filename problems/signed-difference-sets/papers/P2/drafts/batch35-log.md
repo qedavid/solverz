@@ -27,3 +27,29 @@ label, done / skipped (why), final text (or where it is).
 - **appendix.py** — done. CLOSER: prop:divided (the three `General.ma_*` wrappers first), prop:orbitfibres (`OrbitFibres.not_hasSDS_of_row`, `OrbitImage.not_hasSDS_of_f2Row`), prop:ruleD (`RuleD.not_hasSDS`, `RuleD.not_hasSDS_joint`, `RuleD.not_hasSDS_vec`), prop:halvedjoin (`HalvedJoin.exists_halfPair`, `HalfPairCert.not_hasSDS`); RENAME: C47 → `ModQSplit.not_hasSDS_of_modQ`, C62 → `OrbitLattice.not_hasSDS_of_orbLat` (full names, each grep-checked: one declaration each). Stale "root import pending" removed (GENERAL comment and the TeX comment it wrote). `python appendix.py`: 81 statements, 11 cite General/ (prop:sc2 left the table as a remark; its test is cited inline).
 - **Not in the decisions, left alone:** cor:mod8 CLOSER (`not_hasSDS_of_maDescent`, results-lean.md) and the optional wordings (ruleR, box, rulee, modqsplit "from distinct classes").
 - **Build** — `latexmk`: OK, no undefined references, no LaTeX warnings. Box messages: results.tex and technical.tex none; 4 more Underfull \hbox than before, all in the generated appendix longtable (longer \lean lists, e.g. prop:divided), same kind as the 30 already there.
+
+## Decision 38, first part (2026-11-29): prop:ownership, prop:fibreres
+
+- **prop:ownership** — done (Lean read: `CosetOwnership.not_hasSDS_pigeon`, `CosetOwnership.not_hasSDS_of_not_dvd`, `SupportCert`, `sgn`, `LocalOk`, `BothSigns`, `AllSigns`, `corr`, `Chan`, `chan_lines`, `Chan.supp_eq_singleton`, `Chan.sigma`, `sq_dvd_k`). `sgn p S T` is `1` on T, `−1` on S∖T, `0` off S, in `ZMod p` (so "≢ 0 mod p" of the integer sum); the sum runs over all of V; "met once" is `|{y ∈ S : y + g ∈ S}| = 1`. Hypotheses: `hn` k − λ = p²n′ with n′ : ℕ; `hn'` 0 < n′ only in `not_hasSDS_pigeon`; `hi`, `hc` (∃ i > 0, pⁱx = −x on V), which is exactly p ∤ |V| (`General.not_dvd_card_of_selfConj`) and p self-conjugate modulo exp V in the paper's sense; `hW` |V| < p + 1 (pigeonhole over the p + 1 directions); `hk` p² ∤ k against `sq_dvd_k`. `hcert : CycloFacts p 1` is not printed: it holds for every prime (`General.cycloFacts_pow hp 0`; the rows pass `MaRows.cycloFactsP7R1`). The old bound |S_j| ≤ n′ and the difference property moved into the proof. Final text:
+  ```latex
+  Let $G = \mathbb{Z}_p^2\times V$ with $n = p^2n'$ for an integer $n'\ge0$, $p\nmid|V|$ and $p$ self-conjugate modulo
+  $\exp V$. Suppose that every $S\subseteq V$ with $2\le|S|\le n'$ has some $g\neq0$ with $y+g\in S$ for exactly one $y\in S$,
+  or has $|S| = n'$ and, for every $T\subseteq S$, some $g\neq0$ with $\sum_{y\in V}\sigma_T(y)\sigma_T(y+g)\not\equiv0\pmod p$,
+  where $\sigma_T$ is $1$ on $T$, $-1$ on $S\setminus T$ and $0$ off $S$. Call $\ell\colon\mathbb{Z}_p\to\mathbb{Z}$
+  \emph{admissible} if $|\ell(a)|\le p$ and $\ell(a)\equiv\ell(0)\pmod p$ for all $a$, and
+  $\sum_a\ell(a)^2-\sum_a\ell(a)\ell(a+t) = p^2n'$ for all $t\neq0$. If $n'\ge1$, $|V|<p+1$ and every admissible $\ell$ takes
+  the values $p$ and $-p$, or if every admissible $\ell$ takes only the values $\pm p$ and $p^2\nmid k$, then $G$ has no
+  signed difference set with parameters $(v,k,\lambda)$.
+  ```
+  The proof now derives |S_j| ≤ n′ (S_j ≠ ∅ if n′ ≥ 1), no difference met once, the σ congruences at |S_j| = n′, hence |S_j| ≤ 1 with admissible line sums, then the pigeonhole and the p² ∣ k count (D = ±1 on an owned fibre, constant on the others by thm:ils). The paragraph after: "Both hypotheses are finite checks, which Lean runs. The ownership argument is ours; it settles \lrows{CosetOwnershipRows} cases."
+- **prop:fibreres, `FibreResidue.false_of_varCheck`** — done (Lean read: `false_of_varCheck`, `varCheck`, `resOK`, `of_varCheck`, `dvd_contract_sub`, `OrbitCert`; compared with `false_of_resSearch_fixed`). Differences from the statement: one multiplier (D fixed by t, which also has the fixed points `hat` and the cycles `hT`, i.e. t′ = t); no `hu`, so not required prime to v; no ties, no search, no Lemma contraction conditions beyond |a(h)| ≤ q; the test is the averaging bound. Sentence, after the proof (the Z59 clause moved to the end, as Z59's rows N69943, N69944 are Part01's):
+  ```latex
+  With the fixed set of Theorem~\ref{thm:defectmult}, Lean decides the hypothesis by a search over the coset sums. A second
+  form, \lean{FibreResidue.false\_of\_varCheck}, uses one multiplier and no search: if $t'$ is as above (it need not be prime
+  to $v$), $N = |H|$, $Q = k+\lambda(q-1)$, and every integer $x$ with $|x|\le q$ and $x\equiv0,\pm1\pmod f$ has
+  $(Nx-s)^2>NQ-s^2$ and $(Nx+s)^2>NQ-s^2$, then no signed difference set on $G$ with parameters $(v,k,\lambda)$ is fixed by
+  $t'$, since by the identity in the proof some $h$ has $(Na(h)-s)^2\le NQ-s^2$. Together they settle \zrows{Z59} cases.
+  ```
+- **appendix.py** — CLOSER `prop:fibreres`: `FibreResidue.false_of_resSearch_fixed`, `FibreResidue.false_of_varCheck` (each grep-checked: one declaration, namespace `SignedDifferenceSets.FibreResidue`); RENAME (C101, `false_of_resSearch_fixed`) → the full name, so it is not repeated. `python appendix.py`: 81 statements, 11 cite General/.
+- **Build** — `latexmk`: OK, no undefined references, no warnings; box messages unchanged (36 Underfull, 3 Overfull, the same lines as before).
+- **For the researcher (not changed):** (1) prop:fibreres's numbered statement prints "every fibre contains a point fixed by t′"; both Lean theorems take one integer a with φ(ax) = φ(x) and t′(ax) = ax for all x (`haφ`, `hat`), which is stronger, so the printed hypothesis is weaker than Lean's (printed stronger); the sentence inherits it through "as above". (2) `data/scope.tsv` rows prop:ownership and prop:fibreres describe the old texts.
