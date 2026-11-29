@@ -51,10 +51,13 @@ new nonexistence criteria and constructions, formally verified in Lean}
 \end{abstract}
 
 \maketitle
+\setcounter{tocdepth}{1}
+\tableofcontents
 
 \input{sections/introduction}   % the table before and after; the new theorems up front; what Lean checks
 \input{sections/preliminaries}  % notation; known results, cited as "Theorem (Author [ref])", no proofs
 \input{sections/counting}       % Section 3 (frame.md): support parity, complement bounds; its reach table
+\input{sections/characters}     % Section 4 (frame.md): Turyn's congruence, Ma's lemma, p-group quotients; its reach table
 \input{sections/results}        % extensions and new theorems with proofs, by technique
 \input{sections/method}         % searches and certificates; how Lean checks a row
 \input{sections/constructions}  % the new sets
