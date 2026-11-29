@@ -63,4 +63,19 @@ their own; the per-case data ships beside the paper. P1 (approved note) went to 
 
 ## Section contents
 
-To be added from step 4 (`drafts/placement.md`, reviewed with the user section by section).
+From step 4 (`drafts/placement.md`), reviewed with the user section by section. Conventions for all sections: a signed
+form of a classical result is numbered as ours with the source in the heading ("Theorem 4.6 (signed form of Ma's lemma,
+cf. [Ma])"); a result used unchanged is a Result with its citation. The introduction's results table (family | classical
+results | signed versions | our new results | cases settled) replaces Table known.
+
+### §2 Preliminaries (≈ 4 pp; decided 2026-11-29)
+
+1. Notation: group rings, characters, Fourier inversion, D^(t), self-conjugacy (definitions only; the results go to §4).
+2. Basics: s² = k + λ(v − 1) (Gordon), translates and −D, the contraction lemma with Figure contraction.
+3. SDS beside DS, CW and PDS, with the bridges: DS → SDS, CW → SDS (λ = 0), the fold, PDS with λ_P − μ_P = 2 (He–Wu,
+   `thm:pds`), PDS with λ_P − μ_P = −1 (`rem:pds`, proved in Hollon–Rangaswamy–Setlur).
+4. How classical arguments transfer (1–2 pp, ours): character-only proofs transfer verbatim; steps needing nonnegative
+   coefficients return only through G ∓ D at cost μ′ = v ∓ 2s + λ (with `eq:complement`); points to the failures in §6.
+   The non-cyclic Ma forms are open for SDS, not a failure (R110).
+
+Gordon's table: two sentences in §1, in full in §9 (not §2). The known results §2 states now move to §4–§6.
