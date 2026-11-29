@@ -143,3 +143,25 @@ Paths are relative to the problem folder; scratch/ is git-ignored but stays on d
 | §3 rewrite (Fable xhigh) | tiered, General/ names, rules stated, examples, technical appendix | §1 of this list | drafts/results-notes.md |
 | Lander literature (R107) | LMS 2010 Thm 1.3 (i), (ii) still open; case (i) = 2 ∥ λ; where the proof stops = H0's W | research topic | reviews/R107.md, R107/ |
 | §3 first attempt, transfer/unbuilt earlier runs, stage 2 first runs | stopped (Remote Control) or superseded | — | their progress files above |
+
+## 8. Overnight session 2026-11-29 (log)
+
+- **A4 §3 Lean-match check: done** (see §1 above, drafts/results-lean.md).
+- **A3 stage 2 cheap rules on the fold (t5): done** except C19 rows 33,000+ (stopped when Claude Code's low-memory reaper
+  killed the RAM guard at 10:05; not restarted). No rule fired on an existing entry. t5 now kills **4,140 open fold keys**
+  (one open DS each); **3,340 new vs t4** (3,307 with v > 100,000; 33 with v ≤ 100,000 only via the fold: DS(2484,573,132,
+  [2,1242]), DS(3600,1770,870,[2,1800]), DS(18392,3817,792,[2,9196]), …): t5/new_vs_t4.tsv. Per rule tonight: C23 828,
+  C14 759, C5 303, C72 68, C76 11 (C13, C20, C70: 0). Remaining: t5 C19 rows 33,000+, t4 C7 rows 7,600+ (practically out of
+  reach), t4h heavy rules (C91S at row 200; 7 not started), t5h heavy rules, t4 rows with v > 100,000. All in
+  stage2/progress.md "FINAL STATE".
+- **A1 unbuilt builds: 7 more modules clean** (--wfail): RigidRows.Part15 (+ S21–S25) → N35517; KleinJoinRows.Part12 →
+  N52950 (19 linter lines got `-- large literal lists and kernel decide` comments: tracked file modified, not committed);
+  CosetRowsI25.Part22 → N19857 (CosetRowsI25 form); TomographyQuotRows.N36167; N15414 (clean while paused). Earlier:
+  RigidRows Parts 07–11 (N7767, N19411, N35547, N7766, N48649), QuotSplitRows.Part27 (N19857, N44146, N44169),
+  OrbitRows.Part135 (N7829). **Failed (RAM):** Klein3Rows Part13, Part14 (watchdog at ~10.5 GB; need ~16 GB free).
+  **Klein3Rows.Part12 (N37218, N37219, N58697): grew to 12.9 GB with only 1.9 GB free at ~10:10, its watchdog gone (Claude
+  Code's reaper killed the lane wrapper); the researcher SUSPENDED it (lean PID 7712; killing was refused by the auto-mode
+  classifier). [user] decide: kill it (frees its memory) or resume it on a quiet machine.** explorer.exe held ~9.8 GB (the
+  user's machine; a restart of Explorer would free it).
+- **A1b axiom checks** (AxRigid.lean, AxChainD.lean): running (scratch/unbuilt/progress.md).
+- **Next: A2 integration build, then A5 full axiom check** (after A1b).
