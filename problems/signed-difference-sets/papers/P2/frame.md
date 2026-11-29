@@ -138,3 +138,13 @@ kept as a signed classical result); the join idea (`eq:join` and its paragraph, 
 To App. B: `thm:z3z3`, `prop:ownership`, `prop:ruleD`, `thm:dichotomy`, `prop:ruleT`, the five joins (`prop:join2`,
 `join4`, `join8`, `halvedjoin`, `oddfibre`), `prop:twoadic`, `prop:spike` (its link to the open Lander case, F25, goes to
 §9's open problems).
+
+### §8 Constructions (≈ 4.5 pp; decided 2026-11-29)
+
+Numbered: the transfer theorem (ours on Dillon, Davis–Jedwab, Hagita–Schmidt; Lean `Transfer/Basic`, in the root; printed
+after its review, F17); `thm:rdsminus` and `thm:rdscomb` (ours); doubling as a Theorem (ours: signed form of ALMNR 2006; Lean
+`Doubling/General`, in the root; the converse of halving, §4); `ex:pds` (the PDS bridge at work); `rem:skewpds` (proved on
+paper). Reporting: the methods and credits tables; the (25,12,1) set in Z5² as an Example (`Answer.N49.hasSDS`); the
+(64,22,6) credit sentence with the computed-search label; at the end, labelled computed: the sets are genuinely signed,
+most without symmetry. The 163-triples table goes to an appendix; the comparison with Gordon's update to §9 (one sentence
+here). The multiplier and Johnsen paragraphs and the non-multiplier table move to §6.
