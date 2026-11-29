@@ -1,0 +1,66 @@
+# P2 frame
+
+The plan the rewrite follows; read it first. Decided with the user in `revision.md` decisions 44–49 (2026-11-29). The draft
+before the reframe is at tag `signed-difference-sets/p2-old-frame` (`git show <tag>:<path>`).
+
+## Title
+
+Signed difference sets in abelian groups: classical methods, new criteria, and a formally verified census
+
+"Formally verified" in the title, Lean in the abstract; Gordon's table named in the abstract, not the title.
+
+## Main claim
+
+1. We extend the classical nonexistence theory of difference sets and weighing matrices to signed difference sets: most
+   results hold with changed hypotheses, a few fail (Hall's multiplier theorems, Ma's lemma for non-cyclic Sylow
+   subgroups), and we add new criteria.
+2. Applied to Gordon's table they decide 19,082 of the 22,459 cases left open after He and Wu, each by a Lean-checked
+   proof; 3,334 remain open.
+
+Never "all but 3,334 of 67,823": He and Wu's 45,364 are theirs. Numbers in the text come from `numbers.py`, never typed.
+
+## Frame
+
+The classical theory extended to SDS; Gordon's table is the testbed; Lean is the guarantee, not the topic. The body follows
+the classical method families, from elementary to deep; the census (§9) sieves the table in the same order.
+
+## Sections
+
+| § | Title | Purpose |
+|---|---|---|
+| 1 | Introduction | main claim; results table by family; one list of all new results and of the failures; Figure 3 (open cases by v); relation to He–Wu and Gordon |
+| 2 | Preliminaries | definitions; SDS beside DS, CW, PDS; the bridges (DS → SDS, CW → SDS, fold); Gordon's table and how cases are counted; ends with the carry-over principle (1–2 pages): character arguments transfer verbatim, steps needing nonnegative coefficients return only through G ∓ D at a cost |
+| 3 | Counting conditions | parity, complement bounds, forced zeros |
+| 4 | Characters and self-conjugacy | Turyn and the box, Sylow divisibility, small exponents, cube rule, Ma's lemma with its non-cyclic counterexample, the divided contraction, halving, composite moduli (split in two if too long) |
+| 5 | A prime dividing n once | the classical results for p ∥ n, then the slice lemma with rules P, W, R (a topic of its own, not a showcase) |
+| 6 | Field descent and multipliers | Schmidt's bounds, inertia; McFarland's theorem with the failures of the multiplier theorems and of Johnsen |
+| 7 | Lines and channels | Iiams–Liebler–Smith, line tomography, Tan's channels |
+| 8 | Constructions | transfer theorem, doubling, families, the sets found |
+| 9 | Census and open cases | the sieve by family; totals; corrections; comparison with Gordon's update; the 3,334 open; local versus global (C111) as a remark |
+| 10 | Formalization | how the Lean library is built, the trust base, how to reproduce |
+| A | Lean map | every numbered statement → its Lean names |
+| B | Special criteria | case-specific criteria, grouped by the same families, each exact with Lean name and counts |
+
+Each family section: the classical result (labelled Result, cited), its signed version (Lean), where it fails (with the
+counterexample), our new theorems (marked ours), what it settles (counts from the data).
+
+## Rules
+
+- Every numbered statement says exactly what Lean proves; general forms not in Lean are remarks marked "proved on paper"
+  or "proved in [source]" (decisions 26, 31).
+- Computed claims are labelled: exhaustive "an exhaustive computer search finds none; not checked in Lean";
+  non-exhaustive "our search found none, but we have no proof that none exists".
+- New results sit in their family, marked as ours; known results are labelled Result with their source; the introduction
+  lists all new results and all failures in one place.
+- Each failure sits next to the theorem it limits (non-cyclic Ma in §4; multiplier theorems and Johnsen in §6).
+- Credit on every statement: classical DS, CW literature, earlier SDS work (He–Wu, Gordon, Tan), or ours.
+- Every number comes from the data at the baseline tag through `numbers.py`, `overview.py`, `figures.py`.
+
+## Readers
+
+Gordon (or He and Wu) as prospective co-author who reads and vouches (decision 45): the introduction and §9 must stand on
+their own; the per-case data ships beside the paper. P1 (approved note) went to Gordon on 2026-11-09.
+
+## Section contents
+
+To be added from step 4 (`drafts/placement.md`, reviewed with the user section by section).
