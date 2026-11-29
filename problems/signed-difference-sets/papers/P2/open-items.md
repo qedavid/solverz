@@ -17,7 +17,13 @@ plan: [plan.md](plan.md). Status markers: **[user]** needs the user's decision; 
      ownership, periodpair, sc2, levels, intchannel, lineblocks, spike, edge, edgeblocks); test forms (box: MomentsOk not
      read; smallexp: reachMod/gaussX/eisTraces not read); combinations/narrowings (ramified last sentence, planar drops a
      derivable gcd hypothesis, mod8 reads DescentCert.Kills, block narrower than Cls, halving part 2 needs K odd order,
-     divided prints pΣZ = s vs Lean's squared form). [night] a check agent compares each with its Lean (like §2's).
+     divided prints pΣZ = s vs Lean's squared form). 
+     **[night] result: drafts/results-lean.md** (all 64 statements of §3 and the technical appendix): 40 match, 3 Lean
+     stronger, 14 printed stronger (§3 body: only halving part 2; 13 in the technical appendix), 2 no Lean (sc2, ownership),
+     5 not verified (join2/4/8, oddfibre, modqsplit's last test: definitions unread). Proposed wording per mismatch in the
+     table. **New §2 finding: thm:ma is printed stronger** (Lean assumes p^i x = −x on K, i.e. p ∤ |K|; the printed
+     self-conjugacy allows p | |K|): fix "with p ∤ |K|"; inherited by cor:macomb, prop:divided, cor:mod8, thm:defect,
+     prop:halvedjoin. cor:mod8's CLOSER should cite not_hasSDS_of_maDescent. 17 General.* names await the root import.
   2. [work] Stale pointers: data/scope.tsv (thm:leungschmidt, thm:arasuma gone; new labels missing); tables.tex,
      method.tex and data/reach.tsv point to old places (§4; thm:turyn/thm:ma for marked counts and divided contraction);
      appendix intro says "at the tag p2-baseline" while General/ is not imported; §2's intro says quoted results live in §2
