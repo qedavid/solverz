@@ -223,7 +223,7 @@ Each step: state → done (commit). Status lives here.
 - [x] A3. Deferred (the user, 2026-11-29): the signed Johnsen gcd condition stays a Remark proved on paper; on list L.
 
 **B. Scripts**
-- [ ] B1. The sieve script for §9's census by family (each settled case to the first family in section order).
+- [x] B1 (a61c64b2, 67212290). The sieve script `sieve.py`: each settled case to the first family in section order; rows §3, §4, §5, §6, §7, App. C direct search (5), §8; C106 counted in §6 with the forced zeros (so C106 goes to App. B.4, not B.1).
 - [ ] B2. `overview.py` → one reach table per family section (main rows, then its App. B rows).
 - [ ] B3. `tab:settled` / census data with Z105–Z109.
 
@@ -253,3 +253,8 @@ Each step: state → done (commit). Status lives here.
 - `rem:halving`: k′, λ′ always exist.
 - Transfer theorem remark: for an SDS with n > 0 cross-constant over N ≠ 0, each nontrivial character of N is nonzero on
   exactly one coset piece, so |N|² ≥ n (R111 §3b) — §8.
+
+**Open credit points** (before the affected statements print)
+- Hagita–Schmidt, DCC 24(3) 2001 243–254: read it to settle whether transfer parts (b), (c)(i) are ours (R111).
+- FLSS, J. Algebra 403 (2014): check the theorem number of the G/P step in the journal version (R111 read the preprint).
+- C106: credit still open from R96.
