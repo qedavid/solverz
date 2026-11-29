@@ -109,3 +109,4 @@
 | [C105](C105.md) | IndexQSign: 2n ≤ #free + 3(k − s), the forced-zero count with minus points | C1, C2, C9, C104 | proved (not in the root) | `IndexQ.not_hasSDS_of_forcedSignRow` | — |
 | [C106](C106.md) | IndexQSplit: w = D − D(· + p), 2p = 0, on a complement has \|W\| ≤ 2, autocorrelation nδ; split search on L × K | C2, C9, C104 | proved (not in the root) | `IndexQSplit.false_of_splitCheck`, `IndexQRows.not_hasSDS_z140` | — |
 | [C107](C107.md) | OneZero: an SDS (v, v − 1, λ) with n ≡ 1 (mod 4) has s = 0, or n = m² with m \| s | C1, C2, C48 | proved (not in the root) | `IsSDS.sum_eq_zero_or`, `OneZero.not_hasSDS_of_oneZeroRow` | — |
+| [C108](C108.md) | NonMultipliers: Hall's First Multiplier Theorem and the multiplier conjecture fail for SDS (N11602, N21455, N31752, CW(91,36)) | C9 | proved (review pending) | `Multipliers.N11602.not_isMultiplier_two`, `Multipliers.N31752.not_isMultiplier_two` | — |
