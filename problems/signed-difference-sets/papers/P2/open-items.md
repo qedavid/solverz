@@ -1,37 +1,37 @@
-# P2: everything open (written 2026-11-29 before the overnight session)
+# P2: everything open (written 2026-11-29 before the overnight session; updated 2026-11-29 after decision 39)
 
-The single list to go through with the user. Decisions so far: [revision.md](revision.md) (1–34, findings F1–F25 placed);
+The single list to go through with the user. Decisions so far: [revision.md](revision.md) (1–39, findings F1–F25 placed);
 plan: [plan.md](plan.md). Status markers: **[user]** needs the user's decision; **[work]** work with a decided outcome;
 **[night]** in the overnight session of 2026-11-29 (only: unbuilt builds + axiom checks, integration build, stage 2 cheap rules, §3 Lean-match check, full axiom check).
 
 ## 1. Paper sections
 
 - **§1 Introduction, abstract, discussion: not written yet.** Placements decided (revision.md, findings F1–F25).
-- **§2 Preliminaries: done**, user read it ("looks good for now"). Two changes wait for the integration build:
-  Ma's lemma drops condition (C) once General/ (cyclo_cert) is imported; the inertia part cites General.no_autocorr_inertia
-  (now in §3). Statement → Lean table: drafts/prelims-lean.md.
+- **§2 Preliminaries: done**, user read it ("looks good for now"). Both changes after the import **done**: Ma's lemma
+  without (C), printed with p ∤ |K| (General/Ma.lean, 22a3f029); the inertia part is thm:inertia in §3, citing
+  General.no_autocorr_inertia. Statement → Lean table: drafts/prelims-lean.md.
 - **§3 New results: rewritten (commit cf284b97), to go through with the user point by point** (drafts/results-notes.md):
-  1. [user/work] The unsure list: 14 rules written from module doc-strings (marked counts, block B/M/Z/quot, orbit fibres,
-     rule D, rule T (condition 3 = reading of "gaps"), joins 2/4/8 (Z4×Z2 sentence vague), halved join, odd fibre, mod-q
-     split); 11 statements printed as structure where Lean has search soundness or special hypotheses (fibreres, crosslink,
-     ownership, periodpair, sc2, levels, intchannel, lineblocks, spike, edge, edgeblocks); test forms (box: MomentsOk not
-     read; smallexp: reachMod/gaussX/eisTraces not read); combinations/narrowings (ramified last sentence, planar drops a
-     derivable gcd hypothesis, mod8 reads DescentCert.Kills, block narrower than Cls, halving part 2 needs K odd order,
-     divided prints pΣZ = s vs Lean's squared form). 
-     **[night] result: drafts/results-lean.md** (all 64 statements of §3 and the technical appendix): 40 match, 3 Lean
-     stronger, 14 printed stronger (§3 body: only halving part 2; 13 in the technical appendix), 2 no Lean (sc2, ownership),
-     5 not verified (join2/4/8, oddfibre, modqsplit's last test: definitions unread). Proposed wording per mismatch in the
-     table. **New §2 finding: thm:ma is printed stronger** (Lean assumes p^i x = −x on K, i.e. p ∤ |K|; the printed
-     self-conjugacy allows p | |K|): fix "with p ∤ |K|"; inherited by cor:macomb, prop:divided, cor:mod8, thm:defect,
-     prop:halvedjoin. cor:mod8's CLOSER should cite not_hasSDS_of_maDescent. 17 General.* names await the root import.
-  2. [work] Stale pointers: data/scope.tsv (thm:leungschmidt, thm:arasuma gone; new labels missing); tables.tex,
-     method.tex and data/reach.tsv point to old places (§4; thm:turyn/thm:ma for marked counts and divided contraction);
-     appendix intro says "at the tag p2-baseline" while General/ is not imported; §2's intro says quoted results live in §2
-     (Tan, ILS, Leung–Schmidt are now quoted in §3).
+  1. **Lean-match of §3 and the technical appendix: done** (drafts/results-lean.md 5c0e13e8, results-lean-d.md b5d4c04):
+     - fixes (a), (b1–b13), (c) (sc2 a remark) and the targeted check (d1–d7) applied, decisions 35, 37 (288a58f3,
+       drafts/batch35-log.md);
+     - thm:ma with p ∤ |K|, and the 5 statements on it (cor:macomb, prop:divided, cor:mod8, thm:defect, prop:halvedjoin)
+       say so (22a3f029); prop:divided's General wrappers ma_exists_divided, ma_exists_divided2, ma_dvd_contract_quot_sub (288a58f3);
+     - prop:ownership in the exact form of its two Lean theorems, prop:fibreres cites false_of_varCheck (78a2c631, decision 38);
+     - refuter R108: FLAWED in wording only (crosslink, orbitfibres: coordinatewise quotients; fibreres: Lean's single a;
+       ω counts points); ownership and ex:ruleR SURVIVE (rules R and W settle it; rule T also does) (ef8d9e31);
+     - **[work, running]** R108's fixes (decision 39, b0026bb0): an agent applies them now;
+     - left out of the decisions: cor:mod8's CLOSER (not_hasSDS_of_maDescent), optional wordings (ruleR, box, rulee, modqsplit).
+  2. [work] Stale pointers: data/scope.tsv (thm:leungschmidt, thm:arasuma gone; new labels missing; prop:ownership,
+     prop:fibreres describe the old texts); tables.tex, method.tex and data/reach.tsv point to old places (§4;
+     thm:turyn/thm:ma for marked counts and divided contraction); appendix and method intros say "at the tag p2-baseline"
+     (now p2-baseline-3; General/ is imported); results.tex thm:inertia comment still says "root import pending"
+     (appendix.py's notes removed, 288a58f3); §2's intro says quoted results live in §2 (Tan, ILS, Leung–Schmidt are now quoted in §3).
   3. [user] Length: §3 is pages 5–19, not shorter (examples, remarks, newly stated rules offset the moves).
   4. [user] The doubling is only pointed to from the halving text; F14 places it in §5 (now a Lean theorem, isSDS_double).
-  5. Examples chosen per main theorem (drafts/results-notes.md table) — to confirm with the user.
-- **§4 Verification**: draft drafts/method.tex (to merge); todos: fresh full axiom check at the new tag, the Lean-side
+  5. Examples per main theorem (drafts/results-notes.md table): complement bounds uses (54,52,16) (the user, decision 35);
+     **[user]** the others: the user is reading them in the PDF.
+- **§4, §5, §7 drafts: [user]** the same Lean-match check before they are merged (proposed, decision 38; not decided).
+- **§4 Verification**: draft drafts/method.tex (to merge); todos: fresh full axiom check at the final tag (§2 below), the Lean-side
   cross-check of case statements vs database keys (A10b), the archive DOI (user).
 - **§5 Constructions**: draft drafts/constructions.tex + patch (to merge). Doubling is now a Lean theorem (isSDS_double,
   isSDS_double_quot, isSDS_double_prod, hasSDS_prod_iff; Doubling.N448.hasSDS): Remark → Theorem; wording points in the
@@ -42,7 +42,7 @@ plan: [plan.md](plan.md). Status markers: **[user]** needs the user's decision; 
 - **§6 Results**: settled table + reach table with unique column (done); to restructure: corrections subsection (14 + 1,
   plus 3 OneZero: N15206, N15360, N15361), "beyond SDS" subsection (CW(195,100) + cross-table hits after review), flow table
   (decision 4), F20 agreement in the caption.
-- **§7 Open cases**: draft drafts/open.tex (to merge); counts change after the integration.
+- **§7 Open cases**: draft drafts/open.tex (to merge); its counts to update to p2-baseline-3 (3,334 open).
 - **Figures** (decision 21): table map, reach chart, lines-and-fibres diagram.
 - **AI statement**: short (decision 11) — the user's input wanted.
 - **Layout**: EJC style (decision 11b) at the end.
@@ -50,24 +50,19 @@ plan: [plan.md](plan.md). Status markers: **[user]** needs the user's decision; 
 
 ## 2. Lean and data
 
-- **Integration build** [work, approved decision 29]: import into the root: the 87 C104–C106 rows (IndexQRows/,
-  IndexQSignRows/, IndexQSign.lean, IndexQSplit.lean) and OneZero (3 corrections), General/ (10 modules),
-  Doubling/General + N448, Transfer/Basic (+ move Transfer/Tests.lean to Tests/), Multipliers/ (5), Tests.sds981_isSDS
-  (built); one root build (`lean-slot.sh root`, alone); then instances.csv (87 Solutions in three Z entries, 3 corrections),
-  solutions.md, corrections.md; new baseline tag (A13); numbers.py regenerated.
-- **Unbuilt row files** (scratch/unbuilt/progress.md, "Paused (fourth agent)"): built clean, axiom check written not run:
-  RigidRows Parts 07–11 and 15 (S00–S20) (N7766, N35547, N7767, N19411, N48649; N35517 needs S21–S25 + Part15),
-  QuotSplitRows.Part27 (N19857, N44146, N44169), OrbitRows Part134/135 (N7829). To build: chainB3.txt (S21–S25, Part15,
-  TomographyQuotRows.N36167 at 10 GB), chainC2.txt (TomographyQuotRows.N15414 if its log is not clean, Klein3Rows Parts
-  13, 14, 12 at 9 GB, CosetRowsI25.Part22). One lane unless ≥ 16 GB free. KleinJoinRows.Part12 (N52950) fails --wfail only
-  on 19 maxHeartbeats-linter warnings (needs `-- reason` comments). QuotSplitRows.Part30 (7 open cases, ~10 GB) skipped.
-  New Solutions from these: **[user]** approval after their axiom check (criteria all have claims).
+- **Integration build: done** (425657c9, ad6e054b Z102–Z104 + the C107 correction, e81547ac; tag p2-baseline-2).
+- **13 cases recorded as Solutions Z105–Z109: done** (291ccac5, approved by the user); baseline tag
+  signed-difference-sets/p2-baseline-3, numbers.py points to it (e88fc3ae): 109 Solutions, ourNone 18,605, stillOpen 3,334.
+- **Unbuilt row files**: all built ones done (the 13 above). Still open: Klein3Rows Parts 12–14 (N37218, N37219, N58697,
+  N69551, N69552, N69576, N69577, N69686, N69687, N69736, N69737; need ~16 GB free), QuotSplitRows.Part30 (7 open cases,
+  ~10 GB) skipped.
 - **Not attempted** (reasons in progress.md): JoinCosetRows Part36/37 (broken generated files), KleinJoinRows Part05
   (N58697 certificate false), several too heavy (ImageRows, FibreQuotRows P07, RMRows P15/P16, KleinJoinRows P06/P15, …).
 - **N16721, N41357**: only a RuleT script kill, no Lean file.
 - **1,290 untracked Lean files** for already-settled cases (leftovers; nothing deleted) **[user]** whether to clean up.
 - **A10b**: Lean-side check that case statements match database keys (decision 20) [work].
-- **Fresh full axiom check** at the new baseline [work].
+- **Fresh full axiom check** [work]: done at p2-baseline-2 (A5, 75e4ef29); General/Ma.lean changed after p2-baseline-3
+  (22a3f029, 288a58f3; its new theorems axiom-checked one by one), so again at the paper's final tag.
 
 ## 3. Cross-table results (decision 22; stage 2 paused, scratch/crosstables2/stage2/progress.md "PAUSED 2026-11-28 23:31")
 
@@ -108,7 +103,7 @@ access until at least year end). Now also: our cross-table hits on his DS/CW tab
 - Main folder has uncommitted changes of another session (CW problem setup) plus our two candidate rows.
 - state.md "Running" list is out of date (the overnight session updates it).
 
-## 7. Agent results index (every run of 2026-11-27/28: result, what is open, where the full report is)
+## 7. Agent results index (every run of 2026-11-27/28/29: result, what is open, where the full report is)
 
 Paths are relative to the problem folder; scratch/ is git-ignored but stays on disk.
 
@@ -125,12 +120,12 @@ Paths are relative to the problem folder; scratch/ is git-ignored but stays on d
 | A10a verification scope | 15/18/31 (as stated/special/checker) of 64; stats (2,934 files, ≥ 80.5 h, median certificate 81 B, longest 2.8 h); worked certificate N290 | decision 26 | scratch/p2-work/a10a/ (scope.md, stats.md, certificate.tex) |
 | A12 negative results | no-loss Ma false ((9,8,−1), 441 exists rows); quotient pairs too weak (hand proof + exhaustive, 13 cases) | — (placed F4, F9) | scratch/p2-work/a12/ (progress.md, drafts.tex) |
 | Appendix fixes | citations fixed, closer lemmas cited (15/18/31 → 24/35/5), 153 names checked | scope column dropped (decision 31) | scratch/p2-work/appendix-fix/progress.md |
-| Formalization (General/) | all 8 main theorems in general form in Lean (slice, rule W, rule R, Sylow, cube, inertia, point mass, complement) + cyclo_cert for all p, J | root import (integration); wording points applied in §3 | scratch/p2-work/general/progress.md |
-| Non-multiplier Lean | O63 (2), O448 (2, 7), O500 (2), CW(91,36) (2, 3) not multipliers; also not up to sign | root import | scratch/p2-work/nonmult/progress.md, lean/…/Multipliers/ |
-| Doubling Lean | isSDS_double (general; covers twisted), quot, prod, hasSDS_prod_iff; all 8 doubled sets meet it; N448 derived | root import; §5 Remark → Theorem with the wording points | scratch/doubling/progress.md |
-| Transfer Lean | signed building-set transfer; 406 exists rows explained, 0 open; could certify N669, N3242, N16937; random transfer search found nothing on open rows | review (F17), root import, Tests file to Tests/ | scratch/transfer/progress.md |
-| Claims C104–C107 + R105 | all SURVIVE; C107 known (Delsarte–Goethals–Seidel 1971, Arasu–Jungnickel–Ma–Pott 1994) → its 3 rows are corrections | integration | claims/C104–C107.md, reviews/R105.md |
-| Unbuilt Lean files | 90 open rows built and axiom-clean (IndexQ 64, IndexQSign 23, OneZero 3); more built (RigidRows, QuotSplit Part27, OrbitRows 134/135), axiom check pending; N16721, N41357 no Lean | §2 of this list | scratch/unbuilt/progress.md, claims-draft.md |
+| Formalization (General/) | all 8 main theorems in general form in Lean (slice, rule W, rule R, Sylow, cube, inertia, point mass, complement) + cyclo_cert for all p, J | — (root import done, 425657c9; wording points applied in §3) | scratch/p2-work/general/progress.md |
+| Non-multiplier Lean | O63 (2), O448 (2, 7), O500 (2), CW(91,36) (2, 3) not multipliers; also not up to sign | — (root import done, 425657c9) | scratch/p2-work/nonmult/progress.md, lean/…/Multipliers/ |
+| Doubling Lean | isSDS_double (general; covers twisted), quot, prod, hasSDS_prod_iff; all 8 doubled sets meet it; N448 derived | §5 Remark → Theorem with the wording points (root import done, 425657c9) | scratch/doubling/progress.md |
+| Transfer Lean | signed building-set transfer; 406 exists rows explained, 0 open; could certify N669, N3242, N16937; random transfer search found nothing on open rows | review (F17) (root import and Tests/Transfer.lean done, 425657c9) | scratch/transfer/progress.md |
+| Claims C104–C107 + R105 | all SURVIVE; C107 known (Delsarte–Goethals–Seidel 1971, Arasu–Jungnickel–Ma–Pott 1994) → its 3 rows are corrections | — (integration done: Z102–Z104, C107 a correction, ad6e054b) | claims/C104–C107.md, reviews/R105.md |
+| Unbuilt Lean files | 90 open rows built and axiom-clean (IndexQ 64, IndexQSign 23, OneZero 3); more built (RigidRows, QuotSplit Part27, OrbitRows 134/135), axiom check pending; N16721, N41357 no Lean | 13 more done as Z105–Z109 (291ccac5); Klein3Rows 12–14 (§2 of this list) | scratch/unbuilt/progress.md, claims-draft.md |
 | Cross-table stage 0 (2026-11-23) | carried settled cases over: CW(195,100), 4 RDS(469,…) | RDS(469) on the Gordon list | main folder scratch/crosstables/work/ (notes.md, hits/summary.md) |
 | Inventory (stage 1) | tables reducing to SDS; 68 Arasu–Hollon weighing matrices best; boundary list | — | scratch/crosstables2/inventory.md |
 | Survey "theorems beyond SDS" | what each proof uses; slice lemma over Z[ζ_h]; E1/E2/E4 | refuted/deflated (R106) | scratch/crosstables2/theorems-beyond.md |
@@ -138,10 +133,17 @@ Paths are relative to the problem folder; scratch/ is git-ignored but stays on d
 | R106 E1/E2/E4 | S_h SURVIVES; energy rule and near-Butson REFUTED at v = p (fix |V| ≥ 2); E1 Butson true but not ours (public, stronger); E2 survives, reach overstated (2 leftover cases); E4 vacuous | decision 30 (one remark) | reviews/R106.md, R106/ |
 | Stage 2 scans | §3 of this list | rest of the scans | scratch/crosstables2/stage2/ (progress.md, t1–t5 summary.txt) |
 | Findings draft | F1–F25 with paper sentence, plain explanation, evidence, status | all placed (revision.md); F25 corrected (H0 unproved) | papers/P2/drafts/findings.md |
-| Drafts §4, §5, §7 | method, constructions (+ patch), open cases | to merge | papers/P2/drafts/*.tex, *-notes.md |
-| §2 rewrite + its Lean check | statements as Lean proves them; 17 match, 2 stronger, 1 mismatch (descent, fixed) | 2 changes after the import | drafts/prelims-notes.md, prelims-lean.md |
+| Drafts §4, §5, §7 | method, constructions (+ patch), open cases | to merge; Lean-match check first proposed to the user (decision 38) | papers/P2/drafts/*.tex, *-notes.md |
+| §2 rewrite + its Lean check | statements as Lean proves them; 17 match, 2 stronger, 1 mismatch (descent, fixed) | — (Ma without (C), 22a3f029; inertia now thm:inertia in §3) | drafts/prelims-notes.md, prelims-lean.md |
 | §3 rewrite (Fable xhigh) | tiered, General/ names, rules stated, examples, technical appendix | §1 of this list | drafts/results-notes.md |
 | Lander literature (R107) | LMS 2010 Thm 1.3 (i), (ii) still open; case (i) = 2 ∥ λ; where the proof stops = H0's W | research topic | reviews/R107.md, R107/ |
+| 13-Solutions recorder (2026-11-29) | 13 Lean-clean open rows as Z105–Z109 (instances.csv, solutions.md); tag p2-baseline-3; numbers.py: 109 Solutions, ourNone 18,605, stillOpen 3,334 | — | 291ccac5, e88fc3ae |
+| Ma fix | General/Ma.lean: ma_dvd_contract_sub, ma_le, ma_dvd_lam_mul without (C) (cyclo_cert); root build, axioms standard; thm:ma with p ∤ \|K\|, the 5 statements on it say so | — | 22a3f029 |
+| Targeted check (d) | check definitions of 9 technical statements read (joins' 'complete for', oddfibre, join8, modqsplit, orbitfibres, ruleD, halvedjoin, spike); wordings proposed | — (decision 37 d1–d7, applied 288a58f3) | drafts/results-lean-d.md (b5d4c04) |
+| Batch 35/37 | (a), (b1–b13), (c), (d1–d7) applied; General wrappers for prop:divided; appendix.py cites new names; build clean; ownership skipped | cor:mod8 CLOSER, optional wordings (not decided) | drafts/batch35-log.md, 288a58f3 |
+| Ownership/fibreres writer (decision 38) | prop:ownership in the exact form of its two Lean theorems; prop:fibreres cites false_of_varCheck | data/scope.tsv rows of both stale | drafts/batch35-log.md "Decision 38", 78a2c631 |
+| Refuter R108 | FLAWED in wording only: crosslink, orbitfibres (coordinatewise quotients), fibreres (Lean's single a, t′ need not be prime to v, f divides cycle lengths), ω counts points; ownership and ex:ruleR SURVIVE (rules R and W settle it; rule T also does) | fixes → decision 39 | reviews/R108.md, R108/ (ef8d9e31) |
+| R108 fix writer | **running** (2026-11-29): applies decision 39 | its result | — |
 | §3 first attempt, transfer/unbuilt earlier runs, stage 2 first runs | stopped (Remote Control) or superseded | — | their progress files above |
 
 ## 8. Overnight session 2026-11-29 (log)
@@ -164,7 +166,7 @@ Paths are relative to the problem folder; scratch/ is git-ignored but stays on d
   classifier). Then A1 stopped it (its own build) and recorded it "too big for this PC (> 12.9 GB)"; Klein3Rows Parts 12–14 skipped (need ~16+ GB free for Lean).** The resource monitor was stopped by Claude Code's low-memory reaper and, per its note, not restarted; AxRigid must be run from scratch (A1's partial run was stopped). explorer.exe held ~9.8 GB (the
   user's machine; a restart of Explorer would free it).
 - **A1b axiom checks: both clean** (AxRigid 18 theorems, AxChainD 1000; scratch/unbuilt/progress.md "Axiom checks (sixth agent)").
-  **13 more open cases with a clean Lean proof, [user] approve as Solutions:** N7767, N19411, N35547, N7766, N48649, N35517
+  **13 more open cases with a clean Lean proof (approved: Z105–Z109, 291ccac5):** N7767, N19411, N35547, N7766, N48649, N35517
   (RigidRows), N19857 (CosetRowsI25 and QuotSplitRows), N44146, N44169 (QuotSplitRows.Part27), N52950 (KleinJoinRows.Part12),
   N7829 (OrbitRows.Part135), N15414, N36167 (TomographyQuotRows). Still open (Klein3Rows, need more RAM): N37218, N37219,
   N58697, N69551, N69552, N69576, N69577, N69686, N69687, N69736, N69737.
@@ -173,13 +175,10 @@ Paths are relative to the problem folder; scratch/ is git-ignored but stays on d
   Z102 C104 62 rows, Z103 C105 23, Z104 C106 2; the 3 C107 rows a correction), e81547ac (numbers). **New baseline tag
   signed-difference-sets/p2-baseline-2**: ours 19,069, none 18,592, open 3,347, Solutions 104. Transfer tests now
   Tests/Transfer.lean (its namespace still SignedDifferenceSets.Transfer.Tests: rename later?). The 13 newly cleared cases
-  are in the root but still `open` in instances.csv (await approval). The two §2 changes waiting for the import (Ma's (C),
-  the inertia citation) are not applied yet: Ma's statement also has the new p ∤ |K| question (results-lean.md) — decide
-  together.
+  are now Z105–Z109 (291ccac5). The two §2 changes waiting for the import: done (Ma 22a3f029, p ∤ |K|; inertia in §3).
 - **A5 full axiom check: done, clean** (scratch/overnight/a5/result.md; committed copy papers/P2/data/method/axioms/):
   114,731 constants (89,667 theorems) in 2,933 modules at p2-baseline-2, axioms only propext, Classical.choice, Quot.sound;
   0 sorryAx, 0 axiom/unsafe/opaque/extern/implemented_by declarations; detection tested on sorry and native_decide
   probes; source scan of all 3,045 tracked .lean files clean. Resolves the method draft's 	odo (drafts/method.tex l. 38).
 - **Overnight session finished** (A1–A5 all done). Not done (out of scope or need the user): heavy cross-table rules,
   t5 C19 rows 33,000+, Klein3Rows 12–14 (need more RAM), stage 3, all [user] items above.
-- **Next: A2 integration build, then A5 full axiom check** (after A1b).
