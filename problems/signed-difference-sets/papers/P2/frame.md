@@ -12,8 +12,8 @@ Signed difference sets in abelian groups: classical methods, new criteria, and a
 ## Main claim
 
 1. We extend the classical nonexistence theory of difference sets and weighing matrices to signed difference sets: most
-   results hold with changed hypotheses, a few fail (Hall's multiplier theorems, Ma's lemma for non-cyclic Sylow
-   subgroups), and we add new criteria.
+   results hold with changed hypotheses, a few fail (Hall's First and Second Multiplier Theorems, Johnsen's theorem on −1
+   as a multiplier), and we add new criteria.
 2. Applied to Gordon's table they decide 19,082 of the 22,459 cases left open after He and Wu, each by a Lean-checked
    proof; 3,334 remain open.
 
@@ -31,7 +31,7 @@ the classical method families, from elementary to deep; the census (§9) sieves 
 | 1 | Introduction | main claim; results table by family; one list of all new results and of the failures; Figure 3 (open cases by v); relation to He–Wu and Gordon |
 | 2 | Preliminaries | definitions; SDS beside DS, CW, PDS; the bridges (DS → SDS, CW → SDS, fold); Gordon's table and how cases are counted; ends with the carry-over principle (1–2 pages): character arguments transfer verbatim, steps needing nonnegative coefficients return only through G ∓ D at a cost |
 | 3 | Counting conditions | parity, complement bounds, forced zeros |
-| 4 | Characters and self-conjugacy | Turyn and the box, Sylow divisibility, small exponents, cube rule, Ma's lemma with its non-cyclic counterexample, the divided contraction, halving, composite moduli (split in two if too long) |
+| 4 | Characters and self-conjugacy | Turyn and the box, Sylow divisibility, small exponents, cube rule, Ma's lemma (with a remark: the (9,8,−1) set breaks the naive single-subgroup extension, consistent with Ma–Schmidt's non-cyclic form, R110), the divided contraction, halving, composite moduli (split in two if too long) |
 | 5 | A prime dividing n once | the classical results for p ∥ n, then the slice lemma with rules P, W, R (a topic of its own, not a showcase) |
 | 6 | Field descent and multipliers | Schmidt's bounds, inertia; McFarland's theorem with the failures of the multiplier theorems and of Johnsen |
 | 7 | Lines and channels | Iiams–Liebler–Smith, line tomography, Tan's channels |
@@ -52,7 +52,7 @@ counterexample), our new theorems (marked ours), what it settles (counts from th
   non-exhaustive "our search found none, but we have no proof that none exists".
 - New results sit in their family, marked as ours; known results are labelled Result with their source; the introduction
   lists all new results and all failures in one place.
-- Each failure sits next to the theorem it limits (non-cyclic Ma in §4; multiplier theorems and Johnsen in §6).
+- Each failure sits next to the theorem it limits (multiplier theorems and Johnsen in §6, with the signed analogue m | gcd(v, s) of Johnsen's gcd theorem, R110); the non-cyclic Ma example is a remark next to Ma's lemma in §4, not a failure.
 - Credit on every statement: classical DS, CW literature, earlier SDS work (He–Wu, Gordon, Tan), or ours.
 - Every number comes from the data at the baseline tag through `numbers.py`, `overview.py`, `figures.py`.
 
