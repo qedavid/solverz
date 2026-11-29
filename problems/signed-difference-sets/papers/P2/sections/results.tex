@@ -13,9 +13,9 @@ settles; a case settled by several criteria is counted once, under the one its L
 (Section~\ref{sec:tables}). The short names \emph{rule P}, \emph{rule W}, \emph{rule R}, \emph{rule Q}, \emph{rule D},
 \emph{rule E} and \emph{rule T} label rows of the tables; each is introduced with its statement.
 
-Table~\ref{tab:overview} lists the criteria with the shape of their hypotheses, the cases each settles, its example and
-its Lean name. Settling a case needs only one criterion, and many criteria reach much further: for each criterion whose test
-we could run on the whole table, Table~\ref{tab:overview} also gives its \emph{reach}, the number of the table's
+Table~\ref{tab:overview} lists the criteria in the order of the subsections, with the shape of their hypotheses, the cases
+each settles, its example and its Lean name. Settling a case needs only one criterion, and many criteria reach much
+further: for each criterion whose test we could run on the whole table, Table~\ref{tab:overview} also gives its \emph{reach}, the number of the table's
 \tableNone{} cases without a signed difference set that its test alone rules out, and how many of them no other test of the
 table rules out. The reach is computed by our scripts, not certified case by case in Lean. Each script reproduces every case
 its criterion settles in Lean (with one exception, marked) and rules out none of the \tableExists{} cases that have a signed
@@ -27,8 +27,14 @@ table ends with the tests of the criteria of Section~\ref{sec:prelim} and Append
 
 \subsection{Counting on the support}\label{sec:res-support}
 
-The simplest criteria count pairs of points by their values. For a signed difference set $D$ let $Z$ be its zero set,
-$d = v-k = |Z|$, and $k_- = (k-s)/2$ the number of $x$ with $D(x) = -1$.
+A signed difference set takes only the values $0$ and $\pm1$, and its autocorrelation is $\lambda$ at every $g\neq0$. The
+criteria of this subsection count the pairs $(x,x+g)$ by the values at their two ends. For $v$ odd and $\lambda$ even,
+parity forces the zeros to cover every difference (Theorem~\ref{thm:parity}); the nonnegativity of $1-D$ bounds the minus
+points (Theorem~\ref{thm:complement}); and for $k = v-1$ and $\lambda\equiv v-2\pmod 4$ the minus set is a partial
+difference set (Theorem~\ref{thm:pdsconverse}). They settle cases with few zeros or with large $s$ (Table~\ref{tab:overview}).
+
+For a signed difference set $D$ let $Z$ be its zero set, $d = v-k = |Z|$, and $k_- = (k-s)/2$ the number of $x$ with
+$D(x) = -1$.
 
 \begin{theorem}[support parity]\label{thm:parity} % C8
 Let $D$ be a signed difference set with parameters $(v,k,\lambda)$, $v$ odd and $\lambda$ even. Then every $g\neq 0$ is a
@@ -128,7 +134,9 @@ $\mathbb{Z}_3^2\times\mathbb{Z}_6$: $s = 30$, $k_- = 11$, $\mu' = 10$, and $110\
 
 \subsubsection*{Full weight}
 
-For $k = v-1$ the minus set determines $D$, and Theorem~\ref{thm:pds} and Remark~\ref{rem:pds} have a converse.
+For $k = v-1$ the zero set is a single point, and the minus set $E$ determines $D$; expanding $DD^{(-1)}$ gives a converse
+of Theorem~\ref{thm:pds} and Remark~\ref{rem:pds}. For $v$ odd and $\lambda\equiv v-2\pmod 4$, so that $\lambda$ is odd and
+Theorem~\ref{thm:parity} does not apply, a parity count on $E$ restricts $|E|$ (Corollary~\ref{cor:fullweight}).
 
 \begin{theorem}\label{thm:pdsconverse} % C68 (D)
 Let $D$ be a signed difference set with parameters $(v,v-1,\lambda)$ and $D(0)=0$, and $E$ the set where $D=-1$. If
@@ -173,7 +181,14 @@ type or has parameters $(243,22,1,2)$. For that sporadic case see Proposition~\r
 \subsection{A prime dividing \texorpdfstring{$n$}{n} once}\label{sec:res-slice}
 
 Our main new theorem concerns a prime $p$ with $p\mid n$ and $p^2\nmid n$, written $p\,\|\,n$, that divides $v$ exactly
-once. Every abelian group of order $pw$ with $p\nmid w$ is $\mathbb{Z}_p\times V$ with $|V| = w$. For
+once. There the classical tools give little: McFarland's multiplier theorem needs $\gcd(v,n) = 1$
+(Theorem~\ref{thm:mcfarland}), and the congruences of Turyn and Ma give nothing at $p$ unless $p^2\mid n$
+(Theorems~\ref{thm:turyn} and~\ref{thm:ma}). The idea is to cut $D$ into slices along $\mathbb{Z}_p$ and compare them in
+characteristic $p$, where $p^2\nmid n$ makes the products of their Fourier transforms vanish (Theorem~\ref{thm:slice}).
+Of its consequences, rule P excludes every case with $v = pw$ and $3\le w\le p-2$, and rules W and R restrict the slices
+for a search (Table~\ref{tab:overview}).
+
+Every abelian group of order $pw$ with $p\nmid w$ is $\mathbb{Z}_p\times V$ with $|V| = w$. For
 $a\colon\mathbb{Z}_p\times V\to\mathbb{Z}$ write $a_j = a(j,\cdot)$ for the \emph{slices} and $z_j = \sum_ya_j(y)$ for their
 sums.
 
@@ -299,6 +314,14 @@ unramified case goes back to Wilbrink~\cite{wilbrink}, Arasu~\cite{arasu-wilbrin
 slice lemma nor its consequences in print, also after reading Lander's chapter~4~\cite{lander}.
 
 \subsection{Characters of \texorpdfstring{$p$}{p}-group quotients}\label{sec:res-pgroup}
+
+On a quotient of order $p^t$ and exponent $p^J$ the character values of the contraction lie in $\mathbb{Z}[\zeta_{p^J}]$ and
+have absolute value squared $n$, so the factorization of $n$ in that ring restricts them. Fourier inversion,
+\eqref{eq:inversion} below, turns the restriction into a condition on $s$ or on the quotient: at the ramified prime $p$ a
+congruence for $s$ (Theorem~\ref{thm:sylow}); on $\mathbb{Z}_3^r$, when $n$ is a prime $\equiv1\pmod 3$ times the square of
+a product of primes $\equiv2\pmod 3$, a bound on $r$ (Theorem~\ref{thm:cube}); and on quotients of exponent $2$, $3$ or $4$
+a finite list of choices (Theorem~\ref{thm:smallexp}). The tests use only the parameters and the quotient, with no search
+over coset sums (Table~\ref{tab:overview}).
 
 Let $a$ be the contraction of a signed difference set $D$ to a quotient $H$ of order $N$. For
 every character $\psi\neq1$ of $H$ we have $\psi(a)\overline{\psi(a)} = n$ (Lemma~\ref{lem:contraction}), and orthogonality
@@ -434,6 +457,15 @@ Remark~\ref{rem:sc2}.
 
 \subsection{Field descent}\label{sec:res-descent}
 
+On a cyclic quotient $\mathbb{Z}_u$ the character values of the contraction have absolute value squared $n$, while its
+values are bounded by the fibre size $c$; Schmidt's field descent turns this into the bound $\phi(u)\,n\le uFc^2$
+(Theorem~\ref{thm:fbound}). The criteria of this subsection relate the character values at $z$ and at $tz$ for suitable $t$:
+multipliers (Theorem~\ref{thm:unram}), an element of an inertia group (Theorem~\ref{thm:inertia}), or a twist checked level
+by level (Theorem~\ref{thm:confinement}). In the first the character values become those of the restriction to a
+subgroup of order $F$, in the last the function becomes constant on the cosets of a subgroup of order $p$ outside
+$p\mathbb{Z}_u$, and Parseval or a count of pairs bounds $n$; in the inertia theorem no integer function on
+$\mathbb{Z}_{pe}$ survives at $n = p$ (Table~\ref{tab:overview}).
+
 \begin{theorem}[unramified descent]\label{thm:unram} % C27
 Let $D$ be a signed difference set with $n\neq0$, $\mathbb{Z}_u$ a quotient of $G$ with $u>1$, fibres of size $c$ and
 $\gcd(u,n) = 1$, and $u = Fd$ such that every $t = 1+Fj$ ($0\le j<d$) is prime to $u$ and congruent modulo $u$ to a power of
@@ -557,13 +589,21 @@ $t\equiv5\pmod{2^b}$ included.
 
 \subsection{Self-conjugacy and Ma's lemma}\label{sec:res-ma}
 
+When $p^2\mid n$ for a prime $p$ that is self-conjugate modulo the exponent of a quotient, or of its part prime to $p$, the
+coset sums on that quotient are congruent modulo a power of $p$: all of them by Turyn's theorem (Theorem~\ref{thm:turyn}), those along the subgroup $P$ of order $p$ by Ma's lemma
+(Theorem~\ref{thm:ma}). A signed difference set fails to exist when no coset sums meet these congruences together with
+their moments (Lemma~\ref{lem:contraction}) and the box $|a|\le c$. The criteria of this subsection test this in turn: by a
+variance bound in the box, by combining coprime moduli, by the rigid shape at $n = q^2$, by halving at $p = 2$, by dividing
+the coset sums by $p$, and by counting the cosets of $P$ on which they vary (Table~\ref{tab:overview}).
+
 Throughout this subsection $a$ is the contraction of a signed difference set $D$ with parameters $(v,k,\lambda)$ to a
 quotient $H$ of order $N$ with fibres of size $c = v/N$, so that Lemma~\ref{lem:contraction} applies.
 
 \subsubsection*{The box bound}
 
-Under the hypotheses of Theorem~\ref{thm:turyn} with $q = p^j$ the coset sums are $a(h) = t_0 + q\,y(h)$ with one residue
-$0\le t_0<q$ and integers $y(h)$. For $s'\in\{s,-s\}$ put
+The first test asks whether coset sums that are congruent modulo $q$ can have the moments of
+Lemma~\ref{lem:contraction} and still lie in the box $|a|\le c$. Under the hypotheses of Theorem~\ref{thm:turyn} with
+$q = p^j$ the coset sums are $a(h) = t_0 + q\,y(h)$ with one residue $0\le t_0<q$ and integers $y(h)$. For $s'\in\{s,-s\}$ put
 \[
   S_1 = \frac{s'-Nt_0}{q},\qquad S_2 = \frac{k+\lambda(c-1) - 2t_0s' + Nt_0^2}{q^2},
 \]
@@ -601,6 +641,9 @@ This is the argument that excludes $\mathrm{CW}(195,100)$ (Theorem~\ref{thm:cw19
 
 \subsubsection*{Rigid images}
 
+When $n = q^2$ and every prime of $q$ is self-conjugate, Turyn's theorem makes the coset sums constant modulo $q$. Their
+moments then leave a single shape, constant except at one point, and the searches start from it.
+
 \begin{theorem}[rigidity]\label{thm:rigid} % C54
 Let $a\colon H\to\mathbb{Z}$, $|H| = N\ge2$, have autocorrelation $q^2[g=0]+\mu$ with $q\neq0$ and be constant modulo $q$.
 Then $a = b + \varepsilon q[h_0]$ for some $b\in\mathbb{Z}$, $h_0\in H$ and $\varepsilon = \pm1$. In particular, if $D$ is a
@@ -627,6 +670,10 @@ characters. With a multiplier fixing a translate of the coset sums on a larger q
 fibre sums are $b+\varepsilon q[h_0]$ (Section~\ref{sec:method}) settles \lrows{RigidRows} cases.
 
 \subsubsection*{Halving}
+
+When Ma's lemma applies to $G$ itself with $p = 2$ and $b = 1$, it gives $D(x+h)\equiv D(x)\pmod 2$ for the element $h$ of
+order $2$. The contraction along $h$ then takes only the values $0$ and $\pm2$, and half of it is a signed difference set on
+$G/\langle h\rangle$, with smaller parameters.
 
 \begin{theorem}[halving; for weighing matrices: Arasu~{\cite[Thm.~4]{arasu98}}; Schmidt and Smith~{\cite[proof of Lemma~6.2]{schmidt-smith}}; {\cite[proof of Thm.~4.22]{tan}}]\label{thm:halving} % C26, C37, C74
 Let $D$ be a signed difference set on $G$ with parameters $(v,k,\lambda)$, and $h\in G$ of order $2$ with
@@ -671,8 +718,8 @@ $(36,15,6)$ is not in the table, and no criterion of Table~\ref{tab:reach} exclu
 
 \subsubsection*{The divided contraction}
 
-Below a quotient to which Ma's lemma applies, the coset sums are divisible by $p$, and the quotient by $p$ is again a
-vector with known moments.
+When Ma's lemma applies with $b\ge1$, the contraction one level down, to $H/P$, is divisible by $p$. Its quotient by $p$ is
+again a vector with known moments, and the tests ask whether such a vector exists.
 
 \begin{proposition}[the divided contraction]\label{prop:divided} % C28, C34, C36, C38, C39
 Under the hypotheses of Theorem~\ref{thm:ma} (so $p\nmid|K|$) with $b\ge1$, let $\bar a$ be the contraction of $D$ to
@@ -718,6 +765,10 @@ $8\mid 2s-(k+\lambda(2c-1))$.
 \end{proof}
 
 \subsubsection*{Coset types and blocks}
+
+The last criteria of this subsection ask on how many cosets of $P$ the coset sums can vary. Each such coset costs a fixed
+share of a total of $(p-1)\,n$, which bounds their number; at $n = p^{2a}$ a single coset varies, and it carries a fixed
+shape.
 
 \begin{remark}[coset defects; proved on paper; for $\lambda = 0$, $c = 1$, $n = p^{2r}$: Arasu and Ma~{\cite[Thm.~3.1]{arasu-ma01}}]\label{rem:defect}
 Under the hypotheses of Theorem~\ref{thm:ma}, for a coset $C = h+P$ let
@@ -770,6 +821,9 @@ itself; for signed difference sets we take it from $G\mp D$, whose coefficients 
 \begin{equation}\label{eq:complement}
   (G\mp D)(G\mp D)^{(-1)} = n + \mu' G,\qquad \mu' = v\mp 2s+\lambda .
 \end{equation}
+The point-mass lemma below takes this step once, for $n_1>v-2s+\lambda$; so the multiplier theorems of this subsection
+apply when $s$ is large. A translate of $D$ is then fixed by $t$, and the orbits of $t$ restrict $D$ further
+(Table~\ref{tab:overview}).
 
 \begin{lemma}[the point-mass lemma]\label{lem:pointmass} % C65, C92 (the positivity step)
 % Lean: General.pointmass, General.exists_multiplier_of_dvd_W (General/)
@@ -877,8 +931,9 @@ templates: fibre residues (Proposition~\ref{prop:fibreres}), the cross-link to t
 
 Every criterion so far looks at one quotient, one prime and one modulus at a time. When the Sylow $p$-subgroup is not
 cyclic, Ma's lemma applies only to its cyclic quotients, and each of them alone may admit coset sums although $G$ has no
-signed difference set. The first argument that uses all of them together is the following identity, which recovers a
-function on $\mathbb{Z}_p^r$ from its sums along hyperplanes.
+signed difference set. The criteria of this subsection use all of them together (the tomography rows of
+Table~\ref{tab:overview}). The first is the following identity, which recovers a function on $\mathbb{Z}_p^r$ from its sums
+along hyperplanes.
 
 \begin{theorem}[Iiams, Liebler and Smith~{\cite[\S2]{ils}}; Iiams~{\cite[\S2]{iiams}}]\label{thm:ils} % C40, C41, C42, C43
 Let $\pi\colon G\to Q$ be a homomorphism, $D\colon G\to\{0,\pm1\}$, and $f_1,\dots,f_N\colon Q\to\mathbb{Z}_p$ homomorphisms such
@@ -904,7 +959,7 @@ Theorem~\ref{thm:ils}, and the case $r=2$, $G = \mathbb{Z}_p^2$ also on its own.
 For $r = 2$ the forms are the $p+1$ \emph{lines} through $0$ of $\mathbb{Z}_p^2$: the line contractions $Y_0,\dots,Y_p$ of $D$
 satisfy $\sum_jY_j = s+p\,W$. Each $Y_j$ is restricted by the criteria for the cyclic quotient $\mathbb{Z}_p$, and a case dies
 when no choice of one admissible vector per line makes $\sum_jY_j-s$ divisible by $p$ with quotient in the box; we call this
-\emph{line tomography}. As a search over the line contractions it settles $\zrows{Z44}+\zrows{Z90}$ cases
+\emph{line tomography} (Figure~\ref{fig:lines}). As a search over the line contractions it settles $\zrows{Z44}+\zrows{Z90}$ cases
 (Section~\ref{sec:method}). At $n = p^2$ no search is needed.
 
 \input{figures/lines}
@@ -948,8 +1003,12 @@ Schmidt's~\cite[Thm.~3.2]{ma-schmidt}.
 
 \subsection{Channels and joins}\label{sec:res-channels}
 
-A character of a subgroup, extended to $G$, twists the contraction to the quotient by that subgroup; the twisted
-contraction is a \emph{channel}. Tan's theorem gives multipliers for channels.
+A contraction to a quotient sees only the characters of $G$ that are trivial on the kernel. A character of a subgroup,
+extended to $G$, twists the contraction to the quotient by that subgroup; the twisted contraction is a \emph{channel}, and
+it sees characters that the contraction misses; its autocorrelation is $n[g=0]$ (Remark~\ref{rem:tan}). Tan's theorem gives
+multipliers for channels. The criteria of this subsection use them to fix the shape of a contraction
+(Theorems~\ref{thm:signedam} and~\ref{thm:dichotomy}) or reassemble a contraction from several channels, the joins; a case
+dies when no shape they leave fits (Table~\ref{tab:overview}).
 
 \begin{theorem}[Tan's channel multiplier theorem~{\cite[Thm.~3.4, Lemma~3.3]{tan}}]\label{thm:tan} % C53, C77, C79, C82, C83
 Let $a$ be the contraction of a signed difference set to $\mathbb{Z}_u$, $u = p^{b+1}w$ with $p$ a prime and $b\ge0$,
@@ -1032,6 +1091,9 @@ Each case is closed by a search in the first alternative and by the box in the s
 dichotomy is ours, built on~\cite[Thm.~3.4]{tan} and Theorem~\ref{thm:mcfarland}. It settles \zrows{Z93} cases.
 
 \subsubsection*{Joins}
+
+Several channels together determine a contraction: over an elementary abelian $2$-group, Fourier inversion recovers the
+contraction from its channels, and each channel is restricted on its own.
 
 For a surjection $G\to E\times V$ with $E$ an elementary abelian $2$-group and a character $\tau$ of $E$, let $X_\tau$ be the
 contraction to $V$ twisted by $\tau$ (so $X_1$ is the contraction). Fourier inversion on $E$ gives
