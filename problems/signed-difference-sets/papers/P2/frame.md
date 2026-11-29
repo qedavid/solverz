@@ -104,3 +104,10 @@ single-subgroup form, has Ma–Schmidt's form, open for SDS; R110 wording); `cor
 To App. B: `prop:marked`, `thm:defect` (with a row in §4's reach table: 1,008 only-it), `thm:block` + `rem:defect` +
 `prop:blockB/M/Z/quot`, `thm:rulee`, `thm:edge` + `cor:edgeblocks`, `rem:sc2`, `ex:n464`, C63 (one sentence; Lean name to
 confirm).
+
+### §5 A prime dividing n once (≈ 2.5 pp; decided 2026-11-29)
+
+Classical first: `thm:modq` (Result; Pott, Lander), `thm:wilbrink` (Result; Wilbrink 1985, Arasu 1987; our proof of the
+signed form; C95 one sentence). Then ours: `thm:slice`, `cor:ruleP` + `ex:ruleP`, `cor:ruleW`, `thm:ruleR` + `ex:ruleR`,
+`rem:sliceh` (proved on paper; the Butson part credited as known, R106). To App. B: `prop:modqsplit`. Inertia stays in §6
+(method: field descent); §5 is the one section organized by hypothesis, because p ∥ n is where §4 fails.
