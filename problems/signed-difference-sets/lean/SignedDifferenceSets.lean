@@ -1793,6 +1793,7 @@ public import SignedDifferenceSets.Multipliers.CW91
 public import SignedDifferenceSets.Multipliers.N11602
 public import SignedDifferenceSets.Multipliers.N21455
 public import SignedDifferenceSets.Multipliers.N31752
+public import SignedDifferenceSets.Multipliers.Johnsen
 public import SignedDifferenceSets.RigidRows.Part07
 public import SignedDifferenceSets.RigidRows.Part08
 public import SignedDifferenceSets.RigidRows.Part09
