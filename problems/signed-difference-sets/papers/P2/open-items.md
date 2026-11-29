@@ -168,6 +168,13 @@ Paths are relative to the problem folder; scratch/ is git-ignored but stays on d
   (RigidRows), N19857 (CosetRowsI25 and QuotSplitRows), N44146, N44169 (QuotSplitRows.Part27), N52950 (KleinJoinRows.Part12),
   N7829 (OrbitRows.Part135), N15414, N36167 (TomographyQuotRows). Still open (Klein3Rows, need more RAM): N37218, N37219,
   N58697, N69551, N69552, N69576, N69577, N69686, N69687, N69736, N69737.
-- **A2 integration build: running** (scratch/overnight/a2.md): root imports incl. the 13 modules; data only for the approved
-  87 + 3; the 13 stay unchanged in instances.csv until approved.
+- **A2 integration build: done** (scratch/overnight/a2.md). 53 root imports (General/ has 9 modules, not 10), root build
+  --wfail 11,980 jobs clean; IndexQ family axiom re-check clean (261). Commits 425657c9 (Lean, 94 files), ad6e054b (data:
+  Z102 C104 62 rows, Z103 C105 23, Z104 C106 2; the 3 C107 rows a correction), e81547ac (numbers). **New baseline tag
+  signed-difference-sets/p2-baseline-2**: ours 19,069, none 18,592, open 3,347, Solutions 104. Transfer tests now
+  Tests/Transfer.lean (its namespace still SignedDifferenceSets.Transfer.Tests: rename later?). The 13 newly cleared cases
+  are in the root but still `open` in instances.csv (await approval). The two §2 changes waiting for the import (Ma's (C),
+  the inertia citation) are not applied yet: Ma's statement also has the new p ∤ |K| question (results-lean.md) — decide
+  together.
+- **A5 full axiom check: running** (scratch/overnight/a5/).
 - **Next: A2 integration build, then A5 full axiom check** (after A1b).
