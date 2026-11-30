@@ -118,3 +118,4 @@ The refuter's reports that statuses here rest on, oldest first.
 | [R112](R112.md) | cross-table pipeline (t1-t5) | SURVIVES; ~700 hits re-derived, 0 errors; many hits are corrections via published theorems (Turyn on quotients, AGZ 4.1 orbit sizes, odd-order bound); RuleT-only etc. unchecked; fold proved | 2026-11-30 |
 | [R113](R113.md) | C12, the NL family construction | SURVIVES (construction, m = 7, variant, SDS step); novelty UNCLEAR: follows in two lines from Polhill 2008 / Jedwab-Li 2021 + the union lemma, family not found stated | 2026-11-30 |
 | [R114](R114.md) | Lander case round 1 (exploration) | lemmas SURVIVE; t <= 4 not new (La Jolla table); one possibly new DS table entry (4606,1536,512); OU modest | 2026-11-30 |
+| [R115](R115.md) | N14598, N14599, N14600, N14602 (243,121,40) | SURVIVES as new Solutions; open in Gordon 0363d5b; not in print | 2026-11-30 |
