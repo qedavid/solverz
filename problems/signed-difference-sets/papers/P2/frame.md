@@ -295,3 +295,4 @@ problems). Nothing in the paper changes.
 
 Log:
 - 2026-11-30 05:38: started slot 1 Lander round 1 (Fable xhigh), slot 2 NL family (Fable xhigh), slot 3 twins (Opus xhigh). 11.5 GB free.
+- 2026-11-30 06:23: NL family done: claims an explicit construction of NL_n(n/2-2) (complement NL_n(n/2+1)) for every m >= 3, incl. the open m = 7, with an SDS (16384, 8386, 4290); hand proof + computer checks; novelty uncertain (Polhill 2008, Polhill-Davis-Smith 2013 paywalled: needs the user). Slot 2 -> refuter on it (Fable xhigh).
