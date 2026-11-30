@@ -124,3 +124,4 @@ The refuter's reports that statuses here rest on, oldest first.
 | [R118](R118.md) | ProofXiv papers A (16 Nov) and B (19 Nov) vs ours | FLAWED credit: A first on 27 Solution rows, B first on support parity and 557 rows; 0 conflicts | 2026-11-30 |
 | [R119](R119.md) | Johnson dataset v1.1 vs ours | 0 conflicts; 232 of our open rows have their (checked) sets; we first for Z1-Z45 (public GitHub), they first for ~2,300 rows of Z46-Z110; support parity public in our repo since 2026-11-06 | 2026-11-30 |
 | [R120](R120.md) | Johnson's Theorem A | SURVIVES (no Lean); sharper than our G - D repair (beta <= mu'); 15 open rows get extra multipliers | 2026-11-30 |
+| [R121](R121.md) | Masselot, Gokanakonda, 4ndrxxs vs our records | FLAWED (credit): 0 conflicts; Gokanakonda first on 2,972 rows (Z8-Z10, Z2), Masselot on 68 (Z1-Z6, Z12, Z26, Z33, parts); 4ndrxxs Lean for 21 open rows UNCLEAR (v4.36, unbuilt) | 2026-11-30 |
