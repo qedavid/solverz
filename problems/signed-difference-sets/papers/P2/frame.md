@@ -267,3 +267,17 @@ refuter passes, section by section or finer)
   and its credit wording (synthesis, partly folklore); the self-conjugacy and D^(t) conventions against the Lean definitions.
 - §3: `ex:complement` prints (9,8,1) first and (54,52,16) as the certificate case; the user chose (54,52,16) as the example (decision 41): lead with it.
 - §4: FLSS theorem number for `prop:maedge` (printed without a number); C23's credit (C23.md names Leung–Schmidt Result 2.5, which `thm:kronecker` cites for a different result: check both); the 'ours' wording of `thm:rigid` ('the form for every λ') and of the §4.3 opening; R111's 'for difference sets the hypotheses cannot hold' was rewritten as 'coefficients 0 and 1 force D = PZ, which is impossible' (check); the C63 row still cites `prop:divided`; §4 is ≈ 7 pp against ≈ 6.5.
+
+## State at the end of 2026-11-30 (resume here)
+
+- Done today: A1 (R111), A2, A3 deferred (list L), B1 (sieve), B2 (reach tables), B3 absorbed, C1 §2, C2 §3, C3 §4
+  (cab75793), table of contents (d97a6fa0).
+- Waiting for the user: read §4 (build/main.pdf pp. 8–16); then the go for C4 (§5, a prime dividing n once), Fable 5.2 as
+  for §2–§4. Rewrite rule: one section at a time, the user's go after each.
+- Cross tables (stage 2): R112 SURVIVES (data, fold, scan code; ~700 hits re-derived, 0 errors; many hits are corrections
+  via published theorems: Turyn on quotients, AGZ Thm 4.1 + orbit sizes, the odd-order CW bound). The independent Rust
+  checker `xcheck_tables` (b803ac7f) reproduces 8,551 of 9,120 old hits, no fire on any existing case, extra C29 and C91S
+  hits re-derived; ~17,800 DS hits with v > 100,000 uncompared; rule T, the halving searches, C7, C76, C89, C46 not
+  re-implemented. Scope (a §9 subsection or a separate paper) decided at C8. Not in P2 yet; nothing counts until Lean or
+  labelled computed.
+- Overnight 2026-11-30: to be chosen with the user (options listed in the conversation; none started).
