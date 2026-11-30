@@ -303,3 +303,14 @@ Log:
 - 2026-11-30 11:27: Lander round 2 (R114): lemmas survive; t <= 4 not new (La Jolla); one possibly new DS entry (4606,1536,512) in Z2 x Z7^2 x Z47; OU modest. STOPPED (no lead worth another round; all t < 2%). Tier 1 Lean done (eafe5d25). Usage limit hit ~early morning (twins agent stopped; reset 10:00). 11:26 user back: twins resumed (3 sets found: N14598, N14600, N14602 (243,121,40)); verification + Lean of the 3 sets started; queue 2 (signed Johnsen literature) started.
 - 2026-11-30 11:48: twins done: 4 sets found and Lean-certified (N14598, N14599, N14600, N14602; 0ec362da, 28f212f9; records prepared in scratch/twins-lean/records, not applied); N14830, N14831, N14833 (243,177,96): no building set exists (exhaustive), still open; N14829 was not open; NEW: proof that no SDS with n = 196 exists on C7 x C49 (settles N31881, N31995, N31890, N31908, N31956, N32046, N32097; unreviewed) -> refuter (Fable xhigh). Queue 3 signed Johnsen Lean and queue 4 fold Lean running. Credit refuter for the 4 sets next.
 - 2026-11-30 15:57: OVERNIGHT DONE (the user: no new agents). Signed Johnsen in Lean (a6785bed, C109 verified); the fold in Lean (66ea309e); Tier 3 in Lean (be373ded); twins: 4 sets Lean-certified, R115 SURVIVES, the user APPROVED them as Solutions (records prepared in scratch/twins-lean/records, NOT yet applied); C7 x C49 n = 196 nonexistence: R116 SURVIVES, claim C112, settles 7 rows once in Lean (3-6 days). Queue empty.
+
+## After the overnight session (decided with the user, 2026-11-30)
+
+- Twins: the four (243,121,40) sets approved as Solutions (Z110; records applied by an agent). They go into §8 (constructions)
+  and the §9 census.
+- C112 (no SDS with n = 196 on C7 × C49, seven rows): Lean later (3–6 days); until then a Remark "proved on paper" in §6
+  or §7 is possible, but the seven rows are not counted as settled.
+- NL family (C12): a Remark in P2 only (no separate note, no Lean for now): §8 gets the infinite family of SDS from it,
+  §9's open NL question is answered; credit exactly as R113 (Polhill 2008 Thm 2.1; Jedwab–Li 2021 Thm 6.8, Cor 6.13(i);
+  the union lemma Brouwer–Van Maldeghem 2022 §7.1.8 / van Dam 2003; the observation ours). Polhill, J. Combin. Des. 17
+  (2009) 266–282 still unread (the one place it might be stated).
