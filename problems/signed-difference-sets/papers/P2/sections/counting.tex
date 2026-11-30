@@ -4,7 +4,8 @@ A signed difference set takes only the values $0$ and $\pm1$, and its autocorrel
 criteria of this section count the pairs $(x,x+g)$ by the values at their two ends; they use no characters. For $v$ odd and
 $\lambda$ even, parity forces the zeros to cover every difference (Theorem~\ref{thm:parity}); the nonnegativity of $1-D$
 bounds the minus points (Theorem~\ref{thm:complement}). Both are ours: the first is the signed form of a classical
-condition on weighing matrices, and we found no earlier statement of the second. They settle cases with few zeros or with
+condition on weighing matrices, obtained independently in~\cite[Thm.~1]{proofxiv-b}, and we found no earlier statement of
+the second. They settle cases with few zeros or with
 large $s$; Table~\ref{tab:reach-s3}, at the end of the section, gives the cases each settles and its reach.
 
 For a signed difference set $D$ let $Z$ be its zero set, $d = v-k = |Z|$, and $k_- = (k-s)/2$ the number of $x$ with
@@ -24,20 +25,25 @@ $\lambda\equiv v-2d+u(g)\equiv 1+u(g)\pmod 2$, and $u(g)$ is odd, hence at least
 $g\neq0$ gives $d(d-1) = \sum_{g\neq0}u(g)\ge v-1$.
 \end{proof}
 
-\begin{remark}[proved on paper]\label{rem:parity}
-The proof gives more than Lean states: every $g\neq0$ is a difference of two elements of $Z$ an odd number of times, and if
+\begin{remark}\label{rem:parity} % Lean: IsSDS.odd_card_zeros_pairs, IsSDS.existsUnique_zeros_of_planar, IsSDS.zeros_autocorr
+The proof gives more: every $g\neq0$ is a difference of two elements of $Z$ an odd number of times, and if
 $d(d-1) = v-1$, then $u(g) = 1$ for every $g\neq0$, so $Z$ is a planar difference set: $1_Z$ has autocorrelation
 $(d-1)[g=0]+1$.
 \end{remark}
 
 For $\lambda=0$ this is the classical bound for weighing matrices of odd order (Wallis and
 Whiteman~\cite[\S2]{wallis-whiteman}, who credit Geramita, Geramita and Wallis; Arasu and
-Seberry~\cite[Thm.~1(iii)]{arasu-seberry}), and the parity argument is Eades' proof as given by Seberry; we found it
-stated for $\lambda\neq0$ nowhere. Its case $d=1$ is~\cite[Cor.~4.5]{he-wu}. The bound settles \lrows{ParityRows} cases.
+Seberry~\cite[Thm.~1(iii)]{arasu-seberry}), and the parity argument is Eades' proof as given by Seberry. For general
+$\lambda$ we found no statement in print before~\cite[Thm.~1]{proofxiv-b}, which obtained it independently, with the
+equality case and a Lean proof.\footnote{This criterion was posted in the project's public repository on 6~November~2026,
+and the cases it settles on 7~November~2026.} Its case $d=2$ is also~\cite[Prop.~5.1]{proofxiv-a}, its case $d=1$ in
+part~\cite[Cor.~4.5]{he-wu}. The hypothesis of~\cite{proofxiv-b}, that $v$ and $\lambda$ have opposite parities, is the
+same as ours: for $v$ even an element $g$ of order~$2$ pairs the $x$ with $x,x+g\in Z$, so $u(g)$ is even, and
+$\lambda\equiv v-2d+u(g)$ is even. The bound settles \lrows{ParityRows} cases.
 
 \begin{example}\label{ex:parity}
 There is no signed difference set with parameters $(47,41,20)$ in $\mathbb{Z}_{47}$: here $d = 6$ and $d(d-1) = 30 < 46$.
-The smallest case of the table that only this bound excludes is $(11,9,4)$ in $\mathbb{Z}_{11}$, with $d = 2$; the
+This is also the example of~\cite{proofxiv-b}. The smallest case of the table that only this bound excludes is $(11,9,4)$ in $\mathbb{Z}_{11}$, with $d = 2$; the
 database had settled it by a search.
 \end{example}
 
@@ -83,7 +89,8 @@ the zeros pair up under the multiplier orbits; it does not use $1-D$. Theorem~\r
 \begin{example}\label{ex:complement}
 There is no signed difference set with parameters $(9,8,1)$ in $\mathbb{Z}_3^2$: $s^2 = 16$; for $s = 4$ we get $k_- = 2$ and
 $\mu' = 2$, and the first bound with $E = 0$ reads $2\le 0$. This is the smallest case that only
-Theorem~\ref{thm:complement} excludes among the criteria of Table~\ref{tab:reach}; Lean settles it by a direct check. The
+Theorem~\ref{thm:complement} excludes among the criteria of Table~\ref{tab:reach}; Lean settles it by a direct check;
+\cite[Thm.~3.1]{proofxiv-a} gives another proof, through the subgroups of order~$3$, with a Lean check. The
 smallest case whose Lean certificate is the bound is $(54,52,16)$ in $\mathbb{Z}_3\times\mathbb{Z}_{18}$ and in
 $\mathbb{Z}_3^2\times\mathbb{Z}_6$: $s = 30$, $k_- = 11$, $\mu' = 10$, and $110\le 53\cdot 2$ fails.
 \end{example}

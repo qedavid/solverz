@@ -159,10 +159,17 @@ Table~\ref{tab:credits} lists every set of ours behind which we know a construct
 part. For the
 \exHeWuOther{} $(64,22,6)$ sets on the order-$64$ groups other than $\mathbb{Z}_2^6$, $\mathbb{Z}_2^2\times\mathbb{Z}_4^2$
 and $\mathbb{Z}_8^2$, which have the parameters of He and Wu's Theorem~5.3~\cite{he-wu}, a complete computer search finds
-no $(64,21,8,6)$ partial difference set in these groups (not checked in Lean), so that theorem's argument does not give
-them; for $\mathbb{Z}_4\times\mathbb{Z}_{16}$ this also follows from~\citeM[Thm.~5.6(b)]{ma94}. For all other sets we found
-neither the set nor a signed difference set with these parameters on this group in print; the searches are listed in
-the repository.
+no $(64,21,8,6)$ partial difference set in these groups (not checked in Lean; \cite[Prop.~4.5]{proofxiv-a} reports the
+same from an independent search, together with the $(64,18,2,6)$ case), so that theorem's argument does not give
+them; for $\mathbb{Z}_4\times\mathbb{Z}_{16}$ this also follows from~\citeM[Thm.~5.6(b)]{ma94}.
+% Counts: R118 (A first: N322, N329, N330, N332, N667, N670, N671, N674, N676, N677) and R119 priority-by-row.tsv
+% (Johnson first: 400 sets of Z34, Z50, Z96, Z101, Z110); to move into existence.py.
+Sets for $10$ of our cases, of orders $48$ and $64$, were posted first in~\cite{proofxiv-a} (Table~2 there), found by
+local search, and sets for $400$ more in Johnson's dataset~\cite{johnson-sds}. Theorem~\ref{thm:rdscomb}(1) gives the
+$(64,18,2)$ sets of~\cite{proofxiv-a} on six groups and its $(64,46,30)$ sets on four by construction, a uniform
+construction of the kind asked for there for the $n = 16$ families. For all other sets we found neither the set nor a
+signed difference set with these parameters on this group in print, apart from these two postings, which have further
+sets of ours found independently; the searches are listed in the repository.
 
 Gordon's repository has since been updated (2026-11-12)~\citeM{gordon-db-0363d5b}. The update decides \exGordonDecided{}
 of the cases we settle by a set (marked $^\dagger$), by his own exhaustive and multiplier searches and, for
@@ -183,7 +190,9 @@ The smallest set we found, a $(25,12,1)$ signed difference set in $\mathbb{Z}_5\
 \[
   D = \{(0,0),(1,4),(2,1),(3,0),(3,1),(3,3),(4,1),(4,3),(4,4)\}-\{(2,3),(2,4),(4,2)\},
 \]
-the first nine elements with sign $+1$ and the last three with sign $-1$; here $s = 6$ and $s^2 = 12+24$. All sets are in
+the first nine elements with sign $+1$ and the last three with sign $-1$; here $s = 6$ and $s^2 = 12+24$. Up to an affine map it is a
+signed union of four cyclotomic classes of order~$8$ in $\mathrm{GF}(25)$, three with sign $+1$ and one with sign $-1$;
+such a set was found independently in~\cite[Prop.~4.2]{proofxiv-a}. All sets are in
 the repository, one file per set (its group, parameters and signed elements), with the Lean theorem that checks it.
 
 % ---------------------------------------------------------------------------------------------------------------------
