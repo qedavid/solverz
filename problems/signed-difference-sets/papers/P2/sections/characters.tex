@@ -193,7 +193,8 @@ $u\neq0$ in $\mathbb{Z}_3^2$ some $h$ has $D(h+u)\not\equiv D(h)\pmod 3$
 (\lean{Tests.MaNonCyclic.sds981\_ma\_noncyclic\_fails}): the conclusion of Result~\ref{thm:ma} with $p = 3$, $b = 1$ and
 $H = G = \mathbb{Z}_3^2$ in place of $\mathbb{Z}_{p^j}\times K$ fails for each of the four subgroups $P$ of order $3$. In
 fact every coset of each $P$ carries two values of $D$ that are not congruent modulo $3$
-(\lean{Tests.MaNonCyclic.sds981\_not\_modEq\_on\_coset}).
+(\lean{Tests.MaNonCyclic.sds981\_not\_modEq\_on\_coset}); Figure~\ref{fig:ma-noncyclic}(a) shows this for
+$P = \langle(1,1)\rangle$.
 \end{example}
 
 \begin{remark}[the cyclic factor]\label{rem:ma-noncyclic}
@@ -215,6 +216,8 @@ such a form (\lean{Tests.MaNonCyclic.sds981\_eq\_subgroup\_sum}):
 So it rules out only the single-subgroup form. Whether the form of Ma and Schmidt, or the exponent bounds built on it, hold
 for signed difference sets is open: their proofs use $D\ge0$ (Section~\ref{sec:carryover}).
 \end{remark}
+
+\input{figures/ma-noncyclic}
 
 \subsubsection*{Further self-conjugate moduli}
 
@@ -266,12 +269,15 @@ $4\mid k-\lambda$ is the hypothesis $4\mid n$ and not a conclusion, and $k''\ge0
 $\sum_x(D(x)-D(x+g))^2 = 2k-2\lambda$ for $g\neq0$ (\lean{exists\_halves\_params}).
 \end{remark}
 
-The sources split a circulant weighing matrix as $(1+[h])Z+(1-[h])T$; the signed form with $\lambda\neq0$ is ours. A case
+The sources split a circulant weighing matrix as $(1+[h])Z+(1-[h])T$; the signed form with $\lambda\neq0$ is ours.
+Figure~\ref{fig:halving} shows the split for a set with $\lambda\neq0$. A case
 dies when the halved case has no signed difference set, or when no pair $(Z,T)$ exists (Example~\ref{ex:n464} in Appendix~\ref{app:technical}). On a quotient
 with fibres of size $c>1$ halving is the case $p = 2$ of the divided contraction below. The converse construction, doubling,
-is in Section~\ref{sec:constructions}. Together with the condition modulo $8$ (Corollary~\ref{cor:mod8}) the
+is Theorem~\ref{thm:doubling}. Together with the condition modulo $8$ (Corollary~\ref{cor:mod8}) the
 halving criteria settle
 $\zrows{Z29}+\zrows{Z37}+\zrows{Z40}+\zrows{Z69}+\zrows{Z32}$ cases.
+
+\input{figures/halving}
 
 \begin{example}\label{ex:halving}
 There is no signed difference set with parameters $(72,48,12)$ in $\mathbb{Z}_{72} = \mathbb{Z}_8\times\mathbb{Z}_9$. Here

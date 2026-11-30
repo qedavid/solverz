@@ -1,0 +1,38 @@
+% Figure: the census by family (for Section 9 or the introduction; not yet \input). Data build/fig-sieve.dat and
+% \figSieveLabels from figures.py, which reads build/sieve.tex (sieve.py) and checks the flow against build/numbers.tex.
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[count/.style={font=\scriptsize},countw/.style={font=\scriptsize,text=white},
+    countb/.style={font=\scriptsize,text=black}]
+\begin{axis}[
+    width=0.62\linewidth, height=7.6cm, % the family names to the left take the remaining width
+    xbar stacked, bar width=0.62,
+    xmin=0, xmax=25500, ymin=-0.6, ymax=9.6, y dir=reverse,
+    axis x line*=bottom, axis y line*=left, % no frame: the counts after the bars stay clear
+    ytick=data, yticklabels from table={build/fig-sieve.dat}{label},
+    xlabel={cases},
+    scaled x ticks=false,
+    xticklabel style={/pgf/number format/1000 sep={\mbox{,}}},
+    tick label style={font=\small}, label style={font=\small},
+    legend style={font=\small,at={(0.97,0.03)},anchor=south east,draw=black!30}, legend cell align=left,
+    table/col sep=tab,
+  ]
+  \addplot[fill=black!12,draw=black!70] table[y=row,x=left] {build/fig-sieve.dat};
+  \addplot[fill=black!85,draw=black] table[y=row,x=open] {build/fig-sieve.dat};
+  \addplot[fill=figBlue,draw=black!70] table[y=row,x=settled] {build/fig-sieve.dat};
+  \addplot[fill=figOrange,draw=black!70] table[y=row,x=elsewhere] {build/fig-sieve.dat};
+  % the cases of the step after the bar; where the open part ends, a coordinate for its count (drawn after the axis, as
+  % the stacked bars are drawn at its end); \edef as in figures/open.tex (fonts in styles)
+  \foreach \row/\lx/\lt/\ls/\ex/\st in \figSieveLabels {
+    \edef\figTmp{\noexpand\coordinate (sieveLeft\row) at (axis cs:\lx,\row);}\figTmp
+    \edef\figTmp{\noexpand\node[count,anchor=west] at (axis cs:\ex,\row) {$\st$};}\figTmp
+  }
+  \legend{left open, open after this paper, settled here, decided elsewhere}
+\end{axis}
+\foreach \row/\lx/\lt/\ls/\ex/\st in \figSieveLabels \node[count\ls,anchor=east] at (sieveLeft\row) {$\lt$};
+\end{tikzpicture}
+\caption{The \openAfterHeWu{} cases left open after He and Wu~\cite{he-wu}, family by family, down to the \stillOpen{} open
+after this paper. Each case we settle counts for the first family, in section order, that settles it, with the direct
+searches before the constructions; \sieveElsewhere{} were decided elsewhere.}
+\label{fig:sieve}
+\end{figure}
