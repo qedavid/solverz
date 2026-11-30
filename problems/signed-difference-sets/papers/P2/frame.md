@@ -296,3 +296,4 @@ problems). Nothing in the paper changes.
 Log:
 - 2026-11-30 05:38: started slot 1 Lander round 1 (Fable xhigh), slot 2 NL family (Fable xhigh), slot 3 twins (Opus xhigh). 11.5 GB free.
 - 2026-11-30 06:23: NL family done: claims an explicit construction of NL_n(n/2-2) (complement NL_n(n/2+1)) for every m >= 3, incl. the open m = 7, with an SDS (16384, 8386, 4290); hand proof + computer checks; novelty uncertain (Polhill 2008, Polhill-Davis-Smith 2013 paywalled: needs the user). Slot 2 -> refuter on it (Fable xhigh).
+- 2026-11-30 06:35: the user (going to sleep): NL family up to Lean only (refuter, full novelty check incl. Brouwer's SRG/two-weight tables, records C12 + m = 7 object + review), then wait; discuss tomorrow. Papers obtained: Polhill 2008, Polhill-Davis-Smith 2013, Calderbank-Kantor 1986 (F:/WIN_DATA/Downloads/New folder (150)/), passed to the NL refuter; Kohnert 2007, Dissett 2000 not obtained.
