@@ -31,7 +31,10 @@ Mann~\cite[Thm.~4.3]{baumert}; the published results for planar sets with multip
 statements.
 \end{remark}
 
-Theorem~\ref{thm:planar} settles \lrows{PlanarZerosRows} cases.
+Theorem~\ref{thm:planar} settles \lrows{PlanarZerosRows} cases. All have $v = 343$ and $d = 19$, and they were excluded
+first, by another route, in~\cite[Cor.~2]{proofxiv-b}: by Remark~\ref{rem:parity} the zero set would be a planar
+difference set of order~$18$ in an abelian group of order~$343$, and there is none. Theorem~\ref{thm:planar} is the general
+criterion.
 
 % --- full weight (the old unnumbered subsubsection "Full weight")
 
@@ -231,3 +234,30 @@ multipliers $11$ and $71$; $71x = x+70$ for odd $x$, the even elements are $\psi
 translate by $70$ for $\psi(b,a) = 20b+28a$, and $11$ fixes $70$ and $\psi(0,a)$. The search finds no $W$, which settles
 \zrows{Z104} cases. The cover comes from the multiplier $71$, as the forced zeros of Proposition~\ref{prop:forced} do; the
 function $W$ and its search we did not find in print.
+
+
+% --- Holding block of step C6 (2026-11-30): the centre dichotomy, moved verbatim from the old Section 3.8 (results.tex,
+% "Channels and joins"); its proof now cites Result thm:contracted. It goes to Appendix B.5 in step C10. thm:z3z3,
+% prop:ownership, prop:ruleD, prop:ruleT, the five joins, prop:twoadic and prop:spike are in technical.tex.
+
+\subsection*{Lines and channels: special criteria (from Section~\ref{sec:family7}; to be placed in step C10)}
+
+\begin{theorem}[the centre dichotomy]\label{thm:dichotomy} % C84
+Let $D$ be a signed difference set with $n>0$, $\psi\colon G\to\mathbb{Z}_p\times\mathbb{Z}_r$ surjective with $p\neq r$
+primes and $r\nmid n$, $a$ the contraction along $\psi$ and $a_V$ its contraction to $\mathbb{Z}_r$. Let $t$ be prime to $pr$
+with $t\equiv1\pmod p$ and $t\not\equiv1\pmod r$, in the decomposition group of every prime divisor of $n$ modulo $pr$, and
+with $t\equiv q^{f_q}\pmod r$ for every prime $q\mid n$. Then either some $z\in\mathbb{Z}_r$ has
+$a(i,tw+z) = a(i,w+z)$ for all $i$ and $w$, or $a_V$ is constant modulo $p$; in the second case $p^2\mid n$.
+\end{theorem}
+
+\begin{proof}
+Result~\ref{thm:tan} for $u = pr$ gives $a(i,tw) = a(i,w-g')+C(w)$ with $C$ independent of $i$; summing over $i$,
+$a_V(tw) = a_V(w-g')+pC(w)$. Result~\ref{thm:contracted} gives $a_V(tw) = a_V(w-g'')$. If $g' = g''$,
+then $C = 0$, and as at the end of the proof of Lemma~\ref{lem:pointmass} a translate of $a$ along $\mathbb{Z}_r$ is fixed by
+$t$, since $t-1$ is invertible modulo $r$. Otherwise $a_V(w-g')\equiv a_V(w-g'')\pmod p$ for all $w$, and $g'-g''$ generates
+$\mathbb{Z}_r$, so $a_V$ is constant modulo $p$. Then $\chi(a_V)\in p\,\mathbb{Z}[\zeta_r]$ for $\chi\neq1$, and
+$|\chi(a_V)|^2 = n$ gives $p^2\mid n$.
+\end{proof}
+
+Each case is closed by a search in the first alternative and by the box in the second (Section~\ref{sec:method}); the
+dichotomy is ours, built on~\cite[Thm.~3.4]{tan} and Result~\ref{thm:mcfarland}. It settles \zrows{Z93} cases.

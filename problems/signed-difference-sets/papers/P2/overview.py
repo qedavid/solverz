@@ -3,11 +3,12 @@
 Reframed paper (frame.md): build/reach-s3.tex ... build/reach-s7.tex (Table tab:reach-s<n>, one per family section, its
 main-text criteria, then its Appendix-B criteria) and build/families.tex (Table tab:families, the introduction's results by
 family; its "cases settled" are the sieve's macros from build/sieve.tex, SIEVE, with placeholders where it lacks one).
-Old draft, until the rewrite: build/overview.tex (tab:overview = tab:reach) and build/known.tex (tab:known).
+Old draft, until the introduction is rewritten (C11): build/known.tex (tab:known). The old single overview table
+(overview(), tab:overview = tab:reach) is no longer written (C6).
 
 Counts come from instances.csv and data/reach.tsv at the baseline tag (numbers.py); a reach test is matched by its name, its
 reference read from the working data/reach.tsv. Lean names are those appendix.py lists for the statement, each checked to be
-declared; an Example's case is read from its environment in sections/results.tex and checked against the baseline table.
+declared; an Example's case is read from its environment in the sections and checked against the baseline table.
 Rows keep the order of frame.md's section contents; every reach test and every settled case sits in exactly one row.
 """
 import csv
@@ -29,7 +30,8 @@ REF = {"thm": "Thm.", "prop": "Prop.", "cor": "Cor.", "lem": "Lemma", "rem": "Re
 RESULTS = {"lem:square", "lem:translate", "lem:contraction", "thm:pds",  # printed in the Result environment (Section 2)
            "thm:turyn", "thm:selfconjvalue", "thm:descent", "thm:ma", "cor:macomb",  # Section 4
            "thm:modq", "thm:wilbrink",  # Section 5
-           "thm:fbound", "thm:kronecker", "thm:mcfarland", "thm:contracted", "thm:exempt", "thm:partial"}  # Section 6
+           "thm:fbound", "thm:kronecker", "thm:mcfarland", "thm:contracted", "thm:exempt", "thm:partial",  # Section 6
+           "thm:ils", "thm:tan"}  # Section 7
 TIMEOUTS = "timeouts"
 OVERVIEW, KNOWN_COLS = "pprrrpp", "pppp"  # column kinds of the two tables
 NOT_IN_LEAN = "not in Lean"
@@ -38,8 +40,8 @@ KEY = re.compile(r"SDS\((\d+),(-?\d+),(-?\d+),\[([\d,]+)\]\)")
 EXAMPLE_CASE = re.compile(r"parameters \$\((\d+),(-?\d+),(-?\d+)\)\$ in \$([^$]*)\$")
 GROUP_FACTOR = re.compile(r"\\mathbb\{Z\}_\{?(\d+)\}?(?:\^\{?(\d+)\}?)?")
 LABEL = re.compile(r"\\label\{([^}]*)\}")
-LEAN_TEXT = ("preliminaries", "counting", "characters", "primeonce", "descent", "moved-from-s2", "results", "moved-to-appB", "technical")  # sections whose text may name a Lean name (lean_ok)
-LABEL_TEXT = ("preliminaries", "counting", "characters", "primeonce", "descent", "moved-from-s2", "results", "moved-to-appB", "technical", "constructions", "tables")  # sections whose labels a row may cite
+LEAN_TEXT = ("preliminaries", "counting", "characters", "primeonce", "descent", "lines", "moved-from-s2", "moved-to-appB", "technical")  # sections whose text may name a Lean name (lean_ok)
+LABEL_TEXT = ("preliminaries", "counting", "characters", "primeonce", "descent", "lines", "moved-from-s2", "moved-to-appB", "technical", "constructions", "tables")  # sections whose labels a row may cite
 
 
 @dataclass(frozen=True)
@@ -686,10 +688,12 @@ for the whole table. Example: the case of its Example, else the smallest case it
 all in Appendix~\ref{app:lean}.""")
     else:
         legend = r"Columns as in Table~\ref{tab:reach-s" + str(first) + "}."
+    # C6: counting.tex (ex:complement) still refers to the old label tab:reach; it was locked. Retarget it to the range, then drop this.
+    alias = r"\label{tab:reach}" if f.section == first and "tab:reach}" in (HERE / "sections" / "counting.tex").read_text(encoding="utf-8") else ""
     marks = (r" $^*$\,Lower bound: the scan ran out of time on a few cases." if any("$*$" in b for b in body) else "")
     return (r"""\begingroup\scriptsize\setlength{\tabcolsep}{3pt}
 \begin{longtable}{""" + cols + r"""}
-\caption{""" + f.title + r""": the criteria and their reach.}\label{tab:reach-s""" + str(f.section) + r"""}\\
+\caption{""" + f.title + r""": the criteria and their reach.}\label{tab:reach-s""" + str(f.section) + "}" + alias + r"""\\
 \toprule
 """ + head + r"""
 \midrule
@@ -769,7 +773,7 @@ def main() -> None:
     known, in_rows = appendix.declared(rows=False), appendix.declared(rows=True)
     reach = reach_rows()
     nums.BUILD.mkdir(exist_ok=True)
-    (nums.BUILD / "overview.tex").write_text(overview(rows, reach, known, in_rows), encoding="utf-8", newline="\n")
+    overview(rows, reach, known, in_rows)  # the old overview table: only its checks still run (C6)
     (nums.BUILD / "known.tex").write_text(known_table(known, in_rows), encoding="utf-8", newline="\n")
     ours = [r for r in rows if r["source"].startswith(nums.OPEN_IN_SOURCE) and r["lean"] and r["solution"]]
     check_placement(ours, reach)

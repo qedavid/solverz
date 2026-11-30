@@ -45,11 +45,11 @@ Unramified bound; Schmidt's bound & Thm.~\ref{thm:unram}, Result~\ref{thm:fbound
 Kronecker descent; Baumert & Result~\ref{thm:kronecker}, \S\ref{sec:method} & $\zrows{Z75}+\zrows{Z76}$\\
 Inertia rule; confinement and integer channels & Thms.~\ref{thm:inertia}, \ref{thm:confinement}, \ref{thm:intchannel} & $\zrows{Z77}+\zrows{Z78}$\\
 \multicolumn{3}{@{}l}{\emph{Lines and blocks}}\\
-Line tomography & Thm.~\ref{thm:ils} & $\zrows{Z44}+\zrows{Z90}$\\
+Line tomography & Result~\ref{thm:ils} & $\zrows{Z44}+\zrows{Z90}$\\
 Tomography at $n = p^2$; the $\mathbb{Z}_2$-twist & Thm.~\ref{thm:tomosq}, Result~\ref{thm:turyn} & \zrows{Z45}\\
 Line blocks; $\mathbb{Z}_3^2$ counts; ownership; rule D & Thms.~\ref{thm:lineblocks}, \ref{thm:z3z3}, Props.~\ref{prop:ownership}, \ref{prop:ruleD} & $\zrows{Z83}+\zrows{Z84}+\zrows{Z85}+\zrows{Z86}$\\
 \multicolumn{3}{@{}l}{\emph{Channels and joins}}\\
-Tan's channels; rule T; dichotomy; signed Arasu--Ma & {\raggedright Thms.~\ref{thm:tan}, \ref{thm:dichotomy}, \ref{thm:signedam}, Prop.~\ref{prop:ruleT}\par} & $\zrows{Z91}+\zrows{Z98}+\zrows{Z87}+\zrows{Z93}+\zrows{Z94}$\\
+Tan's channels; rule T; dichotomy; signed Arasu--Ma & {\raggedright Result~\ref{thm:tan}, Thms.~\ref{thm:dichotomy}, \ref{thm:signedam}, Prop.~\ref{prop:ruleT}\par} & $\zrows{Z91}+\zrows{Z98}+\zrows{Z87}+\zrows{Z93}+\zrows{Z94}$\\
 Joins & \eqref{eq:join}, Props.~\ref{prop:join2}--\ref{prop:oddfibre} & $\zrows{Z99}+\zrows{Z88}+\zrows{Z95}+\zrows{Z70}+\zrows{Z71}$\\
 Channels over a $2$-group; the spike rule & Props.~\ref{prop:twoadic}, \ref{prop:spike} & $\zrows{Z89}+\zrows{Z72}$\\
 \multicolumn{3}{@{}l}{\emph{Mod-$q$ vanishing and $p\,\|\,n$}}\\
@@ -61,13 +61,17 @@ The slice lemma: rules P, W, R & Thm.~\ref{thm:slice}, Cors.~\ref{cor:ruleP}, \r
 \endgroup
 
 Settling a case needs only one criterion, and Table~\ref{tab:settled} credits the first that did; many criteria reach much further.
-Table~\ref{tab:overview} in Section~\ref{sec:results} gives the reach of each criterion whose test we could run on the whole table.
+Tables~\ref{tab:reach-s3}--\ref{tab:reach-s7} give the \emph{reach} of each criterion whose test we could run on the whole table: the number of the table's
+\tableNone{} cases without a signed difference set that its test alone rules out, and how many of them no other test rules out. The reach is
+computed by our scripts, not certified case by case in Lean. Each script reproduces every case its criterion settles in Lean (with one
+exception, marked) and rules out none of the \tableExists{} cases that have a signed difference set; the scripts and their per-case results
+are in the repository (\texttt{papers/P2/data/reach-scan}).
 
 \subsection*{Corrections to the repository}
 
 \correctionsOpen{} cases listed as open in~\cite{gordon-db} are settled by published constructions; we give a Lean-checked set for each. One
 case listed as existing, $(475,241,120)$ in $\mathbb{Z}_{475}$, has no signed difference set: it is settled by Lean, and the repository has since
-corrected it.
+corrected it. The corrections for $(27,14,5)$ and $(27,17,8)$ in $\mathbb{Z}_3^3$ are also in~\cite[Prop.~4.6]{proofxiv-a}.
 
 \begingroup\small
 \begin{longtable}{@{}p{0.47\textwidth}p{0.47\textwidth}@{}}

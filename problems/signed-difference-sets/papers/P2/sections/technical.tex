@@ -1,6 +1,6 @@
 \section{Technical criteria}\label{app:technical}
 
-This appendix collects the criteria of Sections~\ref{sec:family3}, \ref{sec:family4}, \ref{sec:family5}, \ref{sec:family6} and~\ref{sec:results} that are certificate templates,
+This appendix collects the criteria of Sections~\ref{sec:family3}, \ref{sec:family4}, \ref{sec:family5}, \ref{sec:family6} and~\ref{sec:family7} that are certificate templates,
 that carry a hypothesis checked case by case, or that concern a single parameter set. The notation is that of these sections; the
 subsections follow its subsections. A statement of the form \emph{if no \dots\ exists, then $G$ has no signed difference
 set} is a test: the case file supplies the finite data, and Lean evaluates the test (Section~\ref{sec:method}). Where the
@@ -432,35 +432,6 @@ In this subsection $G = \mathbb{Z}_p^2\times V$, the \emph{lines} are the kernel
 $\mathbb{Z}_p^2\to\mathbb{Z}_p$, and the contraction of $D$ along such a map, a function on $\mathbb{Z}_p\times V$, has the line
 sums as its values.
 
-\begin{theorem}[line blocks]\label{thm:lineblocks} % C64
-Let $D$ be a signed difference set with $n = q^2$, $q$ an odd prime, and $G = \mathbb{Z}_q^2\times V$ with $\gcd(|V|,q) = 1$,
-$|V|\ge2$ and $q$ self-conjugate modulo $\exp V$. Then there are integers $\Delta_y$ and $\alpha_y,\beta_y\ge0$ ($y\in V$)
-with $q\Delta_y$ the sum of $D$ over $\mathbb{Z}_q^2\times\{y\}$,
-\[
-  q\mid\Delta_y+\alpha_y-\beta_y,\qquad \alpha_y+\beta_y\le q+1,\qquad \Delta_y^2+(q-1)(\alpha_y+\beta_y)\le q^2,
-\]
-$\sum_y(\alpha_y+\beta_y) = q+1$ and $k = \sum_y\bigl(\Delta_y^2+(q-1)(\alpha_y+\beta_y)\bigr)$. Moreover
-$\Delta_y = b+\varepsilon[y = y_0]$ for integers $b$, $\varepsilon = \pm1$ and some $y_0$, so $k = q^2+|V|b^2+2\varepsilon b$.
-\end{theorem}
-
-\begin{proof}
-For a line $L$ through $0$, the map $\psi_L\colon G\to(\mathbb{Z}_q^2/L)\times V\cong\mathbb{Z}_q\times V$ is as in
-Theorem~\ref{thm:block} with $r = 1$, so $Z_L = (qY_L-S_L)/q$ is $\eta_L(1_{h+P}-q[h])$ on one fibre $y$: the line is
-\emph{owned} by $y$ with sign $\eta_L$. Let $\alpha_y$, $\beta_y$ be the numbers of lines owned by $y$ with sign $+1$ and
-$-1$, and $k_y$ the number of nonzero values of $D$ on the fibre $y$; every line has one owner, so
-$\sum_y(\alpha_y+\beta_y) = q+1$. On the fibre $y$, the characters of $\mathbb{Z}_q^2$ are the trivial one, with value $q\Delta_y$, and
-$q-1$ per line, with absolute value $q$ on the owned lines and $0$ on the others; Parseval on the fibre gives
-$q^2k_y = q^2\Delta_y^2+(q-1)q^2(\alpha_y+\beta_y)$, and $k_y\le q^2$. Fourier inversion at the point $0$ of the fibre gives the congruence. The
-contraction to $V$ is $q\Delta$ with autocorrelation $q^2[g=0]+\lambda q^2$; it is constant modulo $q$ by
-Result~\ref{thm:turyn}, so Theorem~\ref{thm:rigid} gives $\Delta = b+\varepsilon[y=y_0]$, and summing $k_y$ gives $k$.
-\end{proof}
-
-The values $\pm1$ of $D$ restrict each fibre's line sums further; with these type conditions the admissible values of $k$
-form a short list, and a case whose $k$ is not on it dies. This is the Turyn--Ma method of Ma and
-Schmidt~\cite[Thm.~3.2]{ma-schmidt} in signed form; the classification and the list are ours. It settles
-\lrows{LineBlockRows} cases. Lean proves the fibre relations with the maps $\psi_L$ and the inversion identity of the case as
-hypotheses, and the form of $\Delta$ by Theorem~\ref{thm:rigid}.
-
 \begin{theorem}[coset counts on $\mathbb{Z}_3^2$]\label{thm:z3z3} % C70
 Let $G = \mathbb{Z}_3^2\times V$ with $3\nmid|V|$, $9\mid n$ and $3$ self-conjugate modulo $\exp V$. If there are no integers
 $u_1,u_2,u_3\ge0$ with $u_1+u_2+u_3\le|V|$,
@@ -506,7 +477,7 @@ over $a$ have $\sigma(y)^2\equiv1\pmod p$ on $S_j$, vanish off $S_j$ and have $\
 $g\neq0$. So the hypothesis on the sets $S$ leaves $|S_j|\le1$, and if $S_j = \{y\}$ the line sums of direction $j$ on the
 fibre $y$ are admissible. In the first case each of the $p+1$ directions has such a fibre; as $|V|<p+1$, two directions
 share one, where a line with sum $p$ meets a line with sum $-p$, which is impossible. In the second case $D = \pm1$ on a fibre
-that lies in some $S_j$, and $D$ is constant on a fibre that lies in none (Theorem~\ref{thm:ils}); so each fibre adds a
+that lies in some $S_j$, and $D$ is constant on a fibre that lies in none (Result~\ref{thm:ils}); so each fibre adds a
 multiple of $p^2$ to $k = \sum_x|D(x)|$, and $p^2\mid k$.
 \end{proof}
 
@@ -534,14 +505,14 @@ with $\sum_{i,y}(F_j(i,y)-\Delta(y))^2 = C$ (Result~\ref{thm:ma} and Result~\ref
 and on $V$); (3) the contraction of $F_j$ to $\mathbb{Z}_p$ is $b_j+\varepsilon_jpm[i = i_j]$ (Theorem~\ref{thm:rigid} on
 $\mathbb{Z}_p$), so the positions $i_y = i_j$ give $\sum_y(F_j(i_j,y)-\Delta(y)) = \varepsilon_j(p-1)m$; (4)
 $s\equiv pm\sum_{j=0}^p\varepsilon_j\pmod{p^2}$: every point off $0$ of $\mathbb{Z}_p^2$ lies on one line through $0$, so
-$\sum_j$ of the contractions of $F_j$ at $0$ is $\equiv s\pmod p$ by Theorem~\ref{thm:ils}, and (3) gives the congruence. So
+$\sum_j$ of the contractions of $F_j$ at $0$ is $\equiv s\pmod p$ by Result~\ref{thm:ils}, and (3) gives the congruence. So
 each $\varepsilon_j$ is a feasible sign; if only one sign is feasible, all $\varepsilon_j$ equal it and (4) reads
 $s\equiv\varepsilon pm(p+1)\pmod{p^2}$.
 \end{proof}
 
 The columns have finitely many types, and a knapsack over the fibres decides which signs are feasible. In a second form,
 \lean{RuleD.not\_hasSDS\_joint}, the columns of all directions at the special fibre $y_0$ are joined with
-Theorem~\ref{thm:ils} on that fibre. A third, \lean{RuleD.not\_hasSDS\_vec}, for cyclic $V$ drops the self-conjugacy of the
+Result~\ref{thm:ils} on that fibre. A third, \lean{RuleD.not\_hasSDS\_vec}, for cyclic $V$ drops the self-conjugacy of the
 primes of $m$ modulo $\exp V$, $\gcd(|V|,pm) = 1$ and $|V|\ge2$, and enumerates the vectors $\Delta$ with $|\Delta|\le p$,
 sum $\pm s/p$, square sum $(k+\lambda(p^2-1))/p^2$ and autocorrelation $\lambda$ off $0$ instead of using their rigid form. The ingredients
 are Turyn's, Ma's and Iiams--Liebler--Smith's; the rule is ours, and it settles
@@ -565,7 +536,7 @@ Then $G$ has no signed difference set with parameters $(v,k,\lambda)$.
 \end{proposition}
 
 \begin{proof}
-By Theorem~\ref{thm:tan}, $a(i,tw) = a(i,w-g')+C(w)$ for a signed difference set, so the deviations $a(i,w)-a(0,w)$ satisfy
+By Result~\ref{thm:tan}, $a(i,tw) = a(i,w-g')+C(w)$ for a signed difference set, so the deviations $a(i,w)-a(0,w)$ satisfy
 $a(i,tw)-a(0,tw) = a(i,w-g')-a(0,w-g')$. As $t\not\equiv1\pmod r$, the map $w\mapsto t(w+g')$ has a fixed point, and after a
 translation along $\mathbb{Z}_r$ the deviations are invariant under $w\mapsto tw$. Put $y = (a-a(0,\cdot))/q$; the bounds are
 $|a|\le c$, and conditions~2 and~3 are the differences of the autocorrelation of $a$ at $(0,g)$ and at $(h,g)$, in which
@@ -597,7 +568,7 @@ with parameters $(v,k,\lambda)$.
 \begin{proof}
 The fibre of $h$ is $\{x,x+u\}$, the contraction is $P(h) = D(x)+D(x+u)$ and the channel is $X(h) = \pm(D(x)-D(x+u))$; so
 $\{D(x),D(x+u)\} = \{(P\pm X)/2\}$, and the fibre holds $\max(|P|,|X|)$ nonzero values. Result~\ref{thm:mcfarland} and
-Theorem~\ref{thm:tan} put translates of $P$ and $X$ in the lists.
+Result~\ref{thm:tan} put translates of $P$ and $X$ in the lists.
 \end{proof}
 
 \begin{proposition}[join for a kernel $\mathbb{Z}_2^2$]\label{prop:join4} % C74 (K)
@@ -617,14 +588,14 @@ in the following form. Let $X_0\in L_0$ and $X_1,X_2,X_3$ be signed translates o
 the contraction and its twists by $(-1)^{\phi}$, $(-1)^{\epsilon}$ and their product. Let $\Delta_1,\Delta_2$ be translates
 of entries of a list containing a translate of every $\Delta\colon\mathbb{Z}_{4w}\to\mathbb{Z}$ with $|\Delta|\le4c$,
 $\sum\Delta = 0$, $\Delta(y+2w) = -\Delta(y)$, autocorrelation $2n([g=0]-[g=2w])$ and the relations of
-Theorem~\ref{thm:tan} (for the differences $F(y+2w)-F(y)$ of the contractions $F$ along $\phi$ and $\phi+2w\epsilon$). If no
+Result~\ref{thm:tan} (for the differences $F(y+2w)-F(y)$ of the contractions $F$ along $\phi$ and $\phi+2w\epsilon$). If no
 such choice meets the condition of Proposition~\ref{prop:join4} for $2c$ on $H$ and, for every $y\in\mathbb{Z}_{4w}$ with
 $\sigma = (-1)^y$ and the $X_\tau$ read at $y\bmod w$, has both numbers $X_0+\sigma X_1\pm(X_2+\sigma X_3)-2\Delta_1(y)\mp
 2\Delta_2(y)$ divisible by $8$ and at most $8c$ in absolute value, then $G$ has no signed difference set.
 \end{proposition}
 
 Both are~\eqref{eq:join} with $E = \mathbb{Z}_2^2$ and $\mathbb{Z}_2^3$, where $|E|\,a(e,h)$ is a multiple of $|E|$ with
-$|a|\le c$; the channels lie in the lists by Result~\ref{thm:mcfarland} and Theorem~\ref{thm:tan}. For the kernel $\mathbb{Z}_4$
+$|a|\le c$; the channels lie in the lists by Result~\ref{thm:mcfarland} and Result~\ref{thm:tan}. For the kernel $\mathbb{Z}_4$
 see Tan~\cite[Thm.~4.3]{tan26}.
 
 \begin{proposition}[the halved join]\label{prop:halvedjoin} % C98

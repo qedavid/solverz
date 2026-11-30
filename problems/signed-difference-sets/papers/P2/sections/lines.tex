@@ -1,41 +1,26 @@
-\section{New nonexistence criteria}\label{sec:results}
+\section{Lines and channels}\label{sec:family7}
 
-\input{sections/moved-from-s2} % holding file (step C1): the known results of the old Section 2, until C3-C5 place them
+Every criterion so far looks at one quotient, one prime and one modulus at a time. The criteria of this section combine
+several quotients of the same group. Section~\ref{sec:lines} takes the $p+1$ quotients of $\mathbb{Z}_p^2$ by its lines:
+the identity of Iiams, Liebler and Smith (Result~\ref{thm:ils}) recovers the contraction to $\mathbb{Z}_p^2$ from the
+contractions along the lines, so the conditions on the cyclic quotients, each of which may hold on its own, have to hold
+together. Section~\ref{sec:channels} twists a contraction by a character of a subgroup; the twisted contraction is a
+\emph{channel}. Tan's theorem (Result~\ref{thm:tan}) gives multipliers for channels, and several channels together determine
+a contraction. Both results are published, the identity for difference sets and the channel theorem for weighing matrices;
+the identity is linear in $D$ and the channel theorem is a character argument, so both hold for signed difference sets
+(Section~\ref{sec:carryover}). Ours are the use of the identity as a search over all lines, which we call line tomography,
+its closed form at $n = p^2$ (Theorem~\ref{thm:tomosq}), the line blocks (Theorem~\ref{thm:lineblocks}), the signed form of
+Arasu and Ma's theorem on the channel of order $p$ (Theorem~\ref{thm:signedam}), and the joins of several channels as
+complete tests. Table~\ref{tab:reach-s7}, at the end of the section, gives the cases each criterion settles and its reach.
 
-This section proves the criteria that are not in the literature in the form we need. The subsections follow the
-ideas; each states its general theorems with their proofs, and each main new theorem is followed by a small example:
-the smallest case of~\cite{gordon-db} that was open, that the theorem's own Lean certificate settles and that no other
-criterion of Table~\ref{tab:reach} excludes. Criteria that are certificate templates, that carry a hypothesis checked case
-by case, or that concern a single parameter set are in Appendix~\ref{app:technical}.
+\subsection{Lines on a non-cyclic Sylow subgroup}\label{sec:lines}
 
-Every numbered statement is printed in the form Lean proves (Section~\ref{sec:method}; Appendix~\ref{app:lean} gives its
-Lean name). Where we prove more on paper than Lean checks, or a published result is more general, a remark headed
-\emph{proved on paper} or \emph{proved in} says so. After each criterion we give the number of cases of~\cite{gordon-db} it
-settles; a case settled by several criteria is counted once, under the one its Lean certificate uses
-(Section~\ref{sec:tables}). The short names \emph{rule P}, \emph{rule W}, \emph{rule R}, \emph{rule Q}, \emph{rule D},
-\emph{rule E} and \emph{rule T} label rows of the tables; each is introduced with its statement.
+When the Sylow $p$-subgroup is not cyclic, Ma's lemma (Result~\ref{thm:ma}) applies only to its cyclic quotients, and each
+of them alone may admit coset sums although $G$ has no signed difference set. The criteria of this subsection use all of
+them together. The first is the following identity, which recovers a function on $\mathbb{Z}_p^r$ from its sums along
+hyperplanes.
 
-Table~\ref{tab:overview} lists the criteria in the order of the subsections, with the shape of their hypotheses, the cases
-each settles, its example and its Lean name. Settling a case needs only one criterion, and many criteria reach much
-further: for each criterion whose test we could run on the whole table, Table~\ref{tab:overview} also gives its \emph{reach}, the number of the table's
-\tableNone{} cases without a signed difference set that its test alone rules out, and how many of them no other test of the
-table rules out. The reach is computed by our scripts, not certified case by case in Lean. Each script reproduces every case
-its criterion settles in Lean (with one exception, marked) and rules out none of the \tableExists{} cases that have a signed
-difference set; the scripts and their per-case results are in the repository (\texttt{papers/P2/data/reach-scan}). The
-table ends with the tests of the criteria of Section~\ref{sec:prelim} and Appendix~\ref{app:technical}, against which
-\emph{only it} is counted too.
-
-\input{build/overview}
-
-\subsection{Lines on a non-cyclic Sylow subgroup}\label{sec:res-lines}
-
-Every criterion so far looks at one quotient, one prime and one modulus at a time. When the Sylow $p$-subgroup is not
-cyclic, Ma's lemma applies only to its cyclic quotients, and each of them alone may admit coset sums although $G$ has no
-signed difference set. The criteria of this subsection use all of them together (the tomography rows of
-Table~\ref{tab:overview}). The first is the following identity, which recovers a function on $\mathbb{Z}_p^r$ from its sums
-along hyperplanes.
-
-\begin{theorem}[Iiams, Liebler and Smith~{\cite[\S2]{ils}}; Iiams~{\cite[\S2]{iiams}}]\label{thm:ils} % C40, C41, C42, C43
+\begin{result}[Iiams, Liebler and Smith~{\cite[\S2]{ils}}; Iiams~{\cite[\S2]{iiams}}]\label{thm:ils} % C40, C41, C42, C43
 Let $\pi\colon G\to Q$ be a homomorphism, $D\colon G\to\{0,\pm1\}$, and $f_1,\dots,f_N\colon Q\to\mathbb{Z}_p$ homomorphisms such
 that every $z\in Q$ lies in the kernel of all of them or of exactly $\alpha$ of them. Let $Q_0 = \bigcap_i\ker f_i$ and, for
 $q\in Q$, $y_i(q) = \sum D(x)$ over the $x$ with $f_i(\pi(x)) = f_i(q)$ and $Z(q) = \sum D(x)$ over the $x$ with
@@ -43,7 +28,7 @@ $\pi(x)-q\in Q_0$. Then
 \[
   \sum_{i=1}^N y_i(q) = \alpha\,s + (N-\alpha)\,Z(q) \qquad (q\in Q).
 \]
-\end{theorem}
+\end{result}
 
 \begin{remark}[proved in~{\cite[\S2]{ils}}]\label{rem:ils}
 For $\pi$ onto $Q = \mathbb{Z}_p^r$ and one nonzero linear form $f$ for each line of the dual, $N = (p^r-1)/(p-1)$, every
@@ -53,7 +38,7 @@ $\mathbb{Z}_p^r$. The identity becomes Iiams, Liebler and Smith's inversion form
   p^{r-1}\,W(q) = \sum_f y_f(f(q)) - \frac{p^{r-1}-1}{p-1}\,s ,
 \]
 with $y_f$ the contraction along $f\circ\pi$. Lean has the counts of forms only as the hypothesis of
-Theorem~\ref{thm:ils}, and the case $r=2$, $G = \mathbb{Z}_p^2$ also on its own.
+Result~\ref{thm:ils}, and the case $r=2$, $G = \mathbb{Z}_p^2$ also on its own.
 \end{remark}
 
 For $r = 2$ the forms are the $p+1$ \emph{lines} through $0$ of $\mathbb{Z}_p^2$: the line contractions $Y_0,\dots,Y_p$ of $D$
@@ -79,7 +64,7 @@ $p(1-\zeta_p)\mathbb{Z}[\zeta_p]\cap\mathbb{Z} = p^2\mathbb{Z}$: $Y$ is constant
 $\sum_xY(x)^2 = pq^2+p(p-1)$, so $d = Y-q$ has $\sum d = 0$ and $\sum d^2 = p(p-1)$, and $d\equiv\delta\pmod p$ for one
 $\delta$. Writing $d = \delta+pe$, $\sum e = -\delta$ and $\sum d^2 = p^2\sum e^2-p\delta^2$, so
 $p\sum e^2-\delta^2 = p-1$ and $\delta\equiv\pm1\pmod p$, with $\sum e^2 = 1$ for $\delta = \pm1$. For $\delta = -1$ some
-entry is $q+p-1>cp$, outside the box; so $Y\equiv q+1\pmod p$ on every line. Then Theorem~\ref{thm:ils} at $0$,
+entry is $q+p-1>cp$, outside the box; so $Y\equiv q+1\pmod p$ on every line. Then Result~\ref{thm:ils} at $0$,
 $pW(0) = \sum_{j=0}^{p}Y_j(0)-s$, gives $0\equiv(p+1)(q+1)-pq\equiv q+1\pmod p$.
 \end{proof}
 
@@ -93,30 +78,58 @@ $(17,\dots,17,10)$ up to translation, which meets every condition on $\mathbb{Z}
 identity over all eight lines.
 \end{example}
 
-On $\mathbb{Z}_p^2\times V$ with the Sylow subgroup $\mathbb{Z}_p^2$ as a factor, Theorem~\ref{thm:block} for the $p+1$ line
-maps and Theorem~\ref{thm:rigid} for the contraction to $V$ give finer structure: each line is owned by one fibre of $V$.
-The criteria built on it are in Appendix~\ref{app:technical}: line blocks (Theorem~\ref{thm:lineblocks}), coset counts on
-$\mathbb{Z}_3^2$ (Theorem~\ref{thm:z3z3}), ownership (Proposition~\ref{prop:ownership}) and line signs
-(Proposition~\ref{prop:ruleD}). For difference sets the congruence of parallel line sums is McFarland's~\cite{mcfarland89}
-and Iiams, Liebler and Smith's~\cite{ils}; the Turyn--Ma method on such groups is Ma and
-Schmidt's~\cite[Thm.~3.2]{ma-schmidt}.
+On $\mathbb{Z}_p^2\times V$ with the Sylow subgroup $\mathbb{Z}_p^2$ as a factor, the block structure at $n = p^{2a}$
+(Theorem~\ref{thm:block} in Appendix~\ref{app:technical}) for the $p+1$ line maps and Theorem~\ref{thm:rigid} for the
+contraction to $V$ give finer structure: each line is owned by one fibre of $V$. At $n = q^2$ the owners determine $k$.
 
-\subsection{Channels and joins}\label{sec:res-channels}
+\begin{theorem}[line blocks]\label{thm:lineblocks} % C64
+Let $D$ be a signed difference set with $n = q^2$, $q$ an odd prime, and $G = \mathbb{Z}_q^2\times V$ with $\gcd(|V|,q) = 1$,
+$|V|\ge2$ and $q$ self-conjugate modulo $\exp V$. Then there are integers $\Delta_y$ and $\alpha_y,\beta_y\ge0$ ($y\in V$)
+with $q\Delta_y$ the sum of $D$ over $\mathbb{Z}_q^2\times\{y\}$,
+\[
+  q\mid\Delta_y+\alpha_y-\beta_y,\qquad \alpha_y+\beta_y\le q+1,\qquad \Delta_y^2+(q-1)(\alpha_y+\beta_y)\le q^2,
+\]
+$\sum_y(\alpha_y+\beta_y) = q+1$ and $k = \sum_y\bigl(\Delta_y^2+(q-1)(\alpha_y+\beta_y)\bigr)$. Moreover
+$\Delta_y = b+\varepsilon[y = y_0]$ for integers $b$, $\varepsilon = \pm1$ and some $y_0$, so $k = q^2+|V|b^2+2\varepsilon b$.
+\end{theorem}
+
+\begin{proof}
+For a line $L$ through $0$, the map $\psi_L\colon G\to(\mathbb{Z}_q^2/L)\times V\cong\mathbb{Z}_q\times V$ is as in
+Theorem~\ref{thm:block} with $r = 1$, so $Z_L = (qY_L-S_L)/q$ is $\eta_L(1_{h+P}-q[h])$ on one fibre $y$: the line is
+\emph{owned} by $y$ with sign $\eta_L$. Let $\alpha_y$, $\beta_y$ be the numbers of lines owned by $y$ with sign $+1$ and
+$-1$, and $k_y$ the number of nonzero values of $D$ on the fibre $y$; every line has one owner, so
+$\sum_y(\alpha_y+\beta_y) = q+1$. On the fibre $y$, the characters of $\mathbb{Z}_q^2$ are the trivial one, with value $q\Delta_y$, and
+$q-1$ per line, with absolute value $q$ on the owned lines and $0$ on the others; Parseval on the fibre gives
+$q^2k_y = q^2\Delta_y^2+(q-1)q^2(\alpha_y+\beta_y)$, and $k_y\le q^2$. Fourier inversion at the point $0$ of the fibre gives the congruence. The
+contraction to $V$ is $q\Delta$ with autocorrelation $q^2[g=0]+\lambda q^2$; it is constant modulo $q$ by
+Result~\ref{thm:turyn}, so Theorem~\ref{thm:rigid} gives $\Delta = b+\varepsilon[y=y_0]$, and summing $k_y$ gives $k$.
+\end{proof}
+
+The values $\pm1$ of $D$ restrict each fibre's line sums further; with these type conditions the admissible values of $k$
+form a short list, and a case whose $k$ is not on it dies. This is the Turyn--Ma method of Ma and
+Schmidt~\cite[Thm.~3.2]{ma-schmidt} in signed form; the classification and the list are ours. It settles
+\lrows{LineBlockRows} cases. Lean proves the fibre relations with the maps $\psi_L$ and the inversion identity of the case as
+hypotheses, and the form of $\Delta$ by Theorem~\ref{thm:rigid}.
+
+For difference sets the congruence of parallel line sums is McFarland's~\cite{mcfarland89} and Iiams, Liebler and
+Smith's~\cite{ils}.
+
+\subsection{Channels and joins}\label{sec:channels}
 
 A contraction to a quotient sees only the characters of $G$ that are trivial on the kernel. A character of a subgroup,
 extended to $G$, twists the contraction to the quotient by that subgroup; the twisted contraction is a \emph{channel}, and
 it sees characters that the contraction misses; its autocorrelation is $n[g=0]$ (Remark~\ref{rem:tan}). Tan's theorem gives
 multipliers for channels. The criteria of this subsection use them to fix the shape of a contraction
-(Theorems~\ref{thm:signedam} and~\ref{thm:dichotomy}) or reassemble a contraction from several channels, the joins; a case
-dies when no shape they leave fits (Table~\ref{tab:overview}).
+(Theorem~\ref{thm:signedam}) or to reassemble a contraction from several channels, the joins; a case dies when no shape they
+leave fits.
 
-\begin{theorem}[Tan's channel multiplier theorem~{\cite[Thm.~3.4, Lemma~3.3]{tan}}]\label{thm:tan} % C53, C77, C79, C82, C83
+\begin{result}[Tan's channel multiplier theorem~{\cite[Thm.~3.4, Lemma~3.3]{tan}}]\label{thm:tan} % C53, C77, C79, C82, C83
 Let $a$ be the contraction of a signed difference set to $\mathbb{Z}_u$, $u = p^{b+1}w$ with $p$ a prime and $b\ge0$,
 $n>0$, $\gcd(n,w)=1$, and $T$ a unit modulo $u$ in the decomposition group of every prime divisor of $n$ modulo $u$.
 Then there are $\varepsilon\in\{\pm1\}$, $x_0\in\mathbb{Z}_u$ and $C\colon\mathbb{Z}_u\to\mathbb{Z}$ with period $u/p$ such that
 $a(Tx) = \varepsilon\,a(x-x_0)+C(x)$ for all $x$. If $u = pr$ with $r\neq p$ a prime, $r\nmid n$ and $T\equiv1\pmod p$, one
 may take $\varepsilon = 1$ and $rx_0 = 0$.
-\end{theorem}
+\end{result}
 
 \begin{remark}[proved in~{\cite[Thm.~3.4]{tan}}]\label{rem:tan}
 Tan's theorem is stated on $G$: for $\psi\colon G\to H$ surjective with $\gcd(|H|,n)=1$, $\varepsilon\colon G\to\mathbb{Z}_{u'}$ a
@@ -124,16 +137,16 @@ homomorphism nontrivial on $\ker\psi$, $\zeta$ a primitive $u'$-th root of unity
 $X = \sum_x D(x)\,\zeta^{\varepsilon(x)}[\psi(x)]\in\mathbb{Z}[\zeta][H]$, one has $XX^{(-1)} = n$, and every $t$ satisfying
 Tan's condition on the primes of $n$ has $X^{(t)} = \pm\zeta^{e}[g]\,X$ for some $e$ and $g\in H$. A function on
 $\mathbb{Z}_u$ has period $u/p$ exactly when it vanishes under the characters whose order is divisible by $p^{b+1}$; so
-Theorem~\ref{thm:tan} says that $x\mapsto a(Tx)$ has the values $\varepsilon\chi(x_0)\chi(a)$ under those characters $\chi$,
+Result~\ref{thm:tan} says that $x\mapsto a(Tx)$ has the values $\varepsilon\chi(x_0)\chi(a)$ under those characters $\chi$,
 which for $p\nmid w$ are the characters of the channels with $u' = p^{b+1}$, $H = \mathbb{Z}_w$ and $\psi$, $\varepsilon$ the
 projections.
 \end{remark}
 
-With the channels of order $2$ and of prime-power order listed by a search, Theorem~\ref{thm:tan} settles
+With the channels of order $2$ and of prime-power order listed by a search, Result~\ref{thm:tan} settles
 $\zrows{Z91}+\zrows{Z98}$ cases (Section~\ref{sec:method}); a channel test on $\mathbb{Z}_p\times\mathbb{Z}_r$ that needs no
 list is Proposition~\ref{prop:ruleT}. On cyclic groups with $n$ a power of $p$ the channel of order $p$ has a rigid shape.
 
-\begin{theorem}[signed Arasu--Ma; for $\lambda = 0$: Arasu and Ma~{\cite[Lemma~3.2, Thm.~3.1]{arasu-ma01}}]\label{thm:signedam} % C88
+\begin{theorem}[signed Arasu--Ma; signed form of the theorem of Arasu and Ma for $\lambda = 0$, cf.~{\cite[Lemma~3.2, Thm.~3.1]{arasu-ma01}}]\label{thm:signedam} % C88
 Let $D$ be a signed difference set on $\mathbb{Z}_{pw}$, $p$ a prime with $p\nmid w$, $n = p^e$ with $n/p\equiv3\pmod4$, and
 $t\equiv1\pmod w$ a primitive root modulo $p$. Suppose every $\delta\neq0$ in the ring $\mathbb{Z}_w$ with $(p-1)\delta = 0$
 has some $x\in\mathbb{Z}_w$ with $4x = 0$ such that $x\delta$ has order $2$. Then there are
@@ -146,7 +159,7 @@ In particular, if $p\ge10$, then $\lambda\ge 2n-2w$.
 \end{theorem}
 
 \begin{proof}
-Identify $\mathbb{Z}_{pw} = \mathbb{Z}_p\times\mathbb{Z}_w$. Theorem~\ref{thm:tan} with $u = pw$ and $T = t$ gives
+Identify $\mathbb{Z}_{pw} = \mathbb{Z}_p\times\mathbb{Z}_w$. Result~\ref{thm:tan} with $u = pw$ and $T = t$ gives
 $\chi_{zt}(D) = \varepsilon\zeta^{zy}\chi_z(D)$ for the characters $\chi_z$ nontrivial on $\mathbb{Z}_p$; a translate removes
 the part of $y$ in $\{x: px = 0\}$, and a sign $-1$, or a remaining twist seen as $-1$ on a class of elements of order
 dividing $4$, would give $n = p(A^2+B^2)$ with integers $A$, $B$, which $n/p\equiv3\pmod4$ excludes; the condition on
@@ -170,26 +183,6 @@ translate that the proof gives.
 A translate of $X_0$ is fixed by $p$ (Result~\ref{thm:mcfarland} in its integer form), and a search over such $X_0$ finds
 none in \zrows{Z94} cases.
 
-\begin{theorem}[the centre dichotomy]\label{thm:dichotomy} % C84
-Let $D$ be a signed difference set with $n>0$, $\psi\colon G\to\mathbb{Z}_p\times\mathbb{Z}_r$ surjective with $p\neq r$
-primes and $r\nmid n$, $a$ the contraction along $\psi$ and $a_V$ its contraction to $\mathbb{Z}_r$. Let $t$ be prime to $pr$
-with $t\equiv1\pmod p$ and $t\not\equiv1\pmod r$, in the decomposition group of every prime divisor of $n$ modulo $pr$, and
-with $t\equiv q^{f_q}\pmod r$ for every prime $q\mid n$. Then either some $z\in\mathbb{Z}_r$ has
-$a(i,tw+z) = a(i,w+z)$ for all $i$ and $w$, or $a_V$ is constant modulo $p$; in the second case $p^2\mid n$.
-\end{theorem}
-
-\begin{proof}
-Theorem~\ref{thm:tan} for $u = pr$ gives $a(i,tw) = a(i,w-g')+C(w)$ with $C$ independent of $i$; summing over $i$,
-$a_V(tw) = a_V(w-g')+pC(w)$. The contracted form of Result~\ref{thm:mcfarland} gives $a_V(tw) = a_V(w-g'')$. If $g' = g''$,
-then $C = 0$, and as at the end of the proof of Lemma~\ref{lem:pointmass} a translate of $a$ along $\mathbb{Z}_r$ is fixed by
-$t$, since $t-1$ is invertible modulo $r$. Otherwise $a_V(w-g')\equiv a_V(w-g'')\pmod p$ for all $w$, and $g'-g''$ generates
-$\mathbb{Z}_r$, so $a_V$ is constant modulo $p$. Then $\chi(a_V)\in p\,\mathbb{Z}[\zeta_r]$ for $\chi\neq1$, and
-$|\chi(a_V)|^2 = n$ gives $p^2\mid n$.
-\end{proof}
-
-Each case is closed by a search in the first alternative and by the box in the second (Section~\ref{sec:method}); the
-dichotomy is ours, built on~\cite[Thm.~3.4]{tan} and Result~\ref{thm:mcfarland}. It settles \zrows{Z93} cases.
-
 \subsubsection*{Joins}
 
 Several channels together determine a contraction: over an elementary abelian $2$-group, Fourier inversion recovers the
@@ -204,9 +197,21 @@ where $a$ is the contraction to $E\times V$, and each $X_\tau$ with $\tau\neq1$ 
 $\gcd(|V|,n) = 1$, Tan's theorem fixes a translate of each $X_\tau$ by the multipliers, and Result~\ref{thm:mcfarland} fixes
 one of $X_1$. Each $X_\tau$ then lies in a finite list, and a case dies when no choice from the lists, with independent
 translates, satisfies~\eqref{eq:join} with $|a|\le c$. This \emph{join} is Iiams, Liebler and Smith's inversion
-(Theorem~\ref{thm:ils}) with Tan's channels; we use it in five forms, stated in
-Propositions~\ref{prop:join2}--\ref{prop:oddfibre}, all ours as complete tests. Two further criteria on $2$-groups and on
-$\mathbb{Z}_2\times V$ are Propositions~\ref{prop:twoadic} and~\ref{prop:spike}, and the split of the mod-$q$ vanishing of
-Result~\ref{thm:modq} into exact relations is Proposition~\ref{prop:modqsplit}.
+(Result~\ref{thm:ils}) with Tan's channels; we use it in five forms, stated in
+Propositions~\ref{prop:join2}--\ref{prop:oddfibre} of Appendix~\ref{app:technical}, all ours as complete tests.
 
-\input{figures/open} % the totals before and after; may move to the introduction
+\subsection*{The reach of the line and channel criteria}
+
+Table~\ref{tab:reach-s7} lists the criteria of this section and, in its lower block, the special criteria of this family,
+which are in Appendix~\ref{app:technical}. On the lines of $\mathbb{Z}_p^2\times V$: a count of the fibres of
+$\mathbb{Z}_3^2\times V$ by their sums (Theorem~\ref{thm:z3z3}), a pigeonhole on the fibres that own the lines (ownership,
+Proposition~\ref{prop:ownership}), and the signs of the lines (rule D, Proposition~\ref{prop:ruleD}). On the channels of a
+quotient $\mathbb{Z}_p\times\mathbb{Z}_r$: the centre dichotomy (Theorem~\ref{thm:dichotomy}), by which a translate of the
+contraction is fixed by a multiplier of its channels or its contraction to $\mathbb{Z}_r$ is constant modulo $p$, and rule T
+(Proposition~\ref{prop:ruleT}), a test that needs no list of channels. The five joins are those for a kernel of order $2$
+(Proposition~\ref{prop:join2}), for a kernel $\mathbb{Z}_2^2$ (Proposition~\ref{prop:join4}) and for kernels of order $8$
+(Proposition~\ref{prop:join8}), the halved join (Proposition~\ref{prop:halvedjoin}) and the odd-fibre split
+(Proposition~\ref{prop:oddfibre}). Two further criteria concern the channels over a $2$-group
+(Proposition~\ref{prop:twoadic}) and the groups $\mathbb{Z}_2\times V$ (the spike rule, Proposition~\ref{prop:spike}).
+
+\input{build/reach-s7}
