@@ -1,10 +1,10 @@
-"""Writes the criteria tables. latexmk runs it after numbers.py.
+"""Writes the criteria tables. latexmk runs it after sieve.py.
 
-Reframed paper (frame.md): build/reach-s3.tex ... build/reach-s7.tex (Table tab:reach-s<n>, one per family section, its
-main-text criteria, then its Appendix-B criteria) and build/families.tex (Table tab:families, the introduction's results by
-family; its "cases settled" are the sieve's macros from build/sieve.tex, SIEVE, with placeholders where it lacks one).
+build/reach.tex (Table tab:reach, Appendix D: every family's criteria, main text then Appendix B, the direct searches and
+the constructions, with the cases the sieve credits to each row, read from data/sieve.tsv) and build/families.tex (Table
+tab:families, the introduction's results by family; its "cases settled" are the sieve's macros from build/sieve.tex).
 Old draft, until the introduction is rewritten (C11): build/known.tex (tab:known). The old single overview table
-(overview(), tab:overview = tab:reach) is no longer written (C6).
+(overview()) is no longer written (C6), nor are the per-section reach tables (C8, decision D2).
 
 Counts come from instances.csv and data/reach.tsv at the baseline tag (numbers.py); a reach test is matched by its name, its
 reference read from the working data/reach.tsv. Lean names are those appendix.py lists for the statement, each checked to be
@@ -26,7 +26,7 @@ nums = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(nums)
 
 REACH = "papers/P2/data/reach.tsv"  # relative to the problem folder, as at the baseline
-REF = {"thm": "Thm.", "prop": "Prop.", "cor": "Cor.", "lem": "Lemma", "rem": "Rem.", "ex": "Ex.", "sec": r"\S"}
+REF = {"thm": "Thm.", "prop": "Prop.", "cor": "Cor.", "lem": "Lemma", "rem": "Rem.", "ex": "Ex.", "sec": r"\S", "app": "App."}
 RESULTS = {"lem:square", "lem:translate", "lem:contraction", "thm:pds",  # printed in the Result environment (Section 2)
            "thm:turyn", "thm:selfconjvalue", "thm:descent", "thm:ma", "cor:macomb",  # Section 4
            "thm:modq", "thm:wilbrink",  # Section 5
@@ -41,7 +41,7 @@ EXAMPLE_CASE = re.compile(r"parameters \$\((\d+),(-?\d+),(-?\d+)\)\$ in \$([^$]*
 GROUP_FACTOR = re.compile(r"\\mathbb\{Z\}_\{?(\d+)\}?(?:\^\{?(\d+)\}?)?")
 LABEL = re.compile(r"\\label\{([^}]*)\}")
 LEAN_TEXT = ("preliminaries", "counting", "characters", "primeonce", "descent", "lines", "constructions", "moved-from-s2", "moved-to-appB", "technical")  # sections whose text may name a Lean name (lean_ok)
-LABEL_TEXT = ("preliminaries", "counting", "characters", "primeonce", "descent", "lines", "moved-from-s2", "moved-to-appB", "technical", "constructions", "tables")  # sections whose labels a row may cite
+LABEL_TEXT = ("preliminaries", "counting", "characters", "primeonce", "descent", "lines", "moved-from-s2", "moved-to-appB", "technical", "constructions", "census", "data")  # sections whose labels a row may cite
 
 
 @dataclass(frozen=True)
@@ -635,63 +635,141 @@ def paper_labels() -> set[str]:
     return {m for s in LABEL_TEXT for m in LABEL.findall((HERE / "sections" / f"{s}.tex").read_text(encoding="utf-8"))}
 
 
-def reach_inputs() -> set[int]:
-    """The family sections whose reach table the paper inputs."""
-    text = "".join(p.read_text(encoding="utf-8") for p in (HERE / "sections").glob("*.tex"))
-    return {int(n) for n in re.findall(r"\\input\{build/reach-s(\d+)\}", text)}
+SIEVE_TSV = HERE / "data" / "sieve.tsv"  # sieve.py's output: per case its credited family and criterion
+SIEVE_BASIS_SCAN = "scan"  # sieve.py's Basis.SCAN: credited to a scan of an earlier family than its Lean proof's
+SEARCH_SECTION = "C"  # sieve.py's FAMILY_SECTION of the direct searches
+REACH_COLS = "pprrrrpp"  # the combined table's column kinds
+NO_TEST = "---"
+PER_CASE = "per case"
+# Sieve criteria whose cases the sieve counts in another family than the row that holds their Lean certificate: the
+# Z2-twist (C45; 2 cases, Lean module TwistSelfConjRows, in the Turyn row) is counted with thm:tomosq in Section 7.
+SIEVE_ROW = {"twist": "Tomography at $n = p^2$"}
+SETS_FOUND = ("Z3", "Z4", "Z5", "Z6", "Z7", "Z12", "Z13", "Z20", "Z34", "Z49", "Z50", "Z96", "Z101", "Z110")
+
+# Rows of the combined table beyond the families' own: Baumert's search (the sieve counts it in Section 6), the direct
+# searches of Appendix C and the constructions of Section 8. None has a reach test.
+EXTRA_MAIN = {
+    6: (crit("Baumert's spectral search", "app:searches",
+             r"$G$ cyclic: existence decided level by level over the divisors of $v$; a search",
+             ("Z76",), ("not_hasSDS_of_cycSearch",), claims=("C52",)),),
+}
+SEARCH_ROWS = (
+    crit("Exhaustion", "app:searches", r"all sign patterns on $G$", ("Z1",)),
+    crit("Contraction, then a search", "lem:contraction", r"coset sums on a quotient; a search", ("Z2", "Z26", "Z41")),
+    crit("Contraction, then a lift", "lem:contraction", r"coset sums on a quotient, lifted coset by coset", ("Z33",),
+         ("not_hasSDS_of_lift",), claims=("C103",)),
+)
+CONSTRUCTION_ROWS = (
+    crit("Partial difference sets", "ex:pds", r"$P = P^{(-1)}$, $0\notin P$, $\lambda_P-\mu_P = 2$: the set $P-[0]$",
+         ("Z14",), ("IsPDS.isSDS_minusZero",)),
+    crit("Affine $R-N$", "thm:rdsminus", r"an affine relative difference set $R$, $q = (n+1)^2$", ("Z21",),
+         ("IsRDS.isSDS_rMinusN_affine_sq",)),
+    crit("Signed combinations of a relative difference set", "thm:rdscomb", r"$R$ semiregular or affine", ("Z23",),
+         ("isSDS_rMinusN_semiregular",), claims=("C30",)),
+    crit("The sets found", "sec:setsfound", r"a set, checked directly", SETS_FOUND),
+)
 
 
-def reach_table(f: Family, ours: list[dict], rows: list[dict], reach: dict[str, dict], known: set[str], in_rows: set[str],
-                labels: set[str]) -> str:
+def sieve_credits(ours: list[dict], crits: list[Criterion]) -> dict[str, int]:
+    """Cases the sieve (data/sieve.tsv) credits to each row of the combined table, by the row's name. A case credited to
+    the criterion of its own Lean proof goes to the row that holds it; one credited to a scan of an earlier family goes
+    to the row that holds the cases of that criterion, which must be a single row."""
+    with SIEVE_TSV.open(encoding="utf-8", newline="") as f:
+        sieved = {r["id"]: r for r in csv.DictReader(f, delimiter="\t")}
+    assert set(sieved) == {r["id"] for r in ours}, "data/sieve.tsv does not list exactly our cases: run sieve.py first"
+    row_of: dict[str, str] = {}
+    for c in crits:
+        for r in credited(c, ours):
+            assert r["id"] not in row_of, (c.name, r["id"], row_of.get(r["id"]))
+            row_of[r["id"]] = c.name
+    assert set(row_of) == set(sieved), sorted(set(sieved) - set(row_of))[:5]
+    rows_of_key: dict[str, set[str]] = {}
+    for i, s in sieved.items():
+        rows_of_key.setdefault(s["lean_criterion"], set()).add(row_of[i])
+    out: dict[str, int] = {c.name: 0 for c in crits}
+    for i, s in sieved.items():
+        if s["basis"] == SIEVE_BASIS_SCAN:
+            (name,) = rows_of_key[s["criterion"]]
+        else:
+            assert s["criterion"] == s["lean_criterion"], i
+            name = SIEVE_ROW.get(s["criterion"], row_of[i])
+        out[name] += 1
+    return out
+
+
+def sieve_family_counts() -> dict[str, int]:
+    """Cases per sieve family (data/sieve.tsv's `family`: a section number, or C for the direct searches)."""
+    with SIEVE_TSV.open(encoding="utf-8", newline="") as f:
+        out: dict[str, int] = {}
+        for r in csv.DictReader(f, delimiter="\t"):
+            out[r["family"]] = out.get(r["family"], 0) + 1
+    return out
+
+
+def reach_table_all(ours: list[dict], rows: list[dict], reach: dict[str, dict], known: set[str], in_rows: set[str],
+                    labels: set[str]) -> str:
+    """The combined table tab:reach (decision D2): every family's criteria, then the direct searches and the
+    constructions, with the cases the sieve credits to each row."""
+    blocks: list[tuple[str, str, tuple[Criterion, ...], tuple[Criterion, ...]]] = []  # sieve family, heading, main, appendix
+    for f in FAMILIES:
+        if f.main or f.appendix:
+            blocks.append((str(f.section), rf"\S\ref{{sec:family{f.section}}} {f.title}",
+                           f.main + EXTRA_MAIN.get(f.section, ()), f.appendix))
+    blocks.append((SEARCH_SECTION, r"Appendix~\ref{app:data}: direct search", SEARCH_ROWS, ()))
+    blocks.append(("8", r"\S\ref{sec:family8} Constructions", CONSTRUCTION_ROWS, ()))
+    crits = [c for _, _, main, app in blocks for c in (*main, *app)]
+    assert len({c.name for c in crits}) == len(crits)
+    credit, per_family = sieve_credits(ours, crits), sieve_family_counts()
+    assert sum(credit.values()) == len(ours)
+    extra = {c.name for cs in (*EXTRA_MAIN.values(), SEARCH_ROWS, CONSTRUCTION_ROWS) for c in cs}
+    width = len(REACH_COLS)
     body, notes = [], []
-    for block, crits in (("main", f.main), ("appendix", f.appendix)):
-        if block == "appendix":
-            body.append(r"\midrule" + "\n" + r"\multicolumn{7}{@{}l}{\emph{In Appendix~\ref{app:technical}}}\\")
-        for c in crits:
-            assert c.label in labels or c.label in PLANNED, (c.name, c.label, "no such label")
-            mine = credited(c, ours)
-            assert mine, c.name
-            inline = [t for t in c.tests if t.sub is None]
-            assert len(inline) <= 1 and (not inline or len(c.tests) == 1), c.name
-            cells = reach_cells(reach[inline[0].name], notes) if inline else ["", ""] if c.tests else ["---", "---"]
-            example = lean = ""
-            if block == "main":
-                lean_ok(c.lean_label or c.label, c.lean, c.claims, known, in_rows)
-                assert c.lean, c.name
-                if c.example:
-                    example = tex_case(*example_case(c.example, rows)) + r" (Ex.~\ref{" + c.example + "})"
+    for n, (family, heading, main, app) in enumerate(blocks):
+        total = sum(credit[c.name] for c in (*main, *app))
+        assert total == per_family[family], (heading, total, per_family[family])
+        body.append((r"\midrule" + "\n" if n else "") + r"\multicolumn{3}{@{}l}{\textbf{" + heading + r"}} & \textbf{"
+                    + nums.fmt(total) + r"} & \multicolumn{" + str(width - 4) + r"}{l@{}}{}\\")
+        for block, cs in (("main", main), ("appendix", app)):
+            if block == "appendix" and cs:
+                body.append(rf"\multicolumn{{{width}}}{{@{{}}l}}{{\quad\emph{{In Appendix~\ref{{app:technical}}}}}}\\")
+            for c in cs:
+                assert c.label in labels, (c.name, c.label, "no such label")
+                mine = credited(c, ours)
+                assert mine, c.name
+                inline = [t for t in c.tests if t.sub is None]
+                assert len(inline) <= 1 and (not inline or len(c.tests) == 1), c.name
+                cells = reach_cells(reach[inline[0].name], notes) if inline else ["", ""] if c.tests else [NO_TEST, NO_TEST]
+                example = lean = ""
+                if block == "main":
+                    if c.lean:
+                        lean_ok(c.lean_label or c.label, c.lean, c.claims, known, in_rows)
+                        lean = ", ".join(tex_lean(x) for x in c.lean)
+                    else:
+                        assert c.name in extra, (c.name, "a main row needs its Lean name")
+                        lean = PER_CASE
+                    if c.example:
+                        example = tex_case(*example_case(c.example, rows)) + r" (Ex.~\ref{" + c.example + "})"
+                    else:
+                        example = tex_case(*min(parse_key(r["key"]) for r in mine))
                 else:
-                    example = tex_case(*min(parse_key(r["key"]) for r in mine))
-                lean = ", ".join(tex_lean(n) for n in c.lean)
-            else:
-                assert not c.lean and not c.example, (c.name, "Example and Lean name only for main rows")
-            name = f"{c.name}, {ref(c.label)}" if c.label in labels else c.name  # a PLANNED label: no \ref yet
-            body.append(tex_row([name, c.hypothesis, nums.fmt(len(mine)), *cells, example, lean],
-                                OVERVIEW))
-            body += [tex_row([r"\quad " + t.sub, "", "", *reach_cells(reach[t.name], notes), "", ""], OVERVIEW)
-                     for t in c.tests if t.sub]
-    head = r"Criterion & Hypothesis & Settled & Reach & Only it & Example & Lean name\\"
-    cols = r"@{}p{0.15\textwidth}p{0.235\textwidth}rrrp{0.16\textwidth}p{0.17\textwidth}@{}"
-    first = FAMILIES[0].section
-    tabled = [g.section for g in FAMILIES if g.main or g.appendix]
-    if set(tabled) <= reach_inputs():
-        tests = rf"Tables~\ref{{tab:reach-s{tabled[0]}}}--\ref{{tab:reach-s{tabled[-1]}}}"
-    else:  # until the rewrite inputs every reach table: the old overview table lists the same tests
-        tests = r"Table~\ref{tab:reach}"
-    if f.section == first:
-        legend = (r"""Settled: the cases whose Lean certificate is this criterion's (each case counted once,
-Section~\ref{sec:tables}). Reach: the cases without a set that its test alone rules out; Only it: those that no other test of
-""" + tests + r""" rules out; both computed, not Lean-certified; ---: the test is a search too slow
-for the whole table. Example: the case of its Example, else the smallest case it settles. Lean name: the general form first;
-all in Appendix~\ref{app:lean}.""")
-    else:
-        legend = r"Columns as in Table~\ref{tab:reach-s" + str(first) + "}."
-    # C6: counting.tex (ex:complement) still refers to the old label tab:reach; it was locked. Retarget it to the range, then drop this.
-    alias = r"\label{tab:reach}" if f.section == first and "tab:reach}" in (HERE / "sections" / "counting.tex").read_text(encoding="utf-8") else ""
+                    assert not c.lean and not c.example, (c.name, "Example and Lean name only for main rows")
+                body.append(tex_row([f"{c.name}, {ref(c.label)}", c.hypothesis, nums.fmt(len(mine)),
+                                     nums.fmt(credit[c.name]), *cells, example, lean], REACH_COLS))
+                body += [tex_row([r"\quad " + t.sub, "", "", "", *reach_cells(reach[t.name], notes), "", ""], REACH_COLS)
+                         for t in c.tests if t.sub]
+    head = r"Criterion & Hypothesis & Settled & Credited & Reach & Only it & Example & Lean name\\"
+    cols = r"@{}p{0.15\textwidth}p{0.21\textwidth}rrrrp{0.15\textwidth}p{0.17\textwidth}@{}"
+    legend = (r"""Settled: the cases whose Lean certificate is this criterion's. Credited: the cases the sieve of
+Section~\ref{sec:census} gives it, each case we settle counted once, for the first family in section order that settles it
+and there for the criterion of its certificate or, if the family is an earlier one, for the first criterion whose test
+rules it out; in bold, the family's total. Reach: the cases without a set that its test alone rules out; Only it: those
+that no other test of the table rules out; both computed, not checked in Lean; """ + NO_TEST + r""": no test that runs on
+the whole table (a search, or a set). Example: the case of its Example, else the smallest case it settles. Lean name: the
+general form first; all in Appendix~\ref{app:lean}; """ + PER_CASE + r""": one theorem for each case.""")
     marks = (r" $^*$\,Lower bound: the scan ran out of time on a few cases." if any("$*$" in b for b in body) else "")
     return (r"""\begingroup\scriptsize\setlength{\tabcolsep}{3pt}
 \begin{longtable}{""" + cols + r"""}
-\caption{""" + f.title + r""": the criteria and their reach.}\label{tab:reach-s""" + str(f.section) + "}" + alias + r"""\\
+\caption{The criteria by family: the cases each settles, the cases the sieve credits to it, and its reach.}\label{tab:reach}\\
 \toprule
 """ + head + r"""
 \midrule
@@ -702,7 +780,7 @@ all in Appendix~\ref{app:lean}.""")
 \endhead
 """ + "\n".join(body) + r"""
 \bottomrule
-\multicolumn{7}{@{}p{\textwidth}@{}}{""" + legend + marks + "".join(" " + n for n in dict.fromkeys(notes)) + r"""}
+\multicolumn{""" + str(width) + r"""}{@{}p{\textwidth}@{}}{""" + legend + marks + "".join(" " + x for x in dict.fromkeys(notes)) + r"""}
 \end{longtable}
 \endgroup
 """)
@@ -776,13 +854,12 @@ def main() -> None:
     ours = [r for r in rows if r["source"].startswith(nums.OPEN_IN_SOURCE) and r["lean"] and r["solution"]]
     check_placement(ours, reach)
     labels = paper_labels()
-    for f in FAMILIES:
-        if f.main or f.appendix:
-            (nums.BUILD / f"reach-s{f.section}.tex").write_text(reach_table(f, ours, rows, reach, known, in_rows, labels),
-                                                                encoding="utf-8", newline="\n")
+    (nums.BUILD / "reach.tex").write_text(reach_table_all(ours, rows, reach, known, in_rows, labels), encoding="utf-8",
+                                          newline="\n")
     (nums.BUILD / "families.tex").write_text(families_table(labels), encoding="utf-8", newline="\n")
     print(len(CRITERIA), "criteria;", len(KNOWN), "known results;",
-          sum(len(f.main) + len(f.appendix) for f in FAMILIES), "rows in", sum(bool(f.main) for f in FAMILIES), "reach tables")
+          sum(len(f.main) + len(f.appendix) for f in FAMILIES) + sum(map(len, EXTRA_MAIN.values())) + len(SEARCH_ROWS)
+          + len(CONSTRUCTION_ROWS), "rows in the reach table")
 
 
 if __name__ == "__main__":

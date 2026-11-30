@@ -1,0 +1,552 @@
+% Section 9 (frame.md; rewrite step C8; plan drafts/s9-outline.md with decisions D1-D12). Replaces tables.tex and open.tex.
+% Every number is a macro: numbers.py, sieve.py, census.py (build/census.tex, tab-smallest-open.tex), opencases.py
+% (build/numbers_open.tex), existence.py, data/crosstables/crosstables.py (\xt{...}).
+% Labels sec:tables and sec:open are kept for the introduction until C11 rewrites it.
+\section{Census and open cases}\label{sec:census}\label{sec:tables}
+
+We now apply the criteria and constructions of Sections~\ref{sec:family3}--\ref{sec:family8} to Gordon's table.
+Section~\ref{sec:census-table} counts what they settle, family by family, lists the corrections to the table and
+compares our results with every other public source we know. Section~\ref{sec:open} describes the cases that remain
+open, and Section~\ref{sec:beyond} applies the criteria to other tables.
+
+\subsection{The census}\label{sec:census-table}
+
+\subsubsection*{Gordon's table}
+Signed difference sets were introduced by Gordon~\cite{gordon}, whose La Jolla Signed Difference Set
+Repository~\cite{gordon-db} records, for each parameter set $(v,k,\lambda)$ in its range and each abelian group of
+order $v$, that a signed difference set exists, that none exists, or that the question is open. A \emph{case} is a
+parameter set together with one group, given by its invariant factors; all counts in this paper are counts of cases, not
+of parameter sets. We count from version~1.2 of the repository (file \texttt{sds.json} at commit \texttt{e3bf810},
+24 April 2026). It has \tableRows{} cases with $\tableVmin\le v\le\tableVmax$ and $\lambda$ between \tableLamMin{} and
+\tableLamMax; \sourceOpen{} of them are listed as open and \sourceNo{} as having no signed difference set, and the
+others have one. He and Wu~\cite{he-wu} settled \heWuSettled{} of the open cases with four general obstructions and three
+constructions (the count is ours: the cases of version~1.2 that their results decide). This leaves \openAfterHeWu{}
+cases, which we call \emph{open after He and Wu}; they are the cases this paper starts from. Version~2.0 of the
+repository (commit \texttt{0363d5b}, 12 November 2026)~\cite{gordon-db-0363d5b} includes He and Wu's results and
+Gordon's own searches and constructions, and lists \gordonVtwoOpen{} cases as open.
+
+Three normalizations are used throughout. We take $s = \sum_xD(x)\ge0$, replacing $D$ by $-D$; we may replace $D$ by a
+translate (Result~\ref{lem:translate}); and a group is given by its invariant factors, so that the group
+$\mathbb{Z}_5\times\mathbb{Z}_{95}$ of version~1.2 and the group $\mathbb{Z}_5^2\times\mathbb{Z}_{19}$ of version~2.0
+are the same case. How a case becomes a Lean statement is described in Section~\ref{sec:method}.
+
+\subsubsection*{How to attack a case}
+Each case that we settle is credited once, to the first method family, in the order of the sections, that settles it:
+a family settles a case if the Lean certificate of the case belongs to it, or if the complete test of one of its
+criteria rules the case out. The direct searches of Appendix~\ref{app:data} come after Section~\ref{sec:family7}, and a
+case with a set goes to Section~\ref{sec:family8}. Figure~\ref{fig:sieve} shows the result. It can be read as a procedure
+for a given case $(v,k,\lambda)$ in $G$, with $n = k-\lambda$: the tests are ordered from cheap to expensive, and one
+stops at the first that decides. For each family we give the cases credited to it, its \emph{reach} (the cases we
+settle that it settles wherever it stands in the order) and the cases that no other family reaches.
+
+\begin{enumerate}
+\item \emph{Counting} (Section~\ref{sec:family3}). The tests use only the parameters and the number of zeros: the
+  support parity for $v$ odd and $\lambda$ even, and the complement bounds for large $s$. Credited: \sieveCounting;
+  reach \sieveReachCounting; only this family: \sieveOnlyCounting.
+\item \emph{Characters and self-conjugacy} (Section~\ref{sec:family4}). One looks for a quotient $H$ of $G$ and a prime
+  $p$ with $p^2\mid n$ that is self-conjugate modulo $\exp H$ (Turyn's congruence and the box), for a cyclic Sylow
+  $p$-subgroup (Ma's lemma, halving), or for a quotient that is a $p$-group. The tests are arithmetic on the coset
+  sums, at most a short search. Credited: \sieveCharacters; reach \sieveReachCharacters; only this family:
+  \sieveOnlyCharacters.
+\item \emph{A prime dividing $n$ once} (Section~\ref{sec:family5}). Here the tests of the previous step say nothing;
+  Wilbrink's theorem and the slice lemma with its rules apply. Credited: \sievePrimeOnce; reach \sieveReachPrimeOnce;
+  only this family: \sieveOnlyPrimeOnce.
+\item \emph{Field descent and multipliers} (Section~\ref{sec:family6}). Field descent bounds $n$ on a cyclic
+  quotient; where $\gcd(v,n) = 1$, or $\gcd(|H|,n) = 1$ on a quotient $H$, a multiplier theorem fixes a translate, and a
+  search over the orbits of the multipliers decides. These are the most expensive of the general tests. Credited:
+  \sieveDescent; reach \sieveReachDescent; only this family: \sieveOnlyDescent.
+\item \emph{Lines and channels} (Section~\ref{sec:family7}). On a quotient $\mathbb{Z}_p^2$ the contractions to the
+  $p+1$ lines must fit together; on a quotient $\mathbb{Z}_p\times\mathbb{Z}_r$ the channels must. Most of these tests
+  are searches. Credited: \sieveLines; reach \sieveReachLines; only this family: \sieveOnlyLines.
+\item \emph{Direct search} (Appendix~\ref{app:data}). Exhaustion, or a contraction followed by a lift coset by coset,
+  is feasible only for the smallest groups. Credited: \sieveSearch; reach \sieveReachSearch.
+\item \emph{Constructions} (Section~\ref{sec:family8}). If nothing excludes the case, one looks for a set: by a
+  transfer from another group, from partial or relative difference sets, by doubling, or by a search with a prescribed
+  group of multipliers. Lean checks a set directly. Credited: \sieveConstructions.
+\end{enumerate}
+
+\input{figures/sieve}
+
+Of the \ourNone{} cases without a set, \sieveByScan{} are credited through a complete test, \sieveScanEarlier{} of them
+in a family before that of their Lean certificate, and \sieveLeanOnly{} through their certificate alone, in
+\sieveLeanUntested{} of these because the criterion is a search with no test that runs on the whole table. Of the
+\ourRows{} cases we settle, \sieveOnlyOne{} are reached by one family only. A case's Lean theorem is always that of
+its own certificate; the credit and the reach are computed and not checked in Lean. Each test reproduces every case that
+its criterion settles in Lean, with one exception marked in the table, and rules out none of the \tableExists{} cases
+that have a signed difference set. Table~\ref{tab:reach} in Appendix~\ref{app:reach} lists every criterion with the
+cases it settles, the cases credited to it, and its reach. One search has its row in Section~\ref{sec:family6} there:
+on cyclic groups, Baumert's spectral method~\cite{baumert} decides existence level by level over the divisors of $v$;
+we use it as a search (Appendix~\ref{app:searches}), and Lean checks its certificate in \zrows{Z76} cases. What passes
+every test is an open case; Section~\ref{sec:open} describes them.
+
+\subsubsection*{The flow}
+Of the \openAfterHeWu{} cases open after He and Wu we settle \ourRows{} (\ourShare\%), each by a Lean theorem:
+\ourNone{} have no signed difference set and \ourExists{} have one. For part of these cases an earlier public answer
+exists; Table~\ref{tab:state} says for how many. Of the other \sieveLeftConstructions{} cases, \sieveElsewhere{} are
+decided elsewhere and \stillOpen{} remain open. The \sieveElsewhere{} consist of \correctionsOpen{} cases settled by
+published results, the corrections below; \gordonFirst{} cases decided first in version~2.0 of Gordon's repository, which
+Lean checks here as well; \ifJohnsonCertified{\gordonOwn{} cases decided there by Gordon's character searches only; and
+\johnsonCertified{} cases for which Johnson's dataset~\cite{johnson-sds} gives a set, checked in Lean by us}{and
+\gordonOwn{} cases decided there by Gordon's character searches only}. We count none of them as ours.
+
+\subsubsection*{Corrections}\label{sec:corrections}
+Published results settle \correctionsOpen{} cases that version~1.2 of~\cite{gordon-db} lists as open
+(Table~\ref{tab:corrections}): \correctionsConstr{} by constructions of Gordon~\cite{gordon} and of He, Chen and
+Ge~\cite{hcg}, for each of which Lean checks a set, and \correctionsRule{} by the following result, whose Lean proof is
+ours.
+
+\begin{result}[Delsarte, Goethals and Seidel~{\cite[Thm.~2.1 and \S2, remark~(ii)]{dgs71}}; Arasu, Jungnickel, Ma and Pott~{\cite{ajmp94}}]\label{res:onezero} % C107
+Let $D$ be a signed difference set with parameters $(v,v-1,\lambda)$ such that $n = v-1-\lambda$ is positive and
+$n\equiv1\pmod4$. Then $\sum_xD(x) = 0$, or $n = m^2$ for an integer $m$ that divides $\sum_xD(x)$.
+\end{result}
+
+Such a $D$ has one zero; for $n\equiv1\pmod4$ it is symmetric up to a translate~\cite{dgs71}, its minus points form a
+partial difference set~\cite{ajmp94}, and the integrality of the eigenvalue multiplicities gives the conclusion
+(\lean{IsSDS.sum\_eq\_zero\_or}). In the other direction, \correctionsOther{} case listed in version~1.2 as having a
+set, $(475,241,120)$ in $\mathbb{Z}_{475}$, has none (\lean{Tests.n63320\_not\_hasSDS}); version~2.0 corrects it. Of these corrections,
+Gordon's version~2.0 already records \correctionsVtwoDecided{}, the two cases in $\mathbb{Z}_3^3$ and $(475,241,120)$
+in $\mathbb{Z}_5\times\mathbb{Z}_{95}$; the other \correctionsStillOpen{} are still listed as open. The corrections for
+$(27,14,5)$ and $(27,17,8)$ in $\mathbb{Z}_3^3$ are also in~\cite[Prop.~4.6]{proofxiv-a}.
+
+\begin{table}[ht]\small
+\caption{Corrections: cases listed as open in version~1.2 of~\cite{gordon-db} that published results
+settle.}\label{tab:corrections}
+\begin{tabular}{@{}p{0.52\textwidth}p{0.42\textwidth}@{}}
+\toprule
+Cases & Construction or result\\
+\midrule
+\raggedright $(211,106,51)$, $(223,112,54)$, $(239,120,58)$, $(251,126,61)$, $(263,132,64)$, $(271,136,66)$,
+$(419,210,103)$, cyclic; $(27,14,5)$ in $\mathbb{Z}_3^3$; $(243,122,59)$ in $\mathbb{Z}_3^5$; $(343,172,84)$ in
+$\mathbb{Z}_7^3$ & a set: Paley sets with zero~\cite[Prop.~2.3]{gordon}\tabularnewline
+$(27,17,8)$ in $\mathbb{Z}_3^3$; $(475,241,120)$ in $\mathbb{Z}_5\times\mathbb{Z}_{95}$ & a set: prime power
+pairs~\cite[Thm.~4.1]{gordon}\tabularnewline
+$(421,316,25)$, cyclic & a set: quartic residue classes~\cite[Prop.~5.5(2)]{hcg}\tabularnewline
+$(243,82,1)$ in $\mathbb{Z}_3^5$ & \raggedright a set: \cite[Thm.~4.1]{hcg} at $m = 2$ with $x_1 = 0$ (the printed
+Example~4.2 is not a signed set)\tabularnewline
+\raggedright $(243,242,49)$ in $\mathbb{Z}_3^5$; $(244,243,74)$ in $\mathbb{Z}_2\times\mathbb{Z}_{122}$ and in
+$\mathbb{Z}_{244}$ & no set: Result~\ref{res:onezero}\tabularnewline
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsubsection*{Gordon's update}
+Version~2.0 of the repository~\cite{gordon-db-0363d5b} decides \gordonDecided{} of the cases we settle,
+\gordonDecidedNone{} without and \gordonDecidedExists{} with a set, by Gordon's own exhaustive, character and
+multiplier searches and, for \exGordonSinger{} of them, by projections of Singer difference sets; it agrees with ours in
+every case. We credit these to his forthcoming paper~\cite{gordon-26}, found independently of ours, and keep them in our
+count, as our sets and their Lean checks stand. Of the \exTriplesNew{} parameter sets for which only our groups have a
+set (Section~\ref{sec:setsfound}), the update has a set for \exTriplesNewGordon{}. It also lists a cyclic $(120,51,2)$
+set before we found one; that case is Gordon's, one of the \gordonFirst{} above, and we do not count it. In all,
+version~2.0 decides \gordonVtwoDecidedAfterHeWu{} of the cases open after He and Wu.
+
+\subsubsection*{The state of the table}\label{sec:state}
+Table~\ref{tab:state} compares the public sources we know that decide cases of the table: for each, how many of the
+\sourceOpen{} cases open in version~1.2 it decides, how many of these are cases we settle, how many are cases open
+here, on what evidence it rests, and for how many of the cases we settle it is the first public record of the answer
+that we know. Two of the sources are AI-generated preprints, as they state~\cite{proofxiv-a,proofxiv-b}, and Johnson's
+dataset was produced by AI systems, as the deposit states~\cite{johnson-sds}. On every case that a source and our
+records both decide, the two agree.
+
+\begin{table}[ht]\footnotesize
+\caption{The public sources that decide cases of Gordon's table. Decides: of the \sourceOpen{} cases open in
+version~1.2. First: the cases we settle for which the source is the first public record of the answer.
+Evidence, with the number of cases: \emph{checked here} means checked by a program of ours; the Lean proofs of other
+sources were not compiled by us.}\label{tab:state}
+\begin{tabular}{@{}p{0.2\textwidth}p{0.075\textwidth}rrrp{0.34\textwidth}r@{}}
+\toprule
+Source & Public & Decides & Ours & Open here & Evidence & First\\
+\midrule
+Masselot~\cite{masselot} & 12 Aug & \masselotDecides & \masselotOverlap & \masselotOurOpen & \raggedright sets, checked
+  here (\masselotSetVerified); searches and SAT proofs (\masselotComputed) & \masselotFirst\tabularnewline
+He and Wu~\cite{he-wu} & 24 Aug & \heWuSettled & \heWuOverlap & \heWuOurOpen & theorems & \heWuFirst\tabularnewline
+Gokanakonda~\cite{gokanakonda} & 13 Sep & \gokanakondaDecides & \gokanakondaOverlap & \gokanakondaOurOpen & \raggedright
+  a theorem with proof (\gokanakondaPaper); sets, checked here (\gokanakondaSetVerified) & \gokanakondaFirst\tabularnewline
+This paper (our repository) & 5--19 Nov & \ourRows & \ourRows & -- & Lean, every case & \oursFirst\tabularnewline
+Gordon, v.~2.0~\cite{gordon-db-0363d5b} & 12 Nov & \gordonVtwoDecides & \gordonDecided & \gordonVtwoOurOpen &
+  \raggedright He and Wu's results (\gordonVtwoPaper); searches (\gordonVtwoComputed); sets (\gordonVtwoSet) &
+  \gordonVtwoFirst\tabularnewline
+\cite{proofxiv-a} & 16 Nov & \proofxivADecides & \proofxivAOverlap & \proofxivAOurOpen & \raggedright Lean
+  (\proofxivALean); searches (\proofxivAComputed) & \proofxivAFirst\tabularnewline
+\cite{proofxiv-b} & 19 Nov & \proofxivBDecides & \proofxivBOverlap & \proofxivBOurOpen & \raggedright Lean
+  (\proofxivBLean); published results (\proofxivBPaper) & \proofxivBFirst\tabularnewline
+Johnson~\cite{johnson-sds} & 25 Nov & \johnsonDecides & \johnsonOverlap & \johnsonOurOpen & \raggedright sets,
+  checked here (\johnsonSetVerified); Lean (\johnsonLean); scripts that recompute the case, not run here
+  (\johnsonReplay); a sketched criterion (\johnsonSketch); claimed, no public evidence (\johnsonClaim) &
+  \johnsonFirst\tabularnewline
+4ndrxxs~\cite{4ndrxxs} & 28 Nov & \fourndrxxsDecides & \fourndrxxsOverlap & \fourndrxxsOurOpen & Lean
+  (\fourndrxxsLean) & \fourndrxxsFirst\tabularnewline
+\bottomrule
+\end{tabular}
+\end{table}
+
+All dates are of 2026; Johnson's dataset has a second version of 29 November. For \oursFirstPaper{} further cases that we settle, this paper is the first public record, and
+\stateOnlyOurs{} of our cases are decided in no other source. The earlier answers are these. Masselot's
+census~\cite{masselot} decides all \masselotDecides{} cases of order at most $36$ that were open in version~1.2,
+\masselotExists{} with a set and \masselotNone{} by exhaustive search, SAT proofs and character tests; \masselotOverlap{} of them are
+cases we settle, and \masselotHeWu{} are cases that He and Wu's preprint settles as well. Gokanakonda~\cite{gokanakonda}
+proves a coefficient congruence~\cite[Thm.~3.1]{gokanakonda} (see Section~\ref{sec:family4}) and gives certificates for
+it; \gokanakondaCertOurs{} of them are cases we settle, which our census credits to Result~\ref{thm:turyn}
+(\gokanakondaTuryn), Proposition~\ref{prop:box} (\gokanakondaBox), Theorem~\ref{thm:parity} (\gokanakondaParity) and
+Theorem~\ref{thm:complement} (\gokanakondaComplement). The repository of 4ndrxxs~\cite{4ndrxxs} contains Lean proofs
+for the case $p\mid v$, $p\,\|\,n$, $n/p\le 30$ (Section~\ref{sec:slice}). Johnson's
+dataset~\cite{johnson-sds} (version~1.0 of 25 November, version~1.1 of 29 November) treats the \johnsonRows{} cases open
+in version~2.0 and decides \johnsonDecides{} of them. It agrees with our records in all \johnsonCommon{} cases that
+both decide: \johnsonAgreeNone{} without and \johnsonAgreeSet{} with a set. It leaves open
+\johnsonWeDecideTheyOpen{} cases that we settle, and for \johnsonOurOpenExists{} cases open here it gives a set. An
+independent program of ours confirms each of its \johnsonSetVerified{} sets;
+\ifJohnsonCertified{Lean checks \johnsonCertified{} of them here, as Johnson's sets, and these are the cases of the
+flow above}{they are not yet checked in Lean here, so these cases stay in our open count}.
+
+The \stillOpen{} cases open here divide, by the strongest evidence that any other source offers, as follows: for
+\openClaimSetVerified{} a set, which a program of ours confirms; for \openClaimLean{} a Lean proof of nonexistence that
+we have not compiled (\johnsonOurOpenLean{} in Johnson's dataset, \fourndrxxsOurOpen{} in the repository of 4ndrxxs);
+for \openClaimReplay{} a script that recomputes the case, which we have not run; for \openClaimSketch{} a sketched
+criterion; for \openClaimClaim{} a verdict that is claimed with no public evidence; and \unionOpen{} cases
+(\unionOpenTriples{} parameter sets) are open in every source we know. The smallest of these is \unionOpenSmallest;
+all \openBelowUnionMin{} cases open here with $v<\unionOpenMinV$ are claimed as decided in~\cite{johnson-sds}. By the
+rule of this paper a case is settled only when Lean has checked it, so all \stillOpen{} are open here. The status of
+every case, its Lean theorem, the family and criterion our census credits, the verdict and evidence of each source and
+the first public record are in the data file accompanying this paper (\texttt{cases.tsv}).
+
+\subsection{The open cases}\label{sec:open}
+
+After this paper \stillOpen{} cases remain open, with \openTriples{} parameter sets. All have $v\le\openVmax$; by order
+they are distributed as follows.
+
+\begin{center}\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+$v$ & $<100$ & $100$--$199$ & $200$--$299$ & $300$--$399$ & $400$--$499$\\
+\midrule
+open here & \openBandA & \openBandB & \openBandC & \openBandD & \openBandE\\
+open in every source & \unionOpenBandA & \unionOpenBandB & \unionOpenBandC & \unionOpenBandD & \unionOpenBandE\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\openNonCyclic{} of them are in non-cyclic groups and \openCyclic{} in cyclic groups; in \openSquare{} the order
+$n = k-\lambda$ is a square. For \openRuleFires{} of them our implementation of a criterion that Lean proves reports a
+certificate, and for \openLeanOutside{} more a Lean file for the case exists that is not yet part of the library; they
+are open here until the library has them.
+
+\subsubsection*{Why they are open}\label{sec:open-why}
+We sort the open cases by the first hypothesis of our tools that fails. The first split is $\gcd(v,n)$: McFarland's
+theorem (Result~\ref{thm:mcfarland}) needs $\gcd(v,n) = 1$, which holds in \openCoprime{} of the cases and fails in
+\openGcd. Table~\ref{tab:opentypes} lists the types.
+
+\begin{table}[ht]\small
+\caption{The open cases by type. In the lower block $p$ is a prime dividing $\gcd(v,n)$.}\label{tab:opentypes}
+\begin{tabular}{@{}lrrrl@{}}
+\toprule
+Type & Cases & Cyclic & Open in every source & Smallest case\\
+\midrule
+\multicolumn{5}{@{}l}{$\gcd(v,n) = 1$}\\
+\quad trivial multiplier group & \opentype{TrivialMult}{cases} & \opentype{TrivialMult}{cyclic} & \opentype{TrivialMult}{union} & \opentype{TrivialMult}{smallest}\\
+\quad no self-conjugate prime & \opentype{NoSelfConj}{cases} & \opentype{NoSelfConj}{cyclic} & \opentype{NoSelfConj}{union} & \opentype{NoSelfConj}{smallest}\\
+\quad self-conjugate, even exponents & \opentype{SelfConjEven}{cases} & \opentype{SelfConjEven}{cyclic} & \opentype{SelfConjEven}{union} & \opentype{SelfConjEven}{smallest}\\
+\multicolumn{5}{@{}l}{$\gcd(v,n) > 1$}\\
+\quad two primes divide $\gcd(v,n)$ & \opentype{TwoPrimes}{cases} & \opentype{TwoPrimes}{cyclic} & \opentype{TwoPrimes}{union} & \opentype{TwoPrimes}{smallest}\\
+\quad $p\parallel n$ & \opentype{PSimple}{cases} & \opentype{PSimple}{cyclic} & \opentype{PSimple}{union} & \opentype{PSimple}{smallest}\\
+\quad $p^2\parallel n$, Sylow cyclic & \opentype{PSquareCyclic}{cases} & \opentype{PSquareCyclic}{cyclic} & \opentype{PSquareCyclic}{union} & \opentype{PSquareCyclic}{smallest}\\
+\quad $p^2\parallel n$, Sylow not cyclic & \opentype{PSquareRank}{cases} & \opentype{PSquareRank}{cyclic} & \opentype{PSquareRank}{union} & \opentype{PSquareRank}{smallest}\\
+\quad $p^{2b}\parallel n$, $b\ge2$ & \opentype{PHighEven}{cases} & \opentype{PHighEven}{cyclic} & \opentype{PHighEven}{union} & \opentype{PHighEven}{smallest}\\
+\quad $p^e\parallel n$, $e\ge3$ odd & \opentype{PHighOdd}{cases} & \opentype{PHighOdd}{cyclic} & \opentype{PHighOdd}{union} & \opentype{PHighOdd}{smallest}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\emph{Coprime cases.} If $\gcd(v,n) = 1$, Result~\ref{thm:mcfarland} makes every $t$ in
+$M = \bigcap_{q\mid n}\langle q\rangle\le(\mathbb{Z}/e\mathbb{Z})^\times$, $e = \exp G$, a multiplier, and one translate of
+$D$ is fixed by all of $M$; a search may then run over functions constant on the $M$-orbits. The other tools for these
+cases need a self-conjugate prime (Result~\ref{thm:turyn}, Proposition~\ref{prop:box}, Theorem~\ref{thm:rigid}).
+\begin{itemize}
+\item \emph{Trivial multiplier group.} $M = \{1\}$: in \openTrivialMultFixed{} cases some prime $q\mid n$ has
+  $q\equiv 1\pmod e$, in the other \openTrivialMultMeet{} the groups $\langle q\rangle$ meet only in $1$. Every orbit
+  search then runs on all of $G$ (median order \opentype{TrivialMult}{orbits}).
+\item \emph{No self-conjugate prime.} $M\neq\{1\}$, but no prime divisor of $n$ is self-conjugate modulo a divisor
+  $w>2$ of $e$, so the self-conjugacy results give no condition. What is left is a search over the $M$-orbits (median
+  number of orbits \opentype{NoSelfConj}{orbits}).
+\item \emph{Self-conjugate primes with even exponents.} Some prime divisor of $n$ is self-conjugate modulo a divisor
+  $w>2$ of $e$, but each such prime divides $n$ to an even power, so the congruences of Result~\ref{thm:turyn} can be
+  met and the image on the self-conjugate quotient exists; lifting it to $G$ is a search (median
+  \opentype{SelfConjEven}{orbits} orbits). An odd power is excluded by the argument behind Result~\ref{thm:turyn}, and
+  no open case has one.
+\end{itemize}
+
+\emph{Cases with $\gcd(v,n)>1$.} If a prime $p$ divides both $v$ and $n$, no multiplier theorem applies to $G$ itself.
+Result~\ref{thm:mcfarland} still applies to the contraction to $G/U$, where $U$ is the product of the Sylow subgroups of
+$G$ at the primes dividing $\gcd(v,n)$; it gives a nontrivial multiplier there in \openGcdQuotientMult{} of these
+cases, but the open part is the lift from $G/U$ to $G$. The $p$-local tools of Section~\ref{sec:family4} (Ma's lemma,
+Result~\ref{thm:ma}, and what is built on it; the $p$-group quotients) and the lines of Section~\ref{sec:family7} need
+the $p$-part of $n$ to be large against the Sylow $p$-subgroup.
+\begin{itemize}
+\item \emph{Two primes divide $\gcd(v,n)$.} Each prime leaves $G$ without a multiplier theorem, and the $p$-local
+  results, which treat one prime at a time, do not decide these cases. This is the type with the most cases open in
+  every source.
+\item \emph{$p\parallel n$.} Ma's lemma needs $p^2\mid n$ and says nothing. These are the cases that the results of
+  Section~\ref{sec:family5} leave open; \fourndrxxsOurOpen{} cases open here are excluded in~\cite{4ndrxxs} by Lean
+  proofs that we have not compiled.
+\item \emph{$p^2\parallel n$, Sylow $p$-subgroup cyclic.} Ma's lemma gives its weakest conclusion, congruences modulo
+  $p$ on a single chain of cyclic quotients.
+\item \emph{$p^2\parallel n$, Sylow $p$-subgroup not cyclic.} Again only congruences modulo $p$, now on many cyclic
+  quotients; the line results apply wherever $G$ maps onto $\mathbb{Z}_p^2$, but do not decide these cases.
+\item \emph{Higher powers.} Ma's lemma gives congruences modulo $p^{\lfloor e/2\rfloor}$ for $p^e\parallel n$; on these
+  cases they have solutions, and so do the conditions built on them.
+\end{itemize}
+
+\subsubsection*{Our searches}\label{sec:open-search}
+Our searches (Appendix~\ref{app:searches}) ran on \openSearched{} of the open cases, among them all \openCoprime{} with
+$\gcd(v,n) = 1$. We call a search that finds no set \emph{exhaustive} only if it is complete, runs in exact arithmetic
+(or its floating-point run was repeated in exact arithmetic by an independent program on the same case), and every
+reduction it uses is a Lean theorem, a published result or was examined in a recorded independent review. Each searched
+case gets one of two labels:
+\begin{description}
+\item[E] an exhaustive computer search finds none; not checked in Lean;
+\item[N] our search found none, but we have no proof that none exists.
+\end{description}
+No case of either kind counts as settled in this paper.
+
+\begin{table}[ht]\small
+\caption{Our searches on the open cases, by outcome.}\label{tab:searches}
+\begin{tabular}{@{}lp{0.52\textwidth}rr@{}}
+\toprule
+Label & Outcome & Cases & $\gcd(v,n)=1$\\
+\midrule
+E & an exhaustive search finds none & \openSearchExh & \openSearchExhCoprime\\
+N & a complete search finds none, but in floating point only or with a reduction not checked & \openSearchNoProof & \openSearchNoProofCoprime\\
+N & searches stopped at a time or node limit, or searches for a set that found none & \openSearchCut & \openSearchCutCoprime\\
+-- & not searched & \openSearchNever & \openSearchNeverCoprime\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+For the cases labelled E we estimated the kernel time a Lean certificate of the search would need: at most
+\openCertSmallHours~hour for \openExhCertSmall{} cases, up to \openCertLargeHours~hours for \openExhCertMid, more than
+\openCertLargeHours~hours for \openExhCertLarge, not measured for \openExhCertUnmeasured. We have not built these
+certificates. As a check against the sets of Johnson's dataset~\cite{johnson-sds}: it has a set for
+\openSearchExhJohnsonSet{} of the cases labelled E and for \openSearchNoProofJohnsonSet{} of those where a complete
+search found none, and it has one for \openSearchCutJohnsonSet{} of the cases of the third row and
+\openSearchNeverJohnsonSet{} of those we never searched. Every search and its label, per case, is in the
+repository~\repo{} (\texttt{papers/P2/data/open/}).
+
+Table~\ref{tab:smallest} lists the smallest open cases with their type, the label of our search and what other sources
+claim for them.
+
+\begin{table}[ht]\footnotesize
+\caption{The \smallestOpenCount{} smallest cases open here. Search: the labels E and N of this section. Claimed by: the
+verdict of another source and its evidence.}\label{tab:smallest}
+\input{build/tab-smallest-open}
+\end{table}
+
+\subsubsection*{A worked case}\label{sec:open-worked}
+The smallest open case, $(\wkV,\wkK,\wkLam)$ in $G = \wkGroup$, shows where each tool stops. Here $n = \wkN$ is prime
+and $s^2 = n+\lambda v = \wkSsq$, so $s = \pm\wkS$; for $s = \wkS$ the set has \wkPlus{} entries $+1$ and \wkMinus{}
+entries $-1$. The exponent of $G$ is $e = \wkExp$, and $\gcd(v,n) = 1$.
+
+\emph{Multipliers.} Since $\wkN\equiv1\pmod{\wkExp}$, the group $M$ of Result~\ref{thm:mcfarland} is trivial, and every
+orbit search runs on all \wkOrbits{} elements of $G$.
+
+\emph{Self-conjugacy.} For the same reason $\langle\wkN\rangle$ is trivial modulo \wkDivisors: $\wkN$ is self-conjugate
+modulo no divisor $w>2$ of $e$, and it splits completely in $\mathbb{Q}(\zeta_{\wkExp})$, into \wkSplit{} prime ideals.
+Result~\ref{thm:turyn}, Proposition~\ref{prop:box} and Theorem~\ref{thm:rigid} need a self-conjugate prime, and
+Result~\ref{thm:selfconjvalue} needs $n$ to be a square; none applies.
+
+\emph{$p$-local tools.} Ma's lemma and the results of Sections~\ref{sec:family4} and~\ref{sec:family5} built on a prime
+dividing both $v$ and $n$ need such a prime; there is none. Wilbrink's theorem (Result~\ref{thm:wilbrink}) needs
+$n\equiv2\pmod4$, and the quotients of exponent $2$ and $4$ of Theorem~\ref{thm:smallexp} need $v$ even.
+
+\emph{Quotients.} Integer vectors with the properties of Result~\ref{lem:contraction} exist on every quotient we
+enumerated: \wkImgThree{} on $\wkQuotThree$ (fibres of size \wkFibThree; for instance $\wkExThree$), \wkImgFive{} on
+$\wkQuotFive$ (fibres of size \wkFibFive) and \wkImgNine{} on $\wkQuotNine$ (fibres of size \wkFibNine). The line
+identity of Result~\ref{thm:ils} on $\wkQuotNine$ holds for the line images of any of them, so it cannot exclude the
+case either. Our implementations of the tests of Table~\ref{tab:reach}, run on this case, find no contradiction.
+
+\emph{Searches on $G$.} What is left is a search on $G$ itself. The exhaustive search that settles the smallest cases,
+a contraction followed by a lift coset by coset, has not finished at this order without a multiplier to reduce it. A
+search through the mod-$\wkN$ branch tree of Result~\ref{thm:modq} with lattice closing was stopped \wkCutRuns{} times
+at its time limit, the longest run after \wkCutSeconds~s and $\wkCutNodes$ nodes. The same engine with a spectral
+metric ($\wkMetricNodes$ nodes), and a spectral decision over all quotients of $G$ in the manner of Baumert
+(\wkSpecLattices{} lattices of rank \wkSpecRank, \wkSpecSeconds~s), both report none, but both in floating point and
+neither repeated in exact arithmetic: our search found none, but we have no proof that none exists. A Lean certificate
+along the spectral route would need about \wkCertHours~hours of kernel time, but the spectral decision is a Lean
+theorem only on cyclic groups, and $G$ is not cyclic. Its twin $(\wkV,\wkTwinK,\wkTwinLam)$, in the same group and with
+the same $n$, has the same multiplier and self-conjugacy structure and is open as well. Johnson's
+dataset~\cite{johnson-sds} claims for both that no set exists, with no public evidence (Table~\ref{tab:smallest}).
+
+\subsubsection*{Local and global conditions}
+Many open cases pass every test on every proper quotient. The next remark says why tests on two quotients at a time add
+little.
+
+\begin{remark}[local versus global; (a) proved on paper, (b) computed]\label{rem:localglobal} % C111; R110
+Call an integer vector on a quotient $G/K$ \emph{valid} if it meets the conditions of Result~\ref{lem:contraction}. For
+distinct nontrivial proper subgroups $K_1$, $K_2$ of $G$, the pair \emph{passes} if there are valid vectors on $G/K_1$
+and on $G/K_2$ with the same contraction to $G/(K_1+K_2)$.
+
+(a) If $K_1\cap K_2\neq0$, a valid vector on $G/(K_1\cap K_2)$ contracts to such a pair, so the pair passes whenever
+that single quotient has a valid vector; if $K_1+K_2 = G$, the two vectors share only their sum $s$. Hence a pair can
+exclude a case that no single quotient excludes only if $K_1\cap K_2 = 0$ and $K_1+K_2\neq G$. On a cyclic group of
+order $p$, $p^2$ or $pq$ and on $\mathbb{Z}_p^2$, with $p$, $q$ primes, there is no such pair; \openNoPairGroups{} of
+the open cases are on such groups.
+
+(b) We ran the pair test on \localGlobalCases{} cases in which every proper quotient has a valid vector, also with the
+congruences of Result~\ref{thm:ma} and Proposition~\ref{prop:divided} added. Every pair passes: in \localGlobalByLemma{}
+cases by (a), and in the other \localGlobalByWitness{} by an explicit pair of vectors for every pair of subgroups
+(computed, not checked in Lean; in \localGlobalUnreviewed{} of these cases the computation rests on a program that was
+not reviewed).
+
+By contrast, the contractions to all $p+1$ lines of $\mathbb{Z}_p^2$ together (Result~\ref{thm:ils}) exclude each of the
+\localGlobalPlanes{} cases on a group $\mathbb{Z}_p^2$ among them, \localGlobalPlanesLean{} of them in Lean, $(49,33,4)$
+in $\mathbb{Z}_7^2$ and $(361,145,8)$ in $\mathbb{Z}_{19}^2$; for the others our line search found no solution, but we
+have no proof that none exists. The condition is one on all quotients at once.
+\end{remark}
+
+One argument of this global kind settles cases on paper that we do not count.
+
+\begin{remark}[$\mathbb{Z}_7\times\mathbb{Z}_{49}$; proved on paper]\label{rem:c7c49} % C112; R116
+There is no signed difference set with $n = 196$ in $G = \mathbb{Z}_7\times\mathbb{Z}_{49}$. This covers the
+\sevenFortyNineCases{} open cases with $n = 196$ on this group. The proof has five steps. (1) For a nontrivial
+character $\chi$, the ideal $(\chi(D))$ is $(7)$ times a product of two primes over $2$, since $7$ is totally ramified
+and $2$ splits into two conjugate primes $(\beta)$, $(\bar\beta)$ of $\mathbb{Q}(\zeta_{49})$, $\beta = (1+\sqrt{-7})/2$;
+by Kronecker's theorem $\chi(D) = \pm7u\zeta$ with $u\in\{2,\beta^2,\bar\beta^2\}$ and $\zeta$ a root of unity. (2) By
+Fourier inversion, $7D$ is the sum of the contraction $\sigma$ of $D$ to $G/7G\cong\mathbb{Z}_7^2$ and of seven
+functions, one for each class of characters of order $49$ under the Galois group, each supported on one coset of
+$U = \mathbb{Z}_7\times7\mathbb{Z}_{49}$. (3) Comparing sums of squares on a coset of $U$, with $|D(x)|\le1$, shows that at
+most two classes are supported on it. (4) Two are impossible: modulo $7$ every value of such a function is $\pm2$, and
+this forces values of $\sigma$ that the count of step~(3) excludes. (5) So each coset of $U$ carries exactly one
+class, which forces $\sigma$ to be constant on the cosets of $U/7G$; then the characters of $G/7G$ that are nontrivial
+on $U/7G$ vanish on $\sigma$, but they are characters of $G$ of order $7$, against step~(1). The argument uses neither
+$\lambda$ nor $s$. We found the
+argument in no source (searched 30 November 2026); its ingredients are classical, Turyn's ideal argument with
+Kronecker's theorem and Schmidt's field descent~\cite{schmidt-lnm}, and the counting on the lines and the statement
+for signed difference sets are ours. The \sevenFortyNineCases{} cases stay open here until Lean has the proof;
+\cite{johnson-sds} claims all \sevenFortyNineJohnsonClaim{} as excluded, with no public evidence.
+\end{remark}
+
+\subsubsection*{Open problems}\label{sec:open-problems}
+\begin{enumerate}
+\item \emph{The cases $(243,177,96)$.} Among the seven groups of order $243$, $\mathbb{Z}_3^5$ and
+  $\mathbb{Z}_3^3\times\mathbb{Z}_9$ have a signed difference set with these parameters (the second was first posted
+  in~\cite{johnson-sds}), $\mathbb{Z}_3\times\mathbb{Z}_{81}$ and $\mathbb{Z}_{243}$ have none (Result~\ref{thm:ma}), and
+  the \twinsCases{} groups $\mathbb{Z}_3^2\times\mathbb{Z}_{27}$, $\mathbb{Z}_3\times\mathbb{Z}_9^2$ and
+  $\mathbb{Z}_9\times\mathbb{Z}_{27}$ are open. For the parameters $(243,121,40)$ the corresponding cases have sets built
+  from three pieces on a subgroup of index $3$ (Example~\ref{ex:twins}). For $(243,177,96)$ our search (an integer
+  program solved with HiGHS) found no building set of this kind on $\mathbb{Z}_9^2$ or on
+  $\mathbb{Z}_3^2\times\mathbb{Z}_9$, but we have no proof that none exists. Johnson's dataset claims
+  \twinsJohnsonClaim{} of the \twinsCases{} cases as excluded, with no public evidence; \twinsUnionOpen{} is open in
+  every source.
+\item \emph{Lander's conjecture at $p = 2$.} Leung, Ma and Schmidt~\cite[Thm.~1.3]{lms10} prove Lander's conjecture for
+  difference sets of order $n = 2^a$ up to two families; the first is $v\equiv\lambda\equiv2\pmod4$, $n = 4^t$,
+  $t\ge3$, in a group $\mathbb{Z}_2\times V$. We know no later progress (searched 28 and 30 November 2026). The spike
+  rule (Proposition~\ref{prop:spike}) concludes, under a hypothesis on signs, that every fibre
+  $\{(0,x),(1,x)\}$ of $\mathbb{Z}_2\times V$ has even weight. If this conclusion holds for every difference set $D$ of
+  the family, then the contraction $X$ of $D$ to $V$ is even, so $D(0,x) = D(1,x)$ for all $x$, the twist
+  $W(x) = D(0,x)-D(1,x)$ vanishes, and $WW^{(-1)} = n$ fails: the family is empty (proved on paper). Is the
+  conclusion true without the hypothesis on signs?
+\item \emph{Ma and Schmidt's lemma for signed difference sets.} For a non-cyclic Sylow $p$-subgroup, the lemma of Ma
+  and Schmidt~\cite[Lemma~3.2]{ma-schmidt} needs $D\ge0$. Does its conclusion hold for signed difference sets? The
+  $(9,8,-1)$ set of Example~\ref{ex:ma-noncyclic} has the form it asserts (Remark~\ref{rem:ma-noncyclic}).
+\item \emph{Johnson's multiplier theorem.} The ``Theorem~A'' of~\cite{johnson-sds} (Section~\ref{sec:multipliers}) is
+  stated there with an informal proof and is not checked in Lean. On the parameters alone it gives multipliers beyond
+  those of Section~\ref{sec:family6} in \theoremACases{} cases open here; whether they exclude any of them we have not
+  tested. A Lean proof and these tests are open work. The dataset claims all \theoremACases{} as excluded,
+  \theoremAJohnsonReplay{} with a script that recomputes the case and \theoremAJohnsonClaim{} with no public evidence.
+\item \emph{The Lean proofs of 4ndrxxs.} The repository~\cite{4ndrxxs} excludes \fourndrxxsOurOpen{} cases open here by
+  Lean proofs written for a later version of Lean and Mathlib than ours, which we have not compiled;
+  \fourndrxxsOnlyOurOpen{} of them are decided in no other source. To compile them, or to prove these cases in our
+  library, is open work.
+\item \emph{Remark~\ref{rem:c7c49} in Lean.} A Lean proof would settle its \sevenFortyNineCases{} cases.
+\item \emph{Two primes in $\gcd(v,n)$.} A multiplier theorem for signed difference sets when two primes divide
+  $\gcd(v,n)$, or a criterion that combines the $p$-local conditions of two primes: this type has
+  \opentype{TwoPrimes}{cases} open cases, \opentype{TwoPrimes}{union} of them open in every source.
+\item \emph{No multiplier and no self-conjugate prime.} A criterion that reads $D$ on $G$ itself when the multiplier
+  group is trivial and no prime of $n$ is self-conjugate, as for $(\wkV,\wkK,\wkLam)$.
+\item \emph{The spectral decision on non-cyclic groups} as a Lean theorem, in exact arithmetic; it would turn the
+  cheapest searches labelled N into certificates.
+\item \emph{Smaller certificates for exhaustive searches}, so that the cases labelled E whose estimated kernel time is
+  large can be checked.
+\end{enumerate}
+
+\subsection{Beyond signed difference sets}\label{sec:beyond}
+
+A difference set is a signed difference set without the value $-1$, a group-developed weighing matrix is one with
+$\lambda = 0$ (Section~\ref{sec:beside}), and a difference set in $\mathbb{Z}_2\times H$ folds to a signed difference
+set with $\lambda = 0$ in $H$ (Remark~\ref{rem:fold}; \lean{HasDS.hasSDS\_fold}). So a criterion of
+Sections~\ref{sec:family3}--\ref{sec:family7} that excludes the signed difference set excludes the object. We apply
+them to open entries of four other tables.
+
+\begin{theorem}\label{thm:cw195} % C31
+There is no circulant weighing matrix $\mathrm{CW}(195,100)$, that is, no signed difference set with parameters
+$(195,100,0)$ in $\mathbb{Z}_{195}$.
+\end{theorem}
+
+\begin{proof}
+Contract a $\mathrm{CW}(195,100)$ to $Y$ on $H = \mathbb{Z}_{65}$: fibres of size $3$, $|Y|\le3$ and $YY^{(-1)} = 100$.
+As $2^6\equiv-1\pmod{65}$, the prime $2$ is self-conjugate and Result~\ref{thm:turyn} makes all values of $Y$ even; as
+$5^2\equiv-1\pmod{13}$, Result~\ref{thm:ma} gives $5\mid Y(h+13)-Y(h)$. The difference is even, divisible by $5$ and at
+most $6$ in absolute value, so it is $0$: $Y$ is constant on the cosets of the subgroup of order $5$, so $\chi(Y) = 0$
+for every character nontrivial on that subgroup, against $|\chi(Y)|^2 = 100$.
+\end{proof}
+
+Arasu, Gordon and Zhang list $\mathrm{CW}(195,100)$ as open~\cite[Table~10]{agz}, and so does Gordon's table of circulant
+weighing matrices~\cite{gordon-cw-db}. The argument is Turyn's~\cite[Thm.~6]{turyn} and Ma's; the statement also follows
+from the nonexistence of a $\mathrm{CW}(65,25)$~\cite[Thm.~4]{arasu98} by halving. The method is not new; the statement,
+with its Lean proof (\lean{cw195\_100\_not\_hasSDS}), is.
+
+\subsubsection*{Other tables: computational proofs}
+The following exclusions are \emph{computational proofs} in this sense: the criterion is a Lean theorem, and that its
+hypotheses hold for the entry was checked by two independent programs; the entry itself is not checked in Lean. The
+first program wraps the generators that write our Lean certificates; the second was written from the Lean statements
+without the code of the first, and implements only part of the criteria. The tables are: the group-developed weighing
+matrices on abelian groups of order below $100$ of Arasu and Hollon~\cite[Table~14]{arasu-hollon}, without the entries
+that Tan settles~\cite[Table~4]{tan}; Gordon's table of circulant weighing matrices~\cite{gordon-cw-db}; Gordon's table
+of difference sets~\cite{gordon-ds-db}, for $v\le\xt{t4.vmax}$; and the same table through the fold, for its groups
+$\mathbb{Z}_2\times H$. Neither program rules out an entry that the tables list as existing: this was checked on
+\xt{all.py.rows.exists} such entries by the first program and on \xt{all.rs.rows.exists} by the second.
+
+\begin{table}[ht]\small
+\caption{Open entries of other tables that our criteria exclude: computational proofs (both programs), and the
+entries that only one program excludes, which we give as counts only.}\label{tab:crosstables}
+\begin{tabular}{@{}p{0.44\textwidth}rrrr@{}}
+\toprule
+Table & Open entries & Both programs & First only & Second only\\
+\midrule
+Weighing matrices, abelian groups~\cite{arasu-hollon,tan} & \xt{t1.rows.open} & \xt{t1.both} & \xt{t1.pyOnly} & \xt{t1.rsOnly}\\
+Circulant weighing matrices~\cite{gordon-cw-db} & \xt{t2.rows.open} & \xt{t2.both} & \xt{t2.pyOnly} & \xt{t2.rsOnly}\\
+Difference sets~\cite{gordon-ds-db}, $v\le\xt{t4.vmax}$ & \xt{t4.rows.open} & \xt{t4.both} & \xt{t4.pyOnly} & \xt{t4.rsOnly}\\
+Difference sets in $\mathbb{Z}_2\times H$, folded & \xt{t5.rows.open} & \xt{t5.both} & \xt{t5.pyOnly} & \xt{t5.rsOnly}\\
+\midrule
+Total & & \xt{all.both} & \xt{all.pyOnly} & \xt{all.rsOnly}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:crosstables} gives the counts; Gordon's tables are those of 12 November 2026, and an entry of the last
+row is a folded parameter set and group, behind which stands one open entry of the difference set table. The entries that only
+the first program excludes rest on criteria that the second does not implement, and those that only the second
+excludes on criteria or entries that the first did not finish.
+
+Most of these exclusions are corrections to the tables by published theorems, not new results. Turyn's self-conjugacy
+theorem~\cite{turyn}, applied to a quotient of the group, gives \xt{all.py.turyn} of the entries (\xt{t1.py.turyn},
+\xt{t2.py.turyn}, \xt{t4.py.turyn} and \xt{t5.py.turyn} in the four tables); for example the cell of weight $36$ on
+$\mathbb{Z}_2^2\times\mathbb{Z}_{17}$ in~\cite{arasu-hollon} and the difference sets $(416,166,66)$ in
+$\mathbb{Z}_2^2\times\mathbb{Z}_{104}$. The bound for weighing matrices of odd order of Geramita, Geramita and Seberry
+Wallis (see~\cite[\S2]{wallis-whiteman}), of which Theorem~\ref{thm:parity} is the signed form, excludes
+\xt{r112.oddOrder} circulant weighing matrices, among them $\mathrm{CW}(155,12)$, and the multiplier theorem of
+Arasu, Gordon and Zhang~\cite[Thm.~4.1]{agz} with the sizes of the orbits excludes \xt{r112.orbitCount}, among them
+$\mathrm{CW}(167,12)$. For the other entries we have not determined, entry by entry,
+whether a published theorem gives them, and we claim none as a new result. A review of the first program rederived
+about \xt{r112.rederived} of its exclusions independently and found \xt{r112.errors} errors. The entries, the criterion
+and certificate for each, and both programs are in the repository (experiments E20 and E21).
+
+On the entries of the difference set table with $v>\xt{t4.vmax}$ only the second program ran. It excludes
+\xt{t4.rs.hitsLarge} of them; this is the output of one program, not independently checked and not checked in Lean.
+
+\subsubsection*{A difference set with $n = 1024$}
+Gordon's table of difference sets~\cite{gordon-ds-db} lists the parameters $(4606,1536,512)$ as excluded in the cyclic
+group and as open in $\mathbb{Z}_7\times\mathbb{Z}_{658}\cong\mathbb{Z}_2\times\mathbb{Z}_7^2\times\mathbb{Z}_{47}$. They
+are the case $t = 5$ of the second family of Leung, Ma and Schmidt~\cite[Thm.~1.3(ii)]{lms10}. We pass to the complementary
+difference set, with parameters $(4606,3070,2046)$ and the same $n$. By the contracted multiplier theorem~\cite[Cor.~VI.5.13]{bjl} (Result~\ref{thm:contracted}), $2$ is a multiplier of the contraction to
+$G/\mathbb{Z}_2$, so the contraction of a translate to $\mathbb{Z}_7\times\mathbb{Z}_{47}$ is an integer solution of
+the equations of Result~\ref{lem:contraction} that is fixed by $2$. An exhaustive computer search over the
+\landerOrbits{} orbits of $2$ (\landerCandidates{} candidates, in \landerPrograms{} independent programs) finds none; not
+checked in Lean. The search is ours.

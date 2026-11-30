@@ -12,7 +12,7 @@ from pathlib import Path
 HERE = Path(__file__).parent
 PROBLEM = HERE.parents[1]
 LEAN = PROBLEM / "lean" / "SignedDifferenceSets"
-SECTIONS = ["preliminaries", "counting", "characters", "primeonce", "descent", "lines", "constructions", "moved-from-s2", "moved-to-appB", "technical", "tables"]
+SECTIONS = ["preliminaries", "counting", "characters", "primeonce", "descent", "lines", "constructions", "moved-from-s2", "moved-to-appB", "technical", "census"]
 ENVS = ("theorem", "lemma", "proposition", "corollary", "example", "result")
 BEGIN = re.compile(r"\\begin\{(" + "|".join(ENVS) + r")\}(?:\[[^\n]*?\])?(?:\\label\{([^}]*)\})?\s*(?:%\s*(.*))?$")
 GENERAL = "General."  # names of lean/SignedDifferenceSets/General/
@@ -115,7 +115,9 @@ CLOSER = {
     "prop:halvedjoin": ["HalvedJoin.exists_halfPair", "HalfPairCert.not_hasSDS"],
     "prop:twoadic": ["TwoAdicJoin.exists_normal"],
     "prop:spike": ["SpikeRule.even_of_spike"],
-    # constructions, tables
+    # section 9
+    "res:onezero": ["IsSDS.sum_eq_zero_or", "OneZero.not_hasSDS_of_oneZeroRow"],
+    # constructions
     "ex:pds": ["IsPDS.isSDS_minusZero"],
     "thm:rdsminus": ["IsRDS.isSDS_rMinusN_affine_sq"],
     # section 8, new in step C7 (statements without a claim: the Lean names are listed here)

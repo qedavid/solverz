@@ -4,7 +4,9 @@ reach of each sieve family. Writes build/census.tex (macros), build/tab-smallest
 data/cases.tsv (one row per case of Gordon's table). latexmk runs it after sieve.py: it reads the sieve's output
 (data/sieve.tsv, data/census/open.tsv) and checks its totals against build/numbers.tex and build/sieve.tex.
 Inputs: the derived source tables of data/census/ (SOURCES.md), the reviews' committed TSVs (R118, R119, R121), and
-data/existence/first_public.tsv as it is when this runs (the first public record of each of our sets)."""
+data/existence/first_public.tsv as it is when this runs (the first public record of each of our sets), and two small
+committed files for what Section 9 names case by case: data/census/lists.tsv (the cases of C112, of Johnson's Theorem A,
+the open twins) and data/census/constants.tsv (counts taken from a review or a claim, each with its source)."""
 import csv
 import importlib.util
 import io
@@ -43,6 +45,8 @@ FOURNDRXXS_TSV = REVIEWS / "R121" / "4ndrxxs-cases.tsv"
 OUR_PUSHES_TSV = REVIEWS / "R121" / "firstpub.tsv"  # per case: our first push with today's verdict
 TYPOLOGY_TSV = HERE / "data" / "open" / "typology.tsv"
 SEARCHES_TSV = HERE / "data" / "open" / "searches.tsv"
+LISTS_TSV = CENSUS / "lists.tsv"  # list, id, source: the open cases Section 9 names (C112, Theorem A, the twins)
+CONSTANTS_TSV = CENSUS / "constants.tsv"  # name, value, source: counts from a review or a claim, not recomputed here
 CASES_TSV = HERE / "data" / "cases.tsv"
 SMALLEST_TEX = nb.BUILD / "tab-smallest-open.tex"
 CENSUS_TEX = nb.BUILD / "census.tex"
@@ -61,6 +65,20 @@ PROOFXIV_A_LEAN = "Lean"  # in a tier of claude_cases.tsv
 PROOFXIV_B_LITERATURE = {"eq343", "c99"}  # B's rows that rest on published nonexistence results (R118 B2)
 CORRECTION_ROW = re.compile(r"^\| (N\d[^|]*)\| ([^|]*)\| ([^|]*)\| ([^|]*)\|", re.M)
 CORRECTION_RULE = "Delsarte"  # the one-zero rule (C107), as against the constructions
+
+
+class Lst:
+    """The lists of data/census/lists.tsv. Value: the name there."""
+    C112 = "c112"  # no SDS with n = 196 on Z7 x Z49 (proved on paper, R116)
+    THEOREM_A = "theoremA"  # open cases where Johnson's Theorem A gives further multipliers (R120)
+    TWINS = "twins"  # the open (243,177,96) cases (frame.md D12)
+
+
+LIST_MACRO = {Lst.C112: "sevenFortyNine", Lst.THEOREM_A: "theoremA", Lst.TWINS: "twins"}
+C112_GROUP, C112_ORDER = [7, 49], 196
+TWINS_PARAMS = (243, 177, 96)
+# Gokanakonda's certificate cases among ours, by the criterion the sieve credits: macro stems
+GOKANAKONDA_LABEL = {"thm:turyn": "Turyn", "prop:box": "Box", "thm:parity": "Parity", "thm:complement": "Complement"}
 
 
 class Src:
@@ -116,7 +134,7 @@ EVIDENCE = [Ev.LEAN, Ev.SET_VERIFIED, Ev.SET, Ev.REPLAY, Ev.PAPER, Ev.COMPUTED, 
 EV_MACRO = {Ev.LEAN: "Lean", Ev.SET_VERIFIED: "SetVerified", Ev.SET: "Set", Ev.REPLAY: "Replay", Ev.PAPER: "Paper",
             Ev.COMPUTED: "Computed", Ev.SKETCH: "Sketch", Ev.CLAIM: "Claim"}
 EV_TEXT = {Ev.LEAN: "Lean", Ev.SET_VERIFIED: "set, checked here", Ev.SET: "set", Ev.REPLAY: "replay script",
-           Ev.PAPER: "proof on paper", Ev.COMPUTED: "computation", Ev.SKETCH: "sketch", Ev.CLAIM: "no public proof"}
+           Ev.PAPER: "proof on paper", Ev.COMPUTED: "computation", Ev.SKETCH: "sketch", Ev.CLAIM: "no public evidence"}
 # typology.py's structural types: short text for Table tab:smallest
 TYPE_TEXT = {
     "L1-trivial-multiplier": "trivial multiplier group",
@@ -129,7 +147,7 @@ TYPE_TEXT = {
     "G5-p2b-b>=2": r"$p^{2b}\parallel n$, $b\ge2$",
     "G6-p-odd-power>=3": r"$p^e\parallel n$, $e\ge3$ odd",
 }
-SEARCH_EXHAUSTIVE, SEARCH_NONE = "exhaustive", "none"  # searches.tsv: kind, output prefix
+SEARCH_EXHAUSTIVE = "exhaustive"  # searches.tsv: kind
 SEARCH_LABEL_E, SEARCH_LABEL_N, SEARCH_LABEL_NONE = "E", "N", "--"
 # State-table cells that numbers.py already prints: not written again (checked equal)
 DUPLICATE_OF = {"heWuCovers": "heWuSettled", "heWuDecides": "heWuSettled", "heWuCommon": "heWuSettled", "heWuPaper": "heWuSettled", "gordonVtwoOverlap": "gordonDecided"}
@@ -246,13 +264,25 @@ def first_public(r: dict, claims: dict[str, dict[str, Claim]], pushes: dict[str,
     return min(recs, key=lambda x: (x.date, TIE_ORDER.index(x.src))) if recs else None
 
 
+def nb_factor(n: int) -> Counter:
+    """The prime factorization of n."""
+    out, p = Counter(), 2
+    while n > 1:
+        while n % p == 0:
+            out[p] += 1
+            n //= p
+        p += 1
+    return out
+
+
 def search_labels() -> dict[str, str]:
-    """Open case id -> E (an exhaustive search), N (a search found none, no proof), absent if never searched to a verdict."""
+    """Open case id -> E (an exhaustive search) or N (any other search: complete without a proof, or stopped at a limit;
+    Section 9.2 labels both N); absent if never searched."""
     out: dict[str, str] = {}
     for x in read_tsv(SEARCHES_TSV):
         if x["kind"] == SEARCH_EXHAUSTIVE:
             out[x["id"]] = SEARCH_LABEL_E
-        elif x["output"].startswith(SEARCH_NONE) and out.get(x["id"]) != SEARCH_LABEL_E:
+        elif out.get(x["id"]) != SEARCH_LABEL_E:
             out[x["id"]] = SEARCH_LABEL_N
     return out
 
@@ -436,6 +466,55 @@ def main() -> None:
 
     # --- the parts of the cases decided elsewhere (Figure fig:sieve's orange bar)
     assert number(sieve_tex, "sieveElsewhere") == len(corr) + len(gordon_first) + len(gordon_own) + len(johnson_certified)
+    # text that depends on whether Johnson's sets are in the flow: \ifJohnsonCertified{yes}{no}
+    out.append(r"\newcommand{\ifJohnsonCertified}[2]{" + ("#1" if johnson_certified else "#2") + "}\n")
+
+    # --- the open cases: the largest order; the groups on which no pair of quotients can add to the single ones (C111 (a))
+    def no_pair_group(ms: list[int]) -> bool:
+        """Cyclic of order p, p^2 or pq, or Z_p x Z_p: any two distinct nontrivial proper subgroups meet in 0 and span."""
+        fac = [nb_factor(x) for x in ms]
+        if len(ms) == 1:
+            return sum(fac[0].values()) <= 2
+        return len(ms) == 2 and ms[0] == ms[1] and sum(fac[0].values()) == 1
+    out += [m("openVmax", str(max(parse(k)[0] for _, k in open_now))),
+            m("openNoPairGroups", f(sum(no_pair_group(parse(k)[3]) for _, k in open_now)))]
+
+    # --- the cases Section 9 names (data/census/lists.tsv), each open here; what Johnson claims for them
+    lists: dict[str, list[str]] = {}
+    for r in read_tsv(LISTS_TSV):
+        lists.setdefault(r["list"], []).append(r["id"])
+    assert set(lists) == set(LIST_MACRO), set(lists) ^ set(LIST_MACRO)
+    open_ids = {i for i, _ in open_now}
+    for name, ids in lists.items():
+        assert len(set(ids)) == len(ids) and set(ids) <= open_ids, (name, sorted(set(ids) - open_ids))
+        stem = LIST_MACRO[name]
+        jc = Counter(claims[Src.JOHNSON][by_id[i]["key"]].evidence if by_id[i]["key"] in claims[Src.JOHNSON] else OPEN
+                     for i in ids)
+        assert set(jc) <= {Ev.REPLAY, Ev.CLAIM, Ev.LEAN, Ev.SKETCH, OPEN}, (name, jc)
+        out += [m(f"{stem}Cases", f(len(ids))), m(f"{stem}JohnsonReplay", f(jc[Ev.REPLAY])),
+                m(f"{stem}JohnsonClaim", f(jc[Ev.CLAIM])), m(f"{stem}JohnsonLean", f(jc[Ev.LEAN] + jc[Ev.SKETCH])),
+                m(f"{stem}UnionOpen", f(sum(best(by_id[i]["key"]) is None for i in ids)))]
+    for i in lists[Lst.C112]:
+        v, k, lam, ms = parse(by_id[i]["key"])
+        assert ms == C112_GROUP and k - lam == C112_ORDER, i
+    on_c112_group = [i for i, k in open_now if parse(k)[3] == C112_GROUP and parse(k)[1] - parse(k)[2] == C112_ORDER]
+    assert set(on_c112_group) == set(lists[Lst.C112]), "the open cases with n = 196 on Z7 x Z49 are not the list's"
+    twins_open = [i for i, k in open_now if parse(k)[:3] == TWINS_PARAMS]
+    assert set(twins_open) == set(lists[Lst.TWINS]), "the open (243,177,96) cases are not the list's"
+
+    # --- counts taken from a review or a claim (data/census/constants.tsv)
+    for r in read_tsv(CONSTANTS_TSV):
+        out.append(m(r["name"], f(int(r["value"]))))
+
+    # --- earlier public answers among our cases: Gokanakonda's certificates by the sieve's criterion; Masselot's cases
+    sieve_label = {r["key"]: r["label"] for r in sieved}
+    gok = Counter(sieve_label[r["key"]] for r in read_tsv(GOKANAKONDA_CERTS_TSV) if r["key"] in ours_keys)
+    assert set(gok) == set(GOKANAKONDA_LABEL), set(gok) ^ set(GOKANAKONDA_LABEL)
+    out += [m(f"gokanakonda{stem}", f(gok[label])) for label, stem in GOKANAKONDA_LABEL.items()]
+    out.append(m("gokanakondaCertOurs", f(sum(gok.values()))))
+    he_wu_keys = {by_id[i]["key"] for i in he_wu}
+    mas = set(claims[Src.MASSELOT])
+    out += [m("masselotHeWu", f(len(mas & he_wu_keys))), m("masselotOther", f(len(mas - he_wu_keys - ours_keys)))]
 
     nb.BUILD.mkdir(exist_ok=True)
     kept = []

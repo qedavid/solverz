@@ -1,7 +1,7 @@
 """Writes build/crosstables.tex: the cross-table counts of §9.2, from the committed outputs of E20 (the Python scan) and
 E21 (the independent Rust re-check), plus R112's classification (recorded as numbers in reviews/R112.md, not per hit).
 Deterministic: reads files only, sorts every collection. Access a value in LaTeX as \\xt{<key>}; `python crosstables.py`
-also prints every key and value. Not wired into latexmkrc yet (the §9 rewrite decides)."""
+also prints every key and value. latexmk runs it after figures.py."""
 import collections
 import os
 import re
@@ -126,6 +126,7 @@ def main() -> None:
         put(f"{t}.py.ruleTOnly", sum(1 for rs in hits.values() if rs <= RULE_T))
         put(f"{t}.py.oddOrder", sum(1 for rs in hits.values() if ODD_ORDER in rs))
         tot["py.hits"] += len(hits)
+        tot["py.turyn"] += sum(1 for rs in hits.values() if rs & TURYN)
         if t not in RS_TARGETS:
             continue
         # E21 on the same rows: open keys of E20's scope (t1: E21 also keeps Tan's 11 as open; t4: v <= T4_VMAX)
@@ -156,6 +157,8 @@ def main() -> None:
         put(f"{t}.rs.hitsAll", len(rs_all))
         if t == "t4":
             put(f"{t}.rs.extraRuleQ", len(rs_extra))
+            put(f"{t}.vmax", T4_VMAX)  # E20's scope; above it only E21 ran
+            put(f"{t}.rs.hitsLarge", sum(int(KEY_V.match(key)[1]) > T4_VMAX for key in rs_all))
         for s, n in rs_rows(t).items():
             put(f"{t}.rs.rows.{s}", n)
             tot[f"rs.rows.{s}"] += n if s == EXISTS else 0
@@ -170,11 +173,14 @@ def main() -> None:
         tot["both"] += len(both)
         tot["py.hitsRs"] += len(hits)
         tot["rsOnly"] += len(set(rs_hits) - set(hits))
+        tot["pyOnly"] += len(set(hits) - set(rs_hits))
     put("all.py.hits", tot["py.hits"])
     put("all.py.rows.exists", tot["py.rows.exists"])
     put("all.rs.rows.exists", tot["rs.rows.exists"])
     put("all.both", tot["both"])
     put("all.rsOnly", tot["rsOnly"])
+    put("all.pyOnly", tot["pyOnly"])
+    put("all.py.turyn", tot["py.turyn"])
     put("all.reproducedPct", pct(tot["both"], tot["py.hitsRs"]))
     for k, n in R112.items():
         put(f"r112.{k}", n)

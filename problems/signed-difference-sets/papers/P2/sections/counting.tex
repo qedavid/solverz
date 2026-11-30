@@ -6,7 +6,7 @@ $\lambda$ even, parity forces the zeros to cover every difference (Theorem~\ref{
 bounds the minus points (Theorem~\ref{thm:complement}). Both are ours: the first is the signed form of a classical
 condition on weighing matrices, obtained independently in~\cite[Thm.~1]{proofxiv-b}, and we found no earlier statement of
 the second. They settle cases with few zeros or with
-large $s$; Table~\ref{tab:reach-s3}, at the end of the section, gives the cases each settles and its reach.
+large $s$; Table~\ref{tab:reach}, in Appendix~\ref{app:reach}, gives the cases each settles and its reach.
 
 For a signed difference set $D$ let $Z$ be its zero set, $d = v-k = |Z|$, and $k_- = (k-s)/2$ the number of $x$ with
 $D(x) = -1$.
@@ -89,7 +89,7 @@ the zeros pair up under the multiplier orbits; it does not use $1-D$. Theorem~\r
 \begin{example}\label{ex:complement}
 There is no signed difference set with parameters $(9,8,1)$ in $\mathbb{Z}_3^2$: $s^2 = 16$; for $s = 4$ we get $k_- = 2$ and
 $\mu' = 2$, and the first bound with $E = 0$ reads $2\le 0$. This is the smallest case that only
-Theorem~\ref{thm:complement} excludes among the criteria of Tables~\ref{tab:reach-s3}--\ref{tab:reach-s7}; Lean settles it by a direct check;
+Theorem~\ref{thm:complement} excludes among the criteria of Table~\ref{tab:reach}; Lean settles it by a direct check;
 \cite[Thm.~3.1]{proofxiv-a} gives another proof, through the subgroups of order~$3$, with a Lean check. The case was
 settled first, by exhaustive search, in Masselot's census of the open cases of order at most $36$~\cite{masselot}. The
 smallest case whose Lean certificate is the bound is $(54,52,16)$ in $\mathbb{Z}_3\times\mathbb{Z}_{18}$ and in
@@ -98,9 +98,7 @@ $\mathbb{Z}_3^2\times\mathbb{Z}_6$: $s = 30$, $k_- = 11$, $\mu' = 10$, and $110\
 
 \subsection*{The reach of the counting conditions}
 
-Table~\ref{tab:reach-s3} lists the two criteria of this section and, in its lower block, the special criteria of this
+Table~\ref{tab:reach} lists the two criteria of this section and, below them, the special criteria of this
 family, which are in Appendix~\ref{app:technical}: the planar zero sets of Theorem~\ref{thm:planar}; the case $k = v-1$,
 where the minus set is a partial difference set (Theorem~\ref{thm:pdsconverse}, Corollary~\ref{cor:fullweight} and
 Proposition~\ref{prop:exp27}); and the parameters $(256,246,182)$ (Theorem~\ref{thm:twotorsion}).
-
-\input{build/reach-s3}
