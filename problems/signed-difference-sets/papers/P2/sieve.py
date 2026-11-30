@@ -230,7 +230,7 @@ LEAN = {
     "Z94": "signedam", "Z93": "dichotomy", "Z87": "ruleT", "Z99": "join2", "Z88": "join4", "Z107": "join4",
     "Z95": "join8", "Z70": "halvedjoin", "Z71": "oddfibre", "Z89": "twoadic", "Z72": "spike",
     "Z14": "pds", "Z21": "rdsminus", "Z23": "rdscomb",
-    **{z: "sets" for z in ["Z3", "Z4", "Z5", "Z6", "Z7", "Z12", "Z13", "Z20", "Z34", "Z49", "Z50", "Z96", "Z101"]},
+    **{z: "sets" for z in ["Z3", "Z4", "Z5", "Z6", "Z7", "Z12", "Z13", "Z20", "Z34", "Z49", "Z50", "Z96", "Z101", "Z110"]},
 }
 
 COLUMNS = ["id", "key", "status", "family", "criterion", "label", "basis", "lean_family", "lean_criterion",
