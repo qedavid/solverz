@@ -57,6 +57,8 @@ public import SignedDifferenceSets.Answer.N224
 public import SignedDifferenceSets.Answer.N79
 public import SignedDifferenceSets.Answer.N80
 public import SignedDifferenceSets.Pds
+public import SignedDifferenceSets.SkewPds
+public import SignedDifferenceSets.Tests.SkewPdsO64
 public import SignedDifferenceSets.RealChars
 public import SignedDifferenceSets.RealCharsRows
 public import SignedDifferenceSets.Answer.N131
@@ -1787,6 +1789,7 @@ public import SignedDifferenceSets.General.Cyclo
 public import SignedDifferenceSets.General.Inertia
 public import SignedDifferenceSets.General.Ma
 public import SignedDifferenceSets.General.PointMass
+public import SignedDifferenceSets.General.RamifiedTwo
 public import SignedDifferenceSets.General.Slice
 public import SignedDifferenceSets.General.Sylow
 public import SignedDifferenceSets.General.SylowQuot
@@ -1794,6 +1797,7 @@ public import SignedDifferenceSets.Doubling.General
 public import SignedDifferenceSets.Doubling.N448
 public import SignedDifferenceSets.Transfer.Basic
 public import SignedDifferenceSets.Tests.Transfer
+public import SignedDifferenceSets.Transfer.Bound
 public import SignedDifferenceSets.Multipliers.Basic
 public import SignedDifferenceSets.Multipliers.CW91
 public import SignedDifferenceSets.Multipliers.N11602
