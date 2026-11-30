@@ -122,3 +122,4 @@ The refuter's reports that statuses here rest on, oldest first.
 | [R116](R116.md) | no SDS with n = 196 on C7 x C49 | SURVIVES; settles 7 open rows once in Lean; not in print | 2026-11-30 |
 | [R117](R117.md) | C12, C109, transfer credits (Polhill 2009, Ang-Ma 2005, Hagita-Schmidt 2001) | C12 novelty REFUTED (Polhill 2009 has the family); C109 lambda = 0 special case in Ang-Ma; transfer SURVIVES | 2026-11-30 |
 | [R118](R118.md) | ProofXiv papers A (16 Nov) and B (19 Nov) vs ours | FLAWED credit: A first on 27 Solution rows, B first on support parity and 557 rows; 0 conflicts | 2026-11-30 |
+| [R119](R119.md) | Johnson dataset v1.1 vs ours | 0 conflicts; 232 of our open rows have their (checked) sets; we first for Z1-Z45 (public GitHub), they first for ~2,300 rows of Z46-Z110; support parity public in our repo since 2026-11-06 | 2026-11-30 |
