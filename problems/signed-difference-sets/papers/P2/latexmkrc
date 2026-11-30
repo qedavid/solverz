@@ -5,7 +5,10 @@ system('python numbers.py') == 0 or die "numbers.py failed\n";
 system('python existence.py') == 0 or die "existence.py failed\n"; # after numbers.py (checks its count of our sets): the sets by method, credits, parameters, structure
 system('python overview.py') == 0 or die "overview.py failed\n"; # reach tables per family (§3–§7), the family table (§1); old: overview, known
 system('python sieve.py') == 0 or die "sieve.py failed\n"; # the census by family (§9); after numbers.py, checks its totals
+system('python census.py') == 0 or die "census.py failed\n"; # after sieve.py: Gordon v2.0, the sources per case, first public records, data/cases.tsv
+system('python opencases.py') == 0 or die "opencases.py failed\n"; # after census.py: the open cases by type, our searches, the worked case
 system('python figures.py') == 0 or die "figures.py failed\n"; # after numbers.py and sieve.py: checks its totals against both
+system('python data/crosstables/crosstables.py') == 0 or die "crosstables.py failed\n"; # §9: the cross tables, from experiments E20 and E21
 $pdf_mode = 4;
 $lualatex = 'lualatex -interaction=nonstopmode -halt-on-error -file-line-error -synctex=1 %O %S';
 $out_dir = 'build';

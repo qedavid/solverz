@@ -1,4 +1,4 @@
-"""Shared inputs for A9: today's open rows of instances.csv and their structural parameters (no search)."""
+"""Shared inputs for A9: the open cases after the census sieve and their structural parameters (no search)."""
 import csv
 import itertools
 import math
@@ -6,10 +6,10 @@ import os
 import re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-PROB = os.path.abspath(os.path.join(HERE, "..", "..", ".."))
+PROB = os.path.abspath(os.path.join(HERE, "..", "..", "..", ".."))  # the problem folder
 MAIN = "F:/WIN_DATA/Documents/Coding/solverz/problems/signed-difference-sets"
 KEY = re.compile(r"SDS\((\d+),(\d+),(-?\d+),\[([\d,]+)\]\)")
-STATUS_OPEN = "open"
+OPEN_TSV = os.path.join(HERE, "..", "census", "open.tsv")
 
 
 def factorint(n):
@@ -71,10 +71,9 @@ def orbit_count(ms, mults):
 
 
 def open_rows():
+    """The open cases as the sieve leaves them (papers/P2/data/census/open.tsv, written by sieve.py)."""
     out = []
-    for r in csv.DictReader(open(os.path.join(PROB, "instances.csv"), encoding="utf-8")):
-        if r["status"] != STATUS_OPEN:
-            continue
+    for r in csv.DictReader(open(OPEN_TSV, encoding="utf-8"), delimiter="\t"):
         m = KEY.fullmatch(r["key"])
         v, k, lam = int(m[1]), int(m[2]), int(m[3])
         out.append(dict(id=r["id"], key=r["key"], v=v, k=k, lam=lam, ms=[int(x) for x in m[4].split(",")]))

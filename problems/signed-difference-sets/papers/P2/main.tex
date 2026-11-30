@@ -18,11 +18,16 @@
 \input{build/numbers}
 \input{build/existence} % existence.py: sets per method, credits, parameters, structure
 \input{build/figures} % figures.py
+\input{build/sieve} % sieve.py: the census by family
+\input{build/census} % census.py: Gordon v2.0, the sources per case, first public records
+\input{build/numbers_open} % opencases.py: the open cases by type, our searches, the worked case
+\input{build/crosstables} % data/crosstables/crosstables.py: \xt{<key>}
 \emergencystretch=1.5em % room for lines with long Lean names
 \newcommand{\repo}{\url{https://github.com/qedavid/solverz}}
 \newcommand{\lean}[1]{\texttt{#1}}
 \newcommand{\zrows}[1]{\csname zrows#1\endcsname} % rows of a Solution (numbers.py)
 \newcommand{\lrows}[1]{\csname lrows#1\endcsname} % rows of a Lean row module (numbers.py)
+\newcommand{\opentype}[2]{\csname opentype#1#2\endcsname} % open cases of one type (opencases.py)
 \newcommand{\todo}[1]{\textbf{[TODO: #1]}}
 
 \newtheorem{theorem}{Theorem}[section]

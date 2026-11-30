@@ -177,9 +177,7 @@ N4487	SDS(140,44,8,[140])	140	44	8	36	Z140	4	G3-p2-cyclic-sylow			3:w4	2	2	2^[2]
 N4502	SDS(140,80,16,[2,70])	140	80	16	64	Z2xZ70	4	G5-p2b-b>=2				2	6	2^[1, 1]	12	search-none-cert-small	0.078	G5-p2b-b>=2	search Tan 2018 Thm 3.4 channels + C10 (join)
 N4526	SDS(140,124,60,[2,70])	140	124	60	64	Z2xZ70	4	G5-p2b-b>=2				2	6	2^[1, 1]	12	search-none-cert-small	0.026	G5-p2b-b>=2	search ANT spectral decision (A3); Tan 2018 Thm 3.4 channels + C10 (join)
 N4530	SDS(140,127,6,[2,70])	140	127	6	121	Z2xZ70	1	L2-no-self-conjugate-prime	3	60						search-none-cert-small	0.548	L2-no-self-conjugate-prime	search ANT A3 on gcd(v,n) = 1 rows (F4)
-N4531	SDS(140,127,6,[140])	140	127	6	121	Z140	1	L3-self-conjugate-even	6	45	11:w4					lean-row-outside-root	0.141	lean-row-outside-root	lean IndexQRows.Part02; search index-q reduction (F4); round4 b-index-q
 N4534	SDS(140,131,10,[2,70])	140	131	10	121	Z2xZ70	1	L2-no-self-conjugate-prime	3	60						search-none-cert-small	0.208	L2-no-self-conjugate-prime	search ANT A3 on gcd(v,n) = 1 rows (F4)
-N4535	SDS(140,131,10,[140])	140	131	10	121	Z140	1	L3-self-conjugate-even	6	45	11:w4					lean-row-outside-root	0.13	lean-row-outside-root	lean IndexQRows.Part02; search index-q reduction (F4); round4 b-index-q
 N4618	SDS(143,54,1,[143])	143	54	1	53	Z143	1	L2-no-self-conjugate-prime	5	39						search-none-cert-large	11.468	L2-no-self-conjugate-prime	search lattice closing of the mod-q tree (C9/C10/C24)
 N4619	SDS(143,57,4,[143])	143	57	4	53	Z143	1	L2-no-self-conjugate-prime	5	39						search-none-cert-large	11.434	L2-no-self-conjugate-prime	search lattice closing of the mod-q tree (C9/C10/C24)
 N4685	SDS(144,42,6,[6,24])	144	42	6	36	Z6xZ24	36	G1-two-primes-in-gcd				2,3	2,2	2^[3, 1];3^[1, 1]	1	undecided		G1-two-primes-in-gcd	
@@ -233,7 +231,6 @@ N5709	SDS(156,129,48,[2,78])	156	129	48	81	Z2xZ78	3	G5-p2b-b>=2				3	4	3^[1]	3	s
 N5710	SDS(156,129,48,[156])	156	129	48	81	Z156	3	G5-p2b-b>=2				3	4	3^[1]	6	search-none-cert-small	0.081	G5-p2b-b>=2	search ANT spectral decision (A3)
 N5908	SDS(160,69,20,[160])	160	69	20	49	Z160	1	L3-self-conjugate-even	4	45	7:w4					search-none-cert-large	401.654	L3-self-conjugate-even	search lattice closing of the mod-q tree (C9/C10/C24)
 N6009	SDS(160,123,2,[2,2,40])	160	123	2	121	Z2xZ2xZ40	1	L3-self-conjugate-even	2	100	11:w4					search-none-cert-small	0.014	L3-self-conjugate-even	search ANT A3 on gcd(v,n) = 1 rows (F4); rigidity lemma + lift (RL/RL2)
-N6011	SDS(160,123,2,[2,80])	160	123	2	121	Z2xZ80	1	L3-self-conjugate-even	4	70	11:w4					verified-rule-fires	0.008	verified-rule-fires	rules C91S; lean IndexQRows.Part01; search index-q reduction (F4); round4 b-index-q
 N6012	SDS(160,123,2,[4,40])	160	123	2	121	Z4xZ40	1	L3-self-conjugate-even	2	90	11:w4					search-none-cert-small	0.037	L3-self-conjugate-even	search ANT A3 on gcd(v,n) = 1 rows (F4); rigidity lemma + lift (RL/RL2)
 N6016	SDS(160,130,30,[2,2,40])	160	130	30	100	Z2xZ2xZ40	20	G1-two-primes-in-gcd				2,5	2,2	2^[3, 1, 1];5^[1]	1	undecided		G1-two-primes-in-gcd	
 N6017	SDS(160,130,30,[2,4,20])	160	130	30	100	Z2xZ4xZ20	20	G1-two-primes-in-gcd				2,5	2,2	2^[2, 2, 1];5^[1]	1	undecided		G1-two-primes-in-gcd	
@@ -303,15 +300,11 @@ N7710	SDS(180,87,38,[3,60])	180	87	38	49	Z3xZ60	1	L3-self-conjugate-even	4	63	7:
 N7722	SDS(180,101,52,[3,60])	180	101	52	49	Z3xZ60	1	L3-self-conjugate-even	4	63	7:w4					search-none-cert-large	12.317	L3-self-conjugate-even	search lattice closing of the mod-q tree (C9/C10/C24)
 N7734	SDS(180,117,36,[3,60])	180	117	36	81	Z3xZ60	9	G5-p2b-b>=2				3	4	3^[1, 1]	4	search-none-cert-small	0.009	G5-p2b-b>=2	search ANT lists + join (A1/A2)
 N7746	SDS(180,135,54,[3,60])	180	135	54	81	Z3xZ60	9	G5-p2b-b>=2				3	4	3^[1, 1]	4	search-none-cert-small	0.067	G5-p2b-b>=2	search ANT spectral decision (A3)
-N7766	SDS(180,147,98,[3,60])	180	147	98	49	Z3xZ60	1	L3-self-conjugate-even	4	63	7:w4					lean-row-outside-root	0.045	lean-row-outside-root	lean RigidRows.Part10; search ANT A3 on gcd(v,n) = 1 rows (F4); rigidity lemma + lift (RL/RL2)
-N7767	SDS(180,147,98,[6,30])	180	147	98	49	Z6xZ30	1	L3-self-conjugate-even	4	72	7:w5					lean-row-outside-root	0.777	lean-row-outside-root	lean RigidRows.Part07; search rigidity lemma + lift (RL/RL2)
 N7786	SDS(180,156,12,[3,60])	180	156	12	144	Z3xZ60	36	G1-two-primes-in-gcd				2,3	4,2	2^[2];3^[1, 1]	4	undecided		G1-two-primes-in-gcd	
 N7787	SDS(180,156,12,[6,30])	180	156	12	144	Z6xZ30	36	G1-two-primes-in-gcd				2,3	4,2	2^[1, 1];3^[1, 1]	4	undecided		G1-two-primes-in-gcd	
 N7788	SDS(180,156,12,[180])	180	156	12	144	Z180	36	G1-two-primes-in-gcd				2,3	4,2	2^[2];3^[2]	4	search-none-cert-large	371.389	G1-two-primes-in-gcd	search ANT lists + join (A1/A2)
-N7802	SDS(180,171,2,[3,60])	180	171	2	169	Z3xZ60	1	L3-self-conjugate-even	4	72	13:w5					verified-rule-fires		verified-rule-fires	rules C91S; lean IndexQRows.Part03; round4 b-index-q
 N7806	SDS(180,172,28,[3,60])	180	172	28	144	Z3xZ60	36	G1-two-primes-in-gcd				2,3	4,2	2^[2];3^[1, 1]	4	undecided		G1-two-primes-in-gcd	
 N7807	SDS(180,172,28,[6,30])	180	172	28	144	Z6xZ30	36	G1-two-primes-in-gcd				2,3	4,2	2^[1, 1];3^[1, 1]	4	undecided		G1-two-primes-in-gcd	
-N7829	SDS(181,76,1,[181])	181	76	1	75	Z181	1	L2-no-self-conjugate-prime	15	13						lean-row-outside-root	0.022	lean-row-outside-root	lean OrbitRows.Part135; search lattice closing of the mod-q tree (C9/C10/C24)
 N7831	SDS(181,76,17,[181])	181	76	17	59	Z181	1	L2-no-self-conjugate-prime	5	37						search-none-cert-large	9.709	L2-no-self-conjugate-prime	search lattice closing of the mod-q tree (C9/C10/C24)
 N7873	SDS(181,145,86,[181])	181	145	86	59	Z181	1	L2-no-self-conjugate-prime	5	37						search-none-cert-large	9.781	L2-no-self-conjugate-prime	search lattice closing of the mod-q tree (C9/C10/C24)
 N7915	SDS(182,148,48,[182])	182	148	48	100	Z182	2	G3-p2-cyclic-sylow			5:w7	2	2	2^[1]	2	search-none-cert-small	0.334	G3-p2-cyclic-sylow	search ANT spectral decision (A3)
@@ -419,7 +412,6 @@ N9740	SDS(200,112,12,[10,20])	200	112	12	100	Z10xZ20	100	G1-two-primes-in-gcd			
 N9767	SDS(200,124,24,[2,10,10])	200	124	24	100	Z2xZ10xZ10	100	G1-two-primes-in-gcd				2,5	2,2	2^[1, 1, 1];5^[1, 1]	1	undecided		G1-two-primes-in-gcd	
 N9769	SDS(200,124,24,[5,40])	200	124	24	100	Z5xZ40	100	G1-two-primes-in-gcd				2,5	2,2	2^[3];5^[1, 1]	1	undecided		G1-two-primes-in-gcd	
 N9770	SDS(200,124,24,[10,20])	200	124	24	100	Z10xZ20	100	G1-two-primes-in-gcd				2,5	2,2	2^[2, 1];5^[1, 1]	1	undecided		G1-two-primes-in-gcd	
-N9790	SDS(200,139,18,[2,2,50])	200	139	18	121	Z2xZ2xZ50	1	L2-no-self-conjugate-prime	5	72						verified-rule-fires		verified-rule-fires	rules C91L0,C91S; lean IndexQRows.Part03; round4 a-field-descent,b-index-q
 N9791	SDS(200,139,18,[2,10,10])	200	139	18	121	Z2xZ10xZ10	1	L1-trivial-multiplier	1	200						search-none-cert-small	0.008	L1-trivial-multiplier	search O3 tower: quotient image or complete search
 N9793	SDS(200,139,18,[5,40])	200	139	18	121	Z5xZ40	1	L3-self-conjugate-even	2	125	11:w4					undecided		L3-self-conjugate-even	
 N9794	SDS(200,139,18,[10,20])	200	139	18	121	Z10xZ20	1	L3-self-conjugate-even	2	150	11:w4					undecided		L3-self-conjugate-even	
@@ -517,27 +509,20 @@ N12473	SDS(225,57,8,[15,15])	225	57	8	49	Z15xZ15	1	L3-self-conjugate-even	4	63	7
 N12481	SDS(225,65,1,[15,15])	225	65	1	64	Z15xZ15	1	L3-self-conjugate-even	4	59	2:w3					search-none-cert-large	380.449	L3-self-conjugate-even	search lattice closing of the mod-q tree (C9/C10/C24)
 N12484	SDS(225,65,4,[5,45])	225	65	4	61	Z5xZ45	1	L2-no-self-conjugate-prime	3	125						search-none-cert-small	0.375	L2-no-self-conjugate-prime	search I25 mod-q split on quotients
 N12485	SDS(225,65,4,[15,15])	225	65	4	61	Z15xZ15	1	L1-trivial-multiplier	1	225						undecided		L1-trivial-multiplier	
-N12512	SDS(225,100,39,[5,45])	225	100	39	61	Z5xZ45	1	L2-no-self-conjugate-prime	3	125						verified-rule-fires		verified-rule-fires	rules C91S; lean IndexQSignRows.Part02; round4 b-index-q
 N12513	SDS(225,100,39,[15,15])	225	100	39	61	Z15xZ15	1	L1-trivial-multiplier	1	225						undecided		L1-trivial-multiplier	
 N12516	SDS(225,105,5,[5,45])	225	105	5	100	Z5xZ45	25	G4-p2-sylow-rank2			2:w3	5	2	5^[1, 1]	6	undecided		G4-p2-sylow-rank2	
 N12536	SDS(225,113,13,[5,45])	225	113	13	100	Z5xZ45	25	G4-p2-sylow-rank2			2:w3	5	2	5^[1, 1]	6	search-none-cert-large	867.478	G4-p2-sylow-rank2	search structure piece/sieve join S1-S3 (Tan + ANT lists)
 N12537	SDS(225,113,13,[15,15])	225	113	13	100	Z15xZ15	25	G4-p2-sylow-rank2			2:w3	5	2	5^[1, 1]	2	undecided		G4-p2-sylow-rank2	
-N12563	SDS(225,128,4,[3,75])	225	128	4	124	Z3xZ75	1	L3-self-conjugate-even	5	81	2:w3					verified-rule-fires		verified-rule-fires	rules C91L0,C91S; lean IndexQRows.Part03; round4 a-field-descent,b-index-q,b-long-round
 N12565	SDS(225,128,4,[15,15])	225	128	4	124	Z15xZ15	1	L1-trivial-multiplier	1	225	2:w3					undecided		L1-trivial-multiplier	
 N12568	SDS(225,128,28,[5,45])	225	128	28	100	Z5xZ45	25	G4-p2-sylow-rank2			2:w3	5	2	5^[1, 1]	6	search-none-cert-large	1210.43	G4-p2-sylow-rank2	search structure piece/sieve join S1-S3 (Tan + ANT lists)
 N12569	SDS(225,128,28,[15,15])	225	128	28	100	Z15xZ15	25	G4-p2-sylow-rank2			2:w3	5	2	5^[1, 1]	2	search-none-cert-large	1210.431	G4-p2-sylow-rank2	search structure piece/sieve join S1-S3 (Tan + ANT lists)
-N12584	SDS(225,137,16,[5,45])	225	137	16	121	Z5xZ45	1	L3-self-conjugate-even	6	75	11:w3					verified-rule-fires		verified-rule-fires	rules C91L0,C91S; lean IndexQRows.Part03; round4 a-field-descent,b-index-q
 N12585	SDS(225,137,16,[15,15])	225	137	16	121	Z15xZ15	1	L3-self-conjugate-even	2	125	11:w3					undecided		L3-self-conjugate-even	
-N12592	SDS(225,137,76,[5,45])	225	137	76	61	Z5xZ45	1	L2-no-self-conjugate-prime	3	125						verified-rule-fires		verified-rule-fires	rules C91S; lean IndexQSignRows.Part02; round4 b-index-q
 N12593	SDS(225,137,76,[15,15])	225	137	76	61	Z15xZ15	1	L1-trivial-multiplier	1	225						undecided		L1-trivial-multiplier	
-N12599	SDS(225,144,20,[3,75])	225	144	20	124	Z3xZ75	1	L3-self-conjugate-even	5	81	2:w3					verified-rule-fires		verified-rule-fires	rules C91L0,C91S; lean IndexQRows.Part04; round4 a-field-descent,b-index-q,b-long-round
 N12601	SDS(225,144,20,[15,15])	225	144	20	124	Z15xZ15	1	L1-trivial-multiplier	1	225	2:w3					undecided		L1-trivial-multiplier	
 N12611	SDS(225,161,10,[3,75])	225	161	10	151	Z3xZ75	1	L1-trivial-multiplier	1	225						undecided		L1-trivial-multiplier	
-N12612	SDS(225,161,10,[5,45])	225	161	10	151	Z5xZ45	1	L2-no-self-conjugate-prime	3	125						verified-rule-fires	7.064	verified-rule-fires	rules C91L0,C91S; lean IndexQRows.Part04; search I25 mod-q split on quotients; round4 a-field-descent,b-index-q
 N12613	SDS(225,161,10,[15,15])	225	161	10	151	Z15xZ15	1	L1-trivial-multiplier	1	225						undecided		L1-trivial-multiplier	
 N12615	SDS(225,161,17,[3,75])	225	161	17	144	Z3xZ75	9	G4-p2-sylow-rank2			2:w3	3	2	3^[1, 1]	20	search-none-cert-large	15.849	G4-p2-sylow-rank2	search Tan 2018 Thm 3.4 channels + C10 (join)
 N12647	SDS(225,176,25,[3,75])	225	176	25	151	Z3xZ75	1	L1-trivial-multiplier	1	225						undecided		L1-trivial-multiplier	
-N12648	SDS(225,176,25,[5,45])	225	176	25	151	Z5xZ45	1	L2-no-self-conjugate-prime	3	125						verified-rule-fires		verified-rule-fires	rules C91L0,C91S; lean IndexQRows.Part04; round4 a-field-descent,b-index-q
 N12649	SDS(225,176,25,[15,15])	225	176	25	151	Z15xZ15	1	L1-trivial-multiplier	1	225						undecided		L1-trivial-multiplier	
 N12717	SDS(225,193,162,[15,15])	225	193	162	31	Z15xZ15	1	L1-trivial-multiplier	1	225						undecided		L1-trivial-multiplier	
 N12934	SDS(228,53,4,[2,114])	228	53	4	49	Z2xZ114	1	L2-no-self-conjugate-prime	3	84						search-none-cert-small	0.179	L2-no-self-conjugate-prime	search ANT A3 on gcd(v,n) = 1 rows (F4)
@@ -636,16 +621,11 @@ N14581	SDS(243,121,4,[9,27])	243	121	4	117	Z9xZ27	9	G4-p2-sylow-rank2				3	2	3^[
 N14585	SDS(243,121,12,[3,3,27])	243	121	12	109	Z3xZ3xZ27	1	L1-trivial-multiplier	1	243						undecided		L1-trivial-multiplier	
 N14586	SDS(243,121,12,[3,9,9])	243	121	12	109	Z3xZ9xZ9	1	L1-trivial-multiplier	1	243						undecided		L1-trivial-multiplier	
 N14588	SDS(243,121,12,[9,27])	243	121	12	109	Z9xZ27	1	L1-trivial-multiplier	1	243						undecided		L1-trivial-multiplier	
-N14598	SDS(243,121,40,[3,3,3,9])	243	121	40	81	Z3xZ3xZ3xZ9	81	G5-p2b-b>=2				3	4	3^[2, 1, 1, 1]	1	undecided		G5-p2b-b>=2	
-N14599	SDS(243,121,40,[3,3,27])	243	121	40	81	Z3xZ3xZ27	81	G5-p2b-b>=2				3	4	3^[3, 1, 1]	1	undecided		G5-p2b-b>=2	
-N14600	SDS(243,121,40,[3,9,9])	243	121	40	81	Z3xZ9xZ9	81	G5-p2b-b>=2				3	4	3^[2, 2, 1]	1	undecided		G5-p2b-b>=2	
-N14602	SDS(243,121,40,[9,27])	243	121	40	81	Z9xZ27	81	G5-p2b-b>=2				3	4	3^[3, 2]	1	undecided		G5-p2b-b>=2	
 N14605	SDS(243,122,59,[3,3,3,9])	243	122	59	63	Z3xZ3xZ3xZ9	9	G4-p2-sylow-rank2				3	2	3^[2, 1, 1, 1]	1	undecided		G4-p2-sylow-rank2	
 N14606	SDS(243,122,59,[3,3,27])	243	122	59	63	Z3xZ3xZ27	9	G4-p2-sylow-rank2				3	2	3^[3, 1, 1]	1	undecided		G4-p2-sylow-rank2	
 N14607	SDS(243,122,59,[3,9,9])	243	122	59	63	Z3xZ9xZ9	9	G4-p2-sylow-rank2				3	2	3^[2, 2, 1]	1	undecided		G4-p2-sylow-rank2	
 N14609	SDS(243,122,59,[9,27])	243	122	59	63	Z9xZ27	9	G4-p2-sylow-rank2				3	2	3^[3, 2]	1	undecided		G4-p2-sylow-rank2	
 N14618	SDS(243,125,58,[3,3,3,3,3])	243	125	58	67	Z3xZ3xZ3xZ3xZ3	1	L1-trivial-multiplier	1	243						undecided		L1-trivial-multiplier	
-N14619	SDS(243,125,58,[3,3,3,9])	243	125	58	67	Z3xZ3xZ3xZ9	1	L2-no-self-conjugate-prime	3	135						verified-rule-fires		verified-rule-fires	rules C91S; lean IndexQSignRows.Part02; round4 b-index-q
 N14621	SDS(243,125,58,[3,9,9])	243	125	58	67	Z3xZ9xZ9	1	L2-no-self-conjugate-prime	3	99						search-none-cert-large	183.394	L2-no-self-conjugate-prime	search lattice closing of the mod-q tree (C9/C10/C24)
 N14625	SDS(243,125,62,[3,3,3,3,3])	243	125	62	63	Z3xZ3xZ3xZ3xZ3	9	G4-p2-sylow-rank2				3	2	3^[1, 1, 1, 1, 1]	1	undecided		G4-p2-sylow-rank2	
 N14626	SDS(243,125,62,[3,3,3,9])	243	125	62	63	Z3xZ3xZ3xZ9	9	G4-p2-sylow-rank2				3	2	3^[2, 1, 1, 1]	1	undecided		G4-p2-sylow-rank2	
@@ -659,11 +639,8 @@ N14635	SDS(243,126,9,[3,9,9])	243	126	9	117	Z3xZ9xZ9	9	G4-p2-sylow-rank2				3	2	
 N14637	SDS(243,126,9,[9,27])	243	126	9	117	Z9xZ27	9	G4-p2-sylow-rank2				3	2	3^[3, 2]	1	undecided		G4-p2-sylow-rank2	
 N14639	SDS(243,130,57,[3,3,3,3,3])	243	130	57	73	Z3xZ3xZ3xZ3xZ3	1	L1-trivial-multiplier	1	243						undecided		L1-trivial-multiplier	
 N14640	SDS(243,130,57,[3,3,3,9])	243	130	57	73	Z3xZ3xZ3xZ9	1	L1-trivial-multiplier	1	243						undecided		L1-trivial-multiplier	
-N14641	SDS(243,130,57,[3,3,27])	243	130	57	73	Z3xZ3xZ27	1	L2-no-self-conjugate-prime	3	135						verified-rule-fires		verified-rule-fires	rules C91S; lean IndexQSignRows.Part02; round4 b-index-q
 N14642	SDS(243,130,57,[3,9,9])	243	130	57	73	Z3xZ9xZ9	1	L1-trivial-multiplier	1	243						undecided		L1-trivial-multiplier	
-N14644	SDS(243,130,57,[9,27])	243	130	57	73	Z9xZ27	1	L2-no-self-conjugate-prime	3	135						verified-rule-fires		verified-rule-fires	rules C91S; lean IndexQSignRows.Part02; round4 b-index-q
 N14646	SDS(243,130,63,[3,3,3,3,3])	243	130	63	67	Z3xZ3xZ3xZ3xZ3	1	L1-trivial-multiplier	1	243						undecided		L1-trivial-multiplier	
-N14647	SDS(243,130,63,[3,3,3,9])	243	130	63	67	Z3xZ3xZ3xZ9	1	L2-no-self-conjugate-prime	3	135						verified-rule-fires		verified-rule-fires	rules C91S; lean IndexQSignRows.Part03; round4 b-index-q
 N14649	SDS(243,130,63,[3,9,9])	243	130	63	67	Z3xZ9xZ9	1	L2-no-self-conjugate-prime	3	99						search-none-cert-large	183.394	L2-no-self-conjugate-prime	search lattice closing of the mod-q tree (C9/C10/C24)
 N14674	SDS(243,137,56,[3,3,3,3,3])	243	137	56	81	Z3xZ3xZ3xZ3xZ3	81	G5-p2b-b>=2				3	4	3^[1, 1, 1, 1, 1]	1	undecided		G5-p2b-b>=2	
 N14675	SDS(243,137,56,[3,3,3,9])	243	137	56	81	Z3xZ3xZ3xZ9	81	G5-p2b-b>=2				3	4	3^[2, 1, 1, 1]	1	undecided		G5-p2b-b>=2	
@@ -672,12 +649,8 @@ N14677	SDS(243,137,56,[3,9,9])	243	137	56	81	Z3xZ9xZ9	81	G5-p2b-b>=2				3	4	3^[2
 N14679	SDS(243,137,56,[9,27])	243	137	56	81	Z9xZ27	81	G5-p2b-b>=2				3	4	3^[3, 2]	1	undecided		G5-p2b-b>=2	
 N14681	SDS(243,137,64,[3,3,3,3,3])	243	137	64	73	Z3xZ3xZ3xZ3xZ3	1	L1-trivial-multiplier	1	243						undecided		L1-trivial-multiplier	
 N14682	SDS(243,137,64,[3,3,3,9])	243	137	64	73	Z3xZ3xZ3xZ9	1	L1-trivial-multiplier	1	243						undecided		L1-trivial-multiplier	
-N14683	SDS(243,137,64,[3,3,27])	243	137	64	73	Z3xZ3xZ27	1	L2-no-self-conjugate-prime	3	135						verified-rule-fires		verified-rule-fires	rules C91S; lean IndexQSignRows.Part03; round4 b-index-q
 N14684	SDS(243,137,64,[3,9,9])	243	137	64	73	Z3xZ9xZ9	1	L1-trivial-multiplier	1	243						undecided		L1-trivial-multiplier	
-N14686	SDS(243,137,64,[9,27])	243	137	64	73	Z9xZ27	1	L2-no-self-conjugate-prime	3	135						verified-rule-fires		verified-rule-fires	rules C91S; lean IndexQSignRows.Part03; round4 b-index-q
 N14695	SDS(243,146,55,[3,3,3,3,3])	243	146	55	91	Z3xZ3xZ3xZ3xZ3	1	L1-trivial-multiplier	1	243						undecided		L1-trivial-multiplier	
-N14696	SDS(243,146,55,[3,3,3,9])	243	146	55	91	Z3xZ3xZ3xZ9	1	L2-no-self-conjugate-prime	3	135						verified-rule-fires		verified-rule-fires	rules C91S; lean IndexQSignRows.Part03; round4 b-index-q
-N14697	SDS(243,146,55,[3,3,27])	243	146	55	91	Z3xZ3xZ27	1	L2-no-self-conjugate-prime	9	63						verified-rule-fires		verified-rule-fires	rules C91L0,C91S; lean IndexQRows.Part04; round4 b-index-q
 N14698	SDS(243,146,55,[3,9,9])	243	146	55	91	Z3xZ9xZ9	1	L2-no-self-conjugate-prime	3	99						undecided		L2-no-self-conjugate-prime	
 N14703	SDS(243,146,65,[3,3,3,9])	243	146	65	81	Z3xZ3xZ3xZ9	81	G5-p2b-b>=2				3	4	3^[2, 1, 1, 1]	1	undecided		G5-p2b-b>=2	
 N14704	SDS(243,146,65,[3,3,27])	243	146	65	81	Z3xZ3xZ27	81	G5-p2b-b>=2				3	4	3^[3, 1, 1]	1	undecided		G5-p2b-b>=2	
@@ -686,8 +659,6 @@ N14707	SDS(243,146,65,[9,27])	243	146	65	81	Z9xZ27	81	G5-p2b-b>=2				3	4	3^[3, 2
 N14737	SDS(243,157,54,[3,3,3,3,3])	243	157	54	103	Z3xZ3xZ3xZ3xZ3	1	L1-trivial-multiplier	1	243						undecided		L1-trivial-multiplier	
 N14740	SDS(243,157,54,[3,9,9])	243	157	54	103	Z3xZ9xZ9	1	L2-no-self-conjugate-prime	3	99						search-none-cert-small	0.28	L2-no-self-conjugate-prime	search lattice closing of the mod-q tree (C9/C10/C24)
 N14744	SDS(243,157,66,[3,3,3,3,3])	243	157	66	91	Z3xZ3xZ3xZ3xZ3	1	L1-trivial-multiplier	1	243						undecided		L1-trivial-multiplier	
-N14745	SDS(243,157,66,[3,3,3,9])	243	157	66	91	Z3xZ3xZ3xZ9	1	L2-no-self-conjugate-prime	3	135						verified-rule-fires		verified-rule-fires	rules C91S; lean IndexQSignRows.Part03; round4 b-index-q
-N14746	SDS(243,157,66,[3,3,27])	243	157	66	91	Z3xZ3xZ27	1	L2-no-self-conjugate-prime	9	63						verified-rule-fires		verified-rule-fires	rules C91L0,C91S; lean IndexQRows.Part04; round4 b-index-q
 N14747	SDS(243,157,66,[3,9,9])	243	157	66	91	Z3xZ9xZ9	1	L2-no-self-conjugate-prime	3	99						undecided		L2-no-self-conjugate-prime	
 N14775	SDS(243,166,39,[3,9,9])	243	166	39	127	Z3xZ9xZ9	1	L1-trivial-multiplier	1	243						undecided		L1-trivial-multiplier	
 N14780	SDS(243,166,85,[3,3,3,9])	243	166	85	81	Z3xZ3xZ3xZ9	81	G5-p2b-b>=2				3	4	3^[2, 1, 1, 1]	1	undecided		G5-p2b-b>=2	
@@ -724,9 +695,7 @@ N14886	SDS(243,190,27,[3,3,27])	243	190	27	163	Z3xZ3xZ27	1	L1-trivial-multiplier
 N14887	SDS(243,190,27,[3,9,9])	243	190	27	163	Z3xZ9xZ9	1	L1-trivial-multiplier	1	243						undecided		L1-trivial-multiplier	
 N14888	SDS(243,190,27,[3,81])	243	190	27	163	Z3xZ81	1	L1-trivial-multiplier	1	243						undecided		L1-trivial-multiplier	
 N14889	SDS(243,190,27,[9,27])	243	190	27	163	Z9xZ27	1	L1-trivial-multiplier	1	243						undecided		L1-trivial-multiplier	
-N14928	SDS(243,201,20,[3,3,27])	243	201	20	181	Z3xZ3xZ27	1	L2-no-self-conjugate-prime	3	135						verified-rule-fires	0.263	verified-rule-fires	rules C91L0,C91S; lean IndexQRows.Part04; search I25 mod-q split on quotients; round4 b-index-q
 N14929	SDS(243,201,20,[3,9,9])	243	201	20	181	Z3xZ9xZ9	1	L1-trivial-multiplier	1	243						undecided		L1-trivial-multiplier	
-N14931	SDS(243,201,20,[9,27])	243	201	20	181	Z9xZ27	1	L2-no-self-conjugate-prime	3	135						verified-rule-fires	0.263	verified-rule-fires	rules C91L0,C91S; lean IndexQRows.Part04; search I25 mod-q split on quotients; round4 b-index-q
 N14933	SDS(243,201,120,[3,3,3,3,3])	243	201	120	81	Z3xZ3xZ3xZ3xZ3	81	G5-p2b-b>=2				3	4	3^[1, 1, 1, 1, 1]	1	undecided		G5-p2b-b>=2	
 N14934	SDS(243,201,120,[3,3,3,9])	243	201	120	81	Z3xZ3xZ3xZ9	81	G5-p2b-b>=2				3	4	3^[2, 1, 1, 1]	1	undecided		G5-p2b-b>=2	
 N14935	SDS(243,201,120,[3,3,27])	243	201	120	81	Z3xZ3xZ27	81	G5-p2b-b>=2				3	4	3^[3, 1, 1]	1	undecided		G5-p2b-b>=2	
@@ -737,9 +706,7 @@ N14943	SDS(243,202,51,[3,9,9])	243	202	51	151	Z3xZ9xZ9	1	L2-no-self-conjugate-pr
 N14947	SDS(243,202,69,[3,3,3,3,3])	243	202	69	133	Z3xZ3xZ3xZ3xZ3	1	L1-trivial-multiplier	1	243						undecided		L1-trivial-multiplier	
 N14948	SDS(243,202,69,[3,3,3,9])	243	202	69	133	Z3xZ3xZ3xZ9	1	L1-trivial-multiplier	1	243						undecided		L1-trivial-multiplier	
 N14950	SDS(243,202,69,[3,9,9])	243	202	69	133	Z3xZ9xZ9	1	L1-trivial-multiplier	1	243						undecided		L1-trivial-multiplier	
-N15026	SDS(243,214,15,[3,3,27])	243	214	15	199	Z3xZ3xZ27	1	L2-no-self-conjugate-prime	3	135						verified-rule-fires	0.344	verified-rule-fires	rules C91L0; lean IndexQRows.Part04; search I25 mod-q split on quotients; round4 b-index-q
 N15027	SDS(243,214,15,[3,9,9])	243	214	15	199	Z3xZ9xZ9	1	L1-trivial-multiplier	1	243						undecided		L1-trivial-multiplier	
-N15029	SDS(243,214,15,[9,27])	243	214	15	199	Z9xZ27	1	L2-no-self-conjugate-prime	3	135						verified-rule-fires	0.344	verified-rule-fires	rules C91L0; lean IndexQRows.Part05; search I25 mod-q split on quotients; round4 b-index-q
 N15031	SDS(243,214,133,[3,3,3,3,3])	243	214	133	81	Z3xZ3xZ3xZ3xZ3	81	G5-p2b-b>=2				3	4	3^[1, 1, 1, 1, 1]	1	undecided		G5-p2b-b>=2	
 N15032	SDS(243,214,133,[3,3,3,9])	243	214	133	81	Z3xZ3xZ3xZ9	81	G5-p2b-b>=2				3	4	3^[2, 1, 1, 1]	1	undecided		G5-p2b-b>=2	
 N15033	SDS(243,214,133,[3,3,27])	243	214	133	81	Z3xZ3xZ27	81	G5-p2b-b>=2				3	4	3^[3, 1, 1]	1	undecided		G5-p2b-b>=2	
@@ -755,14 +722,10 @@ N15130	SDS(243,234,171,[3,3,3,9])	243	234	171	63	Z3xZ3xZ3xZ9	9	G4-p2-sylow-rank2
 N15131	SDS(243,234,171,[3,3,27])	243	234	171	63	Z3xZ3xZ27	9	G4-p2-sylow-rank2				3	2	3^[3, 1, 1]	1	search-none-cert-small	0.012	G4-p2-sylow-rank2	search M2 second multiplier theorem (gcd > 1)
 N15132	SDS(243,234,171,[3,9,9])	243	234	171	63	Z3xZ9xZ9	9	G4-p2-sylow-rank2				3	2	3^[2, 2, 1]	1	search-none-cert-small	0.012	G4-p2-sylow-rank2	search M2 second multiplier theorem (gcd > 1)
 N15134	SDS(243,234,171,[9,27])	243	234	171	63	Z9xZ27	9	G4-p2-sylow-rank2				3	2	3^[3, 2]	1	search-none-cert-small	0.008	G4-p2-sylow-rank2	search M2 second multiplier theorem (gcd > 1)
-N15206	SDS(243,242,49,[3,3,3,3,3])	243	242	49	193	Z3xZ3xZ3xZ3xZ3	1	L1-trivial-multiplier	1	243						lean-row-outside-root	0.008	lean-row-outside-root	lean OneZeroRows.Part01; search one zero P3 (symmetric minus set)
 N15334	SDS(244,217,48,[2,122])	244	217	48	169	Z2xZ122	1	L2-no-self-conjugate-prime	3	84						undecided		L2-no-self-conjugate-prime	
 N15335	SDS(244,217,48,[244])	244	217	48	169	Z244	1	L2-no-self-conjugate-prime	3	84						undecided		L2-no-self-conjugate-prime	
-N15360	SDS(244,243,74,[2,122])	244	243	74	169	Z2xZ122	1	L2-no-self-conjugate-prime	3	84						lean-row-outside-root	0.008	lean-row-outside-root	lean OneZeroRows.Part01; search one zero + Arasu-Jungnickel-Ma-Pott 1994
-N15361	SDS(244,243,74,[244])	244	243	74	169	Z244	1	L2-no-self-conjugate-prime	3	84						lean-row-outside-root	0.008	lean-row-outside-root	lean OneZeroRows.Part01; search one zero + Arasu-Jungnickel-Ma-Pott 1994
 N15366	SDS(245,45,1,[7,35])	245	45	1	44	Z7xZ35	1	L3-self-conjugate-even	3	85	2:w5					undecided		L3-self-conjugate-even	
 N15368	SDS(245,48,4,[7,35])	245	48	4	44	Z7xZ35	1	L3-self-conjugate-even	3	85	2:w5					undecided		L3-self-conjugate-even	
-N15414	SDS(245,121,50,[7,35])	245	121	50	71	Z7xZ35	1	L1-trivial-multiplier	1	245						lean-row-outside-root		lean-row-outside-root	lean TomographyQuotRows.N15414
 N15436	SDS(245,149,5,[7,35])	245	149	5	144	Z7xZ35	1	L3-self-conjugate-even	6	51	2:w5,3:w5					search-none-cert-large	2.943	L3-self-conjugate-even	search lattice closing of the mod-q tree (C9/C10/C24)
 N15464	SDS(245,180,4,[7,35])	245	180	4	176	Z7xZ35	1	L3-self-conjugate-even	3	85	2:w5					undecided		L3-self-conjugate-even	
 N15484	SDS(245,192,16,[7,35])	245	192	16	176	Z7xZ35	1	L3-self-conjugate-even	3	85	2:w5					undecided		L3-self-conjugate-even	
@@ -789,17 +752,14 @@ N16298	SDS(252,80,16,[252])	252	80	16	64	Z252	4	G5-p2b-b>=2				2	6	2^[2]	6	searc
 N16364	SDS(252,164,20,[3,84])	252	164	20	144	Z3xZ84	36	G1-two-primes-in-gcd				2,3	4,2	2^[2];3^[1, 1]	3	undecided		G1-two-primes-in-gcd	
 N16365	SDS(252,164,20,[6,42])	252	164	20	144	Z6xZ42	36	G1-two-primes-in-gcd				2,3	4,2	2^[1, 1];3^[1, 1]	3	undecided		G1-two-primes-in-gcd	
 N16376	SDS(252,175,6,[3,84])	252	175	6	169	Z3xZ84	1	L3-self-conjugate-even	2	144	13:w7					undecided		L3-self-conjugate-even	
-N16378	SDS(252,175,6,[252])	252	175	6	169	Z252	1	L3-self-conjugate-even	6	80	13:w7					verified-rule-fires		verified-rule-fires	rules C72,C91L0; lean IndexQRows.Part05; round4 a-field-descent,b-index-q
 N16380	SDS(252,180,36,[3,84])	252	180	36	144	Z3xZ84	36	G1-two-primes-in-gcd				2,3	4,2	2^[2];3^[1, 1]	3	undecided		G1-two-primes-in-gcd	
 N16381	SDS(252,180,36,[6,42])	252	180	36	144	Z6xZ42	36	G1-two-primes-in-gcd				2,3	4,2	2^[1, 1];3^[1, 1]	3	undecided		G1-two-primes-in-gcd	
 N16400	SDS(252,197,28,[3,84])	252	197	28	169	Z3xZ84	1	L3-self-conjugate-even	2	144	13:w7					undecided		L3-self-conjugate-even	
-N16402	SDS(252,197,28,[252])	252	197	28	169	Z252	1	L3-self-conjugate-even	6	80	13:w7					verified-rule-fires		verified-rule-fires	rules C72,C91L0; lean IndexQRows.Part05; round4 a-field-descent,b-index-q
 N16411	SDS(252,204,140,[2,126])	252	204	140	64	Z2xZ126	4	G5-p2b-b>=2				2	6	2^[1, 1]	6	search-none-cert-small	0.083	G5-p2b-b>=2	search Tan 2018 Thm 3.4 channels + C10 (join)
 N16412	SDS(252,204,140,[3,84])	252	204	140	64	Z3xZ84	4	G5-p2b-b>=2				2	6	2^[2]	6	search-none-cert-small	0.012	G5-p2b-b>=2	search Tan 2018 Thm 3.4 channels + C10 (join)
 N16413	SDS(252,204,140,[6,42])	252	204	140	64	Z6xZ42	4	G5-p2b-b>=2				2	6	2^[1, 1]	6	search-none-cert-small	0.012	G5-p2b-b>=2	search Tan 2018 Thm 3.4 channels + C10 (join)
 N16414	SDS(252,204,140,[252])	252	204	140	64	Z252	4	G5-p2b-b>=2				2	6	2^[2]	6	search-none-cert-small	0.43	G5-p2b-b>=2	search ANT spectral decision (A3)
 N16444	SDS(252,219,50,[3,84])	252	219	50	169	Z3xZ84	1	L3-self-conjugate-even	2	144	13:w7					undecided		L3-self-conjugate-even	
-N16446	SDS(252,219,50,[252])	252	219	50	169	Z252	1	L3-self-conjugate-even	6	80	13:w7					verified-rule-fires		verified-rule-fires	rules C72,C91L0; lean IndexQRows.Part05; round4 a-field-descent,b-index-q
 N16521	SDS(253,144,3,[253])	253	144	3	141	Z253	1	L2-no-self-conjugate-prime	5	69						undecided		L2-no-self-conjugate-prime	
 N16533	SDS(253,169,28,[253])	253	169	28	141	Z253	1	L2-no-self-conjugate-prime	5	69						undecided		L2-no-self-conjugate-prime	
 N16549	SDS(253,189,1,[253])	253	189	1	188	Z253	1	L3-self-conjugate-even	5	69	2:w11					undecided		L3-self-conjugate-even	
@@ -953,12 +913,10 @@ N19381	SDS(270,214,70,[3,3,30])	270	214	70	144	Z3xZ3xZ30	18	G1-two-primes-in-gcd
 N19382	SDS(270,214,70,[3,90])	270	214	70	144	Z3xZ90	18	G1-two-primes-in-gcd				2,3	4,2	2^[1];3^[2, 1]	4	search-none-cert-small	0.1	G1-two-primes-in-gcd	search structure piece/sieve join S1-S3 (Tan + ANT lists)
 N19402	SDS(270,228,32,[3,3,30])	270	228	32	196	Z3xZ3xZ30	2	G3-p2-cyclic-sylow			7:w5	2	2	2^[1]	2	undecided		G3-p2-cyclic-sylow	
 N19403	SDS(270,228,32,[3,90])	270	228	32	196	Z3xZ90	2	G3-p2-cyclic-sylow			7:w5	2	2	2^[1]	6	undecided		G3-p2-cyclic-sylow	
-N19411	SDS(270,233,184,[3,3,30])	270	233	184	49	Z3xZ3xZ30	1	L3-self-conjugate-even	4	108	7:w5					lean-row-outside-root	0.777	lean-row-outside-root	lean RigidRows.Part08; search rigidity lemma + lift (RL/RL2)
 N19429	SDS(270,248,104,[3,3,30])	270	248	104	144	Z3xZ3xZ30	18	G1-two-primes-in-gcd				2,3	4,2	2^[1];3^[1, 1, 1]	4	undecided		G1-two-primes-in-gcd	
 N19430	SDS(270,248,104,[3,90])	270	248	104	144	Z3xZ90	18	G1-two-primes-in-gcd				2,3	4,2	2^[1];3^[2, 1]	4	search-none-cert-small	0.1	G1-two-primes-in-gcd	search structure piece/sieve join S1-S3 (Tan + ANT lists)
 N19853	SDS(273,81,2,[273])	273	81	2	79	Z273	1	L2-no-self-conjugate-prime	3	117						undecided		L2-no-self-conjugate-prime	
 N19855	SDS(273,84,5,[273])	273	84	5	79	Z273	1	L2-no-self-conjugate-prime	3	117						undecided		L2-no-self-conjugate-prime	
-N19857	SDS(273,89,10,[273])	273	89	10	79	Z273	1	L2-no-self-conjugate-prime	3	117						lean-row-outside-root	0.037	lean-row-outside-root	lean CosetRowsI25.Part22,QuotSplitRows.Part27; search I25 mod-q split on quotients
 N19865	SDS(273,128,28,[273])	273	128	28	100	Z273	1	L3-self-conjugate-even	2	147	2:w3,5:w3					search-none-cert-large	63.377	L3-self-conjugate-even	search MF partial multiplier theorem + norm test (F2)
 N19866	SDS(273,128,49,[273])	273	128	49	79	Z273	1	L2-no-self-conjugate-prime	3	117						undecided		L2-no-self-conjugate-prime	
 N19869	SDS(273,132,32,[273])	273	132	32	100	Z273	1	L3-self-conjugate-even	2	147	2:w3,5:w3					search-none-cert-large	62.242	L3-self-conjugate-even	search MF partial multiplier theorem + norm test (F2)
@@ -1091,7 +1049,6 @@ N22010	SDS(288,184,40,[2,6,24])	288	184	40	144	Z2xZ6xZ24	144	G1-two-primes-in-gc
 N22011	SDS(288,184,40,[2,12,12])	288	184	40	144	Z2xZ12xZ12	144	G1-two-primes-in-gcd				2,3	4,2	2^[2, 2, 1];3^[1, 1]	1	undecided		G1-two-primes-in-gcd	
 N22015	SDS(288,184,40,[6,48])	288	184	40	144	Z6xZ48	144	G1-two-primes-in-gcd				2,3	4,2	2^[4, 1];3^[1, 1]	1	undecided		G1-two-primes-in-gcd	
 N22016	SDS(288,184,40,[12,24])	288	184	40	144	Z12xZ24	144	G1-two-primes-in-gcd				2,3	4,2	2^[3, 2];3^[1, 1]	1	undecided		G1-two-primes-in-gcd	
-N22027	SDS(288,189,20,[3,96])	288	189	20	169	Z3xZ96	1	L2-no-self-conjugate-prime	8	90						lean-row-outside-root	0.008	lean-row-outside-root	lean IndexQRows.Part01; search index-q reduction (F4); round4 a-field-descent,b-index-q
 N22057	SDS(288,200,100,[6,48])	288	200	100	100	Z6xZ48	4	G4-p2-sylow-rank2			5:w3	2	2	2^[4, 1]	2	undecided		G4-p2-sylow-rank2	
 N22074	SDS(288,204,8,[2,2,2,2,18])	288	204	8	196	Z2xZ2xZ2xZ2xZ18	4	G4-p2-sylow-rank2				2	2	2^[1, 1, 1, 1, 1]	3	undecided		G4-p2-sylow-rank2	
 N22075	SDS(288,204,8,[2,2,2,6,6])	288	204	8	196	Z2xZ2xZ2xZ6xZ6	4	G4-p2-sylow-rank2				2	2	2^[1, 1, 1, 1, 1]	1	undecided		G4-p2-sylow-rank2	
@@ -1295,7 +1252,6 @@ N26403	SDS(315,206,85,[3,105])	315	206	85	121	Z3xZ105	1	L3-self-conjugate-even	6
 N26404	SDS(315,206,85,[315])	315	206	85	121	Z315	1	L3-self-conjugate-even	6	65	11:w3					undecided		L3-self-conjugate-even	
 N26407	SDS(315,209,40,[3,105])	315	209	40	169	Z3xZ105	1	L3-self-conjugate-even	4	99	13:w5					search-none-cert-small	0.011	L3-self-conjugate-even	search ANT A3 on gcd(v,n) = 1 rows (F4)
 N26411	SDS(315,213,2,[3,105])	315	213	2	211	Z3xZ105	1	L1-trivial-multiplier	1	315						undecided		L1-trivial-multiplier	
-N26412	SDS(315,213,2,[315])	315	213	2	211	Z315	1	L2-no-self-conjugate-prime	3	175						verified-rule-fires		verified-rule-fires	rules C72,C91L0; lean IndexQRows.Part05; round4 a-field-descent,b-index-q
 N26417	SDS(315,221,70,[3,105])	315	221	70	151	Z3xZ105	1	L2-no-self-conjugate-prime	3	135						undecided		L2-no-self-conjugate-prime	
 N26418	SDS(315,221,70,[315])	315	221	70	151	Z315	1	L2-no-self-conjugate-prime	3	115						undecided		L2-no-self-conjugate-prime	
 N26431	SDS(315,238,69,[3,105])	315	238	69	169	Z3xZ105	1	L3-self-conjugate-even	4	99	13:w5					search-none-cert-small	0.011	L3-self-conjugate-even	search ANT A3 on gcd(v,n) = 1 rows (F4)
@@ -1304,7 +1260,6 @@ N26434	SDS(315,238,87,[315])	315	238	87	151	Z315	1	L2-no-self-conjugate-prime	3	
 N26441	SDS(315,243,99,[3,105])	315	243	99	144	Z3xZ105	9	G4-p2-sylow-rank2			2:w3	3	2	3^[1, 1]	6	search-none-cert-large	2.341	G4-p2-sylow-rank2	search ANT lists + join (A1/A2)
 N26442	SDS(315,243,99,[315])	315	243	99	144	Z315	9	G3-p2-cyclic-sylow			2:w3	3	2	3^[2]	6	undecided		G3-p2-cyclic-sylow	
 N26443	SDS(315,246,35,[3,105])	315	246	35	211	Z3xZ105	1	L1-trivial-multiplier	1	315						undecided		L1-trivial-multiplier	
-N26444	SDS(315,246,35,[315])	315	246	35	211	Z315	1	L2-no-self-conjugate-prime	3	175						verified-rule-fires		verified-rule-fires	rules C72,C91L0; lean IndexQRows.Part05; round4 a-field-descent,b-index-q
 N26457	SDS(315,257,88,[3,105])	315	257	88	169	Z3xZ105	1	L3-self-conjugate-even	4	99	13:w5					undecided		L3-self-conjugate-even	
 N26461	SDS(315,258,107,[3,105])	315	258	107	151	Z3xZ105	1	L2-no-self-conjugate-prime	3	135						undecided		L2-no-self-conjugate-prime	
 N26462	SDS(315,258,107,[315])	315	258	107	151	Z315	1	L2-no-self-conjugate-prime	3	115						undecided		L2-no-self-conjugate-prime	
@@ -1317,7 +1272,6 @@ N26486	SDS(315,270,119,[315])	315	270	119	151	Z315	1	L2-no-self-conjugate-prime	
 N26493	SDS(315,275,19,[3,105])	315	275	19	256	Z3xZ105	1	L3-self-conjugate-even	12	42	2:w3					search-none-cert-large	1177.931	L3-self-conjugate-even	search lattice closing of the mod-q tree (C9/C10/C24)
 N26494	SDS(315,275,19,[315])	315	275	19	256	Z315	1	L3-self-conjugate-even	12	36	2:w3					undecided		L3-self-conjugate-even	
 N26501	SDS(315,278,67,[3,105])	315	278	67	211	Z3xZ105	1	L1-trivial-multiplier	1	315						undecided		L1-trivial-multiplier	
-N26502	SDS(315,278,67,[315])	315	278	67	211	Z315	1	L2-no-self-conjugate-prime	3	175						verified-rule-fires		verified-rule-fires	rules C72,C91L0; lean IndexQRows.Part05; round4 a-field-descent,b-index-q
 N26515	SDS(315,283,247,[3,105])	315	283	247	36	Z3xZ105	9	G4-p2-sylow-rank2			2:w3	3	2	3^[1, 1]	6	search-none-cert-small	0.01	G4-p2-sylow-rank2	search Tan 2018 Thm 3.4 channels + C10 (join)
 N26535	SDS(315,298,129,[3,105])	315	298	129	169	Z3xZ105	1	L3-self-conjugate-even	4	99	13:w5					search-none-cert-small	0.011	L3-self-conjugate-even	search ANT A3 on gcd(v,n) = 1 rows (F4)
 N26945	SDS(319,148,56,[319])	319	148	56	92	Z319	1	L3-self-conjugate-even	7	55	2:w11					search-none-cert-large	83.222	L3-self-conjugate-even	search lattice closing of the mod-q tree (C9/C10/C24)
@@ -1362,7 +1316,6 @@ N27253	SDS(320,180,36,[2,160])	320	180	36	144	Z2xZ160	16	G5-p2b-b>=2			3:w4	2	4	
 N27254	SDS(320,180,36,[4,4,20])	320	180	36	144	Z4xZ4xZ20	16	G5-p2b-b>=2			3:w4	2	4	2^[2, 2, 2]	4	undecided		G5-p2b-b>=2	
 N27255	SDS(320,180,36,[4,80])	320	180	36	144	Z4xZ80	16	G5-p2b-b>=2			3:w4	2	4	2^[4, 2]	4	undecided		G5-p2b-b>=2	
 N27256	SDS(320,180,36,[8,40])	320	180	36	144	Z8xZ40	16	G5-p2b-b>=2			3:w4	2	4	2^[3, 3]	4	undecided		G5-p2b-b>=2	
-N27275	SDS(320,181,60,[2,160])	320	181	60	121	Z2xZ160	1	L3-self-conjugate-even	8	90	11:w4					lean-row-outside-root	0.008	lean-row-outside-root	lean IndexQRows.Part01; search index-q reduction (F4); round4 b-index-q
 N27277	SDS(320,181,60,[4,80])	320	181	60	121	Z4xZ80	1	L3-self-conjugate-even	4	130	11:w4					search-none-cert-small	0.119	L3-self-conjugate-even	search ANT A3 on gcd(v,n) = 1 rows (F4); rigidity lemma + lift (RL/RL2)
 N27293	SDS(320,190,90,[2,2,2,40])	320	190	90	100	Z2xZ2xZ2xZ40	20	G1-two-primes-in-gcd				2,5	2,2	2^[3, 1, 1, 1];5^[1]	1	undecided		G1-two-primes-in-gcd	
 N27294	SDS(320,190,90,[2,2,4,20])	320	190	90	100	Z2xZ2xZ4xZ20	20	G1-two-primes-in-gcd				2,5	2,2	2^[2, 2, 1, 1];5^[1]	1	undecided		G1-two-primes-in-gcd	
@@ -1385,7 +1338,6 @@ N27398	SDS(320,212,68,[4,80])	320	212	68	144	Z4xZ80	16	G5-p2b-b>=2			3:w4	2	4	2^
 N27399	SDS(320,212,68,[8,40])	320	212	68	144	Z8xZ40	16	G5-p2b-b>=2			3:w4	2	4	2^[3, 3]	4	undecided		G5-p2b-b>=2	
 N27403	SDS(320,223,102,[2,2,2,40])	320	223	102	121	Z2xZ2xZ2xZ40	1	L3-self-conjugate-even	2	200	11:w4					search-none-cert-small	0.08	L3-self-conjugate-even	search ANT A3 on gcd(v,n) = 1 rows (F4)
 N27406	SDS(320,223,102,[2,4,40])	320	223	102	121	Z2xZ4xZ40	1	L3-self-conjugate-even	2	180	11:w4					search-none-cert-small	0.128	L3-self-conjugate-even	search ANT A3 on gcd(v,n) = 1 rows (F4)
-N27407	SDS(320,223,102,[2,160])	320	223	102	121	Z2xZ160	1	L3-self-conjugate-even	8	90	11:w4					lean-row-outside-root	0.008	lean-row-outside-root	lean IndexQRows.Part01; search index-q reduction (F4); round4 b-index-q
 N27410	SDS(320,223,102,[8,40])	320	223	102	121	Z8xZ40	1	L3-self-conjugate-even	2	170	11:w4					search-none-cert-small	0.008	L3-self-conjugate-even	search O3 tower: quotient image or complete search
 N27440	SDS(320,236,40,[2,160])	320	236	40	196	Z2xZ160	4	G4-p2-sylow-rank2			7:w4	2	2	2^[5, 1]	4	undecided		G4-p2-sylow-rank2	
 N27444	SDS(320,236,40,[320])	320	236	40	196	Z320	4	G3-p2-cyclic-sylow			7:w4	2	2	2^[6]	4	search-none-cert-large	12.534	G3-p2-cyclic-sylow	search ANT spectral decision (A3)
@@ -1436,7 +1388,6 @@ N28319	SDS(324,191,110,[3,6,18])	324	191	110	81	Z3xZ6xZ18	81	G5-p2b-b>=2				3	4	
 N28322	SDS(324,191,110,[9,36])	324	191	110	81	Z9xZ36	81	G5-p2b-b>=2				3	4	3^[2, 2]	2	undecided		G5-p2b-b>=2	
 N28323	SDS(324,191,110,[18,18])	324	191	110	81	Z18xZ18	81	G5-p2b-b>=2				3	4	3^[2, 2]	1	undecided		G5-p2b-b>=2	
 N28406	SDS(324,237,68,[3,3,3,12])	324	237	68	169	Z3xZ3xZ3xZ12	1	L1-trivial-multiplier	1	324						undecided		L1-trivial-multiplier	
-N28410	SDS(324,237,68,[3,108])	324	237	68	169	Z3xZ108	1	L2-no-self-conjugate-prime	9	84						verified-rule-fires		verified-rule-fires	rules C91L0; lean IndexQRows.Part05; round4 a-field-descent,b-index-q
 N28412	SDS(324,237,68,[9,36])	324	237	68	169	Z9xZ36	1	L2-no-self-conjugate-prime	3	132						undecided		L2-no-self-conjugate-prime	
 N28416	SDS(324,237,156,[3,3,3,12])	324	237	156	81	Z3xZ3xZ3xZ12	81	G5-p2b-b>=2				3	4	3^[1, 1, 1, 1]	2	undecided		G5-p2b-b>=2	
 N28417	SDS(324,237,156,[3,3,6,6])	324	237	156	81	Z3xZ3xZ6xZ6	81	G5-p2b-b>=2				3	4	3^[1, 1, 1, 1]	1	undecided		G5-p2b-b>=2	
@@ -1459,7 +1410,6 @@ N28649	SDS(324,291,210,[3,6,18])	324	291	210	81	Z3xZ6xZ18	81	G5-p2b-b>=2				3	4	
 N28652	SDS(324,291,210,[9,36])	324	291	210	81	Z9xZ36	81	G5-p2b-b>=2				3	4	3^[2, 2]	2	search-none-cert-large	9.23	G5-p2b-b>=2	search ANT lists + join (A1/A2)
 N28653	SDS(324,291,210,[18,18])	324	291	210	81	Z18xZ18	81	G5-p2b-b>=2				3	4	3^[2, 2]	1	search-none-cert-large	18.229	G5-p2b-b>=2	search ANT lists + join (A1/A2)
 N28843	SDS(325,144,13,[5,65])	325	144	13	131	Z5xZ65	1	L1-trivial-multiplier	1	325						undecided		L1-trivial-multiplier	
-N28851	SDS(325,145,24,[5,65])	325	145	24	121	Z5xZ65	1	L3-self-conjugate-even	12	50	11:w13					lean-row-outside-root	1235.637	lean-row-outside-root	lean IndexQRows.Part05; search lattice closing of the mod-q tree (C9/C10/C24); round4 b-index-q
 N28869	SDS(325,172,41,[5,65])	325	172	41	131	Z5xZ65	1	L1-trivial-multiplier	1	325						undecided		L1-trivial-multiplier	
 N28879	SDS(325,193,2,[5,65])	325	193	2	191	Z5xZ65	1	L2-no-self-conjugate-prime	3	125						undecided		L2-no-self-conjugate-prime	
 N28905	SDS(325,220,9,[5,65])	325	220	9	211	Z5xZ65	1	L2-no-self-conjugate-prime	3	125						undecided		L2-no-self-conjugate-prime	
@@ -1471,7 +1421,6 @@ N28981	SDS(325,265,40,[5,65])	325	265	40	225	Z5xZ65	25	G4-p2-sylow-rank2			3:w5	
 N28983	SDS(325,265,134,[5,65])	325	265	134	131	Z5xZ65	1	L1-trivial-multiplier	1	325						undecided		L1-trivial-multiplier	
 N29009	SDS(325,289,64,[5,65])	325	289	64	225	Z5xZ65	25	G4-p2-sylow-rank2			3:w5	5	2	5^[1, 1]	1	search-none-cert-large	153.096	G4-p2-sylow-rank2	search ANT lists + join (A1/A2)
 N29011	SDS(325,289,98,[5,65])	325	289	98	191	Z5xZ65	1	L2-no-self-conjugate-prime	3	125						undecided		L2-no-self-conjugate-prime	
-N29017	SDS(325,292,171,[5,65])	325	292	171	121	Z5xZ65	1	L3-self-conjugate-even	12	50	11:w13					lean-row-outside-root	0.009	lean-row-outside-root	lean IndexQRows.Part06; search complement packing search on C9 orbits (P2); complement positivity on C9 orbits (T-A7b/c); round4 b-index-q
 N29069	SDS(325,324,99,[5,65])	325	324	99	225	Z5xZ65	25	G4-p2-sylow-rank2			3:w5	5	2	5^[1, 1]	1	search-none-cert-small	0.045	G4-p2-sylow-rank2	search ANT lists + join (A1/A2)
 N29664	SDS(330,130,30,[330])	330	130	30	100	Z330	10	G1-two-primes-in-gcd				2,5	2,2	2^[1];5^[1]	5	search-none-cert-small	0.367	G1-two-primes-in-gcd	search ANT lists + join (A1/A2)
 N29670	SDS(330,162,18,[330])	330	162	18	144	Z330	6	G1-two-primes-in-gcd				2,3	4,2	2^[1];3^[1]	10	search-none-cert-small	0.01	G1-two-primes-in-gcd	search Tan 2018 Thm 3.4 channels + C10 (join)
@@ -1556,7 +1505,6 @@ N31671	SDS(342,286,90,[342])	342	286	90	196	Z342	2	G3-p2-cyclic-sylow				2	2	2^[
 N31727	SDS(343,58,9,[7,7,7])	343	58	9	49	Z7xZ7xZ7	49	G4-p2-sylow-rank2				7	2	7^[1, 1, 1]	1	undecided		G4-p2-sylow-rank2	
 N31728	SDS(343,58,9,[7,49])	343	58	9	49	Z7xZ49	49	G4-p2-sylow-rank2				7	2	7^[2, 1]	1	undecided		G4-p2-sylow-rank2	
 N31736	SDS(343,64,6,[7,7,7])	343	64	6	58	Z7xZ7xZ7	1	L1-trivial-multiplier	1	343						undecided		L1-trivial-multiplier	
-N31737	SDS(343,64,6,[7,49])	343	64	6	58	Z7xZ49	1	L2-no-self-conjugate-prime	7	91						verified-rule-fires		verified-rule-fires	rules C91L0; lean IndexQSignRows.Part03; round4 b-index-q,b-long-round
 N31763	SDS(343,112,14,[7,7,7])	343	112	14	98	Z7xZ7xZ7	49	G4-p2-sylow-rank2				7	2	7^[1, 1, 1]	1	undecided		G4-p2-sylow-rank2	
 N31764	SDS(343,112,14,[7,49])	343	112	14	98	Z7xZ49	49	G4-p2-sylow-rank2				7	2	7^[2, 1]	1	undecided		G4-p2-sylow-rank2	
 N31767	SDS(343,115,17,[7,49])	343	115	17	98	Z7xZ49	49	G4-p2-sylow-rank2				7	2	7^[2, 1]	1	undecided		G4-p2-sylow-rank2	
@@ -1569,25 +1517,21 @@ N31835	SDS(343,175,27,[7,7,7])	343	175	27	148	Z7xZ7xZ7	1	L2-no-self-conjugate-pr
 N31838	SDS(343,175,83,[7,7,7])	343	175	83	92	Z7xZ7xZ7	1	L2-no-self-conjugate-prime	3	115						undecided		L2-no-self-conjugate-prime	
 N31841	SDS(343,175,87,[7,7,7])	343	175	87	88	Z7xZ7xZ7	1	L2-no-self-conjugate-prime	3	115						undecided		L2-no-self-conjugate-prime	
 N31850	SDS(343,180,8,[7,7,7])	343	180	8	172	Z7xZ7xZ7	1	L1-trivial-multiplier	1	343						undecided		L1-trivial-multiplier	
-N31851	SDS(343,180,8,[7,49])	343	180	8	172	Z7xZ49	1	L2-no-self-conjugate-prime	7	91						verified-rule-fires		verified-rule-fires	rules C91L0; lean IndexQRows.Part06; round4 b-index-q,b-long-round
 N31856	SDS(343,180,82,[7,7,7])	343	180	82	98	Z7xZ7xZ7	49	G4-p2-sylow-rank2				7	2	7^[1, 1, 1]	1	undecided		G4-p2-sylow-rank2	
 N31857	SDS(343,180,82,[7,49])	343	180	82	98	Z7xZ49	49	G4-p2-sylow-rank2				7	2	7^[2, 1]	1	undecided		G4-p2-sylow-rank2	
 N31859	SDS(343,180,88,[7,7,7])	343	180	88	92	Z7xZ7xZ7	1	L2-no-self-conjugate-prime	3	115						undecided		L2-no-self-conjugate-prime	
 N31868	SDS(343,187,89,[7,7,7])	343	187	89	98	Z7xZ7xZ7	49	G4-p2-sylow-rank2				7	2	7^[1, 1, 1]	1	undecided		G4-p2-sylow-rank2	
 N31869	SDS(343,187,89,[7,49])	343	187	89	98	Z7xZ49	49	G4-p2-sylow-rank2				7	2	7^[2, 1]	1	undecided		G4-p2-sylow-rank2	
 N31874	SDS(343,196,80,[7,7,7])	343	196	80	116	Z7xZ7xZ7	1	L1-trivial-multiplier	1	343						undecided		L1-trivial-multiplier	
-N31875	SDS(343,196,80,[7,49])	343	196	80	116	Z7xZ49	1	L2-no-self-conjugate-prime	7	91						verified-rule-fires		verified-rule-fires	rules C91L0; lean IndexQRows.Part06; round4 b-index-q
 N31881	SDS(343,199,3,[7,49])	343	199	3	196	Z7xZ49	49	G4-p2-sylow-rank2				7	2	7^[2, 1]	1	undecided		G4-p2-sylow-rank2	
 N31883	SDS(343,199,15,[7,7,7])	343	199	15	184	Z7xZ7xZ7	1	L2-no-self-conjugate-prime	3	115						undecided		L2-no-self-conjugate-prime	
 N31889	SDS(343,207,11,[7,7,7])	343	207	11	196	Z7xZ7xZ7	49	G4-p2-sylow-rank2				7	2	7^[1, 1, 1]	1	undecided		G4-p2-sylow-rank2	
 N31890	SDS(343,207,11,[7,49])	343	207	11	196	Z7xZ49	49	G4-p2-sylow-rank2				7	2	7^[2, 1]	1	undecided		G4-p2-sylow-rank2	
 N31892	SDS(343,207,79,[7,7,7])	343	207	79	128	Z7xZ7xZ7	1	L2-no-self-conjugate-prime	3	115						undecided		L2-no-self-conjugate-prime	
 N31895	SDS(343,207,91,[7,7,7])	343	207	91	116	Z7xZ7xZ7	1	L1-trivial-multiplier	1	343						undecided		L1-trivial-multiplier	
-N31896	SDS(343,207,91,[7,49])	343	207	91	116	Z7xZ49	1	L2-no-self-conjugate-prime	7	91						verified-rule-fires		verified-rule-fires	rules C91L0; lean IndexQRows.Part06; round4 b-index-q,b-long-round
 N31907	SDS(343,216,20,[7,7,7])	343	216	20	196	Z7xZ7xZ7	49	G4-p2-sylow-rank2				7	2	7^[1, 1, 1]	1	undecided		G4-p2-sylow-rank2	
 N31908	SDS(343,216,20,[7,49])	343	216	20	196	Z7xZ49	49	G4-p2-sylow-rank2				7	2	7^[2, 1]	1	undecided		G4-p2-sylow-rank2	
 N31919	SDS(343,220,78,[7,7,7])	343	220	78	142	Z7xZ7xZ7	1	L1-trivial-multiplier	1	343						undecided		L1-trivial-multiplier	
-N31920	SDS(343,220,78,[7,49])	343	220	78	142	Z7xZ49	1	L2-no-self-conjugate-prime	7	91						verified-rule-fires		verified-rule-fires	rules C91L0; lean IndexQRows.Part06; round4 b-index-q
 N31922	SDS(343,220,92,[7,7,7])	343	220	92	128	Z7xZ7xZ7	1	L2-no-self-conjugate-prime	3	115						undecided		L2-no-self-conjugate-prime	
 N31925	SDS(343,225,28,[7,7,7])	343	225	28	197	Z7xZ7xZ7	1	L1-trivial-multiplier	1	343						undecided		L1-trivial-multiplier	
 N31926	SDS(343,225,28,[7,49])	343	225	28	197	Z7xZ49	1	L1-trivial-multiplier	1	343						undecided		L1-trivial-multiplier	
@@ -1597,11 +1541,9 @@ N31964	SDS(343,234,23,[7,7,7])	343	234	23	211	Z7xZ7xZ7	1	L1-trivial-multiplier	1
 N31970	SDS(343,234,121,[7,7,7])	343	234	121	113	Z7xZ7xZ7	1	L1-trivial-multiplier	1	343						undecided		L1-trivial-multiplier	
 N31977	SDS(343,235,77,[7,49])	343	235	77	158	Z7xZ49	1	L2-no-self-conjugate-prime	3	115						undecided		L2-no-self-conjugate-prime	
 N31979	SDS(343,235,93,[7,7,7])	343	235	93	142	Z7xZ7xZ7	1	L1-trivial-multiplier	1	343						undecided		L1-trivial-multiplier	
-N31980	SDS(343,235,93,[7,49])	343	235	93	142	Z7xZ49	1	L2-no-self-conjugate-prime	7	91						verified-rule-fires		verified-rule-fires	rules C91L0; lean IndexQRows.Part06; round4 b-index-q,b-long-round
 N31982	SDS(343,235,137,[7,7,7])	343	235	137	98	Z7xZ7xZ7	49	G4-p2-sylow-rank2				7	2	7^[1, 1, 1]	1	undecided		G4-p2-sylow-rank2	
 N31983	SDS(343,235,137,[7,49])	343	235	137	98	Z7xZ49	49	G4-p2-sylow-rank2				7	2	7^[2, 1]	1	undecided		G4-p2-sylow-rank2	
 N31985	SDS(343,244,18,[7,7,7])	343	244	18	226	Z7xZ7xZ7	1	L1-trivial-multiplier	1	343						undecided		L1-trivial-multiplier	
-N31986	SDS(343,244,18,[7,49])	343	244	18	226	Z7xZ49	1	L2-no-self-conjugate-prime	7	91						verified-rule-fires		verified-rule-fires	rules C91L0; lean IndexQRows.Part06; round4 b-index-q,b-long-round
 N31991	SDS(343,244,146,[7,7,7])	343	244	146	98	Z7xZ7xZ7	49	G4-p2-sylow-rank2				7	2	7^[1, 1, 1]	1	undecided		G4-p2-sylow-rank2	
 N31992	SDS(343,244,146,[7,49])	343	244	146	98	Z7xZ49	49	G4-p2-sylow-rank2				7	2	7^[2, 1]	1	exploration-rule-kill		G4-p2-sylow-rank2	round4 b-long-round
 N31995	SDS(343,247,51,[7,49])	343	247	51	196	Z7xZ49	49	G4-p2-sylow-rank2				7	2	7^[2, 1]	1	undecided		G4-p2-sylow-rank2	
@@ -1609,12 +1551,10 @@ N32006	SDS(343,252,76,[7,7,7])	343	252	76	176	Z7xZ7xZ7	1	L2-no-self-conjugate-pr
 N32010	SDS(343,252,94,[7,49])	343	252	94	158	Z7xZ49	1	L2-no-self-conjugate-prime	3	115						undecided		L2-no-self-conjugate-prime	
 N32012	SDS(343,253,14,[7,7,7])	343	253	14	239	Z7xZ7xZ7	1	L1-trivial-multiplier	1	343						undecided		L1-trivial-multiplier	
 N32021	SDS(343,256,24,[7,7,7])	343	256	24	232	Z7xZ7xZ7	1	L1-trivial-multiplier	1	343						undecided		L1-trivial-multiplier	
-N32022	SDS(343,256,24,[7,49])	343	256	24	232	Z7xZ49	1	L2-no-self-conjugate-prime	7	91						verified-rule-fires		verified-rule-fires	rules C91L0; lean IndexQRows.Part07; round4 b-index-q,b-long-round
 N32045	SDS(343,271,75,[7,7,7])	343	271	75	196	Z7xZ7xZ7	49	G4-p2-sylow-rank2				7	2	7^[1, 1, 1]	1	undecided		G4-p2-sylow-rank2	
 N32046	SDS(343,271,75,[7,49])	343	271	75	196	Z7xZ49	49	G4-p2-sylow-rank2				7	2	7^[2, 1]	1	undecided		G4-p2-sylow-rank2	
 N32048	SDS(343,271,95,[7,7,7])	343	271	95	176	Z7xZ7xZ7	1	L2-no-self-conjugate-prime	3	115						undecided		L2-no-self-conjugate-prime	
 N32066	SDS(343,283,29,[7,7,7])	343	283	29	254	Z7xZ7xZ7	1	L1-trivial-multiplier	1	343						undecided		L1-trivial-multiplier	
-N32067	SDS(343,283,29,[7,49])	343	283	29	254	Z7xZ49	1	L2-no-self-conjugate-prime	7	91						verified-rule-fires		verified-rule-fires	rules C91L0; lean IndexQRows.Part07; round4 b-index-q,b-long-round
 N32084	SDS(343,289,8,[7,7,7])	343	289	8	281	Z7xZ7xZ7	1	L1-trivial-multiplier	1	343						undecided		L1-trivial-multiplier	
 N32096	SDS(343,292,96,[7,7,7])	343	292	96	196	Z7xZ7xZ7	49	G4-p2-sylow-rank2				7	2	7^[1, 1, 1]	1	undecided		G4-p2-sylow-rank2	
 N32097	SDS(343,292,96,[7,49])	343	292	96	196	Z7xZ49	49	G4-p2-sylow-rank2				7	2	7^[2, 1]	1	exploration-rule-kill		G4-p2-sylow-rank2	round4 b-long-round
@@ -1676,7 +1616,6 @@ N33414	SDS(351,191,83,[3,3,39])	351	191	83	108	Z3xZ3xZ39	27	G6-p-odd-power>=3			
 N33415	SDS(351,191,83,[3,117])	351	191	83	108	Z3xZ117	27	G6-p-odd-power>=3			2:w3	3	3	3^[2, 1]	3	search-none-cert-small	0.008	G6-p-odd-power>=3	search O3 tower: quotient image or complete search
 N33417	SDS(351,191,91,[3,3,39])	351	191	91	100	Z3xZ3xZ39	1	L3-self-conjugate-even	4	95	2:w3,5:w3					undecided		L3-self-conjugate-even	
 N33418	SDS(351,191,91,[3,117])	351	191	91	100	Z3xZ117	1	L3-self-conjugate-even	4	95	2:w3,5:w3					search-none-cert-large	16.095	L3-self-conjugate-even	search MF partial multiplier theorem + norm test (F2)
-N33419	SDS(351,191,91,[351])	351	191	91	100	Z351	1	L3-self-conjugate-even	12	53	2:w3,5:w3					lean-row-outside-root	0.23	lean-row-outside-root	lean IndexQSignRows.Part04; search lattice closing of the mod-q tree (C9/C10/C24); round4 b-index-q
 N33435	SDS(351,200,92,[3,3,39])	351	200	92	108	Z3xZ3xZ39	27	G6-p-odd-power>=3			2:w3	3	3	3^[1, 1, 1]	3	undecided		G6-p-odd-power>=3	
 N33436	SDS(351,200,92,[3,117])	351	200	92	108	Z3xZ117	27	G6-p-odd-power>=3			2:w3	3	3	3^[2, 1]	3	search-none-cert-small	0.008	G6-p-odd-power>=3	search O3 tower: quotient image or complete search
 N33459	SDS(351,214,57,[3,3,39])	351	214	57	157	Z3xZ3xZ39	1	L1-trivial-multiplier	1	351						undecided		L1-trivial-multiplier	
@@ -1718,7 +1657,6 @@ N33691	SDS(351,319,75,[3,117])	351	319	75	244	Z3xZ117	1	L1-trivial-multiplier	1	
 N33705	SDS(351,326,1,[3,3,39])	351	326	1	325	Z3xZ3xZ39	13	G2-p-simple			5:w3	13	1	13^[1]	1	undecided		G2-p-simple	
 N33714	SDS(351,326,299,[3,3,39])	351	326	299	27	Z3xZ3xZ39	27	G6-p-odd-power>=3				3	3	3^[1, 1, 1]	3	search-none-cert-small	0.178	G6-p-odd-power>=3	search Tan 2018 Thm 3.4 channels + C10 (join)
 N33715	SDS(351,326,299,[3,117])	351	326	299	27	Z3xZ117	27	G6-p-odd-power>=3				3	3	3^[2, 1]	3	search-none-cert-small	0.178	G6-p-odd-power>=3	search Tan 2018 Thm 3.4 channels + C10 (join)
-N33718	SDS(351,329,16,[3,117])	351	329	16	313	Z3xZ117	1	L2-no-self-conjugate-prime	3	195						verified-rule-fires	0.483	verified-rule-fires	rules C91L0; lean IndexQRows.Part07; search I25 mod-q split on quotients; round4 b-index-q
 N33765	SDS(352,40,4,[2,2,2,2,22])	352	40	4	36	Z2xZ2xZ2xZ2xZ22	4	G4-p2-sylow-rank2				2	2	2^[1, 1, 1, 1, 1]	5	lean-row-outside-root	0.943	lean-row-outside-root	lean Klein3Rows.Part07; search Tan 2018 Thm 3.4 channels + C10 (join)
 N33766	SDS(352,40,4,[2,2,2,44])	352	40	4	36	Z2xZ2xZ2xZ44	4	G4-p2-sylow-rank2			3:w4	2	2	2^[2, 1, 1, 1]	5	lean-row-outside-root	0.943	lean-row-outside-root	lean Klein3Rows.Part07; search Tan 2018 Thm 3.4 channels + C10 (join)
 N33768	SDS(352,40,4,[2,4,44])	352	40	4	36	Z2xZ4xZ44	4	G4-p2-sylow-rank2			3:w4	2	2	2^[2, 2, 1]	5	lean-row-outside-root	0.943	lean-row-outside-root	lean Klein3Rows.Part07; search Tan 2018 Thm 3.4 channels + C10 (join)
@@ -1826,11 +1764,9 @@ N35498	SDS(360,300,104,[2,180])	360	300	104	196	Z2xZ180	4	G4-p2-sylow-rank2			7:
 N35499	SDS(360,300,104,[3,120])	360	300	104	196	Z3xZ120	4	G3-p2-cyclic-sylow			7:w4	2	2	2^[3]	2	undecided		G3-p2-cyclic-sylow	
 N35500	SDS(360,300,104,[6,60])	360	300	104	196	Z6xZ60	4	G4-p2-sylow-rank2			7:w4	2	2	2^[2, 1]	2	undecided		G4-p2-sylow-rank2	
 N35501	SDS(360,300,104,[360])	360	300	104	196	Z360	4	G3-p2-cyclic-sylow			7:w4	2	2	2^[3]	6	search-none-cert-large	7.227	G3-p2-cyclic-sylow	search ANT spectral decision (A3)
-N35517	SDS(360,303,14,[3,120])	360	303	14	289	Z3xZ120	1	L3-self-conjugate-even	4	112	17:w3					lean-row-outside-root	0.009	lean-row-outside-root	lean RigidRows.Part15; search ANT A3 on gcd(v,n) = 1 rows (F4); rigidity lemma + lift (RL/RL2)
 N35519	SDS(360,303,14,[360])	360	303	14	289	Z360	1	L3-self-conjugate-even	4	112	17:w3					lean-row-outside-root	3.38	lean-row-outside-root	lean RigidRows.Part16; search rigidity lemma + lift (RL/RL2)
 N35541	SDS(360,320,176,[3,120])	360	320	176	144	Z3xZ120	72	G1-two-primes-in-gcd				2,3	4,2	2^[3];3^[1, 1]	4	search-none-cert-small	0.009	G1-two-primes-in-gcd	search structure piece/sieve join S1-S3 (Tan + ANT lists)
 N35542	SDS(360,320,176,[6,60])	360	320	176	144	Z6xZ60	72	G1-two-primes-in-gcd				2,3	4,2	2^[2, 1];3^[1, 1]	4	undecided		G1-two-primes-in-gcd	
-N35547	SDS(360,321,272,[3,120])	360	321	272	49	Z3xZ120	1	L3-self-conjugate-even	4	117	7:w4					lean-row-outside-root	0.127	lean-row-outside-root	lean RigidRows.Part09; search ANT A3 on gcd(v,n) = 1 rows (F4); rigidity lemma + lift (RL/RL2)
 N35618	SDS(361,81,4,[19,19])	361	81	4	77	Z19xZ19	1	L2-no-self-conjugate-prime	3	121						undecided		L2-no-self-conjugate-prime	
 N35624	SDS(361,121,2,[19,19])	361	121	2	119	Z19xZ19	1	L2-no-self-conjugate-prime	3	121						undecided		L2-no-self-conjugate-prime	
 N35638	SDS(361,124,41,[19,19])	361	124	41	83	Z19xZ19	1	L2-no-self-conjugate-prime	3	121						undecided		L2-no-self-conjugate-prime	
@@ -1856,7 +1792,6 @@ N36101	SDS(363,226,27,[11,33])	363	226	27	199	Z11xZ33	1	L1-trivial-multiplier	1	
 N36139	SDS(363,254,55,[11,33])	363	254	55	199	Z11xZ33	1	L1-trivial-multiplier	1	363						undecided		L1-trivial-multiplier	
 N36163	SDS(363,281,80,[11,33])	363	281	80	201	Z11xZ33	3	G2-p-simple				3	1	3^[1]	1	undecided		G2-p-simple	
 N36164	SDS(363,281,80,[363])	363	281	80	201	Z363	3	G2-p-simple				3	1	3^[1]	1	search-none-cert-small	0.229	G2-p-simple	search MF partial multiplier theorem + norm test (F2)
-N36167	SDS(363,282,39,[11,33])	363	282	39	243	Z11xZ33	3	G6-p-odd-power>=3				3	5	3^[1]	5	lean-row-outside-root	0.815	lean-row-outside-root	lean TomographyQuotRows.N36167; search Theorem G + inertia descent (F1)
 N36197	SDS(363,302,101,[11,33])	363	302	101	201	Z11xZ33	3	G2-p-simple				3	1	3^[1]	1	undecided		G2-p-simple	
 N36198	SDS(363,302,101,[363])	363	302	101	201	Z363	3	G2-p-simple				3	1	3^[1]	1	search-none-cert-small	0.229	G2-p-simple	search MF partial multiplier theorem + norm test (F2)
 N36246	SDS(363,326,35,[363])	363	326	35	291	Z363	3	G2-p-simple				3	1	3^[1]	5	search-none-cert-small	0.019	G2-p-simple	search lattice closing of the mod-q tree (C9/C10/C24)
@@ -1917,29 +1852,20 @@ N38331	SDS(375,157,6,[5,75])	375	157	6	151	Z5xZ75	1	L1-trivial-multiplier	1	375	
 N38336	SDS(375,166,15,[5,5,15])	375	166	15	151	Z5xZ5xZ15	1	L1-trivial-multiplier	1	375						undecided		L1-trivial-multiplier	
 N38337	SDS(375,166,15,[5,75])	375	166	15	151	Z5xZ75	1	L1-trivial-multiplier	1	375						undecided		L1-trivial-multiplier	
 N38351	SDS(375,170,49,[5,5,15])	375	170	49	121	Z5xZ5xZ15	1	L3-self-conjugate-even	2	250	11:w3					undecided		L3-self-conjugate-even	
-N38352	SDS(375,170,49,[5,75])	375	170	49	121	Z5xZ75	1	L3-self-conjugate-even	10	90	11:w3					verified-rule-fires		verified-rule-fires	rules C91L0; lean IndexQSignRows.Part05; round4 b-index-q
 N38366	SDS(375,185,4,[5,5,15])	375	185	4	181	Z5xZ5xZ15	1	L1-trivial-multiplier	1	375						undecided		L1-trivial-multiplier	
 N38381	SDS(375,191,91,[5,5,15])	375	191	91	100	Z5xZ5xZ15	25	G4-p2-sylow-rank2			2:w3	5	2	5^[1, 1, 1]	2	undecided		G4-p2-sylow-rank2	
 N38382	SDS(375,191,91,[5,75])	375	191	91	100	Z5xZ75	25	G4-p2-sylow-rank2			2:w3	5	2	5^[2, 1]	2	undecided		G4-p2-sylow-rank2	
 N38390	SDS(375,196,96,[5,5,15])	375	196	96	100	Z5xZ5xZ15	25	G4-p2-sylow-rank2			2:w3	5	2	5^[1, 1, 1]	2	undecided		G4-p2-sylow-rank2	
 N38391	SDS(375,196,96,[5,75])	375	196	96	100	Z5xZ75	25	G4-p2-sylow-rank2			2:w3	5	2	5^[2, 1]	2	undecided		G4-p2-sylow-rank2	
 N38411	SDS(375,212,88,[5,5,15])	375	212	88	124	Z5xZ5xZ15	1	L1-trivial-multiplier	1	375	2:w3					undecided		L1-trivial-multiplier	
-N38412	SDS(375,212,88,[5,75])	375	212	88	124	Z5xZ75	1	L3-self-conjugate-even	5	135	2:w3					verified-rule-fires		verified-rule-fires	rules C91L0; lean IndexQSignRows.Part05; round4 b-index-q,b-long-round
 N38417	SDS(375,213,2,[5,5,15])	375	213	2	211	Z5xZ5xZ15	1	L1-trivial-multiplier	1	375						undecided		L1-trivial-multiplier	
-N38418	SDS(375,213,2,[5,75])	375	213	2	211	Z5xZ75	1	L2-no-self-conjugate-prime	5	135						verified-rule-fires		verified-rule-fires	rules C91L0; lean IndexQRows.Part07; round4 b-index-q
 N38438	SDS(375,223,99,[5,5,15])	375	223	99	124	Z5xZ5xZ15	1	L1-trivial-multiplier	1	375	2:w3					undecided		L1-trivial-multiplier	
-N38439	SDS(375,223,99,[5,75])	375	223	99	124	Z5xZ75	1	L3-self-conjugate-even	5	135	2:w3					verified-rule-fires		verified-rule-fires	rules C91L0; lean IndexQSignRows.Part05; round4 b-index-q,b-long-round
 N38477	SDS(375,246,5,[5,5,15])	375	246	5	241	Z5xZ5xZ15	1	L1-trivial-multiplier	1	375						undecided		L1-trivial-multiplier	
 N38483	SDS(375,247,3,[5,5,15])	375	247	3	244	Z5xZ5xZ15	1	L1-trivial-multiplier	1	375	2:w3					undecided		L1-trivial-multiplier	
-N38484	SDS(375,247,3,[5,75])	375	247	3	244	Z5xZ75	1	L3-self-conjugate-even	5	135	2:w3					verified-rule-fires		verified-rule-fires	rules C91L0; lean IndexQRows.Part07; round4 b-index-q,b-long-round
 N38510	SDS(375,254,73,[5,5,15])	375	254	73	181	Z5xZ5xZ15	1	L1-trivial-multiplier	1	375						undecided		L1-trivial-multiplier	
-N38511	SDS(375,254,73,[5,75])	375	254	73	181	Z5xZ75	1	L2-no-self-conjugate-prime	5	135						verified-rule-fires		verified-rule-fires	rules C91L0; lean IndexQRows.Part07; round4 b-index-q,b-long-round
 N38543	SDS(375,273,152,[5,5,15])	375	273	152	121	Z5xZ5xZ15	1	L3-self-conjugate-even	2	250	11:w3					undecided		L3-self-conjugate-even	
-N38544	SDS(375,273,152,[5,75])	375	273	152	121	Z5xZ75	1	L3-self-conjugate-even	10	90	11:w3					verified-rule-fires		verified-rule-fires	rules C91L0; lean IndexQSignRows.Part05; round4 b-index-q
 N38606	SDS(375,297,116,[5,5,15])	375	297	116	181	Z5xZ5xZ15	1	L1-trivial-multiplier	1	375						undecided		L1-trivial-multiplier	
-N38607	SDS(375,297,116,[5,75])	375	297	116	181	Z5xZ75	1	L2-no-self-conjugate-prime	5	135						verified-rule-fires		verified-rule-fires	rules C91L0; lean IndexQRows.Part07; round4 b-index-q,b-long-round
 N38696	SDS(375,342,71,[5,5,15])	375	342	71	271	Z5xZ5xZ15	1	L1-trivial-multiplier	1	375						undecided		L1-trivial-multiplier	
-N38697	SDS(375,342,71,[5,75])	375	342	71	271	Z5xZ75	1	L2-no-self-conjugate-prime	5	135						verified-rule-fires		verified-rule-fires	rules C91L0; lean IndexQRows.Part07; round4 b-index-q,b-long-round
 N39199	SDS(378,74,10,[3,3,42])	378	74	10	64	Z3xZ3xZ42	2	G5-p2b-b>=2				2	6	2^[1]	6	search-none-cert-small	0.232	G5-p2b-b>=2	search lattice closing of the mod-q tree (C9/C10/C24)
 N39200	SDS(378,74,10,[3,126])	378	74	10	64	Z3xZ126	2	G5-p2b-b>=2				2	6	2^[1]	6	search-none-cert-small	0.223	G5-p2b-b>=2	search ANT lists + join (A1/A2); lattice closing of the mod-q tree (C9/C10/C24)
 N39223	SDS(378,146,2,[3,3,42])	378	146	2	144	Z3xZ3xZ42	18	G1-two-primes-in-gcd				2,3	4,2	2^[1];3^[1, 1, 1]	3	undecided		G1-two-primes-in-gcd	
@@ -2180,8 +2106,6 @@ N43293	SDS(395,182,1,[395])	395	182	1	181	Z395	1	L2-no-self-conjugate-prime	3	13
 N43317	SDS(395,226,45,[395])	395	226	45	181	Z395	1	L2-no-self-conjugate-prime	3	135						undecided		L2-no-self-conjugate-prime	
 N43402	SDS(395,353,172,[395])	395	353	172	181	Z395	1	L2-no-self-conjugate-prime	3	135						undecided		L2-no-self-conjugate-prime	
 N43471	SDS(396,124,24,[6,66])	396	124	24	100	Z6xZ66	4	G4-p2-sylow-rank2			5:w3	2	2	2^[1, 1]	5	undecided		G4-p2-sylow-rank2	
-N43502	SDS(396,171,2,[3,132])	396	171	2	169	Z3xZ132	1	L3-self-conjugate-even	10	72	13:w11					lean-row-outside-root		lean-row-outside-root	lean IndexQRows.Part07; round4 b-index-q
-N43504	SDS(396,171,2,[396])	396	171	2	169	Z396	1	L3-self-conjugate-even	30	40	13:w11					lean-row-outside-root	9.427	lean-row-outside-root	lean IndexQRows.Part07; search lattice closing of the mod-q tree (C9/C10/C24); round4 b-index-q
 N43535	SDS(396,204,8,[6,66])	396	204	8	196	Z6xZ66	4	G4-p2-sylow-rank2			7:w11	2	2	2^[1, 1]	5	search-none-cert-small	0.034	G4-p2-sylow-rank2	search ANT lists + join (A1/A2); lattice closing of the mod-q tree (C9/C10/C24)
 N43541	SDS(396,231,6,[2,198])	396	231	6	225	Z2xZ198	9	G3-p2-cyclic-sylow			5:w3	3	2	3^[2]	5	search-none-cert-small	0.207	G3-p2-cyclic-sylow	search ANT lists + join (A1/A2); round4 a-field-descent
 N43542	SDS(396,231,6,[3,132])	396	231	6	225	Z3xZ132	9	G4-p2-sylow-rank2			5:w3	3	2	3^[1, 1]	5	search-none-cert-large	3.487	G4-p2-sylow-rank2	search ANT lists + join (A1/A2)
@@ -2218,10 +2142,8 @@ N44130	SDS(399,280,108,[399])	399	280	108	172	Z399	1	L3-self-conjugate-even	3	14
 N44132	SDS(399,285,122,[399])	399	285	122	163	Z399	1	L2-no-self-conjugate-prime	3	135						undecided		L2-no-self-conjugate-prime	
 N44142	SDS(399,301,138,[399])	399	301	138	163	Z399	1	L2-no-self-conjugate-prime	3	135						undecided		L2-no-self-conjugate-prime	
 N44145	SDS(399,303,131,[399])	399	303	131	172	Z399	1	L3-self-conjugate-even	3	147	2:w3					undecided		L3-self-conjugate-even	
-N44146	SDS(399,305,28,[399])	399	305	28	277	Z399	1	L2-no-self-conjugate-prime	3	135						lean-row-outside-root	0.037	lean-row-outside-root	lean QuotSplitRows.Part27; search I25 mod-q split on quotients
 N44152	SDS(399,313,36,[399])	399	313	36	277	Z399	1	L2-no-self-conjugate-prime	3	135						undecided		L2-no-self-conjugate-prime	
 N44160	SDS(399,321,20,[399])	399	321	20	301	Z399	7	G2-p-simple				7	1	7^[1]	3	undecided		G2-p-simple	
-N44169	SDS(399,329,52,[399])	399	329	52	277	Z399	1	L2-no-self-conjugate-prime	3	135						lean-row-outside-root	0.037	lean-row-outside-root	lean QuotSplitRows.Part27; search I25 mod-q split on quotients
 N44187	SDS(399,357,14,[399])	399	357	14	343	Z399	7	G6-p-odd-power>=3				7	3	7^[1]	3	search-none-cert-small	0.008	G6-p-odd-power>=3	search Theorem G + inertia descent (F1)
 N44202	SDS(399,377,76,[399])	399	377	76	301	Z399	7	G2-p-simple				7	1	7^[1]	3	undecided		G2-p-simple	
 N44234	SDS(400,85,4,[5,80])	400	85	4	81	Z5xZ80	1	L3-self-conjugate-even	4	103	3:w4					search-none-cert-small	0.177	L3-self-conjugate-even	search ANT A3 on gcd(v,n) = 1 rows (F4); rigidity lemma + lift (RL/RL2)
@@ -2257,10 +2179,8 @@ N44329	SDS(400,156,56,[2,2,10,10])	400	156	56	100	Z2xZ2xZ10xZ10	100	G1-two-prime
 N44331	SDS(400,156,56,[2,10,20])	400	156	56	100	Z2xZ10xZ20	100	G1-two-primes-in-gcd				2,5	2,2	2^[2, 1, 1];5^[1, 1]	1	undecided		G1-two-primes-in-gcd	
 N44335	SDS(400,156,56,[10,40])	400	156	56	100	Z10xZ40	100	G1-two-primes-in-gcd				2,5	2,2	2^[3, 1];5^[1, 1]	1	undecided		G1-two-primes-in-gcd	
 N44336	SDS(400,156,56,[20,20])	400	156	56	100	Z20xZ20	100	G1-two-primes-in-gcd				2,5	2,2	2^[2, 2];5^[1, 1]	1	undecided		G1-two-primes-in-gcd	
-N44368	SDS(400,169,48,[2,2,2,50])	400	169	48	121	Z2xZ2xZ2xZ50	1	L2-no-self-conjugate-prime	5	144						verified-rule-fires		verified-rule-fires	rules C91L0; lean IndexQSignRows.Part05; round4 a-field-descent,b-index-q
 N44369	SDS(400,169,48,[2,2,10,10])	400	169	48	121	Z2xZ2xZ10xZ10	1	L1-trivial-multiplier	1	400						search-none-cert-large	30.631	L1-trivial-multiplier	search O3 tower: quotient image or complete search
 N44371	SDS(400,169,48,[2,10,20])	400	169	48	121	Z2xZ10xZ20	1	L3-self-conjugate-even	2	300	11:w4					undecided		L3-self-conjugate-even	
-N44374	SDS(400,169,48,[5,80])	400	169	48	121	Z5xZ80	1	L3-self-conjugate-even	4	175	11:w4					lean-row-outside-root		lean-row-outside-root	lean IndexQSignRows.Part05; round4 b-index-q
 N44375	SDS(400,169,48,[10,40])	400	169	48	121	Z10xZ40	1	L3-self-conjugate-even	2	250	11:w4					undecided		L3-self-conjugate-even	
 N44376	SDS(400,169,48,[20,20])	400	169	48	121	Z20xZ20	1	L3-self-conjugate-even	2	250	11:w4					undecided		L3-self-conjugate-even	
 N44389	SDS(400,172,72,[2,2,10,10])	400	172	72	100	Z2xZ2xZ10xZ10	100	G1-two-primes-in-gcd				2,5	2,2	2^[1, 1, 1, 1];5^[1, 1]	1	undecided		G1-two-primes-in-gcd	
@@ -2286,9 +2206,7 @@ N44679	SDS(400,282,182,[2,2,10,10])	400	282	182	100	Z2xZ2xZ10xZ10	100	G1-two-pri
 N44681	SDS(400,282,182,[2,10,20])	400	282	182	100	Z2xZ10xZ20	100	G1-two-primes-in-gcd				2,5	2,2	2^[2, 1, 1];5^[1, 1]	1	undecided		G1-two-primes-in-gcd	
 N44685	SDS(400,282,182,[10,40])	400	282	182	100	Z10xZ40	100	G1-two-primes-in-gcd				2,5	2,2	2^[3, 1];5^[1, 1]	1	undecided		G1-two-primes-in-gcd	
 N44686	SDS(400,282,182,[20,20])	400	282	182	100	Z20xZ20	100	G1-two-primes-in-gcd				2,5	2,2	2^[2, 2];5^[1, 1]	1	undecided		G1-two-primes-in-gcd	
-N44718	SDS(400,291,170,[2,2,2,50])	400	291	170	121	Z2xZ2xZ2xZ50	1	L2-no-self-conjugate-prime	5	144						verified-rule-fires		verified-rule-fires	rules C91L0; lean IndexQSignRows.Part05; round4 a-field-descent,b-index-q
 N44719	SDS(400,291,170,[2,2,10,10])	400	291	170	121	Z2xZ2xZ10xZ10	1	L1-trivial-multiplier	1	400						search-none-cert-large	30.631	L1-trivial-multiplier	search O3 tower: quotient image or complete search
-N44724	SDS(400,291,170,[5,80])	400	291	170	121	Z5xZ80	1	L3-self-conjugate-even	4	175	11:w4					lean-row-outside-root		lean-row-outside-root	lean IndexQSignRows.Part06; round4 b-index-q
 N44725	SDS(400,291,170,[10,40])	400	291	170	121	Z10xZ40	1	L3-self-conjugate-even	2	250	11:w4					undecided		L3-self-conjugate-even	
 N44726	SDS(400,291,170,[20,20])	400	291	170	121	Z20xZ20	1	L3-self-conjugate-even	2	250	11:w4					undecided		L3-self-conjugate-even	
 N44754	SDS(400,301,76,[5,80])	400	301	76	225	Z5xZ80	25	G4-p2-sylow-rank2			3:w4	5	2	5^[1, 1]	2	undecided		G4-p2-sylow-rank2	
@@ -2448,7 +2366,6 @@ N48512	SDS(416,260,116,[2,2,104])	416	260	116	144	Z2xZ2xZ104	16	G5-p2b-b>=2			3:
 N48513	SDS(416,260,116,[2,4,52])	416	260	116	144	Z2xZ4xZ52	16	G5-p2b-b>=2			3:w4	2	4	2^[2, 2, 1]	3	undecided		G5-p2b-b>=2	
 N48515	SDS(416,260,116,[4,104])	416	260	116	144	Z4xZ104	16	G5-p2b-b>=2			3:w4	2	4	2^[3, 2]	3	undecided		G5-p2b-b>=2	
 N48565	SDS(416,275,50,[416])	416	275	50	225	Z416	1	L3-self-conjugate-even	2	312	3:w4,5:w13					undecided		L3-self-conjugate-even	
-N48649	SDS(416,319,30,[416])	416	319	30	289	Z416	1	L3-self-conjugate-even	6	88	17:w13					lean-row-outside-root	0.394	lean-row-outside-root	lean RigidRows.Part11; search rigidity lemma + lift (RL/RL2)
 N48659	SDS(416,326,2,[2,2,104])	416	326	2	324	Z2xZ2xZ104	4	G4-p2-sylow-rank2			3:w4	2	2	2^[3, 1, 1]	3	undecided		G4-p2-sylow-rank2	
 N48661	SDS(416,326,2,[2,208])	416	326	2	324	Z2xZ208	4	G4-p2-sylow-rank2			3:w4	2	2	2^[4, 1]	3	undecided		G4-p2-sylow-rank2	
 N48662	SDS(416,326,2,[4,104])	416	326	2	324	Z4xZ104	4	G4-p2-sylow-rank2			3:w4	2	2	2^[3, 2]	3	undecided		G4-p2-sylow-rank2	
@@ -2509,7 +2426,6 @@ N50022	SDS(423,330,47,[3,141])	423	330	47	283	Z3xZ141	1	L1-trivial-multiplier	1	
 N50072	SDS(423,365,82,[3,141])	423	365	82	283	Z3xZ141	1	L1-trivial-multiplier	1	423						undecided		L1-trivial-multiplier	
 N50160	SDS(423,414,131,[3,141])	423	414	131	283	Z3xZ141	1	L1-trivial-multiplier	1	423						undecided		L1-trivial-multiplier	
 N50494	SDS(425,153,9,[5,85])	425	153	9	144	Z5xZ85	1	L3-self-conjugate-even	2	225	2:w5,3:w5					undecided		L3-self-conjugate-even	
-N50616	SDS(425,281,160,[5,85])	425	281	160	121	Z5xZ85	1	L3-self-conjugate-even	16	50	11:w17					lean-row-outside-root	3.393	lean-row-outside-root	lean IndexQRows.Part09,RigidRows.Part14; search rigidity lemma + lift (RL/RL2); round4 b-index-q
 N50776	SDS(425,409,9,[5,85])	425	409	9	400	Z5xZ85	25	G4-p2-sylow-rank2			2:w5	5	2	5^[1, 1]	8	search-none-cert-large	2.78	G4-p2-sylow-rank2	search structure piece/sieve join S1-S3 (Tan + ANT lists)
 N50828	SDS(426,154,54,[426])	426	154	54	100	Z426	2	G3-p2-cyclic-sylow			5:w3	2	2	2^[1]	10	search-none-cert-small	0.622	G3-p2-cyclic-sylow	search ANT spectral decision (A3); lattice closing of the mod-q tree (C9/C10/C24)
 N50856	SDS(426,276,176,[426])	426	276	176	100	Z426	2	G3-p2-cyclic-sylow			5:w3	2	2	2^[1]	10	search-none-cert-small	0.646	G3-p2-cyclic-sylow	search ANT spectral decision (A3); lattice closing of the mod-q tree (C9/C10/C24)
@@ -2654,10 +2570,7 @@ N52648	SDS(432,360,36,[3,12,12])	432	360	36	324	Z3xZ12xZ12	108	G1-two-primes-in-
 N52649	SDS(432,360,36,[3,144])	432	360	36	324	Z3xZ144	108	G1-two-primes-in-gcd				2,3	2,4	2^[4];3^[2, 1]	1	undecided		G1-two-primes-in-gcd	
 N52651	SDS(432,360,36,[6,6,12])	432	360	36	324	Z6xZ6xZ12	108	G1-two-primes-in-gcd				2,3	2,4	2^[2, 1, 1];3^[1, 1, 1]	1	undecided		G1-two-primes-in-gcd	
 N52652	SDS(432,360,36,[6,72])	432	360	36	324	Z6xZ72	108	G1-two-primes-in-gcd				2,3	2,4	2^[3, 1];3^[2, 1]	1	undecided		G1-two-primes-in-gcd	
-N52660	SDS(432,363,2,[2,216])	432	363	2	361	Z2xZ216	1	L3-self-conjugate-even	6	150	19:w4					verified-rule-fires		verified-rule-fires	rules C91L0; lean IndexQRows.Part09; round4 a-field-descent,b-index-q
-N52661	SDS(432,363,2,[3,3,48])	432	363	2	361	Z3xZ3xZ48	1	L3-self-conjugate-even	4	189	19:w4					lean-row-outside-root	0.008	lean-row-outside-root	lean IndexQRows.Part09; search O3 tower: quotient image or complete search; round4 b-index-q
 N52662	SDS(432,363,2,[3,6,24])	432	363	2	361	Z3xZ6xZ24	1	L3-self-conjugate-even	2	270	19:w4					search-none-cert-small	0.009	L3-self-conjugate-even	search O3 tower: quotient image or complete search
-N52664	SDS(432,363,2,[3,144])	432	363	2	361	Z3xZ144	1	L3-self-conjugate-even	4	189	19:w4					lean-row-outside-root	0.008	lean-row-outside-root	lean IndexQRows.Part09; search O3 tower: quotient image or complete search; round4 b-index-q
 N52667	SDS(432,363,2,[6,72])	432	363	2	361	Z6xZ72	1	L3-self-conjugate-even	2	270	19:w4					search-none-cert-small	0.008	L3-self-conjugate-even	search O3 tower: quotient image or complete search
 N52778	SDS(432,384,60,[2,6,6,6])	432	384	60	324	Z2xZ6xZ6xZ6	108	G1-two-primes-in-gcd				2,3	2,4	2^[1, 1, 1, 1];3^[1, 1, 1]	1	undecided		G1-two-primes-in-gcd	
 N52781	SDS(432,384,60,[3,3,48])	432	384	60	324	Z3xZ3xZ48	108	G1-two-primes-in-gcd				2,3	2,4	2^[4];3^[1, 1, 1]	1	undecided		G1-two-primes-in-gcd	
@@ -2676,7 +2589,6 @@ N52943	SDS(432,418,222,[2,6,6,6])	432	418	222	196	Z2xZ6xZ6xZ6	4	G4-p2-sylow-rank
 N52944	SDS(432,418,222,[2,6,36])	432	418	222	196	Z2xZ6xZ36	4	G4-p2-sylow-rank2			7:w4	2	2	2^[2, 1, 1]	3	undecided		G4-p2-sylow-rank2	
 N52947	SDS(432,418,222,[3,6,24])	432	418	222	196	Z3xZ6xZ24	4	G4-p2-sylow-rank2			7:w4	2	2	2^[3, 1]	1	undecided		G4-p2-sylow-rank2	
 N52948	SDS(432,418,222,[3,12,12])	432	418	222	196	Z3xZ12xZ12	4	G4-p2-sylow-rank2			7:w4	2	2	2^[2, 2]	1	undecided		G4-p2-sylow-rank2	
-N52950	SDS(432,418,222,[4,108])	432	418	222	196	Z4xZ108	4	G4-p2-sylow-rank2			7:w4	2	2	2^[2, 2]	9	lean-row-outside-root	0.098	lean-row-outside-root	lean KleinJoinRows.Part12; search Tan 2018 Thm 3.4 channels + C10 (join)
 N52951	SDS(432,418,222,[6,6,12])	432	418	222	196	Z6xZ6xZ12	4	G4-p2-sylow-rank2			7:w4	2	2	2^[2, 1, 1]	1	undecided		G4-p2-sylow-rank2	
 N52952	SDS(432,418,222,[6,72])	432	418	222	196	Z6xZ72	4	G4-p2-sylow-rank2			7:w4	2	2	2^[3, 1]	3	undecided		G4-p2-sylow-rank2	
 N52953	SDS(432,418,222,[12,36])	432	418	222	196	Z12xZ36	4	G4-p2-sylow-rank2			7:w4	2	2	2^[2, 2]	3	undecided		G4-p2-sylow-rank2	
@@ -2732,7 +2644,6 @@ N54481	SDS(441,136,9,[7,63])	441	136	9	127	Z7xZ63	1	L1-trivial-multiplier	1	441	
 N54482	SDS(441,136,9,[21,21])	441	136	9	127	Z21xZ21	1	L1-trivial-multiplier	1	441						undecided		L1-trivial-multiplier	
 N54497	SDS(441,169,21,[7,63])	441	169	21	148	Z7xZ63	1	L1-trivial-multiplier	1	441	2:w3					undecided		L1-trivial-multiplier	
 N54498	SDS(441,169,21,[21,21])	441	169	21	148	Z21xZ21	1	L3-self-conjugate-even	3	153	2:w3					undecided		L3-self-conjugate-even	
-N54512	SDS(441,176,4,[3,147])	441	176	4	172	Z3xZ147	1	L3-self-conjugate-even	7	117	2:w3					verified-rule-fires		verified-rule-fires	rules C91L0; lean IndexQRows.Part09; round4 a-field-descent,b-index-q,b-long-round
 N54513	SDS(441,176,4,[7,63])	441	176	4	172	Z7xZ63	1	L1-trivial-multiplier	1	441	2:w3					search-none-cert-large	178.178	L1-trivial-multiplier	search MF partial multiplier theorem + norm test (F2)
 N54514	SDS(441,176,4,[21,21])	441	176	4	172	Z21xZ21	1	L1-trivial-multiplier	1	441	2:w3					undecided		L1-trivial-multiplier	
 N54532	SDS(441,185,41,[3,147])	441	185	41	144	Z3xZ147	9	G4-p2-sylow-rank2			2:w3	3	2	3^[1, 1]	21	search-none-cert-small	0.009	G4-p2-sylow-rank2	search structure piece/sieve join S1-S3 (Tan + ANT lists)
@@ -2743,7 +2654,6 @@ N54549	SDS(441,201,5,[7,63])	441	201	5	196	Z7xZ63	49	G4-p2-sylow-rank2			2:w3	7	
 N54550	SDS(441,201,5,[21,21])	441	201	5	196	Z21xZ21	49	G4-p2-sylow-rank2			2:w3	7	2	7^[1, 1]	1	undecided		G4-p2-sylow-rank2	
 N54564	SDS(441,201,57,[3,147])	441	201	57	144	Z3xZ147	9	G4-p2-sylow-rank2			2:w3	3	2	3^[1, 1]	21	search-none-cert-large	820.446	G4-p2-sylow-rank2	search Tan 2018 Thm 3.4 channels + C10 (join)
 N54566	SDS(441,201,57,[21,21])	441	201	57	144	Z21xZ21	9	G4-p2-sylow-rank2			2:w3	3	2	3^[1, 1]	3	undecided		G4-p2-sylow-rank2	
-N54572	SDS(441,201,74,[3,147])	441	201	74	127	Z3xZ147	1	L2-no-self-conjugate-prime	7	117						verified-rule-fires		verified-rule-fires	rules C91L0; lean IndexQRows.Part09; round4 a-field-descent,b-index-q,b-long-round
 N54573	SDS(441,201,74,[7,63])	441	201	74	127	Z7xZ63	1	L1-trivial-multiplier	1	441						undecided		L1-trivial-multiplier	
 N54574	SDS(441,201,74,[21,21])	441	201	74	127	Z21xZ21	1	L1-trivial-multiplier	1	441						undecided		L1-trivial-multiplier	
 N54581	SDS(441,209,13,[7,63])	441	209	13	196	Z7xZ63	49	G4-p2-sylow-rank2			2:w3	7	2	7^[1, 1]	3	undecided		G4-p2-sylow-rank2	
@@ -2751,7 +2661,6 @@ N54582	SDS(441,209,13,[21,21])	441	209	13	196	Z21xZ21	49	G4-p2-sylow-rank2			2:w
 N54604	SDS(441,224,28,[3,147])	441	224	28	196	Z3xZ147	49	G3-p2-cyclic-sylow			2:w3	7	2	7^[2]	1	exploration-rule-kill		G3-p2-cyclic-sylow	round4 a-field-descent
 N54605	SDS(441,224,28,[7,63])	441	224	28	196	Z7xZ63	49	G4-p2-sylow-rank2			2:w3	7	2	7^[1, 1]	3	undecided		G4-p2-sylow-rank2	
 N54606	SDS(441,224,28,[21,21])	441	224	28	196	Z21xZ21	49	G4-p2-sylow-rank2			2:w3	7	2	7^[1, 1]	1	undecided		G4-p2-sylow-rank2	
-N54608	SDS(441,224,52,[3,147])	441	224	52	172	Z3xZ147	1	L3-self-conjugate-even	7	117	2:w3					verified-rule-fires		verified-rule-fires	rules C91L0; lean IndexQRows.Part09; round4 a-field-descent,b-index-q,b-long-round
 N54609	SDS(441,224,52,[7,63])	441	224	52	172	Z7xZ63	1	L1-trivial-multiplier	1	441	2:w3					undecided		L1-trivial-multiplier	
 N54610	SDS(441,224,52,[21,21])	441	224	52	172	Z21xZ21	1	L1-trivial-multiplier	1	441	2:w3					undecided		L1-trivial-multiplier	
 N54630	SDS(441,236,25,[21,21])	441	236	25	211	Z21xZ21	1	L1-trivial-multiplier	1	441						undecided		L1-trivial-multiplier	
@@ -2759,11 +2668,9 @@ N54645	SDS(441,240,44,[7,63])	441	240	44	196	Z7xZ63	49	G4-p2-sylow-rank2			2:w3	
 N54646	SDS(441,240,44,[21,21])	441	240	44	196	Z21xZ21	49	G4-p2-sylow-rank2			2:w3	7	2	7^[1, 1]	1	undecided		G4-p2-sylow-rank2	
 N54677	SDS(441,265,9,[7,63])	441	265	9	256	Z7xZ63	1	L3-self-conjugate-even	6	83	2:w3					undecided		L3-self-conjugate-even	
 N54678	SDS(441,265,9,[21,21])	441	265	9	256	Z21xZ21	1	L3-self-conjugate-even	6	85	2:w3					undecided		L3-self-conjugate-even	
-N54680	SDS(441,265,54,[3,147])	441	265	54	211	Z3xZ147	1	L2-no-self-conjugate-prime	7	117						verified-rule-fires		verified-rule-fires	rules C91L0; lean IndexQRows.Part09; round4 a-field-descent,b-index-q,b-long-round
 N54682	SDS(441,265,54,[21,21])	441	265	54	211	Z21xZ21	1	L1-trivial-multiplier	1	441						undecided		L1-trivial-multiplier	
 N54685	SDS(441,265,69,[7,63])	441	265	69	196	Z7xZ63	49	G4-p2-sylow-rank2			2:w3	7	2	7^[1, 1]	3	undecided		G4-p2-sylow-rank2	
 N54686	SDS(441,265,69,[21,21])	441	265	69	196	Z21xZ21	49	G4-p2-sylow-rank2			2:w3	7	2	7^[1, 1]	1	undecided		G4-p2-sylow-rank2	
-N54720	SDS(441,280,153,[3,147])	441	280	153	127	Z3xZ147	1	L2-no-self-conjugate-prime	7	117						verified-rule-fires		verified-rule-fires	rules C91L0; lean IndexQRows.Part09; round4 a-field-descent,b-index-q,b-long-round
 N54721	SDS(441,280,153,[7,63])	441	280	153	127	Z7xZ63	1	L1-trivial-multiplier	1	441						undecided		L1-trivial-multiplier	
 N54722	SDS(441,280,153,[21,21])	441	280	153	127	Z21xZ21	1	L1-trivial-multiplier	1	441						undecided		L1-trivial-multiplier	
 N54769	SDS(441,289,93,[7,63])	441	289	93	196	Z7xZ63	49	G4-p2-sylow-rank2			2:w3	7	2	7^[1, 1]	3	undecided		G4-p2-sylow-rank2	
@@ -2788,7 +2695,6 @@ N54876	SDS(441,356,40,[3,147])	441	356	40	316	Z3xZ147	1	L3-self-conjugate-even	3
 N54879	SDS(441,356,40,[441])	441	356	40	316	Z441	1	L3-self-conjugate-even	3	149	2:w3					undecided		L3-self-conjugate-even	
 N54885	SDS(441,356,160,[7,63])	441	356	160	196	Z7xZ63	49	G4-p2-sylow-rank2			2:w3	7	2	7^[1, 1]	3	undecided		G4-p2-sylow-rank2	
 N54886	SDS(441,356,160,[21,21])	441	356	160	196	Z21xZ21	49	G4-p2-sylow-rank2			2:w3	7	2	7^[1, 1]	1	undecided		G4-p2-sylow-rank2	
-N54932	SDS(441,361,189,[3,147])	441	361	189	172	Z3xZ147	1	L3-self-conjugate-even	7	117	2:w3					verified-rule-fires		verified-rule-fires	rules C91L0; lean IndexQRows.Part10; round4 a-field-descent,b-index-q,b-long-round
 N54933	SDS(441,361,189,[7,63])	441	361	189	172	Z7xZ63	1	L1-trivial-multiplier	1	441	2:w3					undecided		L1-trivial-multiplier	
 N54934	SDS(441,361,189,[21,21])	441	361	189	172	Z21xZ21	1	L1-trivial-multiplier	1	441	2:w3					undecided		L1-trivial-multiplier	
 N54949	SDS(441,364,21,[7,63])	441	364	21	343	Z7xZ63	49	G6-p-odd-power>=3				7	3	7^[1, 1]	3	undecided		G6-p-odd-power>=3	
@@ -2798,12 +2704,10 @@ N54975	SDS(441,364,297,[441])	441	364	297	67	Z441	1	L2-no-self-conjugate-prime	3
 N54977	SDS(441,385,6,[7,63])	441	385	6	379	Z7xZ63	1	L1-trivial-multiplier	1	441						undecided		L1-trivial-multiplier	
 N54978	SDS(441,385,6,[21,21])	441	385	6	379	Z21xZ21	1	L1-trivial-multiplier	1	441						undecided		L1-trivial-multiplier	
 N54990	SDS(441,396,9,[21,21])	441	396	9	387	Z21xZ21	9	G4-p2-sylow-rank2				3	2	3^[1, 1]	1	undecided		G4-p2-sylow-rank2	
-N54996	SDS(441,396,185,[3,147])	441	396	185	211	Z3xZ147	1	L2-no-self-conjugate-prime	7	117						verified-rule-fires		verified-rule-fires	rules C91L0; lean IndexQRows.Part10; round4 a-field-descent,b-index-q,b-long-round
 N54998	SDS(441,396,185,[21,21])	441	396	185	211	Z21xZ21	1	L1-trivial-multiplier	1	441						undecided		L1-trivial-multiplier	
 N55000	SDS(441,396,317,[3,147])	441	396	317	79	Z3xZ147	1	L2-no-self-conjugate-prime	3	153						undecided		L2-no-self-conjugate-prime	
 N55003	SDS(441,396,317,[441])	441	396	317	79	Z441	1	L2-no-self-conjugate-prime	3	149						undecided		L2-no-self-conjugate-prime	
 N55026	SDS(441,401,14,[21,21])	441	401	14	387	Z21xZ21	9	G4-p2-sylow-rank2				3	2	3^[1, 1]	1	undecided		G4-p2-sylow-rank2	
-N55037	SDS(441,401,64,[7,63])	441	401	64	337	Z7xZ63	1	L2-no-self-conjugate-prime	3	245						verified-rule-fires		verified-rule-fires	rules C91L0; lean IndexQRows.Part10; round4 a-field-descent,b-index-q
 N55038	SDS(441,401,64,[21,21])	441	401	64	337	Z21xZ21	1	L1-trivial-multiplier	1	441						undecided		L1-trivial-multiplier	
 N55057	SDS(441,401,205,[7,63])	441	401	205	196	Z7xZ63	49	G4-p2-sylow-rank2			2:w3	7	2	7^[1, 1]	3	undecided		G4-p2-sylow-rank2	
 N55058	SDS(441,401,205,[21,21])	441	401	205	196	Z21xZ21	49	G4-p2-sylow-rank2			2:w3	7	2	7^[1, 1]	1	undecided		G4-p2-sylow-rank2	
@@ -2992,10 +2896,8 @@ N59747	SDS(459,403,259,[3,3,51])	459	403	259	144	Z3xZ3xZ51	9	G4-p2-sylow-rank2		
 N59765	SDS(459,409,184,[3,3,51])	459	409	184	225	Z3xZ3xZ51	9	G4-p2-sylow-rank2			5:w3	3	2	3^[1, 1, 1]	16	search-none-cert-large	25.976	G4-p2-sylow-rank2	search Tan 2018 Thm 3.4 channels + C10 (join)
 N59766	SDS(459,409,184,[3,153])	459	409	184	225	Z3xZ153	9	G4-p2-sylow-rank2			5:w3	3	2	3^[2, 1]	16	search-none-cert-large	25.976	G4-p2-sylow-rank2	search Tan 2018 Thm 3.4 channels + C10 (join)
 N59786	SDS(459,414,5,[3,3,51])	459	414	5	409	Z3xZ3xZ51	1	L1-trivial-multiplier	1	459						undecided		L1-trivial-multiplier	
-N59787	SDS(459,414,5,[3,153])	459	414	5	409	Z3xZ153	1	L2-no-self-conjugate-prime	3	255						verified-rule-fires	0.483	verified-rule-fires	rules C91L0; lean IndexQRows.Part10; search I25 mod-q split on quotients; round4 b-index-q
 N59798	SDS(459,416,16,[3,3,51])	459	416	16	400	Z3xZ3xZ51	1	L3-self-conjugate-even	4	135	2:w3,5:w3					undecided		L3-self-conjugate-even	
 N59861	SDS(459,443,31,[3,3,51])	459	443	31	412	Z3xZ3xZ51	1	L1-trivial-multiplier	1	459	2:w3					undecided		L1-trivial-multiplier	
-N59862	SDS(459,443,31,[3,153])	459	443	31	412	Z3xZ153	1	L3-self-conjugate-even	3	255	2:w3					verified-rule-fires		verified-rule-fires	rules C91L0; lean IndexQRows.Part10; round4 b-index-q
 N59959	SDS(460,208,64,[2,230])	460	208	64	144	Z2xZ230	4	G5-p2b-b>=2			3:w5	2	4	2^[1, 1]	44	search-none-cert-small	0.009	G5-p2b-b>=2	search Tan 2018 Thm 3.4 channels + C10 (join)
 N59960	SDS(460,208,64,[460])	460	208	64	144	Z460	4	G5-p2b-b>=2			3:w4	2	4	2^[2]	44	search-none-cert-small	0.009	G5-p2b-b>=2	search ANT spectral decision (A3); Tan 2018 Thm 3.4 channels + C10 (join)
 N60368	SDS(462,297,72,[462])	462	297	72	225	Z462	3	G3-p2-cyclic-sylow			5:w3	3	2	3^[1]	30	lean-row-outside-root	0.02	lean-row-outside-root	lean JoinCosetRows.Part37,JoinCosetRows.Part37S16; search ANT spectral decision (A3); C10 contraction (join); lattice closing of the mod-q tree (C9/C10/C24)
@@ -3066,7 +2968,6 @@ N61913	SDS(468,368,224,[3,156])	468	368	224	144	Z3xZ156	36	G1-two-primes-in-gcd	
 N61914	SDS(468,368,224,[6,78])	468	368	224	144	Z6xZ78	36	G1-two-primes-in-gcd				2,3	4,2	2^[1, 1];3^[1, 1]	3	undecided		G1-two-primes-in-gcd	
 N61989	SDS(468,413,188,[3,156])	468	413	188	225	Z3xZ156	9	G4-p2-sylow-rank2			5:w3	3	2	3^[1, 1]	1	undecided		G4-p2-sylow-rank2	
 N61990	SDS(468,413,188,[6,78])	468	413	188	225	Z6xZ78	9	G4-p2-sylow-rank2			5:w3	3	2	3^[1, 1]	1	undecided		G4-p2-sylow-rank2	
-N61995	SDS(468,417,56,[468])	468	417	56	361	Z468	1	L3-self-conjugate-even	12	63	19:w4					lean-row-outside-root		lean-row-outside-root	lean IndexQRows.Part10; round4 b-index-q
 N62016	SDS(468,432,32,[2,234])	468	432	32	400	Z2xZ234	4	G5-p2b-b>=2			5:w3	2	4	2^[1, 1]	4	search-none-cert-small	0.819	G5-p2b-b>=2	search ANT lists + join (A1/A2)
 N62017	SDS(468,432,32,[3,156])	468	432	32	400	Z3xZ156	4	G5-p2b-b>=2			5:w3	2	4	2^[2]	4	undecided		G5-p2b-b>=2	
 N62018	SDS(468,432,32,[6,78])	468	432	32	400	Z6xZ78	4	G5-p2b-b>=2			5:w3	2	4	2^[1, 1]	4	undecided		G5-p2b-b>=2	
@@ -3098,7 +2999,6 @@ N63291	SDS(475,208,32,[5,95])	475	208	32	176	Z5xZ95	1	L3-self-conjugate-even	3	1
 N63293	SDS(475,210,19,[5,95])	475	210	19	191	Z5xZ95	1	L1-trivial-multiplier	1	475						undecided		L1-trivial-multiplier	
 N63311	SDS(475,238,13,[5,95])	475	238	13	225	Z5xZ95	25	G4-p2-sylow-rank2			3:w5	5	2	5^[1, 1]	9	search-none-cert-small	0.027	G4-p2-sylow-rank2	search ANT lists + join (A1/A2)
 N63313	SDS(475,238,117,[5,95])	475	238	117	121	Z5xZ95	1	L2-no-self-conjugate-prime	3	175						undecided		L2-no-self-conjugate-prime	
-N63314	SDS(475,238,117,[475])	475	238	117	121	Z475	1	L2-no-self-conjugate-prime	15	63						verified-rule-fires	250.442	verified-rule-fires	rules C72,C91L0; lean IndexQSignRows.Part01; search lattice closing of the mod-q tree (C9/C10/C24); one minus + C9 fibre computation (F4, N63320/N63314); round4 a-field-descent,b-index-q
 N63329	SDS(475,250,25,[5,95])	475	250	25	225	Z5xZ95	25	G4-p2-sylow-rank2			3:w5	5	2	5^[1, 1]	9	search-none-cert-small	0.027	G4-p2-sylow-rank2	search ANT lists + join (A1/A2)
 N63347	SDS(475,259,83,[5,95])	475	259	83	176	Z5xZ95	1	L3-self-conjugate-even	3	175	2:w5					undecided		L3-self-conjugate-even	
 N63363	SDS(475,277,2,[5,95])	475	277	2	275	Z5xZ95	25	G4-p2-sylow-rank2				5	2	5^[1, 1]	3	undecided		G4-p2-sylow-rank2	
@@ -3143,7 +3043,6 @@ N64647	SDS(480,180,36,[2,240])	480	180	36	144	Z2xZ240	48	G1-two-primes-in-gcd			
 N64648	SDS(480,180,36,[4,120])	480	180	36	144	Z4xZ120	48	G1-two-primes-in-gcd				2,3	4,2	2^[3, 2];3^[1]	4	undecided		G1-two-primes-in-gcd	
 N64656	SDS(480,181,12,[480])	480	181	12	169	Z480	1	L3-self-conjugate-even	8	102	13:w5					undecided		L3-self-conjugate-even	
 N64663	SDS(480,183,14,[480])	480	183	14	169	Z480	1	L3-self-conjugate-even	8	102	13:w5					undecided		L3-self-conjugate-even	
-N64670	SDS(480,189,68,[480])	480	189	68	121	Z480	1	L3-self-conjugate-even	8	125	11:w3					lean-row-outside-root		lean-row-outside-root	lean IndexQSignRows.Part06; round4 b-index-q
 N64675	SDS(480,198,2,[2,240])	480	198	2	196	Z2xZ240	4	G4-p2-sylow-rank2			7:w4	2	2	2^[4, 1]	2	undecided		G4-p2-sylow-rank2	
 N64682	SDS(480,200,4,[2,240])	480	200	4	196	Z2xZ240	4	G4-p2-sylow-rank2			7:w4	2	2	2^[4, 1]	2	undecided		G4-p2-sylow-rank2	
 N64683	SDS(480,200,4,[4,120])	480	200	4	196	Z4xZ120	4	G4-p2-sylow-rank2			7:w4	2	2	2^[3, 2]	2	undecided		G4-p2-sylow-rank2	
@@ -3169,7 +3068,6 @@ N64809	SDS(480,284,88,[4,120])	480	284	88	196	Z4xZ120	4	G4-p2-sylow-rank2			7:w4
 N64810	SDS(480,284,88,[480])	480	284	88	196	Z480	4	G3-p2-cyclic-sylow			7:w4	2	2	2^[5]	2	undecided		G3-p2-cyclic-sylow	
 N64824	SDS(480,293,4,[480])	480	293	4	289	Z480	1	L3-self-conjugate-even	4	152	17:w3					lean-row-outside-root	3.398	lean-row-outside-root	lean RigidRows.Part17; search rigidity lemma + lift (RL/RL2)
 N64843	SDS(480,302,106,[2,240])	480	302	106	196	Z2xZ240	4	G4-p2-sylow-rank2			7:w4	2	2	2^[4, 1]	2	undecided		G4-p2-sylow-rank2	
-N64852	SDS(480,307,186,[480])	480	307	186	121	Z480	1	L3-self-conjugate-even	8	125	11:w3					lean-row-outside-root		lean-row-outside-root	lean IndexQSignRows.Part06; round4 b-index-q
 N64859	SDS(480,315,26,[480])	480	315	26	289	Z480	1	L3-self-conjugate-even	4	152	17:w3					undecided		L3-self-conjugate-even	
 N64860	SDS(480,320,64,[2,2,2,2,30])	480	320	64	256	Z2xZ2xZ2xZ2xZ30	32	G5-p2b-b>=2				2	8	2^[1, 1, 1, 1, 1]	4	undecided		G5-p2b-b>=2	
 N64861	SDS(480,320,64,[2,2,2,60])	480	320	64	256	Z2xZ2xZ2xZ60	32	G5-p2b-b>=2				2	8	2^[2, 1, 1, 1]	4	undecided		G5-p2b-b>=2	
@@ -3313,7 +3211,6 @@ N67473	SDS(488,193,24,[488])	488	193	24	169	Z488	1	L2-no-self-conjugate-prime	6	
 N67711	SDS(488,463,294,[2,2,122])	488	463	294	169	Z2xZ2xZ122	1	L2-no-self-conjugate-prime	3	168						undecided		L2-no-self-conjugate-prime	
 N67712	SDS(488,463,294,[2,244])	488	463	294	169	Z2xZ244	1	L2-no-self-conjugate-prime	3	168						undecided		L2-no-self-conjugate-prime	
 N67971	SDS(490,145,24,[7,70])	490	145	24	121	Z7xZ70	1	L2-no-self-conjugate-prime	3	170						undecided		L2-no-self-conjugate-prime	
-N67972	SDS(490,145,24,[490])	490	145	24	121	Z490	1	L2-no-self-conjugate-prime	21	50						verified-rule-fires		verified-rule-fires	rules C72,C91L0; lean IndexQRows.Part10; round4 a-field-descent,b-index-q
 N67993	SDS(490,202,6,[7,70])	490	202	6	196	Z7xZ70	98	G1-two-primes-in-gcd				2,7	2,2	2^[1];7^[1, 1]	4	undecided		G1-two-primes-in-gcd	
 N67995	SDS(490,210,14,[7,70])	490	210	14	196	Z7xZ70	98	G1-two-primes-in-gcd				2,7	2,2	2^[1];7^[1, 1]	4	undecided		G1-two-primes-in-gcd	
 N68005	SDS(490,228,32,[7,70])	490	228	32	196	Z7xZ70	98	G1-two-primes-in-gcd				2,7	2,2	2^[1];7^[1, 1]	4	undecided		G1-two-primes-in-gcd	
@@ -3370,17 +3267,14 @@ N69165	SDS(495,311,115,[3,165])	495	311	115	196	Z3xZ165	1	L3-self-conjugate-even
 N69193	SDS(495,329,148,[3,165])	495	329	148	181	Z3xZ165	1	L2-no-self-conjugate-prime	5	135						undecided		L2-no-self-conjugate-prime	
 N69194	SDS(495,329,148,[495])	495	329	148	181	Z495	1	L2-no-self-conjugate-prime	5	135						undecided		L2-no-self-conjugate-prime	
 N69203	SDS(495,342,11,[3,165])	495	342	11	331	Z3xZ165	1	L1-trivial-multiplier	1	495						undecided		L1-trivial-multiplier	
-N69204	SDS(495,342,11,[495])	495	342	11	331	Z495	1	L2-no-self-conjugate-prime	3	275						verified-rule-fires	7.064	verified-rule-fires	rules C72,C91L0; lean IndexQRows.Part10; search I25 mod-q split on quotients; round4 a-field-descent,b-index-q
 N69219	SDS(495,351,27,[3,165])	495	351	27	324	Z3xZ165	9	G5-p2b-b>=2			2:w3	3	4	3^[1, 1]	10	search-none-cert-large	9.728	G5-p2b-b>=2	search structure piece/sieve join S1-S3 (Tan + ANT lists)
 N69223	SDS(495,365,86,[3,165])	495	365	86	279	Z3xZ165	9	G4-p2-sylow-rank2				3	2	3^[1, 1]	5	search-none-cert-small	0.031	G4-p2-sylow-rank2	search lattice closing of the mod-q tree (C9/C10/C24)
 N69245	SDS(495,378,99,[3,165])	495	378	99	279	Z3xZ165	9	G4-p2-sylow-rank2				3	2	3^[1, 1]	5	search-none-cert-small	0.031	G4-p2-sylow-rank2	search lattice closing of the mod-q tree (C9/C10/C24)
 N69263	SDS(495,386,55,[3,165])	495	386	55	331	Z3xZ165	1	L1-trivial-multiplier	1	495						undecided		L1-trivial-multiplier	
-N69264	SDS(495,386,55,[495])	495	386	55	331	Z495	1	L2-no-self-conjugate-prime	3	275						verified-rule-fires		verified-rule-fires	rules C72,C91L0; lean IndexQRows.Part10; round4 a-field-descent,b-index-q
 N69317	SDS(495,415,315,[3,165])	495	415	315	100	Z3xZ165	5	G3-p2-cyclic-sylow			2:w3	5	2	5^[1]	5	undecided		G3-p2-cyclic-sylow	
 N69331	SDS(495,425,4,[3,165])	495	425	4	421	Z3xZ165	1	L2-no-self-conjugate-prime	5	135						undecided		L2-no-self-conjugate-prime	
 N69335	SDS(495,425,200,[3,165])	495	425	200	225	Z3xZ165	45	G1-two-primes-in-gcd				3,5	2,2	3^[1, 1];5^[1]	5	search-none-cert-small	0.21	G1-two-primes-in-gcd	search structure piece/sieve join S1-S3 (Tan + ANT lists)
 N69337	SDS(495,429,98,[3,165])	495	429	98	331	Z3xZ165	1	L1-trivial-multiplier	1	495						undecided		L1-trivial-multiplier	
-N69338	SDS(495,429,98,[495])	495	429	98	331	Z495	1	L2-no-self-conjugate-prime	3	275						verified-rule-fires		verified-rule-fires	rules C72,C91L0; lean IndexQRows.Part10; round4 a-field-descent,b-index-q
 N69339	SDS(495,429,150,[3,165])	495	429	150	279	Z3xZ165	9	G4-p2-sylow-rank2				3	2	3^[1, 1]	5	search-none-cert-small	0.747	G4-p2-sylow-rank2	search structure piece/sieve join S1-S3 (Tan + ANT lists)
 N69341	SDS(495,438,17,[3,165])	495	438	17	421	Z3xZ165	1	L2-no-self-conjugate-prime	5	135						undecided		L2-no-self-conjugate-prime	
 N69351	SDS(495,441,260,[3,165])	495	441	260	181	Z3xZ165	1	L2-no-self-conjugate-prime	5	135						undecided		L2-no-self-conjugate-prime	
@@ -3393,7 +3287,6 @@ N69387	SDS(495,465,240,[3,165])	495	465	240	225	Z3xZ165	45	G1-two-primes-in-gcd	
 N69388	SDS(495,465,240,[495])	495	465	240	225	Z495	45	G1-two-primes-in-gcd				3,5	2,2	3^[2];5^[1]	5	search-none-cert-large	1.113	G1-two-primes-in-gcd	search ANT spectral decision (A3)
 N69419	SDS(495,482,41,[3,165])	495	482	41	441	Z3xZ165	9	G4-p2-sylow-rank2			7:w5	3	2	3^[1, 1]	10	search-none-cert-small	0.019	G4-p2-sylow-rank2	search C10 contraction (join); lattice closing of the mod-q tree (C9/C10/C24)
 N69423	SDS(495,482,151,[3,165])	495	482	151	331	Z3xZ165	1	L1-trivial-multiplier	1	495						undecided		L1-trivial-multiplier	
-N69424	SDS(495,482,151,[495])	495	482	151	331	Z495	1	L2-no-self-conjugate-prime	3	275						verified-rule-fires		verified-rule-fires	rules C72,C91L0; lean IndexQRows.Part10; round4 a-field-descent,b-index-q
 N69466	SDS(496,126,26,[2,2,2,62])	496	126	26	100	Z2xZ2xZ2xZ62	4	G4-p2-sylow-rank2				2	2	2^[1, 1, 1, 1]	1	undecided		G4-p2-sylow-rank2	
 N69467	SDS(496,126,26,[2,2,124])	496	126	26	100	Z2xZ2xZ124	4	G4-p2-sylow-rank2				2	2	2^[2, 1, 1]	1	undecided		G4-p2-sylow-rank2	
 N69468	SDS(496,126,26,[2,248])	496	126	26	100	Z2xZ248	4	G4-p2-sylow-rank2				2	2	2^[3, 1]	1	undecided		G4-p2-sylow-rank2	

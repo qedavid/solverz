@@ -21,6 +21,7 @@ scan = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(scan)
 
 SIEVE_TSV = HERE / "data" / "sieve.tsv"
+OPEN_TSV = HERE / "data" / "census" / "open.tsv"  # the cases open after the flow (id, key): the open-case scripts read it
 SCAN_TABLE = "9c13ce0e31028131a6d3ccd2615980655ab17a34"  # instances.csv as the reach scan (2026-11-27) read it
 LEAN_PREFIX = "SignedDifferenceSets."
 ROW_MODULE_SUFFIX = re.compile(r"\d*_not_hasSDS$")  # SignedDifferenceSets.sylowRows3_not_hasSDS -> sylowRows
@@ -326,12 +327,17 @@ def main() -> None:
     paper = (nb.BUILD / "numbers.tex").read_text(encoding="utf-8")
     number = lambda name: int(re.search(r"\\newcommand\{\\" + name + r"\}\{([\d{},]+)\}$", paper, re.M)  # noqa: E731
                                .group(1).replace("{,}", ""))
-    start, elsewhere = number("openAfterHeWu"), number("leanOther") + number("gordonOwn")
+    start, elsewhere = number("openAfterHeWu"), number("leanOther") + number("gordonOwn") + number("johnsonCertified")
     assert sum(settled.values()) == len(ours) == number("ourRows")
     assert settled[Family.CONSTRUCTIONS] == by_basis[Basis.SET] == number("ourExists")
     assert by_basis[Basis.BOTH] + by_basis[Basis.SCAN] + by_basis[Basis.LEAN] == number("ourNone")
     assert start - len(ours) - elsewhere == number("stillOpen")
 
+    johnson = nb.johnson_certified(opened)
+    still_open = [r for r in opened if r["status"] == "open" and r["id"] not in johnson]
+    assert len(still_open) == number("stillOpen")
+    OPEN_TSV.write_text("\n".join(["id\tkey"] + [f"{r['id']}\t{r['key']}" for r in still_open]) + "\n",
+                        encoding="utf-8", newline="\n")
     SIEVE_TSV.write_text("\n".join(["\t".join(COLUMNS)] + [tsv_line(r, sieved[r["id"]], r["id"] in universe)
                                                            for r in ours]) + "\n", encoding="utf-8", newline="\n")
     out, left = [], start

@@ -312,11 +312,7 @@ N4526	SDS(140,124,60,[2,70])	merge	check: parallel 3-join (none (join empty))	in
 N4526	SDS(140,124,60,[2,70])	merge	check: parallel 4-ant (exact lists)	exact character-value lists (R54)	as the source it checks	none		exhaustive		independent exact re-run
 N4526	SDS(140,124,60,[2,70])	merge	join: join empty	join.py: Tan 2018 Thm 3.4 channel lists + C10, joined	Tan Thm 3.4 (published), C10 (Lean); R53 SURVIVES	none		exhaustive		
 N4530	SDS(140,127,6,[2,70])	merge	F4: ant A3 (gcd 1)	ant A3 on gcd 1 (float LLL lists)	spectral decision; engine reviewed on gcd > 1 only	none		no-proof	float-only (no exact re-run of this row); reduction not reviewed and not in Lean (A3 reviewed on gcd > 1 only)	
-N4531	SDS(140,127,6,[140])	merge	F4: index-2 reduction	ant A3 on gcd 1 (float LLL lists)	spectral decision; engine reviewed on gcd > 1 only	none		exhaustive		
-N4531	SDS(140,127,6,[140])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
 N4534	SDS(140,131,10,[2,70])	merge	F4: ant A3 (gcd 1)	ant A3 on gcd 1 (float LLL lists)	spectral decision; engine reviewed on gcd > 1 only	none		no-proof	float-only (no exact re-run of this row); reduction not reviewed and not in Lean (A3 reviewed on gcd > 1 only)	
-N4535	SDS(140,131,10,[140])	merge	F4: index-2 reduction	ant A3 on gcd 1 (float LLL lists)	spectral decision; engine reviewed on gcd > 1 only	none		exhaustive		
-N4535	SDS(140,131,10,[140])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
 N4618	SDS(143,54,1,[143])	merge	check: parallel 5-search (main_A.tsv)	Lat5: exact LDL^T lattice closing, integer enumeration	as the source it checks	none		exhaustive		independent exact re-run
 N4618	SDS(143,54,1,[143])	merge	search: I1a/b	lattice closing of the mod-q branch tree (oslat, float Gram-Schmidt)	C9/C10/C24 (Lean)	none	same method redone exactly: parallel 5-search (main_A.tsv)	exhaustive		
 N4619	SDS(143,57,4,[143])	merge	check: parallel 5-search (main_A.tsv)	Lat5: exact LDL^T lattice closing, integer enumeration	as the source it checks	none		exhaustive		independent exact re-run
@@ -378,8 +374,6 @@ N5908	SDS(160,69,20,[160])	merge	check: parallel 5-search (main_A.tsv)	Lat5: exa
 N5908	SDS(160,69,20,[160])	merge	search: I1a/b	lattice closing of the mod-q branch tree (oslat, float Gram-Schmidt)	C9/C10/C24 (Lean)	none	same method redone exactly: parallel 5-search (main_A.tsv)	exhaustive		
 N6009	SDS(160,123,2,[2,2,40])	merge	F4: ant A3 (gcd 1)	ant A3 on gcd 1 (float LLL lists)	spectral decision; engine reviewed on gcd > 1 only	none		no-proof	float-only (no exact re-run of this row); reduction not reviewed and not in Lean (A3 reviewed on gcd > 1 only)	
 N6009	SDS(160,123,2,[2,2,40])	merge	O2: RL	rigidity lemma + lift (RL/RL2)	C54 (Lean); R60 SURVIVES	none		exhaustive		
-N6011	SDS(160,123,2,[2,80])	merge	F4: index-2 reduction	ant A3 on gcd 1 (float LLL lists)	spectral decision; engine reviewed on gcd > 1 only	none		exhaustive		
-N6011	SDS(160,123,2,[2,80])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
 N6012	SDS(160,123,2,[4,40])	merge	F4: ant A3 (gcd 1)	ant A3 on gcd 1 (float LLL lists)	spectral decision; engine reviewed on gcd > 1 only	none		no-proof	float-only (no exact re-run of this row); reduction not reviewed and not in Lean (A3 reviewed on gcd > 1 only)	
 N6012	SDS(160,123,2,[4,40])	merge	O2: RL	rigidity lemma + lift (RL/RL2)	C54 (Lean); R60 SURVIVES	none		exhaustive		
 N6046	SDS(160,148,4,[2,80])	merge	ant: A1	ant engine: character-value lists by float LLL (A1-A4)	spectral decision; R54 SURVIVES	none		no-proof	float-only (no exact re-run of this row)	
@@ -471,15 +465,7 @@ N7722	SDS(180,101,52,[3,60])	merge	search-final: I1 (oslat6)	lattice closing (os
 N7734	SDS(180,117,36,[3,60])	merge	ant: A1	ant engine: character-value lists by float LLL (A1-A4)	spectral decision; R54 SURVIVES	none		no-proof	float-only (no exact re-run of this row)	
 N7746	SDS(180,135,54,[3,60])	merge	ant: A1+A3	ant engine: character-value lists by float LLL (A1-A4)	spectral decision; R54 SURVIVES	none	same method redone exactly: parallel 4-ant (exact lists)	exhaustive		
 N7746	SDS(180,135,54,[3,60])	merge	check: parallel 4-ant (exact lists)	exact character-value lists (R54)	as the source it checks	none		exhaustive		independent exact re-run
-N7766	SDS(180,147,98,[3,60])	merge	F4: ant A3 (gcd 1)	ant A3 on gcd 1 (float LLL lists)	spectral decision; engine reviewed on gcd > 1 only	none		no-proof	float-only (no exact re-run of this row); reduction not reviewed and not in Lean (A3 reviewed on gcd > 1 only)	
-N7766	SDS(180,147,98,[3,60])	merge	O2: RL	rigidity lemma + lift (RL/RL2)	C54 (Lean); R60 SURVIVES	none		exhaustive		
-N7767	SDS(180,147,98,[6,30])	merge	O2: RL	rigidity lemma + lift (RL/RL2)	C54 (Lean); R60 SURVIVES	none		exhaustive		
 N7788	SDS(180,156,12,[180])	merge	ant: A1	ant engine: character-value lists by float LLL (A1-A4)	spectral decision; R54 SURVIVES	none		no-proof	float-only (no exact re-run of this row)	
-N7802	SDS(180,171,2,[3,60])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N7802	SDS(180,171,2,[3,60])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
-N7829	SDS(181,76,1,[181])	merge	check: E10/E11 none (worktree)	E10/E11 orbit exhaust on C9 orbits (Rust)	as the source it checks	none		exhaustive		independent exact re-run
-N7829	SDS(181,76,1,[181])	merge	check: parallel 5-search (main_A.tsv)	Lat5: exact LDL^T lattice closing, integer enumeration	as the source it checks	none		exhaustive		independent exact re-run
-N7829	SDS(181,76,1,[181])	merge	search: I1a/b	lattice closing of the mod-q branch tree (oslat, float Gram-Schmidt)	C9/C10/C24 (Lean)	none	same method redone exactly: parallel 5-search (main_A.tsv)	exhaustive		
 N7831	SDS(181,76,17,[181])	merge	check: parallel 5-search (main_A.tsv)	Lat5: exact LDL^T lattice closing, integer enumeration	as the source it checks	none		exhaustive		independent exact re-run
 N7831	SDS(181,76,17,[181])	merge	search: I1a/b	lattice closing of the mod-q branch tree (oslat, float Gram-Schmidt)	C9/C10/C24 (Lean)	none	same method redone exactly: parallel 5-search (main_A.tsv)	exhaustive		
 N7873	SDS(181,145,86,[181])	merge	check: parallel 5-search (main_A.tsv)	Lat5: exact LDL^T lattice closing, integer enumeration	as the source it checks	none		exhaustive		independent exact re-run
@@ -575,9 +561,6 @@ N9540	SDS(198,148,48,[3,66])	merge	ant: A1+A3	ant engine: character-value lists 
 N9540	SDS(198,148,48,[3,66])	merge	check: parallel 4-ant (exact lists)	exact character-value lists (R54)	as the source it checks	none		exhaustive		independent exact re-run
 N9542	SDS(198,150,50,[3,66])	merge	ant: A1+A3	ant engine: character-value lists by float LLL (A1-A4)	spectral decision; R54 SURVIVES	none	same method redone exactly: parallel 4-ant (exact lists)	exhaustive		
 N9542	SDS(198,150,50,[3,66])	merge	check: parallel 4-ant (exact lists)	exact character-value lists (R54)	as the source it checks	none		exhaustive		independent exact re-run
-N9790	SDS(200,139,18,[2,2,50])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N9790	SDS(200,139,18,[2,2,50])	round 4	a-field-descent: K1 confinement / K4 Galois-share count	a-field-descent	unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
-N9790	SDS(200,139,18,[2,2,50])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
 N9791	SDS(200,139,18,[2,10,10])	merge	O3 MILP time limit	O3		no verdict		no-proof	cut or time limit (no verdict)	second engine
 N9791	SDS(200,139,18,[2,10,10])	merge	O3: tower	O3 tower: quotient image or complete DFS (Rust, integer)	R61 SURVIVES	none		exhaustive		
 N9793	SDS(200,139,18,[5,40])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
@@ -702,42 +685,20 @@ N12481	SDS(225,65,1,[15,15])	merge	F2: I1 lattice closing	MF (C50) then lattice 
 N12484	SDS(225,65,4,[5,45])	merge	A7 CUT	A7		no verdict		no-proof	cut or time limit (no verdict)	second engine
 N12484	SDS(225,65,4,[5,45])	merge	I25: I25 lattice	I25 mod-q split on quotients (lattice/box)	C55 (Lean); R57 SURVIVES	none		no-proof	float-only (no exact re-run of this row)	
 N12485	SDS(225,65,4,[15,15])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N12512	SDS(225,100,39,[5,45])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N12512	SDS(225,100,39,[5,45])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
 N12513	SDS(225,100,39,[15,15])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N12516	SDS(225,105,5,[5,45])	merge (still open)	O1 constructions (tried 1 ways, no set)	O1		no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N12536	SDS(225,113,13,[5,45])	merge	structure: S1	piece/sieve join S1-S3 (pj.py) on the float ANT lists	Tan Thm 3.4, C10; R58 SURVIVES	none		no-proof	float-only (no exact re-run of this row)	
-N12563	SDS(225,128,4,[3,75])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N12563	SDS(225,128,4,[3,75])	round 4	a-field-descent: K1 confinement / K4 Galois-share count	a-field-descent	unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
-N12563	SDS(225,128,4,[3,75])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
-N12563	SDS(225,128,4,[3,75])	round 4	b-long-round: SC0/SC/SC2 slice masses, slice enumeration	b-long-round	SC2 = C93 (Lean); SC0/SC unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
 N12565	SDS(225,128,4,[15,15])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N12568	SDS(225,128,28,[5,45])	merge	structure: S1	piece/sieve join S1-S3 (pj.py) on the float ANT lists	Tan Thm 3.4, C10; R58 SURVIVES	none		no-proof	float-only (no exact re-run of this row)	
 N12569	SDS(225,128,28,[15,15])	merge	structure: S1	piece/sieve join S1-S3 (pj.py) on the float ANT lists	Tan Thm 3.4, C10; R58 SURVIVES	none		no-proof	float-only (no exact re-run of this row)	
-N12584	SDS(225,137,16,[5,45])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N12584	SDS(225,137,16,[5,45])	round 4	a-field-descent: K1 confinement / K4 Galois-share count	a-field-descent	unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
-N12584	SDS(225,137,16,[5,45])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
 N12585	SDS(225,137,16,[15,15])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N12592	SDS(225,137,76,[5,45])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N12592	SDS(225,137,76,[5,45])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
 N12593	SDS(225,137,76,[15,15])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N12599	SDS(225,144,20,[3,75])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N12599	SDS(225,144,20,[3,75])	round 4	a-field-descent: K1 confinement / K4 Galois-share count	a-field-descent	unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
-N12599	SDS(225,144,20,[3,75])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
-N12599	SDS(225,144,20,[3,75])	round 4	b-long-round: SC0/SC/SC2 slice masses, slice enumeration	b-long-round	SC2 = C93 (Lean); SC0/SC unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
 N12601	SDS(225,144,20,[15,15])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N12611	SDS(225,161,10,[3,75])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N12612	SDS(225,161,10,[5,45])	merge	A7 CUT	A7		no verdict		no-proof	cut or time limit (no verdict)	second engine
-N12612	SDS(225,161,10,[5,45])	merge	I25: I25 lattice	I25 mod-q split on quotients (lattice/box)	C55 (Lean); R57 SURVIVES	none		no-proof	float-only (no exact re-run of this row)	
-N12612	SDS(225,161,10,[5,45])	round 4	a-field-descent: K1 confinement / K4 Galois-share count	a-field-descent	unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
-N12612	SDS(225,161,10,[5,45])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
 N12613	SDS(225,161,10,[15,15])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N12615	SDS(225,161,17,[3,75])	merge	check: parallel 3-join (none (join empty))	independent exact Rust join (R53)	as the source it checks	none		exhaustive		independent exact re-run
 N12615	SDS(225,161,17,[3,75])	merge	join: join empty	join.py: Tan 2018 Thm 3.4 channel lists + C10, joined	Tan Thm 3.4 (published), C10 (Lean); R53 SURVIVES	none		exhaustive		
 N12647	SDS(225,176,25,[3,75])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N12648	SDS(225,176,25,[5,45])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N12648	SDS(225,176,25,[5,45])	round 4	a-field-descent: K1 confinement / K4 Galois-share count	a-field-descent	unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
-N12648	SDS(225,176,25,[5,45])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
 N12649	SDS(225,176,25,[15,15])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N12717	SDS(225,193,162,[15,15])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N12934	SDS(228,53,4,[2,114])	merge	F4: ant A3 (gcd 1)	ant A3 on gcd 1 (float LLL lists)	spectral decision; engine reviewed on gcd > 1 only	none		no-proof	float-only (no exact re-run of this row); reduction not reviewed and not in Lean (A3 reviewed on gcd > 1 only)	
@@ -823,28 +784,16 @@ N14560	SDS(243,114,33,[9,27])	merge (still open)	O1 constructions (tried 4 ways,
 N14585	SDS(243,121,12,[3,3,27])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N14586	SDS(243,121,12,[3,9,9])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N14588	SDS(243,121,12,[9,27])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N14598	SDS(243,121,40,[3,3,3,9])	merge (still open)	O1 constructions (tried 4 ways, no set)	O1		no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N14599	SDS(243,121,40,[3,3,27])	merge (still open)	O1 constructions (tried 4 ways, no set)	O1		no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N14600	SDS(243,121,40,[3,9,9])	merge (still open)	O1 constructions (tried 4 ways, no set)	O1		no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N14602	SDS(243,121,40,[9,27])	merge (still open)	O1 constructions (tried 4 ways, no set)	O1		no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N14605	SDS(243,122,59,[3,3,3,9])	merge (still open)	O1 constructions (tried 1 ways, no set)	O1		no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N14606	SDS(243,122,59,[3,3,27])	merge (still open)	O1 constructions (tried 1 ways, no set)	O1		no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N14607	SDS(243,122,59,[3,9,9])	merge (still open)	O1 constructions (tried 1 ways, no set)	O1		no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N14609	SDS(243,122,59,[9,27])	merge (still open)	O1 constructions (tried 1 ways, no set)	O1		no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N14618	SDS(243,125,58,[3,3,3,3,3])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N14619	SDS(243,125,58,[3,3,3,9])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N14619	SDS(243,125,58,[3,3,3,9])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
 N14621	SDS(243,125,58,[3,9,9])	merge	F2: I1 lattice closing	MF (C50) then lattice closing (oslat9, float)	C50, C9/C10/C24 (Lean); R59 SURVIVES	none		no-proof	float-only (no exact re-run of this row)	
 N14639	SDS(243,130,57,[3,3,3,3,3])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N14640	SDS(243,130,57,[3,3,3,9])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N14641	SDS(243,130,57,[3,3,27])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N14641	SDS(243,130,57,[3,3,27])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
 N14642	SDS(243,130,57,[3,9,9])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N14644	SDS(243,130,57,[9,27])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N14644	SDS(243,130,57,[9,27])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
 N14646	SDS(243,130,63,[3,3,3,3,3])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N14647	SDS(243,130,63,[3,3,3,9])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N14647	SDS(243,130,63,[3,3,3,9])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
 N14649	SDS(243,130,63,[3,9,9])	merge	F2: I1 lattice closing	MF (C50) then lattice closing (oslat9, float)	C50, C9/C10/C24 (Lean); R59 SURVIVES	none		no-proof	float-only (no exact re-run of this row)	
 N14674	SDS(243,137,56,[3,3,3,3,3])	merge (still open)	O1 constructions (tried 3 ways, no set)	O1		no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N14675	SDS(243,137,56,[3,3,3,9])	merge (still open)	O1 constructions (tried 3 ways, no set)	O1		no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
@@ -853,16 +802,8 @@ N14677	SDS(243,137,56,[3,9,9])	merge (still open)	O1 constructions (tried 3 ways
 N14679	SDS(243,137,56,[9,27])	merge (still open)	O1 constructions (tried 3 ways, no set)	O1		no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N14681	SDS(243,137,64,[3,3,3,3,3])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N14682	SDS(243,137,64,[3,3,3,9])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N14683	SDS(243,137,64,[3,3,27])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N14683	SDS(243,137,64,[3,3,27])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
 N14684	SDS(243,137,64,[3,9,9])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N14686	SDS(243,137,64,[9,27])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N14686	SDS(243,137,64,[9,27])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
 N14695	SDS(243,146,55,[3,3,3,3,3])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N14696	SDS(243,146,55,[3,3,3,9])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N14696	SDS(243,146,55,[3,3,3,9])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
-N14697	SDS(243,146,55,[3,3,27])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N14697	SDS(243,146,55,[3,3,27])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
 N14698	SDS(243,146,55,[3,9,9])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N14703	SDS(243,146,65,[3,3,3,9])	merge (still open)	O1 constructions (tried 4 ways, no set)	O1		no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N14704	SDS(243,146,65,[3,3,27])	merge (still open)	O1 constructions (tried 4 ways, no set)	O1		no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
@@ -871,10 +812,6 @@ N14707	SDS(243,146,65,[9,27])	merge (still open)	O1 constructions (tried 4 ways,
 N14737	SDS(243,157,54,[3,3,3,3,3])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N14740	SDS(243,157,54,[3,9,9])	merge	F2: I1 lattice closing	MF (C50) then lattice closing (oslat9, float)	C50, C9/C10/C24 (Lean); R59 SURVIVES	none		no-proof	float-only (no exact re-run of this row)	
 N14744	SDS(243,157,66,[3,3,3,3,3])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N14745	SDS(243,157,66,[3,3,3,9])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N14745	SDS(243,157,66,[3,3,3,9])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
-N14746	SDS(243,157,66,[3,3,27])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N14746	SDS(243,157,66,[3,3,27])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
 N14747	SDS(243,157,66,[3,9,9])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N14775	SDS(243,166,39,[3,9,9])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N14780	SDS(243,166,85,[3,3,3,9])	merge (still open)	O1 constructions (tried 4 ways, no set)	O1		no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
@@ -891,13 +828,7 @@ N14886	SDS(243,190,27,[3,3,27])	merge (still open)	E10/E11 orbit exhaust on C9 o
 N14887	SDS(243,190,27,[3,9,9])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N14888	SDS(243,190,27,[3,81])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N14889	SDS(243,190,27,[9,27])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N14928	SDS(243,201,20,[3,3,27])	merge	A7 CUT	A7		no verdict		no-proof	cut or time limit (no verdict)	second engine
-N14928	SDS(243,201,20,[3,3,27])	merge	I25: I25 lattice	I25 mod-q split on quotients (lattice/box)	C55 (Lean); R57 SURVIVES	none		exhaustive		
-N14928	SDS(243,201,20,[3,3,27])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
 N14929	SDS(243,201,20,[3,9,9])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N14931	SDS(243,201,20,[9,27])	merge	A7 CUT	A7		no verdict		no-proof	cut or time limit (no verdict)	second engine
-N14931	SDS(243,201,20,[9,27])	merge	I25: I25 lattice	I25 mod-q split on quotients (lattice/box)	C55 (Lean); R57 SURVIVES	none		exhaustive		
-N14931	SDS(243,201,20,[9,27])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
 N14933	SDS(243,201,120,[3,3,3,3,3])	merge (still open)	O1 constructions (tried 3 ways, no set)	O1		no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N14934	SDS(243,201,120,[3,3,3,9])	merge (still open)	O1 constructions (tried 3 ways, no set)	O1		no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N14935	SDS(243,201,120,[3,3,27])	merge (still open)	O1 constructions (tried 3 ways, no set)	O1		no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
@@ -909,13 +840,7 @@ N14943	SDS(243,202,51,[3,9,9])	round 4	b-long-round: SC0/SC/SC2 slice masses, sl
 N14947	SDS(243,202,69,[3,3,3,3,3])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N14948	SDS(243,202,69,[3,3,3,9])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N14950	SDS(243,202,69,[3,9,9])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N15026	SDS(243,214,15,[3,3,27])	merge	A7 CUT	A7		no verdict		no-proof	cut or time limit (no verdict)	second engine
-N15026	SDS(243,214,15,[3,3,27])	merge	I25: I25 lattice	I25 mod-q split on quotients (lattice/box)	C55 (Lean); R57 SURVIVES	none		exhaustive		
-N15026	SDS(243,214,15,[3,3,27])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
 N15027	SDS(243,214,15,[3,9,9])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N15029	SDS(243,214,15,[9,27])	merge	A7 CUT	A7		no verdict		no-proof	cut or time limit (no verdict)	second engine
-N15029	SDS(243,214,15,[9,27])	merge	I25: I25 lattice	I25 mod-q split on quotients (lattice/box)	C55 (Lean); R57 SURVIVES	none		exhaustive		
-N15029	SDS(243,214,15,[9,27])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
 N15031	SDS(243,214,133,[3,3,3,3,3])	merge (still open)	O1 constructions (tried 3 ways, no set)	O1		no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N15032	SDS(243,214,133,[3,3,3,9])	merge (still open)	O1 constructions (tried 3 ways, no set)	O1		no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N15033	SDS(243,214,133,[3,3,27])	merge (still open)	O1 constructions (tried 3 ways, no set)	O1		no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
@@ -929,15 +854,10 @@ N15132	SDS(243,234,171,[3,9,9])	merge	check: O4 refuter (transfer-b)	O4's second
 N15132	SDS(243,234,171,[3,9,9])	merge	transfer-b: M2	complement packing / M2 on C9 orbits (packsearch, integer)	C9 (Lean), M2; R55 SURVIVES	none		exhaustive		
 N15134	SDS(243,234,171,[9,27])	merge	check: O4 refuter (transfer-b)	O4's second engines (R55)	as the source it checks	none		exhaustive		independent exact re-run
 N15134	SDS(243,234,171,[9,27])	merge	transfer-b: M2	complement packing / M2 on C9 orbits (packsearch, integer)	C9 (Lean), M2; R55 SURVIVES	none		exhaustive		
-N15206	SDS(243,242,49,[3,3,3,3,3])	merge	check: O4 refuter (transfer-b)	O4's second engines (R55)	as the source it checks	none		exhaustive		independent exact re-run
-N15206	SDS(243,242,49,[3,3,3,3,3])	merge	transfer-b: P3	complement packing / M2 on C9 orbits (packsearch, integer)	C9 (Lean), M2; R55 SURVIVES	none		exhaustive		
 N15334	SDS(244,217,48,[2,122])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N15335	SDS(244,217,48,[244])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N15360	SDS(244,243,74,[2,122])	merge	O4: one zero + AJMP	one zero + AJMP / trace argument, finite check	R69 SURVIVES	none		exhaustive		
-N15361	SDS(244,243,74,[244])	merge	O4: one zero + AJMP	one zero + AJMP / trace argument, finite check	R69 SURVIVES	none		exhaustive		
 N15366	SDS(245,45,1,[7,35])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N15368	SDS(245,48,4,[7,35])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N15414	SDS(245,121,50,[7,35])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N15436	SDS(245,149,5,[7,35])	merge	F2: I1 lattice closing	MF (C50) then lattice closing (oslat9, float)	C50, C9/C10/C24 (Lean); R59 SURVIVES	none		no-proof	float-only (no exact re-run of this row)	
 N15464	SDS(245,180,4,[7,35])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N15484	SDS(245,192,16,[7,35])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
@@ -952,13 +872,7 @@ N16297	SDS(252,80,16,[6,42])	merge	join: join empty	join.py: Tan 2018 Thm 3.4 ch
 N16297	SDS(252,80,16,[6,42])	merge	parallel 3-join undecided (timeout in lists)	parallel		no verdict		no-proof	cut or time limit (no verdict)	second engine
 N16298	SDS(252,80,16,[252])	merge	ant: A1	ant engine: character-value lists by float LLL (A1-A4)	spectral decision; R54 SURVIVES	none		no-proof	float-only (no exact re-run of this row)	
 N16376	SDS(252,175,6,[3,84])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N16378	SDS(252,175,6,[252])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N16378	SDS(252,175,6,[252])	round 4	a-field-descent: K1 confinement / K4 Galois-share count	a-field-descent	unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
-N16378	SDS(252,175,6,[252])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
 N16400	SDS(252,197,28,[3,84])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N16402	SDS(252,197,28,[252])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N16402	SDS(252,197,28,[252])	round 4	a-field-descent: K1 confinement / K4 Galois-share count	a-field-descent	unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
-N16402	SDS(252,197,28,[252])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
 N16411	SDS(252,204,140,[2,126])	merge	check: parallel 3-join (none (join empty))	independent exact Rust join (R53)	as the source it checks	none		exhaustive		independent exact re-run
 N16411	SDS(252,204,140,[2,126])	merge	join: join empty	join.py: Tan 2018 Thm 3.4 channel lists + C10, joined	Tan Thm 3.4 (published), C10 (Lean); R53 SURVIVES	none		exhaustive		
 N16412	SDS(252,204,140,[3,84])	merge	check: parallel 3-join (none (partial join empty))	independent exact Rust join (R53)	as the source it checks	none		exhaustive		independent exact re-run
@@ -968,9 +882,6 @@ N16413	SDS(252,204,140,[6,42])	merge	join: join empty	join.py: Tan 2018 Thm 3.4 
 N16414	SDS(252,204,140,[252])	merge	ant: A1+A3	ant engine: character-value lists by float LLL (A1-A4)	spectral decision; R54 SURVIVES	none	same method redone exactly: parallel 4-ant (exact lists)	exhaustive		
 N16414	SDS(252,204,140,[252])	merge	check: parallel 4-ant (exact lists)	exact character-value lists (R54)	as the source it checks	none		exhaustive		independent exact re-run
 N16444	SDS(252,219,50,[3,84])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N16446	SDS(252,219,50,[252])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N16446	SDS(252,219,50,[252])	round 4	a-field-descent: K1 confinement / K4 Galois-share count	a-field-descent	unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
-N16446	SDS(252,219,50,[252])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
 N16521	SDS(253,144,3,[253])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N16533	SDS(253,169,28,[253])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N16549	SDS(253,189,1,[253])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
@@ -1135,12 +1046,10 @@ N19378	SDS(270,213,132,[3,3,30])	merge	structure: S2	piece/sieve join S1-S3 (pj.
 N19381	SDS(270,214,70,[3,3,30])	merge (still open)	O1 constructions (tried 1 ways, no set)	O1		no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N19382	SDS(270,214,70,[3,90])	merge	structure: S3	piece/sieve join S1-S3 (pj.py) on the float ANT lists	Tan Thm 3.4, C10; R58 SURVIVES	none		no-proof	float-only (no exact re-run of this row)	
 N19402	SDS(270,228,32,[3,3,30])	merge (still open)	O1 constructions (tried 1 ways, no set)	O1		no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N19411	SDS(270,233,184,[3,3,30])	merge	O2: RL	rigidity lemma + lift (RL/RL2)	C54 (Lean); R60 SURVIVES	none		exhaustive		
 N19429	SDS(270,248,104,[3,3,30])	merge (still open)	O1 constructions (tried 1 ways, no set)	O1		no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N19430	SDS(270,248,104,[3,90])	merge	structure: S3	piece/sieve join S1-S3 (pj.py) on the float ANT lists	Tan Thm 3.4, C10; R58 SURVIVES	none		no-proof	float-only (no exact re-run of this row)	
 N19853	SDS(273,81,2,[273])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N19855	SDS(273,84,5,[273])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N19857	SDS(273,89,10,[273])	merge	I25: I25 lattice	I25 mod-q split on quotients (lattice/box)	C55 (Lean); R57 SURVIVES	none		exhaustive		
 N19865	SDS(273,128,28,[273])	merge	F2 xpack cut	F2		no verdict		no-proof	cut or time limit (no verdict)	second engine
 N19865	SDS(273,128,28,[273])	merge	F2: MF + lattice closing	MF (C50) then lattice closing (oslat9, float)	C50, C9/C10/C24 (Lean); R59 SURVIVES	none		no-proof	float-only (no exact re-run of this row)	
 N19866	SDS(273,128,49,[273])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
@@ -1274,9 +1183,6 @@ N21705	SDS(288,51,2,[3,96])	merge	F4: ant A3 (gcd 1)	ant A3 on gcd 1 (float LLL 
 N21928	SDS(288,162,62,[2,144])	merge	ant: A1	ant engine: character-value lists by float LLL (A1-A4)	spectral decision; R54 SURVIVES	none	same method redone exactly: parallel 4-ant (exact lists)	exhaustive		
 N21928	SDS(288,162,62,[2,144])	merge	check: parallel 4-ant (exact lists)	exact character-value lists (R54)	as the source it checks	none		exhaustive		independent exact re-run
 N21930	SDS(288,162,62,[4,72])	merge	structure: S3	piece/sieve join S1-S3 (pj.py) on the float ANT lists	Tan Thm 3.4, C10; R58 SURVIVES	none		no-proof	float-only (no exact re-run of this row)	
-N22027	SDS(288,189,20,[3,96])	merge	F4: index-2 reduction	ant A3 on gcd 1 (float LLL lists)	spectral decision; engine reviewed on gcd > 1 only	none		exhaustive		
-N22027	SDS(288,189,20,[3,96])	round 4	a-field-descent: K1 confinement / K4 Galois-share count	a-field-descent	unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
-N22027	SDS(288,189,20,[3,96])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
 N22079	SDS(288,204,8,[2,4,36])	merge	structure: S3	piece/sieve join S1-S3 (pj.py) on the float ANT lists	Tan Thm 3.4, C10; R58 SURVIVES	none		no-proof	float-only (no exact re-run of this row)	
 N22082	SDS(288,204,8,[2,144])	merge	structure: S3	piece/sieve join S1-S3 (pj.py) on the float ANT lists	Tan Thm 3.4, C10; R58 SURVIVES	none		no-proof	float-only (no exact re-run of this row)	
 N22084	SDS(288,204,8,[4,72])	merge	structure: S3	piece/sieve join S1-S3 (pj.py) on the float ANT lists	Tan Thm 3.4, C10; R58 SURVIVES	none		no-proof	float-only (no exact re-run of this row)	
@@ -1444,9 +1350,6 @@ N26403	SDS(315,206,85,[3,105])	merge	F4: ant A3 (gcd 1)	ant A3 on gcd 1 (float L
 N26404	SDS(315,206,85,[315])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N26407	SDS(315,209,40,[3,105])	merge	F4: ant A3 (gcd 1)	ant A3 on gcd 1 (float LLL lists)	spectral decision; engine reviewed on gcd > 1 only	none		no-proof	float-only (no exact re-run of this row); reduction not reviewed and not in Lean (A3 reviewed on gcd > 1 only)	
 N26411	SDS(315,213,2,[3,105])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N26412	SDS(315,213,2,[315])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N26412	SDS(315,213,2,[315])	round 4	a-field-descent: K1 confinement / K4 Galois-share count	a-field-descent	unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
-N26412	SDS(315,213,2,[315])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
 N26417	SDS(315,221,70,[3,105])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N26418	SDS(315,221,70,[315])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N26431	SDS(315,238,69,[3,105])	merge	F4: ant A3 (gcd 1)	ant A3 on gcd 1 (float LLL lists)	spectral decision; engine reviewed on gcd > 1 only	none		no-proof	float-only (no exact re-run of this row); reduction not reviewed and not in Lean (A3 reviewed on gcd > 1 only)	
@@ -1454,9 +1357,6 @@ N26433	SDS(315,238,87,[3,105])	merge (still open)	E10/E11 orbit exhaust on C9 or
 N26434	SDS(315,238,87,[315])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N26441	SDS(315,243,99,[3,105])	merge	ant: A1	ant engine: character-value lists by float LLL (A1-A4)	spectral decision; R54 SURVIVES	none		no-proof	float-only (no exact re-run of this row)	
 N26443	SDS(315,246,35,[3,105])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N26444	SDS(315,246,35,[315])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N26444	SDS(315,246,35,[315])	round 4	a-field-descent: K1 confinement / K4 Galois-share count	a-field-descent	unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
-N26444	SDS(315,246,35,[315])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
 N26457	SDS(315,257,88,[3,105])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N26461	SDS(315,258,107,[3,105])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N26462	SDS(315,258,107,[315])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
@@ -1471,9 +1371,6 @@ N26493	SDS(315,275,19,[3,105])	merge	check: parallel 5-search (main_B.tsv)	Lat5:
 N26493	SDS(315,275,19,[3,105])	merge	search: I1a/b	lattice closing of the mod-q branch tree (oslat, float Gram-Schmidt)	C9/C10/C24 (Lean)	none	same method redone exactly: parallel 5-search (main_B.tsv)	exhaustive		
 N26494	SDS(315,275,19,[315])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N26501	SDS(315,278,67,[3,105])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N26502	SDS(315,278,67,[315])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N26502	SDS(315,278,67,[315])	round 4	a-field-descent: K1 confinement / K4 Galois-share count	a-field-descent	unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
-N26502	SDS(315,278,67,[315])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
 N26515	SDS(315,283,247,[3,105])	merge	check: parallel 3-join (none (join empty))	independent exact Rust join (R53)	as the source it checks	none		exhaustive		independent exact re-run
 N26515	SDS(315,283,247,[3,105])	merge	join: join empty	join.py: Tan 2018 Thm 3.4 channel lists + C10, joined	Tan Thm 3.4 (published), C10 (Lean); R53 SURVIVES	none		exhaustive		
 N26535	SDS(315,298,129,[3,105])	merge	F4: ant A3 (gcd 1)	ant A3 on gcd 1 (float LLL lists)	spectral decision; engine reviewed on gcd > 1 only	none		no-proof	float-only (no exact re-run of this row); reduction not reviewed and not in Lean (A3 reviewed on gcd > 1 only)	
@@ -1483,16 +1380,12 @@ N27089	SDS(320,80,16,[4,4,20])	merge (still open)	O1 constructions (tried 1 ways
 N27173	SDS(320,158,14,[2,2,4,20])	merge (still open)	O1 constructions (tried 3 ways, no set)	O1		no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N27195	SDS(320,170,26,[2,2,4,20])	merge (still open)	O1 constructions (tried 3 ways, no set)	O1		no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N27206	SDS(320,170,70,[2,2,4,20])	merge (still open)	O1 constructions (tried 3 ways, no set)	O1		no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N27275	SDS(320,181,60,[2,160])	merge	F4: index-2 reduction	ant A3 on gcd 1 (float LLL lists)	spectral decision; engine reviewed on gcd > 1 only	none		exhaustive		
-N27275	SDS(320,181,60,[2,160])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
 N27277	SDS(320,181,60,[4,80])	merge	F4: ant A3 (gcd 1)	ant A3 on gcd 1 (float LLL lists)	spectral decision; engine reviewed on gcd > 1 only	none		no-proof	float-only (no exact re-run of this row); reduction not reviewed and not in Lean (A3 reviewed on gcd > 1 only)	
 N27277	SDS(320,181,60,[4,80])	merge	O2: RL	rigidity lemma + lift (RL/RL2)	C54 (Lean); R60 SURVIVES	none		exhaustive		
 N27294	SDS(320,190,90,[2,2,4,20])	merge (still open)	O1 constructions (tried 3 ways, no set)	O1		no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N27318	SDS(320,198,54,[2,4,40])	merge	structure: S3	piece/sieve join S1-S3 (pj.py) on the float ANT lists	Tan Thm 3.4, C10; R58 SURVIVES	none		no-proof	float-only (no exact re-run of this row)	
 N27403	SDS(320,223,102,[2,2,2,40])	merge	F4: ant A3 (gcd 1)	ant A3 on gcd 1 (float LLL lists)	spectral decision; engine reviewed on gcd > 1 only	none		no-proof	float-only (no exact re-run of this row); reduction not reviewed and not in Lean (A3 reviewed on gcd > 1 only)	
 N27406	SDS(320,223,102,[2,4,40])	merge	F4: ant A3 (gcd 1)	ant A3 on gcd 1 (float LLL lists)	spectral decision; engine reviewed on gcd > 1 only	none		no-proof	float-only (no exact re-run of this row); reduction not reviewed and not in Lean (A3 reviewed on gcd > 1 only)	
-N27407	SDS(320,223,102,[2,160])	merge	F4: index-2 reduction	ant A3 on gcd 1 (float LLL lists)	spectral decision; engine reviewed on gcd > 1 only	none		exhaustive		
-N27407	SDS(320,223,102,[2,160])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
 N27410	SDS(320,223,102,[8,40])	merge	O3 MILP time limit	O3		no verdict		no-proof	cut or time limit (no verdict)	second engine
 N27410	SDS(320,223,102,[8,40])	merge	O3: tower	O3 tower: quotient image or complete DFS (Rust, integer)	R61 SURVIVES	none		exhaustive		
 N27444	SDS(320,236,40,[320])	merge	ant: A3	ant engine: character-value lists by float LLL (A1-A4)	spectral decision; R54 SURVIVES	none		no-proof	float-only (no exact re-run of this row)	
@@ -1540,9 +1433,6 @@ N28322	SDS(324,191,110,[9,36])	merge (still open)	O1 constructions (tried 3 ways
 N28323	SDS(324,191,110,[18,18])	merge (still open)	O1 constructions (tried 3 ways, no set)	O1		no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N28406	SDS(324,237,68,[3,3,3,12])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N28406	SDS(324,237,68,[3,3,3,12])	merge (still open)	O1 constructions (tried 3 ways, no set)	O1		no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N28410	SDS(324,237,68,[3,108])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N28410	SDS(324,237,68,[3,108])	round 4	a-field-descent: K1 confinement / K4 Galois-share count	a-field-descent	unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
-N28410	SDS(324,237,68,[3,108])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
 N28412	SDS(324,237,68,[9,36])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N28412	SDS(324,237,68,[9,36])	merge (still open)	O1 constructions (tried 3 ways, no set)	O1		no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N28416	SDS(324,237,156,[3,3,3,12])	merge (still open)	O1 constructions (tried 3 ways, no set)	O1		no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
@@ -1573,9 +1463,6 @@ N28652	SDS(324,291,210,[9,36])	merge	parallel 4-ant cut: time	parallel		no verdi
 N28653	SDS(324,291,210,[18,18])	merge	ant: A2	ant engine: character-value lists by float LLL (A1-A4)	spectral decision; R54 SURVIVES	none		no-proof	float-only (no exact re-run of this row)	
 N28653	SDS(324,291,210,[18,18])	merge	parallel 4-ant cut: time	parallel		no verdict		no-proof	cut or time limit (no verdict)	second engine
 N28843	SDS(325,144,13,[5,65])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N28851	SDS(325,145,24,[5,65])	merge	check: parallel 5-search (main_B.tsv)	Lat5: exact LDL^T lattice closing, integer enumeration	as the source it checks	none		exhaustive		independent exact re-run
-N28851	SDS(325,145,24,[5,65])	merge	search: I1a/b	lattice closing of the mod-q branch tree (oslat, float Gram-Schmidt)	C9/C10/C24 (Lean)	none	same method redone exactly: parallel 5-search (main_B.tsv)	exhaustive		
-N28851	SDS(325,145,24,[5,65])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
 N28869	SDS(325,172,41,[5,65])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N28879	SDS(325,193,2,[5,65])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N28905	SDS(325,220,9,[5,65])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
@@ -1586,12 +1473,6 @@ N28983	SDS(325,265,134,[5,65])	merge (still open)	E10/E11 orbit exhaust on C9 or
 N29009	SDS(325,289,64,[5,65])	merge	ant: A2	ant engine: character-value lists by float LLL (A1-A4)	spectral decision; R54 SURVIVES	none	same method redone exactly: parallel 4-ant (exact lists)	exhaustive		
 N29009	SDS(325,289,64,[5,65])	merge	check: parallel 4-ant (exact lists)	exact character-value lists (R54)	as the source it checks	none		exhaustive		independent exact re-run
 N29011	SDS(325,289,98,[5,65])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N29017	SDS(325,292,171,[5,65])	merge	check: E10/E11 none (worktree)	E10/E11 orbit exhaust on C9 orbits (Rust)	as the source it checks	none		exhaustive		independent exact re-run
-N29017	SDS(325,292,171,[5,65])	merge	check: O4 refuter (transfer-a)	O4's second engines (R55)	as the source it checks	none		exhaustive		independent exact re-run
-N29017	SDS(325,292,171,[5,65])	merge	check: O4 refuter (transfer-b)	O4's second engines (R55)	as the source it checks	none		exhaustive		independent exact re-run
-N29017	SDS(325,292,171,[5,65])	merge	transfer-a: T-A7b	T-A7q box / T-A5 / T-A7b (exact re-done by H100, H101, O4)	R68, R71, R55 SURVIVE	none		exhaustive		
-N29017	SDS(325,292,171,[5,65])	merge	transfer-b: P2	complement packing / M2 on C9 orbits (packsearch, integer)	C9 (Lean), M2; R55 SURVIVES	none		exhaustive		
-N29017	SDS(325,292,171,[5,65])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
 N29069	SDS(325,324,99,[5,65])	merge	ant: A2	ant engine: character-value lists by float LLL (A1-A4)	spectral decision; R54 SURVIVES	none	same method redone exactly: parallel 4-ant (exact lists)	exhaustive		
 N29069	SDS(325,324,99,[5,65])	merge	check: parallel 4-ant (exact lists)	exact character-value lists (R54)	as the source it checks	none		exhaustive		independent exact re-run
 N29664	SDS(330,130,30,[330])	merge	ant: A1	ant engine: character-value lists by float LLL (A1-A4)	spectral decision; R54 SURVIVES	none		no-proof	float-only (no exact re-run of this row)	
@@ -1693,31 +1574,18 @@ N31656	SDS(342,273,48,[3,114])	merge	parallel 3-join undecided (no channel list 
 N31727	SDS(343,58,9,[7,7,7])	merge (still open)	O1 constructions (tried 1 ways, no set)	O1		no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N31728	SDS(343,58,9,[7,49])	merge (still open)	O1 constructions (tried 1 ways, no set)	O1		no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N31736	SDS(343,64,6,[7,7,7])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N31737	SDS(343,64,6,[7,49])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N31737	SDS(343,64,6,[7,49])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
-N31737	SDS(343,64,6,[7,49])	round 4	b-long-round: SC0/SC/SC2 slice masses, slice enumeration	b-long-round	SC2 = C93 (Lean); SC0/SC unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
 N31823	SDS(343,169,56,[7,7,7])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N31835	SDS(343,175,27,[7,7,7])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N31838	SDS(343,175,83,[7,7,7])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N31841	SDS(343,175,87,[7,7,7])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N31850	SDS(343,180,8,[7,7,7])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N31851	SDS(343,180,8,[7,49])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N31851	SDS(343,180,8,[7,49])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
-N31851	SDS(343,180,8,[7,49])	round 4	b-long-round: SC0/SC/SC2 slice masses, slice enumeration	b-long-round	SC2 = C93 (Lean); SC0/SC unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
 N31859	SDS(343,180,88,[7,7,7])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N31874	SDS(343,196,80,[7,7,7])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N31875	SDS(343,196,80,[7,49])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N31875	SDS(343,196,80,[7,49])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
 N31881	SDS(343,199,3,[7,49])	merge (still open)	O1 constructions (tried 1 ways, no set)	O1		no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N31883	SDS(343,199,15,[7,7,7])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N31892	SDS(343,207,79,[7,7,7])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N31895	SDS(343,207,91,[7,7,7])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N31896	SDS(343,207,91,[7,49])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N31896	SDS(343,207,91,[7,49])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
-N31896	SDS(343,207,91,[7,49])	round 4	b-long-round: SC0/SC/SC2 slice masses, slice enumeration	b-long-round	SC2 = C93 (Lean); SC0/SC unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
 N31919	SDS(343,220,78,[7,7,7])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N31920	SDS(343,220,78,[7,49])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N31920	SDS(343,220,78,[7,49])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
 N31922	SDS(343,220,92,[7,7,7])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N31925	SDS(343,225,28,[7,7,7])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N31926	SDS(343,225,28,[7,49])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
@@ -1725,27 +1593,15 @@ N31964	SDS(343,234,23,[7,7,7])	merge (still open)	E10/E11 orbit exhaust on C9 or
 N31970	SDS(343,234,121,[7,7,7])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N31977	SDS(343,235,77,[7,49])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N31979	SDS(343,235,93,[7,7,7])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N31980	SDS(343,235,93,[7,49])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N31980	SDS(343,235,93,[7,49])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
-N31980	SDS(343,235,93,[7,49])	round 4	b-long-round: SC0/SC/SC2 slice masses, slice enumeration	b-long-round	SC2 = C93 (Lean); SC0/SC unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
 N31985	SDS(343,244,18,[7,7,7])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N31986	SDS(343,244,18,[7,49])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N31986	SDS(343,244,18,[7,49])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
-N31986	SDS(343,244,18,[7,49])	round 4	b-long-round: SC0/SC/SC2 slice masses, slice enumeration	b-long-round	SC2 = C93 (Lean); SC0/SC unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
 N31992	SDS(343,244,146,[7,49])	round 4	b-long-round: SC0/SC/SC2 slice masses, slice enumeration	b-long-round	SC2 = C93 (Lean); SC0/SC unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
 N31995	SDS(343,247,51,[7,49])	merge (still open)	O1 constructions (tried 1 ways, no set)	O1		no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N32006	SDS(343,252,76,[7,7,7])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N32010	SDS(343,252,94,[7,49])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N32012	SDS(343,253,14,[7,7,7])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N32021	SDS(343,256,24,[7,7,7])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N32022	SDS(343,256,24,[7,49])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N32022	SDS(343,256,24,[7,49])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
-N32022	SDS(343,256,24,[7,49])	round 4	b-long-round: SC0/SC/SC2 slice masses, slice enumeration	b-long-round	SC2 = C93 (Lean); SC0/SC unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
 N32048	SDS(343,271,95,[7,7,7])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N32066	SDS(343,283,29,[7,7,7])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N32067	SDS(343,283,29,[7,49])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N32067	SDS(343,283,29,[7,49])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
-N32067	SDS(343,283,29,[7,49])	round 4	b-long-round: SC0/SC/SC2 slice masses, slice enumeration	b-long-round	SC2 = C93 (Lean); SC0/SC unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
 N32084	SDS(343,289,8,[7,7,7])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N32097	SDS(343,292,96,[7,49])	round 4	b-long-round: SC0/SC/SC2 slice masses, slice enumeration	b-long-round	SC2 = C93 (Lean); SC0/SC unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
 N32111	SDS(343,301,230,[7,7,7])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
@@ -1801,9 +1657,6 @@ N33417	SDS(351,191,91,[3,3,39])	merge (still open)	E10/E11 orbit exhaust on C9 o
 N33417	SDS(351,191,91,[3,3,39])	merge (still open)	O1 constructions (tried 1 ways, no set)	O1		no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N33418	SDS(351,191,91,[3,117])	merge	F2 xpack cut	F2		no verdict		no-proof	cut or time limit (no verdict)	second engine
 N33418	SDS(351,191,91,[3,117])	merge	F2: MF + lattice closing	MF (C50) then lattice closing (oslat9, float)	C50, C9/C10/C24 (Lean); R59 SURVIVES	none		no-proof	float-only (no exact re-run of this row)	
-N33419	SDS(351,191,91,[351])	merge	check: parallel 5-search (main_A.tsv)	Lat5: exact LDL^T lattice closing, integer enumeration	as the source it checks	none		exhaustive		independent exact re-run
-N33419	SDS(351,191,91,[351])	merge	search: I1a/b	lattice closing of the mod-q branch tree (oslat, float Gram-Schmidt)	C9/C10/C24 (Lean)	none	same method redone exactly: parallel 5-search (main_A.tsv)	exhaustive		
-N33419	SDS(351,191,91,[351])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
 N33436	SDS(351,200,92,[3,117])	merge	O3: tower	O3 tower: quotient image or complete DFS (Rust, integer)	R61 SURVIVES	none		exhaustive		
 N33459	SDS(351,214,57,[3,3,39])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N33474	SDS(351,221,10,[3,3,39])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
@@ -1841,9 +1694,6 @@ N33714	SDS(351,326,299,[3,3,39])	merge	check: parallel 3-join (none (join empty)
 N33714	SDS(351,326,299,[3,3,39])	merge	join: join empty	join.py: Tan 2018 Thm 3.4 channel lists + C10, joined	Tan Thm 3.4 (published), C10 (Lean); R53 SURVIVES	none		exhaustive		
 N33715	SDS(351,326,299,[3,117])	merge	check: parallel 3-join (none (partial join empty (levels)))	independent exact Rust join (R53)	as the source it checks	none		exhaustive		independent exact re-run
 N33715	SDS(351,326,299,[3,117])	merge	join: partial join empty (4 of 7 classes)	join.py: Tan 2018 Thm 3.4 channel lists + C10, joined	Tan Thm 3.4 (published), C10 (Lean); R53 SURVIVES	none		exhaustive		
-N33718	SDS(351,329,16,[3,117])	merge	A7 CUT	A7		no verdict		no-proof	cut or time limit (no verdict)	second engine
-N33718	SDS(351,329,16,[3,117])	merge	I25: I25 lattice	I25 mod-q split on quotients (lattice/box)	C55 (Lean); R57 SURVIVES	none		exhaustive		
-N33718	SDS(351,329,16,[3,117])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
 N33765	SDS(352,40,4,[2,2,2,2,22])	merge	check: parallel 3-join (none (join empty (levels)))	independent exact Rust join (R53)	as the source it checks	none		exhaustive		independent exact re-run
 N33765	SDS(352,40,4,[2,2,2,2,22])	merge	join: join empty	join.py: Tan 2018 Thm 3.4 channel lists + C10, joined	Tan Thm 3.4 (published), C10 (Lean); R53 SURVIVES	none		exhaustive		
 N33766	SDS(352,40,4,[2,2,2,44])	merge	check: parallel 3-join (none (join empty (levels)))	independent exact Rust join (R53)	as the source it checks	none		exhaustive		independent exact re-run
@@ -1952,12 +1802,8 @@ N35477	SDS(360,288,144,[360])	merge	structure: S3	piece/sieve join S1-S3 (pj.py)
 N35487	SDS(360,297,216,[3,120])	merge	ant: A1	ant engine: character-value lists by float LLL (A1-A4)	spectral decision; R54 SURVIVES	none		no-proof	float-only (no exact re-run of this row)	
 N35498	SDS(360,300,104,[2,180])	merge	ant: A1	ant engine: character-value lists by float LLL (A1-A4)	spectral decision; R54 SURVIVES	none		no-proof	float-only (no exact re-run of this row)	
 N35501	SDS(360,300,104,[360])	merge	ant: A3	ant engine: character-value lists by float LLL (A1-A4)	spectral decision; R54 SURVIVES	none		no-proof	float-only (no exact re-run of this row)	
-N35517	SDS(360,303,14,[3,120])	merge	F4: ant A3 (gcd 1)	ant A3 on gcd 1 (float LLL lists)	spectral decision; engine reviewed on gcd > 1 only	none		no-proof	float-only (no exact re-run of this row); reduction not reviewed and not in Lean (A3 reviewed on gcd > 1 only)	
-N35517	SDS(360,303,14,[3,120])	merge	O2: RL	rigidity lemma + lift (RL/RL2)	C54 (Lean); R60 SURVIVES	none		exhaustive		
 N35519	SDS(360,303,14,[360])	merge	O2: RL	rigidity lemma + lift (RL/RL2)	C54 (Lean); R60 SURVIVES	none		exhaustive		
 N35541	SDS(360,320,176,[3,120])	merge	structure: S3	piece/sieve join S1-S3 (pj.py) on the float ANT lists	Tan Thm 3.4, C10; R58 SURVIVES	none		no-proof	float-only (no exact re-run of this row)	
-N35547	SDS(360,321,272,[3,120])	merge	F4: ant A3 (gcd 1)	ant A3 on gcd 1 (float LLL lists)	spectral decision; engine reviewed on gcd > 1 only	none		no-proof	float-only (no exact re-run of this row); reduction not reviewed and not in Lean (A3 reviewed on gcd > 1 only)	
-N35547	SDS(360,321,272,[3,120])	merge	O2: RL	rigidity lemma + lift (RL/RL2)	C54 (Lean); R60 SURVIVES	none		exhaustive		
 N35618	SDS(361,81,4,[19,19])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N35624	SDS(361,121,2,[19,19])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N35638	SDS(361,124,41,[19,19])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
@@ -1990,7 +1836,6 @@ N36101	SDS(363,226,27,[11,33])	merge (still open)	E10/E11 orbit exhaust on C9 or
 N36139	SDS(363,254,55,[11,33])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N36164	SDS(363,281,80,[363])	merge	F2 xpack cut	F2		no verdict		no-proof	cut or time limit (no verdict)	second engine
 N36164	SDS(363,281,80,[363])	merge	F2: MF + lattice closing	MF (C50) then lattice closing (oslat9, float)	C50, C9/C10/C24 (Lean); R59 SURVIVES	none		no-proof	float-only (no exact re-run of this row)	
-N36167	SDS(363,282,39,[11,33])	merge	F1: inertia descent (inertia.md) on Z_3 x Z~	Theorem G + inertia descent, hand proofs and orbit scripts	R65 SURVIVES	none		exhaustive		
 N36198	SDS(363,302,101,[363])	merge	F2: MF + lattice closing	MF (C50) then lattice closing (oslat9, float)	C50, C9/C10/C24 (Lean); R59 SURVIVES	none		no-proof	float-only (no exact re-run of this row)	
 N36246	SDS(363,326,35,[363])	merge	check: parallel 5-search (main_A.tsv)	Lat5: exact LDL^T lattice closing, integer enumeration	as the source it checks	none		exhaustive		independent exact re-run
 N36246	SDS(363,326,35,[363])	merge	check: parallel 5-search (nosym.tsv)	Lat5: exact LDL^T lattice closing, integer enumeration	as the source it checks	none		exhaustive		independent exact re-run
@@ -2071,40 +1916,16 @@ N38331	SDS(375,157,6,[5,75])	merge (still open)	E10/E11 orbit exhaust on C9 orbi
 N38336	SDS(375,166,15,[5,5,15])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N38337	SDS(375,166,15,[5,75])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N38351	SDS(375,170,49,[5,5,15])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N38352	SDS(375,170,49,[5,75])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N38352	SDS(375,170,49,[5,75])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
 N38366	SDS(375,185,4,[5,5,15])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N38411	SDS(375,212,88,[5,5,15])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N38412	SDS(375,212,88,[5,75])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N38412	SDS(375,212,88,[5,75])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
-N38412	SDS(375,212,88,[5,75])	round 4	b-long-round: SC0/SC/SC2 slice masses, slice enumeration	b-long-round	SC2 = C93 (Lean); SC0/SC unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
 N38417	SDS(375,213,2,[5,5,15])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N38418	SDS(375,213,2,[5,75])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N38418	SDS(375,213,2,[5,75])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
 N38438	SDS(375,223,99,[5,5,15])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N38439	SDS(375,223,99,[5,75])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N38439	SDS(375,223,99,[5,75])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
-N38439	SDS(375,223,99,[5,75])	round 4	b-long-round: SC0/SC/SC2 slice masses, slice enumeration	b-long-round	SC2 = C93 (Lean); SC0/SC unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
 N38477	SDS(375,246,5,[5,5,15])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N38483	SDS(375,247,3,[5,5,15])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N38484	SDS(375,247,3,[5,75])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N38484	SDS(375,247,3,[5,75])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
-N38484	SDS(375,247,3,[5,75])	round 4	b-long-round: SC0/SC/SC2 slice masses, slice enumeration	b-long-round	SC2 = C93 (Lean); SC0/SC unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
 N38510	SDS(375,254,73,[5,5,15])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N38511	SDS(375,254,73,[5,75])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N38511	SDS(375,254,73,[5,75])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
-N38511	SDS(375,254,73,[5,75])	round 4	b-long-round: SC0/SC/SC2 slice masses, slice enumeration	b-long-round	SC2 = C93 (Lean); SC0/SC unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
 N38543	SDS(375,273,152,[5,5,15])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N38544	SDS(375,273,152,[5,75])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N38544	SDS(375,273,152,[5,75])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
 N38606	SDS(375,297,116,[5,5,15])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N38607	SDS(375,297,116,[5,75])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N38607	SDS(375,297,116,[5,75])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
-N38607	SDS(375,297,116,[5,75])	round 4	b-long-round: SC0/SC/SC2 slice masses, slice enumeration	b-long-round	SC2 = C93 (Lean); SC0/SC unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
 N38696	SDS(375,342,71,[5,5,15])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N38697	SDS(375,342,71,[5,75])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N38697	SDS(375,342,71,[5,75])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
-N38697	SDS(375,342,71,[5,75])	round 4	b-long-round: SC0/SC/SC2 slice masses, slice enumeration	b-long-round	SC2 = C93 (Lean); SC0/SC unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
 N39199	SDS(378,74,10,[3,3,42])	merge	check: parallel 5-search (main_A.tsv)	Lat5: exact LDL^T lattice closing, integer enumeration	as the source it checks	none		exhaustive		independent exact re-run
 N39199	SDS(378,74,10,[3,3,42])	merge	check: parallel 5-search (nosym.tsv)	Lat5: exact LDL^T lattice closing, integer enumeration	as the source it checks	none		exhaustive		independent exact re-run
 N39199	SDS(378,74,10,[3,3,42])	merge	search: I1c	lattice closing of the mod-q branch tree (oslat, float Gram-Schmidt)	C9/C10/C24 (Lean)	none	same method redone exactly: parallel 5-search (main_A.tsv), parallel 5-search (nosym.tsv)	exhaustive		
@@ -2227,12 +2048,6 @@ N42880	SDS(392,325,204,[7,56])	merge (still open)	E10/E11 orbit exhaust on C9 or
 N43293	SDS(395,182,1,[395])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N43317	SDS(395,226,45,[395])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N43402	SDS(395,353,172,[395])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N43502	SDS(396,171,2,[3,132])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N43502	SDS(396,171,2,[3,132])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
-N43504	SDS(396,171,2,[396])	merge	check: E10/E11 none (worktree)	E10/E11 orbit exhaust on C9 orbits (Rust)	as the source it checks	none		exhaustive		independent exact re-run
-N43504	SDS(396,171,2,[396])	merge	check: parallel 5-search (main_A.tsv)	Lat5: exact LDL^T lattice closing, integer enumeration	as the source it checks	none		exhaustive		independent exact re-run
-N43504	SDS(396,171,2,[396])	merge	search: I1a/b	lattice closing of the mod-q branch tree (oslat, float Gram-Schmidt)	C9/C10/C24 (Lean)	none	same method redone exactly: parallel 5-search (main_A.tsv)	exhaustive		
-N43504	SDS(396,171,2,[396])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
 N43535	SDS(396,204,8,[6,66])	merge	ant: A1	ant engine: character-value lists by float LLL (A1-A4)	spectral decision; R54 SURVIVES	none	same method redone exactly: parallel 4-ant (exact lists)	exhaustive		
 N43535	SDS(396,204,8,[6,66])	merge	check: parallel 4-ant (exact lists)	exact character-value lists (R54)	as the source it checks	none		exhaustive		independent exact re-run
 N43535	SDS(396,204,8,[6,66])	merge	check: parallel 5-search (main_A.tsv)	Lat5: exact LDL^T lattice closing, integer enumeration	as the source it checks	none		exhaustive		independent exact re-run
@@ -2277,27 +2092,15 @@ N44130	SDS(399,280,108,[399])	merge	F2: MF + lattice closing	MF (C50) then latti
 N44132	SDS(399,285,122,[399])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N44142	SDS(399,301,138,[399])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N44145	SDS(399,303,131,[399])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N44146	SDS(399,305,28,[399])	merge	I25: I25 lattice	I25 mod-q split on quotients (lattice/box)	C55 (Lean); R57 SURVIVES	none		exhaustive		
 N44152	SDS(399,313,36,[399])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N44169	SDS(399,329,52,[399])	merge	I25: I25 lattice	I25 mod-q split on quotients (lattice/box)	C55 (Lean); R57 SURVIVES	none		no-proof	float-only (no exact re-run of this row)	
 N44187	SDS(399,357,14,[399])	merge	F1: inertia descent (inertia.md)	Theorem G + inertia descent, hand proofs and orbit scripts	R65 SURVIVES	none		exhaustive		
 N44234	SDS(400,85,4,[5,80])	merge	F4: ant A3 (gcd 1)	ant A3 on gcd 1 (float LLL lists)	spectral decision; engine reviewed on gcd > 1 only	none		no-proof	float-only (no exact re-run of this row); reduction not reviewed and not in Lean (A3 reviewed on gcd > 1 only)	
 N44234	SDS(400,85,4,[5,80])	merge	O2: RL	rigidity lemma + lift (RL/RL2)	C54 (Lean); R60 SURVIVES	none		exhaustive		
-N44368	SDS(400,169,48,[2,2,2,50])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N44368	SDS(400,169,48,[2,2,2,50])	round 4	a-field-descent: K1 confinement / K4 Galois-share count	a-field-descent	unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
-N44368	SDS(400,169,48,[2,2,2,50])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
 N44369	SDS(400,169,48,[2,2,10,10])	merge	O3: tower	O3 tower: quotient image or complete DFS (Rust, integer)	R61 SURVIVES	none		exhaustive		
 N44371	SDS(400,169,48,[2,10,20])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N44374	SDS(400,169,48,[5,80])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N44374	SDS(400,169,48,[5,80])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
 N44375	SDS(400,169,48,[10,40])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N44376	SDS(400,169,48,[20,20])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N44718	SDS(400,291,170,[2,2,2,50])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N44718	SDS(400,291,170,[2,2,2,50])	round 4	a-field-descent: K1 confinement / K4 Galois-share count	a-field-descent	unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
-N44718	SDS(400,291,170,[2,2,2,50])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
 N44719	SDS(400,291,170,[2,2,10,10])	merge	O3: tower	O3 tower: quotient image or complete DFS (Rust, integer)	R61 SURVIVES	none		exhaustive		
-N44724	SDS(400,291,170,[5,80])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N44724	SDS(400,291,170,[5,80])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
 N44725	SDS(400,291,170,[10,40])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N44726	SDS(400,291,170,[20,20])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N44802	SDS(400,310,210,[2,200])	merge	O3: tower	O3 tower: quotient image or complete DFS (Rust, integer)	R61 SURVIVES	none		exhaustive		
@@ -2430,7 +2233,6 @@ N48358	SDS(416,164,20,[2,2,104])	merge	structure: S3	piece/sieve join S1-S3 (pj.
 N48361	SDS(416,164,20,[4,104])	merge	structure: S3	piece/sieve join S1-S3 (pj.py) on the float ANT lists	Tan Thm 3.4, C10; R58 SURVIVES	none		no-proof	float-only (no exact re-run of this row)	
 N48375	SDS(416,176,32,[4,104])	merge	structure: S3	piece/sieve join S1-S3 (pj.py) on the float ANT lists	Tan Thm 3.4, C10; R58 SURVIVES	none		no-proof	float-only (no exact re-run of this row)	
 N48565	SDS(416,275,50,[416])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N48649	SDS(416,319,30,[416])	merge	O2: RL	rigidity lemma + lift (RL/RL2)	C54 (Lean); R60 SURVIVES	none		exhaustive		
 N48750	SDS(416,360,216,[2,2,104])	merge	structure: S1	piece/sieve join S1-S3 (pj.py) on the float ANT lists	Tan Thm 3.4, C10; R58 SURVIVES	none		no-proof	float-only (no exact re-run of this row)	
 N48753	SDS(416,360,216,[4,104])	merge	structure: S1	piece/sieve join S1-S3 (pj.py) on the float ANT lists	Tan Thm 3.4, C10; R58 SURVIVES	none		no-proof	float-only (no exact re-run of this row)	
 N48843	SDS(416,396,72,[2,208])	merge	structure: S3	piece/sieve join S1-S3 (pj.py) on the float ANT lists	Tan Thm 3.4, C10; R58 SURVIVES	none		no-proof	float-only (no exact re-run of this row)	
@@ -2499,9 +2301,6 @@ N50022	SDS(423,330,47,[3,141])	merge (still open)	E10/E11 orbit exhaust on C9 or
 N50072	SDS(423,365,82,[3,141])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N50160	SDS(423,414,131,[3,141])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N50494	SDS(425,153,9,[5,85])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N50616	SDS(425,281,160,[5,85])	merge	O2: RL	rigidity lemma + lift (RL/RL2)	C54 (Lean); R60 SURVIVES	none		exhaustive		
-N50616	SDS(425,281,160,[5,85])	merge	check: E10/E11 none (worktree)	E10/E11 orbit exhaust on C9 orbits (Rust)	as the source it checks	none		exhaustive		independent exact re-run
-N50616	SDS(425,281,160,[5,85])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
 N50776	SDS(425,409,9,[5,85])	merge	structure: S1	piece/sieve join S1-S3 (pj.py) on the float ANT lists	Tan Thm 3.4, C10; R58 SURVIVES	none		no-proof	float-only (no exact re-run of this row)	
 N50828	SDS(426,154,54,[426])	merge	ant: A3	ant engine: character-value lists by float LLL (A1-A4)	spectral decision; R54 SURVIVES	none		no-proof	float-only (no exact re-run of this row)	
 N50828	SDS(426,154,54,[426])	merge	check: parallel 5-search (main_A.tsv)	Lat5: exact LDL^T lattice closing, integer enumeration	as the source it checks	none		exhaustive		independent exact re-run
@@ -2582,21 +2381,10 @@ N52420	SDS(432,318,122,[2,216])	merge	join: partial join empty (3 of 7 classes)	
 N52420	SDS(432,318,122,[2,216])	merge	parallel 3-join undecided (timeout in lists)	parallel		no verdict		no-proof	cut or time limit (no verdict)	second engine
 N52425	SDS(432,318,122,[4,108])	merge	check: parallel 3-join (none (partial join empty (levels)))	independent exact Rust join (R53)	as the source it checks	none		exhaustive		independent exact re-run
 N52425	SDS(432,318,122,[4,108])	merge	join: partial join empty (3 of 9 classes)	join.py: Tan 2018 Thm 3.4 channel lists + C10, joined	Tan Thm 3.4 (published), C10 (Lean); R53 SURVIVES	none		exhaustive		
-N52660	SDS(432,363,2,[2,216])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N52660	SDS(432,363,2,[2,216])	round 4	a-field-descent: K1 confinement / K4 Galois-share count	a-field-descent	unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
-N52660	SDS(432,363,2,[2,216])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
-N52661	SDS(432,363,2,[3,3,48])	merge	O3 MILP time limit	O3		no verdict		no-proof	cut or time limit (no verdict)	second engine
-N52661	SDS(432,363,2,[3,3,48])	merge	O3: tower	O3 tower: quotient image or complete DFS (Rust, integer)	R61 SURVIVES	none		exhaustive		
-N52661	SDS(432,363,2,[3,3,48])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
 N52662	SDS(432,363,2,[3,6,24])	merge	O3 MILP time limit	O3		no verdict		no-proof	cut or time limit (no verdict)	second engine
 N52662	SDS(432,363,2,[3,6,24])	merge	O3: tower	O3 tower: quotient image or complete DFS (Rust, integer)	R61 SURVIVES	none		exhaustive		
-N52664	SDS(432,363,2,[3,144])	merge	O3 MILP time limit	O3		no verdict		no-proof	cut or time limit (no verdict)	second engine
-N52664	SDS(432,363,2,[3,144])	merge	O3: tower	O3 tower: quotient image or complete DFS (Rust, integer)	R61 SURVIVES	none		exhaustive		
-N52664	SDS(432,363,2,[3,144])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
 N52667	SDS(432,363,2,[6,72])	merge	O3 MILP time limit	O3		no verdict		no-proof	cut or time limit (no verdict)	second engine
 N52667	SDS(432,363,2,[6,72])	merge	O3: tower	O3 tower: quotient image or complete DFS (Rust, integer)	R61 SURVIVES	none		exhaustive		
-N52950	SDS(432,418,222,[4,108])	merge	check: parallel 3-join (none (partial join empty (levels)))	independent exact Rust join (R53)	as the source it checks	none		exhaustive		independent exact re-run
-N52950	SDS(432,418,222,[4,108])	merge	join: partial join empty (3 of 9 classes)	join.py: Tan 2018 Thm 3.4 channel lists + C10, joined	Tan Thm 3.4 (published), C10 (Lean); R53 SURVIVES	none		exhaustive		
 N53029	SDS(433,244,1,[433])	merge	check: E10/E11 none (worktree)	E10/E11 orbit exhaust on C9 orbits (Rust)	as the source it checks	none		exhaustive		independent exact re-run
 N53029	SDS(433,244,1,[433])	merge	check: parallel 5-search (main_A.tsv)	Lat5: exact LDL^T lattice closing, integer enumeration	as the source it checks	none		exhaustive		independent exact re-run
 N53029	SDS(433,244,1,[433])	merge	search: I1a/b	lattice closing of the mod-q branch tree (oslat, float Gram-Schmidt)	C9/C10/C24 (Lean)	none	same method redone exactly: parallel 5-search (main_A.tsv)	exhaustive		
@@ -2660,10 +2448,6 @@ N54481	SDS(441,136,9,[7,63])	merge (still open)	E10/E11 orbit exhaust on C9 orbi
 N54482	SDS(441,136,9,[21,21])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N54497	SDS(441,169,21,[7,63])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N54498	SDS(441,169,21,[21,21])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N54512	SDS(441,176,4,[3,147])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N54512	SDS(441,176,4,[3,147])	round 4	a-field-descent: K1 confinement / K4 Galois-share count	a-field-descent	unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
-N54512	SDS(441,176,4,[3,147])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
-N54512	SDS(441,176,4,[3,147])	round 4	b-long-round: SC0/SC/SC2 slice masses, slice enumeration	b-long-round	SC2 = C93 (Lean); SC0/SC unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
 N54513	SDS(441,176,4,[7,63])	merge	F2 xpack cut	F2		no verdict		no-proof	cut or time limit (no verdict)	second engine
 N54513	SDS(441,176,4,[7,63])	merge	F2: MF + lattice closing	MF (C50) then lattice closing (oslat9, float)	C50, C9/C10/C24 (Lean); R59 SURVIVES	none		no-proof	float-only (no exact re-run of this row)	
 N54514	SDS(441,176,4,[21,21])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
@@ -2672,31 +2456,15 @@ N54541	SDS(441,196,48,[7,63])	merge (still open)	E10/E11 orbit exhaust on C9 orb
 N54542	SDS(441,196,48,[21,21])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N54564	SDS(441,201,57,[3,147])	merge	check: parallel 3-join (none (join empty))	independent exact Rust join (R53)	as the source it checks	none		exhaustive		independent exact re-run
 N54564	SDS(441,201,57,[3,147])	merge	join: join empty	join.py: Tan 2018 Thm 3.4 channel lists + C10, joined	Tan Thm 3.4 (published), C10 (Lean); R53 SURVIVES	none		exhaustive		
-N54572	SDS(441,201,74,[3,147])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N54572	SDS(441,201,74,[3,147])	round 4	a-field-descent: K1 confinement / K4 Galois-share count	a-field-descent	unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
-N54572	SDS(441,201,74,[3,147])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
-N54572	SDS(441,201,74,[3,147])	round 4	b-long-round: SC0/SC/SC2 slice masses, slice enumeration	b-long-round	SC2 = C93 (Lean); SC0/SC unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
 N54573	SDS(441,201,74,[7,63])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N54574	SDS(441,201,74,[21,21])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N54604	SDS(441,224,28,[3,147])	round 4	a-field-descent: K1 confinement / K4 Galois-share count	a-field-descent	unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
-N54608	SDS(441,224,52,[3,147])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N54608	SDS(441,224,52,[3,147])	round 4	a-field-descent: K1 confinement / K4 Galois-share count	a-field-descent	unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
-N54608	SDS(441,224,52,[3,147])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
-N54608	SDS(441,224,52,[3,147])	round 4	b-long-round: SC0/SC/SC2 slice masses, slice enumeration	b-long-round	SC2 = C93 (Lean); SC0/SC unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
 N54609	SDS(441,224,52,[7,63])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N54610	SDS(441,224,52,[21,21])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N54630	SDS(441,236,25,[21,21])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N54677	SDS(441,265,9,[7,63])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N54678	SDS(441,265,9,[21,21])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N54680	SDS(441,265,54,[3,147])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N54680	SDS(441,265,54,[3,147])	round 4	a-field-descent: K1 confinement / K4 Galois-share count	a-field-descent	unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
-N54680	SDS(441,265,54,[3,147])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
-N54680	SDS(441,265,54,[3,147])	round 4	b-long-round: SC0/SC/SC2 slice masses, slice enumeration	b-long-round	SC2 = C93 (Lean); SC0/SC unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
 N54682	SDS(441,265,54,[21,21])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N54720	SDS(441,280,153,[3,147])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N54720	SDS(441,280,153,[3,147])	round 4	a-field-descent: K1 confinement / K4 Galois-share count	a-field-descent	unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
-N54720	SDS(441,280,153,[3,147])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
-N54720	SDS(441,280,153,[3,147])	round 4	b-long-round: SC0/SC/SC2 slice masses, slice enumeration	b-long-round	SC2 = C93 (Lean); SC0/SC unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
 N54721	SDS(441,280,153,[7,63])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N54722	SDS(441,280,153,[21,21])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N54800	SDS(441,324,8,[3,147])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
@@ -2716,26 +2484,15 @@ N54865	SDS(441,345,197,[7,63])	merge	F2: MF + lattice closing	MF (C50) then latt
 N54866	SDS(441,345,197,[21,21])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N54876	SDS(441,356,40,[3,147])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N54879	SDS(441,356,40,[441])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N54932	SDS(441,361,189,[3,147])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N54932	SDS(441,361,189,[3,147])	round 4	a-field-descent: K1 confinement / K4 Galois-share count	a-field-descent	unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
-N54932	SDS(441,361,189,[3,147])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
-N54932	SDS(441,361,189,[3,147])	round 4	b-long-round: SC0/SC/SC2 slice masses, slice enumeration	b-long-round	SC2 = C93 (Lean); SC0/SC unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
 N54933	SDS(441,361,189,[7,63])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N54934	SDS(441,361,189,[21,21])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N54972	SDS(441,364,297,[3,147])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N54975	SDS(441,364,297,[441])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N54977	SDS(441,385,6,[7,63])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N54978	SDS(441,385,6,[21,21])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N54996	SDS(441,396,185,[3,147])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N54996	SDS(441,396,185,[3,147])	round 4	a-field-descent: K1 confinement / K4 Galois-share count	a-field-descent	unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
-N54996	SDS(441,396,185,[3,147])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
-N54996	SDS(441,396,185,[3,147])	round 4	b-long-round: SC0/SC/SC2 slice masses, slice enumeration	b-long-round	SC2 = C93 (Lean); SC0/SC unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
 N54998	SDS(441,396,185,[21,21])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N55000	SDS(441,396,317,[3,147])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N55003	SDS(441,396,317,[441])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N55037	SDS(441,401,64,[7,63])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N55037	SDS(441,401,64,[7,63])	round 4	a-field-descent: K1 confinement / K4 Galois-share count	a-field-descent	unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
-N55037	SDS(441,401,64,[7,63])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
 N55038	SDS(441,401,64,[21,21])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N55088	SDS(441,416,148,[3,147])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N55089	SDS(441,416,148,[7,63])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
@@ -2865,13 +2622,8 @@ N59765	SDS(459,409,184,[3,3,51])	merge	join: join empty	join.py: Tan 2018 Thm 3.
 N59766	SDS(459,409,184,[3,153])	merge	check: parallel 3-join (none (partial join empty (levels)))	independent exact Rust join (R53)	as the source it checks	none		exhaustive		independent exact re-run
 N59766	SDS(459,409,184,[3,153])	merge	join: partial join empty (4 of 7 classes)	join.py: Tan 2018 Thm 3.4 channel lists + C10, joined	Tan Thm 3.4 (published), C10 (Lean); R53 SURVIVES	none		exhaustive		
 N59786	SDS(459,414,5,[3,3,51])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N59787	SDS(459,414,5,[3,153])	merge	A7 CUT	A7		no verdict		no-proof	cut or time limit (no verdict)	second engine
-N59787	SDS(459,414,5,[3,153])	merge	I25: I25 lattice	I25 mod-q split on quotients (lattice/box)	C55 (Lean); R57 SURVIVES	none		exhaustive		
-N59787	SDS(459,414,5,[3,153])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
 N59798	SDS(459,416,16,[3,3,51])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N59861	SDS(459,443,31,[3,3,51])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N59862	SDS(459,443,31,[3,153])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N59862	SDS(459,443,31,[3,153])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
 N59959	SDS(460,208,64,[2,230])	merge	check: parallel 3-join (none (join empty))	independent exact Rust join (R53)	as the source it checks	none		exhaustive		independent exact re-run
 N59959	SDS(460,208,64,[2,230])	merge	join: join empty	join.py: Tan 2018 Thm 3.4 channel lists + C10, joined	Tan Thm 3.4 (published), C10 (Lean); R53 SURVIVES	none		exhaustive		
 N59960	SDS(460,208,64,[460])	merge	ant: A3	ant engine: character-value lists by float LLL (A1-A4)	spectral decision; R54 SURVIVES	none		no-proof	float-only (no exact re-run of this row)	
@@ -2942,8 +2694,6 @@ N61813	SDS(468,276,80,[3,156])	merge	search: I1c	lattice closing of the mod-q br
 N61815	SDS(468,276,80,[468])	merge	structure: list empty (ANT engine)	piece/sieve join S1-S3 (pj.py) on the float ANT lists	Tan Thm 3.4, C10; R58 SURVIVES	none		no-proof	float-only (no exact re-run of this row)	
 N61831	SDS(468,299,130,[468])	merge	ant: A3	ant engine: character-value lists by float LLL (A1-A4)	spectral decision; R54 SURVIVES	none		no-proof	float-only (no exact re-run of this row)	
 N61913	SDS(468,368,224,[3,156])	merge	structure: S3	piece/sieve join S1-S3 (pj.py) on the float ANT lists	Tan Thm 3.4, C10; R58 SURVIVES	none		no-proof	float-only (no exact re-run of this row)	
-N61995	SDS(468,417,56,[468])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N61995	SDS(468,417,56,[468])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
 N62016	SDS(468,432,32,[2,234])	merge	ant: A1	ant engine: character-value lists by float LLL (A1-A4)	spectral decision; R54 SURVIVES	none		no-proof	float-only (no exact re-run of this row)	
 N62016	SDS(468,432,32,[2,234])	merge	parallel 4-ant cut: time	parallel		no verdict		no-proof	cut or time limit (no verdict)	second engine
 N62057	SDS(468,453,228,[3,156])	merge	structure: list empty (ANT engine)	piece/sieve join S1-S3 (pj.py) on the float ANT lists	Tan Thm 3.4, C10; R58 SURVIVES	none		no-proof	float-only (no exact re-run of this row)	
@@ -2976,10 +2726,6 @@ N63291	SDS(475,208,32,[5,95])	merge (still open)	E10/E11 orbit exhaust on C9 orb
 N63293	SDS(475,210,19,[5,95])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N63311	SDS(475,238,13,[5,95])	merge	structure: list empty (ANT engine)	piece/sieve join S1-S3 (pj.py) on the float ANT lists	Tan Thm 3.4, C10; R58 SURVIVES	none		no-proof	float-only (no exact re-run of this row)	
 N63313	SDS(475,238,117,[5,95])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N63314	SDS(475,238,117,[475])	merge	F2: I1 lattice closing	MF (C50) then lattice closing (oslat9, float)	C50, C9/C10/C24 (Lean); R59 SURVIVES	none		no-proof	float-only (no exact re-run of this row)	
-N63314	SDS(475,238,117,[475])	merge	F4: index-5 + one minus	ant A3 on gcd 1 (float LLL lists)	spectral decision; engine reviewed on gcd > 1 only	none		exhaustive		
-N63314	SDS(475,238,117,[475])	round 4	a-field-descent: K1 confinement / K4 Galois-share count	a-field-descent	unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
-N63314	SDS(475,238,117,[475])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
 N63329	SDS(475,250,25,[5,95])	merge	ant: A1	ant engine: character-value lists by float LLL (A1-A4)	spectral decision; R54 SURVIVES	none		no-proof	float-only (no exact re-run of this row)	
 N63347	SDS(475,259,83,[5,95])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N63383	SDS(475,289,64,[5,95])	merge	ant: A1	ant engine: character-value lists by float LLL (A1-A4)	spectral decision; R54 SURVIVES	none		no-proof	float-only (no exact re-run of this row)	
@@ -3013,12 +2759,8 @@ N63780	SDS(476,349,180,[476])	merge (still open)	E10/E11 orbit exhaust on C9 orb
 N64598	SDS(480,110,10,[2,240])	merge	structure: S3	piece/sieve join S1-S3 (pj.py) on the float ANT lists	Tan Thm 3.4, C10; R58 SURVIVES	none		no-proof	float-only (no exact re-run of this row)	
 N64656	SDS(480,181,12,[480])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N64663	SDS(480,183,14,[480])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N64670	SDS(480,189,68,[480])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N64670	SDS(480,189,68,[480])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
 N64705	SDS(480,231,62,[480])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N64824	SDS(480,293,4,[480])	merge	O2: RL	rigidity lemma + lift (RL/RL2)	C54 (Lean); R60 SURVIVES	none		exhaustive		
-N64852	SDS(480,307,186,[480])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N64852	SDS(480,307,186,[480])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
 N64859	SDS(480,315,26,[480])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N64862	SDS(480,320,64,[2,2,120])	merge	structure: S3	piece/sieve join S1-S3 (pj.py) on the float ANT lists	Tan Thm 3.4, C10; R58 SURVIVES	none		no-proof	float-only (no exact re-run of this row)	
 N64865	SDS(480,320,64,[4,120])	merge	structure: S3	piece/sieve join S1-S3 (pj.py) on the float ANT lists	Tan Thm 3.4, C10; R58 SURVIVES	none		no-proof	float-only (no exact re-run of this row)	
@@ -3060,9 +2802,6 @@ N67473	SDS(488,193,24,[488])	merge (still open)	E10/E11 orbit exhaust on C9 orbi
 N67711	SDS(488,463,294,[2,2,122])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N67712	SDS(488,463,294,[2,244])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N67971	SDS(490,145,24,[7,70])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N67972	SDS(490,145,24,[490])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	none (complete)		exhaustive		merge counted E10/E11 only as confirmation
-N67972	SDS(490,145,24,[490])	round 4	a-field-descent: K1 confinement / K4 Galois-share count	a-field-descent	unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
-N67972	SDS(490,145,24,[490])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
 N68123	SDS(490,417,296,[7,70])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N68246	SDS(491,245,22,[491])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N68647	SDS(493,105,2,[493])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
@@ -3109,10 +2848,6 @@ N69165	SDS(495,311,115,[3,165])	merge	search-final: I1 (oslat6)	lattice closing 
 N69193	SDS(495,329,148,[3,165])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N69194	SDS(495,329,148,[495])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N69203	SDS(495,342,11,[3,165])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N69204	SDS(495,342,11,[495])	merge	A7 CUT	A7		no verdict		no-proof	cut or time limit (no verdict)	second engine
-N69204	SDS(495,342,11,[495])	merge	I25: I25 lattice	I25 mod-q split on quotients (lattice/box)	C55 (Lean); R57 SURVIVES	none		no-proof	float-only (no exact re-run of this row)	
-N69204	SDS(495,342,11,[495])	round 4	a-field-descent: K1 confinement / K4 Galois-share count	a-field-descent	unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
-N69204	SDS(495,342,11,[495])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
 N69219	SDS(495,351,27,[3,165])	merge	structure: S1	piece/sieve join S1-S3 (pj.py) on the float ANT lists	Tan Thm 3.4, C10; R58 SURVIVES	none	R58 own code (|U| <= 16)	exhaustive		
 N69223	SDS(495,365,86,[3,165])	merge	check: parallel 5-search (main_A.tsv)	Lat5: exact LDL^T lattice closing, integer enumeration	as the source it checks	none		exhaustive		independent exact re-run
 N69223	SDS(495,365,86,[3,165])	merge	search: I1c	lattice closing of the mod-q branch tree (oslat, float Gram-Schmidt)	C9/C10/C24 (Lean)	none	same method redone exactly: parallel 5-search (main_A.tsv)	exhaustive		
@@ -3120,15 +2855,9 @@ N69245	SDS(495,378,99,[3,165])	merge	check: parallel 5-search (main_A.tsv)	Lat5:
 N69245	SDS(495,378,99,[3,165])	merge	check: parallel 5-search (nosym.tsv)	Lat5: exact LDL^T lattice closing, integer enumeration	as the source it checks	none		exhaustive		independent exact re-run
 N69245	SDS(495,378,99,[3,165])	merge	search: I1c	lattice closing of the mod-q branch tree (oslat, float Gram-Schmidt)	C9/C10/C24 (Lean)	none	same method redone exactly: parallel 5-search (main_A.tsv), parallel 5-search (nosym.tsv)	exhaustive		
 N69263	SDS(495,386,55,[3,165])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N69264	SDS(495,386,55,[495])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N69264	SDS(495,386,55,[495])	round 4	a-field-descent: K1 confinement / K4 Galois-share count	a-field-descent	unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
-N69264	SDS(495,386,55,[495])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
 N69331	SDS(495,425,4,[3,165])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N69335	SDS(495,425,200,[3,165])	merge	structure: S3	piece/sieve join S1-S3 (pj.py) on the float ANT lists	Tan Thm 3.4, C10; R58 SURVIVES	none		no-proof	float-only (no exact re-run of this row)	
 N69337	SDS(495,429,98,[3,165])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N69338	SDS(495,429,98,[495])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N69338	SDS(495,429,98,[495])	round 4	a-field-descent: K1 confinement / K4 Galois-share count	a-field-descent	unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
-N69338	SDS(495,429,98,[495])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
 N69339	SDS(495,429,150,[3,165])	merge	structure: S1	piece/sieve join S1-S3 (pj.py) on the float ANT lists	Tan Thm 3.4, C10; R58 SURVIVES	none	R58 own code (|U| <= 16)	exhaustive		
 N69341	SDS(495,438,17,[3,165])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
 N69351	SDS(495,441,260,[3,165])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
@@ -3147,9 +2876,6 @@ N69419	SDS(495,482,41,[3,165])	merge	check: parallel 5-search (main_A.tsv)	Lat5:
 N69419	SDS(495,482,41,[3,165])	merge	join: no contraction (C10)	join.py: Tan 2018 Thm 3.4 channel lists + C10, joined	Tan Thm 3.4 (published), C10 (Lean); R53 SURVIVES	none		exhaustive		
 N69419	SDS(495,482,41,[3,165])	merge	search: I1c	lattice closing of the mod-q branch tree (oslat, float Gram-Schmidt)	C9/C10/C24 (Lean)	none	same method redone exactly: parallel 5-search (main_A.tsv)	exhaustive		
 N69423	SDS(495,482,151,[3,165])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N69424	SDS(495,482,151,[495])	merge (still open)	E10/E11 orbit exhaust on C9 orbits (Rust)	E10/E11	C9 (Lean)	cut at cap, no set		no-proof	partial search for a set (constructions, capped orbit exhaust)	
-N69424	SDS(495,482,151,[495])	round 4	a-field-descent: K1 confinement / K4 Galois-share count	a-field-descent	unreviewed	none		no-proof	reduction not reviewed and not in Lean	exploration rule; per-row finite check
-N69424	SDS(495,482,151,[495])	round 4	b-index-q: Rule Q / Q2 pair count + sign-aware DP	b-index-q	C91 (Lean) if its mirror kills the row; Q2 and the narrow/relax variants unreviewed	none		exhaustive		exploration rule; per-row finite check
 N69551	SDS(496,220,24,[2,2,2,62])	merge	check: parallel 3-join (none (join empty (levels)))	independent exact Rust join (R53)	as the source it checks	none		exhaustive		independent exact re-run
 N69551	SDS(496,220,24,[2,2,2,62])	merge	join: join empty	join.py: Tan 2018 Thm 3.4 channel lists + C10, joined	Tan Thm 3.4 (published), C10 (Lean); R53 SURVIVES	none		exhaustive		
 N69552	SDS(496,220,24,[2,2,124])	merge	check: parallel 3-join (none (partial join empty (levels)))	independent exact Rust join (R53)	as the source it checks	none		exhaustive		independent exact re-run

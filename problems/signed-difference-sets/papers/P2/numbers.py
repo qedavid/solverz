@@ -13,6 +13,7 @@ BASELINE = "signed-difference-sets/p2-baseline-4"  # git tag of the data the pap
 BUILD = Path(__file__).parent / "build"
 NOLOSS = Path(__file__).parent / "data" / "noloss"  # the no-loss Ma test (D14x), reused unchanged
 GORDON_UPDATE = Path(__file__).parent / "data" / "gordon-0363d5b.tsv"  # our Solution rows Gordon's 0363d5b decided (working file: not in BASELINE yet)
+JOHNSON_CERTIFIED = Path(__file__).parent / "data" / "census" / "johnson_certified.tsv"  # Johnson's sets for cases open here, certified in Lean as his (id, lean)
 OPEN_IN_SOURCE = "Open"
 HE_WU_MARKS = ("He-Wu", "He–Wu")
 NONE, EXISTS = "none", "exists"
@@ -37,13 +38,27 @@ def keyed(prefix: str, key: str, value: str) -> str:
     return f"\\expandafter\\def\\csname {prefix}{key}\\endcsname{{{value}}}\n"
 
 
+def johnson_certified(opened: list[dict]) -> set[str]:
+    """Ids of JOHNSON_CERTIFIED: cases open after He and Wu that are not ours, open at the baseline or already recorded
+    there as Lean without a Solution. They leave the open count as decided elsewhere (Johnson's, not ours)."""
+    with JOHNSON_CERTIFIED.open(encoding="utf-8") as f:
+        ids = [r["id"] for r in csv.DictReader(f, delimiter="\t")]
+    by_id = {r["id"]: r for r in opened}
+    assert len(set(ids)) == len(ids), "johnson_certified.tsv lists a case twice"
+    for i in ids:
+        r = by_id.get(i)
+        assert r and not r["solution"] and (r["status"] == "open" or r["lean"]), f"{i}: not a case open here"
+    return set(ids)
+
+
 def main() -> None:
     rows = list(csv.DictReader(io.StringIO(baseline_text("instances.csv"))))
     opened = [r for r in rows if r["source"].startswith(OPEN_IN_SOURCE)]
+    johnson = johnson_certified(opened)
     he_wu = [r for r in opened if not r["lean"] and any(m in r["evidence"] for m in HE_WU_MARKS)]
     ours = [r for r in opened if r["lean"] and r["solution"]]
-    lean_other = [r for r in opened if r["lean"] and not r["solution"]]  # corrections, rows decided upstream first
-    still_open = [r for r in opened if r["status"] == "open"]
+    lean_other = [r for r in opened if r["lean"] and not r["solution"] and r["id"] not in johnson]  # corrections, rows decided upstream first
+    still_open = [r for r in opened if r["status"] == "open" and r["id"] not in johnson]
     ours_status = Counter(r["status"] for r in ours)
     solutions = re.findall(r"^\| Z(\d+) \|", baseline_text("solutions.md"), re.M)
     corr = [l.split("|") for l in baseline_text("corrections.md").splitlines() if re.match(r"^\| N\d", l)]
@@ -64,6 +79,7 @@ def main() -> None:
         macro("ourExists", fmt(ours_status[EXISTS])),
         macro("ourShare", f"{100 * len(ours) / (len(opened) - len(he_wu)):.1f}"),
         macro("leanOther", fmt(len(lean_other))),
+        macro("johnsonCertified", fmt(len(johnson))),
         macro("stillOpen", fmt(len(still_open))),
         macro("solutionCount", fmt(len(solutions))),
         macro("correctionsOpen", fmt(corr_open)),
