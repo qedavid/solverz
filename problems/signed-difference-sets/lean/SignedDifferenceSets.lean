@@ -1814,6 +1814,8 @@ public import SignedDifferenceSets.OrbitRows.Part134
 public import SignedDifferenceSets.OrbitRows.Part135
 public import SignedDifferenceSets.KleinJoinRows.Part12
 public import SignedDifferenceSets.CosetRowsI25.Part22
+public import SignedDifferenceSets.Fold
+public import SignedDifferenceSets.Tests.Fold
 
 /-!
 # Signed difference sets
