@@ -251,11 +251,7 @@ Multiplier Theorem fails. McFarland's theorem survives: in Examples~\ref{ex:smt}
 $\gcd(v,n) = 1$, Result~\ref{thm:mcfarland} needs a $t$ that is a power of every prime divisor of $n$ at once, and the
 integers $2$, $5$ and $7$ are not of this kind there.
 
-% C7: the following paragraph and Table tab:nonmult (moved here from drafts/constructions.tex, "The multiplier conjecture
-% fails") need the macros of build/existence.tex and the table build/existence-nonmult.tex. Their generator existence.py is
-% so far only in drafts/constructions-existence.patch; once C7 adds it (latexmkrc, \input{build/existence} in main.tex),
-% the text below prints. See drafts/c5-log.md.
-\ifdefined\exMultPop
+% The counts and Table tab:nonmult: existence.py (build/existence.tex, build/existence-nonmult.tex).
 The examples are not isolated. The following counts are computed from our \exStored{} stored sets and are not checked in
 Lean. Call $t$ a \emph{numerical multiplier} of $D$ if $D^{(t)} = \pm[g]D$ for some $g\in G$. Among the \exMultPop{} sets
 with a prime $p\mid n$, $p\nmid v$, $p\not\equiv1\pmod{\exp G}$ (\exMultTests{} such primes), \exMultFail{} have such a
@@ -267,9 +263,6 @@ $p$ in \exMultOddFail{} of \exMultOddTests{}. All \exCoprime{} of our sets with 
 Result~\ref{thm:mcfarland}, a check of the computation.
 
 \input{build/existence-nonmult}
-\else
-\todo{C7: the counts of the non-multipliers over our sets and Table tab:nonmult, from existence.py}
-\fi
 
 \subsubsection*{The multiplier $-1$}
 
@@ -289,16 +282,11 @@ $2^{s_1} = 16\ge 22/6+1$ (\lean{Multipliers.Johnsen.N672.counterexample}, \lean{
 condition on the greatest common divisor fails without the bound on $2^{s_1}$ failing.
 \end{example}
 
-% C7: the counts of the next paragraph (60 / 60 / 49 / 10 at the A8 data, elementary abelian 2-groups included) are macros
-% of existence.py, as above.
-\ifdefined\exMinusOne
+% The counts of the next paragraph (elementary abelian 2-groups included): existence.py.
 Among our \exStored{} stored sets, $-1$ is a multiplier of \exMinusOne{}, \exMinusOneIdentity{} of them in elementary
 abelian $2$-groups, where $-1$ is the identity. All \exJohnsenParity{} have $v$ and $\lambda$ even and a non-cyclic Sylow
 $2$-subgroup; \exJohnsenGcd{} violate $m\mid\gcd(v,k,\lambda)$ and \exJohnsenRank{} violate $2^{s_1}\ge k/\lambda+1$, each
 of these also the condition on the greatest common divisor (computed; not checked in Lean).
-\else
-\todo{C7: the counts of our sets with the multiplier $-1$, from existence.py}
-\fi
 Johnsen's proofs of these two conditions count with nonnegative coefficients. With $s$ in place of $k$, the first
 condition holds.
 

@@ -9,48 +9,8 @@ $\sum_xD(x)D(x+g) = \lambda$ for $g\neq0$ (the definition of Section~\ref{sec:in
 (Result~\ref{lem:translate}); where a multiplier group fixes a translate (Results~\ref{thm:mcfarland}, \ref{thm:kronecker}, Theorems~\ref{thm:ramified},
 \ref{thm:ruleR}), the search runs over functions constant on its orbits.
 
-\subsection{Searches}
-
-Most nonexistence results reduce a case to a finite question: is there an integer vector on a quotient $H$ meeting the conditions of
-Result~\ref{lem:contraction} and the further conditions of the criterion? One engine answers it for all criteria. It assigns the coset sums orbit
-by orbit, keeps running sums of the values, squares, absolute values and of the autocorrelation at every shift, and cuts a branch when no
-completion can meet the targets; the surviving leaves are tested by the criterion's own condition. A search with no surviving leaf is a proof of
-nonexistence, and its tree is the certificate. Long searches are split into slices at a fixed depth and checked slice by slice.
-
-Table~\ref{tab:tests} lists the criterion-specific tests that run inside or after this search.
-
-\begingroup\small
-\begin{longtable}{@{}p{0.28\textwidth}p{0.47\textwidth}p{0.17\textwidth}@{}}
-\caption{Finite tests behind the criteria.}\label{tab:tests}\\
-\toprule
-Criterion & Finite test & Statement\\
-\midrule
-\endfirsthead
-\toprule
-Criterion & Finite test & Statement\\
-\midrule
-\endhead
-Self-conjugacy & residue class, moments and box bound on the divided coset sums, marked counts per coset, several moduli by CRT & {\raggedright Result~\ref{thm:turyn}, Props.~\ref{prop:box}, \ref{prop:marked}\par}\\
-Multipliers & orbit exhaustion on $G$; coset search on a quotient; fixed-subgroup congruences; orbit fibres on an image & {\raggedright Result~\ref{thm:mcfarland}, Prop.~\ref{prop:orbitfibres}\par}\\
-Partial and ramified multipliers & point-mass check of $W/n_1$; exhaustion over the orbits of $t$ & Result~\ref{thm:partial}, Thm~\ref{thm:ramified}\\
-Second multiplier on $G-D$ & Walsh transform over the $2$-part of a fixed fibre with Parseval & Thm~\ref{thm:defectmult}\\
-Rule Q & exact coset counts per multiplier class, a dynamic programme over the box, its relaxation, the second-order count & Prop.~\ref{prop:ruleq}\\
-Fibre residues, cross-link & residue-constrained search; class-value search on $\mathrm{Fix}(t)$ & Props.~\ref{prop:fibreres}, \ref{prop:crosslink}\\
-Ma's lemma & divided contraction search; coset-type counts with an integer Farkas certificate; blocks: inversion modulo $27$, mass, class count, exact cover & {\raggedright Result~\ref{thm:ma}, Thms~\ref{thm:defect}, \ref{thm:block}, Props.~\ref{prop:divided}, \ref{prop:blockB}--\ref{prop:blockquot}\par}\\
-Halving & search for the halved row; pair search for $(Z,T)$ & Thm~\ref{thm:halving}\\
-Mod-$q$ vanishing & split into relations exact over $\mathbb{Z}$, branch search, verified Fincke--Pohst lattice enumeration & {\raggedright Result~\ref{thm:modq}, Prop.~\ref{prop:modqsplit}\par}\\
-Field descent & Baumert's spectral levels on cyclic groups; Kronecker coset search; agreement of the level shifts and signs & {\raggedright Results~\ref{thm:fbound}, \ref{thm:kronecker}, Thms~\ref{thm:inertia}, \ref{thm:intchannel}, Prop.~\ref{prop:levels}\par}\\
-Lines and blocks & line certificates for tomography; fibre types; ownership certificate; rule D's knapsack and joined columns & {\raggedright Result~\ref{thm:ils}, Thm~\ref{thm:lineblocks}, Props.~\ref{prop:ownership}, \ref{prop:ruleD}\par}\\
-Channels and joins & complete channel lists and the join~\eqref{eq:join}; subgroup integrality tests; $X_0$ search & {\raggedright Result~\ref{thm:tan}, Thm~\ref{thm:signedam}, \eqref{eq:join}, Props.~\ref{prop:join2}--\ref{prop:oddfibre}, \ref{prop:twoadic}\par}\\
-$p$-groups & residue reachability of character sums; slice profiles with a Lagrangian bound & {\raggedright Thms~\ref{thm:smallexp}, \ref{thm:sylow}, Rem.~\ref{rem:sc2}\par}\\
-Slices & slice-weight search over $t$-fixed contractions & Cor.~\ref{cor:ruleW}, Thm~\ref{thm:ruleR}\\
-Small cases & exhaustion of all sign patterns; contraction followed by a coset-by-coset lift with a symmetry cut & Result~\ref{lem:contraction}\\
-\bottomrule
-\end{longtable}
-\endgroup
-
-The sets of Section~\ref{sec:constructions} were found by searches with a prescribed automorphism group, by cyclotomy, and by transfers and
-combinations of known objects; a set needs no search certificate, since Lean checks it directly.
+The searches behind the criteria, with the finite test of each criterion (Table~\ref{tab:tests}), are described in
+Appendix~\ref{app:data}.
 
 \subsection{How Lean checks a case}
 

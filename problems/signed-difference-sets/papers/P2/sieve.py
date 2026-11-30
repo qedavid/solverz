@@ -159,7 +159,7 @@ CRITERIA = [Criterion(*c) for c in [
     ("pds", "ex:pds", Family.CONSTRUCTIONS),
     ("rdsminus", "thm:rdsminus", Family.CONSTRUCTIONS),
     ("rdscomb", "thm:rdscomb", Family.CONSTRUCTIONS),
-    ("sets", "sec:constructions", Family.CONSTRUCTIONS),  # the sets found: searches, cyclotomy, transfers, rounds
+    ("sets", "sec:family8", Family.CONSTRUCTIONS),  # the sets found: searches, cyclotomy, transfers, rounds
 ]]
 BY_KEY = {c.key: c for c in CRITERIA}
 ORDER = {c.key: i for i, c in enumerate(CRITERIA)}

@@ -1,108 +1,356 @@
-\section{Constructions}\label{sec:constructions}
+\section{Constructions}\label{sec:family8}
 
-We settle \ourExists{} cases by exhibiting a set; Lean checks each one by evaluating the definition (Section~\ref{sec:method}). We call a
-method a \emph{construction} only where Lean proves it as a general theorem, as for Result~\ref{thm:pds} and Theorems~\ref{thm:rdsminus} and~\ref{thm:rdscomb}; for every other set we say how it was found.
+Sections~\ref{sec:family3}--\ref{sec:family7} show that a case has no signed difference set. This section is the other
+side: we settle \ourExists{} cases by exhibiting a set. Lean checks each set by evaluating the definition
+(Section~\ref{sec:method}), however it was found, so a set needs no theory. We call a method a \emph{construction} only
+where Lean proves it as a general theorem. One construction is published: the passage from a partial difference set
+(Result~\ref{thm:pds}). Ours are the transfer theorem (Theorem~\ref{thm:transfer}), which carries a signed difference set
+from one group to others with the same subgroup and quotient and is a signed form of Davis and Jedwab's building sets,
+with the bound $|N|^2\ge n$ (Corollary~\ref{cor:transferbound}); the signed combinations of a relative difference set
+(Theorems~\ref{thm:rdsminus} and~\ref{thm:rdscomb}); doubling for $\lambda\neq0$ (Theorem~\ref{thm:doubling}), the converse
+of halving (Theorem~\ref{thm:halving}); and a skew Hadamard difference set minus a partial difference set
+(Proposition~\ref{prop:skewpds}). Most of our sets come from searches. Section~\ref{sec:setsfound} says how each set was
+found and what is known in print behind it (Tables~\ref{tab:methods} and~\ref{tab:credits}); Table~\ref{tab:triples} in
+Appendix~\ref{app:data} lists the parameters of all our sets with their groups.
 
-\subsection{General constructions}
+\subsection{The transfer theorem}\label{sec:transfer}
 
-\begin{example}\label{ex:pds} % C11
-Result~\ref{thm:pds} turns a partial difference set $P = P^{(-1)}$, $0\notin P$, with $\lambda_P-\mu_P = 2$ into the signed difference set
-$P-[0]$. This is the step in He and Wu's Theorem~5.3~\cite{he-wu}; applied to partial difference sets in groups not treated there, it gives
-\zrows{Z14} of our sets. Two of them, $(64,46,30)$ and $(256,154,90)$ in $\mathbb{Z}_2^6$ and $\mathbb{Z}_2^8$, come from Calderbank and Kantor's partial
-difference sets~\cite{calderbank-kantor} (the hyperoval in $\mathrm{PG}(2,4)$, and three cyclotomic classes of order $5$ in $\mathrm{GF}(256)$).
-\end{example}
+A signed difference set on $G$ often gives one on another group of the same order. Let $N$ be a subgroup of $G$. Cut $D$
+into its pieces on the cosets of $N$. If the pieces on different cosets are uncorrelated in the sense below, the
+autocorrelation of $D$ off $N$ depends only on the coset sums, and the pieces can be placed on the cosets of a copy of $N$
+in another group.
 
-A \emph{relative difference set} $R\subseteq G$ with parameters $(m,n,k,\lambda)$ relative to a subgroup $N$ of order $n$, $|G| = mn$, $|R| = k$, has
-every element outside $N$ as a difference of two elements of $R$ exactly $\lambda$ times and no nonzero element of $N$; equivalently
-$RR^{(-1)} = k+\lambda(G-N)$~\cite[\S1.1]{pott}. It is \emph{affine} if $(m,n,k,\lambda) = (q+1,n,q,(q-1)/n)$ and \emph{semiregular} if
-$(m,n,k,\lambda) = (n^2,n,n^2,n)$. For sets $X$ we write $X$ for their sum in $\mathbb{Z}[G]$, so that $G-R-N$, say, is the map that is $1$ off
-$R\cup N$, and so on.
+For $D\colon G\to\{0,\pm1\}$ and a subgroup $N$ of $G$ let $\sigma(x) = \sum_{a\in N}D(x+a)$ be the \emph{coset sums}. We
+call $D$ \emph{cross-constant} over $N$ if for all $x,y\in G$ with $y-x\notin N$ the cross-correlation
+$m\mapsto\sum_{a\in N}D(x+a)D(y+a+m)$ is constant on $N$.
 
-\begin{theorem}\label{thm:rdsminus} % C18
-Let $R$ be an affine relative difference set in $G$ relative to $N$, with $|N| = n\ge2$, $q>0$ and $R\cap N = \emptyset$. Then $R-N$ is a signed
-difference set if and only if $q = (n+1)^2$, and then its parameters are $\bigl(n((n+1)^2+1),\ (n+1)^2+n,\ n\bigr)$.
-\end{theorem}
-
-\begin{proof}
-An affine $R$ missing $N$ meets every other coset of $N$ once, so $RN = G-N$; also $NN^{(-1)} = nN$ and $q = n\lambda+1$. Hence
-\[
-  (R-N)(R-N)^{(-1)} = q+\lambda(G-N)-2(G-N)+nN = q+(\lambda-2)(G-N)+nN ,
-\]
-which is constant off $0$ exactly when $\lambda-2 = n$, that is $q = n(n+2)+1 = (n+1)^2$. Its values lie in $\{0,\pm1\}$ because $R\cap N = \emptyset$.
-\end{proof}
-
-Bose's affine relative difference sets, the elements of trace $1$ in $\mathrm{GF}(q^2)^\times$ projected to a cyclic group~\cite[Thm.~2.2.12]{pott},
-satisfy the hypotheses for every prime power $n+1$; with $n = 6$ this gives our $(300,55,6)$ set in $\mathbb{Z}_{300}$, which Lean also checks
-directly. The existence of Bose's sets for all $n$ is cited, not formalized.
-
-\begin{theorem}\label{thm:rdscomb} % C30
-Let $R$ be a relative difference set in $G$ relative to $N$, $|N| = n$.
+\begin{theorem}[transfer; signed form of Davis and Jedwab's building sets~{\cite{davis-jedwab}}; cf.\ Dillon~{\cite{dillon85}}, Hagita and Schmidt~{\cite[Thms.~4.5, 4.6]{hagita-schmidt}}]\label{thm:transfer} % F17; R111, R117
+Let $G$ and $H$ be finite abelian groups, $N$ a subgroup of $G$, and $D\colon G\to\{0,\pm1\}$ cross-constant over $N$.
 \begin{enumerate}
-\item If $R$ is semiregular with $R\cap N = \{0\}$, then $R-N$ is a signed difference set with parameters $(n^3,\ n^2+n-2,\ n-2)$, and $G-R-N$ one
-  with parameters $(n^3,\ n^3-n^2-n+2,\ n^3-2n^2-n+2)$.
-\item If $R$ is affine with $R\cap N = \emptyset$ and $q>0$, then $G-2R-N$ is a signed difference set with parameters $(n(q+1),\ nq,\ q(n-4))$ when
-  $4q = (n-2)^2$, and $G-R-2N$ one with parameters $(n(q+1),\ n(q+1)-q,\ n(q+1)-2q)$ when $q = (2n-1)^2$.
+\item[(a)] If $\tau\colon G\to G$ satisfies $\tau(x+a) = \tau(x)+a$ and $\tau(x)-x\notin N$ for all $x\in G$ and $a\in N$,
+  then
+  \[
+    |N|^2\sum_{x\in G}D(x)D(\tau x) = \sum_{x\in G}\sigma(x)\sigma(\tau x).
+  \]
+\item[(b)] Let $D$ have $k$ nonzero values and $\sum_xD(x)D(x+m) = \lambda$ for every $m\in N\setminus\{0\}$. Let
+  $\beta\colon G\to H$ be a bijection and $\varphi\colon N\to H$ a map with $\beta(x+m) = \beta(x)+\varphi(m)$ for all
+  $x\in G$ and $m\in N$. If
+  \[
+    \sum_{u\in H}\sigma(\beta^{-1}u)\,\sigma(\beta^{-1}(u+h)) = \lambda|N|^2\qquad\text{for every }h\in H\setminus\varphi(N),
+  \]
+  then $D\circ\beta^{-1}$ is a signed difference set in $H$ with parameters $(|H|,k,\lambda)$.
+\item[(c)] Let $D$ be a signed difference set with parameters $(v,k,\lambda)$. Then $H$ has a signed difference set with
+  parameters $(v,k,\lambda)$ in each of the following cases:
+  \begin{enumerate}
+  \item[(i)] $H$ has a subgroup $N'\cong N$ with $H/N'\cong G/N$;
+  \item[(ii)] $|H| = v$, $H$ has a subgroup $N'\cong N$, and $\sigma$ takes one value on all cosets of $N$ but one.
+  \end{enumerate}
 \end{enumerate}
 \end{theorem}
 
 \begin{proof}
-Each set is $aG+bR+cN$ with values in $\{0,\pm1\}$, and its autocorrelation follows from $RR^{(-1)} = |R|+\lambda(G-N)$, $NN^{(-1)} = nN$,
-$GX = |X|G$, and $RN = G$ in the semiregular case ($R$ meets every coset of $N$ once) or $RN = G-N$ in the affine case. The coefficients of $G-N$ and
-of $N\setminus\{0\}$ agree exactly under the stated conditions.
+(a) Summing over the translates by $N$ gives $|N|\sum_xD(x)D(\tau x) = \sum_x\sum_{a\in N}D(x+a)D(\tau x+a)$. As
+$\tau x-x\notin N$, the inner sum does not change when $\tau x$ is shifted by $m\in N$; averaging over $m$,
+\[
+  |N|\sum_{a\in N}D(x+a)D(\tau x+a) = \sum_{a\in N}D(x+a)\sum_{m\in N}D(\tau x+a+m) = \sigma(x)\,\sigma(\tau x).
+\]
+(b) $D\circ\beta^{-1}$ has $k$ nonzero values, and its autocorrelation at $h\neq0$ is $\sum_xD(x)D(\tau x)$ with
+$\tau x = \beta^{-1}(\beta x+h)$. If $h = \varphi(m)$ with $m\in N$, then $m\neq0$, since $\varphi(0) = 0$, and $\tau x = x+m$:
+the sum is $\lambda$. Otherwise $\tau$ commutes with the translations by $N$, and $\tau x-x\notin N$, since
+$\tau x = x+m$ would give $h = \varphi(m)$; by (a) and the hypothesis the sum is $\lambda$. (c) Choose a representative in
+every coset, a bijection $e$ between the cosets of $N$ and those of $N'$, in (i) the given isomorphism, and an isomorphism
+$\varphi\colon N\to N'$; send $r+a$, with $r$ the representative and $a\in N$, to the representative of $e(r+N)$ plus
+$\varphi(a)$. This is a bijection $\beta$ as in (b), and $\sigma\circ\beta^{-1}$ is the function $\sigma$ on $G/N$ carried
+to $H/N'$ by $e$. In (i) its autocorrelation at $h\notin N'$ is that of $\sigma$ at a shift $g\notin N$, which is
+$\lambda|N|^2$ by (a) with $\tau x = x+g$. In (ii) a function on a group $K$ that is $b$ off one coset of a subgroup $M$ and
+$b+d$ on it has autocorrelation $b^2|K|+2bd|M|$ at every shift outside $M$; this value is the same for $\sigma$ on $G$ and
+for the carried function on $H$, and on $G$ it is $\lambda|N|^2$ by (a).
 \end{proof}
 
-Part~1 at $n = 5$ gives He and Wu's $(125,28,3)$ set~\cite[Thm.~5.6]{he-wu}, and several members of these families are in Gordon's
-paper~\cite{gordon} and repository; the families as stated are ours. In part~2 the condition $4q = (n-2)^2$ forces $n\equiv0\pmod 4$. The two theorems
-give \zrows{Z21} and \zrows{Z23} of our sets.
+\begin{corollary}\label{cor:transferbound} % Transfer/Bound.lean; R111 3b
+Let $D$ be a signed difference set on $G$ that is cross-constant over a subgroup $N\neq\{0\}$. Then $n\le|N|^2$.
+\end{corollary}
 
-\subsection{Sets found by search}
+\begin{proof}
+Let $\psi$ be a nontrivial character of $N$ and $A_t$ the piece of $D$ on the coset $t$, moved to $N$. The Fourier
+transform of the cross-correlation of $A_t$ and $A_u$ at $\psi$ is $\overline{\psi(A_t)}\psi(A_u)$ up to a root of unity,
+and it vanishes for $t\neq u$, the cross-correlation being constant. So at most one piece has $\psi(A_t)\neq0$
+(cf.~\cite[Lemma~4.2]{hagita-schmidt}). The characters $\chi$ of $G$ that restrict to $\psi$ are nontrivial, and summing
+$|\chi(D)|^2 = n$ over them gives $\sum_t|\psi(A_t)|^2 = n$. For $n = 0$ there is nothing to prove; for $n>0$ exactly one piece has
+$\psi(A_t)\neq0$, and $n = |\psi(A_t)|^2\le|N|^2$. Lean proves the bound without characters.
+\end{proof}
 
-Table~\ref{tab:sets} lists the sets by how they were found.
+In character terms cross-constancy says that every nontrivial character of $N$ is nonzero on at most one piece. This is
+the property of the building sets of Davis and Jedwab~\cite{davis-jedwab}, which give difference sets in every group that
+contains a given subgroup with a given index; part~(c)(ii) is its signed form, and for index $2$ the passage between two
+such groups is Dillon's~\cite{dillon85}. We did not open these two papers and state their content from secondary
+sources. Hagita and Schmidt~\cite[Thms.~4.5, 4.6]{hagita-schmidt} carry difference sets, relative difference sets and
+group-invariant weighing matrices ($\lambda = 0$) along explicit lexicographic foldings
+$\mathbb{Z}_{p^m}\times T\to P\times T$ under a subfield condition on the character values; the same argument applies to
+signed difference sets. Our hypothesis is combinatorial (cross-constancy), and our bijections are any that respect the
+translations by $N$; a one-step folding is of this form. Parts~(b) and~(c)(i) and Corollary~\ref{cor:transferbound} are
+ours; we found them nowhere in print. The proof uses only autocorrelations, so the signed form is what
+Section~\ref{sec:carryover} predicts.
 
-\begingroup\small
-\begin{longtable}{@{}p{0.62\textwidth}r@{}}
-\caption{The sets, by how they were found.}\label{tab:sets}\\
-\toprule
-How found & Sets\\
-\midrule
-\endfirsthead
-\toprule
-How found & Sets\\
-\midrule
-\endhead
-Exhaustive search, including the smallest cases & $\zrows{Z3}+\zrows{Z5}+\zrows{Z6}+\zrows{Z12}$\\
-He, Chen and Ge's product construction~\cite[Thm.~4.1]{hcg} at $m = 1$, outside its stated range & \zrows{Z4}\\
-Search with a prescribed automorphism group (multiplier orbits) & $\zrows{Z13}+\zrows{Z20}$\\
-Octic cyclotomic classes of $\mathrm{GF}(361)$ & \zrows{Z7}\\
-From partial difference sets (Example~\ref{ex:pds}) & \zrows{Z14}\\
-From relative difference sets (Theorems~\ref{thm:rdsminus}, \ref{thm:rdscomb}) & $\zrows{Z21}+\zrows{Z23}$\\
-Transfer through a cyclic quotient from sets on $\mathbb{Z}_7\times\mathbb{Z}_{49}$ & \zrows{Z34}\\
-Cyclotomy on products of fields, semilinear cyclotomy, and transported constructions & \zrows{Z49}\\
-Searches of 2026-11-15/17: transfers through cyclic quotients, orbit sets from the spectrum, norm-equation lists with a spectral decision,
-block structures, channel joins & $\zrows{Z50}+\zrows{Z96}+\zrows{Z101}$\\
-\bottomrule
-\end{longtable}
-\endgroup
+As to its use: applied to our stored sets, Theorem~\ref{thm:transfer} carries a stored set to
+\exTransferReach{} other cases, all of which have a set, and reaches no open case (computed; not checked in Lean). The
+sets of the transfer class of Table~\ref{tab:methods} were found by a search, which carries a set fibre by fibre and
+checks the result; the theorem reaches \exTransferExplains{} of them from a set stored for another group. Lean checks each
+set directly.
 
-The methods in the last row are the following. A \emph{transfer} lifts a set on a group with a cyclic quotient to another group with the same
-quotient, fibre by fibre; for index $2$ this is Dillon's trick, and Hagita and Schmidt's folding~\cite{hagita-schmidt} covers
-some cases. An \emph{orbit set} prescribes a multiplier group and searches the unions of its orbits whose spectrum has absolute value $\sqrt n$, as
-in Gordon's searches~\cite[\S5]{gordon}. The \emph{norm-equation lists} solve $\alpha\bar\alpha = n$ in the cyclotomic integers for each character
-value and decide the set by its spectrum. \emph{Block structures} assemble a set from fibres with prescribed values, and \emph{channel joins} run the
-join~\eqref{eq:join} as a search for sets instead of an exclusion.
+\begin{example}[four sets with parameters $(243,121,40)$]\label{ex:twins} % Z110; R115
+Let $N = \mathbb{Z}_9^2$. There are $A_0,A_1,A_2\colon N\to\{0,\pm1\}$ with sums $36$, $36$ and $27$ such that every
+nontrivial character $\psi$ of $N$ is nonzero on exactly one of them, with $|\psi(A_t)| = 9$ there (computed; found by an
+integer program). Put $D(a,3b+t) = A_t(a,b)$ on $\mathbb{Z}_9\times\mathbb{Z}_{27}$ and $D(t,a,b) = A_t(a,b)$ on
+$\mathbb{Z}_3\times\mathbb{Z}_9^2$, for $t\in\{0,1,2\}$. Both are signed difference sets with parameters $(243,121,40)$
+(\lean{Answer.N14602.hasSDS}, \lean{Answer.N14600.hasSDS}; Lean checks each set directly). Each is cross-constant over a
+copy of $N$ with coset sums $36$, $36$, $27$ (computed), so one is the transfer of the other by
+Theorem~\ref{thm:transfer}(c)(ii); these are the two groups of order $243$ with a subgroup $\mathbb{Z}_9^2$. In the same way three pieces on
+$\mathbb{Z}_3^2\times\mathbb{Z}_9$ give a set on $\mathbb{Z}_3^2\times\mathbb{Z}_{27}$ (\lean{Answer.N14599.hasSDS}), and
+three pieces on $\mathbb{Z}_3^4$ give one on $\mathbb{Z}_3^3\times\mathbb{Z}_9$ (\lean{Answer.N14598.hasSDS}); for the
+last the characters of $\mathbb{Z}_3^4$ are divided among the pieces along a partition of $\mathrm{PG}(3,3)$ into four
+ovoids~\cite{ebert85}. The four cases were open. The building sets and the sets are ours; sets for the four cases were
+posted before ours in Johnson's dataset~\cite{johnson-sds}. With the set on $\mathbb{Z}_3^5$ of
+Example~\ref{ex:skewpds} these parameters are settled on all seven groups of order $243$: five have a set, and
+$\mathbb{Z}_3\times\mathbb{Z}_{81}$ and $\mathbb{Z}_{243}$ have none (Result~\ref{thm:ma}).
+\end{example}
 
-As to credit: five of these sets are three-valued Gauss periods in the sense of Feng, Momihara and Xiang~\cite{fmx}, whose reading as signed difference sets is ours; one, $(363,122,1)$, comes from He, Chen and Ge's Theorem~4.1~\cite{hcg} with a
-different group; two sets, of orders $363$ and $399$, combine a Singer difference set, a perfect ternary sequence of Ipatov~\cite{ipatov} (see
-Arasu and Dillon~\cite[Thm.~2.9]{arasu-dillon}) and the Legendre symbol. Six sets $(64,22,6)$ on
-groups of order $64$ are not given by He and Wu's Theorem~5.3, since no $(64,21,8,6)$ partial difference set exists in these groups (we checked this
-by computation). For all other sets we found neither the set nor the existence of a signed difference set with these parameters on this group
-in print.
+\subsection{Partial and relative difference sets}\label{sec:pdsrds}
 
-\subsection{An example}
+\begin{example}\label{ex:pds} % C11
+Result~\ref{thm:pds} turns a partial difference set $P = P^{(-1)}$, $0\notin P$, with $\lambda_P-\mu_P = 2$ into the
+signed difference set $P-[0]$. This is the step in He and Wu's Theorem~5.3~\cite{he-wu}, where $P$ comes from a spread in
+$\mathbb{Z}_2^{2m}$. Applied to partial difference sets in groups not treated there it gives \excount{pds}{} of our sets
+(Table~\ref{tab:credits}; Lean checks each set directly, and the partial difference sets are those of the cited sources):
+from the hyperoval of $\mathrm{PG}(2,4)$ and from three cyclotomic classes of order $5$ in
+$\mathrm{GF}(256)$~\cite{calderbank-kantor}, from the partial congruence partition of three subgroups in $H\times H$
+with $|H| = 8$~\cite{ma94}, and from partial difference sets in $\mathbb{Z}_2^2\times\mathbb{Z}_4^2$, $\mathbb{Z}_8^2$ and
+$\mathbb{Z}_{16}^2$, those in the cyclic-square groups from Malandro and Smith's lists~\cite{malandro-smith}.
+\end{example}
 
+\begin{remark}[an infinite family; proved in~{\cite{polhill09}}]\label{rem:nl} % C12; R113, R117
+A partial difference set of negative Latin square type $NL_n(r)$ has parameters $(n^2,r(n+1),-n+r^2+3r,r^2+r)$, so
+$\lambda_P-\mu_P = 2r-n$, and Result~\ref{thm:pds} applies when $r = n/2+1$. For $n = 2^m$ such a set exists in
+$\mathbb{Z}_2^{2m}$ for every $m\ge3$: for $m = 3$ and $m = 4$ by Calderbank and Kantor~\cite{calderbank-kantor}, and for
+every $m\ge5$ by Polhill~\cite[Thm.~5.2, Cor.~6.1 and the unions on p.~276]{polhill09}, also in
+$\mathbb{Z}_4^2\times\mathbb{Z}_2^{2m-4}$, as a disjoint union of two sets of a product construction
+(see also~\cite{polhill08,jedwab-li}); members were found earlier by computer for $m = 5$~\cite{dissett} and
+$m = 6$~\cite{kohnert}. Hence $\mathbb{Z}_2^{2m}$ has a signed difference set with parameters
+\[
+  \bigl(n^2,\ (n+1)(n/2+1)+1,\ (n/2+1)(n/2+2)\bigr),\qquad n = 2^m,
+\]
+for every $m\ge3$. Only this reading is ours. Lean has the step (Result~\ref{thm:pds}) and the members $m = 3$, $4$
+and $6$ as sets (\lean{Answer.N735.hasSDS}, \lean{Answer.N17201.hasSDS}, \lean{O33.hasSDS}), not the family.
+\end{remark}
+
+A \emph{relative difference set} $R\subseteq G$ relative to a subgroup $N$ with parameter $\lambda$ has every element
+outside $N$ as a difference of two elements of $R$ exactly $\lambda$ times and no nonzero element of $N$; equivalently
+$RR^{(-1)} = |R|+\lambda(G-N)$~\cite[\S1.1]{pott}. We call it \emph{affine} if $|R| = q$ and $|G| = n(q+1)$, where
+$n = |N|$ (then $q = n\lambda+1$), and \emph{semiregular} if $|R| = n^2$, $|G| = n^3$ and $\lambda = n$. For sets $X$ we
+write $X$ for their sum in $\mathbb{Z}[G]$, so that $G-R-N$, say, is the map that is $1$ off $R\cup N$, and so on.
+
+\begin{theorem}\label{thm:rdsminus} % C18
+Let $R$ be an affine relative difference set in $G$ relative to $N$, with $n\ge2$, $q>0$ and $R\cap N = \emptyset$.
+Then $R-N$ is a signed difference set if and only if $q = (n+1)^2$, and then its parameters are
+$\bigl(n((n+1)^2+1),\ (n+1)^2+n,\ n\bigr)$.
+\end{theorem}
+
+\begin{proof}
+An affine $R$ missing $N$ meets every other coset of $N$ once, so $RN = G-N$; also $NN^{(-1)} = nN$ and $q = n\lambda+1$.
+Hence
+\[
+  (R-N)(R-N)^{(-1)} = q+\lambda(G-N)-2(G-N)+nN = q+(\lambda-2)(G-N)+nN ,
+\]
+which is constant off $0$ exactly when $\lambda-2 = n$, that is $q = n(n+2)+1 = (n+1)^2$. Its values lie in
+$\{0,\pm1\}$ because $R\cap N = \emptyset$.
+\end{proof}
+
+Bose's affine relative difference sets, the elements of trace $1$ in $\mathrm{GF}(q^2)^\times$ projected to a cyclic
+group~\cite[Thm.~2.2.12]{pott}, satisfy the hypotheses for every prime power $n+1$; with $n = 6$ this gives our
+$(300,55,6)$ set in $\mathbb{Z}_{300}$, which Lean also checks directly. The existence of Bose's sets for all $n$ is
+cited, not formalized. The cases $n = 2, 3, 4$ give cyclic sets with the parameters of three of Gordon's sporadic sets,
+$(20,11,2)$, $(51,19,3)$ and $(104,29,4)$~\cite[Table~1]{gordon}, which were found by computer (we did not compare the
+sets).
+
+\begin{theorem}\label{thm:rdscomb} % C30
+Let $R$ be a relative difference set in $G$ relative to $N$, $|N| = n$.
+\begin{enumerate}
+\item If $R$ is semiregular with $R\cap N = \{0\}$, then $R-N$ is a signed difference set with parameters
+  $(n^3,\ n^2+n-2,\ n-2)$, and $G-R-N$ one with parameters $(n^3,\ n^3-n^2-n+2,\ n^3-2n^2-n+2)$.
+\item If $R$ is affine with $R\cap N = \emptyset$ and $q>0$, then $G-2R-N$ is a signed difference set with parameters
+  $(n(q+1),\ nq,\ q(n-4))$ when $4q = (n-2)^2$, and $G-R-2N$ one with parameters $(n(q+1),\ n(q+1)-q,\ n(q+1)-2q)$ when
+  $q = (2n-1)^2$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Each set is $aG+bR+cN$ with values in $\{0,\pm1\}$, and its autocorrelation follows from $RR^{(-1)} = |R|+\lambda(G-N)$,
+$NN^{(-1)} = nN$, $GX = |X|G$, and $RN = G$ in the semiregular case ($R$ meets every coset of $N$ once) or $RN = G-N$ in
+the affine case. The coefficients of $G-N$ and of $N\setminus\{0\}$ agree exactly under the stated conditions.
+\end{proof}
+
+Part~1 at $n = 5$ gives a set with the parameters of He and Wu's $(125,28,3)$ set~\cite[Thm.~5.6]{he-wu}; part~2 gives
+sets with the parameters of Gordon's sporadic $(78,53,28)$~\cite[Table~1]{gordon} and of the $(80,72,36)$ and
+$(200,151,102)$ sets of his repository~\cite{gordon-db}. The families as stated are ours. In part~2 the condition
+$4q = (n-2)^2$ forces $n = 4(\lambda+1)$, as $q = n\lambda+1$. Theorems~\ref{thm:rdsminus} and~\ref{thm:rdscomb} give
+\excount{rdsMinus}{} and \excount{rdsComb}{} of our sets.
+
+\subsection{Doubling}\label{sec:doubling}
+
+Halving (Theorem~\ref{thm:halving}) splits a signed difference set on $\mathbb{Z}_2\times K$ into a signed difference set
+$Z$ with smaller parameters and a weighing matrix $T$ on $K$. Doubling goes back: $D = (1+[u])Z+(1-[u])T$. The two
+summands annihilate each other, since $(1+[u])(1-[u]) = 0$, and this is why the construction does not need $\lambda = 0$.
+
+\begin{theorem}[doubling; signed form of the doubling of weighing matrices of Arasu, Leung, Ma, Nabavi and Ray-Chaudhuri~{\cite[Thm.~2.3]{almnr06}}, see~{\cite[Thm.~4]{akks10}}]\label{thm:doubling} % I21; Doubling/General.lean
+Let $k\ge0$ and $\lambda$ be integers, and let $k'\ge0$, $\lambda'$ and $k''$ be integers with $4k' = k+\lambda$,
+$2\lambda' = \lambda$ and $4k'' = k-\lambda$.
+\begin{enumerate}
+\item Let $u\in G$ have order $2$ and let $\rho\colon G\to H$ be a surjective homomorphism with kernel $\{0,u\}$. Let
+  $Z,T\colon G\to\{0,\pm1\}$ be such that for every $g\in G$ at most one of $Z(g)$, $Z(g+u)$, $T(g)$, $T(g+u)$ is nonzero.
+  Suppose that $\bar Z\colon H\to\{0,\pm1\}$ with $\bar Z(\rho(g)) = Z(g)+Z(g+u)$ is a signed difference set with
+  parameters $(|H|,k',\lambda')$, and that
+  \[
+    \sum_xT(x)T(x+g)-\sum_xT(x)T(x+g+u) = k''\bigl([g=0]-[g=u]\bigr)\qquad\text{for all }g\in G,
+  \]
+  that is, $(1-[u])TT^{(-1)} = k''(1-[u])$. Then $D(g) = Z(g)+Z(g+u)+T(g)-T(g+u)$ defines a signed difference set on
+  $G$ with parameters $(|G|,k,\lambda)$.
+\item Let $k''\ge0$, and let $Z$ and $T$ be signed difference sets on a finite abelian group $K$ with parameters
+  $(|K|,k',\lambda')$ and $(|K|,k'',0)$ and with disjoint supports. Then $D(0,y) = Z(y)+T(y)$, $D(1,y) = Z(y)-T(y)$
+  defines a signed difference set on $\mathbb{Z}_2\times K$ with parameters $(2|K|,k,\lambda)$.
+\item Let $k''\ge0$ and suppose that $2^ix = -x$ for all $x\in K$ and some $i\ge1$. Then $\mathbb{Z}_2\times K$ has a
+  signed difference set with parameters $(2|K|,k,\lambda)$ if and only if $K$ has signed difference sets $Z$ and $T$ as
+  in part~2.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Write $D = (1+[u])Z+(1-[u])T$. The condition on the supports puts the values of $D$ in $\{0,\pm1\}$. Inversion fixes
+$u$, and $(1+[u])^2 = 2(1+[u])$, $(1-[u])^2 = 2(1-[u])$, $(1+[u])(1-[u]) = 0$, so
+$DD^{(-1)} = 2(1+[u])ZZ^{(-1)}+2(1-[u])TT^{(-1)}$. For $X\in\mathbb{Z}[G]$ the product $(1+[u])X$ depends only on the image
+of $X$ in $\mathbb{Z}[H]$, and $\bar Z\bar Z^{(-1)} = (k'-\lambda')+\lambda'H$ gives
+$(1+[u])ZZ^{(-1)} = (k'-\lambda')(1+[u])+\lambda'G$. With $k'-\lambda' = k'' = n/4$,
+\[
+  DD^{(-1)} = \tfrac n2(1+[u])+\lambda G+\tfrac n2(1-[u]) = n+\lambda G ,
+\]
+whose coefficient at $0$ shows that $D$ has $n+\lambda = k$ nonzero values. Part~2 is part~1 for $u = (1,0)$, the
+projection $\rho$ to $K$, and $Z$, $T$ extended by $0$ to $\{0\}\times K$: there $\bar Z = Z$ and $TT^{(-1)} = k''$. Part~3 is part~2 together with the second part of Theorem~\ref{thm:halving}, whose
+hypotheses $|K|$ odd and $2$ self-conjugate modulo $\exp K$ are the condition $2^ix = -x$, and $4\mid n$ is the integer
+$k''$.
+\end{proof}
+
+At $\lambda = 0$ and with $TT^{(-1)} = k''$ in place of the condition on $(1-[u])TT^{(-1)}$ this is the doubling of
+weighing matrices~\cite[Thm.~2.3]{almnr06}, \cite[Thm.~4]{akks10}; we quote the first from the second, not having opened
+it. The extension to $\lambda\neq0$ and the weaker condition on $T$ (needed when $G$ does not split over $\langle u\rangle$,
+as for $\mathbb{Z}_{2r}\times K$ with $r\ge2$) are ours, and so are the \excount{doubling}{} sets it gives
+(Table~\ref{tab:credits}). Lean proves the theorem and checks each of these sets directly; for the $(54,38,2)$ set in
+$\mathbb{Z}_3^2\times\mathbb{Z}_6$ it also runs part~2 on a $(27,10,1)$ set $Z$ and a $(27,9,0)$ set $T$ in
+$\mathbb{Z}_3^3$ (\lean{Doubling.N448.hasSDS}). The integers $k'$, $\lambda'$ and $k''$ are hypotheses, as in
+Theorem~\ref{thm:halving}.
+
+\subsection{A skew Hadamard difference set minus a partial difference set}\label{sec:skewpds}
+
+A \emph{skew Hadamard difference set} is a difference set $Q$ in $G$ with $Q\cap Q^{(-1)} = \emptyset$ and
+$Q\cup Q^{(-1)} = G\setminus\{0\}$; we write $\lambda_Q$ for the number of ways a nonzero element is a difference of two
+elements of $Q$.
+
+\begin{proposition}\label{prop:skewpds} % R34 F5; SkewPds.lean
+Let $Q$ be a skew Hadamard difference set in $G$, and $B$ a partial difference set in $G$ with $B = B^{(-1)}$, $0\notin B$
+and $\lambda_B-\mu_B = -1$. Then $Q-B$, the map that is $1$ on $Q\setminus B$, $-1$ on $B\setminus Q$ and $0$ elsewhere, is
+a signed difference set with parameters $(v,\ |Q|,\ \lambda_Q+\mu_B-|B|)$. Here $|Q| = (v-1)/2$, and if $v>1$ and $r,s$
+are integers with $r+s = -1$ and $rs = \mu_B-|B|$, then $4n = v+(r-s)^2$.
+\end{proposition}
+
+\begin{proof}
+We have $QQ^{(-1)} = (|Q|-\lambda_Q)+\lambda_QG$, $Q+Q^{(-1)} = G-1$ and, as $\lambda_B-\mu_B = -1$,
+$B^2 = (|B|-\mu_B)-B+\mu_BG$. Hence
+\[
+  (Q-B)(Q-B)^{(-1)} = QQ^{(-1)}-B(Q+Q^{(-1)})+B^2 = (|Q|-\lambda_Q+|B|-\mu_B)+(\lambda_Q-|B|+\mu_B)\,G .
+\]
+The support of $Q-B$ has $|Q|+|B|-2|Q\cap B| = |Q|$ elements, since $B = B^{(-1)}$ lies in $Q\cup Q^{(-1)}$ and meets $Q$
+in $|B|/2$ elements. Finally $v = 2|Q|+1 = 4\lambda_Q+3$, so $4n = 4|Q|-4\lambda_Q+4|B|-4\mu_B = v+1-4rs = v+(r-s)^2$.
+\end{proof}
+
+Such $r$ and $s$ are the nontrivial eigenvalues of $B$. We found the identity nowhere in print.
+
+\begin{example}\label{ex:skewpds} % Tests/SkewPdsO64.lean
+In $\mathbb{Z}_3^5$ let $Q$ be Paley's skew Hadamard difference set of $\mathrm{GF}(3^5)$~\cite{paley33}, with
+$|Q| = 121$ and $\lambda_Q = 60$, and $B$ the partial difference set with parameters $(243,22,1,2)$ of Berlekamp, van Lint
+and Seidel~\cite{bvls73}, with $r,s = 4,-5$. Proposition~\ref{prop:skewpds} gives a signed difference set with parameters
+$(243,121,40)$ and $4n = 243+81$; it is our set on $\mathbb{Z}_3^5$, found as a union of Frobenius orbits of cyclotomic classes. Lean checks
+that $Q$ and $B$ are what we say and that $Q-B$ is the stored set (\lean{Tests.SkewPdsO64.isSkewHadamard\_q},
+\lean{isPDS\_b}, \lean{skewMinus\_eq}, \lean{isSDS\_sds}, \lean{params}); that they are Paley's and Berlekamp, van Lint
+and Seidel's sets is computed.
+\end{example}
+
+\subsection{The sets found}\label{sec:setsfound}
+
+Table~\ref{tab:methods} counts our sets by the method that produced the stored set; a set found by several methods
+counts once, and the column ``Found'' counts every set a method produced. Lean checks the sets, not the methods. The
+search methods are the following.
+
+A \emph{transfer} lifts a set on a group with a cyclic quotient to another group with the same quotient, fibre by fibre,
+and checks the result (Section~\ref{sec:transfer}): through a quotient of order $2$ for \excount{transferTwo}{} sets,
+which is Dillon's trick~\cite{dillon85}, of order $3$ for \excount{transferThree}{} and of order $4$ for
+\excount{transferFour}{}; \excount{transferNoncyclic}{} sets come through a non-cyclic quotient, and
+\excount{transferSeven}{} are Hagita and Schmidt's folding~\cite[Thm.~4.6]{hagita-schmidt} of our sets on
+$\mathbb{Z}_7\times\mathbb{Z}_{49}$. The \emph{signed building sets} are those of Example~\ref{ex:twins}. An \emph{orbit
+set} prescribes an automorphism group and searches the unions of its orbits whose spectrum has absolute value $\sqrt n$,
+meeting in the middle, as in Gordon's searches~\cite[\S5]{gordon}; the \emph{search on the orbits of a multiplier group} is
+its special case with a group of numerical multipliers. A \emph{channel join} runs the join~\eqref{eq:join} as a search
+for sets instead of an exclusion. The \emph{norm-equation lists} solve $\alpha\bar\alpha = n$ in the cyclotomic integers for
+each character value and decide the set by its spectrum. \emph{Block structures} assemble a set from fibres on the cosets
+of a subgroup with prescribed character values, from block libraries, line and cylinder families, block switching or an
+integer program. \emph{Exhaustive search} runs to the first set, \emph{spectral annealing} minimizes the spread of
+$|\hat D|^2$, and \emph{iterated projections} alternate between flat spectra and signed sets of weight $k$. The last
+\excount{weighprod}{}, \excount{inertia}{} and \excount{fibre}{} sets come from a product with a weighing element or a coset
+switch, an inertia-descent ansatz on a circulant weighing matrix, and a transfer of fibres to another complement.
+
+\input{build/existence-methods}
+
+Table~\ref{tab:credits} lists every set of ours behind which we know a construction or a framework in print, with our
+part: \exCredited{} sets. For the \exHeWuOther{} $(64,22,6)$ sets on the order-$64$ groups other than $\mathbb{Z}_2^6$,
+$\mathbb{Z}_2^2\times\mathbb{Z}_4^2$ and $\mathbb{Z}_8^2$, which have the parameters of He and Wu's
+Theorem~5.3~\cite{he-wu}, an exhaustive computer search finds no $(64,21,8,6)$ partial difference set in these groups;
+not checked in Lean (\cite[Prop.~4.5]{proofxiv-a} reports the same from an independent search, together with the
+$(64,18,2,6)$ case). So that theorem's argument does not give them; for $\mathbb{Z}_4\times\mathbb{Z}_{16}$ this also
+follows from~\cite[Thm.~5.6(b)]{ma94}.
+
+\input{build/existence-credits}
+
+As to priority: sets for \exFirstA{} of our cases, of orders $48$ and $64$, were posted first in~\cite{proofxiv-a}
+(Table~2 there), found by local search, and sets for \exFirstJohnson{} more in Johnson's
+dataset~\cite{johnson-sds}; for the other \exFirstOurs{} cases we know no public record before ours.
+Theorem~\ref{thm:rdscomb}(1) gives the $(64,18,2)$ sets of~\cite{proofxiv-a} on six groups and its $(64,46,30)$ sets on
+four by construction, a uniform construction of the kind asked for there for the $n = 16$ families. For all other sets we
+found neither the set nor a signed difference set with these parameters on this group in print, apart from these two
+postings, which have further sets of ours found independently; the searches are listed in the repository. The update of
+Gordon's repository of 2026-11-12~\cite{gordon-db-0363d5b} also decides \exGordonDecided{} of these cases (marked
+$^\dagger$ in the tables); Section~\ref{sec:tables} compares the two.
+
+\emph{The parameters.} Our sets have \exTriples{} parameter triples $(v,k,\lambda)$ (Table~\ref{tab:triples});
+\exTriplesCyclic{} of them have a cyclic group among ours. For \exTriplesElsewhere{} triples, \exTriplesElsewhereList, a set
+was known on another group. For the other \exTriplesNew{} the table of cases has no set on any group other than ours. For
+\exTriplesFirstOurs{} of these we know no public set before ours; for \exTriplesFirstElsewhere{} a set was posted before
+ours was public, for \exTriplesFirstAList{} in~\cite{proofxiv-a} and for \exTriplesFirstJohnson{} in Johnson's
+dataset~\cite{johnson-sds}.
+
+\begin{example}[the smallest set]\label{ex:n49} % Z3; Answer/N49.lean
 The smallest set we found, a $(25,12,1)$ signed difference set in $\mathbb{Z}_5\times\mathbb{Z}_5$, is
 \[
   D = \{(0,0),(1,4),(2,1),(3,0),(3,1),(3,3),(4,1),(4,3),(4,4)\}-\{(2,3),(2,4),(4,2)\},
 \]
-the first nine elements with sign $+1$ and the last three with sign $-1$; here $s = 6$ and $s^2 = 12+24$. All sets are in the repository, one file
-per set (its group, parameters and signed elements), with the Lean theorem that checks it.
+the first nine elements with sign $+1$ and the last three with sign $-1$ (\lean{Answer.N49.isSDS},
+\lean{Answer.N49.hasSDS}); here $s = 6$ and $s^2 = 12+24$. Up to an affine map it is a signed union of four cyclotomic
+classes of order~$8$ in $\mathrm{GF}(25)$, three with sign $+1$ and one with sign $-1$ (computed); such a set was found
+independently in~\cite[Prop.~4.2]{proofxiv-a}. All sets are in the repository, one file per set (its group, parameters and
+signed elements), with the Lean theorem that checks it.
+\end{example}
+
+\emph{The structure of our sets.} The following is computed from our \exStored{} stored sets (the \exSets{} less the
+\excount{transferSeven}{} folded ones) and is not checked in Lean; Lean checks only that each is a signed difference set.
+All \exSigned{} are genuinely signed: they have $\lambda>0$ and both signs. Both signs are forced by the parameters, since
+none of the \exTriples{} triples satisfies $k(k-1) = \lambda(v-1)$, so none admits a difference set or its negative. Most have no symmetry: with a \emph{numerical multiplier} of $D$ a $t$ prime to $v$ such that
+$D^{(t)} = \pm[g]D$ for some $g\in G$, \exMTrivial{} of the \exStored{} sets have only the trivial numerical multiplier,
+and \exNoFeature{} show none of the structures we tested for (a nontrivial multiplier, a difference set or partial
+difference set as the part of one sign, a support that is a union of cosets of a subgroup or the complement of one
+coset). The counts for the multiplier theorems and for the multiplier $-1$ are in Section~\ref{sec:multipliers}.

@@ -40,7 +40,7 @@ KEY = re.compile(r"SDS\((\d+),(-?\d+),(-?\d+),\[([\d,]+)\]\)")
 EXAMPLE_CASE = re.compile(r"parameters \$\((\d+),(-?\d+),(-?\d+)\)\$ in \$([^$]*)\$")
 GROUP_FACTOR = re.compile(r"\\mathbb\{Z\}_\{?(\d+)\}?(?:\^\{?(\d+)\}?)?")
 LABEL = re.compile(r"\\label\{([^}]*)\}")
-LEAN_TEXT = ("preliminaries", "counting", "characters", "primeonce", "descent", "lines", "moved-from-s2", "moved-to-appB", "technical")  # sections whose text may name a Lean name (lean_ok)
+LEAN_TEXT = ("preliminaries", "counting", "characters", "primeonce", "descent", "lines", "constructions", "moved-from-s2", "moved-to-appB", "technical")  # sections whose text may name a Lean name (lean_ok)
 LABEL_TEXT = ("preliminaries", "counting", "characters", "primeonce", "descent", "lines", "moved-from-s2", "moved-to-appB", "technical", "constructions", "tables")  # sections whose labels a row may cite
 
 
@@ -376,10 +376,7 @@ Appendix~\ref{app:lean}.}
 # --- The reframed paper: one reach table per family section, and the introduction's table by family --------------------
 
 # Labels of statements frame.md adds that the paper does not have yet; the rewrite creates them (until then \ref prints ??).
-PLANNED = {
-    "thm:doubling": "doubling, signed form of ALMNR 2006 (frame §8)",
-    "thm:transfer": "the transfer theorem, F17 (frame §8)",
-}
+PLANNED: dict[str, str] = {}  # empty since step C7 (thm:doubling, thm:transfer exist)
 # Our "none" Solutions no family section settles: small cases (Lemma contraction, exhaustion, lift; §2, §10) and
 # Baumert's spectral search (§9, searches).
 UNPLACED = ("Z1", "Z2", "Z26", "Z33", "Z41", "Z76")
@@ -617,8 +614,9 @@ FAMILIES = (
     Family(8, "Constructions", main=(), appendix=(),
            classical=(Item("partial difference sets", "thm:pds", ("he-wu",)),),
            signed=(Item("doubling", "thm:doubling", ("almnr06",)),),
-           new=(Item("transfer theorem", "thm:transfer", ("dillon85", "hagita-schmidt")),
-                Item("affine $R-N$", "thm:rdsminus"), Item("signed combinations of an RDS", "thm:rdscomb"))),
+           new=(Item("transfer theorem", "thm:transfer", ("davis-jedwab", "dillon85", "hagita-schmidt")),
+                Item("affine $R-N$", "thm:rdsminus"), Item("signed combinations of an RDS", "thm:rdscomb"),
+                Item("skew Hadamard minus a PDS", "prop:skewpds"))),
 )
 
 

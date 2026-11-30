@@ -12,7 +12,7 @@ from pathlib import Path
 HERE = Path(__file__).parent
 PROBLEM = HERE.parents[1]
 LEAN = PROBLEM / "lean" / "SignedDifferenceSets"
-SECTIONS = ["preliminaries", "counting", "characters", "primeonce", "descent", "lines", "moved-from-s2", "moved-to-appB", "technical", "constructions", "tables"]
+SECTIONS = ["preliminaries", "counting", "characters", "primeonce", "descent", "lines", "constructions", "moved-from-s2", "moved-to-appB", "technical", "tables"]
 ENVS = ("theorem", "lemma", "proposition", "corollary", "example", "result")
 BEGIN = re.compile(r"\\begin\{(" + "|".join(ENVS) + r")\}(?:\[[^\n]*?\])?(?:\\label\{([^}]*)\})?\s*(?:%\s*(.*))?$")
 GENERAL = "General."  # names of lean/SignedDifferenceSets/General/
@@ -118,6 +118,16 @@ CLOSER = {
     # constructions, tables
     "ex:pds": ["IsPDS.isSDS_minusZero"],
     "thm:rdsminus": ["IsRDS.isSDS_rMinusN_affine_sq"],
+    # section 8, new in step C7 (statements without a claim: the Lean names are listed here)
+    "thm:transfer": ["Transfer.card_sq_mul_sum", "Transfer.isSDS_comp_symm", "Transfer.hasSDS_of_quotientEquiv",
+                     "Transfer.hasSDS_of_flat"],
+    "cor:transferbound": ["Transfer.sub_le_card_sq"],
+    "ex:twins": ["Answer.N14602.hasSDS", "Answer.N14600.hasSDS", "Answer.N14599.hasSDS", "Answer.N14598.hasSDS"],
+    "thm:doubling": ["isSDS_double", "isSDS_double_quot", "isSDS_double_prod", "hasSDS_prod_iff", "Doubling.N448.hasSDS"],
+    "prop:skewpds": ["isSDS_skewMinus", "skewMinus_params", "hasSDS_skewMinus"],
+    "ex:skewpds": ["Tests.SkewPdsO64.isSkewHadamard_q", "Tests.SkewPdsO64.isPDS_b", "Tests.SkewPdsO64.skewMinus_eq",
+                   "Tests.SkewPdsO64.isSDS_sds", "Tests.SkewPdsO64.params"],
+    "ex:n49": ["Answer.N49.isSDS", "Answer.N49.hasSDS"],
 }
 REPLACED = {"ex:fmt", "ex:smt", "ex:multconj", "ex:johnsen", "prop:johnsensigned", "thm:pds", "thm:pdsconverse", "cor:fullweight", "prop:exp27", "thm:edge", "cor:edgeblocks", "thm:slice", "thm:block",
             "prop:blockB", "prop:blockM", "prop:blockZ", "prop:join4", "prop:join8", "cor:mod8"}
@@ -159,7 +169,7 @@ def statements() -> list[tuple[str, str, list[str]]]:
                 if nxt:
                     label, comment = nxt.group(1), comment or (nxt.group(2) or "")
             claims = re.findall(r"C\d+", comment)
-            if label and claims:
+            if label and (claims or label in CLOSER):  # a statement without a claim has its names in CLOSER
                 out.append((env, label, claims))
     return out
 
