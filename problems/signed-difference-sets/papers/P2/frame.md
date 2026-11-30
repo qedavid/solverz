@@ -230,7 +230,8 @@ Each step: state → done (commit). Status lives here.
 **C. The rewrite, section by section along this frame**
 - [x] C1. §2 rewritten (pp. 2–5; log `drafts/c1-log.md`): Result environment added; known results held in `sections/moved-from-s2.tex` (input at the start of results) until C3–C5 place them; pick-ups for later steps in the log (rem:ma-cyclic wording vs §2.4 at C3; failure pointer to §6 at C5; stale 'Section 2' sentences at C11; drafts' Result references at C7–C9).
 - [x] C2. §3 (pp. 5–7, `sections/counting.tex`, log `drafts/c2-log.md`). [x] C3. §4 (pp. 8–16, `sections/characters.tex`, log `drafts/c3-log.md`). [x] C4. §5 (pp. 16–19, `sections/primeonce.tex`, log `drafts/c4-log.md`). [x] C5. §6 (pp. 19–26, `sections/descent.tex`, log `drafts/c5-log.md`). [x] C6. §7 (`sections/lines.tex`, log `drafts/c6-log.md`; old overview table gone, results.tex removed) (moving and relabelling; new idea paragraphs; the §6 multiplier story).
-- [x] C7. §8 (pp. 34–42, `sections/constructions.tex`; App. C `sections/data.tex`; log `drafts/c7-log.md`) (from `drafts/constructions.tex` + patch). C8. §9 (from `tables.tex`, `open.tex`, `drafts/open.tex`).
+- [x] C7. §8 (pp. 34–42, `sections/constructions.tex`; App. C `sections/data.tex`; log `drafts/c7-log.md`) (from `drafts/constructions.tex` + patch).
+- [x] C8. §9 (pp. 40–50, `sections/census.tex`; App. D `sections/reach.tex`; log `drafts/c8-log.md`) (from `tables.tex`, `open.tex`, `drafts/open.tex`).
   C9. §10 (from `drafts/method.tex`); the `drafts/drafts-lean.md` fixes applied as each is merged.
 - [ ] C10. Appendices A, B (by family), C (searches, triples).
 - [ ] C11. Introduction, then abstract; the AI statement after §10.
