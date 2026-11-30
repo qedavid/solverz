@@ -314,3 +314,4 @@ Log:
   §9's open NL question is answered; credit exactly as R113 (Polhill 2008 Thm 2.1; Jedwab–Li 2021 Thm 6.8, Cor 6.13(i);
   the union lemma Brouwer–Van Maldeghem 2022 §7.1.8 / van Dam 2003; the observation ours). Polhill, J. Combin. Des. 17
   (2009) 266–282 still unread (the one place it might be stated).
+- Lander leftovers (the user): DS(4606,1536,512) on Z2 x Z7^2 x Z47 is decided together with the cross-table results at C8 (§9); the t = 5–6 solver work is dropped.
