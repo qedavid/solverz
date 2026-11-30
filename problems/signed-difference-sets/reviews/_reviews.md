@@ -119,3 +119,4 @@ The refuter's reports that statuses here rest on, oldest first.
 | [R113](R113.md) | C12, the NL family construction | SURVIVES (construction, m = 7, variant, SDS step); novelty UNCLEAR: follows in two lines from Polhill 2008 / Jedwab-Li 2021 + the union lemma, family not found stated | 2026-11-30 |
 | [R114](R114.md) | Lander case round 1 (exploration) | lemmas SURVIVE; t <= 4 not new (La Jolla table); one possibly new DS table entry (4606,1536,512); OU modest | 2026-11-30 |
 | [R115](R115.md) | N14598, N14599, N14600, N14602 (243,121,40) | SURVIVES as new Solutions; open in Gordon 0363d5b; not in print | 2026-11-30 |
+| [R116](R116.md) | no SDS with n = 196 on C7 x C49 | SURVIVES; settles 7 open rows once in Lean; not in print | 2026-11-30 |
