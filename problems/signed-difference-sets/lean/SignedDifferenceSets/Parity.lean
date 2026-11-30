@@ -58,6 +58,42 @@ theorem IsSDS.exists_zeros_of_parity (hD : IsSDS k lam D) (hv : Odd (Fintype.car
   push_cast at hr
   omega
 
+/-- rem:parity: with `v` odd and `λ` even, every `g ≠ 0` is a difference of two unmarked elements
+an odd number of times. -/
+theorem IsSDS.odd_card_zeros_pairs (hD : IsSDS k lam D) (hv : Odd (Fintype.card G))
+    (hlam : Even lam) {g : G} (hg : g ≠ 0) :
+    Odd (Finset.univ.filter fun x => D x = 0 ∧ D (x + g) = 0).card := by
+  classical
+  set u : G → ℤ := fun x => if D x = 0 then 1 else 0 with hu
+  have key : ∀ a b : SignType, Even ((a : ℤ) * b - (if a = 0 then 1 else 0) *
+      (if b = 0 then 1 else 0) + (if a = 0 then 1 else 0) + (if b = 0 then 1 else 0) - 1) := by
+    intro a b
+    cases a <;> cases b <;> decide
+  have hsum : Even (∑ x, ((D x : ℤ) * D (x + g) - u x * u (x + g) + u x + u (x + g) - 1)) :=
+    Finset.even_sum _ fun x _ => key (D x) (D (x + g))
+  simp only [Finset.sum_sub_distrib, Finset.sum_add_distrib] at hsum
+  have hshift : ∑ x, u (x + g) = ∑ x, u x :=
+    Fintype.sum_equiv (Equiv.addRight g) _ _ (fun _ => rfl)
+  have hcount : ∑ x, u x = (zeros D).card := by
+    simp only [hu, zeros]
+    rw [Finset.sum_boole]
+  have hN : ∑ x, u x * u (x + g) =
+      ((Finset.univ.filter fun x => D x = 0 ∧ D (x + g) = 0).card : ℤ) := by
+    rw [Finset.card_filter]
+    push_cast
+    refine Finset.sum_congr rfl fun x _ => ?_
+    simp only [hu]
+    split_ifs <;> simp_all
+  rw [hD.2 g hg, hshift, hcount, Finset.sum_const, Finset.card_univ, nsmul_eq_mul,
+    mul_one, hN] at hsum
+  obtain ⟨r, hr⟩ := hsum
+  obtain ⟨s, hs⟩ := hlam
+  obtain ⟨t, ht⟩ := hv
+  rw [ht] at hr
+  push_cast at hr
+  rw [Nat.odd_iff]
+  omega
+
 /-- Rule A3's condition on (v, k, λ): `v` odd, `λ` even, `d (d − 1) < v − 1` for
 `d = v − k` (`d = 0` when `k ≥ v`). -/
 def SupportParity (v k : ℕ) (lam : ℤ) : Prop :=

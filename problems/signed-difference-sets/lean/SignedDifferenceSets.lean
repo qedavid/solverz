@@ -879,6 +879,7 @@ public import SignedDifferenceSets.FixedSubgroupRows.Part01
 public import SignedDifferenceSets.FixedSubgroupRows.Part11
 public import SignedDifferenceSets.FixedSubgroupRows.Part12
 public import SignedDifferenceSets.EdgeSplit
+public import SignedDifferenceSets.HalvingParams
 public import SignedDifferenceSets.EdgeBlocks
 public import SignedDifferenceSets.FullWeight
 public import SignedDifferenceSets.Tests.EdgeSplit

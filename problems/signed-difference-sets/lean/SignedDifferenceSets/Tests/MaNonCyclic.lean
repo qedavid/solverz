@@ -11,7 +11,8 @@ nontrivial character (`sds981_chi`), so `3 ∣ χ(D)`. Yet the conclusion of Ma'
 (`General.ma_dvd_contract_sub`) with the non-cyclic `H = G = ℤ₃²` in place of `ℤ_{p^j} × K` fails:
 for every `u ≠ 0` (each of the four subgroups of order 3) some `h` has `3 ∤ a(h + u) − a(h)`
 (`sds981_ma_noncyclic_fails`), and every coset of `⟨u⟩` carries values not congruent mod 3
-(`sds981_not_modEq_on_coset`).
+(`sds981_not_modEq_on_coset`). It is still of Ma and Schmidt's summed form: a signed sum of
+shifted indicators of the four subgroups (`sds981_eq_subgroup_sum`).
 -/
 
 @[expose] public section
@@ -56,6 +57,18 @@ mod 3, so no form `D = 3X₁ + PX₂` exists. -/
 theorem sds981_not_modEq_on_coset :
     ∀ u : ZMod 3 × ZMod 3, u ≠ 0 → ∀ x, ∃ m : ZMod 3,
       ¬ (sds981 (x + m • u) : ℤ) ≡ sds981 x [ZMOD 3] := by
+  decide +kernel
+
+/-- The group-ring element `⟨u⟩ · [x]`: the indicator of the coset `x + ⟨u⟩ = {x + m • u}`. -/
+def shiftedSubgroup (u x : ZMod 3 × ZMod 3) (y : ZMod 3 × ZMod 3) : ℤ :=
+  if ∃ m : ZMod 3, y = x + m • u then 1 else 0
+
+/-- Ma and Schmidt's form holds for `sds981`:
+`D = ⟨(0,1)⟩[(2,0)] + ⟨(1,0)⟩[(0,2)] − ⟨(1,1)⟩[(2,2)] − ⟨(1,2)⟩[(2,2)]`. -/
+theorem sds981_eq_subgroup_sum (y : ZMod 3 × ZMod 3) :
+    (sds981 y : ℤ) = shiftedSubgroup (0, 1) (2, 0) y + shiftedSubgroup (1, 0) (0, 2) y -
+      shiftedSubgroup (1, 1) (2, 2) y - shiftedSubgroup (1, 2) (2, 2) y := by
+  revert y
   decide +kernel
 
 /-! ## `χ(D) = ±3ω^i`

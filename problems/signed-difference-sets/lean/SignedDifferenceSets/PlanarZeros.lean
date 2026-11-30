@@ -52,6 +52,15 @@ theorem IsSDS.zeros_unique (hD : IsSDS k lam D) (hv : Odd (Fintype.card G)) (hla
     simp [Finset.mem_offDiag, zeros, hy, hyg, hg]
   exact congrArg Prod.fst (hinj hmx hmy (by simp [hf]))
 
+/-- rem:parity at equality: with `v` odd, `λ` even and `d (d − 1) = v − 1`, the zero set is a planar
+difference set: each `g ≠ 0` is a difference of two unmarked elements exactly once. -/
+theorem IsSDS.existsUnique_zeros_of_planar (hD : IsSDS k lam D) (hv : Odd (Fintype.card G))
+    (hlam : Even lam)
+    (hd : (Fintype.card G - k) * (Fintype.card G - k - 1) = Fintype.card G - 1) {g : G}
+    (hg : g ≠ 0) : ∃! x, D x = 0 ∧ D (x + g) = 0 := by
+  obtain ⟨x, hx, hxg⟩ := hD.exists_zeros_of_parity hv hlam hg
+  exact ⟨x, ⟨hx, hxg⟩, fun y hy => hD.zeros_unique hv hlam hd hg hy.1 hy.2 hx hxg⟩
+
 /-- At equality the zero set's indicator has autocorrelation `(d − 1) [g = 0] + 1`. -/
 theorem IsSDS.zeros_autocorr [DecidableEq G] (hD : IsSDS k lam D) (hv : Odd (Fintype.card G))
     (hlam : Even lam)
