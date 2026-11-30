@@ -6,7 +6,7 @@ A case of~\cite{gordon-db} is a parameter set $(v,k,\lambda)$ with an abelian gr
 the product of the corresponding $\mathbb{Z}_{d_i}$, a signed difference set is a map $D\colon G\to\{0,\pm1\}$ with exactly $k$ nonzero values and
 $\sum_xD(x)D(x+g) = \lambda$ for $g\neq0$ (the definition of Section~\ref{sec:intro}), and a settled case is a theorem
 \lean{HasSDS G k λ} or \lean{¬ HasSDS G k λ} with no hypotheses. Every search below may fix the sign of $s$ and a translate
-(Result~\ref{lem:translate}); where a multiplier group fixes a translate (Theorems~\ref{thm:mcfarland}, \ref{thm:kronecker}, \ref{thm:ramified},
+(Result~\ref{lem:translate}); where a multiplier group fixes a translate (Results~\ref{thm:mcfarland}, \ref{thm:kronecker}, Theorems~\ref{thm:ramified},
 \ref{thm:ruleR}), the search runs over functions constant on its orbits.
 
 \subsection{Searches}
@@ -31,15 +31,15 @@ Criterion & Finite test & Statement\\
 \midrule
 \endhead
 Self-conjugacy & residue class, moments and box bound on the divided coset sums, marked counts per coset, several moduli by CRT & {\raggedright Result~\ref{thm:turyn}, Props.~\ref{prop:box}, \ref{prop:marked}\par}\\
-Multipliers & orbit exhaustion on $G$; coset search on a quotient; fixed-subgroup congruences; orbit fibres on an image & {\raggedright Thm~\ref{thm:mcfarland}, Prop.~\ref{prop:orbitfibres}\par}\\
-Partial and ramified multipliers & point-mass check of $W/n_1$; exhaustion over the orbits of $t$ & Thms~\ref{thm:partial}, \ref{thm:ramified}\\
+Multipliers & orbit exhaustion on $G$; coset search on a quotient; fixed-subgroup congruences; orbit fibres on an image & {\raggedright Result~\ref{thm:mcfarland}, Prop.~\ref{prop:orbitfibres}\par}\\
+Partial and ramified multipliers & point-mass check of $W/n_1$; exhaustion over the orbits of $t$ & Result~\ref{thm:partial}, Thm~\ref{thm:ramified}\\
 Second multiplier on $G-D$ & Walsh transform over the $2$-part of a fixed fibre with Parseval & Thm~\ref{thm:defectmult}\\
 Rule Q & exact coset counts per multiplier class, a dynamic programme over the box, its relaxation, the second-order count & Prop.~\ref{prop:ruleq}\\
 Fibre residues, cross-link & residue-constrained search; class-value search on $\mathrm{Fix}(t)$ & Props.~\ref{prop:fibreres}, \ref{prop:crosslink}\\
 Ma's lemma & divided contraction search; coset-type counts with an integer Farkas certificate; blocks: inversion modulo $27$, mass, class count, exact cover & {\raggedright Result~\ref{thm:ma}, Thms~\ref{thm:defect}, \ref{thm:block}, Props.~\ref{prop:divided}, \ref{prop:blockB}--\ref{prop:blockquot}\par}\\
 Halving & search for the halved row; pair search for $(Z,T)$ & Thm~\ref{thm:halving}\\
 Mod-$q$ vanishing & split into relations exact over $\mathbb{Z}$, branch search, verified Fincke--Pohst lattice enumeration & {\raggedright Result~\ref{thm:modq}, Prop.~\ref{prop:modqsplit}\par}\\
-Field descent & Baumert's spectral levels on cyclic groups; Kronecker coset search; agreement of the level shifts and signs & {\raggedright Thms~\ref{thm:fbound}, \ref{thm:kronecker}, \ref{thm:inertia}, \ref{thm:intchannel}, Prop.~\ref{prop:levels}\par}\\
+Field descent & Baumert's spectral levels on cyclic groups; Kronecker coset search; agreement of the level shifts and signs & {\raggedright Results~\ref{thm:fbound}, \ref{thm:kronecker}, Thms~\ref{thm:inertia}, \ref{thm:intchannel}, Prop.~\ref{prop:levels}\par}\\
 Lines and blocks & line certificates for tomography; fibre types; ownership certificate; rule D's knapsack and joined columns & {\raggedright Thms~\ref{thm:ils}, \ref{thm:lineblocks}, Props.~\ref{prop:ownership}, \ref{prop:ruleD}\par}\\
 Channels and joins & complete channel lists and the join~\eqref{eq:join}; subgroup integrality tests; $X_0$ search & {\raggedright Thms~\ref{thm:tan}, \ref{thm:signedam}, \eqref{eq:join}, Props.~\ref{prop:join2}--\ref{prop:oddfibre}, \ref{prop:twoadic}\par}\\
 $p$-groups & residue reachability of character sums; slice profiles with a Lagrangian bound & {\raggedright Thms~\ref{thm:smallexp}, \ref{thm:sylow}, Rem.~\ref{rem:sc2}\par}\\

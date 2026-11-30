@@ -1,5 +1,5 @@
 % Holding file (rewrite step C1, 2026-11-29): the known results that Section 2 stated before the reframe, moved verbatim
-% with their labels, proofs and Lean citations. They go to Sections 4-6 in steps C3-C5 (frame.md, Section contents; C3 and C4 are done, the rest goes to Section 6);
+% with their labels, proofs and Lean citations. They go to Sections 4-6 in steps C3-C5 (frame.md, Section contents; C3, C4 and C5 are done);
 % until then results.tex inputs this file at its start, so every label resolves. The old subsection labels sec:selfconj,
 % sec:multipliers, sec:fielddescent, sec:wilbrink are dropped (nothing referred to them).
 
@@ -10,76 +10,7 @@ Table~\ref{tab:known} lists the known results we use with their sources and Lean
 
 \input{build/known}
 
-% --- from "Multipliers" (to Section 6)
-
-\begin{theorem}[McFarland~{\cite[Thm.~9.1]{mcfarland-thesis}}; stated for {$\mathbb{Z}[G]$} in {\cite[Thm.~5.1]{gordon}}, {\cite[Result~3.2]{tan}}]\label{thm:mcfarland} % C9, C15
-Let $D$ be a signed difference set on $G$ with $n\neq0$ and $\gcd(v,n)=1$. Then some translate of $D$ is fixed by every
-integer $t$ prime to $v$ with $t\equiv p^{f_p}\pmod{\exp G}$ for every prime $p\mid n$.
-\end{theorem}
-
-\begin{remark}[proved in~{\cite[Thm.~9.1]{mcfarland-thesis}}; see {\cite[Thm.~5.10]{lander}}]\label{rem:mcfarland}
-McFarland's theorem holds for every $D\in\mathbb{Z}[G]$ with $DD^{(-1)}\equiv n\pmod G$ and $\gcd(v,n)=1$: each such $t$ is a
-multiplier. One translate is fixed by all of them at once because $\gcd(s,v)=1$, which follows from $s^2 = n+\mu v$: it is
-the translate with $\sum_x D(x)\,x = 0$ (Lander~\cite[Thm.~5.10]{lander}; cf.\ McFarland and Rice~\cite{mcfarland-rice}).
-This integer form, with the common translate, is also a Lean theorem (\lean{exists\_translate\_fixed\_of\_autocorr'}).
-\end{remark}
-
-The same holds for the coset sums on a quotient $H$ with $\gcd(|H|,n)=1$: a translate is fixed by every $t$ prime to $|H|$
-with $t\equiv p^{f_p}\pmod{\exp H}$ for every prime $p\mid n$. This is the contracted multiplier
-theorem~\cite[Thm.~5.6]{lander}, used for weighing matrices in~\cite[Thm.~4.1]{agz}. % C10, C16
-
-\begin{theorem}[{\cite[proof of Thm.~3.1]{gordon-schmidt}}, Arasu and Xiang~\cite{arasu-xiang}]\label{thm:exempt} % C25, C86
-Let $a$ be the contraction of a signed difference set to $H$ with $n\neq0$ and $\gcd(|H|,n)=1$. Then some translate of $a$
-is fixed by every $t$ prime to $|H|$ such that every prime $p\mid n$ satisfies $t\equiv p^{f_p}\pmod{\exp H}$, or is
-self-conjugate modulo $\exp H$ and divides $n$ to an even power.
-\end{theorem}
-
-\begin{remark}[proved in~{\cite[proof of Thm.~3.1]{gordon-schmidt}}, \cite{arasu-xiang}]\label{rem:exempt}
-The published form drops the condition at a self-conjugate prime without the parity hypothesis. For $H\neq0$ the parity
-is automatic: every prime ideal above such a $p$ is unramified and fixed by complex conjugation, so $|\chi(a)|^2 = n$ gives
-an even exponent (see~\cite[Results~2.2 and~2.3]{gordon-schmidt}).
-\end{remark}
-
-\begin{theorem}[partial multiplier theorem: McFarland~\cite{mcfarland-thesis}; {\cite[Thm.~1.4]{leung-ma-schmidt14}}, {\cite[Thm.~3.1]{gordon-schmidt}}]\label{thm:partial} % C50, C87
-Let $a\colon H\to\mathbb{Z}$ have autocorrelation $n[g=0]+\mu$ with $n\neq0$ and $\gcd(|H|,n)=1$, $|a(h)|\le c$ for all
-$h$ and $\sum_h a(h) = s$. Let $n = n_1n_2$ with $n_1>0$, and $t$ prime to $|H|$ with $t\equiv p^{f_p}\pmod{\exp H}$ for every
-prime $p\mid n_1$. Suppose that for some integer $L$
-\begin{enumerate}
-\item $c^2|H|-2cs+\mu < n_1(L+1)$, and
-\item every $w\colon H\to\mathbb{Z}$ with autocorrelation $n_2^2[g=0]$, $\sum_h w(h) = n_2$ and $w\ge -L$ equals $n_2[g]$ for
-  some $g\in H$.
-\end{enumerate}
-Then there is $g\in H$ with $a(x) = a(tx-g)$ for all $x$.
-\end{theorem}
-
-We apply it to the coset sums of a signed difference set, with $\mu = \lambda c$.
-
-\begin{remark}[proved in~\cite{mcfarland-thesis}, {\cite[Thm.~1.4]{leung-ma-schmidt14}}, {\cite[Thm.~3.1]{gordon-schmidt}}]\label{rem:partial}
-In the published form, $S = (a^{(t)}a^{(-1)}-\mu H)/n_1$ lies in $\mathbb{Z}[H]$ and $SS^{(-1)} = n_2^2$; if $S = \pm n_2[g]$, a
-translate of $a$ is fixed by $t$. In Theorem~\ref{thm:partial}, condition~(1) gives $S\ge -L$ from $c-a\ge0$, as in
-Lemma~\ref{lem:pointmass}, and condition~(2) then gives $S = n_2[g]$.
-\end{remark}
-
-% --- from "Field descent" (to Section 6; Baumert to Section 9)
-
-\begin{theorem}[Schmidt~{\cite[Thms.~2.2.8, 2.3.2]{schmidt-lnm}}; for signed difference sets {\cite[Result~2.12]{tan}}]\label{thm:fbound} % C32, C35
-Let $a$ be the contraction of a signed difference set with $n>0$ to $\mathbb{Z}_u$ with fibres of size $c$, and
-$u = d_0, d_1,\dots,d_r = F$ with $d_{i+1} = d_i/p_i$ for primes $p_i$ such that $p_i^2\mid d_i$ ($8\mid d_i$
-if $p_i = 2$), $\operatorname{rad} u\mid d_{i+1}$, and for every prime $q\mid n$ there is a unit
-$t\equiv 1+d_i/p_i\pmod{d_i}$ with $t\equiv q^{f}$ modulo the $q$-free part of $u$. Then
-$\phi(u)\,n\le u\,F\,c^2$.
-\end{theorem}
-
-\begin{theorem}[Arasu and Ma~{\cite[Lemma~1]{arasu-ma98}}; {\cite[Result~2.5]{leung-schmidt}}]\label{thm:kronecker} % C51
-Let $a$ be the contraction of a signed difference set with $n>0$ to $\mathbb{Z}_p$, $p$ an odd prime, and $t\neq 1$
-of odd order modulo $p$ such that every prime $q\mid n$ equals $p$ or satisfies $t\equiv q^f\pmod p$.
-Then a translate of $a$ is fixed by $x\mapsto tx$.
-\end{theorem}
+% --- Baumert (to Section 9, searches)
 
 On cyclic groups, Baumert's spectral method~\cite{baumert} decides existence level by level over the
 divisors of $v$; we use it as a search (Section~\ref{sec:method}). % C52
-
-% Moved to section 3 (revision decisions 25b, 32): Leung and Schmidt's theorems (Remark rem:leungschmidt, next to the
-% inertia theorem), the Iiams-Liebler-Smith identity (thm:ils, lines), Tan's channel multiplier theorem (thm:tan, channels),
-% the halving credit (thm:halving), Arasu-Ma (folded into thm:signedam), Miller's theorem (thm:ramified) and the
-% orbit-counting paragraph (Orbits of a multiplier).

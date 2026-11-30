@@ -8,7 +8,7 @@ of $D$ and of $D^{(-1)}$ under a character into a field of characteristic $p$ mu
 for $p = 2$, with $2$ a multiplier, Wilbrink's theorem leaves only $k = (v\pm1)/2$ (Result~\ref{thm:wilbrink}). Both are
 published for difference sets and are character arguments, so they hold for signed difference sets
 (Section~\ref{sec:carryover}). Ours is the slice lemma (Theorem~\ref{thm:slice}) for a prime $p\,\|\,n$ that divides $v$
-exactly once, where McFarland's multiplier theorem does not apply (Theorem~\ref{thm:mcfarland} needs $\gcd(v,n) = 1$), with
+exactly once, where McFarland's multiplier theorem does not apply (Result~\ref{thm:mcfarland} needs $\gcd(v,n) = 1$), with
 its three consequences: rule P, which excludes every case with $v = pw$ and $3\le w\le p-2$ (Corollary~\ref{cor:ruleP});
 rule W, a congruence for the weight of each slice (Corollary~\ref{cor:ruleW}); and rule R, a multiplier theorem at the
 prime $p$ (Theorem~\ref{thm:ruleR}). Table~\ref{tab:reach-s5}, at the end of the section, gives the cases each criterion
@@ -30,7 +30,7 @@ with a refinement of it.
 
 \begin{result}[Wilbrink~\cite{wilbrink}, Arasu~\cite{arasu-wilbrink}]\label{thm:wilbrink} % C59, C95
 Let $D$ be a signed difference set with $v$ odd, $n\equiv 2\pmod 4$, $\gcd(v,n)=1$, and $2$ a multiplier
-in the sense of Theorem~\ref{thm:mcfarland}. Then $2k+1=v$ or $2k=v+1$.
+in the sense of Result~\ref{thm:mcfarland}. Then $2k+1=v$ or $2k=v+1$.
 \end{result}
 
 Here $2\,\|\,n$. The theorem is Wilbrink's for planar difference sets, extended by Arasu; the published proofs are for
@@ -38,7 +38,7 @@ difference sets. For signed difference sets we prove it as follows; the argument
 (\lean{IsSDS.wilbrink\_two}).
 
 \begin{proof}[Proof for signed difference sets]
-By Theorem~\ref{thm:mcfarland} a translate $a$ of $D$ has $a(2x) = a(x)$ for all $x$. Let $\mathbb{F}$ be a finite field of
+By Result~\ref{thm:mcfarland} a translate $a$ of $D$ has $a(2x) = a(x)$ for all $x$. Let $\mathbb{F}$ be a finite field of
 characteristic $2$ containing the $v$-th roots of unity, $\psi\neq1$ a character of $G$ into $\mathbb{F}^\times$, and
 $A = \sum_xa(x)\psi(x)$, $B = \sum_xa(x)\psi(x)^{-1}$. By Frobenius and $a(x)^2\equiv a(x)\pmod 2$,
 $A^2 = \sum_xa(x)\psi(2x) = \sum_xa(2x)\psi(2x) = A$, as $x\mapsto2x$ permutes $G$; likewise $B^2 = B$. So $A$ and $B$ lie
@@ -51,7 +51,7 @@ of $a(g)$ and $a(-g)$ is nonzero. Counting the nonzero values, $k = (v-1)/2$ if 
 \end{proof}
 
 No positivity enters. The result settles \zrows{Z82} cases. The same argument applies to the coset sums $a$ on a quotient
-$H$ of odd order prime to $n$ on which $2$ is a multiplier in the sense of Theorem~\ref{thm:exempt}: a translate has
+$H$ of odd order prime to $n$ on which $2$ is a multiplier in the sense of Result~\ref{thm:exempt}: a translate has
 $a(g)+a(-g)$ odd for every $g\neq0$, so the number $\omega$ of odd coset sums is $(|H|\pm1)/2$, and it must satisfy
 $\omega\le k$, $\omega\equiv k\pmod 2$ and $\omega\le n+\lambda c\equiv\omega\pmod 4$ (\lean{IsSDS.w2q},
 \lean{IsSDS.w2q\_counts}); this quotient form is ours, and in the table it excluded no case that was still open. % C95
@@ -126,7 +126,7 @@ $k = \sum_j\kappa_j$. If $p$ is odd, the weights $\kappa$ admissible for a given
 Theorem~\ref{thm:slice} with $i = j$ and $g = 0$, and $D(x)^2 = |D(x)|\equiv D(x)\pmod2$.
 \end{proof}
 
-With a translate of the contraction to $\mathbb{Z}_p$ fixed by a multiplier (Theorem~\ref{thm:kronecker}) and a budget for the
+With a translate of the contraction to $\mathbb{Z}_p$ fixed by a multiplier (Result~\ref{thm:kronecker}) and a budget for the
 deviation of each slice (Section~\ref{sec:method}), a search over the slice sums whose every leaf fails
 Corollary~\ref{cor:ruleW} settles \lrows{G3WRows} cases.
 
@@ -158,7 +158,7 @@ search of Corollary~\ref{cor:ruleW} to slices fixed by $y\mapsto ty$ settles \lr
 
 \begin{example}\label{ex:ruleR}
 There is no signed difference set with parameters $(69,64,25)$ in $\mathbb{Z}_{69} = \mathbb{Z}_3\times\mathbb{Z}_{23}$. Here
-$n = 39 = 3\cdot13$, $p = 3$ and $\gcd(v,n) = 3$, so Theorem~\ref{thm:mcfarland} does not apply. The integer $t = 4$ has
+$n = 39 = 3\cdot13$, $p = 3$ and $\gcd(v,n) = 3$, so Result~\ref{thm:mcfarland} does not apply. The integer $t = 4$ has
 $t\equiv1\pmod3$, $t\equiv3^3\pmod{23}$ and $t\equiv13^5\pmod{69}$, and $s = 42$ is prime to $23$; so by
 Theorem~\ref{thm:ruleR} a translate has every slice fixed by $y\mapsto4y$ on $\mathbb{Z}_{23}$, whose orbits are $\{0\}$, the
 squares and the non-squares. A slice then has $\kappa\in\{0,1,11,12,22,23\}$, and by Corollary~\ref{cor:ruleW},

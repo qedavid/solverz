@@ -12,7 +12,7 @@ from pathlib import Path
 HERE = Path(__file__).parent
 PROBLEM = HERE.parents[1]
 LEAN = PROBLEM / "lean" / "SignedDifferenceSets"
-SECTIONS = ["preliminaries", "counting", "characters", "primeonce", "moved-from-s2", "results", "moved-to-appB", "technical", "constructions", "tables"]
+SECTIONS = ["preliminaries", "counting", "characters", "primeonce", "descent", "moved-from-s2", "results", "moved-to-appB", "technical", "constructions", "tables"]
 ENVS = ("theorem", "lemma", "proposition", "corollary", "example", "result")
 BEGIN = re.compile(r"\\begin\{(" + "|".join(ENVS) + r")\}(?:\[[^\n]*?\])?(?:\\label\{([^}]*)\})?\s*(?:%\s*(.*))?$")
 GENERAL = "General."  # names of lean/SignedDifferenceSets/General/
@@ -44,6 +44,7 @@ CLOSER = {
     "thm:selfconjvalue": ["ImageSearch.exists_tv_eq"],
     "thm:descent": ["IsSDS.hasSDS_divided"],
     "thm:mcfarland": ["IsSDS.exists_translate_fixed'"],
+    "thm:contracted": ["IsSDS.exists_translate_fixed_contract'"],  # numbered in step C5
     "thm:exempt": ["IsSDS.exists_translate_fixed_contract_selfConj"],
     "thm:partial": ["MF.exists_multiplier_of_partial"],
     "thm:fbound": ["IsSDS.totient_mul_le_of_chain"],
@@ -72,8 +73,24 @@ CLOSER = {
     "thm:block": ["FibreBlock.IsSDS.block_cls"],
     "lem:pointmass": ["General.pointmass", "General.exists_multiplier_of_dvd_W"],
     "thm:defectmult": ["IsSDS.exists_fixed_of_defect"],
-    "thm:ramified": ["RM.pow_dvd_cross_ram", "General.pointmass"],
+    "thm:ramified": ["RM.pow_dvd_cross_ram", "General.pointmass", "General.pow_mul_pow_dvd_cross_ram",
+                     "General.exists_fixed_of_ramified"],  # the last two: Remark ramified
     "prop:ruleq": ["RuleQ.mul_le_unforced"],
+    # section 6, new in step C5
+    "ex:fmt": ["Multipliers.N31752.not_isMultiplier_two", "Multipliers.N31752.not_exists_neg_two", "Multipliers.CW91.isSDS",
+               "Multipliers.CW91.not_isMultiplier_two", "Multipliers.CW91.not_exists_neg_two",
+               "Multipliers.CW91.not_isMultiplier_three", "Multipliers.CW91.not_exists_neg_three"],
+    "ex:smt": ["Multipliers.N21455.not_isMultiplier_seven", "Multipliers.N21455.not_exists_neg_seven"],
+    "ex:multconj": ["Multipliers.N11602.not_isMultiplier_two", "Multipliers.N11602.not_exists_neg_two",
+                    "Multipliers.N11602.isMultiplier_five", "Multipliers.N21455.not_isMultiplier_two",
+                    "Multipliers.N21455.not_exists_neg_two"],
+    "ex:johnsen": ["Multipliers.Johnsen.N170.counterexample", "Multipliers.Johnsen.N170.hypotheses",
+                   "Multipliers.Johnsen.N672.counterexample", "Multipliers.Johnsen.N672.hypotheses"],
+    "prop:johnsensigned": ["IsSDS.dvd_card_mul_sub_sum", "IsSDS.dvd_card_and_dvd_sum"],
+    "prop:forced": ["IndexQ.two_mul_le_forced", "IndexQ.two_mul_le_forced_minus", "IndexQ.not_hasSDS_of_forcedRow",
+                    "IndexQ.not_hasSDS_of_forcedSignRow"],
+    "prop:splitsearch": ["IndexQSplit.autocorr_split", "IndexQSplit.abs_shiftDiff_le", "IndexQSplit.shiftDiff_nsmul",
+                         "IndexQSplit.false_of_splitCheck"],
     "thm:ils": ["TomographyFlat.sum_contract_flat", "Tomography.sum_contract_lines"],
     "thm:tan": ["IsSDS.exists_channel_twist", "IsSDS.exists_channel_shift"],
     "thm:signedam": ["ArasuMa.exists_x0_of_a1Base", "ArasuMa.two_mul_sub_le"],
@@ -102,7 +119,7 @@ CLOSER = {
     "ex:pds": ["IsPDS.isSDS_minusZero"],
     "thm:rdsminus": ["IsRDS.isSDS_rMinusN_affine_sq"],
 }
-REPLACED = {"thm:pds", "thm:pdsconverse", "cor:fullweight", "prop:exp27", "thm:edge", "cor:edgeblocks", "thm:slice", "thm:block",
+REPLACED = {"ex:fmt", "ex:smt", "ex:multconj", "ex:johnsen", "prop:johnsensigned", "thm:pds", "thm:pdsconverse", "cor:fullweight", "prop:exp27", "thm:edge", "cor:edgeblocks", "thm:slice", "thm:block",
             "prop:blockB", "prop:blockM", "prop:blockZ", "prop:join4", "prop:join8", "cor:mod8"}
 
 

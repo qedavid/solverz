@@ -28,7 +28,8 @@ REACH = "papers/P2/data/reach.tsv"  # relative to the problem folder, as at the 
 REF = {"thm": "Thm.", "prop": "Prop.", "cor": "Cor.", "lem": "Lemma", "rem": "Rem.", "ex": "Ex.", "sec": r"\S"}
 RESULTS = {"lem:square", "lem:translate", "lem:contraction", "thm:pds",  # printed in the Result environment (Section 2)
            "thm:turyn", "thm:selfconjvalue", "thm:descent", "thm:ma", "cor:macomb",  # Section 4
-           "thm:modq", "thm:wilbrink"}  # Section 5
+           "thm:modq", "thm:wilbrink",  # Section 5
+           "thm:fbound", "thm:kronecker", "thm:mcfarland", "thm:contracted", "thm:exempt", "thm:partial"}  # Section 6
 TIMEOUTS = "timeouts"
 OVERVIEW, KNOWN_COLS = "pprrrpp", "pppp"  # column kinds of the two tables
 NOT_IN_LEAN = "not in Lean"
@@ -37,8 +38,8 @@ KEY = re.compile(r"SDS\((\d+),(-?\d+),(-?\d+),\[([\d,]+)\]\)")
 EXAMPLE_CASE = re.compile(r"parameters \$\((\d+),(-?\d+),(-?\d+)\)\$ in \$([^$]*)\$")
 GROUP_FACTOR = re.compile(r"\\mathbb\{Z\}_\{?(\d+)\}?(?:\^\{?(\d+)\}?)?")
 LABEL = re.compile(r"\\label\{([^}]*)\}")
-LEAN_TEXT = ("preliminaries", "counting", "characters", "primeonce", "moved-from-s2", "results", "moved-to-appB", "technical")  # sections whose text may name a Lean name (lean_ok)
-LABEL_TEXT = ("preliminaries", "counting", "characters", "primeonce", "moved-from-s2", "results", "moved-to-appB", "technical", "constructions", "tables")  # sections whose labels a row may cite
+LEAN_TEXT = ("preliminaries", "counting", "characters", "primeonce", "descent", "moved-from-s2", "results", "moved-to-appB", "technical")  # sections whose text may name a Lean name (lean_ok)
+LABEL_TEXT = ("preliminaries", "counting", "characters", "primeonce", "descent", "moved-from-s2", "results", "moved-to-appB", "technical", "constructions", "tables")  # sections whose labels a row may cite
 
 
 @dataclass(frozen=True)
@@ -163,7 +164,7 @@ KNOWN = (
           ("mcfarland-thesis", "gordon", "tan"), ("IsSDS.exists_translate_fixed'",)),
     Known("integer form", "rem:mcfarland", r"Every $D\in\mathbb{Z}[G]$ with $DD^{(-1)}\equiv n\pmod G$.",
           ("mcfarland-thesis", "lander"), ("exists_translate_fixed_of_autocorr'",), indent=True),
-    Known("contracted form", None, r"The same for coset sums on $H$ with $\gcd(|H|,n) = 1$.",
+    Known("contracted form", "thm:contracted", r"The same for coset sums on $H$ with $\gcd(|H|,n) = 1$.",
           ("lander", "agz"), ("IsSDS.exists_translate_fixed_contract'",), ("C10", "C16"), indent=True),
     Known("Self-conjugate exemption", "thm:exempt",
           r"No condition at a self-conjugate $p$ dividing $n$ to an even power.",
@@ -374,9 +375,6 @@ Appendix~\ref{app:lean}.}
 
 # Labels of statements frame.md adds that the paper does not have yet; the rewrite creates them (until then \ref prints ??).
 PLANNED = {
-    "prop:forced": "C104 + C105, forced zeros (frame §6 (c))",
-    "thm:contracted": "C10, C16, the contracted multiplier theorem (frame §6 (b))",
-    "prop:splitsearch": "C106, the split search (frame §3, App. B.1)",
     "thm:doubling": "doubling, signed form of ALMNR 2006 (frame §8)",
     "thm:transfer": "the transfer theorem, F17 (frame §8)",
 }
@@ -433,8 +431,6 @@ FAMILIES = (
                  where=r"SDS\(243,242,161,"),
                crit("The $(256,246,182)$ case", "thm:twotorsion", r"$(256,246,182)$; a subgroup $\mathbb{Z}_2^4$",
                  ("TwoTorsionRows",), tests=(Test("The $(256,246,182)$ case"),)),
-               crit("Split search", "prop:splitsearch", r"an involution $p$: $D-D(\cdot+p)$ on a complement; a search",
-                 ("Z104",)),
            ),
            classical=(Item(r"Wallis and Whiteman's support condition for $\lambda = 0$", None, ("wallis-whiteman",)),),
            signed=(Item("support parity", "thm:parity"),),
@@ -564,6 +560,8 @@ FAMILIES = (
                crit("Orbit fibres", "prop:orbitfibres", r"$n = q^2$, $\gcd(v,q) = 1$; orbit fibres on an image chain", ("Z56",)),
                crit("Quadratic period pair", "thm:periodpair", r"$E\times\mathbb{Z}_r$, $3E = 0$, $r\in\{7,11\}$, $n = p\equiv1\pmod3$",
                  ("Z58",)),
+               crit("Split search", "prop:splitsearch", r"an involution $p$: $D-D(\cdot+p)$ on a complement; a search",
+                 ("Z104",)),
            ),
            classical=(Item("Schmidt's bound", "thm:fbound", ("schmidt-lnm",)),
                       Item("Kronecker descent", "thm:kronecker", ("arasu-ma98",)),
@@ -576,9 +574,9 @@ FAMILIES = (
                    Item("ramified multipliers", "thm:ramified", ("miller",))),
            new=(Item("unramified descent", "thm:unram"), Item("inertia", "thm:inertia"), Item("rule Q", "prop:ruleq"),
                 Item("forced zeros", "prop:forced")),
-           fails=(Item("Hall's First Multiplier Theorem", None, ("hall-ryser51",)),
-                  Item("Hall's Second Multiplier Theorem"), Item("the multiplier conjecture"),
-                  Item("Johnsen's theorem on $-1$", None, ("johnsen64",)))),
+           fails=(Item("Hall's First Multiplier Theorem", "ex:fmt", ("hall-ryser51",)),
+                  Item("Hall's Second Multiplier Theorem", "ex:smt"), Item("the multiplier conjecture", "ex:multconj"),
+                  Item("Johnsen's theorem on $-1$", "ex:johnsen", ("johnsen64",)))),
     Family(7, "Lines and channels",
            main=(
                crit("Line tomography", "thm:ils", r"a quotient $\mathbb{Z}_p^2$: one vector per line; a search",

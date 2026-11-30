@@ -1,6 +1,6 @@
 \section{Technical criteria}\label{app:technical}
 
-This appendix collects the criteria of Sections~\ref{sec:family3}, \ref{sec:family4}, \ref{sec:family5} and~\ref{sec:results} that are certificate templates,
+This appendix collects the criteria of Sections~\ref{sec:family3}, \ref{sec:family4}, \ref{sec:family5}, \ref{sec:family6} and~\ref{sec:results} that are certificate templates,
 that carry a hypothesis checked case by case, or that concern a single parameter set. The notation is that of these sections; the
 subsections follow its subsections. A statement of the form \emph{if no \dots\ exists, then $G$ has no signed difference
 set} is a test: the case file supplies the finite data, and Lean evaluates the test (Section~\ref{sec:method}). Where the
@@ -294,7 +294,7 @@ $(Nx-s)^2>NQ-s^2$ and $(Nx+s)^2>NQ-s^2$, then no signed difference set on $G$ wi
 $t'$, since by the identity in the proof some $h$ has $(Na(h)-s)^2\le NQ-s^2$. Together they settle \zrows{Z59} cases.
 
 \begin{proposition}[cross-link]\label{prop:crosslink} % C81
-Let $n = m^2$ with $m\ge1$ and $\gcd(v,n) = 1$, $M$ a set of integers as in Theorem~\ref{thm:mcfarland} with $t\in M$, $F = \mathrm{Fix}(t)$ of index $q'$,
+Let $n = m^2$ with $m\ge1$ and $\gcd(v,n) = 1$, $M$ a set of integers as in Result~\ref{thm:mcfarland} with $t\in M$, $F = \mathrm{Fix}(t)$ of index $q'$,
 $g$ an integer dividing the length of every $t$-orbit off $F$, and, for $G = \prod_i\mathbb{Z}_{m_i}$, $H_1,\dots,H_r$
 quotients $\prod_i\mathbb{Z}_{d_{ji}}$ ($d_{ji}\mid m_i$, each factor reduced modulo $d_{ji}$) of order at least $2$ and
 prime to $m$, on which every prime of $m$ is self-conjugate, with integers $g_j$ dividing the length of every $t$-orbit
@@ -312,7 +312,7 @@ Then $G$ has no signed difference set with parameters $(v,k,\lambda)$.
 \end{proposition}
 
 \begin{proof}
-By Theorem~\ref{thm:mcfarland} a translate of $D$ is fixed by every element of $M$. For a $t$-invariant set $C$, the set
+By Result~\ref{thm:mcfarland} a translate of $D$ is fixed by every element of $M$. For a $t$-invariant set $C$, the set
 $C\setminus F$ is a union of $t$-orbits, on each of which $D$ is constant; so $\sum_CD\equiv\sum_{C\cap F}D$ modulo every
 common divisor of their lengths. Applied to the cosets of $\ker(G\to H_j)$ that meet $F$, whose sums are rigid by
 Theorem~\ref{thm:rigid}, this gives~1; applied to $D$, $D^2$ and $x\mapsto D(x)D(x+y)$ on $G$ (the last
@@ -326,7 +326,7 @@ are in~\cite[Thms.~4.6, 4.10]{tan} and~\cite[\S2--4]{agz}.
 
 \begin{proposition}[orbit fibres]\label{prop:orbitfibres} % C67, C78
 Let $n = q^2$ with $q\ge1$ and $\gcd(v,q) = 1$, $s\ge0$ with $s^2 = k+\lambda(v-1)$, $M$ the integers of
-Theorem~\ref{thm:mcfarland}, and, for $G = \prod_i\mathbb{Z}_{m_i}$, quotients
+Result~\ref{thm:mcfarland}, and, for $G = \prod_i\mathbb{Z}_{m_i}$, quotients
 $G\to K = \prod_i\mathbb{Z}_{e_i}\to H = \prod_i\mathbb{Z}_{d_i}$ ($d_i\mid e_i\mid m_i$, each factor reduced) with $|H|\ge2$, fibres of size $c'$ over $K$ and every prime of $q$
 self-conjugate modulo $\exp H$. Let $H$ be partitioned into classes $O$, each made of images $th$ ($t\in M$) of a
 representative $h$. Split the fibre of $K$ over each representative into groups of points, and the points of $G$ over a
@@ -342,7 +342,7 @@ then $G$ has no signed difference set with parameters $(v,k,\lambda)$.
 \end{proposition}
 
 \begin{proof}
-By Theorem~\ref{thm:mcfarland} a translate of $D$ (or of $-D$, so that $\sum D = s\ge0$) is fixed by $M$, and by
+By Result~\ref{thm:mcfarland} a translate of $D$ (or of $-D$, so that $\sum D = s\ge0$) is fixed by $M$, and by
 Theorem~\ref{thm:rigid} its coset sums on $H$ are $b+\varepsilon q[h = h_0]$ with $h_0$ fixed by $M$. A multiplier maps the
 fibre over $h$ onto the fibre over $th$ and keeps its sum, its square sum on $K$ and its number of nonzero values, so these
 are constant on the classes; $D$ is constant on each block. The totals are Result~\ref{lem:contraction} on $K$ and the
@@ -350,7 +350,7 @@ definition of $k$.
 \end{proof}
 
 Lean computes the admissible values as bit sets and the totals by a knapsack over the classes. A second form,
-\lean{OrbitImage.not\_hasSDS\_of\_f2Row}, needs only $n>0$ prime to $v$ and one $t$ as in Theorem~\ref{thm:mcfarland}: on a
+\lean{OrbitImage.not\_hasSDS\_of\_f2Row}, needs only $n>0$ prime to $v$ and one $t$ as in Result~\ref{thm:mcfarland}: on a
 chain of quotients of this kind, each a quotient of the next, it searches the $t$-invariant coset sums with the conditions of
 Result~\ref{lem:contraction} whose values and weights are signed and unsigned sums of the sizes of the pieces into which the
 $t$-cycles of $G$ cut each coset, each level consistent with a surviving image of the level below; if no image survives the
@@ -366,7 +366,7 @@ $4$, or if $4p-rb>16|E|$ for every admissible $b$, then $G$ has no signed differ
 \end{theorem}
 
 \begin{proof}
-By Theorem~\ref{thm:mcfarland} a translate of a signed difference set $D$ is fixed by $p$, which acts trivially on $E$ and as
+By Result~\ref{thm:mcfarland} a translate of a signed difference set $D$ is fixed by $p$, which acts trivially on $E$ and as
 the quadratic residues on $\mathbb{Z}_r$; so $D(x,j)$ depends on $x$ and the quadratic class of $j$. Write $D_0,D_1,D_2$ for
 its values on $E\times\{0\}$, $E\times$(residues) and $E\times$(non-residues), and $z = 2D_0-D_1-D_2$, $y = D_1-D_2$ on
 $E$. We show that for every character $\psi$ of $E$, with norms $\mathrm N$ in $\mathbb{Z}[\omega]$,
@@ -397,7 +397,7 @@ Theorem~\ref{thm:confinement} applies and $p(p-1)\,n\le (u/p)(p^2-1)$.
 
 \begin{proof}
 On the level $g$ the characters $\chi_z$ with $\gcd(z,w) = g$ are those of order $u/g$ of the contraction to
-$\mathbb{Z}_{u/g}$; $\sigma_t$ fixes the ideal of each value, and Kronecker descent, as in Theorem~\ref{thm:kronecker}, gives
+$\mathbb{Z}_{u/g}$; $\sigma_t$ fixes the ideal of each value, and Kronecker descent, as in Result~\ref{thm:kronecker}, gives
 the root of unity, which has order dividing $p$ because $t^p\equiv1\pmod u$.
 \end{proof}
 
@@ -423,7 +423,7 @@ $(p-1)n\le4(p-1)w$.
 
 The levels' signs are where the hypothesis $\gcd(p-1,2w) = 2$ enters: on a class $z\equiv z_V\pmod w$ with $4z_V = 0$, a sign
 $-1$ would give $n = p(A^2+B^2)$, so for $n/p\equiv3\pmod4$ every sign is $+1$; the shifts are then equal by the integrality
-of $E$, checked per case. For $n$ a power of $p$ the $t$-fixed translate is Theorem~B of Remark~\ref{rem:leungschmidt}; the
+of $E$, checked per case. For $n$ a power of $p$ the $t$-fixed translate is Theorem~B of Remark~\ref{rem:leungschmidtAB}; the
 bound and the sign step are ours.
 
 \subsection{Lines on a non-cyclic Sylow subgroup}
@@ -580,7 +580,7 @@ misses a condition~3. The multiplier is Tan's~\cite[Thm.~3.4]{tan}; the test is 
 
 In the following, $G\to H$ is a surjection, $\lambda\ge0$, $n>0$ and $\gcd(|H|,n) = 1$, $t$ is an integer prime to $|H|$
 with $t\equiv p^{f_p}\pmod{\exp H}$ for every prime $p\mid n$ (a multiplier of the coset sums on $H$ in the sense of
-Theorem~\ref{thm:mcfarland}), and for integers $c',k',\lambda',s'$ a list is \emph{complete for} $(c',k',\lambda',s')$ if it
+Result~\ref{thm:mcfarland}), and for integers $c',k',\lambda',s'$ a list is \emph{complete for} $(c',k',\lambda',s')$ if it
 contains every $t$-invariant $b\colon H\to\mathbb{Z}$ with $|b|\le c'$, $\sum b = s'$, autocorrelation
 $(k'-\lambda')[g=0]+\lambda'c'$, $\sum_h|b(h)|\le k'\le\sum_h\bar m(b(h))$ and $k'-\sum_h|b(h)|$ even, with $\bar m$ as in
 Proposition~\ref{prop:marked} for $c'$. Lean checks
@@ -596,7 +596,7 @@ with parameters $(v,k,\lambda)$.
 
 \begin{proof}
 The fibre of $h$ is $\{x,x+u\}$, the contraction is $P(h) = D(x)+D(x+u)$ and the channel is $X(h) = \pm(D(x)-D(x+u))$; so
-$\{D(x),D(x+u)\} = \{(P\pm X)/2\}$, and the fibre holds $\max(|P|,|X|)$ nonzero values. Theorem~\ref{thm:mcfarland} and
+$\{D(x),D(x+u)\} = \{(P\pm X)/2\}$, and the fibre holds $\max(|P|,|X|)$ nonzero values. Result~\ref{thm:mcfarland} and
 Theorem~\ref{thm:tan} put translates of $P$ and $X$ in the lists.
 \end{proof}
 
@@ -624,7 +624,7 @@ $\sigma = (-1)^y$ and the $X_\tau$ read at $y\bmod w$, has both numbers $X_0+\si
 \end{proposition}
 
 Both are~\eqref{eq:join} with $E = \mathbb{Z}_2^2$ and $\mathbb{Z}_2^3$, where $|E|\,a(e,h)$ is a multiple of $|E|$ with
-$|a|\le c$; the channels lie in the lists by Theorems~\ref{thm:mcfarland} and~\ref{thm:tan}. For the kernel $\mathbb{Z}_4$
+$|a|\le c$; the channels lie in the lists by Result~\ref{thm:mcfarland} and Theorem~\ref{thm:tan}. For the kernel $\mathbb{Z}_4$
 see Tan~\cite[Thm.~4.3]{tan26}.
 
 \begin{proposition}[the halved join]\label{prop:halvedjoin} % C98
@@ -642,7 +642,7 @@ set.
 \begin{proof}
 Result~\ref{thm:ma} holds for the coset sums and for the twisted coset sums, which makes both contractions to $\bar H$
 even. $Z^1\pm Z^\epsilon$ are the sums of $D$ over the two halves $\epsilon = 0$, $\epsilon = 1$ of a fibre of size $2c$. The
-integer form of Theorem~\ref{thm:mcfarland} fixes a translate of each by $q$.
+integer form of Result~\ref{thm:mcfarland} fixes a translate of each by $q$.
 \end{proof}
 
 \begin{proposition}[the odd-fibre split]\label{prop:oddfibre} % C99
@@ -668,7 +668,7 @@ $\sum_jZ(x,j) = \beta+q[x=0]$ for all $x\in U$, $j\in\mathbb{Z}_r$.
 \end{proposition}
 
 \begin{proof}
-The integer form of Theorem~\ref{thm:mcfarland} fixes a translate by $q$, and Theorem~\ref{thm:rigid} gives the rigid
+The integer form of Result~\ref{thm:mcfarland} fixes a translate by $q$, and Theorem~\ref{thm:rigid} gives the rigid
 contraction to $U$; its point $h$ is fixed by $q$, which acts as $-1$, so $h = -h$, and we centre at $h$. Applying the
 multiplier $e$ times, $q^e$ acts as $-1$ on $U$ and trivially on $\mathbb{Z}_r$, which gives the symmetry.
 \end{proof}
@@ -692,7 +692,7 @@ $\beta' = (\sigma'R-e'R)/p$ and $c = |Q|$, then every fibre $\{(0,x),(1,x)\}$ ha
 
 \begin{proof}
 By Theorem~\ref{thm:rigid} both images on $P$ are rigid, $X^P = \beta+eR[h]$ and $W^P = \beta'+e'R[g]$.
-Theorem~\ref{thm:mcfarland} fixes translates of $X$ and $W$; on $P$ this pins $h$ and $g$, and the parity of $W$ is periodic
+Result~\ref{thm:mcfarland} fixes translates of $X$ and $W$; on $P$ this pins $h$ and $g$, and the parity of $W$ is periodic
 along $d = (1-t)(b_X-b_W)$. If $h\neq g$, the image of $d$ in $P$ generates $P$, so the parity of $W$ is constant on the
 cosets of $Q$; $W^Q$ is even by Result~\ref{thm:turyn}, and $|P|$ is odd, so every fibre is even. If $h = g$, the two values
 at the spike, $(X^P\pm W^P)/2$, are the sums of $D$ over the two halves of a fibre of $P$, of size $|Q|$ each, so
@@ -714,14 +714,14 @@ $\sum_hc_{i,j}(h)\,a(h)\equiv0\pmod q$ with integer coefficients. If for every c
 $\psi_1$ may be fixed) no integer vector $a$ on $H$ with $\sum_ha(h) = s$ satisfies the chosen congruences together with
 the conditions of Result~\ref{lem:contraction}, then $G$ has no signed difference set with parameters $(v,k,\lambda)$; when
 $H = G$ is cyclic and $\gcd(v,n) = 1$, $a$ may in addition be taken fixed by an integer $t$ as in
-Theorem~\ref{thm:mcfarland}.
+Result~\ref{thm:mcfarland}.
 \end{proposition}
 
 \begin{proof}
 Result~\ref{thm:modq} for the coset sums on $H$, which satisfy $aa^{(-1)} = n+\lambda cH$; in a field one of the two
 factors vanishes, and $\psi(a) = 0$ implies $\psi^q(a) = \psi(a)^q = 0$. Replacing $D$ by $-D$, by $x\mapsto D(-x)$ (which
 exchanges $\psi_1(a)$ and $\psi_1^{-1}(a)$) and, in the cyclic case, first by a translate fixed by $t$
-(Theorem~\ref{thm:mcfarland}) gives a signed difference set with the same parameters and $\sum_ha(h) = s$, the chosen
+(Result~\ref{thm:mcfarland}) gives a signed difference set with the same parameters and $\sum_ha(h) = s$, the chosen
 alternative for $\psi_1$ and $a$ fixed by $t$.
 \end{proof}
 
