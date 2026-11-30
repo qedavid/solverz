@@ -760,7 +760,7 @@ def reach_table_all(ours: list[dict], rows: list[dict], reach: dict[str, dict], 
     head = r"Criterion & Hypothesis & Settled & Credited & Reach & Only it & Example & Lean name\\"
     cols = r"@{}p{0.15\textwidth}p{0.21\textwidth}rrrrp{0.15\textwidth}p{0.17\textwidth}@{}"
     legend = (r"""Settled: the cases whose Lean certificate is this criterion's. Credited: the cases the sieve of
-Section~\ref{sec:census} gives it, each case we settle counted once, for the first family in section order that settles it
+Section~\ref{sec:settling} gives it, each case we settle counted once, for the first family in section order that settles it
 and there for the criterion of its certificate or, if the family is an earlier one, for the first criterion whose test
 rules it out; in bold, the family's total. Reach: the cases without a set that its test alone rules out; Only it: those
 that no other test of the table rules out; both computed, not checked in Lean; """ + NO_TEST + r""": no test that runs on

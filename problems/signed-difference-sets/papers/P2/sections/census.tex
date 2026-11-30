@@ -1,93 +1,144 @@
-% Section 9 (frame.md; rewrite step C8; plan drafts/s9-outline.md with decisions D1-D12). Replaces tables.tex and open.tex.
+% Section 9 (frame.md, note "§9 restructure"; built at step C8, drafts/c8-log.md; restructured, drafts/c8b-log.md).
 % Every number is a macro: numbers.py, sieve.py, census.py (build/census.tex, tab-smallest-open.tex), opencases.py
 % (build/numbers_open.tex), existence.py, data/crosstables/crosstables.py (\xt{...}).
 % Labels sec:tables and sec:open are kept for the introduction until C11 rewrites it.
-\section{Census and open cases}\label{sec:census}\label{sec:tables}
+\section{The status of Gordon's table}\label{sec:census}\label{sec:tables}
 
-We now apply the criteria and constructions of Sections~\ref{sec:family3}--\ref{sec:family8} to Gordon's table.
-Section~\ref{sec:census-table} counts what they settle, family by family, lists the corrections to the table and
-compares our results with every other public source we know. Section~\ref{sec:open} describes the cases that remain
-open, and Section~\ref{sec:beyond} applies the criteria to other tables.
+This section reports where Gordon's table stands. Section~\ref{sec:gordon-table} describes the table and the cases this
+paper starts from, and Section~\ref{sec:settling} shows how the criteria and constructions of
+Sections~\ref{sec:family3}--\ref{sec:family8} settle them, family by family. Section~\ref{sec:sources} gives the
+corrections to the table and its state across every public source we know. Section~\ref{sec:open} describes the cases
+that remain open, and Section~\ref{sec:dscw} applies the criteria to tables of difference sets and weighing matrices.
 
-\subsection{The census}\label{sec:census-table}
+\subsection{Gordon's table}\label{sec:gordon-table}
 
-\subsubsection*{Gordon's table}
-Signed difference sets were introduced by Gordon~\cite{gordon}, whose La Jolla Signed Difference Set
+Signed difference sets were introduced by Gordon~\cite{gordon}; they contain the difference sets and the group-developed
+weighing matrices (Section~\ref{sec:beside}). His La Jolla Signed Difference Set
 Repository~\cite{gordon-db} records, for each parameter set $(v,k,\lambda)$ in its range and each abelian group of
-order $v$, that a signed difference set exists, that none exists, or that the question is open. A \emph{case} is a
+order $v$, that a signed difference set exists, that none exists, or that the question is open. We call it
+\emph{Gordon's table}, or the table. A \emph{case} is a
 parameter set together with one group, given by its invariant factors; all counts in this paper are counts of cases, not
-of parameter sets. We count from version~1.2 of the repository (file \texttt{sds.json} at commit \texttt{e3bf810},
+of parameter sets.
+
+We count from version~1.2 of the repository (file \texttt{sds.json} at commit \texttt{e3bf810},
 24 April 2026). It has \tableRows{} cases with $\tableVmin\le v\le\tableVmax$ and $\lambda$ between \tableLamMin{} and
 \tableLamMax; \sourceOpen{} of them are listed as open and \sourceNo{} as having no signed difference set, and the
 others have one. He and Wu~\cite{he-wu} settled \heWuSettled{} of the open cases with four general obstructions and three
 constructions (the count is ours: the cases of version~1.2 that their results decide). This leaves \openAfterHeWu{}
 cases, which we call \emph{open after He and Wu}; they are the cases this paper starts from. Version~2.0 of the
 repository (commit \texttt{0363d5b}, 12 November 2026)~\cite{gordon-db-0363d5b} includes He and Wu's results and
-Gordon's own searches and constructions, and lists \gordonVtwoOpen{} cases as open.
+Gordon's own searches and constructions, and lists \gordonVtwoOpen{} cases as open; Section~\ref{sec:sources} compares
+it with our results.
 
 Three normalizations are used throughout. We take $s = \sum_xD(x)\ge0$, replacing $D$ by $-D$; we may replace $D$ by a
 translate (Result~\ref{lem:translate}); and a group is given by its invariant factors, so that the group
 $\mathbb{Z}_5\times\mathbb{Z}_{95}$ of version~1.2 and the group $\mathbb{Z}_5^2\times\mathbb{Z}_{19}$ of version~2.0
 are the same case. How a case becomes a Lean statement is described in Section~\ref{sec:method}.
 
-\subsubsection*{How to attack a case}
-Each case that we settle is credited once, to the first method family, in the order of the sections, that settles it:
+\subsection{Settling the cases}\label{sec:settling}
+
+Sections~\ref{sec:family3}--\ref{sec:family8} say, after each result, how many cases it settles. Here we put the
+families in one order and count each case once. A case that we settle is credited to the first method family, in the
+order of the sections, that settles it:
 a family settles a case if the Lean certificate of the case belongs to it, or if the complete test of one of its
 criteria rules the case out. The direct searches of Appendix~\ref{app:data} come after Section~\ref{sec:family7}, and a
-case with a set goes to Section~\ref{sec:family8}. Figure~\ref{fig:sieve} shows the result. It can be read as a procedure
-for a given case $(v,k,\lambda)$ in $G$, with $n = k-\lambda$: the tests are ordered from cheap to expensive, and one
-stops at the first that decides. For each family we give the cases credited to it, its \emph{reach} (the cases we
-settle that it settles wherever it stands in the order) and the cases that no other family reaches.
+case with a set goes to Section~\ref{sec:family8}. The order is from cheap to expensive, so it is also a procedure for a
+given case $(v,k,\lambda)$ in $G$, with $n = k-\lambda$: run the tests in this order and stop at the first that decides.
 
 \begin{enumerate}
 \item \emph{Counting} (Section~\ref{sec:family3}). The tests use only the parameters and the number of zeros: the
-  support parity for $v$ odd and $\lambda$ even, and the complement bounds for large $s$. Credited: \sieveCounting;
-  reach \sieveReachCounting; only this family: \sieveOnlyCounting.
+  support parity for $v$ odd and $\lambda$ even, and the complement bounds for large $s$.
 \item \emph{Characters and self-conjugacy} (Section~\ref{sec:family4}). One looks for a quotient $H$ of $G$ and a prime
   $p$ with $p^2\mid n$ that is self-conjugate modulo $\exp H$ (Turyn's congruence and the box), for a cyclic Sylow
   $p$-subgroup (Ma's lemma, halving), or for a quotient that is a $p$-group. The tests are arithmetic on the coset
-  sums, at most a short search. Credited: \sieveCharacters; reach \sieveReachCharacters; only this family:
-  \sieveOnlyCharacters.
+  sums, at most a short search.
 \item \emph{A prime dividing $n$ once} (Section~\ref{sec:family5}). Here the tests of the previous step say nothing;
-  Wilbrink's theorem and the slice lemma with its rules apply. Credited: \sievePrimeOnce; reach \sieveReachPrimeOnce;
-  only this family: \sieveOnlyPrimeOnce.
+  Wilbrink's theorem and the slice lemma with its rules apply.
 \item \emph{Field descent and multipliers} (Section~\ref{sec:family6}). Field descent bounds $n$ on a cyclic
   quotient; where $\gcd(v,n) = 1$, or $\gcd(|H|,n) = 1$ on a quotient $H$, a multiplier theorem fixes a translate, and a
-  search over the orbits of the multipliers decides. These are the most expensive of the general tests. Credited:
-  \sieveDescent; reach \sieveReachDescent; only this family: \sieveOnlyDescent.
+  search over the orbits of the multipliers decides. These are the most expensive of the general tests.
 \item \emph{Lines and channels} (Section~\ref{sec:family7}). On a quotient $\mathbb{Z}_p^2$ the contractions to the
   $p+1$ lines must fit together; on a quotient $\mathbb{Z}_p\times\mathbb{Z}_r$ the channels must. Most of these tests
-  are searches. Credited: \sieveLines; reach \sieveReachLines; only this family: \sieveOnlyLines.
+  are searches.
 \item \emph{Direct search} (Appendix~\ref{app:data}). Exhaustion, or a contraction followed by a lift coset by coset,
-  is feasible only for the smallest groups. Credited: \sieveSearch; reach \sieveReachSearch.
+  is feasible only for the smallest groups.
 \item \emph{Constructions} (Section~\ref{sec:family8}). If nothing excludes the case, one looks for a set: by a
   transfer from another group, from partial or relative difference sets, by doubling, or by a search with a prescribed
-  group of multipliers. Lean checks a set directly. Credited: \sieveConstructions.
+  group of multipliers. Lean checks a set directly.
 \end{enumerate}
+
+Figure~\ref{fig:sieve} shows the cases credited to each step. Table~\ref{tab:overlap} adds what the order hides: the
+\emph{reach} of a family (the cases we settle that it settles wherever it stands in the order), the part of its reach
+that is credited to an earlier family, and the cases that no other family reaches.
 
 \input{figures/sieve}
 
+\begin{table}[ht]\small
+\caption{The families in the order of the sieve. Credited: the cases of Figure~\ref{fig:sieve}. Reach: the cases we
+settle that the family settles wherever it stands. Earlier: the part of the reach credited to an earlier family. Only
+it: the cases no other family reaches. Computed, not checked in Lean.}\label{tab:overlap}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Family & Credited & Reach & Earlier & Only it\\
+\midrule
+Counting (Section~\ref{sec:family3}) & \sieveCounting & \sieveReachCounting & \sieveEarlierCounting & \sieveOnlyCounting\\
+Characters and self-conjugacy (Section~\ref{sec:family4}) & \sieveCharacters & \sieveReachCharacters & \sieveEarlierCharacters & \sieveOnlyCharacters\\
+A prime dividing $n$ once (Section~\ref{sec:family5}) & \sievePrimeOnce & \sieveReachPrimeOnce & \sieveEarlierPrimeOnce & \sieveOnlyPrimeOnce\\
+Field descent and multipliers (Section~\ref{sec:family6}) & \sieveDescent & \sieveReachDescent & \sieveEarlierDescent & \sieveOnlyDescent\\
+Lines and channels (Section~\ref{sec:family7}) & \sieveLines & \sieveReachLines & \sieveEarlierLines & \sieveOnlyLines\\
+Direct search (Appendix~\ref{app:data}) & \sieveSearch & \sieveReachSearch & \sieveEarlierSearch & \sieveOnlySearch\\
+Constructions (Section~\ref{sec:family8}) & \sieveConstructions & \sieveReachConstructions & \sieveEarlierConstructions & \sieveOnlyConstructions\\
+\midrule
+All & \ourRows & & & \sieveOnlyOne\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsubsection*{How much the families overlap}
+The families overlap little. Of the \ourRows{} cases we settle, \sieveOnlyOne{} are reached by one family only and
+\sieveSeveral{} by more than one, \sieveThree{} of these by three and none by more. The largest overlap is between
+characters and descent (\sieveBothCharactersDescent{} cases), followed by a prime dividing $n$ once and descent
+(\sieveBothPrimeOnceDescent) and by counting and characters (\sieveBothCountingCharacters). So the order decides the
+credit of few cases: field descent and multipliers lose \sieveEarlierDescent{} cases of their reach to earlier families,
+and no other family loses more than \sieveEarlierCharacters. The reach counts complete tests and certificates: a
+criterion that is a search with no test that runs on the whole table reaches only the cases of its certificates, so the
+overlap is a lower bound.
+
 Of the \ourNone{} cases without a set, \sieveByScan{} are credited through a complete test, \sieveScanEarlier{} of them
 in a family before that of their Lean certificate, and \sieveLeanOnly{} through their certificate alone, in
-\sieveLeanUntested{} of these because the criterion is a search with no test that runs on the whole table. Of the
-\ourRows{} cases we settle, \sieveOnlyOne{} are reached by one family only. A case's Lean theorem is always that of
+\sieveLeanUntested{} of these because the criterion is such a search. A case's Lean theorem is always that of
 its own certificate; the credit and the reach are computed and not checked in Lean. Each test reproduces every case that
-its criterion settles in Lean, with one exception marked in the table, and rules out none of the \tableExists{} cases
+its criterion settles in Lean, with one exception marked in Table~\ref{tab:reach}, and rules out none of the
+\tableExists{} cases
 that have a signed difference set. Table~\ref{tab:reach} in Appendix~\ref{app:reach} lists every criterion with the
 cases it settles, the cases credited to it, and its reach. One search has its row in Section~\ref{sec:family6} there:
 on cyclic groups, Baumert's spectral method~\cite{baumert} decides existence level by level over the divisors of $v$;
-we use it as a search (Appendix~\ref{app:searches}), and Lean checks its certificate in \zrows{Z76} cases. What passes
-every test is an open case; Section~\ref{sec:open} describes them.
+we use it as a search (Appendix~\ref{app:searches}), and Lean checks its certificate in \zrows{Z76} cases.
 
 \subsubsection*{The flow}
 Of the \openAfterHeWu{} cases open after He and Wu we settle \ourRows{} (\ourShare\%), each by a Lean theorem:
 \ourNone{} have no signed difference set and \ourExists{} have one. For part of these cases an earlier public answer
 exists; Table~\ref{tab:state} says for how many. Of the other \sieveLeftConstructions{} cases, \sieveElsewhere{} are
 decided elsewhere and \stillOpen{} remain open. The \sieveElsewhere{} consist of \correctionsOpen{} cases settled by
-published results, the corrections below; \gordonFirst{} cases decided first in version~2.0 of Gordon's repository, which
+published results, the corrections of Section~\ref{sec:sources}; \gordonFirst{} cases decided first in version~2.0 of Gordon's repository, which
 Lean checks here as well; \ifJohnsonCertified{\gordonOwn{} cases decided there by Gordon's character searches only; and
 \johnsonCertified{} cases for which Johnson's dataset~\cite{johnson-sds} gives a set, checked in Lean by us}{and
 \gordonOwn{} cases decided there by Gordon's character searches only}. We count none of them as ours.
+What passes every test is an open case; Section~\ref{sec:open} describes them.
+
+\subsubsection*{Which tests to run first}
+On a new case the counting and character tests come first: they are arithmetic on the parameters and on quotients, and
+they are credited with \sieveCheapShare\% of the cases we settle. The orbit searches of
+Section~\ref{sec:family6} have the second largest reach but cost the most, and \sieveEarlierDescent{} cases of that
+reach fall to cheaper tests, so they should run only on what the cheaper tests leave. The two small families are not to
+be skipped where their hypotheses hold, a prime dividing $n$ once or a quotient $\mathbb{Z}_p^2$ or
+$\mathbb{Z}_p\times\mathbb{Z}_r$: of the \sieveReachPrimeOnce{} and \sieveReachLines{} cases they reach, no other family
+reaches \sieveOnlyPrimeOnce{} and \sieveOnlyLines.
+
+\subsection{Other sources and corrections}\label{sec:sources}
+
+We compare the table and our results with the published literature and with every other public source we know that
+decides cases.
 
 \subsubsection*{Corrections}\label{sec:corrections}
 Published results settle \correctionsOpen{} cases that version~1.2 of~\cite{gordon-db} lists as open
@@ -136,16 +187,14 @@ multiplier searches and, for \exGordonSinger{} of them, by projections of Singer
 every case. We credit these to his forthcoming paper~\cite{gordon-26}, found independently of ours, and keep them in our
 count, as our sets and their Lean checks stand. Of the \exTriplesNew{} parameter sets for which only our groups have a
 set (Section~\ref{sec:setsfound}), the update has a set for \exTriplesNewGordon{}. It also lists a cyclic $(120,51,2)$
-set before we found one; that case is Gordon's, one of the \gordonFirst{} above, and we do not count it. In all,
+set before we found one; that case is Gordon's, one of the \gordonFirst{} of Section~\ref{sec:settling}, and we do not count it. In all,
 version~2.0 decides \gordonVtwoDecidedAfterHeWu{} of the cases open after He and Wu.
 
 \subsubsection*{The state of the table}\label{sec:state}
 Table~\ref{tab:state} compares the public sources we know that decide cases of the table: for each, how many of the
 \sourceOpen{} cases open in version~1.2 it decides, how many of these are cases we settle, how many are cases open
 here, on what evidence it rests, and for how many of the cases we settle it is the first public record of the answer
-that we know. Two of the sources are AI-generated preprints, as they state~\cite{proofxiv-a,proofxiv-b}, and Johnson's
-dataset was produced by AI systems, as the deposit states~\cite{johnson-sds}. On every case that a source and our
-records both decide, the two agree.
+that we know. All dates are of 2026. On every case that a source and our records both decide, the two agree.
 
 \begin{table}[ht]\footnotesize
 \caption{The public sources that decide cases of Gordon's table. Decides: of the \sourceOpen{} cases open in
@@ -179,38 +228,48 @@ Johnson~\cite{johnson-sds} & 25 Nov & \johnsonDecides & \johnsonOverlap & \johns
 \end{tabular}
 \end{table}
 
-All dates are of 2026; Johnson's dataset has a second version of 29 November. For \oursFirstPaper{} further cases that we settle, this paper is the first public record, and
-\stateOnlyOurs{} of our cases are decided in no other source. The earlier answers are these. Masselot's
-census~\cite{masselot} decides all \masselotDecides{} cases of order at most $36$ that were open in version~1.2,
-\masselotExists{} with a set and \masselotNone{} by exhaustive search, SAT proofs and character tests; \masselotOverlap{} of them are
-cases we settle, and \masselotHeWu{} are cases that He and Wu's preprint settles as well. Gokanakonda~\cite{gokanakonda}
-proves a coefficient congruence~\cite[Thm.~3.1]{gokanakonda} (see Section~\ref{sec:family4}) and gives certificates for
-it; \gokanakondaCertOurs{} of them are cases we settle, which our census credits to Result~\ref{thm:turyn}
+Masselot~\cite{masselot} decides all \masselotDecides{} cases of order at most $36$ that were open in version~1.2,
+\masselotExists{} with a set and \masselotNone{} by exhaustive search, SAT proofs and character tests; He and Wu's
+preprint settles \masselotHeWu{} of them as well. Gokanakonda~\cite{gokanakonda} proves a coefficient
+congruence~\cite[Thm.~3.1]{gokanakonda} (see Section~\ref{sec:family4}) and gives certificates for it;
+\gokanakondaCertOurs{} of them are cases we settle, which the sieve credits to Result~\ref{thm:turyn}
 (\gokanakondaTuryn), Proposition~\ref{prop:box} (\gokanakondaBox), Theorem~\ref{thm:parity} (\gokanakondaParity) and
-Theorem~\ref{thm:complement} (\gokanakondaComplement). The repository of 4ndrxxs~\cite{4ndrxxs} contains Lean proofs
-for the case $p\mid v$, $p\,\|\,n$, $n/p\le 30$ (Section~\ref{sec:slice}). Johnson's
-dataset~\cite{johnson-sds} (version~1.0 of 25 November, version~1.1 of 29 November) treats the \johnsonRows{} cases open
-in version~2.0 and decides \johnsonDecides{} of them. It agrees with our records in all \johnsonCommon{} cases that
-both decide: \johnsonAgreeNone{} without and \johnsonAgreeSet{} with a set. It leaves open
-\johnsonWeDecideTheyOpen{} cases that we settle, and for \johnsonOurOpenExists{} cases open here it gives a set. An
+Theorem~\ref{thm:complement} (\gokanakondaComplement). The two preprints~\cite{proofxiv-a,proofxiv-b} are AI-generated,
+as they state. Johnson's dataset~\cite{johnson-sds} (version~1.0 of 25 November, version~1.1 of 29 November), produced by
+AI systems, as the deposit states, treats the \johnsonRows{} cases open in version~2.0 and decides \johnsonDecides{} of
+them, \johnsonClaim{} by a verdict that is claimed with no public evidence. It agrees with our records in all
+\johnsonCommon{} cases that both decide (\johnsonAgreeNone{} without and \johnsonAgreeSet{} with a set), leaves open
+\johnsonWeDecideTheyOpen{} cases that we settle, and gives a set for \johnsonOurOpenExists{} cases open here. An
 independent program of ours confirms each of its \johnsonSetVerified{} sets;
 \ifJohnsonCertified{Lean checks \johnsonCertified{} of them here, as Johnson's sets, and these are the cases of the
-flow above}{they are not yet checked in Lean here, so these cases stay in our open count}.
+flow in Section~\ref{sec:settling}}{they are not yet checked in Lean here, so these cases stay in our open count}. The
+repository of 4ndrxxs~\cite{4ndrxxs} contains Lean proofs for the case $p\mid v$, $p\,\|\,n$, $n/p\le 30$
+(Section~\ref{sec:slice}).
 
-The \stillOpen{} cases open here divide, by the strongest evidence that any other source offers, as follows: for
+\subsubsection*{Who was first}
+For \oursFirst{} of the \ourRows{} cases we settle, our repository is the first public record of the answer that we
+know, and for \oursFirstPaper{} further cases this paper is. For the other cases an earlier public answer exists; the
+last column of Table~\ref{tab:state} says in which source. \stateOnlyOurs{} of our cases are decided in no other
+source.
+
+\subsubsection*{The data file}
+The status of
+every case, its Lean theorem, the family and criterion the sieve credits, the verdict and evidence of each source and
+the first public record are in the data file accompanying this paper (\texttt{cases.tsv}).
+
+\subsection{The open cases}\label{sec:open}
+
+After this paper \stillOpen{} cases remain open, with \openTriples{} parameter sets. By the rule of this paper a case is
+settled only when Lean has checked it, so all of them are open here, whatever other sources say. By the strongest
+evidence that any other source offers, they divide as follows: for
 \openClaimSetVerified{} a set, which a program of ours confirms; for \openClaimLean{} a Lean proof of nonexistence that
 we have not compiled (\johnsonOurOpenLean{} in Johnson's dataset, \fourndrxxsOurOpen{} in the repository of 4ndrxxs);
 for \openClaimReplay{} a script that recomputes the case, which we have not run; for \openClaimSketch{} a sketched
 criterion; for \openClaimClaim{} a verdict that is claimed with no public evidence; and \unionOpen{} cases
 (\unionOpenTriples{} parameter sets) are open in every source we know. The smallest of these is \unionOpenSmallest;
-all \openBelowUnionMin{} cases open here with $v<\unionOpenMinV$ are claimed as decided in~\cite{johnson-sds}. By the
-rule of this paper a case is settled only when Lean has checked it, so all \stillOpen{} are open here. The status of
-every case, its Lean theorem, the family and criterion our census credits, the verdict and evidence of each source and
-the first public record are in the data file accompanying this paper (\texttt{cases.tsv}).
+all \openBelowUnionMin{} cases open here with $v<\unionOpenMinV$ are claimed as decided in~\cite{johnson-sds}.
 
-\subsection{The open cases}\label{sec:open}
-
-After this paper \stillOpen{} cases remain open, with \openTriples{} parameter sets. All have $v\le\openVmax$; by order
+All open cases have $v\le\openVmax$; by order
 they are distributed as follows.
 
 \begin{center}\small
@@ -422,51 +481,9 @@ for signed difference sets are ours. The \sevenFortyNineCases{} cases stay open 
 \cite{johnson-sds} claims all \sevenFortyNineJohnsonClaim{} as excluded, with no public evidence.
 \end{remark}
 
-\subsubsection*{Open problems}\label{sec:open-problems}
-\begin{enumerate}
-\item \emph{The cases $(243,177,96)$.} Among the seven groups of order $243$, $\mathbb{Z}_3^5$ and
-  $\mathbb{Z}_3^3\times\mathbb{Z}_9$ have a signed difference set with these parameters (the second was first posted
-  in~\cite{johnson-sds}), $\mathbb{Z}_3\times\mathbb{Z}_{81}$ and $\mathbb{Z}_{243}$ have none (Result~\ref{thm:ma}), and
-  the \twinsCases{} groups $\mathbb{Z}_3^2\times\mathbb{Z}_{27}$, $\mathbb{Z}_3\times\mathbb{Z}_9^2$ and
-  $\mathbb{Z}_9\times\mathbb{Z}_{27}$ are open. For the parameters $(243,121,40)$ the corresponding cases have sets built
-  from three pieces on a subgroup of index $3$ (Example~\ref{ex:twins}). For $(243,177,96)$ our search (an integer
-  program solved with HiGHS) found no building set of this kind on $\mathbb{Z}_9^2$ or on
-  $\mathbb{Z}_3^2\times\mathbb{Z}_9$, but we have no proof that none exists. Johnson's dataset claims
-  \twinsJohnsonClaim{} of the \twinsCases{} cases as excluded, with no public evidence; \twinsUnionOpen{} is open in
-  every source.
-\item \emph{Lander's conjecture at $p = 2$.} Leung, Ma and Schmidt~\cite[Thm.~1.3]{lms10} prove Lander's conjecture for
-  difference sets of order $n = 2^a$ up to two families; the first is $v\equiv\lambda\equiv2\pmod4$, $n = 4^t$,
-  $t\ge3$, in a group $\mathbb{Z}_2\times V$. We know no later progress (searched 28 and 30 November 2026). The spike
-  rule (Proposition~\ref{prop:spike}) concludes, under a hypothesis on signs, that every fibre
-  $\{(0,x),(1,x)\}$ of $\mathbb{Z}_2\times V$ has even weight. If this conclusion holds for every difference set $D$ of
-  the family, then the contraction $X$ of $D$ to $V$ is even, so $D(0,x) = D(1,x)$ for all $x$, the twist
-  $W(x) = D(0,x)-D(1,x)$ vanishes, and $WW^{(-1)} = n$ fails: the family is empty (proved on paper). Is the
-  conclusion true without the hypothesis on signs?
-\item \emph{Ma and Schmidt's lemma for signed difference sets.} For a non-cyclic Sylow $p$-subgroup, the lemma of Ma
-  and Schmidt~\cite[Lemma~3.2]{ma-schmidt} needs $D\ge0$. Does its conclusion hold for signed difference sets? The
-  $(9,8,-1)$ set of Example~\ref{ex:ma-noncyclic} has the form it asserts (Remark~\ref{rem:ma-noncyclic}).
-\item \emph{Johnson's multiplier theorem.} The ``Theorem~A'' of~\cite{johnson-sds} (Section~\ref{sec:multipliers}) is
-  stated there with an informal proof and is not checked in Lean. On the parameters alone it gives multipliers beyond
-  those of Section~\ref{sec:family6} in \theoremACases{} cases open here; whether they exclude any of them we have not
-  tested. A Lean proof and these tests are open work. The dataset claims all \theoremACases{} as excluded,
-  \theoremAJohnsonReplay{} with a script that recomputes the case and \theoremAJohnsonClaim{} with no public evidence.
-\item \emph{The Lean proofs of 4ndrxxs.} The repository~\cite{4ndrxxs} excludes \fourndrxxsOurOpen{} cases open here by
-  Lean proofs written for a later version of Lean and Mathlib than ours, which we have not compiled;
-  \fourndrxxsOnlyOurOpen{} of them are decided in no other source. To compile them, or to prove these cases in our
-  library, is open work.
-\item \emph{Remark~\ref{rem:c7c49} in Lean.} A Lean proof would settle its \sevenFortyNineCases{} cases.
-\item \emph{Two primes in $\gcd(v,n)$.} A multiplier theorem for signed difference sets when two primes divide
-  $\gcd(v,n)$, or a criterion that combines the $p$-local conditions of two primes: this type has
-  \opentype{TwoPrimes}{cases} open cases, \opentype{TwoPrimes}{union} of them open in every source.
-\item \emph{No multiplier and no self-conjugate prime.} A criterion that reads $D$ on $G$ itself when the multiplier
-  group is trivial and no prime of $n$ is self-conjugate, as for $(\wkV,\wkK,\wkLam)$.
-\item \emph{The spectral decision on non-cyclic groups} as a Lean theorem, in exact arithmetic; it would turn the
-  cheapest searches labelled N into certificates.
-\item \emph{Smaller certificates for exhaustive searches}, so that the cases labelled E whose estimated kernel time is
-  large can be checked.
-\end{enumerate}
+Section~\ref{sec:problems} lists open problems that these cases raise.
 
-\subsection{Beyond signed difference sets}\label{sec:beyond}
+\subsection{Difference sets and weighing matrices}\label{sec:beyond}\label{sec:dscw}
 
 A difference set is a signed difference set without the value $-1$, a group-developed weighing matrix is one with
 $\lambda = 0$ (Section~\ref{sec:beside}), and a difference set in $\mathbb{Z}_2\times H$ folds to a signed difference

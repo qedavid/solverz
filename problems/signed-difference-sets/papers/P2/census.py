@@ -463,6 +463,23 @@ def main() -> None:
         out += [m(f"sieveReach{sv.FAMILY_MACRO[fam]}", f(reach[fam])), m(f"sieveOnly{sv.FAMILY_MACRO[fam]}", f(only[fam]))]
         assert number(sieve_tex, f"sieve{sv.FAMILY_MACRO[fam]}") <= reach[fam]
     out.append(m("sieveOnlyOne", f(sum(only.values()))))
+    # the overlap of the families (9.2): reached by a family but credited to an earlier one; reached by several; the pairs
+    credited = {fam: number(sieve_tex, f"sieve{sv.FAMILY_MACRO[fam]}") for fam in sv.Family}
+    out += [m(f"sieveEarlier{sv.FAMILY_MACRO[fam]}", f(reach[fam] - credited[fam])) for fam in sv.Family]
+    reached = [sorted({section_family[x] for x in r["reach_families"].split(",")}) for r in sieved]
+    out += [m("sieveSeveral", f(sum(len(x) > 1 for x in reached))), m("sieveThree", f(sum(len(x) > 2 for x in reached)))]
+    assert sum(len(x) > 1 for x in reached) + sum(only.values()) == len(ours) and max(map(len, reached)) <= 3
+    both = {(a, b): sum(a in x and b in x for x in reached) for a in sv.Family for b in sv.Family if a < b}
+    out += [m(f"sieveBoth{sv.FAMILY_MACRO[a]}{sv.FAMILY_MACRO[b]}", f(n)) for (a, b), n in both.items()]
+    # what 9.2 says in words: the three largest overlaps, who loses most to earlier families, the reach order
+    F = sv.Family
+    assert sorted(both, key=both.get, reverse=True)[:3] == [(F.CHARACTERS, F.DESCENT), (F.PRIME_ONCE, F.DESCENT),
+                                                            (F.COUNTING, F.CHARACTERS)]
+    earlier = sorted(F, key=lambda fam: reach[fam] - credited[fam], reverse=True)
+    assert earlier[:2] == [F.DESCENT, F.CHARACTERS]
+    assert sorted(F, key=reach.get, reverse=True)[:2] == [F.CHARACTERS, F.DESCENT]
+    cheap = credited[sv.Family.COUNTING] + credited[sv.Family.CHARACTERS]
+    out.append(m("sieveCheapShare", str(round(100 * cheap / len(ours)))))
 
     # --- the parts of the cases decided elsewhere (Figure fig:sieve's orange bar)
     assert number(sieve_tex, "sieveElsewhere") == len(corr) + len(gordon_first) + len(gordon_own) + len(johnson_certified)
