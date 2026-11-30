@@ -11,7 +11,8 @@ published for difference sets and are character arguments, so they hold for sign
 exactly once, where McFarland's multiplier theorem does not apply (Result~\ref{thm:mcfarland} needs $\gcd(v,n) = 1$), with
 its three consequences: rule P, which excludes every case with $v = pw$ and $3\le w\le p-2$ (Corollary~\ref{cor:ruleP});
 rule W, a congruence for the weight of each slice (Corollary~\ref{cor:ruleW}); and rule R, a multiplier theorem at the
-prime $p$ (Theorem~\ref{thm:ruleR}). Table~\ref{tab:reach-s5}, at the end of the section, gives the cases each criterion
+prime $p$ (Theorem~\ref{thm:ruleR}). Parts of this, found independently, were posted first by
+4ndrxxs~\cite{4ndrxxs}; see the end of Section~\ref{sec:slice}. Table~\ref{tab:reach-s5}, at the end of the section, gives the cases each criterion
 settles and its reach.
 
 \subsection{The classical results}\label{sec:primeonce-classical}
@@ -58,7 +59,9 @@ $\omega\le k$, $\omega\equiv k\pmod 2$ and $\omega\le n+\lambda c\equiv\omega\pm
 
 \subsection{The slice lemma}\label{sec:slice}
 
-Now let $p\,\|\,n$ and let $p$ divide $v$ exactly once. The idea is to cut $D$ into slices along $\mathbb{Z}_p$ and compare
+Now let $p\,\|\,n$ and let $p$ divide $v$ exactly once; for a signed difference set the second follows from the first and
+$p\mid v$, as $p^2\mid v$ would give $p\mid s^2 = n+v\lambda$, so $p^2\mid s^2$ and $p^2\mid n$
+(also~\cite{4ndrxxs}). The idea is to cut $D$ into slices along $\mathbb{Z}_p$ and compare
 them in characteristic $p$, where $p^2\nmid n$ makes the products of their Fourier transforms vanish.
 
 Every abelian group of order $pw$ with $p\nmid w$ is $\mathbb{Z}_p\times V$ with $|V| = w$. For
@@ -186,7 +189,14 @@ $\mathbb{Z}[\zeta_h]$ is not in Lean.
 For difference sets the decomposition of characters at a prime dividing $n$ once is in Leung, Ma and
 Schmidt~\cite{leung-ma-schmidt14} and Leung and Schmidt~\cite[Thm.~4.1]{leung-schmidt}, and its exclusivity in the
 unramified case goes back to Wilbrink~\cite{wilbrink}, Arasu~\cite{arasu-wilbrink} and Pott~\cite{pott}; we found neither the
-slice lemma nor its consequences in print, also after reading Lander's chapter~4~\cite{lander}.
+slice lemma nor its consequences in print, also after reading Lander's chapter~4~\cite{lander}. Independently of us,
+4ndrxxs~\cite{4ndrxxs} posted on 28 November 2026, before any of this section was public, Lean proofs, which we have not
+compiled, of three of its parts for signed difference sets on $\mathbb{Z}_p\times V$ with $n = pr$, $p\nmid r$: the case
+$i = j$ of Theorem~\ref{thm:slice}, as $p\mid r\sum_ya_j(y+g)a_j(y)+\lambda z_j^2$, which is equivalent to it since
+$r\equiv-\lambda|V|\pmod p$ and $p\nmid\lambda$; the first statement of Theorem~\ref{thm:ruleR}, with
+$t\equiv q^{f_q}\pmod v$; and the bound $p<|V|$ for $|V|>1$, which contains Corollary~\ref{cor:ruleP} and also excludes
+$|V| = 2$ and $|V| = p-1$, together with $p<2r$. With these and case analyses they show that for $p\mid v$, $p\,\|\,n$ and
+$n/p\le 30$ only the parameters $(p,p-1,-1)$ of Paley's sets, $p$ odd, admit a signed difference set.
 \subsection*{The reach of the criteria at a prime dividing $n$ once}
 
 Table~\ref{tab:reach-s5} lists the criteria of this section and, in its lower block, the special criterion of this family,

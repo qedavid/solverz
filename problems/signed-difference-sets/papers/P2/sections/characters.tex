@@ -30,6 +30,14 @@ satisfy $a(h)\equiv a(h')\pmod{p^j}$ for all $h,h'\in H$.
 \end{result}
 
 Summing over $h'$ gives $|H|\,a(h)\equiv s\pmod{p^j}$ (Result~\ref{lem:contraction}).
+For $j = 1$ the congruence needs only $p\mid n$ and has an elementary proof: let $p^i\equiv-1\pmod{\exp H}$, $t = s/|H|$
+in $\mathbb{F}_p$, and $y = \sum_h(a(h)-t)[h]$ in $\mathbb{F}_p[H]$; then $y^{p^i} = y^{(-1)}$ by Frobenius and
+$yy^{(-1)} = 0$, so $y = y^{p^{2i}} = 0$. Lean checks this argument (\lean{congr\_of\_autocorr}) and repeats it on the
+quotients by $p$ for $j>1$. For $H = G$, the case $j = 1$ with only $p\mid n$ was first stated by
+Gokanakonda~\cite[Thm.~3.1]{gokanakonda}, with this proof: if $p\nmid v$, $p\mid n$ and $p$ is self-conjugate modulo
+$\exp G$, all coefficients of $D$ are congruent modulo $p$, so the support of $D$ is empty or all of $G$. If $v_p(n)$ is odd,
+no signed difference set meets these hypotheses~\cite[Thm.~3.2]{he-wu}; if it is even, the conclusion is the case $H = G$
+of Result~\ref{thm:turyn}, as $0$ and $\pm1$ are incongruent modulo every prime.
 For distinct primes $p_1,\dots,p_\ell$ that each satisfy the hypotheses, with $p_i^{2j_i}\mid n$, the congruences combine by
 the Chinese remainder theorem to one modulo $q = \prod_ip_i^{j_i}$, as in Turyn's work~\cite[Lemma~3, Thm.~6]{turyn}. Lean
 proves the test of Proposition~\ref{prop:box} below with this $q$ in place of a prime power

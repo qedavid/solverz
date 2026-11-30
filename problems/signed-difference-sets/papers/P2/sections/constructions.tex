@@ -7,7 +7,8 @@ where Lean proves it as a general theorem. One construction is published: the pa
 (Result~\ref{thm:pds}). Ours are the transfer theorem (Theorem~\ref{thm:transfer}), which carries a signed difference set
 from one group to others with the same subgroup and quotient and is a signed form of Davis and Jedwab's building sets,
 with the bound $|N|^2\ge n$ (Corollary~\ref{cor:transferbound}); the signed combinations of a relative difference set
-(Theorems~\ref{thm:rdsminus} and~\ref{thm:rdscomb}); doubling for $\lambda\neq0$ (Theorem~\ref{thm:doubling}), the converse
+(Theorems~\ref{thm:rdsminus} and~\ref{thm:rdscomb}; two infinite families of the second were published before ours, see
+Section~\ref{sec:pdsrds}); doubling for $\lambda\neq0$ (Theorem~\ref{thm:doubling}), the converse
 of halving (Theorem~\ref{thm:halving}); and a skew Hadamard difference set minus a partial difference set
 (Proposition~\ref{prop:skewpds}). Most of our sets come from searches. Section~\ref{sec:setsfound} says how each set was
 found and what is known in print behind it (Tables~\ref{tab:methods} and~\ref{tab:credits}); Table~\ref{tab:triples} in
@@ -122,7 +123,8 @@ Result~\ref{thm:pds} turns a partial difference set $P = P^{(-1)}$, $0\notin P$,
 signed difference set $P-[0]$. This is the step in He and Wu's Theorem~5.3~\cite{he-wu}, where $P$ comes from a spread in
 $\mathbb{Z}_2^{2m}$. Applied to partial difference sets in groups not treated there it gives \excount{pds}{} of our sets
 (Table~\ref{tab:credits}; Lean checks each set directly, and the partial difference sets are those of the cited sources):
-from the hyperoval of $\mathrm{PG}(2,4)$ and from three cyclotomic classes of order $5$ in
+from the hyperoval of $\mathrm{PG}(2,4)$ (the case $q = 4$ of Gokanakonda's family~\cite[Thm.~2.4]{gokanakonda}, the same
+$P-[0]$, published before ours) and from three cyclotomic classes of order $5$ in
 $\mathrm{GF}(256)$~\cite{calderbank-kantor}, from the partial congruence partition of three subgroups in $H\times H$
 with $|H| = 8$~\cite{ma94}, and from partial difference sets in $\mathbb{Z}_2^2\times\mathbb{Z}_4^2$, $\mathbb{Z}_8^2$ and
 $\mathbb{Z}_{16}^2$, those in the cyclic-square groups from Malandro and Smith's lists~\cite{malandro-smith}.
@@ -139,7 +141,8 @@ $m = 6$~\cite{kohnert}. Hence $\mathbb{Z}_2^{2m}$ has a signed difference set wi
 \[
   \bigl(n^2,\ (n+1)(n/2+1)+1,\ (n/2+1)(n/2+2)\bigr),\qquad n = 2^m,
 \]
-for every $m\ge3$. Only this reading is ours. Lean has the step (Result~\ref{thm:pds}) and the members $m = 3$, $4$
+for every $m\ge3$; for $m = 3$ such a set was published first by Gokanakonda~\cite[Thm.~2.4]{gokanakonda}, at $q = 4$.
+Only this reading is ours. Lean has the step (Result~\ref{thm:pds}) and the members $m = 3$, $4$
 and $6$ as sets (\lean{Answer.N735.hasSDS}, \lean{Answer.N17201.hasSDS}, \lean{O33.hasSDS}), not the family.
 \end{remark}
 
@@ -191,7 +194,13 @@ the affine case. The coefficients of $G-N$ and of $N\setminus\{0\}$ agree exactl
 
 Part~1 at $n = 5$ gives a set with the parameters of He and Wu's $(125,28,3)$ set~\cite[Thm.~5.6]{he-wu}; part~2 gives
 sets with the parameters of Gordon's sporadic $(78,53,28)$~\cite[Table~1]{gordon} and of the $(80,72,36)$ and
-$(200,151,102)$ sets of his repository~\cite{gordon-db}. The families as stated are ours. In part~2 the condition
+$(200,151,102)$ sets of his repository~\cite{gordon-db}. For $n = q = 2^m$ and $G = \mathrm{GF}(q)^3$ let $R$ consist of $0$
+and the nonzero points of the lines through the points of a hyperoval of $\mathrm{PG}(2,q)$ other than one point $h_0$,
+and let $N$ be the line through $h_0$. By~\cite[Lemma~2.1]{gokanakonda} the nontrivial characters trivial on $N$ vanish on
+$R$ and the others have absolute value $q$ there, so $R$ is a semiregular relative difference set, and the two sets of
+part~1 are Gokanakonda's families~\cite[Thms.~2.2, 2.4]{gokanakonda}, published before ours; at $q = 4$ they settle the cases
+$(64,18,2)$ and $(64,46,30)$ in $\mathbb{Z}_2^6$, for which we have sets of our own. Part~1 for every semiregular $R$, and part~2, are
+ours. In part~2 the condition
 $4q = (n-2)^2$ forces $n = 4(\lambda+1)$, as $q = n\lambda+1$. Theorems~\ref{thm:rdsminus} and~\ref{thm:rdscomb} give
 \excount{rdsMinus}{} and \excount{rdsComb}{} of our sets.
 
@@ -317,13 +326,16 @@ follows from~\cite[Thm.~5.6(b)]{ma94}.
 
 \input{build/existence-credits}
 
-As to priority: sets for \exFirstA{} of our cases, of orders $48$ and $64$, were posted first in~\cite{proofxiv-a}
-(Table~2 there), found by local search, and sets for \exFirstJohnson{} more in Johnson's
-dataset~\cite{johnson-sds}; for the other \exFirstOurs{} cases we know no public record before ours.
-Theorem~\ref{thm:rdscomb}(1) gives the $(64,18,2)$ sets of~\cite{proofxiv-a} on six groups and its $(64,46,30)$ sets on
-four by construction, a uniform construction of the kind asked for there for the $n = 16$ families. For all other sets we
-found neither the set nor a signed difference set with these parameters on this group in print, apart from these two
-postings, which have further sets of ours found independently; the searches are listed in the repository. The update of
+As to priority: sets for \exFirstMasselot{} of our cases, all of order at most $36$, were posted first in Masselot's
+census~\cite{masselot}, found by local search, a SAT solver or a quotient search; sets for \exFirstGokanakonda{}, the cases $(64,18,2)$ and
+$(64,46,30)$ in $\mathbb{Z}_2^6$, in Gokanakonda's note~\cite{gokanakonda}, by the construction above; sets for
+\exFirstA{}, of orders $48$ and $64$, in~\cite{proofxiv-a} (Table~2 there), found by local search; and sets for
+\exFirstJohnson{} more in Johnson's dataset~\cite{johnson-sds}. For the other \exFirstOurs{} cases we know no public
+record before ours. Theorem~\ref{thm:rdscomb}(1) gives the $(64,18,2)$ sets of~\cite{proofxiv-a} on six groups and its
+$(64,46,30)$ sets on four by construction, a uniform construction of the kind asked for there for the $n = 16$ families;
+on $\mathbb{Z}_2^6$ Gokanakonda's families had given them before. For all other sets we found neither the set nor a
+signed difference set with these parameters on this group in print, apart from these postings, which have further sets of
+ours found independently; the searches are listed in the repository. The update of
 Gordon's repository of 2026-11-12~\cite{gordon-db-0363d5b} also decides \exGordonDecided{} of these cases (marked
 $^\dagger$ in the tables); Section~\ref{sec:tables} compares the two.
 
@@ -331,7 +343,8 @@ $^\dagger$ in the tables); Section~\ref{sec:tables} compares the two.
 \exTriplesCyclic{} of them have a cyclic group among ours. For \exTriplesElsewhere{} triples, \exTriplesElsewhereList, a set
 was known on another group. For the other \exTriplesNew{} the table of cases has no set on any group other than ours. For
 \exTriplesFirstOurs{} of these we know no public set before ours; for \exTriplesFirstElsewhere{} a set was posted before
-ours was public, for \exTriplesFirstAList{} in~\cite{proofxiv-a} and for \exTriplesFirstJohnson{} in Johnson's
+ours was public: for \exTriplesFirstMasselotList{} in~\cite{masselot}, for \exTriplesFirstGokanakondaList{}
+in~\cite{gokanakonda}, for \exTriplesFirstAList{} in~\cite{proofxiv-a} and for \exTriplesFirstJohnson{} in Johnson's
 dataset~\cite{johnson-sds}.
 
 \begin{example}[the smallest set]\label{ex:n49} % Z3; Answer/N49.lean
@@ -342,7 +355,8 @@ The smallest set we found, a $(25,12,1)$ signed difference set in $\mathbb{Z}_5\
 the first nine elements with sign $+1$ and the last three with sign $-1$ (\lean{Answer.N49.isSDS},
 \lean{Answer.N49.hasSDS}); here $s = 6$ and $s^2 = 12+24$. Up to an affine map it is a signed union of four cyclotomic
 classes of order~$8$ in $\mathrm{GF}(25)$, three with sign $+1$ and one with sign $-1$ (computed); such a set was found
-independently in~\cite[Prop.~4.2]{proofxiv-a}. All sets are in the repository, one file per set (its group, parameters and
+independently in~\cite[Prop.~4.2]{proofxiv-a}. A set for this case was first posted in Masselot's
+census~\cite{masselot}. All sets are in the repository, one file per set (its group, parameters and
 signed elements), with the Lean theorem that checks it.
 \end{example}
 

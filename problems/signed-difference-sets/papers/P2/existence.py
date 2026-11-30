@@ -29,6 +29,10 @@ TRANSFER_REACH = 330  # R111 3c: cases the transfer theorem reaches from a set s
 TRANSFER_EXPLAINS = 116  # R111 3c: of the transfer-class sets, those the theorem reaches from another group's set
 OURS_MACRO = "ourExists"  # numbers.py: our sets at the baseline tag
 FIRST_OURS, FIRST_A, FIRST_JOHNSON = "ours", "proofxiv-a", "johnson"  # first_public.tsv: the first public record of a set
+FIRST_MASSELOT, FIRST_GOKANAKONDA = "masselot", "gokanakonda"  # R121: Masselot 2026-08-12, Gokanakonda 2026-09-13
+# a triple goes to the first source in this order that has a set of it: Masselot, Gokanakonda, ours (public 2026-11-05 to
+# 11-19; ranked before [A] as in drafts/c7-log.md), ProofXiv A (2026-11-16), Johnson (2026-11-25)
+FIRST_ORDER = (FIRST_MASSELOT, FIRST_GOKANAKONDA, FIRST_OURS, FIRST_A, FIRST_JOHNSON)
 
 # method class in methods.tsv -> (macro key, table name); grouped as in the table
 LEAN, KNOWN, SEARCH = "lean", "known", "search"
@@ -147,7 +151,7 @@ def main() -> None:
     assert gordon <= set(by_id), "Gordon-decided rows that are not our sets"
     assert len(methods) == len(by_id) == baseline_sets(), "data/existence/ is not at the baseline of numbers.py"
     first = {r["id"]: r["first_public"] for r in read(DATA / "first_public.tsv")}
-    assert set(first) == set(by_id) and set(first.values()) <= {FIRST_OURS, FIRST_A, FIRST_JOHNSON}
+    assert set(first) == set(by_id) and set(first.values()) <= set(FIRST_ORDER)
     BUILD.mkdir(exist_ok=True)
     out = []
 
@@ -164,7 +168,9 @@ def main() -> None:
     out += [macro("exHeWuOther", fmt(sum(cls[r["method_class"]][1] != "pds" for r in he_wu)))]
     out += [macro("exFirstOurs", fmt(sum(w == FIRST_OURS for w in first.values()))),
             macro("exFirstA", fmt(sum(w == FIRST_A for w in first.values()))),
-            macro("exFirstJohnson", fmt(sum(w == FIRST_JOHNSON for w in first.values())))]
+            macro("exFirstJohnson", fmt(sum(w == FIRST_JOHNSON for w in first.values()))),
+            macro("exFirstMasselot", fmt(sum(w == FIRST_MASSELOT for w in first.values()))),
+            macro("exFirstGokanakonda", fmt(sum(w == FIRST_GOKANAKONDA for w in first.values())))]
     assert TRANSFER_EXPLAINS <= sum(cls[r["method_class"]][1] == "transfer" for r in methods)
     out += [macro("exTransferReach", fmt(TRANSFER_REACH)), macro("exTransferExplains", fmt(TRANSFER_EXPLAINS))]
     out += [macro("exSets", fmt(len(methods))),
@@ -252,7 +258,8 @@ Sets & Construction & Ours\\
         """'C3 x C3 x C3 (N61); C3 x C9 (N62)' -> [([3, 3, 3], 'N61'), ([3, 9], 'N62')]."""
         return [(shape_of(g), i) for g, i in re.findall(r"([C\d x]+) \((N\d+)\)", cell)]
 
-    trows, elsewhere, first_ours, first_a, first_johnson = [], [], [], [], []
+    trows, elsewhere = [], []
+    first_by = {w: [] for w in FIRST_ORDER}  # triples without a set elsewhere in the table, by the first public source
     assert triples == sorted(triples, key=lambda t: (int(t["v"]), int(t["k"]), int(t["lambda"])))
     for t in triples:
         ours = groups_of(t["our_groups (row)"])
@@ -260,9 +267,9 @@ Sets & Construction & Ours\\
         assert all(i in by_id for _, i in ours), t
         if other:
             elsewhere.append(t)
-        else:  # no set in the table: whose set was public first (ours by 2026-11-19, [A] 2026-11-16, Johnson 2026-11-25)
+        else:  # no set in the table: whose set was public first, in the order FIRST_ORDER
             who = {first[i] for _, i in ours}
-            (first_ours if FIRST_OURS in who else first_a if FIRST_A in who else first_johnson).append(t)
+            first_by[next(w for w in FIRST_ORDER if w in who)].append(t)
         gs = ", ".join(group_tex(s) + (DAGGER if i in gordon else "") for s, i in ours)
         trows.append(f"{t['v']} & {t['k']} & {t['lambda']}{STAR if other else ''} & {t['n']} & {gs}\\\\")
     assert sum(len(groups_of(t["our_groups (row)"])) for t in triples) == len(methods)
@@ -273,11 +280,17 @@ Sets & Construction & Ours\\
     out += [macro("exTriples", fmt(len(triples))),
             macro("exTriplesNew", fmt(len(triples) - len(elsewhere))),
             macro("exTriplesNewGordon", fmt(new_gordon)),
-            macro("exTriplesFirstOurs", fmt(len(first_ours))),
-            macro("exTriplesFirstElsewhere", fmt(len(first_a) + len(first_johnson))),
-            macro("exTriplesFirstA", fmt(len(first_a))),
-            macro("exTriplesFirstAList", ", ".join(triple_tex(t["v"], t["k"], t["lambda"]) for t in first_a)),
-            macro("exTriplesFirstJohnson", fmt(len(first_johnson))),
+            macro("exTriplesFirstOurs", fmt(len(first_by[FIRST_OURS]))),
+            macro("exTriplesFirstElsewhere", fmt(sum(len(v) for w, v in first_by.items() if w != FIRST_OURS))),
+            macro("exTriplesFirstMasselot", fmt(len(first_by[FIRST_MASSELOT]))),
+            macro("exTriplesFirstMasselotList",
+                  ", ".join(triple_tex(t["v"], t["k"], t["lambda"]) for t in first_by[FIRST_MASSELOT])),
+            macro("exTriplesFirstGokanakonda", fmt(len(first_by[FIRST_GOKANAKONDA]))),
+            macro("exTriplesFirstGokanakondaList",
+                  ", ".join(triple_tex(t["v"], t["k"], t["lambda"]) for t in first_by[FIRST_GOKANAKONDA])),
+            macro("exTriplesFirstA", fmt(len(first_by[FIRST_A]))),
+            macro("exTriplesFirstAList", ", ".join(triple_tex(t["v"], t["k"], t["lambda"]) for t in first_by[FIRST_A])),
+            macro("exTriplesFirstJohnson", fmt(len(first_by[FIRST_JOHNSON]))),
             macro("exTriplesElsewhere", fmt(len(elsewhere))),
             macro("exTriplesElsewhereList", ", ".join(triple_tex(t["v"], t["k"], t["lambda"]) for t in elsewhere)),
             macro("exTriplesCyclic", fmt(sum(t["cyclic_among_ours"] == YES for t in triples))),
