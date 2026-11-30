@@ -294,3 +294,4 @@ ramified second prime, skew minus PDS, |N|² ≥ n (Opus high). Lander and NL: e
 problems). Nothing in the paper changes.
 
 Log:
+- 2026-11-30 05:38: started slot 1 Lander round 1 (Fable xhigh), slot 2 NL family (Fable xhigh), slot 3 twins (Opus xhigh). 11.5 GB free.
