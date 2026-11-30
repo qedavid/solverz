@@ -281,3 +281,16 @@ refuter passes, section by section or finer)
   re-implemented. Scope (a §9 subsection or a separate paper) decided at C8. Not in P2 yet; nothing counts until Lean or
   labelled computed.
 - Overnight 2026-11-30: to be chosen with the user (options listed in the conversation; none started).
+
+## Overnight 2026-11-30 → 12-01 (the user: run until everything is done and the queue is empty)
+
+Plan (agreed): slot 1 Lander (Fable 5.2 xhigh, rounds while a real lead remains; a claimed proof goes to a Fable xhigh
+refuter; a lead that takes about a day OR is unlikely: stop, record it, tell the user in the morning; never stop early while
+a checkable idea remains); slot 2 NL family (Fable 5.2 xhigh); slot 3 the ten twins (Opus xhigh; each set found →
+independent check + Lean existence proof, Opus medium). Queue as slots free: (1) Tier 1 Lean: Ma–Schmidt decomposition,
+k′/λ′, parity equality (Opus medium); (2) literature: signed Johnsen for symmetric circulant weighing matrices (Opus
+medium); (3) signed Johnsen in Lean unless (2) shows it known (Opus high); (4) the fold in Lean (Opus medium); (5) Tier 3:
+ramified second prime, skew minus PDS, |N|² ≥ n (Opus high). Lander and NL: exploration in scratch/ (separate candidate
+problems). Nothing in the paper changes.
+
+Log:
