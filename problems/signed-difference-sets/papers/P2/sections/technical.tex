@@ -1,6 +1,6 @@
 \section{Technical criteria}\label{app:technical}
 
-This appendix collects the criteria of Sections~\ref{sec:family3}, \ref{sec:family4} and~\ref{sec:results} that are certificate templates,
+This appendix collects the criteria of Sections~\ref{sec:family3}, \ref{sec:family4}, \ref{sec:family5} and~\ref{sec:results} that are certificate templates,
 that carry a hypothesis checked case by case, or that concern a single parameter set. The notation is that of these sections; the
 subsections follow its subsections. A statement of the form \emph{if no \dots\ exists, then $G$ has no signed difference
 set} is a test: the case file supplies the finite data, and Lean evaluates the test (Section~\ref{sec:method}). Where the
@@ -718,7 +718,7 @@ Theorem~\ref{thm:mcfarland}.
 \end{proposition}
 
 \begin{proof}
-Theorem~\ref{thm:modq} for the coset sums on $H$, which satisfy $aa^{(-1)} = n+\lambda cH$; in a field one of the two
+Result~\ref{thm:modq} for the coset sums on $H$, which satisfy $aa^{(-1)} = n+\lambda cH$; in a field one of the two
 factors vanishes, and $\psi(a) = 0$ implies $\psi^q(a) = \psi(a)^q = 0$. Replacing $D$ by $-D$, by $x\mapsto D(-x)$ (which
 exchanges $\psi_1(a)$ and $\psi_1^{-1}(a)$) and, in the cyclic case, first by a translate fixed by $t$
 (Theorem~\ref{thm:mcfarland}) gives a signed difference set with the same parameters and $\sum_ha(h) = s$, the chosen
@@ -729,5 +729,5 @@ Lean closes a choice of alternatives in three ways. On a cyclic group with a mul
 and integer combinations of the congruences with coefficient sums below $q$ hold exactly over $\mathbb{Z}$ and force the
 vector to be constant (\zrows{Z79} case). On a quotient, and on the orbits of a multiplier, the congruences define a
 lattice, and a verified Fincke--Pohst enumeration lists its vectors of the right square sum and sum, none of which meets
-the conditions (\zrows{Z80} and \zrows{Z81} cases). The vanishing is Theorem~\ref{thm:modq}; the split and its closing are
+the conditions (\zrows{Z80} and \zrows{Z81} cases). The vanishing is Result~\ref{thm:modq}; the split and its closing are
 ours.

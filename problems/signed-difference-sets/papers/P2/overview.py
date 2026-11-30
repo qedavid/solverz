@@ -27,7 +27,8 @@ _spec.loader.exec_module(nums)
 REACH = "papers/P2/data/reach.tsv"  # relative to the problem folder, as at the baseline
 REF = {"thm": "Thm.", "prop": "Prop.", "cor": "Cor.", "lem": "Lemma", "rem": "Rem.", "ex": "Ex.", "sec": r"\S"}
 RESULTS = {"lem:square", "lem:translate", "lem:contraction", "thm:pds",  # printed in the Result environment (Section 2)
-           "thm:turyn", "thm:selfconjvalue", "thm:descent", "thm:ma", "cor:macomb"}  # Section 4
+           "thm:turyn", "thm:selfconjvalue", "thm:descent", "thm:ma", "cor:macomb",  # Section 4
+           "thm:modq", "thm:wilbrink"}  # Section 5
 TIMEOUTS = "timeouts"
 OVERVIEW, KNOWN_COLS = "pprrrpp", "pppp"  # column kinds of the two tables
 NOT_IN_LEAN = "not in Lean"
@@ -36,8 +37,8 @@ KEY = re.compile(r"SDS\((\d+),(-?\d+),(-?\d+),\[([\d,]+)\]\)")
 EXAMPLE_CASE = re.compile(r"parameters \$\((\d+),(-?\d+),(-?\d+)\)\$ in \$([^$]*)\$")
 GROUP_FACTOR = re.compile(r"\\mathbb\{Z\}_\{?(\d+)\}?(?:\^\{?(\d+)\}?)?")
 LABEL = re.compile(r"\\label\{([^}]*)\}")
-LEAN_TEXT = ("preliminaries", "counting", "characters", "moved-from-s2", "results", "moved-to-appB", "technical")  # sections whose text may name a Lean name (lean_ok)
-LABEL_TEXT = ("preliminaries", "counting", "characters", "moved-from-s2", "results", "moved-to-appB", "technical", "constructions", "tables")  # sections whose labels a row may cite
+LEAN_TEXT = ("preliminaries", "counting", "characters", "primeonce", "moved-from-s2", "results", "moved-to-appB", "technical")  # sections whose text may name a Lean name (lean_ok)
+LABEL_TEXT = ("preliminaries", "counting", "characters", "primeonce", "moved-from-s2", "results", "moved-to-appB", "technical", "constructions", "tables")  # sections whose labels a row may cite
 
 
 @dataclass(frozen=True)

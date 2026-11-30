@@ -1,5 +1,5 @@
 % Holding file (rewrite step C1, 2026-11-29): the known results that Section 2 stated before the reframe, moved verbatim
-% with their labels, proofs and Lean citations. They go to Sections 4-6 in steps C3-C5 (frame.md, Section contents);
+% with their labels, proofs and Lean citations. They go to Sections 4-6 in steps C3-C5 (frame.md, Section contents; C3 and C4 are done, the rest goes to Section 6);
 % until then results.tex inputs this file at its start, so every label resolves. The old subsection labels sec:selfconj,
 % sec:multipliers, sec:fielddescent, sec:wilbrink are dropped (nothing referred to them).
 
@@ -9,14 +9,6 @@
 Table~\ref{tab:known} lists the known results we use with their sources and Lean names.
 
 \input{build/known}
-
-% --- from "Characters and self-conjugacy": thm:modq (to Section 5); the rest is in Section 4 (step C3)
-
-\begin{theorem}[{\cite[Prop.~1.2.16]{pott}}; cf.\ {\cite[\S4.2]{lander}}]\label{thm:modq} % C24
-Let $D$ be a signed difference set on $G$, $q$ a prime dividing $n$, $\mathbb{F}$ a field of characteristic $q$,
-and $\psi\colon G\to \mathbb{F}^\times$ a homomorphism with $\sum_x\psi(x)=0$. Then $\psi(D)\,\psi(D^{(-1)}) = 0$
-in $\mathbb{F}$.
-\end{theorem}
 
 % --- from "Multipliers" (to Section 6)
 
@@ -91,10 +83,3 @@ divisors of $v$; we use it as a search (Section~\ref{sec:method}). % C52
 % inertia theorem), the Iiams-Liebler-Smith identity (thm:ils, lines), Tan's channel multiplier theorem (thm:tan, channels),
 % the halving credit (thm:halving), Arasu-Ma (folded into thm:signedam), Miller's theorem (thm:ramified) and the
 % orbit-counting paragraph (Orbits of a multiplier).
-
-% --- from "Wilbrink's theorem and partial difference sets" (to Section 5)
-
-\begin{theorem}[Wilbrink~\cite{wilbrink}, Arasu~\cite{arasu-wilbrink}]\label{thm:wilbrink} % C59, C95
-Let $D$ be a signed difference set with $v$ odd, $n\equiv 2\pmod 4$, $\gcd(v,n)=1$, and $2$ a multiplier
-in the sense of Theorem~\ref{thm:mcfarland}. Then $2k+1=v$ or $2k=v+1$.
-\end{theorem}

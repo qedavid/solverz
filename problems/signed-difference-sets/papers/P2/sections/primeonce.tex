@@ -1,0 +1,195 @@
+\section{A prime dividing \texorpdfstring{$n$}{n} once}\label{sec:family5}
+
+The congruences of Section~\ref{sec:family4} come from a prime $p$ with $p^2\mid n$: for a prime that divides $n$ exactly
+once, written $p\,\|\,n$, Results~\ref{thm:turyn} and~\ref{thm:ma} give congruences modulo $p^0$, that is, nothing. This
+section collects what can be said at such a prime; it is the one section organized by a hypothesis and not by a method.
+The classical tools are two. In characteristic $p$ the equation $DD^{(-1)} = n+\lambda G$ loses its term $n$, so the values
+of $D$ and of $D^{(-1)}$ under a character into a field of characteristic $p$ multiply to zero (Result~\ref{thm:modq}); and
+for $p = 2$, with $2$ a multiplier, Wilbrink's theorem leaves only $k = (v\pm1)/2$ (Result~\ref{thm:wilbrink}). Both are
+published for difference sets and are character arguments, so they hold for signed difference sets
+(Section~\ref{sec:carryover}). Ours is the slice lemma (Theorem~\ref{thm:slice}) for a prime $p\,\|\,n$ that divides $v$
+exactly once, where McFarland's multiplier theorem does not apply (Theorem~\ref{thm:mcfarland} needs $\gcd(v,n) = 1$), with
+its three consequences: rule P, which excludes every case with $v = pw$ and $3\le w\le p-2$ (Corollary~\ref{cor:ruleP});
+rule W, a congruence for the weight of each slice (Corollary~\ref{cor:ruleW}); and rule R, a multiplier theorem at the
+prime $p$ (Theorem~\ref{thm:ruleR}). Table~\ref{tab:reach-s5}, at the end of the section, gives the cases each criterion
+settles and its reach.
+
+\subsection{The classical results}\label{sec:primeonce-classical}
+
+\begin{result}[{\cite[Prop.~1.2.16]{pott}}; cf.\ {\cite[\S4.2]{lander}}]\label{thm:modq} % C24
+Let $D$ be a signed difference set on $G$, $q$ a prime dividing $n$, $\mathbb{F}$ a field of characteristic $q$,
+and $\psi\colon G\to \mathbb{F}^\times$ a homomorphism with $\sum_x\psi(x)=0$. Then $\psi(D)\,\psi(D^{(-1)}) = 0$
+in $\mathbb{F}$.
+\end{result}
+
+The result holds for every prime $q\mid n$, and $\psi(D^{(-1)}) = \psi^{-1}(D)$: for each such $\psi$ one of $\psi(D)$ and
+$\psi^{-1}(D)$ vanishes, and each alternative is a system of linear congruences modulo $q$ on the values of $D$. As a test
+it needs a choice of the alternatives and a search; this is the mod-$q$ split, Proposition~\ref{prop:modqsplit} in
+Appendix~\ref{app:technical}. Here it is the first step of Wilbrink's theorem, and the proof of the slice lemma begins
+with a refinement of it.
+
+\begin{result}[Wilbrink~\cite{wilbrink}, Arasu~\cite{arasu-wilbrink}]\label{thm:wilbrink} % C59, C95
+Let $D$ be a signed difference set with $v$ odd, $n\equiv 2\pmod 4$, $\gcd(v,n)=1$, and $2$ a multiplier
+in the sense of Theorem~\ref{thm:mcfarland}. Then $2k+1=v$ or $2k=v+1$.
+\end{result}
+
+Here $2\,\|\,n$. The theorem is Wilbrink's for planar difference sets, extended by Arasu; the published proofs are for
+difference sets. For signed difference sets we prove it as follows; the argument is the one Lean checks
+(\lean{IsSDS.wilbrink\_two}).
+
+\begin{proof}[Proof for signed difference sets]
+By Theorem~\ref{thm:mcfarland} a translate $a$ of $D$ has $a(2x) = a(x)$ for all $x$. Let $\mathbb{F}$ be a finite field of
+characteristic $2$ containing the $v$-th roots of unity, $\psi\neq1$ a character of $G$ into $\mathbb{F}^\times$, and
+$A = \sum_xa(x)\psi(x)$, $B = \sum_xa(x)\psi(x)^{-1}$. By Frobenius and $a(x)^2\equiv a(x)\pmod 2$,
+$A^2 = \sum_xa(x)\psi(2x) = \sum_xa(2x)\psi(2x) = A$, as $x\mapsto2x$ permutes $G$; likewise $B^2 = B$. So $A$ and $B$ lie
+in $\{0,1\}$, and $AB = 0$ by Result~\ref{thm:modq}. If $A = B = 0$, then $\chi(a)$ and $\overline{\chi(a)}$ lie in one
+prime $\mathfrak p$ above $2$ of $\mathbb{Z}[\zeta_v]$, for the complex character $\chi$ lifting $\psi$ (Teichm\"uller);
+then $n = \chi(a)\overline{\chi(a)}\in\mathfrak p^2$, and as $2$ is unramified in $\mathbb{Q}(\zeta_v)$, $4\mid n$, which
+is excluded. Hence $A+B = 1$ for every $\psi\neq1$, while $A+B = 2s = 0$ for $\psi = 1$. Fourier inversion
+gives $v\,(a(g)+a(-g)) = \sum_{\psi\neq1}\psi(g)^{-1} = v[g=0]-1$ in $\mathbb{F}$, so $a(g)+a(-g)$ is odd for every $g\neq0$: exactly one
+of $a(g)$ and $a(-g)$ is nonzero. Counting the nonzero values, $k = (v-1)/2$ if $a(0) = 0$ and $k = (v+1)/2$ otherwise.
+\end{proof}
+
+No positivity enters. The result settles \zrows{Z82} cases. The same argument applies to the coset sums $a$ on a quotient
+$H$ of odd order prime to $n$ on which $2$ is a multiplier in the sense of Theorem~\ref{thm:exempt}: a translate has
+$a(g)+a(-g)$ odd for every $g\neq0$, so the number $\omega$ of odd coset sums is $(|H|\pm1)/2$, and it must satisfy
+$\omega\le k$, $\omega\equiv k\pmod 2$ and $\omega\le n+\lambda c\equiv\omega\pmod 4$ (\lean{IsSDS.w2q},
+\lean{IsSDS.w2q\_counts}); this quotient form is ours, and in the table it excluded no case that was still open. % C95
+
+\subsection{The slice lemma}\label{sec:slice}
+
+Now let $p\,\|\,n$ and let $p$ divide $v$ exactly once. The idea is to cut $D$ into slices along $\mathbb{Z}_p$ and compare
+them in characteristic $p$, where $p^2\nmid n$ makes the products of their Fourier transforms vanish.
+
+Every abelian group of order $pw$ with $p\nmid w$ is $\mathbb{Z}_p\times V$ with $|V| = w$. For
+$a\colon\mathbb{Z}_p\times V\to\mathbb{Z}$ write $a_j = a(j,\cdot)$ for the \emph{slices} and $z_j = \sum_ya_j(y)$ for their
+sums.
+
+\begin{theorem}[the slice lemma]\label{thm:slice} % C69
+% Lean: General.slice_lemma, General.slice_lemma_twist (General/)
+Let $p$ be a prime, $V$ a finite abelian group with $p\nmid|V|$, and $a\colon\mathbb{Z}_p\times V\to\mathbb{Z}$ with
+autocorrelation $n[g=0]+\mu$, where $p\,\|\,n$. Then for all $i,j\in\mathbb{Z}_p$ and $g\in V$,
+\[
+  |V|\sum_ya_i(y+g)\,a_j(y)\equiv z_iz_j\pmod p .
+\]
+More generally, if $\sigma$ is the automorphism $y\mapsto p^fy$ of $V$, then
+$|V|\sum_ya_i(\sigma^{-1}(y+g))\,a_j(y)\equiv z_iz_j\pmod p$.
+\end{theorem}
+
+\begin{proof}
+Let $\mathbb{F}$ be a field of characteristic $p$ containing the $|V|$-th roots of unity, and $\psi\neq1$ a character of $V$
+into $\mathbb{F}^\times$. Put $A_j = \sum_ya_j(y)\psi(y)$ and $B_j = \sum_ya_j(y)\psi(y)^{-1}$. Expanding,
+$\sum_jA_{j+i}B_j = \sum_{g}\psi(g)\,(n[(i,g) = 0]+\mu) = n[i=0] = 0$ in $\mathbb{F}$, as $\psi\neq1$ and $p\mid n$. In the
+group algebra $\mathbb{F}[\mathbb{Z}_p]$ this says $A\cdot\tilde B = 0$ with $\tilde B = \sum_jB_j[-j]$, and by Frobenius
+$\tilde B^p = (\sum_jB_j)^p[0]$. Multiplying by $\tilde B^{p-1}$ gives $(\sum_jB_j)^pA = 0$: if $\sum_jB_j\neq0$, then
+$A = 0$; symmetrically, if $\sum_jA_j\neq0$, then $B = 0$. Both sums vanish only if $\chi(b)$ and $\overline{\chi(b)}$ lie in
+one prime $\mathfrak p$ above $p$, for the contraction $b$ of $a$ to $V$ and the complex character $\chi$ lifting $\psi$
+(Teichm\"uller); then $n = \chi(b)\overline{\chi(b)}\in\mathfrak p^2$, and as $p$ is unramified in
+$\mathbb{Q}(\zeta_{|V|})$, $p^2\mid n$, which is excluded. So $A_iB_j = 0$ for all $i,j$ and every $\psi\neq1$. Fourier
+inversion over $V$ gives $|V|\sum_ya_i(y+g)a_j(y) = z_iz_j+\sum_{\psi\neq1}A_iB_j\,\psi(g)^{-1}$, and reducing modulo
+$\mathfrak p$ proves the first claim. For the second, $\sum_ya_i(\sigma^{-1}y)\psi(y) = \sum_xa_i(x)\psi(x)^{p^f} = A_i^{p^f}$
+in characteristic $p$, so the products still vanish.
+\end{proof}
+
+The lemma has three consequences: for large $p$ no signed difference set exists; every slice has a weight in one class
+modulo $2p$; and a multiplier theorem holds at the prime $p$, which divides $v$.
+
+\begin{corollary}[large primes; rule P]\label{cor:ruleP} % C69 (P)
+If $|G| = pw$ with $p$ a prime, $p\nmid w$, $p\,\|\,n$, $w\ge3$ and $w+2\le p$, then $G$ has no signed difference set with
+parameters $(pw,k,\lambda)$.
+\end{corollary}
+
+\begin{proof}
+Write $G = \mathbb{Z}_p\times V$ and let $c_j(g) = \sum_ya_j(y+g)a_j(y)$ for $a = D$, and $\kappa_j = c_j(0)$ the number of
+nonzero values of the slice $j$. Theorem~\ref{thm:slice} at $i = j$ gives $wc_j(g)\equiv z_j^2\equiv w\kappa_j\pmod p$, so
+$c_j(g)\equiv \kappa_j\pmod p$; as $|c_j(g)|\le \kappa_j\le w<p-1$, $c_j(g)\in\{\kappa_j,\kappa_j-p\}$. Since $\sum_jc_j(g)$
+is the autocorrelation at $(0,g)$, which is $\lambda\neq k$ for $g\neq0$, some slice $j$ and some $g_0\neq0$ have
+$c_j(g_0) = \kappa_j-p$. Let $P_j$ be the group of periods of $a_j$, the $g$ with $c_j(g) = \kappa_j$. Every $c_j(g)$ and
+$\kappa_j$ is a multiple of $|P_j|$, so $|P_j|$ divides $p$ and $w$, and $P_j = 0$. Then $c_j(g) = \kappa_j-p$ for every
+$g\neq0$, and $z_j^2 = \sum_gc_j(g) = w\kappa_j-(w-1)p\le w^2-(w-1)(w+2)<0$ for $w\ge3$.
+\end{proof}
+
+\begin{example}\label{ex:ruleP}
+There is no signed difference set with parameters $(77,45,1)$ in $\mathbb{Z}_{77}$: $n = 44 = 4\cdot 11$, $p = 11$ and
+$w = 7$, so $w+2\le p$. Among the cases the database had settled by a search, the smallest that only rule P excludes is
+$(35,15,1)$ in $\mathbb{Z}_{35}$ ($n = 14$, $p = 7$, $w = 5$).
+\end{example}
+
+\begin{corollary}[slice weights; rule W]\label{cor:ruleW} % C71
+% Lean: General.slice_weights, General.slice_weight_class (General/)
+Let $D$ be a signed difference set on $\mathbb{Z}_p\times V$, $p$ a prime, $p\nmid w = |V|$, $p\,\|\,n$. A slice with sum
+$z$ and $\kappa$ nonzero values has $|z|\le\kappa\le w$, $\kappa\equiv z\pmod 2$ and $w\kappa\equiv z^2\pmod p$, and
+$k = \sum_j\kappa_j$. If $p$ is odd, the weights $\kappa$ admissible for a given $|z|$ lie in one class modulo $2p$.
+\end{corollary}
+
+\begin{proof}
+Theorem~\ref{thm:slice} with $i = j$ and $g = 0$, and $D(x)^2 = |D(x)|\equiv D(x)\pmod2$.
+\end{proof}
+
+With a translate of the contraction to $\mathbb{Z}_p$ fixed by a multiplier (Theorem~\ref{thm:kronecker}) and a budget for the
+deviation of each slice (Section~\ref{sec:method}), a search over the slice sums whose every leaf fails
+Corollary~\ref{cor:ruleW} settles \lrows{G3WRows} cases.
+
+\begin{theorem}[a multiplier theorem for $p\,\|\,n$; rule R]\label{thm:ruleR} % C73
+% Lean: General.ruleR_multiplier, General.ruleR_slices_fixed (General/)
+Let $a\colon\mathbb{Z}_p\times V\to\mathbb{Z}$ be as in Theorem~\ref{thm:slice}, $n\neq0$, and let $t$ be prime to $p|V|$ with
+$t\equiv1\pmod p$, $ty = p^fy$ for all $y\in V$, and $tx = q^{f_q}x$ for all $x\in\mathbb{Z}_p\times V$ and every prime
+$q\neq p$ dividing $n$; each such $q$ is prime to $p|V|$. Then $a(x) = a(tx-g)$ for some $g$. If moreover $\sum_x a(x)$ is
+prime to $|V|$, one translate of $a$ along $V$ has every slice fixed by $y\mapsto ty$, for all such $t$ at once.
+\end{theorem}
+
+\begin{proof}
+Let $W = a^{(t)}a^{(-1)}-\mu G$. As $t$ acts trivially on $\mathbb{Z}_p$ and as $\sigma = p^f$ on $V$,
+$W(i,g)+\mu = \sum_j\sum_ya_{j+i}(\sigma^{-1}(y+g))\,a_j(y)$, which by Theorem~\ref{thm:slice} is
+$\equiv|V|^{-1}\sum_jz_{j+i}z_j = |V|^{-1}(n[i=0]+|V|\mu)\equiv\mu\pmod p$; so $p\mid W$. For the other primes $q$,
+$q^{v_q(n)}\mid W$ as in McFarland's theorem~\cite[Thm.~5.1]{gordon}, since $q\nmid|G|$. So $n\mid W$, and $W/n$ is an integer
+function with $(W/n)(W/n)^{(-1)} = 1$, that is $\pm[g]$; the sign is $+$ because $\sum W = n$. Hence $a^{(t)} = [g]a$, i.e.\
+$a(x) = a(tx-g)$. If $\sum a$ is prime to $|V|$, take the translate along $V$ whose contraction $b$ to $V$ has
+$\sum_yb(y)\,y = 0$; then the $V$-part of $g$ is $0$ for every $t$, and the $\mathbb{Z}_p$-part too, since a nonzero period would
+make the contraction to $\mathbb{Z}_p$ constant, against $n\neq0$.
+\end{proof}
+
+No positivity enters, so Theorem~\ref{thm:ruleR} holds for signed difference sets and their contractions alike, and it needs
+no condition relating $n$ and $v$ at $p$: on its hypotheses it is strictly stronger than Miller's theorem~\cite[Thm.~7]{miller}
+and Arasu and Xiang's~\cite{arasu-xiang}, which need a part $n_1$ of $n$ that is large against $\lambda$
+(Theorem~\ref{thm:ramified}). It applies whenever $p\,\|\,n$ and $p\,\|\,v$, so in infinitely many cases. Restricting the
+search of Corollary~\ref{cor:ruleW} to slices fixed by $y\mapsto ty$ settles \lrows{G3RRows} cases, and rule P settles
+\lrows{G3Rows} cases.
+
+\begin{example}\label{ex:ruleR}
+There is no signed difference set with parameters $(69,64,25)$ in $\mathbb{Z}_{69} = \mathbb{Z}_3\times\mathbb{Z}_{23}$. Here
+$n = 39 = 3\cdot13$, $p = 3$ and $\gcd(v,n) = 3$, so Theorem~\ref{thm:mcfarland} does not apply. The integer $t = 4$ has
+$t\equiv1\pmod3$, $t\equiv3^3\pmod{23}$ and $t\equiv13^5\pmod{69}$, and $s = 42$ is prime to $23$; so by
+Theorem~\ref{thm:ruleR} a translate has every slice fixed by $y\mapsto4y$ on $\mathbb{Z}_{23}$, whose orbits are $\{0\}$, the
+squares and the non-squares. A slice then has $\kappa\in\{0,1,11,12,22,23\}$, and by Corollary~\ref{cor:ruleW},
+$2\kappa\equiv z^2\pmod 3$ leaves $\kappa\in\{0,11,12,23\}$. Three such weights do not add up to $k = 64$: the two largest
+sums are $69$ and $58$. So rules R and W together settle the case; rule T
+(Proposition~\ref{prop:ruleT}) also settles it, by a search. No criterion of Table~\ref{tab:reach} excludes it.
+\end{example}
+
+\begin{remark}[proved on paper]\label{rem:sliceh}
+The slice lemma also holds over $\mathbb{Z}[\zeta_h]$. Let $a\colon\mathbb{Z}_p\times V\to\mathbb{Z}[\zeta_h]$ satisfy
+$\sum_xa(x+g)\overline{a(x)} = n[g=0]+\mu$ with $p\,\|\,n$ and $p\nmid h|V|$. Then for every prime $\mathfrak p$ of
+$\mathbb{Z}[\zeta_{h|V|}]$ above $p$ and all $i$, $j$, $g$,
+$|V|\sum_ya_i(y+g)\overline{a_j(y)}\equiv z_i\overline{z_j}\pmod{\mathfrak p}$. The proof is the one above with
+$B_j = \sum_y\overline{a_j(y)}\,\psi(y)^{-1}$ read modulo $\mathfrak p$: the relation $\sum_jA_{j+i}B_j = 0$ and the Frobenius step
+hold in every commutative ring of characteristic $p$, and both $\sum_jA_j$ and $\sum_jB_j$ vanish only if $n\in\mathfrak p^2$,
+which is excluded because $p$ is unramified in $\mathbb{Q}(\zeta_{h|V|})$. One consequence is known: for a group-invariant
+Butson Hadamard matrix $\mathrm{BH}(G,h)$ the slice sums form a perfect sequence on $\mathbb{Z}_p$, so no such matrix exists
+when some prime $p\,\|\,|G|$ is unramified in $\mathbb{Q}(\zeta_h)$; this result is public, though not yet
+reviewed.\footnote{\url{https://github.com/acprk/butson-hadamard-prime-once} (October 2026).} The lemma over
+$\mathbb{Z}[\zeta_h]$ is not in Lean.
+\end{remark}
+
+For difference sets the decomposition of characters at a prime dividing $n$ once is in Leung, Ma and
+Schmidt~\cite{leung-ma-schmidt14} and Leung and Schmidt~\cite[Thm.~4.1]{leung-schmidt}, and its exclusivity in the
+unramified case goes back to Wilbrink~\cite{wilbrink}, Arasu~\cite{arasu-wilbrink} and Pott~\cite{pott}; we found neither the
+slice lemma nor its consequences in print, also after reading Lander's chapter~4~\cite{lander}.
+\subsection*{The reach of the criteria at a prime dividing $n$ once}
+
+Table~\ref{tab:reach-s5} lists the criteria of this section and, in its lower block, the special criterion of this family,
+which is in Appendix~\ref{app:technical}: the mod-$q$ split (Proposition~\ref{prop:modqsplit}). It writes the two
+alternatives of Result~\ref{thm:modq}, for the coset sums on a quotient, as congruences modulo $q$ and closes every choice
+of alternatives by relations that hold exactly over $\mathbb{Z}$ or by a lattice enumeration.
+
+\input{build/reach-s5}

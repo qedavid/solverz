@@ -3952,7 +3952,11 @@ N14593	SDS(243,121,24,[3,9,9])	none	7	ils	thm:ils	lean	7	ils			7	yes	Z44	SignedD
 N14594	SDS(243,121,24,[3,81])	none	6	unram	thm:unram	both	6	unram	6	fboundchain,unram,ruleqplain	6	yes	Z30	SignedDifferenceSets.unramifiedRows1_not_hasSDS
 N14595	SDS(243,121,24,[9,27])	none	6	contracted	C10	both	6	contracted	6	ruleqplain	6	yes	Z28	SignedDifferenceSets.CosetRows.n14595_not_hasSDS
 N14597	SDS(243,121,40,[3,3,3,3,3])	exists	8	sets	sec:constructions	set	8	sets			8	yes	Z49	SignedDifferenceSets.Answer.N14597.hasSDS
+N14598	SDS(243,121,40,[3,3,3,9])	exists	8	sets	sec:constructions	set	8	sets			8	no	Z110	SignedDifferenceSets.Answer.N14598.hasSDS
+N14599	SDS(243,121,40,[3,3,27])	exists	8	sets	sec:constructions	set	8	sets			8	no	Z110	SignedDifferenceSets.Answer.N14599.hasSDS
+N14600	SDS(243,121,40,[3,9,9])	exists	8	sets	sec:constructions	set	8	sets			8	no	Z110	SignedDifferenceSets.Answer.N14600.hasSDS
 N14601	SDS(243,121,40,[3,81])	none	4	ma	thm:ma	both	4	ma	4,6	ma,defect,fboundchain	4,6	yes	Z24	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02
+N14602	SDS(243,121,40,[9,27])	exists	8	sets	sec:constructions	set	8	sets			8	no	Z110	SignedDifferenceSets.Answer.N14602.hasSDS
 N14603	SDS(243,121,40,[243])	none	4	ma	thm:ma	both	4	ma	4,6	ma,maedge,defect,fboundchain	4,6	yes	Z24	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02
 N14608	SDS(243,122,59,[3,81])	none	6	fboundchain	thm:fbound	both	6	fboundchain	6	fboundchain	6	yes	Z36	SignedDifferenceSets.fieldDescentChainRows_not_hasSDS
 N14610	SDS(243,122,59,[243])	none	4	ma	thm:ma	both	4	ma	4,6	ma,maedge,defect,fboundchain	4,6	yes	Z24	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02

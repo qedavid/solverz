@@ -208,7 +208,7 @@ count over the table; computed, not checked in Lean).
 The example contradicts no published theorem. For non-cyclic $S$, Ma and Schmidt~\cite[Lemma~3.2]{ma-schmidt}
 (see~\cite[Lemma~4.2]{schmidt-jaco}) prove the following: if a set $D\ge0$ has $\chi(D)\equiv0$ modulo $|S|/\exp S$ for every
 $\chi\neq\chi_0$, then $D$ is a sum $\sum_{U\in R}UX_U+KY$ over a family $R$ of subgroups. Our example, although signed, has
-such a form (a direct computation; proved on paper):
+such a form (\lean{Tests.MaNonCyclic.sds981\_eq\_subgroup\_sum}):
 \[
   D = \langle(0,1)\rangle\,[(2,0)] + \langle(1,0)\rangle\,[(0,2)] - \langle(1,1)\rangle\,[(2,2)] - \langle(1,2)\rangle\,[(2,2)] .
 \]
@@ -257,9 +257,13 @@ autocorrelation, the terms with $\lambda$ carry the factor $\sum_{e\in\mathbb{Z}
 $n[g=0]$ and $T$ has autocorrelation $(n/4)[g=0]$.
 \end{proof}
 
-\begin{remark}[proved on paper]\label{rem:halving}
-The integers $k'$, $\lambda'$ and $k''$ always exist: the proof shows $4\mid k+\lambda$, $2\mid\lambda$ and, in the second
-part, $4\mid k-\lambda$. Lean takes them as hypotheses.
+\begin{remark}\label{rem:halving}
+Theorem~\ref{thm:halving} takes the integers $k'$, $\lambda'$ and $k''$ as hypotheses; they always exist. For every $h$ of
+order $2$, $\lambda = \sum_xD(x)D(x+h)$ is even, since the terms at $x$ and at $x+h$ are equal; this needs no parity
+hypothesis. Under the parity hypothesis $(D(x)+D(x+h))^2$ is $0$ or $4$, takes the same value at $x$ and at $x+h$, and sums
+to $2(k+\lambda)$; so $4\mid k+\lambda$ and $k+\lambda\ge0$ (\lean{IsSDS.exists\_halving\_params}). In the second part
+$4\mid k-\lambda$ is the hypothesis $4\mid n$ and not a conclusion, and $k''\ge0$ because $\lambda\le k$:
+$\sum_x(D(x)-D(x+g))^2 = 2k-2\lambda$ for $g\neq0$ (\lean{exists\_halves\_params}).
 \end{remark}
 
 The sources split a circulant weighing matrix as $(1+[h])Z+(1-[h])T$; the signed form with $\lambda\neq0$ is ours. A case
