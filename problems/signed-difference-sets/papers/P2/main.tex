@@ -10,12 +10,13 @@
 \usepackage[margin=2.5cm]{geometry}
 \usepackage{pgfplots} % loads TikZ; the figures in figures/
 \pgfplotsset{compat=1.18}
-\usetikzlibrary{arrows.meta,calc,shapes.geometric}
+\usetikzlibrary{arrows.meta,calc,shapes.geometric,patterns,decorations.pathreplacing}
 \definecolor{figBlue}{HTML}{0072B2}\definecolor{figOrange}{HTML}{E69F00} % Okabe-Ito, distinct in colour-blind vision
 \definecolor{figGreen}{HTML}{009E73}\definecolor{figRed}{HTML}{D55E00}
 \usepackage[hidelinks]{hyperref}
 
 \input{build/numbers}
+\input{build/existence} % existence.py: sets per method, credits, parameters, structure
 \input{build/figures} % figures.py
 \emergencystretch=1.5em % room for lines with long Lean names
 \newcommand{\repo}{\url{https://github.com/qedavid/solverz}}
@@ -35,8 +36,9 @@
 \theoremstyle{remark}
 \newtheorem{remark}[theorem]{Remark}
 
-\title[Signed difference sets: classical methods, new criteria, verified census]{Signed difference sets in abelian groups:\\
-classical methods, new criteria, and a formally verified census}
+\title[Signed difference sets in abelian groups]{Signed difference sets in abelian groups:\\
+classical methods, new nonexistence criteria and constructions,\\
+formally verified in Lean}
 \author{David Schneider}
 \address{Independent researcher, Austria}
 \email{david.schneider1920@gmail.com}
@@ -66,9 +68,9 @@ classical methods, new criteria, and a formally verified census}
 \input{sections/primeonce}      % Section 5 (frame.md): mod-q vanishing, Wilbrink; the slice lemma, rules P, W, R; its reach table
 \input{sections/descent}        % Section 6 (frame.md): field descent, inertia; McFarland's theorem, the failures, the repair on G - D; orbit counting; its reach table
 \input{sections/lines}          % Section 7 (frame.md): the Iiams-Liebler-Smith identity, line tomography, line blocks; Tan's channels, signed Arasu-Ma, the join; its reach table
+\input{sections/constructions}  % Section 8 (frame.md): the transfer theorem, PDS and RDS constructions, doubling, skew Hadamard minus a PDS; the sets found
 \input{sections/moved-from-s2}  % holding file: Table known (to the introduction, C11), the Baumert sentence (C8), Figure open (C11)
-\input{sections/method}         % searches and certificates; how Lean checks a row
-\input{sections/constructions}  % the new sets
+\input{sections/method}         % certificates; how Lean checks a row (the searches: Appendix C)
 \input{sections/tables}         % counts: settled per theorem (reach: Tables tab:reach-s3 ... tab:reach-s7); corrections; CW(195,100)
 \input{sections/open}           % what stays open
 \input{sections/ai}             % how the work was done (AI tools, verification)
@@ -79,5 +81,6 @@ classical methods, new criteria, and a formally verified census}
 \appendix
 \input{sections/appendix}       % statement -> Lean name; the data
 \input{sections/technical}      % certificate templates, per-case hypotheses, single-case results
+\input{sections/data}           % Appendix C: the searches; the parameters of our sets
 
 \end{document}

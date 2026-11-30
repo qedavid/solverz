@@ -5,7 +5,7 @@ before the reframe is at tag `signed-difference-sets/p2-old-frame` (`git show <t
 
 ## Title
 
-Signed difference sets in abelian groups: classical methods, new criteria, and a formally verified census
+Signed difference sets in abelian groups: classical methods, new nonexistence criteria and constructions, formally verified in Lean
 
 "Formally verified" in the title, Lean in the abstract; Gordon's table named in the abstract, not the title.
 
@@ -320,3 +320,4 @@ Log:
 - §6: the Johnsen counts and tab:nonmult print only once C7 wires the existence generator (guards in descent.tex; refresh data/existence for Z110); prop:splitsearch newly written, credit open (R96); bib entries mcfarland-ma90 and arasu-ma-jspi01 unverified; Hall–Ryser Thm 3.1 and Lander Thm 5.3 cited as instructed (Hall–Ryser checked by A2; Lander read by A2 in the library); thm:kronecker still cites Leung–Schmidt Result 2.5 (open point from §4); §6 is ≈ 6.5 pp against ≈ 5.5; ex:inertia names the old tab:reach; §2.4's last sentence still says 'proved on paper' for the (9,8,−1) decomposition (now Lean).
 - §7: ≈ 3.6 pp against ≈ 3; Table known and Figure open print after §7 under the holding heading until C11; the tomography sentence says 264 + 12 = 276 while the reach table has 278 (Z109); thm:lineblocks cites thm:block in App. B (forward reference); the opening's 'published for difference sets / weighing matrices' rests on bib titles; drafts/open.tex still uses dropped sec:res-* labels; overview.py's temporary tab:reach alias can go.
 - Reach tables (the user, 2026-11-30): the five per-section reach tables leave §3–§7; the one-line count sentences after the theorems stay; §9 gets one combined reach table (all families, all columns) next to the waterfall figure; the introduction's family table keeps its single cases column. Done at C8 (§9). The leftovers after §7 (Figure open, Table known) stay visible until C11.
+- Title changed (the user, 2026-11-30): "Signed difference sets in abelian groups: classical methods, new nonexistence criteria and constructions, formally verified in Lean"; running head "Signed difference sets in abelian groups".
