@@ -287,3 +287,43 @@ only with free RAM >= its peak + 4 GB (the user is away); one heavy build at a t
   data/reach.tsv regenerated (analyze.py, curate_reach.py) with **no change**: its reach and Only-it count complete
   scans only, and the four stopped rules stay prefix scans; overview.py and census.py re-run.
 - **Queued:** Q2 on N785 with a 9 GB cap (starts only with ≥ 13 GB available).
+
+## Signed-Lehmer fix
+
+Agent, 2026-12-01, after R123 (FLAWED). Files: `scratch/signed-lehmer/` (`notes.md`, `pell.py`, `primality.py`,
+`curves12.py`, `pell.out`, `pell.summary`, `pell_certs.json`; the first list kept as `pell.out.v1`). Nothing committed,
+paper untouched. This replaces the prime lists and counts of the "Signed-Lehmer" section above.
+
+- **Flaw 1, `pell.py`.** Both signs of u are tested (b may be negative; one sign always works, so every Pell solution
+  counts); orbits from both signs of every seed, equal to brute force over w ≤ 2·10⁶; each q re-checked in its second
+  form. Also fixed: the old L1 bound was t < 10¹⁵⁰ instead of q < 10³⁰⁰, and its "deterministic" Miller–Rabin used 12
+  bases up to 3·10²⁴ (12 bases are proved only to 3.18·10²³; now 13 bases, proved to 3.317·10²⁴). Below 10³⁰⁰:
+  - L1: 195 solutions, 5 primes: 73, 104411704393, 160459573394847767113, 103 and 119 digits; all proved.
+  - L2: 584 solutions, 5: 26041, 660279756217, 1170981173979393997260217, 60 digits (proved); 287 digits (probable).
+  - S1: 196 solutions, 13: 89, 601, 87641, 101123161, **783552089** (fifth), 1204160325280281689,
+    275606186384944356472894809689, 3787286637619802811139245607627160338916441, 77, 79, 80, 92 digits (these twelve
+    proved); 193 digits (probable).
+  - S2: 389 solutions, 6: 1289, 608847661675922180606186761, 52, 64, 113 digits (proved); 89 digits (probable).
+  - Proved = strong test to the 13 bases 2..41 below 3317044064679887385961981 (Sorenson–Webster 2017), else an N−1
+    certificate (Pocklington, or Brillhart–Lehmer–Selfridge Thm 5; factors of q − 1 by rho and ECM), re-verified from
+    `pell_certs.json` (26 of 26). Probable = 13 fixed + 40 random strong tests; no certificate found in 90 s.
+- **Flaw 2, the 12 curve classes.** Written out in `notes.md` ("Curve classes by hand"; `curves12.py` prints the
+  systems): in every curve case of the twelve the system is X = ±A, Y = B = 0, so q = X² is a square. None is of the
+  type q = 4Y².
+- **Flaw 3, L2's parity: proved.** In ℤ[√2] the solutions of t² − 8w² = 49 are ±(3+2√2)ᵏ times 7, 11 ± 6√2; w odd
+  forces k even, and then 3 | w, so 9 | q (or 7 | w and 49 | q). Same argument: L1 with w even has 9 | q. So for primes
+  the conditions without parity are Lehmer's. Also checked on all solutions with w < 10²⁰⁰.
+- **Flaw 4, sources.** "As I remember" is gone: the forms are Lehmer's (1955; Storer 1967; neither opened), matched to
+  Li–Momihara arXiv:2507.18045 Table 1 (f even, all entries) and Huczynska–Johnson arXiv:2201.07553v3 Thm 7.4 (f odd,
+  the row (i,0)), with x = −X, a = −A (R123 finding 6). Left open and said so: the f-odd entries beyond (i,0) rest on
+  the unopened originals plus the numerical checks (2,460 fields, 5,598 primes to 10⁷, p = 101123161).
+- **Flaw 5, credit.** (73,64,0) is a CW(73,64) (Arasu–Hollon Table 14, E20 row AH-[73]-64; family attributed to
+  Seberry Wallis–Whiteman 1975, not read), its zero class C₆ a (73,9,1) planar difference set; (73,36,4), (73,64,0),
+  (89,33,1) were "exists" (E6: N970, N982, N1549). New as far as we know: the sets at 601, 1289, 4201, 87641,
+  families (iii), (iv), and the completeness.
+- **Flaw 6.** Final theorem, proof sketch and credit: `notes.md`, "Statement for a claim file"; §8 remark draft
+  (labelled proved on paper, not in Lean; O530–O532 in Lean): same file, last section. `lehmer53` is not in
+  `refs.bib` yet.
+- **Limits.** Three members are probable primes only (L2 287, S1 193, S2 89 digits). Prime powers above 10⁵ not
+  examined for the four families (the statement is for primes). The corrected statement has not been to the refuter.
+- Compute: one thread, below-normal priority, under 100 MB, about 8 min.
