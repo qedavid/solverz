@@ -39,3 +39,13 @@
 - WP2.13 C62's 249 long-list cases: out of P2 (follow-up); P2 states the split in its proved scope, §11 points there.
 - WP2.14 NL m = 7 member in Lean: skipped.
 - WP3 records cleanup: now (one agent).
+- WP4.1 Gordon's 148 failing stored sets: pattern check first (storage conventions; scratch/gordon-stored/, running); no sentence in P2 until Gordon has answered; Gordon told with the preprint, only about real failures.
+- WP4.2 Johnson v1.0: download approved; credit for the 24 (and ~168) rows settled from it (running).
+- WP4.3 DS(4606,1536,512): checked 2026-12-01 via the GitHub API: dmgordo/difference-sets' latest commit is still e936aaba (2026-11-12, 'Final update to difference set database, code.'), the copy we used; no download needed. §9.5 cites that commit.
+- WP4.4 Hall: §1 and §6 say 'fail in their classical form; forms with a size condition survive (ours, in Lean; a sharper one by Johnson, informal)'; the full Theorem A remark decided after WP2.4's orbit test.
+- WP4.5 slice lemma: precise wording in §5: 'The slice lemma is ours; its diagonal case was posted first, found independently, by 4ndrxxs.'
+- WP4.6 RDS(469,n,208,lambda), n = 2, 4, 46, 92 (open in Gordon's RDS table, excluded by the fold since 208 is not a square): one sentence in §9.5 with its true label (Lean if the RDS fold is in Lean, else proved on paper); also on the Gordon list.
+- WP4.7 F15 ('a rule's edge is a rich source'): one sentence closing 9.2's guide.
+- WP4.8 4ndrxxs: compile their repository separately in its own Lean 4.36 toolchain (download of toolchain + Mathlib cache approved), build --wfail, #print axioms; our library untouched; if clean, the 21 cases count as theirs, Lean-checked by us (like Johnson's sets). Timing: overnight list.
+- WP4.9 untracked Lean files: left as they are (never archived); the 286 for open cases get tracked as they build; the generator scripts named by tracked Lean files committed (chanpowrows, exemptrows, joinrows, mfgrows, oddfibrerows).
+- WP4.1 result (scratch/gordon-stored/report.md): 147 v1.2 stored sets in 21 cyclic keys are real errors (wrong P/N split), all replaced by valid sets in v2.0. Nothing in P2; one confirmation line in the preprint note to Gordon.
