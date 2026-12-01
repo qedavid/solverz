@@ -19,7 +19,11 @@ Thm.~\ref{thm:main} & one theorem for each case: the column \texttt{lean} of \te
 Result~\ref{lem:square} & \lean{IsSDS.sum\_sq}\\
 Result~\ref{lem:translate} & \lean{IsSDS.translate}, \lean{IsSDS.neg}\\
 Result~\ref{lem:contraction} & \lean{abs\_contract\_le}, \lean{card\_fibre\_eq}, \lean{sum\_fibre}, \lean{IsSDS.contract\_sq}, \lean{IsSDS.contract\_autocorr}, \lean{IsSDS.sum\_abs\_contract\_le}, \lean{IsSDS.sum\_abs\_contract\_parity}\\
+Lemma~\ref{rem:fold} & \lean{HasDS.hasSDS\_fold}\\
 Result~\ref{thm:pds} & \lean{IsPDS.isSDS\_minusZero}, \lean{IsPDS.hasSDS}\\
+Result~\ref{res:mcfarland} & \lean{exists\_translate\_fixed\_of\_autocorr'}\\
+Cor.~\ref{thm:mcfarland} & \lean{IsSDS.exists\_translate\_fixed'}; \lean{IsSDS.exists\_translate\_fixed}\\
+Cor.~\ref{thm:contracted} & \lean{IsSDS.exists\_translate\_fixed\_contract'}; \lean{IsSDS.exists\_translate\_fixed\_contract}\\
 Thm.~\ref{thm:parity} & \lean{IsSDS.exists\_zeros\_of\_parity}; \lean{not\_hasSDS\_of\_supportParity}\\
 Ex.~\ref{ex:parity} & \lean{ParityRows.parityRows\_not\_hasSDS}\\
 Thm.~\ref{thm:complement} & \lean{General.complement\_bounds}, \lean{IsSDS.compBounds}; \lean{CompRow.not\_hasSDS}\\
@@ -55,8 +59,6 @@ Thm.~\ref{thm:unram} & \lean{IsSDS.totient\_mul\_le}\\
 Result~\ref{thm:kronecker} & \lean{IsSDS.exists\_translate\_fixed\_of\_prime}; \lean{not\_hasSDS\_of\_rcosetRow}\\
 Thm.~\ref{thm:inertia} & \lean{General.no\_autocorr\_inertia}, \lean{General.IsSDS.no\_contraction\_inertia}, \lean{InertiaDescent.false\_of\_inertia}; \lean{not\_hasSDS\_of\_inertiaRow}\\
 Ex.~\ref{ex:inertia} & \lean{InertiaRows.n473\_not\_hasSDS}\\
-Result~\ref{thm:mcfarland} & \lean{IsSDS.exists\_translate\_fixed'}; \lean{IsSDS.exists\_translate\_fixed}\\
-Result~\ref{thm:contracted} & \lean{IsSDS.exists\_translate\_fixed\_contract'}; \lean{IsSDS.exists\_translate\_fixed\_contract}\\
 Result~\ref{thm:exempt} & \lean{IsSDS.exists\_translate\_fixed\_contract\_selfConj}\\
 Result~\ref{thm:partial} & \lean{MF.exists\_multiplier\_of\_partial}; \lean{not\_hasSDS\_of\_mfRow}; \lean{not\_hasSDS\_of\_mfgOrbitRow}\\
 Ex.~\ref{ex:fmt} & \lean{Multipliers.N31752.not\_isMultiplier\_two}, \lean{Multipliers.N31752.not\_exists\_neg\_two}, \lean{Multipliers.CW91.isSDS}, \lean{Multipliers.CW91.not\_isMultiplier\_two}, \lean{Multipliers.CW91.not\_exists\_neg\_two}, \lean{Multipliers.CW91.not\_isMultiplier\_three}, \lean{Multipliers.CW91.not\_exists\_neg\_three}\\

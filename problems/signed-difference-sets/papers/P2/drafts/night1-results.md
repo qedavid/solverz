@@ -426,3 +426,11 @@ Not yet reviewed by the refuter.
   finishing (stopped by the coordinator; elaboration cost, cause not identified). No row has elaborated. First step of
   the next quiet night: find the elaboration cost, rerun the skeleton check on N3066 and N3042, then build
   (`experiments/E38/out/queue.tsv`).
+- **Agent 1b, second pass (21:52).** The 4ndrxxs build ended at 21:51: 357 built, 6 failed, 135 blocked behind them.
+  None of the 6 is a proof failure: 4 were killed by the RAM watchdog, alone, at < 4 GB free (SignedSevenProfiles,
+  SignedSmallCoefficients, SignedNinePrime5, SignedSmallTwelve; 2.7–4.9 GB each, under other agents' load) and 2 logged
+  style notices (SignedSelfVariance: unused-tactic linter; SignedUnsigned49: `if_neg` deprecated). Both notices
+  added to the allowed style lints (recorded in `lints.tsv`), failures reset, build resumed with the same scheduler.
+  The first Cases4n check ran on the incomplete build (exit 1, missing imports) and the heavy lane had just started
+  waiting; both stopped and re-chained in `scratch/night1/chain2.sh`: build4n → Cases4n (`4n/cases4n.out`) → heavy
+  lane → axioms batch 2 (`ax_batch2.out`).

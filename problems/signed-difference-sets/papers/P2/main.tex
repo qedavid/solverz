@@ -32,7 +32,14 @@
 
 \numberwithin{theorem}{section} % e-jc.sty defines theorem, lemma, proposition, corollary, definition, example, remark
 \theoremstyle{plain}
-\newtheorem{result}[theorem]{Result} % a known result, used unchanged; its heading gives the source
+\newtheorem{result}[theorem]{Result} % a known result, quoted as published; its heading gives the source
+% The dagger marks a statement that is not formalized in Lean (the convention is stated in the Introduction).
+\newtheorem{theoremd}[theorem]{Theorem\textsuperscript{\textdagger}}
+\newtheorem{propositiond}[theorem]{Proposition\textsuperscript{\textdagger}}
+\newtheorem{lemmad}[theorem]{Lemma\textsuperscript{\textdagger}}
+\newtheorem{corollaryd}[theorem]{Corollary\textsuperscript{\textdagger}}
+\newtheorem{resultd}[theorem]{Result\textsuperscript{\textdagger}}
+\numberwithin{equation}{section}
 
 \dateline{TBD}{TBD}{TBD} % submission, acceptance, publication (the editors fill the last)
 \MSC{05B10, 05B20, 68V20}

@@ -37,6 +37,8 @@ RENAME = {
 # label -> the library theorems that state the statement as printed, the general form first
 CLOSER = {
     "lem:square": ["IsSDS.sum_sq"],
+    "rem:fold": ["HasDS.hasSDS_fold"],  # Lemma (folding)
+    "res:mcfarland": ["exists_translate_fixed_of_autocorr'"],  # the Result as published; its corollaries follow
     "lem:translate": ["IsSDS.translate", "IsSDS.neg"],
     "lem:contraction": ["abs_contract_le", "card_fibre_eq", "sum_fibre", "IsSDS.contract_sq", "IsSDS.contract_autocorr",
                         "IsSDS.sum_abs_contract_le", "IsSDS.sum_abs_contract_parity"],

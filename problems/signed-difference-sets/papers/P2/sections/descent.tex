@@ -8,7 +8,7 @@ such a root of unity, which bounds $n$. The multiplier theorems (Section~\ref{se
 translate of $D$, and orbit counting (Section~\ref{sec:orbits}) uses a set that its multipliers fix. Field descent is a
 character argument and holds for signed difference sets (Section~\ref{sec:carryover}). The multiplier theorems are where
 the line of Section~\ref{sec:carryover} is drawn: McFarland's theorem is a character argument and survives
-(Result~\ref{thm:mcfarland}); Hall's First and Second Multiplier Theorems, the multiplier conjecture and two of Johnsen's
+(Corollary~\ref{thm:mcfarland}); Hall's First and Second Multiplier Theorems, the multiplier conjecture and two of Johnsen's
 restrictions on $-1$ as a multiplier use nonnegative coefficients and fail, each on an explicit set
 (Examples~\ref{ex:fmt}--\ref{ex:johnsen}); and what returns does so through $G-D$, at the cost $\mu'$
 of~\eqref{eq:complement}. The published results are stated as Results. Ours are unramified descent
@@ -45,7 +45,7 @@ each prime divisor of $n$. Then $\phi(u)\,n\le u\,F\,c^2$.
 \end{theorem}
 
 \begin{proof}
-By Result~\ref{thm:contracted}, a translate $Y$ of the coset sums on $\mathbb{Z}_u$ is fixed by every
+By Corollary~\ref{thm:contracted}, a translate $Y$ of the coset sums on $\mathbb{Z}_u$ is fixed by every
 such $t$; it has $|Y|\le c$ and autocorrelation $n[g=0]+\lambda c$. For a unit $z$ let
 $\chi_z(Y) = \sum_hY(h)\zeta^{zh}$, $\zeta = e^{2\pi i/u}$. Replacing $h$ by $th$ gives
 $\chi_z(Y) = \sum_hY(h)\zeta^{zh}\omega_h^j$ with $\omega_h = \zeta^{zFh}$, a $d$-th root of unity; averaging over $j<d$
@@ -139,31 +139,9 @@ through $G-D$, under a size condition on $n_1$ and $v-2s+\lambda$.
 
 \subsubsection*{What survives}
 
-\begin{result}[McFarland~{\cite[Thm.~9.1]{mcfarland-thesis}}; stated for {$\mathbb{Z}[G]$} in {\cite[Thm.~5.1]{gordon}}, {\cite[Result~3.2]{tan}}]\label{thm:mcfarland} % C9, C15
-Let $D$ be a signed difference set on $G$ with $n\neq0$ and $\gcd(v,n)=1$. Then some translate of $D$ is fixed by every
-integer $t$ prime to $v$ with $t\equiv p^{f_p}\pmod{\exp G}$ for every prime $p\mid n$.
-\end{result}
-
-\begin{remark}[proved in~{\cite[Thm.~9.1]{mcfarland-thesis}}; see {\cite[Thm.~5.10]{lander}}]\label{rem:mcfarland}
-McFarland's theorem holds for every $D\in\mathbb{Z}[G]$ with $DD^{(-1)}\equiv n\pmod G$ and $\gcd(v,n)=1$: each such $t$ is a
-multiplier. One translate is fixed by all of them at once because $\gcd(s,v)=1$, which follows from $s^2 = n+\mu v$: it is
-the translate with $\sum_x D(x)\,x = 0$ (Lander~\cite[Thm.~5.10]{lander}; cf.\ McFarland and Rice~\cite{mcfarland-rice}).
-This integer form, with the common translate, is also a Lean theorem (\lean{exists\_translate\_fixed\_of\_autocorr'}).
-\end{remark}
-
-With an exhaustion over the orbits of these multipliers (Section~\ref{sec:method}), the result settles
-$\zrows{Z15}+\zrows{Z27}+\zrows{Z108}$ cases. The same holds for the coset sums on a quotient.
-
-\begin{result}[the contracted multiplier theorem; Lander~{\cite[Thm.~5.6]{lander}}; for weighing matrices {\cite[Thm.~4.1]{agz}}]\label{thm:contracted} % C10, C16
-Let $a$ be the contraction of a signed difference set to a quotient $H$ with $n\neq0$ and $\gcd(|H|,n)=1$. Then some
-translate of $a$ is fixed by every integer $t$ prime to $|H|$ with $t\equiv p^{f_p}\pmod{\exp H}$ for every prime
-$p\mid n$.
-\end{result}
-
-This is the integer form of Result~\ref{thm:mcfarland} (Remark~\ref{rem:mcfarland}) applied to the coset sums, whose
-autocorrelation is $n[g=0]+\lambda c$ by Result~\ref{lem:contraction}
-(\lean{IsSDS.exists\_translate\_fixed\_contract'}). With a search over the coset sums that the multipliers fix
-(Section~\ref{sec:method}), it settles $\zrows{Z28}+\zrows{Z51}$ cases. A self-conjugate prime needs no congruence.
+McFarland's theorem and its form on quotients are Result~\ref{res:mcfarland} and
+Corollaries~\ref{thm:mcfarland} and~\ref{thm:contracted}.
+A self-conjugate prime needs no congruence.
 
 \begin{result}[{\cite[proof of Thm.~3.1]{gordon-schmidt}}, Arasu and Xiang~\cite{arasu-xiang}]\label{thm:exempt} % C25
 Let $a$ be the contraction of a signed difference set to $H$ with $n\neq0$ and $\gcd(|H|,n)=1$. Then some translate of $a$
@@ -248,7 +226,7 @@ nor $7$ is a multiplier (\lean{Multipliers.N21455.not\_isMultiplier\_two}).
 The matrix $\mathrm{CW}(91,36)$ is Arasu and Seberry's; that $2$ and $3$ are not multipliers of it, and the examples with
 $\lambda\neq0$, we did not find in print. We have no set with $\lambda\neq0$ and $\gcd(v,n) = 1$ on which the First
 Multiplier Theorem fails. McFarland's theorem survives: in Examples~\ref{ex:smt} and~\ref{ex:multconj}, where
-$\gcd(v,n) = 1$, Result~\ref{thm:mcfarland} needs a $t$ that is a power of every prime divisor of $n$ at once, and the
+$\gcd(v,n) = 1$, Corollary~\ref{thm:mcfarland} needs a $t$ that is a power of every prime divisor of $n$ at once, and the
 integers $2$, $5$ and $7$ are not of this kind there.
 
 % The counts and Table tab:nonmult: existence.py (build/existence.tex, build/existence-nonmult.tex).
@@ -260,7 +238,7 @@ prime that is not a numerical multiplier (Table~\ref{tab:nonmult}), \exMultFailC
 the \exFMTPop{} sets with such a prime $p>|\lambda|$. The failures are at $p = 2$ in \exMultTwoFail{} of \exMultTwoTests{}
 tests (in \exMultTwoSupport{} of them $2$ still maps the support to a translate, and only the signs disagree), and at odd
 $p$ in \exMultOddFail{} of \exMultOddTests{}. All \exCoprime{} of our sets with $\gcd(v,n) = 1$ agree with
-Result~\ref{thm:mcfarland}, a check of the computation.
+Corollary~\ref{thm:mcfarland}, a check of the computation.
 
 \input{build/existence-nonmult}
 
@@ -355,7 +333,7 @@ for all $\chi\neq\chi_0$; by Fourier inversion and $\gcd(v,n_1) = 1$, $n_1\mid W
 translate.
 \end{proof}
 
-Unlike Result~\ref{thm:mcfarland}, this needs $\gcd(v,n_1)=1$ only for the part $n_1$ of $n$; the price is the size
+Unlike Corollary~\ref{thm:mcfarland}, this needs $\gcd(v,n_1)=1$ only for the part $n_1$ of $n$; the price is the size
 condition, which holds only when $s$ is large (Section~\ref{sec:carryover}). On a fibre of a subgroup fixed by $t$, the Walsh
 transform over the $2$-part and Parseval then leave no admissible fibre data in \zrows{Z54} cases
 (Section~\ref{sec:method}); this last step is ours.
@@ -452,7 +430,7 @@ $2n\le F+6M$, where $M$ is the number of $x$ with $D(x) = -1$, and $2M = k-s$.
 \end{proof}
 
 Lean proves the two bounds as \lean{IndexQ.two\_mul\_le\_forced} and \lean{IndexQ.two\_mul\_le\_forced\_minus}. With
-Result~\ref{thm:mcfarland}, which gives a translate fixed by all its multipliers, and with $-D$ in place of $D$ where
+Corollary~\ref{thm:mcfarland}, which gives a translate fixed by all its multipliers, and with $-D$ in place of $D$ where
 $s<0$, a case with $\gcd(v,n) = 1$ has no signed difference set if $4F<2n$ or $F+3(k-|s|)<2n$ for some set $T$ of these
 multipliers and some $p_0$ (\lean{IndexQ.not\_hasSDS\_of\_forcedRow}, \lean{IndexQ.not\_hasSDS\_of\_forcedSignRow}). The
 two tests settle \zrows{Z102} and \zrows{Z103} cases. The second is the stronger one when $k-|s|$ is small: for the

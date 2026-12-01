@@ -290,7 +290,7 @@ are open here until the library has them.
 
 \subsubsection*{Why they are open}\label{sec:open-why}
 We sort the open cases by the first hypothesis of our tools that fails. The first split is $\gcd(v,n)$: McFarland's
-theorem (Result~\ref{thm:mcfarland}) needs $\gcd(v,n) = 1$, which holds in \openCoprime{} of the cases and fails in
+theorem (Corollary~\ref{thm:mcfarland}) needs $\gcd(v,n) = 1$, which holds in \openCoprime{} of the cases and fails in
 \openGcd. Table~\ref{tab:opentypes} lists the types.
 
 \begin{table}[ht]\small
@@ -314,7 +314,7 @@ Type & Cases & Cyclic & Open in every source & Smallest case\\
 \end{tabular}
 \end{table}
 
-\emph{Coprime cases.} If $\gcd(v,n) = 1$, Result~\ref{thm:mcfarland} makes every $t$ in
+\emph{Coprime cases.} If $\gcd(v,n) = 1$, Corollary~\ref{thm:mcfarland} makes every $t$ in
 $M = \bigcap_{q\mid n}\langle q\rangle\le(\mathbb{Z}/e\mathbb{Z})^\times$, $e = \exp G$, a multiplier, and one translate of
 $D$ is fixed by all of $M$; a search may then run over functions constant on the $M$-orbits. The other tools for these
 cases need a self-conjugate prime (Result~\ref{thm:turyn}, Proposition~\ref{prop:box}, Theorem~\ref{thm:rigid}).
@@ -333,7 +333,7 @@ cases need a self-conjugate prime (Result~\ref{thm:turyn}, Proposition~\ref{prop
 \end{itemize}
 
 \emph{Cases with $\gcd(v,n)>1$.} If a prime $p$ divides both $v$ and $n$, no multiplier theorem applies to $G$ itself.
-Result~\ref{thm:mcfarland} still applies to the contraction to $G/U$, where $U$ is the product of the Sylow subgroups of
+Corollary~\ref{thm:mcfarland} still applies to the contraction to $G/U$, where $U$ is the product of the Sylow subgroups of
 $G$ at the primes dividing $\gcd(v,n)$; it gives a nontrivial multiplier there in \openGcdQuotientMult{} of these
 cases, but the open part is the lift from $G/U$ to $G$. The $p$-local tools of Section~\ref{sec:family4} (Ma's lemma,
 Result~\ref{thm:ma}, and what is built on it; the $p$-group quotients) and the lines of Section~\ref{sec:family7} need
@@ -402,7 +402,7 @@ The smallest open case, $(\wkV,\wkK,\wkLam)$ in $G = \wkGroup$, shows where each
 and $s^2 = n+\lambda v = \wkSsq$, so $s = \pm\wkS$; for $s = \wkS$ the set has \wkPlus{} entries $+1$ and \wkMinus{}
 entries $-1$. The exponent of $G$ is $e = \wkExp$, and $\gcd(v,n) = 1$.
 
-\emph{Multipliers.} Since $\wkN\equiv1\pmod{\wkExp}$, the group $M$ of Result~\ref{thm:mcfarland} is trivial, and every
+\emph{Multipliers.} Since $\wkN\equiv1\pmod{\wkExp}$, the group $M$ of Corollary~\ref{thm:mcfarland} is trivial, and every
 orbit search runs on all \wkOrbits{} elements of $G$.
 
 \emph{Self-conjugacy.} For the same reason $\langle\wkN\rangle$ is trivial modulo \wkDivisors: $\wkN$ is self-conjugate
@@ -487,7 +487,7 @@ Section~\ref{sec:problems} lists open problems that these cases raise.
 
 A difference set is a signed difference set without the value $-1$, a group-developed weighing matrix is one with
 $\lambda = 0$ (Section~\ref{sec:beside}), and a difference set in $\mathbb{Z}_2\times H$ folds to a signed difference
-set with $\lambda = 0$ in $H$ (Remark~\ref{rem:fold}; \lean{HasDS.hasSDS\_fold}). So a criterion of
+set with $\lambda = 0$ in $H$ (Lemma~\ref{rem:fold}; \lean{HasDS.hasSDS\_fold}). So a criterion of
 Sections~\ref{sec:family3}--\ref{sec:family7} that excludes the signed difference set excludes the object. We apply
 them to open entries of four other tables.
 
@@ -562,7 +562,7 @@ On the entries of the difference set table with $v>\xt{t4.vmax}$ only the second
 Gordon's table of difference sets~\cite{gordon-ds-db} lists the parameters $(4606,1536,512)$ as excluded in the cyclic
 group and as open in $\mathbb{Z}_7\times\mathbb{Z}_{658}\cong\mathbb{Z}_2\times\mathbb{Z}_7^2\times\mathbb{Z}_{47}$. They
 are the case $t = 5$ of the second family of Leung, Ma and Schmidt~\cite[Thm.~1.3(ii)]{lms10}. We pass to the complementary
-difference set, with parameters $(4606,3070,2046)$ and the same $n$. By the contracted multiplier theorem~\cite[Cor.~VI.5.13]{bjl} (Result~\ref{thm:contracted}), $2$ is a multiplier of the contraction to
+difference set, with parameters $(4606,3070,2046)$ and the same $n$. By the contracted multiplier theorem~\cite[Cor.~VI.5.13]{bjl} (Corollary~\ref{thm:contracted}), $2$ is a multiplier of the contraction to
 $G/\mathbb{Z}_2$, so the contraction of a translate to $\mathbb{Z}_7\times\mathbb{Z}_{47}$ is an integer solution of
 the equations of Result~\ref{lem:contraction} that is fixed by $2$. An exhaustive computer search over the
 \landerOrbits{} orbits of $2$ (\landerCandidates{} candidates, in \landerPrograms{} independent programs) finds none; not

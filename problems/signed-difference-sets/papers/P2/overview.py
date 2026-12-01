@@ -164,7 +164,7 @@ KNOWN = (
     Known("McFarland's multipliers", "thm:mcfarland",
           r"$\gcd(v,n) = 1$: a translate is fixed by every $t\equiv p^{f_p}\pmod{\exp G}$, $p\mid n$.",
           ("mcfarland-thesis", "gordon", "tan"), ("IsSDS.exists_translate_fixed'",)),
-    Known("integer form", "rem:mcfarland", r"Every $D\in\mathbb{Z}[G]$ with $DD^{(-1)}\equiv n\pmod G$.",
+    Known("integer form", "res:mcfarland", r"Every $D\in\mathbb{Z}[G]$ with $DD^{(-1)}\equiv n\pmod G$.",
           ("mcfarland-thesis", "lander"), ("exists_translate_fixed_of_autocorr'",), indent=True),
     Known("contracted form", "thm:contracted", r"The same for coset sums on $H$ with $\gcd(|H|,n) = 1$.",
           ("lander", "agz"), ("IsSDS.exists_translate_fixed_contract'",), ("C10", "C16"), indent=True),
@@ -204,8 +204,24 @@ def tex_lean(name: str) -> str:
     return r"\lean{" + name.replace("_", r"\_\allowbreak ").replace(".", r".\allowbreak ") + "}"
 
 
+ENV_REF = {"theorem": "Thm.", "proposition": "Prop.", "corollary": "Cor.", "lemma": "Lemma", "result": "Result",
+           "remark": "Rem.", "example": "Ex."}  # by environment; a trailing "d" (the dagger forms) is dropped
+ENV_OF: dict[str, str] = {}
+
+
+def env_of(label: str) -> str | None:
+    """The environment that carries `label` in the sections (the statements keep their labels when their kind changes)."""
+    if not ENV_OF:
+        pat = re.compile(r"\\begin\{(" + "|".join(ENV_REF) + r")d?\}[^\n]*(?:\n)?[^\n]*?\\label\{([^}]*)\}")
+        for f in sorted((HERE / "sections").glob("*.tex")):
+            for m in pat.finditer(f.read_text(encoding="utf-8")):
+                ENV_OF.setdefault(m.group(2), m.group(1))
+    return ENV_OF.get(label)
+
+
 def ref(label: str) -> str:
-    kind = "Result" if label in RESULTS else REF[label.split(":")[0]]
+    env = env_of(label)
+    kind = ENV_REF[env] if env else "Result" if label in RESULTS else REF[label.split(":")[0]]
     return kind + r"~\ref{" + label + "}"
 
 
