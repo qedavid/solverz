@@ -90,3 +90,4 @@
 - Approved: N51446, N60368 as one Solution (same rule as Z51: McFarland fixes the coset sums, kernel search; JoinCosetRows Part36/37).
 - Approved: N23549, N23579, N3985 as one Solution (Klein join, same rule as Z88/Z107; KleinJoinRows Part05, Part16). The four new Solutions (11 cases) enter solutions.md after one light refuter pass on their Lean statements (needs the user's go on an agent).
 - Theorem A (the user): a full §6 remark in B2 (R120 §7's draft; credit Johnson v1.1; the 4 conditional exclusions N31416, N9542, N33766, N33768 from E35, not counted); §11's problem names them; our Lean lemma (1-2 days) on the list.
+- E34's 300 s per case accepted; recorded experiments may state their own per-case time limit within the machine rules (the user).
