@@ -91,3 +91,4 @@
 - Approved: N23549, N23579, N3985 as one Solution (Klein join, same rule as Z88/Z107; KleinJoinRows Part05, Part16). The four new Solutions (11 cases) enter solutions.md after one light refuter pass on their Lean statements (needs the user's go on an agent).
 - Theorem A (the user): a full §6 remark in B2 (R120 §7's draft; credit Johnson v1.1; the 4 conditional exclusions N31416, N9542, N33766, N33768 from E35, not counted); §11's problem names them; our Lean lemma (1-2 days) on the list.
 - E34's 300 s per case accepted; recorded experiments may state their own per-case time limit within the machine rules (the user).
+- CW(42,36) side observation (C113 mirror kills (42,36,0) on Z3 x Z14 = Z42): already known: Gordon's CW table lists CW(42,6) (weight 36) as No, Arasu-Seberry 1996 Thm 5. Nothing new; at most a consistency check.
