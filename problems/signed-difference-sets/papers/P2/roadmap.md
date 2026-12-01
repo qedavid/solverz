@@ -17,6 +17,7 @@ Status: `[ ]` open · `[~]` running · `[x]` done.
 - [~] Gordon's source for the O35/O36 family and the E6 credit (WP1.8, WP1.11), Opus. `scratch/lit-checks/report.md`.
 - [~] McFarland's M-function form for SDS, paper proof (WP2.8), Fable. `scratch/mcfarland-m/proof.md`; a refuter after.
 - [~] Overnight plan table, Opus. `drafts/overnight-plan.md`.
+- [~] Support audit, Opus: every claim in P2 classed L/C/P/X/S/U (Lean, cited, on paper, computed, standard, unsupported); `drafts/support-audit.md`. Its U items get fixed in B2; its P items ranked for Lean join the night list. Re-run briefly after B1/B2.
 
 Each result is handled when it arrives: recorded (review, claim, experiment), committed, its paper consequence noted
 below.
