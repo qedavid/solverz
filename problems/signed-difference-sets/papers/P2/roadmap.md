@@ -18,7 +18,7 @@ Status: `[ ]` open · `[~]` running · `[x]` done.
 - [x] McFarland's M-function form for SDS, paper proof (WP2.8), Fable (proved on paper, not new, 0 new multipliers; §6 sentence after a refuter pass, no Lean). `scratch/mcfarland-m/proof.md`; a refuter after.
 - [~] Overnight plan table, Opus. `drafts/overnight-plan.md`.
 - [x] Support audit (d6888b63), Opus: every claim in P2 classed L/C/P/X/S/U (Lean, cited, on paper, computed, standard, unsupported); `drafts/support-audit.md`. Its U items get fixed in B2; its P items ranked for Lean join the night list. Re-run briefly after B1/B2.
-- [~] Evidence records (support-audit decisions 1a-1d), Opus: re-audit the 553 E labels; the reach scan as an experiment and the eight 'only this criterion' examples made exact; the four Z110 sets through the test battery; real computations recorded as experiments. Log `drafts/evidence-log.md`; its wording list goes to B2; the full scan of rules T, C91, halving goes to the night list.
+- [x] Evidence records (support-audit decisions 1a-1d; 3f9889a6), Opus: re-audit the 553 E labels; the reach scan as an experiment and the eight 'only this criterion' examples made exact; the four Z110 sets through the test battery; real computations recorded as experiments. Log `drafts/evidence-log.md`; its wording list goes to B2; the full scan of rules T, C91, halving goes to the night list.
 
 Each result is handled when it arrives: recorded (review, claim, experiment), committed, its paper consequence noted
 below.
@@ -48,7 +48,7 @@ below.
   Z_p², WP2.4 Theorem A orbit tests, WP2.5 E-pattern theorem, WP2.6 ramified Turyn lemma, WP2.7 C112 in Lean
   (multi-night), WP2.8 McFarland in Lean, WP2.9 PDS builds, WP2.10a/b (C34, C58, C41; C78 G2, C57, C50, C54),
   WP2.11 doubling targets and N24175, WP2.12 C88 bundle and C71 count, WP4.8 4ndrxxs compile, WP4.10b DDG check,
-  WP1.20 re-run, Lander test (maybe), Johnson root build if not done.
+  WP1.20 re-run, Lander test (maybe), Johnson root build if not done. From the evidence records (drafts/evidence-log.md): finish the E26 scan (C91S and Q2 on the 15,140 single-criterion cases, about one night); Q2 on N785, N789, N839, N851 (about 5 GB each); the E28 gaps run (about 1,000 runs); E30's C4^3 and C2xC4xC8 checks; a Review of E32. Also: the three E6 sets as objects + Lean; the signed-Lehmer characterization; N28227 via Koval's PDS; McFarland's refuter pass.
 
 ## 4. Fold in the results
 
