@@ -116,3 +116,4 @@
 | [C112](C112.md) | C7xC49: no SDS with n = 196 on C7 × C49 (settles 7 open rows once in Lean) | C3, C27, C32 | proved on paper (R116) | — | — |
 | [C113](C113.md) | EPattern: Y = a∘π + p^b E with (E0), the difference identity (E1), (R), box, C7; no pair (ζ, E) ⇒ no SDS; excludes 27 open rows (N341 …) once in Lean | C3, C7, C21 | proved (R124) | — | — |
 | [C114](C114.md) | SignedLehmer: signed unions of octic classes of Z_p are SDS exactly in Lehmer's two families, two new Pell-type families, and four isolated sets | — | proved (R126) | — | — |
+| [C115](C115.md) | ArasuMaAbelian: signed Arasu-Ma on non-cyclic G (S1, Theorems A, B); excludes N25493, N25503, N54221, N43541, N54604 once in Lean | C72, C76, C82, C88 | proved (R127) | — | — |
