@@ -82,3 +82,4 @@
 - Signed-Lehmer fixed per R123 (scratch/signed-lehmer/notes.md, pell.py, primality.py, curves12.py): 783552089 in (iii); 12 curve classes written (q square); L2 parity proved; Lehmer cited via Li-Momihara / Huczynska-Johnson; credit corrected; primes certified (N-1) except three probable. Second refuter pass started before a claim is recorded.
 - C114 (signed-Lehmer) recorded: proved, R126 SURVIVES; §8 remark with R126's two wording fixes (B2); bib: lehmer53, Huczynska-Kalayci, Li-Momihara, Huczynska-Johnson.
 - C115 (C88 bundle) recorded: proved, R127 SURVIVES; Lean 4-5 days on the night list.
+- Queue (the user, 2026-12-01 evening: work down the candidates): (1) C115 in Lean; (2) C113 step 2 continued; (3) remaining heavy builds (Klein3Rows 05-10, RigidRows 16/17); (4) C112 in Lean; (5) reviews of E26, E28; (6) C78 G2, C57, C50, C54; (7) C34/C58/C41; (8) doubling targets, N24175. Heartbeat cron f3d1a2b3 starts them as slots free.
