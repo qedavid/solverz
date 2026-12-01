@@ -25636,3 +25636,4903 @@ RuleT79	N63299	-		0.0	0
 C91Q2	N785	TIMEOUT	over 60 s	60.23	677
 C91S	N45174	K	('C9', 'm', 401, 'g', (1,))	33.42	974
 C91S	N45182	K	('C9', 'm', 401, 'g', (1,))	1.5	63
+RuleT	N63302	ERR	Capped('search over the node cap')	56.64	20
+RuleT79	N63302	-		0.0	0
+C91S	N45188	K	('C9', 'm', 401, 'g', (1,))	25.44	716
+RuleT	N63317	ERR	Capped('search over the node cap')	14.34	20
+C91Q2	N789	TIMEOUT	over 60 s	60.23	598
+RuleT79	N63317	ERR	Capped('search over the node cap')	13.43	20
+RuleT	N63323	ERR	Capped('search over the node cap')	12.67	20
+C91S	N45202	K	('C9', 'm', 401, 'g', (1,))	40.0	1054
+RuleT79	N63323	ERR	Capped('search over the node cap')	15.48	20
+RuleT	N63339	-		0.0	0
+RuleT79	N63339	-		0.0	0
+RuleT	N63355	-		0.0	0
+RuleT79	N63355	-		0.0	0
+RuleT	N63357	-		0.0	0
+RuleT79	N63357	-		0.0	0
+RuleT	N63367	-		0.0	0
+RuleT79	N63367	-		0.0	0
+C91S	N45210	K	('C9', 'm', 401, 'g', (1,))	26.29	572
+C91S	N45250	K	('C9', 'm', 2, 'g', (201,))	0.11	0
+C91S	N45260	K	('C9', 'm', 2, 'g', (201,))	0.26	28
+C91S	N45264	SKIP	another criterion already kills it	0	0
+C91S	N45269	SKIP	another criterion already kills it	0	0
+C91S	N45270	-		0.0	0
+C91S	N45271	K	('C9', 'm', 2, 'g', (201,))	0.28	30
+C91S	N45272	K	('C9', 'm', 2, 'g', (201,))	0.35	23
+C91S	N45273	SKIP	another criterion already kills it	0	0
+C91S	N45275	-		0.0	0
+C91S	N45295	K	('C9', 'm', 2, 'g', (201,))	0.56	42
+C91S	N45303	K	('C9', 'm', 2, 'g', (201,))	0.83	42
+C91S	N45307	K	('C9', 'm', 2, 'g', (201,))	0.2	0
+C91S	N45310	SKIP	another criterion already kills it	0	0
+C91S	N45342	-		0.74	19
+C91S	N45361	K	('C9', 'm', 13, 'g', (31,))	0.08	0
+C91Q2	N839	TIMEOUT	over 60 s	60.25	1161
+C91Q2	N840	K	(('C73', 17), 'm', 2, 'g', (34,), 'r', 2)	0.0	0
+C91S	N45368	-		17.6	39
+C91S	N45381	K	('C9', 'm', 13, 'g', (31,))	0.17	0
+C91S	N45382	-		3.77	38
+RuleT	N63378	ERR	Capped('search over the node cap')	55.84	20
+RuleT79	N63378	-		0.0	0
+RuleT	N63387	-		0.0	0
+RuleT79	N63387	-		0.0	0
+RuleT	N63388	-		0.0	0
+RuleT79	N63388	-		0.0	0
+C91S	N45437	-		25.57	127
+C91S	N45444	K	('C9', 'm', 13, 'g', (31,))	0.45	27
+C91S	N45452	K	('C9', 'm', 13, 'g', (31,))	0.58	33
+C91S	N45493	-		5.8	66
+C91S	N45494	K	('C9', 'm', 13, 'g', (31,))	1.56	57
+C91S	N45495	K	('C9', 'm', 13, 'g', (31,))	3.45	93
+C91S	N45506	K	('C9', 'm', 13, 'g', (31,))	1.85	65
+C91Q2	N851	TIMEOUT	over 60 s	60.25	518
+C91Q2	N852	K	(('C73', 17), 'm', 2, 'g', (34,), 'r', 2)	0.0	0
+C91Q2	N853	-		0.0	0
+C91Q2	N859	-		0.0	0
+C91Q2	N869	-		0.0	0
+C91Q2	N881	-		0.0	0
+C91Q2	N890	-		0.0	0
+C91Q2	N895	-		0.0	0
+C91Q2	N896	-		0.0	0
+C91Q2	N897	-		0.0	0
+C91Q2	N941	-		0.0	0
+C91Q2	N944	-		0.0	0
+C91Q2	N946	-		0.0	0
+C91Q2	N956	-		0.0	0
+C91Q2	N958	-		0.0	0
+C91Q2	N984	-		0.02	0
+C91Q2	N992	-		0.0	0
+C91Q2	N1003	-		0.0	0
+C91Q2	N1012	-		0.0	0
+C91Q2	N1014	-		0.0	0
+C91Q2	N1022	-		0.0	0
+C91Q2	N1030	-		0.0	0
+C91Q2	N1042	-		0.0	0
+C91Q2	N1054	-		0.0	0
+C91Q2	N1062	K	('C9', 'm', 3, 'g', (0, 5), 'r', 5)	0.0	0
+C91Q2	N1064	K	(('C73', 3), 'm', 3, 'g', (0, 5), 'r', 5)	0.02	0
+C91Q2	N1068	K	('C9', 'm', 3, 'g', (0, 5), 'r', 5)	0.07	0
+C91Q2	N1074	-		0.0	0
+C91Q2	N1076	-		0.0	0
+C91Q2	N1078	-		0.0	0
+C91Q2	N1082	-		0.0	0
+C91Q2	N1086	-		0.0	0
+RuleT	N63396	ERR	Capped('search over the node cap')	58.13	20
+RuleT79	N63396	-		0.0	0
+RuleT	N63433	-		0.0	0
+RuleT79	N63433	-		0.0	0
+RuleT	N63439	-		0.0	0
+RuleT79	N63439	-		0.0	0
+RuleT	N63455	-		0.0	0
+RuleT79	N63455	-		0.0	0
+RuleT	N63463	-		0.0	0
+RuleT79	N63463	-		0.0	0
+RuleT	N63467	ERR	Capped('search over the node cap')	12.26	20
+C91S	N45507	TIMEOUT	over 60 s	60.08	181
+C91S	N45508	K	('C9', 'm', 13, 'g', (31,))	4.05	133
+RuleT79	N63467	ERR	Capped('search over the node cap')	14.25	20
+C91Q2	N1088	TIMEOUT	over 60 s	60.01	359
+C91Q2	N1089	K	(('C73', 19), 'm', 2, 'g', (38,), 'r', 2)	0.0	14
+C91Q2	N1092	-		0.0	0
+C91Q2	N1094	-		0.0	0
+C91S	N45511	K	('C9', 'm', 13, 'g', (31,))	14.59	134
+RuleT	N63481	ERR	Capped('search over the node cap')	14.38	20
+C91S	N45512	K	('C9', 'm', 13, 'g', (31,))	7.87	115
+C91S	N45521	-		0.0	0
+C91S	N45533	-		0.0	0
+C91S	N45537	-		0.0	0
+C91S	N45577	-		0.0	0
+C91S	N45593	-		0.0	0
+C91S	N45605	-		0.0	0
+C91S	N45617	-		0.0	0
+C91S	N45629	-		0.0	0
+C91S	N45633	-		0.0	0
+C91S	N45637	-		0.0	0
+C91S	N45641	-		0.0	0
+C91S	N45661	-		0.0	0
+C91S	N45665	-		0.0	0
+C91S	N45677	K	('C9', 'm', 2, 'g', (0, 101))	0.04	0
+C91S	N45678	K	('C9', 'm', 2, 'g', (202,))	0.05	0
+C91S	N45681	-		0.0	0
+C91S	N45691	-		0.23	0
+C91Q2	N1106	K	(('C73', 11), 'm', 7, 'g', (11,), 'r', 11)	21.84	225
+C91S	N45706	-		0.96	15
+C91S	N45707	-		0.65	16
+RuleT79	N63481	ERR	Capped('search over the node cap')	12.24	20
+RuleT	N63491	-		0.0	0
+C91S	N45709	-		0.38	17
+RuleT79	N63491	-		0.0	0
+RuleT	N63508	-		0.0	0
+RuleT79	N63508	-		0.0	0
+C91S	N45716	-		0.89	17
+C91S	N45727	-		0.59	17
+C91S	N45728	-		0.36	17
+C91S	N45729	-		0.54	17
+C91S	N45736	-		0.0	0
+C91S	N45756	-		0.25	0
+C91S	N45766	-		0.0	0
+C91S	N45772	-		0.99	19
+C91S	N45773	-		0.94	22
+C91S	N45774	-		1.12	19
+C91S	N45775	K	('C9', 'm', 81, 'g', (5,))	0.52	23
+C91S	N45777	K	('C9', 'm', 3, 'g', (0, 0, 15))	0.03	0
+C91S	N45778	K	('C9', 'm', 3, 'g', (0, 45))	0.03	0
+C91S	N45779	K	('C9', 'm', 3, 'g', (0, 15))	0.03	0
+C91S	N45780	K	('C9', 'm', 3, 'g', (135,))	0.02	0
+C91S	N45786	-		5.82	18
+C91S	N45791	-		5.6	18
+C91S	N45796	-		5.24	18
+C91S	N45797	K	(('C73', 5), 'm', 3, 'g', (0, 0, 15))	0.06	0
+C91S	N45799	-		3.14	19
+C91S	N45801	-		2.17	18
+C91S	N45816	-		16.07	20
+RuleT	N63518	ERR	Capped('search over the node cap')	54.44	20
+RuleT79	N63518	-		0.0	0
+RuleT	N63519	-		0.0	0
+RuleT79	N63519	-		0.0	0
+RuleT	N63523	-		0.0	0
+RuleT79	N63523	-		0.0	0
+RuleT	N63553	-		0.0	0
+RuleT79	N63553	-		0.0	0
+C91S	N45817	-		9.25	20
+RuleT	N63555	-		0.0	0
+RuleT79	N63555	-		0.0	0
+RuleT	N63557	-		0.0	0
+C91Q2	N1110	TIMEOUT	over 60 s	60.19	895
+RuleT79	N63557	-		0.0	0
+C91S	N45819	-		6.91	21
+C91S	N45826	-		3.67	19
+C91S	N45827	-		5.4	22
+C91S	N45828	K	('C9', 'm', 3, 'g', (0, 45))	0.05	0
+C91S	N45829	-		6.68	22
+C91S	N45851	K	('C9', 'm', 3, 'g', (0, 0, 0, 5))	0.09	0
+C91S	N45852	K	('C9', 'm', 3, 'g', (0, 0, 15))	0.12	0
+C91S	N45853	K	('C9', 'm', 3, 'g', (0, 45))	0.07	0
+C91S	N45854	K	('C9', 'm', 3, 'g', (0, 15))	0.15	0
+C91Q2	N1117	K	(('C73', 11), 'm', 7, 'g', (11,), 'r', 11)	26.14	174
+C91S	N45871	-		8.56	21
+C91Q2	N1130	K	(('C73', 13), 'm', 3, 'g', (26,), 'r', 2)	15.08	250
+C91Q2	N1136	-		0.0	0
+C91Q2	N1138	-		0.0	0
+C91S	N45881	-		21.72	21
+C91Q2	N1140	K	(('C73', 13), 'm', 3, 'g', (26,), 'r', 2)	11.75	104
+C91Q2	N1141	-		0.0	0
+C91S	N45882	K	('C9', 'm', 3, 'g', (0, 0, 15))	0.3	20
+C91Q2	N1214	-		0.0	0
+C91Q2	N1227	-		0.07	0
+C91Q2	N1252	-		0.13	0
+C91Q2	N1262	-		0.1	0
+C91Q2	N1272	-		0.15	0
+C91Q2	N1289	-		0.0	0
+C91Q2	N1292	K	('C9', 'm', 3, 'g', (0, 0, 1, 0), 'r', 3)	0.01	0
+C91Q2	N1307	-		0.19	0
+C91Q2	N1314	-		0.0	0
+RuleT	N63572	ERR	Capped('search over the node cap')	56.56	20
+RuleT79	N63572	-		0.0	0
+RuleT	N63605	-		0.0	0
+RuleT79	N63605	-		0.0	0
+RuleT	N63631	ERR	Capped('search over the node cap')	3.89	20
+RuleT79	N63631	ERR	Capped('search over the node cap')	4.58	20
+RuleT	N63633	-		0.0	0
+RuleT79	N63633	-		0.0	0
+RuleT	N63637	-		0.0	0
+RuleT79	N63637	-		0.0	0
+RuleT	N63641	-		0.0	0
+RuleT79	N63641	-		0.0	0
+C91S	N45884	-		14.66	25
+C91S	N45886	-		12.36	22
+C91S	N45889	-		4.05	23
+C91S	N45891	-		8.71	19
+C91S	N45892	K	(('C73', 5), 'm', 3, 'g', (0, 0, 15))	0.13	0
+C91S	N45894	-		9.88	23
+C91Q2	N1431	TIMEOUT	over 60 s	60.2	789
+RuleT	N63647	TIMEOUT	over 60 s	60.05	419
+RuleT79	N63647	-		0.0	0
+C91S	N45896	-		27.84	21
+C91S	N45906	-		1.73	18
+C91S	N45911	-		33.69	24
+C91Q2	N1442	TIMEOUT	over 60 s	60.01	1058
+C91Q2	N1458	-		0.0	0
+C91Q2	N1459	-		0.0	0
+C91Q2	N1461	-		0.0	0
+C91Q2	N1464	-		0.0	0
+C91Q2	N1507	-		0.0	0
+RuleT	N63648	TIMEOUT	over 60 s	60.06	428
+RuleT79	N63648	-		0.0	0
+RuleT	N63659	-		0.0	0
+RuleT79	N63659	-		0.0	0
+RuleT	N63668	-		0.0	0
+RuleT79	N63668	-		0.0	0
+RuleT	N63670	K	('T', 'p', 2, 'r', 17, 't', 19, 'q', 2, 'M', 21, 'B', 14)	0.0	0
+RuleT79	N63670	SKIP	another criterion already kills it	0	0
+RuleT	N63698	-		0.0	0
+RuleT79	N63698	-		0.0	0
+RuleT	N63704	K	('T', 'p', 2, 'r', 7, 't', 9, 'q', 1, 'M', 212, 'B', 68)	0.0	0
+RuleT79	N63704	SKIP	another criterion already kills it	0	0
+RuleT	N63712	-		0.0	0
+RuleT79	N63712	-		0.0	0
+RuleT	N63715	-		0.0	0
+RuleT79	N63715	-		0.0	0
+RuleT	N63716	-		0.0	0
+RuleT79	N63716	-		0.0	0
+RuleT	N63724	K	('T', 'p', 2, 'r', 7, 't', 9, 'q', 1, 'M', 240, 'B', 68)	0.0	0
+RuleT79	N63724	SKIP	another criterion already kills it	0	0
+RuleT	N63726	K	('T', 'p', 2, 'r', 7, 't', 9, 'q', 1, 'M', 212, 'B', 68)	0.0	0
+RuleT79	N63726	SKIP	another criterion already kills it	0	0
+RuleT	N63749	K	('T', 'p', 2, 'r', 7, 't', 9, 'q', 1, 'M', 288, 'B', 68)	0.0	0
+RuleT79	N63749	SKIP	another criterion already kills it	0	0
+RuleT	N63752	K	('T', 'p', 2, 'r', 7, 't', 9, 'q', 1, 'M', 240, 'B', 68)	0.0	0
+RuleT79	N63752	SKIP	another criterion already kills it	0	0
+RuleT	N63765	K	('T', 'p', 2, 'r', 7, 't', 9, 'q', 1, 'M', 288, 'B', 68)	0.0	0
+RuleT79	N63765	SKIP	another criterion already kills it	0	0
+RuleT	N63788	-		0.0	0
+RuleT79	N63788	-		0.0	0
+C91S	N45912	-		25.18	22
+RuleT	N63796	K	('T', 'p', 2, 'r', 7, 't', 9, 'q', 1, 'M', 372, 'B', 68)	0.0	0
+RuleT79	N63796	SKIP	another criterion already kills it	0	0
+RuleT	N63798	K	('T', 'p', 2, 'r', 17, 't', 19, 'q', 2, 'M', 21, 'B', 14)	0.0	0
+RuleT79	N63798	SKIP	another criterion already kills it	0	0
+RuleT	N63814	K	('T', 'p', 2, 'r', 7, 't', 9, 'q', 1, 'M', 340, 'B', 68)	0.01	0
+RuleT79	N63814	SKIP	another criterion already kills it	0	0
+RuleT	N63816	K	('T', 'p', 2, 'r', 17, 't', 19, 'q', 2, 'M', 77, 'B', 14)	0.0	0
+RuleT79	N63816	SKIP	another criterion already kills it	0	0
+RuleT	N63822	-		0.0	0
+RuleT79	N63822	-		0.0	0
+RuleT	N63828	K	('T', 'p', 2, 'r', 7, 't', 9, 'q', 1, 'M', 372, 'B', 68)	0.01	0
+RuleT79	N63828	SKIP	another criterion already kills it	0	0
+RuleT	N63830	K	('T', 'p', 2, 'r', 17, 't', 19, 'q', 2, 'M', 84, 'B', 14)	0.0	0
+RuleT79	N63830	SKIP	another criterion already kills it	0	0
+RuleT	N63836	K	('T', 'p', 2, 'r', 7, 't', 9, 'q', 1, 'M', 212, 'B', 68)	0.0	0
+RuleT79	N63836	SKIP	another criterion already kills it	0	0
+RuleT	N63854	-		0.0	0
+RuleT79	N63854	-		0.0	0
+RuleT	N63856	K	('T', 'p', 2, 'r', 7, 't', 9, 'q', 1, 'M', 240, 'B', 68)	0.01	0
+RuleT79	N63856	SKIP	another criterion already kills it	0	0
+RuleT	N63868	K	('T', 'p', 2, 'r', 17, 't', 19, 'q', 2, 'M', 77, 'B', 14)	0.0	0
+RuleT79	N63868	SKIP	another criterion already kills it	0	0
+RuleT	N63877	-		0.0	0
+RuleT79	N63877	-		0.0	0
+RuleT	N63878	-		0.0	0
+RuleT79	N63878	-		0.0	0
+RuleT	N63881	-		0.0	0
+RuleT79	N63881	-		0.0	0
+RuleT	N63882	-		0.0	0
+RuleT79	N63882	-		0.0	0
+RuleT	N63885	K	('T', 'p', 3, 'r', 53, 't', 4, 'q', 3, 'M', 10, 'B', 2)	0.0	0
+RuleT79	N63885	SKIP	another criterion already kills it	0	0
+RuleT	N63889	K	('T', 'p', 3, 'r', 53, 't', 10, 'q', 3, 'M', 11, 'B', 2)	0.0	0
+RuleT79	N63889	SKIP	another criterion already kills it	0	0
+RuleT	N63891	-		0.0	0
+RuleT79	N63891	-		0.0	0
+RuleT	N63892	-		0.0	0
+RuleT79	N63892	-		0.0	0
+RuleT	N63899	-		0.0	0
+RuleT79	N63899	-		0.0	0
+RuleT	N63900	-		0.0	0
+RuleT79	N63900	-		0.0	0
+RuleT	N63905	-		0.0	0
+RuleT79	N63905	-		0.0	0
+RuleT	N63906	-		0.0	0
+RuleT79	N63906	-		0.0	0
+RuleT	N63907	K	('T', 'p', 3, 'r', 53, 't', 10, 'q', 3, 'M', 11, 'B', 2)	0.0	0
+RuleT79	N63907	SKIP	another criterion already kills it	0	0
+RuleT	N63909	-		0.0	0
+RuleT79	N63909	-		0.0	0
+RuleT	N63910	-		0.0	0
+RuleT79	N63910	-		0.0	0
+RuleT	N63918	-		0.0	0
+RuleT79	N63918	-		0.0	0
+RuleT	N63919	K	('T', 'p', 3, 'r', 53, 't', 10, 'q', 3, 'M', 17, 'B', 2)	0.02	0
+RuleT79	N63919	SKIP	another criterion already kills it	0	0
+RuleT	N63922	-		0.0	0
+RuleT79	N63922	-		0.0	0
+RuleT	N63923	K	('T', 'p', 3, 'r', 53, 't', 4, 'q', 3, 'M', 15, 'B', 2)	0.0	0
+RuleT79	N63923	SKIP	another criterion already kills it	0	0
+RuleT	N63929	K	('T', 'p', 3, 'r', 53, 't', 10, 'q', 3, 'M', 17, 'B', 2)	0.02	0
+RuleT79	N63929	SKIP	another criterion already kills it	0	0
+RuleT	N63931	-		0.0	0
+RuleT79	N63931	-		0.0	0
+RuleT	N63932	-		0.0	0
+RuleT79	N63932	-		0.0	0
+RuleT	N63941	-		0.0	0
+RuleT79	N63941	-		0.0	0
+RuleT	N63942	-		0.0	0
+RuleT79	N63942	-		0.0	0
+RuleT	N63945	-		0.0	0
+RuleT79	N63945	-		0.0	0
+RuleT	N63946	-		0.0	0
+RuleT79	N63946	-		0.0	0
+RuleT	N63947	-		0.0	0
+RuleT79	N63947	-		0.0	0
+RuleT	N63948	-		0.0	0
+RuleT79	N63948	-		0.0	0
+RuleT	N63949	-		0.0	0
+RuleT79	N63949	-		0.0	0
+RuleT	N63950	-		0.0	0
+RuleT79	N63950	-		0.0	0
+RuleT	N63951	K	('T', 'p', 3, 'r', 53, 't', 4, 'q', 3, 'M', 16, 'B', 2)	0.0	0
+RuleT79	N63951	SKIP	another criterion already kills it	0	0
+RuleT	N63957	-		0.0	0
+RuleT79	N63957	-		0.0	0
+RuleT	N63958	-		0.0	0
+RuleT79	N63958	-		0.0	0
+RuleT	N63961	-		0.0	0
+RuleT79	N63961	-		0.0	0
+RuleT	N63962	-		0.0	0
+RuleT79	N63962	-		0.0	0
+RuleT	N63979	-		0.0	0
+RuleT79	N63979	-		0.0	0
+RuleT	N63980	-		0.0	0
+RuleT79	N63980	-		0.0	0
+RuleT	N63981	-		0.0	0
+RuleT79	N63981	-		0.0	0
+RuleT	N63982	-		0.0	0
+RuleT79	N63982	-		0.0	0
+RuleT	N63983	K	('T', 'p', 3, 'r', 53, 't', 4, 'q', 3, 'M', 28, 'B', 2)	0.0	0
+RuleT79	N63983	SKIP	another criterion already kills it	0	0
+RuleT	N63989	-		0.0	0
+RuleT79	N63989	-		0.0	0
+RuleT	N63990	-		0.0	0
+RuleT79	N63990	-		0.0	0
+RuleT	N63995	K	('T', 'p', 3, 'r', 53, 't', 10, 'q', 3, 'M', 17, 'B', 2)	0.02	0
+RuleT79	N63995	SKIP	another criterion already kills it	0	0
+RuleT	N63999	K	('T', 'p', 3, 'r', 53, 't', 10, 'q', 3, 'M', 29, 'B', 2)	0.14	0
+RuleT79	N63999	SKIP	another criterion already kills it	0	0
+RuleT	N64003	K	('T', 'p', 3, 'r', 53, 't', 4, 'q', 3, 'M', 25, 'B', 2)	0.0	0
+RuleT79	N64003	SKIP	another criterion already kills it	0	0
+RuleT	N64009	-		0.0	0
+C91S	N45914	-		22.93	23
+RuleT79	N64009	-		0.0	0
+RuleT	N64010	-		0.0	0
+RuleT79	N64010	-		0.0	0
+RuleT	N64017	K	('T', 'p', 3, 'r', 53, 't', 10, 'q', 3, 'M', 29, 'B', 2)	0.14	0
+RuleT79	N64017	SKIP	another criterion already kills it	0	0
+RuleT	N64023	-		0.0	0
+RuleT79	N64023	-		0.0	0
+RuleT	N64027	K	('T', 'p', 3, 'r', 53, 't', 4, 'q', 3, 'M', 28, 'B', 2)	0.0	0
+RuleT79	N64027	SKIP	another criterion already kills it	0	0
+RuleT	N64029	K	('T', 'p', 3, 'r', 53, 't', 4, 'q', 3, 'M', 25, 'B', 2)	0.0	0
+RuleT79	N64029	SKIP	another criterion already kills it	0	0
+RuleT	N64031	-		0.0	0
+RuleT79	N64031	-		0.0	0
+RuleT	N64032	-		0.0	0
+RuleT79	N64032	-		0.0	0
+RuleT	N64033	K	('T', 'p', 3, 'r', 53, 't', 10, 'q', 3, 'M', 17, 'B', 2)	0.02	0
+RuleT79	N64033	SKIP	another criterion already kills it	0	0
+RuleT	N64049	-		0.0	0
+RuleT79	N64049	-		0.0	0
+RuleT	N64050	-		0.0	0
+RuleT79	N64050	-		0.0	0
+RuleT	N64051	-		0.0	0
+RuleT79	N64051	-		0.0	0
+RuleT	N64053	K	('T', 'p', 3, 'r', 53, 't', 4, 'q', 3, 'M', 28, 'B', 2)	0.0	0
+RuleT79	N64053	SKIP	another criterion already kills it	0	0
+RuleT	N64057	-		0.0	0
+RuleT79	N64057	-		0.0	0
+RuleT	N64058	-		0.0	0
+RuleT79	N64058	-		0.0	0
+RuleT	N64069	-		0.0	0
+RuleT79	N64069	-		0.0	0
+RuleT	N64073	K	('T', 'p', 3, 'r', 53, 't', 4, 'q', 3, 'M', 38, 'B', 2)	0.0	0
+RuleT79	N64073	SKIP	another criterion already kills it	0	0
+RuleT	N64075	-		0.0	0
+RuleT79	N64075	-		0.0	0
+RuleT	N64081	-		0.0	0
+RuleT79	N64081	-		0.0	0
+RuleT	N64082	-		0.0	0
+RuleT79	N64082	-		0.0	0
+RuleT	N64083	K	('T', 'p', 3, 'r', 53, 't', 10, 'q', 3, 'M', 11, 'B', 2)	0.0	0
+RuleT79	N64083	SKIP	another criterion already kills it	0	0
+RuleT	N64085	-		0.0	0
+RuleT79	N64085	-		0.0	0
+RuleT	N64091	K	('T', 'p', 3, 'r', 53, 't', 10, 'q', 3, 'M', 29, 'B', 2)	0.13	0
+RuleT79	N64091	SKIP	another criterion already kills it	0	0
+RuleT	N64109	-		0.0	0
+RuleT79	N64109	-		0.0	0
+RuleT	N64110	-		0.0	0
+RuleT79	N64110	-		0.0	0
+RuleT	N64111	K	('T', 'p', 3, 'r', 53, 't', 4, 'q', 3, 'M', 40, 'B', 2)	0.0	0
+RuleT79	N64111	SKIP	another criterion already kills it	0	0
+RuleT	N64113	-		0.0	0
+RuleT79	N64113	-		0.0	0
+RuleT	N64114	-		0.0	0
+RuleT79	N64114	-		0.0	0
+RuleT	N64115	-		0.0	0
+RuleT79	N64115	-		0.0	0
+RuleT	N64117	-		0.0	0
+RuleT79	N64117	-		0.0	0
+RuleT	N64123	K	('T', 'p', 3, 'r', 53, 't', 4, 'q', 3, 'M', 40, 'B', 2)	0.0	0
+RuleT79	N64123	SKIP	another criterion already kills it	0	0
+RuleT	N64127	K	('T', 'p', 3, 'r', 53, 't', 4, 'q', 3, 'M', 38, 'B', 2)	0.0	0
+RuleT79	N64127	SKIP	another criterion already kills it	0	0
+RuleT	N64129	-		0.0	0
+RuleT79	N64129	-		0.0	0
+RuleT	N64131	-		0.0	0
+RuleT79	N64131	-		0.0	0
+RuleT	N64132	-		0.0	0
+RuleT79	N64132	-		0.0	0
+RuleT	N64147	-		0.0	0
+RuleT79	N64147	-		0.0	0
+RuleT	N64148	-		0.0	0
+RuleT79	N64148	-		0.0	0
+RuleT	N64167	K	('T', 'p', 3, 'r', 53, 't', 10, 'q', 3, 'M', 13, 'B', 2)	0.0	0
+RuleT79	N64167	SKIP	another criterion already kills it	0	0
+RuleT	N64169	K	('T', 'p', 3, 'r', 53, 't', 10, 'q', 3, 'M', 44, 'B', 2)	0.0	0
+RuleT79	N64169	SKIP	another criterion already kills it	0	0
+RuleT	N64175	K	('T', 'p', 3, 'r', 53, 't', 10, 'q', 3, 'M', 29, 'B', 2)	0.12	0
+RuleT79	N64175	SKIP	another criterion already kills it	0	0
+RuleT	N64181	-		0.0	0
+RuleT79	N64181	-		0.0	0
+RuleT	N64182	-		0.0	0
+RuleT79	N64182	-		0.0	0
+RuleT	N64183	-		0.0	0
+RuleT79	N64183	-		0.0	0
+RuleT	N64184	-		0.0	0
+RuleT79	N64184	-		0.0	0
+RuleT	N64185	-		0.0	0
+RuleT79	N64185	-		0.0	0
+RuleT	N64186	-		0.0	0
+RuleT79	N64186	-		0.0	0
+RuleT	N64187	-		0.0	0
+RuleT79	N64187	-		0.0	0
+RuleT	N64191	-		0.0	0
+RuleT79	N64191	-		0.0	0
+RuleT	N64192	-		0.0	0
+RuleT79	N64192	-		0.0	0
+RuleT	N64197	K	('T', 'p', 3, 'r', 53, 't', 4, 'q', 3, 'M', 25, 'B', 2)	0.0	0
+C91Q2	N1513	TIMEOUT	over 60 s	60.08	595
+RuleT79	N64197	SKIP	another criterion already kills it	0	0
+RuleT	N64201	-		0.0	0
+RuleT79	N64201	-		0.0	0
+C91Q2	N1514	K	(('C73', 11), 'm', 2, 'g', (0, 22), 'r', 2)	0.0	13
+RuleT	N64202	-		0.0	0
+C91Q2	N1515	K	(('C73', 11), 'm', 2, 'g', (44,), 'r', 2)	0.0	0
+RuleT79	N64202	-		0.0	0
+C91Q2	N1519	-		0.0	0
+RuleT	N64203	K	('T', 'p', 3, 'r', 53, 't', 10, 'q', 3, 'M', 44, 'B', 2)	0.0	0
+C91Q2	N1525	-		0.0	0
+RuleT79	N64203	SKIP	another criterion already kills it	0	0
+RuleT	N64207	K	('T', 'p', 3, 'r', 53, 't', 4, 'q', 3, 'M', 38, 'B', 2)	0.0	0
+RuleT79	N64207	SKIP	another criterion already kills it	0	0
+RuleT	N64211	-		0.0	0
+RuleT79	N64211	-		0.0	0
+RuleT	N64212	-		0.0	0
+RuleT79	N64212	-		0.0	0
+RuleT	N64214	-		0.0	0
+RuleT79	N64214	-		0.0	0
+RuleT	N64215	K	('T', 'p', 3, 'r', 53, 't', 10, 'q', 3, 'M', 47, 'B', 2)	0.0	0
+RuleT79	N64215	SKIP	another criterion already kills it	0	0
+C91S	N45921	-		34.62	22
+C91S	N45931	-		25.31	22
+C91S	N45942	-		11.87	26
+C91S	N45943	-		9.02	27
+C91Q2	N1531	TIMEOUT	over 60 s	60.19	483
+C91Q2	N1532	K	(('C73', 11), 'm', 2, 'g', (0, 22), 'r', 2)	0.0	16
+C91Q2	N1533	K	(('C73', 11), 'm', 2, 'g', (44,), 'r', 2)	0.0	0
+C91Q2	N1540	-		0.0	0
+C91Q2	N1574	-		0.07	0
+C91Q2	N1597	-		0.0	0
+RuleT	N64217	TIMEOUT	over 60 s	60.02	15
+C91Q2	N1598	-		0.0	0
+C91Q2	N1609	-		0.0	0
+C91Q2	N1610	-		0.0	0
+C91S	N45944	-		9.95	25
+C91S	N45946	-		20.72	22
+C91S	N45947	K	(('C73', 5), 'm', 3, 'g', (0, 0, 15))	0.32	20
+C91S	N45949	-		21.86	28
+RuleT79	N64217	TIMEOUT	over 60 s	60.22	14
+C91Q2	N1620	TIMEOUT	over 60 s	60.22	1120
+C91S	N45951	-		50.15	24
+C91S	N45954	-		17.27	25
+RuleT	N64231	TIMEOUT	over 60 s	60.04	16
+C91Q2	N1641	TIMEOUT	over 60 s	60.23	468
+C91S	N45961	-		56.75	24
+RuleT79	N64231	TIMEOUT	over 60 s	60.14	17
+RuleT	N64236	-		0.0	16
+C91Q2	N1646	TIMEOUT	over 60 s	60.11	530
+RuleT79	N64236	-		0.0	0
+RuleT	N64249	-		0.0	0
+RuleT79	N64249	-		0.0	0
+RuleT	N64251	-		0.0	0
+RuleT79	N64251	-		0.0	0
+RuleT	N64252	-		0.0	0
+RuleT79	N64252	-		0.0	0
+RuleT	N64267	K	('T', 'p', 2, 'r', 239, 't', 241, 'q', 1, 'M', 68, 'B', 2)	0.01	0
+RuleT79	N64267	SKIP	another criterion already kills it	0	0
+RuleT	N64268	K	('T', 'p', 2, 'r', 239, 't', 241, 'q', 1, 'M', 96, 'B', 2)	0.01	0
+RuleT79	N64268	SKIP	another criterion already kills it	0	0
+RuleT	N64271	K	('T', 'p', 2, 'r', 239, 't', 241, 'q', 1, 'M', 120, 'B', 2)	0.01	0
+RuleT79	N64271	SKIP	another criterion already kills it	0	0
+RuleT	N64273	K	('T', 'p', 2, 'r', 239, 't', 241, 'q', 1, 'M', 116, 'B', 2)	0.01	0
+RuleT79	N64273	SKIP	another criterion already kills it	0	0
+RuleT	N64275	K	('T', 'p', 2, 'r', 239, 't', 241, 'q', 1, 'M', 108, 'B', 2)	0.01	0
+RuleT79	N64275	SKIP	another criterion already kills it	0	0
+RuleT	N64278	K	('T', 'p', 2, 'r', 239, 't', 241, 'q', 1, 'M', 132, 'B', 2)	0.01	0
+RuleT79	N64278	SKIP	another criterion already kills it	0	0
+RuleT	N64280	K	('T', 'p', 2, 'r', 239, 't', 241, 'q', 1, 'M', 128, 'B', 2)	0.01	0
+RuleT79	N64280	SKIP	another criterion already kills it	0	0
+RuleT	N64281	K	('T', 'p', 2, 'r', 239, 't', 241, 'q', 1, 'M', 200, 'B', 2)	0.01	0
+RuleT79	N64281	SKIP	another criterion already kills it	0	0
+RuleT	N64282	K	('T', 'p', 2, 'r', 239, 't', 241, 'q', 1, 'M', 136, 'B', 2)	0.01	0
+RuleT79	N64282	SKIP	another criterion already kills it	0	0
+RuleT	N64284	K	('T', 'p', 2, 'r', 239, 't', 241, 'q', 1, 'M', 204, 'B', 2)	0.01	0
+RuleT79	N64284	SKIP	another criterion already kills it	0	0
+RuleT	N64285	K	('T', 'p', 2, 'r', 239, 't', 241, 'q', 1, 'M', 160, 'B', 2)	0.01	0
+RuleT79	N64285	SKIP	another criterion already kills it	0	0
+RuleT	N64287	K	('T', 'p', 2, 'r', 239, 't', 241, 'q', 1, 'M', 192, 'B', 2)	0.01	0
+RuleT79	N64287	SKIP	another criterion already kills it	0	0
+RuleT	N64288	K	('T', 'p', 2, 'r', 239, 't', 241, 'q', 1, 'M', 124, 'B', 2)	0.01	0
+RuleT79	N64288	SKIP	another criterion already kills it	0	0
+RuleT	N64292	K	('T', 'p', 2, 'r', 239, 't', 241, 'q', 1, 'M', 232, 'B', 2)	0.01	0
+RuleT79	N64292	SKIP	another criterion already kills it	0	0
+RuleT	N64293	K	('T', 'p', 2, 'r', 239, 't', 241, 'q', 1, 'M', 216, 'B', 2)	0.01	0
+RuleT79	N64293	SKIP	another criterion already kills it	0	0
+RuleT	N64294	K	('T', 'p', 2, 'r', 239, 't', 241, 'q', 1, 'M', 180, 'B', 2)	0.01	0
+RuleT79	N64294	SKIP	another criterion already kills it	0	0
+RuleT	N64295	K	('T', 'p', 2, 'r', 239, 't', 241, 'q', 1, 'M', 176, 'B', 2)	0.01	0
+RuleT79	N64295	SKIP	another criterion already kills it	0	0
+RuleT	N64301	K	('T', 'p', 2, 'r', 239, 't', 245, 'q', 1, 'M', 268, 'B', 2)	0.01	0
+RuleT79	N64301	SKIP	another criterion already kills it	0	0
+RuleT	N64302	K	('T', 'p', 2, 'r', 239, 't', 241, 'q', 1, 'M', 124, 'B', 2)	0.01	0
+RuleT79	N64302	SKIP	another criterion already kills it	0	0
+RuleT	N64303	K	('T', 'p', 2, 'r', 239, 't', 241, 'q', 1, 'M', 272, 'B', 2)	0.01	0
+RuleT79	N64303	SKIP	another criterion already kills it	0	0
+RuleT	N64304	K	('T', 'p', 2, 'r', 239, 't', 241, 'q', 1, 'M', 220, 'B', 2)	0.01	0
+RuleT79	N64304	SKIP	another criterion already kills it	0	0
+RuleT	N64309	K	('T', 'p', 2, 'r', 239, 't', 241, 'q', 1, 'M', 300, 'B', 2)	0.01	0
+RuleT79	N64309	SKIP	another criterion already kills it	0	0
+RuleT	N64310	K	('T', 'p', 2, 'r', 239, 't', 241, 'q', 1, 'M', 108, 'B', 2)	0.01	0
+RuleT79	N64310	SKIP	another criterion already kills it	0	0
+RuleT	N64311	K	('T', 'p', 2, 'r', 239, 't', 241, 'q', 1, 'M', 136, 'B', 2)	0.01	0
+RuleT79	N64311	SKIP	another criterion already kills it	0	0
+RuleT	N64314	K	('T', 'p', 2, 'r', 239, 't', 245, 'q', 1, 'M', 284, 'B', 2)	0.01	0
+RuleT79	N64314	SKIP	another criterion already kills it	0	0
+RuleT	N64318	K	('T', 'p', 2, 'r', 239, 't', 241, 'q', 1, 'M', 244, 'B', 2)	0.01	0
+RuleT79	N64318	SKIP	another criterion already kills it	0	0
+RuleT	N64319	K	('T', 'p', 2, 'r', 239, 't', 241, 'q', 1, 'M', 128, 'B', 2)	0.01	0
+RuleT79	N64319	SKIP	another criterion already kills it	0	0
+RuleT	N64320	K	('T', 'p', 2, 'r', 239, 't', 241, 'q', 1, 'M', 340, 'B', 2)	0.01	0
+RuleT79	N64320	SKIP	another criterion already kills it	0	0
+RuleT	N64321	K	('T', 'p', 2, 'r', 239, 't', 241, 'q', 1, 'M', 176, 'B', 2)	0.01	0
+RuleT79	N64321	SKIP	another criterion already kills it	0	0
+RuleT	N64325	K	('T', 'p', 2, 'r', 239, 't', 241, 'q', 1, 'M', 240, 'B', 2)	0.01	0
+RuleT79	N64325	SKIP	another criterion already kills it	0	0
+RuleT	N64326	K	('T', 'p', 2, 'r', 239, 't', 241, 'q', 1, 'M', 180, 'B', 2)	0.01	0
+RuleT79	N64326	SKIP	another criterion already kills it	0	0
+RuleT	N64327	K	('T', 'p', 2, 'r', 239, 't', 241, 'q', 1, 'M', 348, 'B', 2)	0.01	0
+RuleT79	N64327	SKIP	another criterion already kills it	0	0
+RuleT	N64328	K	('T', 'p', 2, 'r', 239, 't', 241, 'q', 1, 'M', 240, 'B', 2)	0.01	0
+RuleT79	N64328	SKIP	another criterion already kills it	0	0
+RuleT	N64330	K	('T', 'p', 2, 'r', 239, 't', 241, 'q', 1, 'M', 248, 'B', 2)	0.01	0
+RuleT79	N64330	SKIP	another criterion already kills it	0	0
+C91S	N45966	-		16.81	26
+RuleT	N64333	K	('T', 'p', 2, 'r', 239, 't', 241, 'q', 1, 'M', 332, 'B', 2)	0.01	0
+RuleT79	N64333	SKIP	another criterion already kills it	0	0
+RuleT	N64334	K	('T', 'p', 2, 'r', 239, 't', 241, 'q', 1, 'M', 248, 'B', 2)	0.01	0
+RuleT79	N64334	SKIP	another criterion already kills it	0	0
+RuleT	N64335	K	('T', 'p', 2, 'r', 239, 't', 241, 'q', 1, 'M', 364, 'B', 2)	0.01	0
+RuleT79	N64335	SKIP	another criterion already kills it	0	0
+RuleT	N64336	K	('T', 'p', 2, 'r', 239, 't', 241, 'q', 1, 'M', 264, 'B', 2)	0.01	0
+RuleT79	N64336	SKIP	another criterion already kills it	0	0
+RuleT	N64337	K	('T', 'p', 2, 'r', 239, 't', 241, 'q', 1, 'M', 160, 'B', 2)	0.01	0
+RuleT79	N64337	SKIP	another criterion already kills it	0	0
+RuleT	N64341	K	('T', 'p', 2, 'r', 239, 't', 241, 'q', 1, 'M', 264, 'B', 2)	0.01	0
+RuleT79	N64341	SKIP	another criterion already kills it	0	0
+RuleT	N64342	K	('T', 'p', 2, 'r', 239, 't', 241, 'q', 1, 'M', 132, 'B', 2)	0.01	0
+RuleT79	N64342	SKIP	another criterion already kills it	0	0
+RuleT	N64344	K	('T', 'p', 2, 'r', 239, 't', 241, 'q', 1, 'M', 244, 'B', 2)	0.01	0
+RuleT79	N64344	SKIP	another criterion already kills it	0	0
+RuleT	N64345	K	('T', 'p', 2, 'r', 239, 't', 241, 'q', 1, 'M', 116, 'B', 2)	0.01	0
+RuleT79	N64345	SKIP	another criterion already kills it	0	0
+RuleT	N64346	K	('T', 'p', 2, 'r', 239, 't', 241, 'q', 1, 'M', 288, 'B', 2)	0.01	0
+RuleT79	N64346	SKIP	another criterion already kills it	0	0
+RuleT	N64349	K	('T', 'p', 2, 'r', 239, 't', 245, 'q', 1, 'M', 404, 'B', 2)	0.01	0
+RuleT79	N64349	SKIP	another criterion already kills it	0	0
+RuleT	N64350	K	('T', 'p', 2, 'r', 239, 't', 241, 'q', 1, 'M', 288, 'B', 2)	0.01	0
+RuleT79	N64350	SKIP	another criterion already kills it	0	0
+RuleT	N64351	K	('T', 'p', 2, 'r', 239, 't', 241, 'q', 1, 'M', 96, 'B', 2)	0.01	0
+RuleT79	N64351	SKIP	another criterion already kills it	0	0
+RuleT	N64354	K	('T', 'p', 2, 'r', 239, 't', 241, 'q', 1, 'M', 220, 'B', 2)	0.01	0
+RuleT79	N64354	SKIP	another criterion already kills it	0	0
+RuleT	N64357	K	('T', 'p', 2, 'r', 239, 't', 241, 'q', 1, 'M', 352, 'B', 2)	0.01	0
+RuleT79	N64357	SKIP	another criterion already kills it	0	0
+RuleT	N64358	K	('T', 'p', 2, 'r', 239, 't', 241, 'q', 1, 'M', 320, 'B', 2)	0.01	0
+RuleT79	N64358	SKIP	another criterion already kills it	0	0
+RuleT	N64365	K	('T', 'p', 2, 'r', 239, 't', 241, 'q', 1, 'M', 384, 'B', 2)	0.01	0
+RuleT79	N64365	SKIP	another criterion already kills it	0	0
+RuleT	N64366	K	('T', 'p', 2, 'r', 239, 't', 241, 'q', 1, 'M', 320, 'B', 2)	0.01	0
+RuleT79	N64366	SKIP	another criterion already kills it	0	0
+RuleT	N64367	K	('T', 'p', 2, 'r', 239, 't', 241, 'q', 1, 'M', 440, 'B', 2)	0.01	0
+RuleT79	N64367	SKIP	another criterion already kills it	0	0
+RuleT	N64368	K	('T', 'p', 2, 'r', 239, 't', 241, 'q', 1, 'M', 372, 'B', 2)	0.01	0
+RuleT79	N64368	SKIP	another criterion already kills it	0	0
+RuleT	N64369	K	('T', 'p', 2, 'r', 239, 't', 241, 'q', 1, 'M', 396, 'B', 2)	0.01	0
+RuleT79	N64369	SKIP	another criterion already kills it	0	0
+RuleT	N64370	K	('T', 'p', 2, 'r', 239, 't', 241, 'q', 1, 'M', 216, 'B', 2)	0.01	0
+RuleT79	N64370	SKIP	another criterion already kills it	0	0
+RuleT	N64371	K	('T', 'p', 2, 'r', 239, 't', 241, 'q', 1, 'M', 452, 'B', 2)	0.01	0
+RuleT79	N64371	SKIP	another criterion already kills it	0	0
+RuleT	N64372	K	('T', 'p', 2, 'r', 239, 't', 241, 'q', 1, 'M', 360, 'B', 2)	0.01	0
+RuleT79	N64372	SKIP	another criterion already kills it	0	0
+RuleT	N64373	K	('T', 'p', 2, 'r', 239, 't', 241, 'q', 1, 'M', 120, 'B', 2)	0.01	0
+RuleT79	N64373	SKIP	another criterion already kills it	0	0
+RuleT	N64375	-		0.0	0
+RuleT79	N64375	-		0.0	0
+RuleT	N64376	-		0.0	0
+RuleT79	N64376	-		0.0	0
+RuleT	N64382	-		0.0	0
+RuleT79	N64382	-		0.0	0
+RuleT	N64383	-		0.0	0
+RuleT79	N64383	-		0.0	0
+RuleT	N64384	-		0.0	0
+RuleT79	N64384	-		0.0	0
+RuleT	N64389	-		0.0	0
+RuleT79	N64389	-		0.0	0
+RuleT	N64391	-		0.0	0
+C91S	N45969	-		9.12	33
+RuleT79	N64391	-		0.0	0
+RuleT	N64394	-		0.0	0
+RuleT79	N64394	-		0.0	0
+RuleT	N64399	-		0.0	0
+RuleT79	N64399	-		0.0	0
+RuleT	N64404	-		0.0	0
+RuleT79	N64404	-		0.0	0
+RuleT	N64407	-		0.0	0
+RuleT79	N64407	-		0.0	0
+RuleT	N64413	-		0.0	0
+RuleT79	N64413	-		0.0	0
+RuleT	N64417	-		0.0	0
+RuleT79	N64417	-		0.0	0
+RuleT	N64418	-		0.0	0
+RuleT79	N64418	-		0.0	0
+RuleT	N64419	-		0.0	0
+RuleT79	N64419	-		0.0	0
+RuleT	N64423	-		0.0	0
+RuleT79	N64423	-		0.0	0
+RuleT	N64426	-		0.0	0
+RuleT79	N64426	-		0.0	0
+RuleT	N64431	-		0.0	0
+RuleT79	N64431	-		0.0	0
+RuleT	N64434	-		0.0	0
+RuleT79	N64434	-		0.0	0
+RuleT	N64437	-		0.0	0
+RuleT79	N64437	-		0.0	0
+RuleT	N64443	-		0.0	0
+RuleT79	N64443	-		0.0	0
+RuleT	N64444	-		0.0	0
+RuleT79	N64444	-		0.0	0
+RuleT	N64446	-		0.0	0
+RuleT79	N64446	-		0.0	0
+RuleT	N64450	-		0.0	0
+RuleT79	N64450	-		0.0	0
+RuleT	N64456	-		0.0	0
+RuleT79	N64456	-		0.0	0
+RuleT	N64457	-		0.0	0
+RuleT79	N64457	-		0.0	0
+RuleT	N64463	-		0.0	0
+RuleT79	N64463	-		0.0	0
+RuleT	N64464	-		0.0	0
+RuleT79	N64464	-		0.0	0
+RuleT	N64469	-		0.0	0
+RuleT79	N64469	-		0.0	0
+RuleT	N64477	-		0.0	0
+RuleT79	N64477	-		0.0	0
+RuleT	N64483	-		0.0	0
+RuleT79	N64483	-		0.0	0
+RuleT	N64484	-		0.0	0
+RuleT79	N64484	-		0.0	0
+RuleT	N64487	-		0.0	0
+RuleT79	N64487	-		0.0	0
+RuleT	N64491	-		0.0	0
+RuleT79	N64491	-		0.0	0
+RuleT	N64493	-		0.0	0
+RuleT79	N64493	-		0.0	0
+RuleT	N64494	-		0.0	0
+RuleT79	N64494	-		0.0	0
+RuleT	N64498	-		0.0	0
+C91S	N45971	-		14.89	21
+RuleT79	N64498	-		0.0	0
+RuleT	N64499	-		0.0	0
+RuleT79	N64499	-		0.0	0
+RuleT	N64500	-		0.0	0
+RuleT79	N64500	-		0.0	0
+RuleT	N64503	-		0.0	0
+RuleT79	N64503	-		0.0	0
+RuleT	N64504	-		0.0	0
+RuleT79	N64504	-		0.0	0
+RuleT	N64506	-		0.0	0
+RuleT79	N64506	-		0.0	0
+RuleT	N64516	-		0.0	0
+C91S	N45976	-		2.91	18
+RuleT79	N64516	-		0.0	0
+RuleT	N64524	-		0.0	0
+RuleT79	N64524	-		0.0	0
+RuleT	N64531	-		0.0	0
+RuleT79	N64531	-		0.0	0
+RuleT	N64534	-		0.0	0
+RuleT79	N64534	-		0.0	0
+RuleT	N64540	-		0.0	0
+RuleT79	N64540	-		0.0	0
+RuleT	N64550	-		0.0	0
+RuleT79	N64550	-		0.0	0
+RuleT	N64552	-		0.0	0
+RuleT79	N64552	-		0.0	0
+RuleT	N64553	-		0.0	0
+RuleT79	N64553	-		0.0	0
+RuleT	N64554	-		0.0	0
+RuleT79	N64554	-		0.0	0
+RuleT	N64561	-		0.0	0
+RuleT79	N64561	-		0.0	0
+RuleT	N64562	-		0.0	0
+RuleT79	N64562	-		0.0	0
+RuleT	N64563	-		0.0	0
+RuleT79	N64563	-		0.0	0
+RuleT	N64567	-		0.0	0
+RuleT79	N64567	-		0.0	0
+RuleT	N64570	-		0.0	0
+RuleT79	N64570	-		0.0	0
+RuleT	N64571	-		0.0	0
+RuleT79	N64571	-		0.0	0
+RuleT	N64572	-		0.0	0
+RuleT79	N64572	-		0.0	0
+RuleT	N64573	-		0.0	0
+RuleT79	N64573	-		0.0	0
+RuleT	N64574	-		0.0	0
+RuleT79	N64574	-		0.0	0
+RuleT	N64576	-		0.0	0
+RuleT79	N64576	-		0.0	0
+RuleT	N64577	-		0.0	0
+RuleT79	N64577	-		0.0	0
+RuleT	N64587	-		0.0	0
+RuleT79	N64587	-		0.0	0
+RuleT	N64588	-		0.0	0
+RuleT79	N64588	-		0.0	0
+RuleT	N64589	-		0.0	0
+RuleT79	N64589	-		0.0	0
+RuleT	N64590	-		0.0	0
+RuleT79	N64590	-		0.0	0
+RuleT	N64591	-		0.0	0
+RuleT79	N64591	-		0.0	0
+RuleT	N64592	-		0.0	0
+RuleT79	N64592	-		0.0	0
+RuleT	N64593	-		0.0	0
+RuleT79	N64593	-		0.0	0
+RuleT	N64615	-		0.0	0
+RuleT79	N64615	-		0.0	0
+RuleT	N64616	-		0.0	0
+RuleT79	N64616	-		0.0	0
+RuleT	N64617	-		0.0	0
+RuleT79	N64617	-		0.0	0
+RuleT	N64618	-		0.0	0
+RuleT79	N64618	-		0.0	0
+RuleT	N64619	-		0.0	0
+RuleT79	N64619	-		0.0	0
+RuleT	N64620	-		0.0	0
+RuleT79	N64620	-		0.0	0
+RuleT	N64621	-		0.0	0
+RuleT79	N64621	-		0.0	0
+RuleT	N64649	-		0.0	0
+RuleT79	N64649	-		0.0	0
+RuleT	N64666	-		0.0	0
+RuleT79	N64666	-		0.0	0
+RuleT	N64669	-		0.0	0
+RuleT79	N64669	-		0.0	0
+RuleT	N64713	-		0.0	0
+RuleT79	N64713	-		0.0	0
+RuleT	N64714	-		0.0	0
+RuleT79	N64714	-		0.0	0
+RuleT	N64715	-		0.0	0
+RuleT79	N64715	-		0.0	0
+RuleT	N64716	-		0.0	0
+RuleT79	N64716	-		0.0	0
+RuleT	N64717	-		0.0	0
+RuleT79	N64717	-		0.0	0
+RuleT	N64718	-		0.0	0
+RuleT79	N64718	-		0.0	0
+RuleT	N64719	-		0.0	0
+RuleT79	N64719	-		0.0	0
+RuleT	N64728	-		0.0	0
+RuleT79	N64728	-		0.0	0
+C91Q2	N1649	TIMEOUT	over 60 s	60.05	499
+RuleT	N64733	-		0.0	0
+RuleT79	N64733	-		0.0	0
+RuleT	N64750	-		0.0	0
+RuleT79	N64750	-		0.0	0
+RuleT	N64753	-		0.0	0
+RuleT79	N64753	-		0.0	0
+RuleT	N64755	-		0.0	0
+RuleT79	N64755	-		0.0	0
+RuleT	N64756	-		0.0	0
+RuleT79	N64756	-		0.0	0
+RuleT	N64757	-		0.0	0
+RuleT79	N64757	-		0.0	0
+RuleT	N64758	-		0.0	0
+RuleT79	N64758	-		0.0	0
+RuleT	N64759	-		0.0	0
+RuleT79	N64759	-		0.0	0
+RuleT	N64760	-		0.0	0
+RuleT79	N64760	-		0.0	0
+RuleT	N64761	-		0.0	0
+RuleT79	N64761	-		0.0	0
+RuleT	N64784	-		0.0	0
+RuleT79	N64784	-		0.0	0
+RuleT	N64789	-		0.0	0
+RuleT79	N64789	-		0.0	0
+RuleT	N64790	ERR	Capped('search over the node cap')	5.06	15
+RuleT79	N64790	-		0.0	0
+C91S	N45981	-		37.93	26
+RuleT	N64791	ERR	Capped('search over the node cap')	5.04	15
+RuleT79	N64791	-		0.0	0
+RuleT	N64792	ERR	Capped('search over the node cap')	5.01	15
+RuleT79	N64792	-		0.0	0
+RuleT	N64793	ERR	Capped('search over the node cap')	5.64	15
+RuleT79	N64793	-		0.0	0
+RuleT	N64794	ERR	Capped('search over the node cap')	5.75	15
+RuleT79	N64794	-		0.0	0
+RuleT	N64795	ERR	Capped('search over the node cap')	5.28	15
+RuleT79	N64795	-		0.0	0
+RuleT	N64796	ERR	Capped('search over the node cap')	5.2	15
+RuleT79	N64796	-		0.0	0
+RuleT	N64811	-		0.0	0
+RuleT79	N64811	-		0.0	0
+RuleT	N64812	-		0.0	0
+RuleT79	N64812	-		0.0	0
+RuleT	N64813	-		0.0	0
+RuleT79	N64813	-		0.0	0
+RuleT	N64814	-		0.0	0
+RuleT79	N64814	-		0.0	0
+RuleT	N64815	-		0.0	0
+RuleT79	N64815	-		0.0	0
+RuleT	N64816	-		0.0	0
+RuleT79	N64816	-		0.0	0
+RuleT	N64817	-		0.0	0
+RuleT79	N64817	-		0.0	0
+RuleT	N64832	-		0.0	0
+RuleT79	N64832	-		0.0	0
+RuleT	N64833	-		0.0	0
+RuleT79	N64833	-		0.0	0
+RuleT	N64834	-		0.0	0
+RuleT79	N64834	-		0.0	0
+RuleT	N64835	-		0.0	0
+RuleT79	N64835	-		0.0	0
+RuleT	N64836	-		0.0	0
+RuleT79	N64836	-		0.0	0
+RuleT	N64837	-		0.0	0
+RuleT79	N64837	-		0.0	0
+RuleT	N64838	-		0.0	0
+RuleT79	N64838	-		0.0	0
+RuleT	N64903	K	('T', 'p', 2, 'r', 5, 't', 7, 'q', 2, 'M', 84, 'B', 48)	0.0	0
+RuleT79	N64903	SKIP	another criterion already kills it	0	0
+RuleT	N64904	K	('T', 'p', 2, 'r', 5, 't', 7, 'q', 2, 'M', 84, 'B', 48)	0.0	0
+RuleT79	N64904	SKIP	another criterion already kills it	0	0
+RuleT	N64905	K	('T', 'p', 2, 'r', 5, 't', 7, 'q', 2, 'M', 84, 'B', 48)	0.0	0
+RuleT79	N64905	SKIP	another criterion already kills it	0	0
+RuleT	N64906	K	('T', 'p', 2, 'r', 5, 't', 7, 'q', 2, 'M', 84, 'B', 48)	0.0	0
+RuleT79	N64906	SKIP	another criterion already kills it	0	0
+RuleT	N64907	K	('T', 'p', 2, 'r', 5, 't', 7, 'q', 2, 'M', 84, 'B', 48)	0.0	0
+RuleT79	N64907	SKIP	another criterion already kills it	0	0
+C91S	N45991	-		40.32	25
+RuleT	N64909	ERR	Capped('search over the node cap')	5.19	15
+RuleT79	N64909	-		0.0	0
+C91Q2	N1652	TIMEOUT	over 60 s	60.22	450
+C91Q2	N1767	K	('C9', 'm', 5, 'g', (19,), 'r', 19)	0.04	17
+C91Q2	N1770	K	(('C73', 3), 'm', 2, 'g', (0, 0, 0, 0, 3), 'r', 3)	0.0	0
+C91Q2	N1771	K	(('C73', 3), 'm', 2, 'g', (0, 0, 0, 6), 'r', 2)	0.0	0
+C91Q2	N1772	K	(('C73', 3), 'm', 2, 'g', (0, 0, 12), 'r', 2)	0.0	0
+C91Q2	N1773	K	(('C73', 3), 'm', 2, 'g', (0, 0, 6), 'r', 2)	0.0	0
+C91Q2	N1774	K	(('C73', 3), 'm', 2, 'g', (0, 24), 'r', 2)	0.0	0
+C91Q2	N1775	K	(('C73', 3), 'm', 2, 'g', (0, 12), 'r', 2)	0.0	0
+C91Q2	N1891	-		0.0	0
+C91Q2	N1899	-		0.0	0
+C91Q2	N1979	K	('C9', 'm', 3, 'g', (0, 11), 'r', 11)	0.0	0
+RuleT	N64910	ERR	Capped('search over the node cap')	5.06	15
+RuleT79	N64910	-		0.0	0
+RuleT	N64911	ERR	Capped('search over the node cap')	5.09	15
+RuleT79	N64911	-		0.0	0
+RuleT	N64912	ERR	Capped('search over the node cap')	6.14	15
+RuleT79	N64912	-		0.0	0
+C91S	N46007	-		21.04	35
+RuleT	N64913	ERR	Capped('search over the node cap')	5.69	15
+RuleT79	N64913	-		0.0	0
+RuleT	N64914	ERR	Capped('search over the node cap')	5.36	15
+RuleT79	N64914	-		0.0	0
+RuleT	N64915	ERR	Capped('search over the node cap')	5.61	15
+RuleT79	N64915	-		0.0	0
+RuleT	N64924	K	('T', 'p', 2, 'r', 5, 't', 7, 'q', 2, 'M', 84, 'B', 48)	0.0	0
+RuleT79	N64924	SKIP	another criterion already kills it	0	0
+RuleT	N64925	K	('T', 'p', 2, 'r', 5, 't', 7, 'q', 2, 'M', 84, 'B', 48)	0.0	0
+RuleT79	N64925	SKIP	another criterion already kills it	0	0
+RuleT	N64926	K	('T', 'p', 2, 'r', 5, 't', 7, 'q', 2, 'M', 84, 'B', 48)	0.0	0
+RuleT79	N64926	SKIP	another criterion already kills it	0	0
+RuleT	N64927	K	('T', 'p', 2, 'r', 5, 't', 7, 'q', 2, 'M', 84, 'B', 48)	0.0	0
+RuleT79	N64927	SKIP	another criterion already kills it	0	0
+RuleT	N64928	K	('T', 'p', 2, 'r', 5, 't', 7, 'q', 2, 'M', 84, 'B', 48)	0.0	0
+RuleT79	N64928	SKIP	another criterion already kills it	0	0
+RuleT	N64937	ERR	Capped('search over the node cap')	5.55	15
+RuleT79	N64937	-		0.0	0
+C91S	N46008	-		28.21	57
+RuleT	N64938	ERR	Capped('search over the node cap')	5.23	15
+RuleT79	N64938	-		0.0	0
+RuleT	N64939	ERR	Capped('search over the node cap')	5.0	15
+RuleT79	N64939	-		0.0	0
+RuleT	N64940	ERR	Capped('search over the node cap')	5.86	15
+RuleT79	N64940	-		0.0	0
+C91Q2	N2013	TIMEOUT	over 60 s	60.23	485
+C91Q2	N2027	-		0.0	0
+C91Q2	N2029	-		0.0	0
+C91Q2	N2033	-		0.0	0
+C91Q2	N2043	-		0.0	0
+C91Q2	N2045	-		0.0	0
+RuleT	N64941	ERR	Capped('search over the node cap')	5.63	15
+C91Q2	N2057	-		0.0	0
+RuleT79	N64941	-		0.0	0
+C91Q2	N2059	-		0.0	0
+C91Q2	N2061	-		0.0	0
+C91Q2	N2069	-		0.0	0
+C91Q2	N2071	-		0.0	0
+C91Q2	N2073	-		0.0	0
+C91S	N46009	-		20.83	34
+C91Q2	N2079	-		0.0	0
+C91Q2	N2081	-		0.0	0
+C91Q2	N2151	-		0.0	0
+C91Q2	N2154	-		0.0	0
+C91Q2	N2156	-		0.0	0
+C91Q2	N2158	-		0.0	0
+C91Q2	N2164	-		0.0	0
+C91Q2	N2166	-		0.0	0
+C91Q2	N2216	-		0.0	0
+C91Q2	N2222	-		0.0	0
+C91Q2	N2228	-		0.0	0
+C91Q2	N2234	-		0.0	0
+C91Q2	N2237	-		0.0	0
+RuleT	N64942	ERR	Capped('search over the node cap')	5.2	15
+RuleT79	N64942	-		0.0	0
+RuleT	N64943	ERR	Capped('search over the node cap')	5.04	15
+RuleT79	N64943	-		0.0	0
+RuleT	N64946	-		0.0	0
+RuleT79	N64946	-		0.0	0
+RuleT	N64949	-		0.0	0
+RuleT79	N64949	-		0.0	0
+RuleT	N64972	ERR	Capped('search over the node cap')	5.15	15
+RuleT79	N64972	-		0.0	0
+RuleT	N64973	ERR	Capped('search over the node cap')	5.1	15
+RuleT79	N64973	-		0.0	0
+RuleT	N64974	ERR	Capped('search over the node cap')	5.82	15
+RuleT79	N64974	-		0.0	0
+RuleT	N64975	ERR	Capped('search over the node cap')	5.59	15
+RuleT79	N64975	-		0.0	0
+RuleT	N64976	ERR	Capped('search over the node cap')	5.11	15
+RuleT79	N64976	-		0.0	0
+RuleT	N64977	ERR	Capped('search over the node cap')	5.1	15
+RuleT79	N64977	-		0.0	0
+RuleT	N64978	ERR	Capped('search over the node cap')	5.17	15
+RuleT79	N64978	-		0.0	0
+RuleT	N65008	K	('T', 'p', 2, 'r', 5, 't', 7, 'q', 2, 'M', 84, 'B', 48)	0.0	0
+RuleT79	N65008	SKIP	another criterion already kills it	0	0
+RuleT	N65009	K	('T', 'p', 2, 'r', 5, 't', 7, 'q', 2, 'M', 84, 'B', 48)	0.0	0
+RuleT79	N65009	SKIP	another criterion already kills it	0	0
+RuleT	N65010	K	('T', 'p', 2, 'r', 5, 't', 7, 'q', 2, 'M', 84, 'B', 48)	0.0	0
+RuleT79	N65010	SKIP	another criterion already kills it	0	0
+RuleT	N65011	K	('T', 'p', 2, 'r', 5, 't', 7, 'q', 2, 'M', 84, 'B', 48)	0.0	0
+RuleT79	N65011	SKIP	another criterion already kills it	0	0
+RuleT	N65012	K	('T', 'p', 2, 'r', 5, 't', 7, 'q', 2, 'M', 84, 'B', 48)	0.0	0
+RuleT79	N65012	SKIP	another criterion already kills it	0	0
+RuleT	N65023	-		0.0	0
+RuleT79	N65023	-		0.0	0
+RuleT	N65026	-		0.0	0
+RuleT79	N65026	-		0.0	0
+RuleT	N65028	-		0.0	0
+RuleT79	N65028	-		0.0	0
+RuleT	N65029	-		0.0	0
+RuleT79	N65029	-		0.0	0
+RuleT	N65030	-		0.0	0
+RuleT79	N65030	-		0.0	0
+RuleT	N65031	-		0.0	0
+RuleT79	N65031	-		0.0	0
+RuleT	N65032	-		0.0	0
+RuleT79	N65032	-		0.0	0
+RuleT	N65033	-		0.0	0
+RuleT79	N65033	-		0.0	0
+RuleT	N65034	-		0.0	0
+RuleT79	N65034	-		0.0	0
+RuleT	N65048	-		0.0	0
+RuleT79	N65048	-		0.0	0
+C91S	N46011	TIMEOUT	over 60 s	60.21	29
+RuleT	N65049	ERR	Capped('search over the node cap')	5.09	15
+RuleT79	N65049	-		0.0	0
+C91Q2	N2240	TIMEOUT	over 60 s	60.24	619
+C91Q2	N2241	K	(('C73', 13), 'm', 2, 'g', (0, 26), 'r', 2)	0.01	0
+C91Q2	N2242	K	(('C73', 13), 'm', 2, 'g', (52,), 'r', 2)	0.01	0
+C91Q2	N2252	-		0.0	0
+C91Q2	N2283	-		0.0	0
+C91Q2	N2287	K	(('C73', 5), 'm', 3, 'g', (35,), 'r', 5)	0.03	0
+C91Q2	N2295	-		0.0	0
+C91Q2	N2298	K	('C9', 'm', 3, 'g', (35,), 'r', 5)	0.01	0
+C91Q2	N2390	-		0.0	0
+C91Q2	N2392	-		0.0	0
+C91Q2	N2479	-		0.02	0
+C91Q2	N2522	-		0.0	0
+C91Q2	N2524	-		0.0	0
+C91Q2	N2526	-		0.0	0
+C91Q2	N2528	-		0.0	0
+C91Q2	N2534	-		0.0	0
+C91Q2	N2535	-		0.0	0
+RuleT	N65050	ERR	Capped('search over the node cap')	5.07	15
+C91Q2	N2537	-		0.0	0
+C91Q2	N2583	SKIP	another criterion already kills it	0	0
+C91Q2	N2586	SKIP	another criterion already kills it	0	0
+RuleT79	N65050	-		0.0	0
+C91Q2	N2640	-		0.0	0
+C91Q2	N2660	-		0.0	0
+C91Q2	N2711	-		0.0	0
+C91Q2	N2718	-		0.0	0
+C91Q2	N2720	-		0.0	0
+C91Q2	N2786	-		0.0	0
+C91Q2	N2794	-		0.0	0
+C91Q2	N2806	-		0.0	0
+C91Q2	N2808	-		0.0	0
+C91Q2	N2820	-		0.0	0
+C91Q2	N2822	-		0.0	0
+C91Q2	N2836	K	('C9', 'm', 3, 'g', (0, 13), 'r', 13)	0.0	0
+C91Q2	N2837	K	('C9', 'm', 3, 'g', (39,), 'r', 3)	0.0	0
+RuleT	N65051	ERR	Capped('search over the node cap')	6.16	15
+RuleT79	N65051	-		0.0	0
+RuleT	N65052	ERR	Capped('search over the node cap')	5.62	15
+RuleT79	N65052	-		0.0	0
+RuleT	N65053	ERR	Capped('search over the node cap')	5.18	15
+RuleT79	N65053	-		0.0	0
+RuleT	N65054	ERR	Capped('search over the node cap')	5.29	15
+RuleT79	N65054	-		0.0	0
+RuleT	N65055	ERR	Capped('search over the node cap')	5.29	15
+RuleT79	N65055	-		0.0	0
+RuleT	N65056	-		0.0	0
+RuleT79	N65056	-		0.0	0
+RuleT	N65057	-		0.0	0
+RuleT79	N65057	-		0.0	0
+RuleT	N65058	-		0.0	0
+RuleT79	N65058	-		0.0	0
+RuleT	N65059	-		0.0	0
+RuleT79	N65059	-		0.0	0
+RuleT	N65060	-		0.0	0
+RuleT79	N65060	-		0.0	0
+RuleT	N65061	-		0.0	0
+RuleT79	N65061	-		0.0	0
+RuleT	N65062	-		0.0	0
+RuleT79	N65062	-		0.0	0
+RuleT	N65063	-		0.0	0
+RuleT79	N65063	-		0.0	0
+RuleT	N65064	-		0.0	0
+RuleT79	N65064	-		0.0	0
+RuleT	N65065	-		0.0	0
+RuleT79	N65065	-		0.0	0
+RuleT	N65066	-		0.0	0
+RuleT79	N65066	-		0.0	0
+RuleT	N65067	-		0.0	0
+C91S	N46016	-		42.61	29
+RuleT79	N65067	-		0.0	0
+RuleT	N65068	-		0.0	0
+RuleT79	N65068	-		0.0	0
+RuleT	N65069	-		0.0	0
+RuleT79	N65069	-		0.0	0
+RuleT	N65097	-		0.0	0
+RuleT79	N65097	-		0.0	0
+RuleT	N65099	K	('T', 'p', 2, 'r', 5, 't', 7, 'q', 2, 'M', 84, 'B', 48)	0.0	0
+RuleT79	N65099	SKIP	another criterion already kills it	0	0
+RuleT	N65100	K	('T', 'p', 2, 'r', 5, 't', 7, 'q', 2, 'M', 84, 'B', 48)	0.0	0
+RuleT79	N65100	SKIP	another criterion already kills it	0	0
+RuleT	N65101	K	('T', 'p', 2, 'r', 5, 't', 7, 'q', 2, 'M', 84, 'B', 48)	0.0	0
+RuleT79	N65101	SKIP	another criterion already kills it	0	0
+RuleT	N65102	K	('T', 'p', 2, 'r', 5, 't', 7, 'q', 2, 'M', 84, 'B', 48)	0.0	0
+RuleT79	N65102	SKIP	another criterion already kills it	0	0
+RuleT	N65103	K	('T', 'p', 2, 'r', 5, 't', 7, 'q', 2, 'M', 84, 'B', 48)	0.0	0
+RuleT79	N65103	SKIP	another criterion already kills it	0	0
+RuleT	N65132	-		0.0	0
+RuleT79	N65132	-		0.0	0
+RuleT	N65236	-		0.0	0
+RuleT79	N65236	-		0.0	0
+C91S	N46026	-		22.46	25
+C91Q2	N2844	TIMEOUT	over 60 s	60.22	645
+RuleT	N65287	TIMEOUT	over 60 s	60.05	96
+RuleT79	N65287	-		0.0	0
+RuleT	N65303	-		0.0	0
+RuleT79	N65303	-		0.0	0
+RuleT	N65323	-		0.0	0
+RuleT79	N65323	-		0.0	0
+C91S	N46061	TIMEOUT	over 60 s	60.11	30
+C91Q2	N2845	TIMEOUT	over 60 s	60.05	650
+C91Q2	N2847	-		0.0	12
+C91Q2	N2848	K	('C9', 'm', 3, 'g', (0, 13), 'r', 13)	0.01	0
+C91Q2	N2849	K	('C9', 'm', 3, 'g', (39,), 'r', 3)	0.0	0
+C91Q2	N2856	K	('C9', 'm', 3, 'g', (0, 13), 'r', 13)	0.0	0
+C91Q2	N2857	K	('C9', 'm', 3, 'g', (39,), 'r', 3)	0.0	0
+C91Q2	N2863	-		0.0	0
+C91Q2	N2883	K	('C9', 'm', 3, 'g', (39,), 'r', 3)	0.0	0
+C91Q2	N2884	K	('C9', 'm', 3, 'g', (0, 13), 'r', 13)	0.0	0
+RuleT	N65351	TIMEOUT	over 60 s	60.14	94
+RuleT79	N65351	-		0.0	14
+RuleT	N65377	-		0.0	0
+RuleT79	N65377	-		0.0	0
+RuleT	N65380	-		0.0	0
+RuleT79	N65380	-		0.0	0
+RuleT	N65381	-		0.0	0
+RuleT79	N65381	-		0.0	0
+RuleT	N65383	-		0.0	0
+RuleT79	N65383	-		0.0	0
+RuleT	N65384	K	('T', 'p', 2, 'r', 241, 't', 249, 'q', 2, 'M', 15, 'B', 1)	0.01	0
+RuleT79	N65384	SKIP	another criterion already kills it	0	0
+RuleT	N65397	K	('T', 'p', 2, 'r', 241, 't', 249, 'q', 2, 'M', 47, 'B', 1)	0.01	0
+RuleT79	N65397	SKIP	another criterion already kills it	0	0
+RuleT	N65406	K	('T', 'p', 2, 'r', 241, 't', 243, 'q', 2, 'M', 53, 'B', 1)	0.01	0
+RuleT79	N65406	SKIP	another criterion already kills it	0	0
+RuleT	N65409	K	('T', 'p', 2, 'r', 241, 't', 249, 'q', 2, 'M', 61, 'B', 1)	0.01	0
+RuleT79	N65409	SKIP	another criterion already kills it	0	0
+RuleT	N65417	K	('T', 'p', 2, 'r', 241, 't', 243, 'q', 2, 'M', 59, 'B', 1)	0.01	0
+RuleT79	N65417	SKIP	another criterion already kills it	0	0
+RuleT	N65423	K	('T', 'p', 2, 'r', 241, 't', 243, 'q', 2, 'M', 58, 'B', 1)	0.01	0
+RuleT79	N65423	SKIP	another criterion already kills it	0	0
+RuleT	N65426	K	('T', 'p', 2, 'r', 241, 't', 243, 'q', 2, 'M', 77, 'B', 1)	0.01	0
+RuleT79	N65426	SKIP	another criterion already kills it	0	0
+RuleT	N65429	K	('T', 'p', 2, 'r', 241, 't', 243, 'q', 2, 'M', 67, 'B', 1)	0.01	0
+RuleT79	N65429	SKIP	another criterion already kills it	0	0
+RuleT	N65432	K	('T', 'p', 2, 'r', 241, 't', 245, 'q', 2, 'M', 83, 'B', 1)	0.01	0
+RuleT79	N65432	SKIP	another criterion already kills it	0	0
+RuleT	N65445	K	('T', 'p', 2, 'r', 241, 't', 243, 'q', 2, 'M', 91, 'B', 1)	0.01	0
+RuleT79	N65445	SKIP	another criterion already kills it	0	0
+RuleT	N65446	K	('T', 'p', 2, 'r', 241, 't', 249, 'q', 2, 'M', 82, 'B', 1)	0.01	0
+RuleT79	N65446	SKIP	another criterion already kills it	0	0
+RuleT	N65448	K	('T', 'p', 2, 'r', 241, 't', 249, 'q', 2, 'M', 94, 'B', 1)	0.02	0
+RuleT79	N65448	SKIP	another criterion already kills it	0	0
+RuleT	N65456	K	('T', 'p', 2, 'r', 241, 't', 249, 'q', 2, 'M', 79, 'B', 1)	0.05	0
+RuleT79	N65456	SKIP	another criterion already kills it	0	0
+C91S	N46064	-		54.69	42
+C91S	N46083	-		0.0	0
+C91Q2	N2886	TIMEOUT	over 60 s	60.04	756
+RuleT	N65458	TIMEOUT	over 60 s	60.03	19
+RuleT79	N65458	-		0.0	0
+RuleT	N65459	K	('T', 'p', 2, 'r', 241, 't', 243, 'q', 2, 'M', 58, 'B', 1)	0.01	0
+RuleT79	N65459	SKIP	another criterion already kills it	0	0
+RuleT	N65461	K	('T', 'p', 2, 'r', 241, 't', 243, 'q', 2, 'M', 87, 'B', 1)	0.01	0
+RuleT79	N65461	SKIP	another criterion already kills it	0	0
+RuleT	N65478	K	('T', 'p', 2, 'r', 241, 't', 243, 'q', 2, 'M', 106, 'B', 1)	0.01	0
+RuleT79	N65478	SKIP	another criterion already kills it	0	0
+RuleT	N65481	K	('T', 'p', 2, 'r', 241, 't', 245, 'q', 2, 'M', 107, 'B', 1)	0.01	0
+RuleT79	N65481	SKIP	another criterion already kills it	0	0
+RuleT	N65482	K	('T', 'p', 2, 'r', 241, 't', 243, 'q', 2, 'M', 59, 'B', 1)	0.01	0
+RuleT79	N65482	SKIP	another criterion already kills it	0	0
+RuleT	N65489	K	('T', 'p', 2, 'r', 241, 't', 243, 'q', 2, 'M', 67, 'B', 1)	0.01	0
+RuleT79	N65489	SKIP	another criterion already kills it	0	0
+RuleT	N65493	K	('T', 'p', 2, 'r', 241, 't', 243, 'q', 2, 'M', 118, 'B', 1)	0.01	0
+RuleT79	N65493	SKIP	another criterion already kills it	0	0
+RuleT	N65494	K	('T', 'p', 2, 'r', 241, 't', 249, 'q', 2, 'M', 79, 'B', 1)	0.01	0
+RuleT79	N65494	SKIP	another criterion already kills it	0	0
+RuleT	N65498	-		0.0	0
+RuleT79	N65498	-		0.0	0
+RuleT	N65499	K	('T', 'p', 3, 'r', 7, 't', 16, 'q', 3, 'M', 8, 'B', 15)	0.0	0
+RuleT79	N65499	SKIP	another criterion already kills it	0	0
+C91S	N46086	TIMEOUT	over 60 s	60.06	29
+C91Q2	N2887	TIMEOUT	over 60 s	60.25	674
+C91Q2	N2900	K	('C9', 'm', 3, 'g', (0, 13), 'r', 13)	0.01	0
+C91Q2	N2901	K	('C9', 'm', 3, 'g', (39,), 'r', 3)	0.01	0
+C91Q2	N2926	SKIP	another criterion already kills it	0	0
+C91Q2	N2931	-		0.0	0
+C91Q2	N2938	SKIP	another criterion already kills it	0	0
+C91Q2	N3001	-		0.0	0
+C91Q2	N3013	-		0.0	0
+C91Q2	N3016	SKIP	another criterion already kills it	0	0
+C91Q2	N3027	-		0.0	0
+C91Q2	N3028	SKIP	another criterion already kills it	0	0
+C91Q2	N3112	-		0.0	0
+C91Q2	N3114	SKIP	another criterion already kills it	0	0
+C91Q2	N3117	SKIP	another criterion already kills it	0	0
+C91Q2	N3120	SKIP	another criterion already kills it	0	0
+C91Q2	N3123	SKIP	another criterion already kills it	0	0
+C91Q2	N3125	SKIP	another criterion already kills it	0	0
+RuleT	N65500	ERR	Capped('search over the node cap')	21.41	74
+RuleT79	N65500	-		0.0	0
+RuleT	N65501	-		0.0	0
+RuleT79	N65501	-		0.0	0
+RuleT	N65505	K	('T', 'p', 3, 'r', 23, 't', 25, 'q', 1, 'M', 105, 'B', 14)	0.12	0
+RuleT79	N65505	SKIP	another criterion already kills it	0	0
+RuleT	N65506	K	('T', 'p', 3, 'r', 23, 't', 25, 'q', 1, 'M', 123, 'B', 14)	0.22	0
+RuleT79	N65506	SKIP	another criterion already kills it	0	0
+RuleT	N65510	-		0.0	0
+RuleT79	N65510	-		0.0	0
+RuleT	N65513	-		0.0	0
+RuleT79	N65513	-		0.0	0
+RuleT	N65515	-		0.0	0
+RuleT79	N65515	-		0.0	0
+RuleT	N65516	K	('T', 'p', 3, 'r', 7, 't', 16, 'q', 1, 'M', 141, 'B', 46)	4.8	69
+RuleT79	N65516	SKIP	another criterion already kills it	0	0
+RuleT	N65519	-		0.0	0
+RuleT79	N65519	-		0.0	0
+RuleT	N65522	ERR	Capped('search over the node cap')	9.42	69
+RuleT79	N65522	-		0.0	0
+RuleT	N65525	K	('T', 'p', 3, 'r', 7, 't', 16, 'q', 1, 'M', 186, 'B', 46)	5.38	69
+RuleT79	N65525	SKIP	another criterion already kills it	0	0
+RuleT	N65526	-		0.0	0
+RuleT79	N65526	-		0.0	0
+RuleT	N65527	K	('T', 'p', 3, 'r', 7, 't', 16, 'q', 1, 'M', 165, 'B', 46)	3.0	70
+RuleT79	N65527	SKIP	another criterion already kills it	0	0
+RuleT	N65533	-		0.0	0
+RuleT79	N65533	-		0.0	0
+RuleT	N65535	K	('T', 'p', 3, 'r', 7, 't', 16, 'q', 3, 'M', 18, 'B', 15)	0.03	0
+RuleT79	N65535	SKIP	another criterion already kills it	0	0
+C91S	N46091	-		47.56	29
+RuleT	N65536	K	('T', 'p', 3, 'r', 7, 't', 16, 'q', 1, 'M', 165, 'B', 46)	2.96	70
+C91S	N46092	K	(('C73', 5), 'm', 3, 'g', (0, 0, 15))	0.74	22
+RuleT79	N65536	SKIP	another criterion already kills it	0	0
+RuleT	N65538	-		0.0	0
+RuleT79	N65538	-		0.0	0
+RuleT	N65541	K	('T', 'p', 3, 'r', 7, 't', 16, 'q', 3, 'M', 18, 'B', 15)	0.03	0
+RuleT79	N65541	SKIP	another criterion already kills it	0	0
+RuleT	N65543	K	('T', 'p', 3, 'r', 7, 't', 16, 'q', 1, 'M', 177, 'B', 46)	6.27	70
+RuleT79	N65543	SKIP	another criterion already kills it	0	0
+RuleT	N65544	-		0.0	0
+RuleT79	N65544	-		0.0	0
+RuleT	N65545	K	('T', 'p', 3, 'r', 7, 't', 16, 'q', 1, 'M', 186, 'B', 46)	5.41	70
+RuleT79	N65545	SKIP	another criterion already kills it	0	0
+RuleT	N65548	ERR	Capped('search over the node cap')	10.82	70
+RuleT79	N65548	-		0.0	0
+RuleT	N65549	-		0.0	0
+RuleT79	N65549	-		0.0	0
+RuleT	N65550	K	('T', 'p', 3, 'r', 23, 't', 25, 'q', 1, 'M', 123, 'B', 14)	0.19	0
+RuleT79	N65550	SKIP	another criterion already kills it	0	0
+C91Q2	N3164	TIMEOUT	over 60 s	60.21	478
+C91Q2	N3194	SKIP	another criterion already kills it	0	0
+C91Q2	N3199	-		0.0	0
+C91Q2	N3209	-		0.0	0
+C91Q2	N3210	-		0.0	0
+C91Q2	N3220	SKIP	another criterion already kills it	0	0
+C91Q2	N3227	-		0.0	0
+C91Q2	N3365	-		0.0	0
+C91Q2	N3368	-		3.08	17
+C91Q2	N3369	-		5.6	20
+C91Q2	N3371	K	('C9', 'm', 5, 'g', (0, 1, 0), 'r', 5)	0.06	0
+C91Q2	N3415	-		0.0	0
+C91Q2	N3443	-		0.03	0
+C91Q2	N3444	-		0.02	0
+C91Q2	N3472	-		0.08	0
+C91Q2	N3474	-		0.09	0
+RuleT	N65552	ERR	Capped('search over the node cap')	13.08	70
+C91Q2	N3476	-		0.33	27
+RuleT79	N65552	-		0.0	0
+C91Q2	N3528	-		0.0	0
+RuleT	N65554	K	('T', 'p', 3, 'r', 23, 't', 25, 'q', 1, 'M', 123, 'B', 14)	0.2	0
+C91Q2	N3532	-		0.0	0
+RuleT79	N65554	SKIP	another criterion already kills it	0	0
+C91Q2	N3533	-		0.0	0
+RuleT	N65556	K	('T', 'p', 3, 'r', 23, 't', 25, 'q', 1, 'M', 246, 'B', 14)	0.43	70
+C91Q2	N3554	-		0.0	0
+RuleT79	N65556	SKIP	another criterion already kills it	0	0
+RuleT	N65560	-		0.0	0
+C91Q2	N3565	-		0.0	0
+RuleT79	N65560	-		0.0	0
+C91Q2	N3566	-		0.0	0
+C91Q2	N3567	-		0.0	0
+C91Q2	N3620	-		0.0	0
+C91Q2	N3644	-		0.0	0
+C91Q2	N3655	-		0.0	0
+C91Q2	N3656	-		0.0	0
+C91Q2	N3657	-		0.0	0
+C91Q2	N3680	-		0.0	0
+C91Q2	N3710	-		0.0	0
+C91Q2	N3716	-		0.0	0
+C91Q2	N3779	-		0.0	0
+C91Q2	N3790	-		0.0	0
+C91Q2	N3791	-		0.0	0
+C91Q2	N3792	-		0.0	0
+C91Q2	N3804	-		0.0	0
+C91Q2	N3809	-		0.0	0
+RuleT	N65562	K	('T', 'p', 3, 'r', 7, 't', 16, 'q', 1, 'M', 141, 'B', 46)	3.93	70
+C91Q2	N3810	-		0.0	0
+RuleT79	N65562	SKIP	another criterion already kills it	0	0
+C91Q2	N3811	-		0.0	0
+C91Q2	N3812	-		0.0	0
+C91Q2	N3813	-		0.0	0
+C91Q2	N3874	SKIP	another criterion already kills it	0	0
+C91Q2	N3881	-		0.0	0
+C91Q2	N3893	SKIP	another criterion already kills it	0	0
+C91S	N46094	-		45.25	40
+C91S	N46098	-		0.0	0
+C91Q2	N3947	-		1.17	41
+C91Q2	N3959	-		0.0	0
+C91Q2	N3960	-		0.0	0
+C91Q2	N3983	-		0.0	0
+C91Q2	N3984	-		0.0	0
+C91Q2	N3986	-		0.0	0
+C91Q2	N3993	SKIP	another criterion already kills it	0	0
+RuleT	N65568	K	('T', 'p', 3, 'r', 7, 't', 16, 'q', 1, 'M', 141, 'B', 46)	3.95	70
+RuleT79	N65568	SKIP	another criterion already kills it	0	0
+RuleT	N65569	K	('T', 'p', 3, 'r', 23, 't', 25, 'q', 1, 'M', 210, 'B', 14)	0.36	70
+RuleT79	N65569	SKIP	another criterion already kills it	0	0
+RuleT	N65571	K	('T', 'p', 3, 'r', 23, 't', 25, 'q', 1, 'M', 246, 'B', 14)	0.44	70
+RuleT79	N65571	SKIP	another criterion already kills it	0	0
+RuleT	N65576	K	('T', 'p', 3, 'r', 23, 't', 25, 'q', 1, 'M', 261, 'B', 14)	0.58	70
+RuleT79	N65576	SKIP	another criterion already kills it	0	0
+RuleT	N65578	-		0.0	0
+RuleT79	N65578	-		0.0	0
+RuleT	N65580	K	('T', 'p', 3, 'r', 7, 't', 16, 'q', 1, 'M', 177, 'B', 46)	6.32	70
+RuleT79	N65580	SKIP	another criterion already kills it	0	0
+RuleT	N65584	ERR	Capped('search over the node cap')	3.36	70
+RuleT79	N65584	-		0.0	0
+RuleT	N65586	K	('T', 'p', 3, 'r', 7, 't', 16, 'q', 3, 'M', 32, 'B', 15)	0.0	0
+RuleT79	N65586	SKIP	another criterion already kills it	0	0
+RuleT	N65591	K	('T', 'p', 3, 'r', 7, 't', 16, 'q', 1, 'M', 177, 'B', 46)	6.06	70
+RuleT79	N65591	SKIP	another criterion already kills it	0	0
+RuleT	N65594	-		0.0	0
+RuleT79	N65594	-		0.0	0
+RuleT	N65595	ERR	Capped('search over the node cap')	9.91	70
+RuleT79	N65595	-		0.0	0
+RuleT	N65596	K	('T', 'p', 3, 'r', 23, 't', 25, 'q', 1, 'M', 315, 'B', 14)	1.24	70
+RuleT79	N65596	SKIP	another criterion already kills it	0	0
+C91S	N46106	-		39.92	25
+C91S	N46107	K	(('C73', 5), 'm', 3, 'g', (0, 0, 15))	0.58	20
+RuleT	N65597	ERR	Capped('search over the node cap')	11.79	70
+RuleT79	N65597	-		0.0	0
+RuleT	N65598	K	('T', 'p', 3, 'r', 23, 't', 25, 'q', 1, 'M', 261, 'B', 14)	0.55	70
+RuleT79	N65598	SKIP	another criterion already kills it	0	0
+RuleT	N65602	K	('T', 'p', 3, 'r', 23, 't', 25, 'q', 1, 'M', 312, 'B', 14)	0.71	70
+RuleT79	N65602	SKIP	another criterion already kills it	0	0
+RuleT	N65603	ERR	Capped('search over the node cap')	3.35	70
+RuleT79	N65603	-		0.0	0
+RuleT	N65606	K	('T', 'p', 3, 'r', 23, 't', 25, 'q', 1, 'M', 330, 'B', 14)	5.38	70
+RuleT79	N65606	SKIP	another criterion already kills it	0	0
+C91Q2	N4019	TIMEOUT	over 60 s	60.2	657
+RuleT	N65607	ERR	Capped('search over the node cap')	11.5	70
+RuleT79	N65607	-		0.0	0
+RuleT	N65608	-		0.0	0
+RuleT79	N65608	-		0.0	0
+RuleT	N65613	K	('T', 'p', 3, 'r', 23, 't', 25, 'q', 1, 'M', 231, 'B', 14)	0.06	0
+RuleT79	N65613	SKIP	another criterion already kills it	0	0
+RuleT	N65615	-		0.0	0
+RuleT79	N65615	-		0.0	0
+C91S	N46109	-		33.17	36
+RuleT	N65616	ERR	Capped('search over the node cap')	13.21	70
+RuleT79	N65616	-		0.0	0
+RuleT	N65617	K	('T', 'p', 3, 'r', 7, 't', 16, 'q', 3, 'M', 18, 'B', 15)	0.03	0
+RuleT79	N65617	SKIP	another criterion already kills it	0	0
+RuleT	N65623	-		0.0	0
+RuleT79	N65623	-		0.0	0
+RuleT	N65625	K	('T', 'p', 3, 'r', 23, 't', 25, 'q', 1, 'M', 231, 'B', 14)	0.06	0
+RuleT79	N65625	SKIP	another criterion already kills it	0	0
+RuleT	N65626	-		0.0	0
+RuleT79	N65626	-		0.0	0
+RuleT	N65627	K	('T', 'p', 3, 'r', 23, 't', 25, 'q', 1, 'M', 354, 'B', 14)	4.06	70
+RuleT79	N65627	SKIP	another criterion already kills it	0	0
+RuleT	N65631	K	('T', 'p', 3, 'r', 23, 't', 25, 'q', 1, 'M', 303, 'B', 14)	7.68	70
+RuleT79	N65631	SKIP	another criterion already kills it	0	0
+RuleT	N65634	K	('T', 'p', 3, 'r', 7, 't', 16, 'q', 3, 'M', 18, 'B', 15)	0.04	0
+RuleT79	N65634	SKIP	another criterion already kills it	0	0
+RuleT	N65637	K	('T', 'p', 3, 'r', 7, 't', 16, 'q', 1, 'M', 165, 'B', 46)	2.93	70
+RuleT79	N65637	SKIP	another criterion already kills it	0	0
+RuleT	N65638	K	('T', 'p', 3, 'r', 7, 't', 16, 'q', 3, 'M', 32, 'B', 15)	0.0	0
+RuleT79	N65638	SKIP	another criterion already kills it	0	0
+RuleT	N65639	ERR	Capped('search over the node cap')	11.66	70
+RuleT79	N65639	-		0.0	0
+RuleT	N65643	K	('T', 'p', 3, 'r', 7, 't', 16, 'q', 1, 'M', 177, 'B', 46)	6.53	70
+RuleT79	N65643	SKIP	another criterion already kills it	0	0
+C91Q2	N4026	TIMEOUT	over 60 s	60.2	410
+RuleT	N65645	K	('T', 'p', 3, 'r', 23, 't', 25, 'q', 1, 'M', 354, 'B', 14)	4.75	70
+RuleT79	N65645	SKIP	another criterion already kills it	0	0
+RuleT	N65646	-		0.0	0
+RuleT79	N65646	-		0.0	0
+C91S	N46111	-		51.55	34
+RuleT	N65647	K	('T', 'p', 3, 'r', 23, 't', 25, 'q', 1, 'M', 330, 'B', 14)	5.46	70
+RuleT79	N65647	SKIP	another criterion already kills it	0	0
+RuleT	N65649	K	('T', 'p', 3, 'r', 23, 't', 25, 'q', 1, 'M', 312, 'B', 14)	0.74	70
+RuleT79	N65649	SKIP	another criterion already kills it	0	0
+RuleT	N65650	-		0.0	0
+RuleT79	N65650	-		0.0	0
+RuleT	N65651	-		0.0	0
+RuleT79	N65651	-		0.0	0
+RuleT	N65652	K	('T', 'p', 3, 'r', 23, 't', 25, 'q', 1, 'M', 357, 'B', 14)	0.99	70
+RuleT79	N65652	SKIP	another criterion already kills it	0	0
+RuleT	N65659	K	('T', 'p', 3, 'r', 7, 't', 16, 'q', 1, 'M', 186, 'B', 46)	5.46	70
+RuleT79	N65659	SKIP	another criterion already kills it	0	0
+RuleT	N65660	K	('T', 'p', 3, 'r', 23, 't', 25, 'q', 1, 'M', 303, 'B', 14)	7.74	70
+RuleT79	N65660	SKIP	another criterion already kills it	0	0
+RuleT	N65663	K	('T', 'p', 3, 'r', 23, 't', 25, 'q', 1, 'M', 210, 'B', 14)	0.35	70
+RuleT79	N65663	SKIP	another criterion already kills it	0	0
+RuleT	N65667	K	('T', 'p', 3, 'r', 23, 't', 25, 'q', 1, 'M', 393, 'B', 14)	8.32	70
+RuleT79	N65667	SKIP	another criterion already kills it	0	0
+C91S	N46114	-		35.58	52
+C91S	N46123	-		0.0	0
+RuleT	N65670	ERR	Capped('search over the node cap')	20.63	70
+RuleT79	N65670	-		0.0	0
+RuleT	N65671	-		0.0	0
+RuleT79	N65671	-		0.0	0
+C91Q2	N4035	TIMEOUT	over 60 s	60.21	507
+RuleT	N65674	ERR	Capped('search over the node cap')	11.87	70
+RuleT79	N65674	-		0.0	0
+RuleT	N65683	-		0.0	0
+RuleT79	N65683	-		0.0	0
+RuleT	N65684	K	('T', 'p', 3, 'r', 7, 't', 16, 'q', 3, 'M', 32, 'B', 15)	0.0	0
+RuleT79	N65684	SKIP	another criterion already kills it	0	0
+RuleT	N65686	K	('T', 'p', 3, 'r', 23, 't', 25, 'q', 1, 'M', 303, 'B', 14)	7.95	70
+RuleT79	N65686	SKIP	another criterion already kills it	0	0
+RuleT	N65687	-		0.0	0
+RuleT79	N65687	-		0.0	0
+RuleT	N65688	K	('T', 'p', 3, 'r', 7, 't', 16, 'q', 1, 'M', 165, 'B', 46)	3.03	70
+RuleT79	N65688	SKIP	another criterion already kills it	0	0
+RuleT	N65690	K	('T', 'p', 3, 'r', 7, 't', 16, 'q', 1, 'M', 141, 'B', 46)	4.02	70
+RuleT79	N65690	SKIP	another criterion already kills it	0	0
+RuleT	N65693	K	('T', 'p', 3, 'r', 23, 't', 25, 'q', 1, 'M', 420, 'B', 14)	1.08	70
+RuleT79	N65693	SKIP	another criterion already kills it	0	0
+RuleT	N65694	-		0.0	0
+RuleT79	N65694	-		0.0	0
+RuleT	N65695	-		0.0	0
+RuleT79	N65695	-		0.0	0
+RuleT	N65697	K	('T', 'p', 3, 'r', 23, 't', 25, 'q', 1, 'M', 438, 'B', 14)	6.77	70
+RuleT79	N65697	SKIP	another criterion already kills it	0	0
+RuleT	N65698	-		0.0	0
+RuleT79	N65698	-		0.0	0
+RuleT	N65699	-		0.0	0
+RuleT79	N65699	-		0.0	0
+RuleT	N65700	-		0.0	0
+RuleT79	N65700	-		0.0	0
+RuleT	N65701	-		0.0	0
+RuleT79	N65701	-		0.0	0
+RuleT	N65704	K	('T', 'p', 3, 'r', 23, 't', 25, 'q', 1, 'M', 261, 'B', 14)	0.55	70
+RuleT79	N65704	SKIP	another criterion already kills it	0	0
+C91Q2	N4047	K	('C9', 'm', 7, 'g', (19,), 'r', 19)	37.66	96
+C91Q2	N4055	SKIP	another criterion already kills it	0	0
+C91Q2	N4056	SKIP	another criterion already kills it	0	0
+C91Q2	N4057	SKIP	another criterion already kills it	0	0
+C91Q2	N4060	SKIP	another criterion already kills it	0	0
+C91Q2	N4068	SKIP	another criterion already kills it	0	0
+C91Q2	N4070	SKIP	another criterion already kills it	0	0
+C91Q2	N4071	SKIP	another criterion already kills it	0	0
+C91Q2	N4073	SKIP	another criterion already kills it	0	0
+C91Q2	N4074	SKIP	another criterion already kills it	0	0
+C91Q2	N4078	SKIP	another criterion already kills it	0	0
+C91Q2	N4079	SKIP	another criterion already kills it	0	0
+C91Q2	N4084	K	('C9', 'm', 3, 'g', (0, 15), 'r', 3)	0.0	0
+C91Q2	N4101	SKIP	another criterion already kills it	0	0
+C91Q2	N4104	SKIP	another criterion already kills it	0	0
+C91Q2	N4119	K	(('C73', 5), 'm', 3, 'g', (0, 0, 5), 'r', 5)	0.02	0
+C91Q2	N4131	K	(('C73', 5), 'm', 3, 'g', (0, 0, 5), 'r', 5)	0.03	0
+C91S	N46126	TIMEOUT	over 60 s	60.05	35
+C91Q2	N4134	K	(('C73', 5), 'm', 3, 'g', (0, 1, 0), 'r', 3)	0.05	0
+C91Q2	N4140	SKIP	another criterion already kills it	0	0
+C91Q2	N4152	K	(('C73', 5), 'm', 3, 'g', (0, 0, 5), 'r', 5)	0.06	16
+C91Q2	N4158	K	(('C73', 5), 'm', 3, 'g', (0, 0, 5), 'r', 5)	0.05	0
+C91Q2	N4159	K	(('C73', 5), 'm', 3, 'g', (0, 15), 'r', 3)	0.02	0
+C91Q2	N4164	-		0.0	0
+C91Q2	N4170	SKIP	another criterion already kills it	0	0
+C91Q2	N4176	-		0.0	0
+C91Q2	N4182	K	(('C73', 5), 'm', 3, 'g', (0, 1, 0), 'r', 3)	0.08	0
+C91Q2	N4215	-		0.0	0
+C91Q2	N4218	K	('C9', 'm', 3, 'g', (0, 0, 5), 'r', 5)	0.02	0
+C91Q2	N4219	K	('C9', 'm', 3, 'g', (0, 15), 'r', 5)	0.05	0
+C91Q2	N4224	K	('C9', 'm', 3, 'g', (0, 0, 5), 'r', 5)	0.01	0
+C91Q2	N4225	K	('C9', 'm', 3, 'g', (0, 15), 'r', 5)	0.02	0
+C91Q2	N4228	K	('C9', 'm', 3, 'g', (0, 15), 'r', 3)	0.01	0
+C91Q2	N4230	K	(('C73', 5), 'm', 3, 'g', (0, 0, 5), 'r', 5)	0.11	0
+C91Q2	N4233	K	(('C73', 5), 'm', 3, 'g', (0, 0, 5), 'r', 5)	0.12	0
+C91Q2	N4243	-		0.0	0
+C91Q2	N4245	K	('C9', 'm', 3, 'g', (0, 0, 5), 'r', 5)	0.04	0
+C91Q2	N4246	K	('C9', 'm', 3, 'g', (0, 15), 'r', 5)	0.09	0
+C91Q2	N4247	K	('C9', 'm', 3, 'g', (45,), 'r', 5)	0.11	0
+C91Q2	N4248	-		0.0	0
+C91Q2	N4254	-		0.0	0
+RuleT	N65710	ERR	Capped('search over the node cap')	13.98	70
+RuleT79	N65710	-		0.0	0
+RuleT	N65712	K	('T', 'p', 3, 'r', 23, 't', 25, 'q', 1, 'M', 105, 'B', 14)	0.15	0
+RuleT79	N65712	SKIP	another criterion already kills it	0	0
+RuleT	N65715	ERR	Capped('search over the node cap')	1.07	70
+RuleT79	N65715	-		0.0	0
+RuleT	N65721	-		0.0	0
+RuleT79	N65721	-		0.0	0
+RuleT	N65723	-		0.0	0
+RuleT79	N65723	-		0.0	0
+RuleT	N65725	-		0.0	0
+RuleT79	N65725	-		0.0	0
+RuleT	N65729	-		0.0	0
+RuleT79	N65729	-		0.0	0
+RuleT	N65735	-		0.0	0
+RuleT79	N65735	-		0.0	0
+RuleT	N65739	-		0.0	0
+RuleT79	N65739	-		0.0	0
+RuleT	N65751	-		0.0	0
+RuleT79	N65751	-		0.0	0
+RuleT	N65756	-		0.0	0
+RuleT79	N65756	-		0.0	0
+RuleT	N65757	-		0.0	0
+RuleT79	N65757	-		0.0	0
+RuleT	N65760	-		0.0	0
+RuleT79	N65760	-		0.0	0
+RuleT	N65761	-		0.0	0
+RuleT79	N65761	-		0.0	0
+RuleT	N65772	-		0.0	0
+RuleT79	N65772	-		0.0	0
+RuleT	N65773	-		0.0	0
+RuleT79	N65773	-		0.0	0
+RuleT	N65776	-		0.0	0
+RuleT79	N65776	-		0.0	0
+RuleT	N65777	-		0.0	0
+RuleT79	N65777	-		0.0	0
+RuleT	N65779	-		0.0	0
+RuleT79	N65779	-		0.0	0
+RuleT	N65783	-		0.0	0
+RuleT79	N65783	-		0.0	0
+RuleT	N65787	-		0.0	0
+RuleT79	N65787	-		0.0	0
+RuleT	N65792	-		0.0	0
+RuleT79	N65792	-		0.0	0
+RuleT	N65793	-		0.0	0
+RuleT79	N65793	-		0.0	0
+RuleT	N65796	K	('T', 'p', 2, 'r', 11, 't', 3, 'q', 2, 'M', 45, 'B', 22)	0.0	0
+RuleT79	N65796	SKIP	another criterion already kills it	0	0
+RuleT	N65798	K	('T', 'p', 2, 'r', 11, 't', 3, 'q', 2, 'M', 45, 'B', 22)	0.0	0
+RuleT79	N65798	SKIP	another criterion already kills it	0	0
+RuleT	N65827	-		0.0	0
+RuleT79	N65827	-		0.0	0
+RuleT	N65835	-		0.0	0
+RuleT79	N65835	-		0.0	0
+RuleT	N65888	-		0.0	0
+RuleT79	N65888	-		0.0	0
+RuleT	N65890	-		0.0	0
+RuleT79	N65890	-		0.0	0
+RuleT	N65912	-		0.0	0
+RuleT79	N65912	-		0.0	0
+RuleT	N65913	-		0.0	0
+RuleT79	N65913	-		0.0	0
+RuleT	N65936	-		0.0	0
+RuleT79	N65936	-		0.0	0
+RuleT	N65937	-		0.0	0
+RuleT79	N65937	-		0.0	0
+RuleT	N65939	-		0.0	0
+RuleT79	N65939	-		0.0	0
+RuleT	N65996	-		0.0	0
+RuleT79	N65996	-		0.0	0
+RuleT	N65997	-		0.0	0
+RuleT79	N65997	-		0.0	0
+RuleT	N66004	-		0.0	0
+RuleT79	N66004	-		0.0	0
+RuleT	N66012	-		0.0	0
+RuleT79	N66012	-		0.0	0
+RuleT	N66013	-		0.0	0
+RuleT79	N66013	-		0.0	0
+RuleT	N66051	-		0.0	0
+RuleT79	N66051	-		0.0	0
+RuleT	N66067	-		0.0	0
+RuleT79	N66067	-		0.0	0
+RuleT	N66103	-		0.0	0
+RuleT79	N66103	-		0.0	0
+RuleT	N66107	-		0.0	0
+RuleT79	N66107	-		0.0	0
+RuleT	N66135	-		0.0	0
+RuleT79	N66135	-		0.0	0
+RuleT	N66159	-		0.0	0
+RuleT79	N66159	-		0.0	0
+RuleT	N66175	K	('T', 'p', 2, 'r', 11, 't', 13, 'q', 2, 'M', 14, 'B', 22)	0.0	0
+RuleT79	N66175	SKIP	another criterion already kills it	0	0
+RuleT	N66177	K	('T', 'p', 2, 'r', 11, 't', 13, 'q', 2, 'M', 14, 'B', 22)	0.0	0
+RuleT79	N66177	SKIP	another criterion already kills it	0	0
+RuleT	N66219	-		0.0	0
+RuleT79	N66219	-		0.0	0
+RuleT	N66223	-		0.0	0
+RuleT79	N66223	-		0.0	0
+RuleT	N66243	-		0.0	0
+RuleT79	N66243	-		0.0	0
+RuleT	N66272	-		0.0	0
+RuleT79	N66272	-		0.0	0
+RuleT	N66275	-		0.0	0
+RuleT79	N66275	-		0.0	0
+RuleT	N66299	-		0.0	0
+RuleT79	N66299	-		0.0	0
+RuleT	N66323	-		0.0	0
+RuleT79	N66323	-		0.0	0
+RuleT	N66336	-		0.0	0
+RuleT79	N66336	-		0.0	0
+C91S	N46127	TIMEOUT	over 60 s	60.04	50
+C91Q2	N4263	TIMEOUT	over 60 s	60.05	1149
+C91Q2	N4264	K	(('C73', 17), 'm', 2, 'g', (0, 34), 'r', 2)	0.0	0
+C91Q2	N4265	K	(('C73', 17), 'm', 2, 'g', (68,), 'r', 2)	0.0	0
+C91Q2	N4279	SKIP	another criterion already kills it	0	0
+C91Q2	N4288	SKIP	another criterion already kills it	0	0
+C91Q2	N4290	-		0.0	0
+C91Q2	N4300	SKIP	another criterion already kills it	0	0
+C91Q2	N4312	SKIP	another criterion already kills it	0	0
+C91Q2	N4321	SKIP	another criterion already kills it	0	0
+RuleT	N66342	TIMEOUT	over 60 s	60.14	70
+RuleT79	N66342	-		0.0	16
+RuleT	N66365	-		0.0	0
+RuleT79	N66365	-		0.0	0
+RuleT	N66375	-		0.0	0
+RuleT79	N66375	-		0.0	0
+RuleT	N66376	-		0.0	0
+RuleT79	N66376	-		0.0	0
+RuleT	N66379	-		0.0	0
+RuleT79	N66379	-		0.0	0
+RuleT	N66381	ERR	Capped('search over the node cap')	0.67	14
+RuleT79	N66381	-		0.0	0
+RuleT	N66428	-		0.0	0
+RuleT79	N66428	-		0.0	0
+C26halfOrb	N66428	-		0.0	0
+RuleT	N66429	-		0.0	0
+RuleT79	N66429	-		0.0	0
+C26halfOrb	N66429	-		0.0	0
+RuleT	N66430	-		0.0	0
+RuleT79	N66430	-		0.0	0
+C26halfOrb	N66430	-		0.0	0
+RuleT	N66431	-		0.0	0
+RuleT79	N66431	-		0.0	0
+C26halfOrb	N66431	-		0.0	0
+RuleT	N66433	-		0.0	0
+RuleT79	N66433	-		0.0	0
+C26halfOrb	N66433	-		0.0	0
+RuleT	N66449	-		0.0	0
+RuleT79	N66449	-		0.0	0
+C26halfOrb	N66449	-		0.0	0
+RuleT	N66450	-		0.0	0
+RuleT79	N66450	-		0.0	0
+C26halfOrb	N66450	-		0.0	0
+RuleT	N66451	-		0.0	0
+RuleT79	N66451	-		0.0	0
+C26halfOrb	N66451	-		0.0	0
+RuleT	N66453	-		0.0	0
+RuleT79	N66453	-		0.0	0
+C26halfOrb	N66453	-		0.0	0
+RuleT	N66456	-		0.0	0
+RuleT79	N66456	-		0.0	0
+C26halfOrb	N66456	-		0.0	0
+RuleT	N66457	-		0.0	0
+RuleT79	N66457	-		0.0	0
+C26halfOrb	N66457	-		0.0	0
+RuleT	N66462	-		0.0	0
+RuleT79	N66462	-		0.0	0
+C26halfOrb	N66462	-		0.0	0
+RuleT	N66463	-		0.0	0
+RuleT79	N66463	-		0.0	0
+C26halfOrb	N66463	-		0.0	0
+RuleT	N66464	-		0.0	0
+RuleT79	N66464	-		0.0	0
+C26halfOrb	N66464	-		0.0	0
+RuleT	N66465	-		0.0	0
+RuleT79	N66465	-		0.0	0
+C26halfOrb	N66465	-		0.0	0
+RuleT	N66466	-		0.0	0
+RuleT79	N66466	-		0.0	0
+C26halfOrb	N66466	-		0.0	0
+RuleT	N66467	-		0.0	0
+RuleT79	N66467	-		0.0	0
+C26halfOrb	N66467	-		0.0	0
+RuleT	N66468	-		0.0	0
+RuleT79	N66468	-		0.0	0
+C26halfOrb	N66468	-		0.0	0
+RuleT	N66477	-		0.0	0
+RuleT79	N66477	-		0.0	0
+C26halfOrb	N66477	-		0.0	0
+RuleT	N66478	-		0.0	0
+RuleT79	N66478	-		0.0	0
+C26halfOrb	N66478	-		0.0	0
+RuleT	N66479	-		0.0	0
+RuleT79	N66479	-		0.0	0
+C26halfOrb	N66479	-		0.0	0
+RuleT	N66480	-		0.0	0
+RuleT79	N66480	-		0.0	0
+C26halfOrb	N66480	-		0.0	0
+RuleT	N66481	-		0.0	0
+RuleT79	N66481	-		0.0	0
+C26halfOrb	N66481	-		0.0	0
+RuleT	N66482	-		0.0	0
+RuleT79	N66482	-		0.0	0
+C26halfOrb	N66482	-		0.0	0
+RuleT	N66488	-		0.0	0
+RuleT79	N66488	-		0.0	0
+C26halfOrb	N66488	-		0.0	0
+RuleT	N66491	-		0.0	0
+RuleT79	N66491	-		0.0	0
+C26halfOrb	N66491	-		0.0	0
+C91S	N46128	TIMEOUT	over 60 s	60.19	67
+RuleT	N66492	-		0.0	0
+RuleT79	N66492	-		0.0	0
+C26halfOrb	N66492	-		0.0	0
+RuleT	N66494	-		0.0	0
+RuleT79	N66494	-		0.0	0
+C26halfOrb	N66494	-		0.0	0
+RuleT	N66496	-		0.0	0
+RuleT79	N66496	-		0.0	0
+C26halfOrb	N66496	-		0.0	0
+RuleT	N66498	-		0.0	0
+RuleT79	N66498	-		0.0	0
+C26halfOrb	N66498	-		0.2	0
+RuleT	N66499	-		0.0	0
+RuleT79	N66499	-		0.0	0
+C26halfOrb	N66499	-		0.1	0
+RuleT	N66519	-		0.0	0
+RuleT79	N66519	-		0.0	0
+C26halfOrb	N66519	-		0.0	0
+RuleT	N66520	-		0.0	0
+RuleT79	N66520	-		0.0	0
+C26halfOrb	N66520	-		0.0	0
+RuleT	N66523	-		0.0	0
+RuleT79	N66523	-		0.0	0
+C26halfOrb	N66523	-		0.0	0
+C91Q2	N4332	TIMEOUT	over 60 s	60.08	375
+RuleT	N66563	-		0.0	0
+RuleT79	N66563	-		0.0	0
+C91Q2	N4333	K	(('C73', 17), 'm', 2, 'g', (0, 34), 'r', 2)	0.0	0
+C26halfOrb	N66563	-		0.0	0
+C91Q2	N4334	K	(('C73', 17), 'm', 2, 'g', (68,), 'r', 2)	0.01	0
+RuleT	N66566	-		0.0	0
+RuleT79	N66566	-		0.0	0
+C91Q2	N4397	-		0.43	32
+C91Q2	N4416	SKIP	another criterion already kills it	0	0
+C91Q2	N4424	SKIP	another criterion already kills it	0	0
+C26halfOrb	N66566	-		0.0	0
+C91Q2	N4425	-		0.0	0
+C91Q2	N4509	SKIP	another criterion already kills it	0	0
+RuleT	N66576	-		0.0	0
+C91Q2	N4519	-		0.0	0
+C91Q2	N4523	SKIP	another criterion already kills it	0	0
+C91Q2	N4537	SKIP	another criterion already kills it	0	0
+RuleT79	N66576	-		0.0	0
+C91Q2	N4589	-		0.0	0
+C91Q2	N4591	SKIP	another criterion already kills it	0	0
+C26halfOrb	N66576	-		0.0	0
+C91Q2	N4594	-		0.0	0
+C91Q2	N4596	SKIP	another criterion already kills it	0	0
+C91Q2	N4601	SKIP	another criterion already kills it	0	0
+C91Q2	N4602	SKIP	another criterion already kills it	0	0
+C91Q2	N4604	SKIP	another criterion already kills it	0	0
+RuleT	N66577	-		0.0	0
+C91Q2	N4605	-		0.0	0
+C91Q2	N4607	SKIP	another criterion already kills it	0	0
+RuleT79	N66577	-		0.0	0
+C91Q2	N4608	-		0.0	0
+C91Q2	N4610	SKIP	another criterion already kills it	0	0
+C91Q2	N4611	SKIP	another criterion already kills it	0	0
+C26halfOrb	N66577	-		0.0	0
+C91Q2	N4612	-		0.0	0
+C91Q2	N4613	SKIP	another criterion already kills it	0	0
+C91Q2	N4614	SKIP	another criterion already kills it	0	0
+RuleT	N66580	-		0.0	0
+C91Q2	N4797	-		0.0	0
+RuleT79	N66580	-		0.0	0
+C91Q2	N4830	-		0.0	0
+C26halfOrb	N66580	-		0.0	0
+C91Q2	N4831	-		0.0	0
+RuleT	N66582	-		0.0	0
+C91Q2	N4832	-		0.0	0
+RuleT79	N66582	-		0.0	0
+C91Q2	N4834	-		0.0	0
+C26halfOrb	N66582	-		0.0	0
+C91Q2	N4835	-		0.0	0
+RuleT	N66585	-		0.0	0
+C91Q2	N4836	-		0.0	0
+RuleT79	N66585	-		0.0	0
+C91Q2	N4870	-		0.0	0
+C26halfOrb	N66585	-		0.0	0
+C91Q2	N4871	-		0.0	0
+RuleT	N66589	-		0.0	0
+C91Q2	N4872	-		0.0	0
+RuleT79	N66589	-		0.0	0
+C91Q2	N4874	-		0.0	0
+C26halfOrb	N66589	-		0.0	0
+C91Q2	N4875	-		0.0	0
+RuleT	N66590	-		0.0	0
+C91Q2	N4876	-		0.0	0
+C91Q2	N4949	SKIP	another criterion already kills it	0	0
+RuleT79	N66590	-		0.0	0
+C91Q2	N4955	-		0.0	0
+C91Q2	N4960	SKIP	another criterion already kills it	0	0
+C91Q2	N4961	SKIP	another criterion already kills it	0	0
+C26halfOrb	N66590	-		0.0	0
+C91Q2	N4962	-		0.0	0
+RuleT	N66591	-		0.0	0
+C91Q2	N4968	-		0.0	0
+C91Q2	N4973	SKIP	another criterion already kills it	0	0
+C91Q2	N4974	SKIP	another criterion already kills it	0	0
+C91Q2	N4983	SKIP	another criterion already kills it	0	0
+RuleT79	N66591	-		0.0	0
+C26halfOrb	N66591	-		0.0	0
+RuleT	N66593	-		0.0	0
+RuleT79	N66593	-		0.0	0
+C26halfOrb	N66593	-		0.0	0
+C91Q2	N5009	K	('C9', 'm', 7, 'g', (0, 3), 'r', 3)	1.1	19
+RuleT	N66596	-		0.0	0
+RuleT79	N66596	-		0.0	0
+C26halfOrb	N66596	-		0.0	0
+RuleT	N66597	-		0.0	0
+RuleT79	N66597	-		0.0	0
+C91Q2	N5015	K	('C9', 'm', 7, 'g', (0, 3), 'r', 3)	1.18	18
+C26halfOrb	N66597	-		0.0	0
+RuleT	N66598	-		0.0	0
+RuleT79	N66598	-		0.0	0
+C26halfOrb	N66598	-		0.0	0
+RuleT	N66599	-		0.0	0
+RuleT79	N66599	-		0.0	0
+C91Q2	N5021	K	(('C73', 3), 'm', 3, 'g', (0, 7), 'r', 7)	1.27	22
+C26halfOrb	N66599	-		0.0	0
+C91Q2	N5033	K	('C9', 'm', 7, 'g', (0, 3), 'r', 3)	0.03	0
+RuleT	N66601	-		0.0	0
+C91Q2	N5035	K	('C9', 'm', 7, 'g', (0, 3), 'r', 3)	0.03	0
+C91Q2	N5065	SKIP	another criterion already kills it	0	0
+RuleT79	N66601	-		0.0	0
+C26halfOrb	N66601	-		0.0	0
+RuleT	N66603	-		0.0	0
+RuleT79	N66603	-		0.0	0
+C26halfOrb	N66603	-		0.0	0
+RuleT	N66604	-		0.0	0
+RuleT79	N66604	-		0.0	0
+C26halfOrb	N66604	-		0.0	0
+C91Q2	N5067	K	('C9', 'm', 7, 'g', (0, 3), 'r', 3)	1.91	21
+RuleT	N66605	-		0.0	0
+RuleT79	N66605	-		0.0	0
+C26halfOrb	N66605	-		0.0	0
+RuleT	N66606	-		0.0	0
+RuleT79	N66606	-		0.0	0
+C26halfOrb	N66606	-		0.0	0
+RuleT	N66608	-		0.0	0
+RuleT79	N66608	-		0.0	0
+C91Q2	N5079	K	('C9', 'm', 7, 'g', (0, 3), 'r', 3)	2.0	20
+C91Q2	N5081	SKIP	another criterion already kills it	0	0
+C26halfOrb	N66608	-		0.0	0
+C91Q2	N5091	-		0.0	0
+RuleT	N66610	-		0.0	0
+C91Q2	N5093	K	('C9', 'm', 3, 'g', (0, 7), 'r', 7)	0.03	0
+RuleT79	N66610	-		0.0	0
+C91Q2	N5103	K	('C9', 'm', 3, 'g', (0, 7), 'r', 7)	0.04	0
+C26halfOrb	N66610	-		0.0	0
+RuleT	N66611	-		0.0	0
+RuleT79	N66611	-		0.0	0
+C26halfOrb	N66611	-		0.0	0
+RuleT	N66612	-		0.0	0
+RuleT79	N66612	-		0.0	0
+C26halfOrb	N66612	-		0.0	0
+RuleT	N66613	-		0.0	0
+RuleT79	N66613	-		0.0	0
+C26halfOrb	N66613	-		0.0	0
+RuleT	N66615	-		0.0	0
+RuleT79	N66615	-		0.0	0
+C26halfOrb	N66615	-		0.0	0
+RuleT	N66624	-		0.0	0
+RuleT79	N66624	-		0.0	0
+C26halfOrb	N66624	-		0.0	0
+RuleT	N66625	-		0.0	0
+RuleT79	N66625	-		0.0	0
+C26halfOrb	N66625	-		0.0	0
+RuleT	N66627	-		0.0	0
+RuleT79	N66627	-		0.0	0
+C26halfOrb	N66627	-		0.0	0
+RuleT	N66638	-		0.0	0
+RuleT79	N66638	-		0.0	0
+C26halfOrb	N66638	-		0.0	0
+RuleT	N66640	-		0.0	0
+RuleT79	N66640	-		0.0	0
+C26halfOrb	N66640	-		0.0	0
+RuleT	N66643	-		0.0	0
+RuleT79	N66643	-		0.0	0
+C26halfOrb	N66643	-		0.0	0
+RuleT	N66645	-		0.0	0
+RuleT79	N66645	-		0.0	0
+C26halfOrb	N66645	-		0.0	0
+RuleT	N66646	-		0.0	0
+RuleT79	N66646	-		0.0	0
+C91Q2	N5105	K	(('C73', 3), 'm', 3, 'g', (0, 7), 'r', 7)	8.95	28
+C26halfOrb	N66646	-		0.0	0
+RuleT	N66647	-		0.0	0
+RuleT79	N66647	-		0.0	0
+C26halfOrb	N66647	-		0.0	0
+RuleT	N66649	-		0.0	0
+RuleT79	N66649	-		0.0	0
+C26halfOrb	N66649	-		0.0	0
+RuleT	N66659	-		0.0	0
+RuleT79	N66659	-		0.0	0
+C26halfOrb	N66659	-		0.0	0
+RuleT	N66661	-		0.0	0
+RuleT79	N66661	-		0.0	0
+C26halfOrb	N66661	-		0.0	0
+RuleT	N66664	-		0.0	0
+RuleT79	N66664	-		0.0	0
+C26halfOrb	N66664	-		0.0	0
+RuleT	N66708	-		0.0	0
+RuleT79	N66708	-		0.0	0
+C26halfOrb	N66708	-		0.0	0
+RuleT	N66709	-		0.0	0
+RuleT79	N66709	-		0.0	0
+C26halfOrb	N66709	-		0.0	0
+RuleT	N66710	-		0.0	0
+RuleT79	N66710	-		0.0	0
+C26halfOrb	N66710	-		0.0	0
+RuleT	N66711	-		0.0	0
+RuleT79	N66711	-		0.0	0
+C26halfOrb	N66711	-		0.0	0
+RuleT	N66712	-		0.0	0
+RuleT79	N66712	-		0.0	0
+C26halfOrb	N66712	-		0.0	0
+RuleT	N66713	-		0.0	0
+RuleT79	N66713	-		0.0	0
+C26halfOrb	N66713	-		0.0	0
+RuleT	N66716	-		0.0	0
+RuleT79	N66716	-		0.0	0
+C91Q2	N5109	K	('C9', 'm', 3, 'g', (0, 7), 'r', 7)	8.98	40
+C26halfOrb	N66716	-		0.0	0
+C91Q2	N5119	-		0.0	0
+RuleT	N66717	-		0.0	0
+C91Q2	N5127	-		0.0	0
+RuleT79	N66717	-		0.0	0
+C91Q2	N5129	-		0.0	0
+C26halfOrb	N66717	-		0.0	0
+C91Q2	N5143	-		0.0	0
+RuleT	N66720	-		0.0	0
+C91Q2	N5149	-		0.0	0
+RuleT79	N66720	-		0.0	0
+C91Q2	N5151	-		0.0	0
+C26halfOrb	N66720	-		0.0	0
+C91Q2	N5155	-		0.0	0
+RuleT	N66729	-		0.0	0
+C91Q2	N5157	-		0.0	0
+RuleT79	N66729	-		0.0	0
+C91Q2	N5167	-		0.0	0
+C26halfOrb	N66729	-		0.0	0
+C91Q2	N5175	-		0.0	0
+RuleT	N66731	-		0.0	0
+C91Q2	N5252	-		0.0	0
+C91Q2	N5264	SKIP	another criterion already kills it	0	0
+C91Q2	N5280	SKIP	another criterion already kills it	0	0
+RuleT79	N66731	-		0.0	0
+C91Q2	N5292	-		0.0	0
+C26halfOrb	N66731	-		0.0	0
+C91Q2	N5304	K	(('C73', 3), 'm', 2, 'g', (0, 15), 'r', 3)	0.03	0
+RuleT	N66734	-		0.0	0
+C91Q2	N5332	-		0.05	0
+RuleT79	N66734	-		0.0	0
+C26halfOrb	N66734	-		0.0	0
+RuleT	N66736	-		0.0	0
+RuleT79	N66736	-		0.0	0
+C91Q2	N5368	-		0.94	55
+C26halfOrb	N66736	-		0.89	48
+RuleT	N66737	-		0.0	0
+RuleT79	N66737	-		0.0	0
+C26halfOrb	N66737	-		0.4	43
+RuleT	N66750	-		0.0	0
+RuleT79	N66750	-		0.0	0
+C26halfOrb	N66750	-		0.0	0
+RuleT	N66752	-		0.0	0
+RuleT79	N66752	-		0.0	0
+C26halfOrb	N66752	-		0.0	0
+RuleT	N66755	-		0.0	0
+RuleT79	N66755	-		0.0	0
+C26halfOrb	N66755	-		0.0	0
+RuleT	N66757	-		0.0	0
+RuleT79	N66757	-		0.0	0
+C26halfOrb	N66757	-		0.0	0
+RuleT	N66758	-		0.0	0
+RuleT79	N66758	-		0.0	0
+C26halfOrb	N66758	-		0.0	0
+RuleT	N66759	-		0.0	0
+RuleT79	N66759	-		0.0	0
+C26halfOrb	N66759	-		0.0	0
+RuleT	N66760	-		0.0	0
+RuleT79	N66760	-		0.0	0
+C26halfOrb	N66760	-		0.0	0
+RuleT	N66761	-		0.0	0
+RuleT79	N66761	-		0.0	0
+C26halfOrb	N66761	-		0.0	0
+RuleT	N66762	-		0.0	0
+RuleT79	N66762	-		0.0	0
+C26halfOrb	N66762	-		0.0	0
+RuleT	N66799	-		0.0	0
+RuleT79	N66799	-		0.0	0
+C26halfOrb	N66799	-		0.0	0
+RuleT	N66800	-		0.0	0
+RuleT79	N66800	-		0.0	0
+C26halfOrb	N66800	-		0.0	0
+RuleT	N66801	-		0.0	0
+RuleT79	N66801	-		0.0	0
+C26halfOrb	N66801	-		0.0	0
+RuleT	N66802	-		0.0	0
+RuleT79	N66802	-		0.0	0
+C26halfOrb	N66802	-		0.0	0
+RuleT	N66804	-		0.0	0
+RuleT79	N66804	-		0.0	0
+C26halfOrb	N66804	-		0.0	0
+RuleT	N66806	-		0.0	0
+RuleT79	N66806	-		0.0	0
+C26halfOrb	N66806	-		0.0	0
+RuleT	N66807	-		0.0	0
+RuleT79	N66807	-		0.0	0
+C26halfOrb	N66807	-		0.0	0
+RuleT	N66808	-		0.0	0
+RuleT79	N66808	-		0.0	0
+C26halfOrb	N66808	-		0.0	0
+RuleT	N66809	-		0.0	0
+RuleT79	N66809	-		0.0	0
+C91S	N46129	TIMEOUT	over 60 s	60.15	47
+C26halfOrb	N66809	-		0.0	0
+RuleT	N66811	-		0.0	0
+RuleT79	N66811	-		0.0	0
+C26halfOrb	N66811	-		0.0	0
+RuleT	N66827	-		0.0	0
+RuleT79	N66827	-		0.0	0
+C26halfOrb	N66827	-		0.0	0
+RuleT	N66828	-		0.0	0
+RuleT79	N66828	-		0.0	0
+C26halfOrb	N66828	-		0.0	0
+RuleT	N66829	-		0.0	0
+RuleT79	N66829	-		0.0	0
+C26halfOrb	N66829	-		0.0	0
+RuleT	N66830	-		0.0	0
+RuleT79	N66830	-		0.0	0
+C26halfOrb	N66830	-		0.0	0
+RuleT	N66831	-		0.0	0
+RuleT79	N66831	-		0.0	0
+C26halfOrb	N66831	-		0.0	0
+RuleT	N66832	-		0.0	0
+RuleT79	N66832	-		0.0	0
+C26halfOrb	N66832	-		0.0	0
+RuleT	N66848	-		0.0	0
+RuleT79	N66848	-		0.0	0
+C26halfOrb	N66848	-		0.0	0
+RuleT	N66850	-		0.0	0
+RuleT79	N66850	-		0.0	0
+C26halfOrb	N66850	-		0.0	0
+RuleT	N66853	-		0.0	0
+RuleT79	N66853	-		0.0	0
+C26halfOrb	N66853	-		0.0	0
+RuleT	N66869	-		0.0	0
+RuleT79	N66869	-		0.0	0
+C26halfOrb	N66869	-		0.0	0
+RuleT	N66871	-		0.0	0
+RuleT79	N66871	-		0.0	0
+C26halfOrb	N66871	-		0.0	0
+RuleT	N66874	-		0.0	0
+RuleT79	N66874	-		0.0	0
+C26halfOrb	N66874	-		0.0	0
+RuleT	N66890	-		0.0	0
+RuleT79	N66890	-		0.0	0
+C26halfOrb	N66890	-		0.0	0
+RuleT	N66892	-		0.0	0
+RuleT79	N66892	-		0.0	0
+C26halfOrb	N66892	-		0.0	0
+RuleT	N66895	-		0.0	0
+RuleT79	N66895	-		0.0	0
+C26halfOrb	N66895	-		0.0	0
+RuleT	N66897	-		0.0	0
+RuleT79	N66897	-		0.0	0
+C26halfOrb	N66897	-		0.0	0
+RuleT	N66898	-		0.0	0
+RuleT79	N66898	-		0.0	0
+C26halfOrb	N66898	-		0.0	0
+RuleT	N66900	-		0.0	0
+RuleT79	N66900	-		0.0	0
+C26halfOrb	N66900	-		0.0	0
+RuleT	N66918	-		0.0	0
+RuleT79	N66918	-		0.0	0
+C26halfOrb	N66918	-		0.0	0
+RuleT	N66919	-		0.0	0
+RuleT79	N66919	-		0.0	0
+C26halfOrb	N66919	-		0.0	0
+RuleT	N66920	-		0.0	0
+RuleT79	N66920	-		0.0	0
+C26halfOrb	N66920	-		0.0	0
+RuleT	N66922	-		0.0	0
+RuleT79	N66922	-		0.0	0
+C26halfOrb	N66922	-		0.0	0
+RuleT	N66923	-		0.0	0
+RuleT79	N66923	-		0.0	0
+C26halfOrb	N66923	-		0.0	0
+RuleT	N66925	-		0.0	0
+RuleT79	N66925	-		0.0	0
+C26halfOrb	N66925	-		0.0	0
+RuleT	N66927	-		0.0	0
+RuleT79	N66927	-		0.0	0
+C26halfOrb	N66927	-		0.0	0
+RuleT	N66930	-		0.0	0
+RuleT79	N66930	-		0.0	0
+C26halfOrb	N66930	-		0.0	0
+RuleT	N66971	-		0.0	0
+RuleT79	N66971	-		0.0	0
+C26halfOrb	N66971	-		0.0	0
+RuleT	N66974	-		0.0	0
+RuleT79	N66974	-		0.0	0
+C26halfOrb	N66974	-		0.0	0
+RuleT	N66975	-		0.0	0
+RuleT79	N66975	-		0.0	0
+C26halfOrb	N66975	-		0.0	0
+RuleT	N66976	-		0.0	0
+RuleT79	N66976	-		0.0	0
+C26halfOrb	N66976	-		0.0	0
+RuleT	N66977	-		0.0	0
+RuleT79	N66977	-		0.0	0
+C26halfOrb	N66977	-		0.0	0
+RuleT	N66979	-		0.0	0
+RuleT79	N66979	-		0.0	0
+C26halfOrb	N66979	-		0.0	0
+RuleT	N66988	-		0.0	0
+RuleT79	N66988	-		0.0	0
+C26halfOrb	N66988	-		0.0	0
+RuleT	N66990	-		0.0	0
+RuleT79	N66990	-		0.0	0
+C26halfOrb	N66990	-		0.0	0
+RuleT	N66993	-		0.0	0
+RuleT79	N66993	-		0.0	0
+C26halfOrb	N66993	-		0.0	0
+RuleT	N67016	-		0.0	0
+RuleT79	N67016	-		0.0	0
+C26halfOrb	N67016	-		0.0	0
+RuleT	N67018	-		0.0	0
+RuleT79	N67018	-		0.0	0
+C26halfOrb	N67018	-		0.0	0
+RuleT	N67021	-		0.0	0
+RuleT79	N67021	-		0.0	0
+C26halfOrb	N67021	-		0.0	0
+RuleT	N67023	-		0.0	0
+RuleT79	N67023	-		0.0	0
+C26halfOrb	N67023	-		0.0	0
+RuleT	N67024	-		0.0	0
+RuleT79	N67024	-		0.0	0
+C26halfOrb	N67024	-		0.0	0
+RuleT	N67025	-		0.0	0
+RuleT79	N67025	-		0.0	0
+C26halfOrb	N67025	-		0.0	0
+RuleT	N67026	-		0.0	0
+RuleT79	N67026	-		0.0	0
+C26halfOrb	N67026	-		0.0	0
+RuleT	N67027	-		0.0	0
+RuleT79	N67027	-		0.0	0
+C26halfOrb	N67027	-		0.0	0
+RuleT	N67028	-		0.0	0
+RuleT79	N67028	-		0.0	0
+C26halfOrb	N67028	-		0.0	0
+RuleT	N67030	-		0.0	0
+RuleT79	N67030	-		0.0	0
+C26halfOrb	N67030	-		0.0	0
+RuleT	N67032	-		0.0	0
+RuleT79	N67032	-		0.0	0
+C26halfOrb	N67032	-		0.0	0
+RuleT	N67035	-		0.0	0
+RuleT79	N67035	-		0.0	0
+C26halfOrb	N67035	-		0.0	0
+RuleT	N67037	-		0.0	0
+RuleT79	N67037	-		0.0	0
+C26halfOrb	N67037	-		1.62	72
+RuleT	N67038	-		0.0	0
+RuleT79	N67038	-		0.0	0
+C26halfOrb	N67038	-		0.7	43
+RuleT	N67051	-		0.0	0
+RuleT79	N67051	-		0.0	0
+C26halfOrb	N67051	-		0.0	0
+RuleT	N67052	-		0.0	0
+RuleT79	N67052	-		0.0	0
+C26halfOrb	N67052	-		0.0	0
+RuleT	N67053	-		0.0	0
+RuleT79	N67053	-		0.0	0
+C26halfOrb	N67053	-		0.0	0
+RuleT	N67055	-		0.0	0
+RuleT79	N67055	-		0.0	0
+C26halfOrb	N67055	-		0.0	0
+RuleT	N67060	-		0.0	0
+RuleT79	N67060	-		0.0	0
+C26halfOrb	N67060	-		0.0	0
+RuleT	N67063	-		0.0	0
+RuleT79	N67063	-		0.0	0
+C26halfOrb	N67063	-		0.0	0
+RuleT	N67093	-		0.0	0
+C91Q2	N5386	TIMEOUT	over 60 s	60.09	930
+RuleT79	N67093	-		0.0	0
+C91Q2	N5387	K	(('C73', 19), 'm', 2, 'g', (0, 38), 'r', 2)	0.01	0
+C91Q2	N5388	K	(('C73', 19), 'm', 2, 'g', (76,), 'r', 2)	0.01	0
+C91Q2	N5390	SKIP	another criterion already kills it	0	0
+C91Q2	N5393	SKIP	another criterion already kills it	0	0
+C91Q2	N5396	SKIP	another criterion already kills it	0	0
+C91Q2	N5399	SKIP	another criterion already kills it	0	0
+C91Q2	N5420	SKIP	another criterion already kills it	0	0
+C91Q2	N5423	SKIP	another criterion already kills it	0	0
+C91Q2	N5426	SKIP	another criterion already kills it	0	0
+C91Q2	N5436	-		0.0	0
+C91Q2	N5438	SKIP	another criterion already kills it	0	0
+C91Q2	N5443	SKIP	another criterion already kills it	0	0
+C91Q2	N5454	-		0.0	0
+C91Q2	N5475	K	('C9', 'm', 3, 'g', (0, 17), 'r', 17)	0.01	0
+C91Q2	N5485	K	('C9', 'm', 3, 'g', (0, 17), 'r', 17)	0.01	0
+C26halfOrb	N67093	-		2.02	88
+RuleT	N67094	-		0.0	0
+RuleT79	N67094	-		0.0	0
+C26halfOrb	N67094	-		2.13	86
+RuleT	N67100	-		0.0	0
+RuleT79	N67100	-		0.0	0
+C26halfOrb	N67100	-		0.0	0
+RuleT	N67102	-		0.0	0
+RuleT79	N67102	-		0.0	0
+C26halfOrb	N67102	-		0.0	0
+RuleT	N67105	-		0.0	0
+RuleT79	N67105	-		0.0	0
+C26halfOrb	N67105	-		0.0	0
+RuleT	N67114	-		0.0	0
+RuleT79	N67114	-		0.0	0
+C26halfOrb	N67114	-		0.0	0
+RuleT	N67117	-		0.0	0
+RuleT79	N67117	-		0.0	0
+C26halfOrb	N67117	-		0.0	0
+RuleT	N67121	-		0.0	0
+RuleT79	N67121	-		0.0	0
+C26halfOrb	N67121	-		0.0	0
+RuleT	N67122	-		0.0	0
+RuleT79	N67122	-		0.0	0
+C26halfOrb	N67122	-		0.0	0
+RuleT	N67124	-		0.0	0
+RuleT79	N67124	-		0.0	0
+C26halfOrb	N67124	-		0.0	0
+RuleT	N67126	-		0.0	0
+RuleT79	N67126	-		0.0	0
+C26halfOrb	N67126	-		0.0	0
+RuleT	N67142	-		0.0	0
+RuleT79	N67142	-		0.0	0
+C26halfOrb	N67142	-		0.0	0
+RuleT	N67143	-		0.0	0
+RuleT79	N67143	-		0.0	0
+C26halfOrb	N67143	-		0.0	0
+RuleT	N67144	-		0.0	0
+RuleT79	N67144	-		0.0	0
+C26halfOrb	N67144	-		0.0	0
+RuleT	N67145	-		0.0	0
+RuleT79	N67145	-		0.0	0
+C26halfOrb	N67145	-		0.0	0
+RuleT	N67147	-		0.0	0
+C91S	N46136	TIMEOUT	over 60 s	60.16	36
+RuleT79	N67147	-		0.0	0
+C26halfOrb	N67147	-		0.0	0
+RuleT	N67157	-		0.0	0
+RuleT79	N67157	-		0.0	0
+C26halfOrb	N67157	-		0.0	0
+RuleT	N67158	-		0.0	0
+RuleT79	N67158	-		0.0	0
+C26halfOrb	N67158	-		0.0	0
+RuleT	N67161	-		0.0	0
+RuleT79	N67161	-		0.0	0
+C26halfOrb	N67161	-		0.0	0
+RuleT	N67163	-		0.0	0
+C91Q2	N5497	K	('C9', 'm', 3, 'g', (0, 17), 'r', 17)	16.68	80
+RuleT79	N67163	-		0.0	0
+C91Q2	N5515	-		0.0	0
+C26halfOrb	N67163	-		0.0	0
+C91Q2	N5517	-		0.0	0
+RuleT	N67164	-		0.0	0
+C91Q2	N5523	-		0.0	0
+RuleT79	N67164	-		0.0	0
+C26halfOrb	N67164	-		0.0	0
+RuleT	N67165	-		0.0	0
+RuleT79	N67165	-		0.0	0
+C26halfOrb	N67165	-		0.0	0
+RuleT	N67166	-		0.0	0
+RuleT79	N67166	-		0.0	0
+C26halfOrb	N67166	-		0.0	0
+RuleT	N67168	-		0.0	0
+RuleT79	N67168	-		0.0	0
+C26halfOrb	N67168	-		0.0	0
+RuleT	N67174	-		0.0	0
+RuleT79	N67174	-		0.0	0
+C26halfOrb	N67174	-		0.0	0
+RuleT	N67179	-		0.0	0
+RuleT79	N67179	-		0.0	0
+C26halfOrb	N67179	-		0.0	0
+RuleT	N67182	-		0.0	0
+RuleT79	N67182	-		0.0	0
+C26halfOrb	N67182	-		0.0	0
+RuleT	N67204	-		0.0	0
+RuleT79	N67204	-		0.0	0
+C26halfOrb	N67204	-		0.0	0
+RuleT	N67206	-		0.0	0
+RuleT79	N67206	-		0.0	0
+C26halfOrb	N67206	-		0.0	0
+RuleT	N67209	-		0.0	0
+RuleT79	N67209	-		0.0	0
+C26halfOrb	N67209	-		0.0	0
+RuleT	N67216	-		0.0	0
+RuleT79	N67216	-		0.0	0
+C26halfOrb	N67216	-		0.0	0
+RuleT	N67217	-		0.0	0
+RuleT79	N67217	-		0.0	0
+C26halfOrb	N67217	-		0.0	0
+RuleT	N67235	-		0.0	0
+RuleT79	N67235	-		0.0	0
+C26halfOrb	N67235	-		0.0	0
+RuleT	N67258	-		0.0	0
+RuleT79	N67258	-		0.0	0
+C26halfOrb	N67258	-		0.0	0
+RuleT	N67263	-		0.0	0
+RuleT79	N67263	-		0.0	0
+C26halfOrb	N67263	-		0.0	0
+RuleT	N67275	-		0.0	0
+RuleT79	N67275	-		0.0	0
+C26halfOrb	N67275	-		0.0	0
+RuleT	N67281	-		0.0	0
+RuleT79	N67281	-		0.0	0
+C26halfOrb	N67281	-		0.0	0
+RuleT	N67286	-		0.0	0
+RuleT79	N67286	-		0.0	0
+C26halfOrb	N67286	-		0.0	0
+RuleT	N67287	-		0.0	0
+RuleT79	N67287	-		0.0	0
+C26halfOrb	N67287	-		0.0	0
+RuleT	N67299	-		0.0	0
+RuleT79	N67299	-		0.0	0
+C26halfOrb	N67299	-		0.0	0
+RuleT	N67303	-		0.0	0
+RuleT79	N67303	-		0.0	0
+C26halfOrb	N67303	-		0.0	0
+RuleT	N67310	-		0.0	0
+RuleT79	N67310	-		0.0	0
+C26halfOrb	N67310	-		0.0	0
+RuleT	N67326	-		0.0	0
+RuleT79	N67326	-		0.0	0
+C26halfOrb	N67326	-		0.0	0
+RuleT	N67333	-		0.0	0
+RuleT79	N67333	-		0.0	0
+C26halfOrb	N67333	-		0.0	0
+RuleT	N67342	-		0.0	0
+RuleT79	N67342	-		0.0	0
+C26halfOrb	N67342	-		0.0	0
+RuleT	N67350	-		0.0	0
+RuleT79	N67350	-		0.0	0
+C26halfOrb	N67350	-		0.0	0
+RuleT	N67358	-		0.0	0
+RuleT79	N67358	-		0.0	0
+C26halfOrb	N67358	-		0.0	0
+RuleT	N67385	-		0.0	0
+RuleT79	N67385	-		0.0	0
+C26halfOrb	N67385	-		0.0	0
+RuleT	N67396	-		0.0	0
+RuleT79	N67396	-		0.0	0
+C26halfOrb	N67396	-		0.0	0
+RuleT	N67398	-		0.0	0
+RuleT79	N67398	-		0.0	0
+C26halfOrb	N67398	-		0.0	0
+RuleT	N67405	-		0.0	0
+RuleT79	N67405	-		0.0	0
+C26halfOrb	N67405	-		0.0	0
+RuleT	N67410	-		0.0	0
+RuleT79	N67410	-		0.0	0
+C26halfOrb	N67410	-		0.0	0
+RuleT	N67413	-		0.0	0
+RuleT79	N67413	-		0.0	0
+C26halfOrb	N67413	-		0.0	0
+RuleT	N67414	-		0.0	0
+RuleT79	N67414	-		0.0	0
+C26halfOrb	N67414	-		0.0	0
+RuleT	N67417	-		0.0	0
+RuleT79	N67417	-		0.0	0
+C26halfOrb	N67417	-		0.0	0
+RuleT	N67418	-		0.0	0
+RuleT79	N67418	-		0.0	0
+C91Q2	N5527	K	('C9', 'm', 3, 'g', (0, 17), 'r', 17)	26.41	82
+C26halfOrb	N67418	-		0.0	0
+C91Q2	N5607	-		0.0	0
+RuleT	N67424	-		0.0	0
+C91Q2	N5651	-		0.0	0
+RuleT79	N67424	-		0.0	0
+C26halfOrb	N67424	-		0.0	0
+RuleT	N67425	-		0.0	0
+RuleT79	N67425	-		0.0	0
+C26halfOrb	N67425	-		0.0	0
+RuleT	N67428	-		0.0	0
+RuleT79	N67428	-		0.0	0
+C26halfOrb	N67428	-		0.0	0
+RuleT	N67430	-		0.0	0
+RuleT79	N67430	-		0.0	0
+C26halfOrb	N67430	-		0.0	0
+RuleT	N67432	-		0.0	0
+RuleT79	N67432	-		0.0	0
+C26halfOrb	N67432	-		0.0	0
+RuleT	N67434	-		0.0	0
+RuleT79	N67434	-		0.0	0
+C26halfOrb	N67434	-		0.0	0
+RuleT	N67460	K	('T', 'p', 2, 'r', 61, 't', 3, 'q', 2, 'M', 41, 'B', 4)	0.07	0
+RuleT79	N67460	SKIP	another criterion already kills it	0	0
+C26halfOrb	N67460	SKIP	another criterion already kills it	0	0
+RuleT	N67461	K	('T', 'p', 2, 'r', 61, 't', 3, 'q', 2, 'M', 41, 'B', 4)	0.07	0
+RuleT79	N67461	SKIP	another criterion already kills it	0	0
+C26halfOrb	N67461	SKIP	another criterion already kills it	0	0
+C91S	N46139	TIMEOUT	over 60 s	60.02	47
+C91S	N46143	-		0.0	0
+C91S	N46146	-		1.45	18
+C91S	N46166	SKIP	another criterion already kills it	0	0
+C91Q2	N5661	TIMEOUT	over 60 s	60.25	481
+C91Q2	N5674	-		0.0	0
+C91Q2	N5676	SKIP	another criterion already kills it	0	0
+C91Q2	N5693	K	(('C73', 3), 'm', 2, 'g', (0, 39), 'r', 3)	0.02	0
+C91Q2	N5694	K	(('C73', 3), 'm', 2, 'g', (78,), 'r', 2)	0.02	0
+C91Q2	N5699	K	(('C73', 3), 'm', 2, 'g', (0, 39), 'r', 3)	0.03	0
+C91Q2	N5700	K	(('C73', 3), 'm', 2, 'g', (78,), 'r', 2)	0.03	0
+C91Q2	N5703	SKIP	another criterion already kills it	0	0
+C91Q2	N5782	SKIP	another criterion already kills it	0	0
+C91Q2	N5784	SKIP	another criterion already kills it	0	0
+C91Q2	N5785	SKIP	another criterion already kills it	0	0
+C91Q2	N5786	SKIP	another criterion already kills it	0	0
+C91Q2	N5787	SKIP	another criterion already kills it	0	0
+C91Q2	N5788	SKIP	another criterion already kills it	0	0
+C91Q2	N5793	SKIP	another criterion already kills it	0	0
+C91Q2	N5795	SKIP	another criterion already kills it	0	0
+C91Q2	N5799	SKIP	another criterion already kills it	0	0
+C91Q2	N5800	SKIP	another criterion already kills it	0	0
+C91Q2	N5801	SKIP	another criterion already kills it	0	0
+C91Q2	N5802	SKIP	another criterion already kills it	0	0
+C91Q2	N5803	SKIP	another criterion already kills it	0	0
+C91Q2	N5805	SKIP	another criterion already kills it	0	0
+C91Q2	N5806	SKIP	another criterion already kills it	0	0
+C91Q2	N5811	SKIP	another criterion already kills it	0	0
+C91Q2	N5813	SKIP	another criterion already kills it	0	0
+C91Q2	N5815	SKIP	another criterion already kills it	0	0
+C91Q2	N5816	SKIP	another criterion already kills it	0	0
+C91Q2	N5886	-		0.0	0
+C91Q2	N5924	-		0.0	0
+C91Q2	N5925	-		0.0	0
+C91Q2	N5926	-		0.0	0
+C91Q2	N5927	-		0.0	0
+C91Q2	N5928	-		0.0	0
+C91Q2	N5966	-		0.0	0
+C91Q2	N5967	-		0.0	0
+C91Q2	N5968	-		0.0	0
+C91Q2	N5969	-		0.0	0
+C91Q2	N5970	-		0.0	0
+C91Q2	N6029	-		0.0	0
+RuleT	N67478	TIMEOUT	over 60 s	60.07	88
+C91Q2	N6030	-		0.0	0
+RuleT79	N67478	-		0.0	0
+C91Q2	N6031	-		0.0	0
+C26halfOrb	N67478	-		0.0	0
+C91Q2	N6033	-		0.0	0
+RuleT	N67490	K	('T', 'p', 2, 'r', 61, 't', 3, 'q', 2, 'M', 57, 'B', 4)	0.0	0
+C91Q2	N6044	-		0.0	0
+RuleT79	N67490	SKIP	another criterion already kills it	0	0
+C26halfOrb	N67490	SKIP	another criterion already kills it	0	0
+RuleT	N67491	K	('T', 'p', 2, 'r', 61, 't', 3, 'q', 2, 'M', 57, 'B', 4)	0.0	0
+C91Q2	N6045	-		0.0	0
+RuleT79	N67491	SKIP	another criterion already kills it	0	0
+C26halfOrb	N67491	SKIP	another criterion already kills it	0	0
+RuleT	N67493	K	('T', 'p', 2, 'r', 61, 't', 3, 'q', 2, 'M', 41, 'B', 4)	0.09	0
+C91Q2	N6053	-		0.0	0
+RuleT79	N67493	SKIP	another criterion already kills it	0	0
+C26halfOrb	N67493	SKIP	another criterion already kills it	0	0
+RuleT	N67508	K	('T', 'p', 2, 'r', 61, 't', 3, 'q', 2, 'M', 60, 'B', 4)	0.11	0
+RuleT79	N67508	SKIP	another criterion already kills it	0	0
+C26halfOrb	N67508	SKIP	another criterion already kills it	0	0
+RuleT	N67522	-		0.0	0
+RuleT79	N67522	-		0.0	0
+C26halfOrb	N67522	-		0.0	0
+RuleT	N67526	K	('T', 'p', 2, 'r', 61, 't', 63, 'q', 2, 'M', 56, 'B', 4)	0.0	0
+RuleT79	N67526	SKIP	another criterion already kills it	0	0
+C26halfOrb	N67526	SKIP	another criterion already kills it	0	0
+C91S	N46186	TIMEOUT	over 60 s	60.08	37
+C91Q2	N6075	TIMEOUT	over 60 s	60.23	751
+RuleT	N67532	TIMEOUT	over 60 s	60.08	14
+RuleT79	N67532	-		0.0	0
+C26halfOrb	N67532	-		0.0	0
+RuleT	N67535	K	('T', 'p', 2, 'r', 61, 't', 3, 'q', 2, 'M', 60, 'B', 4)	0.07	0
+RuleT79	N67535	SKIP	another criterion already kills it	0	0
+C26halfOrb	N67535	SKIP	another criterion already kills it	0	0
+RuleT	N67538	K	('T', 'p', 2, 'r', 61, 't', 3, 'q', 2, 'M', 57, 'B', 4)	0.0	0
+RuleT79	N67538	SKIP	another criterion already kills it	0	0
+C26halfOrb	N67538	SKIP	another criterion already kills it	0	0
+RuleT	N67539	K	('T', 'p', 2, 'r', 61, 't', 3, 'q', 2, 'M', 57, 'B', 4)	0.0	0
+RuleT79	N67539	SKIP	another criterion already kills it	0	0
+C26halfOrb	N67539	SKIP	another criterion already kills it	0	0
+RuleT	N67544	K	('T', 'p', 2, 'r', 61, 't', 13, 'q', 2, 'M', 65, 'B', 4)	0.0	0
+RuleT79	N67544	SKIP	another criterion already kills it	0	0
+C26halfOrb	N67544	SKIP	another criterion already kills it	0	0
+RuleT	N67545	K	('T', 'p', 2, 'r', 61, 't', 13, 'q', 2, 'M', 65, 'B', 4)	0.0	0
+RuleT79	N67545	SKIP	another criterion already kills it	0	0
+C26halfOrb	N67545	SKIP	another criterion already kills it	0	0
+RuleT	N67547	K	('T', 'p', 2, 'r', 61, 't', 13, 'q', 2, 'M', 65, 'B', 4)	0.0	0
+RuleT79	N67547	SKIP	another criterion already kills it	0	0
+C26halfOrb	N67547	SKIP	another criterion already kills it	0	0
+RuleT	N67548	K	('T', 'p', 2, 'r', 61, 't', 13, 'q', 2, 'M', 65, 'B', 4)	0.0	0
+RuleT79	N67548	SKIP	another criterion already kills it	0	0
+C26halfOrb	N67548	SKIP	another criterion already kills it	0	0
+RuleT	N67559	K	('T', 'p', 2, 'r', 61, 't', 73, 'q', 2, 'M', 73, 'B', 4)	0.0	0
+RuleT79	N67559	SKIP	another criterion already kills it	0	0
+C26halfOrb	N67559	SKIP	another criterion already kills it	0	0
+RuleT	N67560	K	('T', 'p', 2, 'r', 61, 't', 73, 'q', 2, 'M', 73, 'B', 4)	0.0	0
+RuleT79	N67560	SKIP	another criterion already kills it	0	0
+C26halfOrb	N67560	SKIP	another criterion already kills it	0	0
+RuleT	N67565	K	('T', 'p', 2, 'r', 61, 't', 65, 'q', 2, 'M', 76, 'B', 4)	0.0	0
+RuleT79	N67565	SKIP	another criterion already kills it	0	0
+C26halfOrb	N67565	SKIP	another criterion already kills it	0	0
+C91S	N46189	TIMEOUT	over 60 s	60.1	51
+C91S	N46191	-		0.0	0
+C91S	N46201	SKIP	another criterion already kills it	0	0
+C91Q2	N6100	TIMEOUT	over 60 s	60.01	549
+RuleT	N67583	TIMEOUT	over 60 s	60.07	15
+RuleT79	N67583	-		0.0	16
+C26halfOrb	N67583	-		0.0	0
+RuleT	N67586	K	('T', 'p', 2, 'r', 61, 't', 3, 'q', 2, 'M', 41, 'B', 4)	0.09	0
+RuleT79	N67586	SKIP	another criterion already kills it	0	0
+C26halfOrb	N67586	SKIP	another criterion already kills it	0	0
+RuleT	N67598	K	('T', 'p', 2, 'r', 61, 't', 73, 'q', 2, 'M', 73, 'B', 4)	0.0	0
+RuleT79	N67598	SKIP	another criterion already kills it	0	0
+C26halfOrb	N67598	SKIP	another criterion already kills it	0	0
+RuleT	N67599	K	('T', 'p', 2, 'r', 61, 't', 73, 'q', 2, 'M', 73, 'B', 4)	0.0	0
+RuleT79	N67599	SKIP	another criterion already kills it	0	0
+C26halfOrb	N67599	SKIP	another criterion already kills it	0	0
+C91S	N46211	-		52.77	35
+C91S	N46216	SKIP	another criterion already kills it	0	0
+C91S	N46226	-		32.49	33
+C91Q2	N6113	TIMEOUT	over 60 s	60.23	449
+C91Q2	N6128	K	('C9', 'm', 3, 'g', (0, 0, 0, 2), 'r', 2)	0.02	16
+C91Q2	N6138	-		0.0	0
+C91Q2	N6148	-		0.0	0
+C91Q2	N6183	-		0.0	0
+C91Q2	N6184	-		0.0	0
+C91Q2	N6185	-		0.0	0
+C91Q2	N6186	-		0.0	0
+C91Q2	N6193	-		0.0	0
+C91Q2	N6194	-		0.0	0
+C91Q2	N6195	-		0.0	0
+C91Q2	N6196	-		0.0	0
+C91Q2	N6203	K	('C9', 'm', 3, 'g', (0, 0, 0, 2), 'r', 2)	0.16	0
+C91Q2	N6218	K	('C9', 'm', 3, 'g', (0, 0, 0, 2), 'r', 2)	0.15	0
+C91Q2	N6228	K	('C9', 'm', 3, 'g', (0, 0, 0, 2), 'r', 2)	0.19	0
+C91Q2	N6248	-		0.0	0
+C91Q2	N6258	-		0.0	0
+C91Q2	N6259	-		0.0	0
+C91Q2	N6260	-		0.0	0
+C91Q2	N6261	-		0.0	0
+RuleT	N67601	TIMEOUT	over 60 s	60.04	14
+C91Q2	N6273	-		0.0	0
+RuleT79	N67601	-		0.0	0
+C91Q2	N6278	-		0.0	0
+C26halfOrb	N67601	-		0.0	0
+C91Q2	N6368	-		0.0	0
+C91S	N46227	-		34.12	52
+C91S	N46228	K	('C9', 'm', 3, 'g', (0, 45))	0.47	21
+C91S	N46229	-		38.48	52
+RuleT	N67604	TIMEOUT	over 60 s	60.21	14
+C91Q2	N6370	TIMEOUT	over 60 s	60.21	780
+RuleT79	N67604	-		0.0	0
+C26halfOrb	N67604	-		0.0	0
+C91Q2	N6371	K	(('C73', 41), 'm', 2, 'g', (82,), 'r', 2)	0.01	16
+RuleT	N67610	K	('T', 'p', 2, 'r', 61, 't', 65, 'q', 2, 'M', 76, 'B', 4)	0.0	0
+C91Q2	N6388	-		0.0	0
+RuleT79	N67610	SKIP	another criterion already kills it	0	0
+C26halfOrb	N67610	SKIP	another criterion already kills it	0	0
+RuleT	N67612	-		0.0	0
+C91Q2	N6396	-		0.0	0
+RuleT79	N67612	-		0.0	0
+C26halfOrb	N67612	-		0.0	0
+RuleT	N67613	-		0.0	0
+RuleT79	N67613	-		0.0	0
+C26halfOrb	N67613	-		0.0	0
+RuleT	N67614	-		0.0	0
+RuleT79	N67614	-		0.0	0
+C26halfOrb	N67614	-		0.0	0
+RuleT	N67655	K	('T', 'p', 2, 'r', 61, 't', 65, 'q', 2, 'M', 97, 'B', 4)	0.0	0
+RuleT79	N67655	SKIP	another criterion already kills it	0	0
+C26halfOrb	N67655	SKIP	another criterion already kills it	0	0
+RuleT	N67656	K	('T', 'p', 2, 'r', 61, 't', 65, 'q', 2, 'M', 97, 'B', 4)	0.0	0
+RuleT79	N67656	SKIP	another criterion already kills it	0	0
+C26halfOrb	N67656	SKIP	another criterion already kills it	0	0
+RuleT	N67661	K	('T', 'p', 2, 'r', 61, 't', 65, 'q', 2, 'M', 97, 'B', 4)	0.0	0
+RuleT79	N67661	SKIP	another criterion already kills it	0	0
+C26halfOrb	N67661	SKIP	another criterion already kills it	0	0
+RuleT	N67662	K	('T', 'p', 2, 'r', 61, 't', 65, 'q', 2, 'M', 97, 'B', 4)	0.0	0
+RuleT79	N67662	SKIP	another criterion already kills it	0	0
+C26halfOrb	N67662	SKIP	another criterion already kills it	0	0
+RuleT	N67682	K	('T', 'p', 2, 'r', 61, 't', 3, 'q', 2, 'M', 57, 'B', 4)	0.0	0
+RuleT79	N67682	SKIP	another criterion already kills it	0	0
+C26halfOrb	N67682	SKIP	another criterion already kills it	0	0
+RuleT	N67683	K	('T', 'p', 2, 'r', 61, 't', 3, 'q', 2, 'M', 57, 'B', 4)	0.0	0
+RuleT79	N67683	SKIP	another criterion already kills it	0	0
+C26halfOrb	N67683	SKIP	another criterion already kills it	0	0
+C91S	N46231	TIMEOUT	over 60 s	60.09	43
+C91Q2	N6404	TIMEOUT	over 60 s	60.23	15
+C91Q2	N6405	K	(('C73', 41), 'm', 2, 'g', (82,), 'r', 2)	0.01	0
+C91Q2	N6406	-		0.0	0
+C91Q2	N6410	-		0.0	0
+C91Q2	N6416	-		0.0	0
+C91Q2	N6418	-		0.0	0
+C91Q2	N6422	-		0.0	0
+C91Q2	N6428	-		0.0	0
+C91Q2	N6430	-		0.0	0
+C91Q2	N6441	SKIP	another criterion already kills it	0	0
+C91Q2	N6442	SKIP	another criterion already kills it	0	0
+C91Q2	N6443	K	(('C73', 5), 'm', 3, 'g', (55,), 'r', 5)	0.03	0
+C91Q2	N6445	SKIP	another criterion already kills it	0	0
+C91Q2	N6446	-		0.0	0
+C91Q2	N6447	K	(('C73', 5), 'm', 3, 'g', (55,), 'r', 5)	0.03	0
+C91Q2	N6455	-		0.0	0
+C91Q2	N6456	SKIP	another criterion already kills it	0	0
+C91Q2	N6458	-		0.0	0
+C91Q2	N6464	SKIP	another criterion already kills it	0	0
+RuleT	N67685	TIMEOUT	over 60 s	60.25	14
+C91Q2	N6465	K	(('C73', 5), 'm', 3, 'g', (55,), 'r', 5)	0.1	0
+C91Q2	N6466	SKIP	another criterion already kills it	0	0
+RuleT79	N67685	-		0.0	0
+C91Q2	N6470	-		0.0	0
+C26halfOrb	N67685	-		0.0	0
+C91Q2	N6473	-		0.0	0
+C91Q2	N6476	SKIP	another criterion already kills it	0	0
+RuleT	N67706	K	('T', 'p', 2, 'r', 61, 't', 3, 'q', 2, 'M', 113, 'B', 4)	0.0	0
+C91Q2	N6478	K	(('C73', 5), 'm', 3, 'g', (55,), 'r', 5)	0.07	0
+RuleT79	N67706	SKIP	another criterion already kills it	0	0
+C26halfOrb	N67706	SKIP	another criterion already kills it	0	0
+C91Q2	N6482	SKIP	another criterion already kills it	0	0
+RuleT	N67707	K	('T', 'p', 2, 'r', 61, 't', 3, 'q', 2, 'M', 113, 'B', 4)	0.0	0
+C91Q2	N6485	K	(('C73', 5), 'm', 3, 'g', (55,), 'r', 5)	0.15	0
+RuleT79	N67707	SKIP	another criterion already kills it	0	0
+C26halfOrb	N67707	SKIP	another criterion already kills it	0	0
+C91Q2	N6487	SKIP	another criterion already kills it	0	0
+C91Q2	N6492	SKIP	another criterion already kills it	0	0
+C91Q2	N6495	SKIP	another criterion already kills it	0	0
+RuleT	N67744	-		0.0	0
+C91Q2	N6498	K	('C9', 'm', 3, 'g', (55,), 'r', 5)	0.09	0
+C91Q2	N6506	SKIP	another criterion already kills it	0	0
+C91Q2	N6512	SKIP	another criterion already kills it	0	0
+C91Q2	N6515	SKIP	another criterion already kills it	0	0
+C91Q2	N6516	SKIP	another criterion already kills it	0	0
+C91Q2	N6522	SKIP	another criterion already kills it	0	0
+C91Q2	N6524	SKIP	another criterion already kills it	0	0
+C91Q2	N6528	SKIP	another criterion already kills it	0	0
+C91Q2	N6529	SKIP	another criterion already kills it	0	0
+C91Q2	N6530	SKIP	another criterion already kills it	0	0
+RuleT79	N67744	-		0.0	0
+C91Q2	N6629	-		0.0	0
+C26halfOrb	N67744	-		0.0	0
+C91Q2	N6634	-		0.0	0
+RuleT	N67745	-		0.0	0
+C91Q2	N6635	-		0.0	0
+RuleT79	N67745	-		0.0	0
+C91Q2	N6636	-		0.0	0
+C26halfOrb	N67745	-		0.0	0
+C91Q2	N6650	-		0.0	0
+RuleT	N67746	-		0.0	0
+C91Q2	N6651	-		0.0	0
+RuleT79	N67746	-		0.0	0
+C91Q2	N6656	-		0.0	0
+C91Q2	N6674	SKIP	another criterion already kills it	0	0
+C91Q2	N6680	SKIP	another criterion already kills it	0	0
+C91Q2	N6686	SKIP	another criterion already kills it	0	0
+C26halfOrb	N67746	-		0.0	0
+C91Q2	N6814	-		0.0	0
+C91Q2	N6821	SKIP	another criterion already kills it	0	0
+C91Q2	N6822	SKIP	another criterion already kills it	0	0
+RuleT	N67751	-		0.0	0
+C91Q2	N6829	-		0.0	0
+RuleT79	N67751	-		0.0	0
+C26halfOrb	N67751	-		0.0	0
+RuleT	N67753	-		0.0	0
+RuleT79	N67753	-		0.0	0
+C26halfOrb	N67753	-		0.0	0
+RuleT	N67756	K	('T', 'p', 3, 'r', 163, 't', 364, 'q', 1, 'M', 69, 'B', 2)	0.01	0
+RuleT79	N67756	SKIP	another criterion already kills it	0	0
+C26halfOrb	N67756	SKIP	another criterion already kills it	0	0
+RuleT	N67757	K	('T', 'p', 3, 'r', 163, 't', 4, 'q', 1, 'M', 87, 'B', 2)	0.0	0
+RuleT79	N67757	SKIP	another criterion already kills it	0	0
+C26halfOrb	N67757	SKIP	another criterion already kills it	0	0
+RuleT	N67766	-		0.0	0
+RuleT79	N67766	-		0.0	0
+C26halfOrb	N67766	-		0.0	0
+RuleT	N67768	-		0.0	0
+RuleT79	N67768	-		0.0	0
+C26halfOrb	N67768	-		0.0	0
+RuleT	N67774	-		0.0	0
+RuleT79	N67774	-		0.0	0
+C26halfOrb	N67774	-		0.0	0
+C91S	N46246	TIMEOUT	over 60 s	60.05	41
+C91Q2	N6839	TIMEOUT	over 60 s	60.0	1022
+C91Q2	N6854	K	('C9', 'm', 3, 'g', (1, 0), 'r', 3)	0.08	17
+C91Q2	N6855	K	('C9', 'm', 3, 'g', (57,), 'r', 3)	0.01	0
+C91Q2	N6873	K	('C9', 'm', 3, 'g', (57,), 'r', 3)	0.01	0
+C91Q2	N6884	K	('C9', 'm', 3, 'g', (1, 0), 'r', 3)	0.11	0
+C91Q2	N6885	K	('C9', 'm', 3, 'g', (57,), 'r', 3)	0.01	0
+C91Q2	N6892	K	('C9', 'm', 3, 'g', (1, 0), 'r', 3)	0.18	0
+C91Q2	N6893	K	('C9', 'm', 3, 'g', (57,), 'r', 3)	0.01	0
+C91Q2	N6911	K	('C9', 'm', 3, 'g', (57,), 'r', 3)	0.01	0
+C91Q2	N6921	K	('C9', 'm', 3, 'g', (57,), 'r', 3)	0.01	0
+C91Q2	N6925	K	('C9', 'm', 3, 'g', (57,), 'r', 3)	0.02	0
+C91Q2	N6929	K	('C9', 'm', 3, 'g', (57,), 'r', 3)	0.01	0
+C91Q2	N6937	K	('C9', 'm', 3, 'g', (57,), 'r', 3)	0.03	0
+C91Q2	N6951	K	('C9', 'm', 3, 'g', (57,), 'r', 3)	0.03	0
+C91Q2	N6954	K	('C9', 'm', 3, 'g', (0, 19), 'r', 19)	0.18	0
+RuleT	N67777	TIMEOUT	over 60 s	60.13	19
+C91Q2	N6955	K	('C9', 'm', 3, 'g', (57,), 'r', 3)	0.04	0
+RuleT79	N67777	-		0.0	0
+C91Q2	N6959	K	('C9', 'm', 3, 'g', (57,), 'r', 3)	0.04	0
+C26halfOrb	N67777	-		0.0	0
+RuleT	N67778	-		0.0	0
+RuleT79	N67778	-		0.0	0
+C26halfOrb	N67778	-		0.0	0
+RuleT	N67787	K	('T', 'p', 3, 'r', 163, 't', 169, 'q', 1, 'M', 210, 'B', 2)	0.0	0
+RuleT79	N67787	SKIP	another criterion already kills it	0	0
+C26halfOrb	N67787	SKIP	another criterion already kills it	0	0
+RuleT	N67790	-		0.0	0
+RuleT79	N67790	-		0.0	0
+C26halfOrb	N67790	-		0.0	0
+RuleT	N67800	-		0.0	0
+RuleT79	N67800	-		0.0	0
+C26halfOrb	N67800	-		0.0	0
+RuleT	N67801	-		0.0	0
+RuleT79	N67801	-		0.0	0
+C26halfOrb	N67801	-		0.0	0
+RuleT	N67809	-		0.0	0
+RuleT79	N67809	-		0.0	0
+C26halfOrb	N67809	-		0.0	0
+RuleT	N67810	K	('T', 'p', 3, 'r', 163, 't', 4, 'q', 1, 'M', 246, 'B', 2)	0.01	0
+RuleT79	N67810	SKIP	another criterion already kills it	0	0
+C26halfOrb	N67810	SKIP	another criterion already kills it	0	0
+RuleT	N67817	-		0.0	0
+RuleT79	N67817	-		0.0	0
+C26halfOrb	N67817	-		0.0	0
+RuleT	N67819	K	('T', 'p', 3, 'r', 163, 't', 4, 'q', 1, 'M', 267, 'B', 2)	0.0	0
+RuleT79	N67819	SKIP	another criterion already kills it	0	0
+C26halfOrb	N67819	SKIP	another criterion already kills it	0	0
+RuleT	N67825	-		0.0	0
+RuleT79	N67825	-		0.0	0
+C26halfOrb	N67825	-		0.0	0
+RuleT	N67827	-		0.0	0
+RuleT79	N67827	-		0.0	0
+C26halfOrb	N67827	-		0.0	0
+RuleT	N67835	K	('T', 'p', 3, 'r', 163, 't', 4, 'q', 1, 'M', 282, 'B', 2)	0.0	0
+RuleT79	N67835	SKIP	another criterion already kills it	0	0
+C26halfOrb	N67835	SKIP	another criterion already kills it	0	0
+C91S	N46251	TIMEOUT	over 60 s	60.13	38
+C91Q2	N6971	TIMEOUT	over 60 s	60.25	432
+RuleT	N67837	TIMEOUT	over 60 s	60.09	15
+RuleT79	N67837	-		0.0	0
+C26halfOrb	N67837	-		0.0	0
+RuleT	N67850	-		0.0	0
+RuleT79	N67850	-		0.0	0
+C26halfOrb	N67850	-		0.0	0
+RuleT	N67862	K	('T', 'p', 3, 'r', 163, 't', 4, 'q', 1, 'M', 321, 'B', 2)	0.0	0
+RuleT79	N67862	SKIP	another criterion already kills it	0	0
+C26halfOrb	N67862	SKIP	another criterion already kills it	0	0
+RuleT	N67863	K	('T', 'p', 3, 'r', 163, 't', 4, 'q', 1, 'M', 258, 'B', 2)	0.0	0
+RuleT79	N67863	SKIP	another criterion already kills it	0	0
+C26halfOrb	N67863	SKIP	another criterion already kills it	0	0
+RuleT	N67865	-		0.0	0
+RuleT79	N67865	-		0.0	0
+C26halfOrb	N67865	-		0.0	0
+RuleT	N67869	-		0.0	0
+RuleT79	N67869	-		0.0	0
+C26halfOrb	N67869	-		0.0	0
+RuleT	N67875	-		0.0	0
+RuleT79	N67875	-		0.0	0
+C26halfOrb	N67875	-		0.0	0
+RuleT	N67877	K	('T', 'p', 3, 'r', 163, 't', 169, 'q', 1, 'M', 330, 'B', 2)	0.0	0
+RuleT79	N67877	SKIP	another criterion already kills it	0	0
+C26halfOrb	N67877	SKIP	another criterion already kills it	0	0
+RuleT	N67878	K	('T', 'p', 3, 'r', 163, 't', 4, 'q', 1, 'M', 303, 'B', 2)	0.0	0
+RuleT79	N67878	SKIP	another criterion already kills it	0	0
+C26halfOrb	N67878	SKIP	another criterion already kills it	0	0
+RuleT	N67885	-		0.0	0
+RuleT79	N67885	-		0.0	0
+C26halfOrb	N67885	-		0.0	0
+RuleT	N67892	K	('T', 'p', 3, 'r', 163, 't', 4, 'q', 1, 'M', 258, 'B', 2)	0.0	0
+RuleT79	N67892	SKIP	another criterion already kills it	0	0
+C26halfOrb	N67892	SKIP	another criterion already kills it	0	0
+RuleT	N67896	K	('T', 'p', 3, 'r', 163, 't', 4, 'q', 1, 'M', 411, 'B', 2)	0.0	0
+RuleT79	N67896	SKIP	another criterion already kills it	0	0
+C26halfOrb	N67896	SKIP	another criterion already kills it	0	0
+RuleT	N67897	-		0.0	0
+RuleT79	N67897	-		0.0	0
+C26halfOrb	N67897	-		0.0	0
+RuleT	N67910	-		0.0	0
+RuleT79	N67910	-		0.0	0
+C26halfOrb	N67910	-		0.0	0
+RuleT	N67911	-		0.0	0
+RuleT79	N67911	-		0.0	0
+C26halfOrb	N67911	-		0.0	0
+RuleT	N67912	K	('T', 'p', 3, 'r', 163, 't', 169, 'q', 1, 'M', 366, 'B', 2)	0.0	0
+RuleT79	N67912	SKIP	another criterion already kills it	0	0
+C26halfOrb	N67912	SKIP	another criterion already kills it	0	0
+RuleT	N67917	-		0.0	0
+RuleT79	N67917	-		0.0	0
+C26halfOrb	N67917	-		0.0	0
+RuleT	N67918	-		0.0	0
+RuleT79	N67918	-		0.0	0
+C26halfOrb	N67918	-		0.0	0
+RuleT	N67925	-		0.0	0
+RuleT79	N67925	-		0.0	0
+C26halfOrb	N67925	-		0.0	0
+RuleT	N67927	K	('T', 'p', 3, 'r', 163, 't', 169, 'q', 1, 'M', 390, 'B', 2)	0.01	0
+RuleT79	N67927	SKIP	another criterion already kills it	0	0
+C26halfOrb	N67927	SKIP	another criterion already kills it	0	0
+RuleT	N67932	-		0.0	0
+RuleT79	N67932	-		0.0	0
+C26halfOrb	N67932	-		0.0	0
+RuleT	N67942	-		0.0	0
+RuleT79	N67942	-		0.0	0
+C26halfOrb	N67942	-		0.0	0
+RuleT	N67943	K	('T', 'p', 3, 'r', 163, 't', 4, 'q', 1, 'M', 303, 'B', 2)	0.01	0
+RuleT79	N67943	SKIP	another criterion already kills it	0	0
+C26halfOrb	N67943	SKIP	another criterion already kills it	0	0
+RuleT	N67944	K	('T', 'p', 3, 'r', 163, 't', 364, 'q', 1, 'M', 69, 'B', 2)	0.0	0
+RuleT79	N67944	SKIP	another criterion already kills it	0	0
+C26halfOrb	N67944	SKIP	another criterion already kills it	0	0
+RuleT	N67946	-		0.0	0
+RuleT79	N67946	-		0.0	0
+C26halfOrb	N67946	-		0.0	0
+RuleT	N67947	K	('T', 'p', 3, 'r', 163, 't', 4, 'q', 1, 'M', 426, 'B', 2)	0.0	0
+RuleT79	N67947	SKIP	another criterion already kills it	0	0
+C26halfOrb	N67947	SKIP	another criterion already kills it	0	0
+RuleT	N67948	K	('T', 'p', 3, 'r', 163, 't', 331, 'q', 1, 'M', 381, 'B', 2)	0.46	15
+RuleT79	N67948	SKIP	another criterion already kills it	0	0
+C26halfOrb	N67948	SKIP	another criterion already kills it	0	0
+RuleT	N67951	-		0.0	0
+RuleT79	N67951	-		0.0	0
+C26halfOrb	N67951	-		0.0	0
+RuleT	N67955	-		0.0	0
+RuleT79	N67955	-		0.0	0
+C26halfOrb	N67955	-		0.0	0
+RuleT	N67960	-		0.0	0
+RuleT79	N67960	-		0.0	0
+C26halfOrb	N67960	-		0.0	0
+C91S	N46254	TIMEOUT	over 60 s	60.11	63
+C91S	N46271	SKIP	another criterion already kills it	0	0
+RuleT	N67966	ERR	Capped('search over the node cap')	29.75	325
+RuleT79	N67966	-		0.0	0
+C26halfOrb	N67966	-		0.0	0
+RuleT	N68017	-		0.0	0
+RuleT79	N68017	-		0.0	0
+C26halfOrb	N68017	-		0.0	0
+C91Q2	N6986	TIMEOUT	over 60 s	60.05	457
+RuleT	N68022	ERR	Capped('search over the node cap')	25.18	297
+RuleT79	N68022	-		0.0	0
+C26halfOrb	N68022	-		0.0	0
+RuleT	N68023	-		0.0	0
+RuleT79	N68023	-		0.0	0
+C26halfOrb	N68023	-		0.0	0
+RuleT	N68045	-		0.0	0
+RuleT79	N68045	-		0.0	0
+C26halfOrb	N68045	-		0.0	0
+C91S	N46281	-		39.89	30
+RuleT	N68054	ERR	Capped('search over the node cap')	25.11	297
+RuleT79	N68054	-		0.0	0
+C26halfOrb	N68054	-		0.0	0
+RuleT	N68075	-		0.0	0
+RuleT79	N68075	-		0.0	0
+C26halfOrb	N68075	-		0.0	0
+RuleT	N68145	-		0.0	0
+RuleT79	N68145	-		0.0	0
+C26halfOrb	N68145	-		0.0	0
+RuleT	N68147	-		0.42	300
+RuleT79	N68147	-		0.0	0
+C26halfOrb	N68147	-		0.0	0
+C91Q2	N6987	TIMEOUT	over 60 s	60.2	446
+C91Q2	N7000	-		0.0	16
+C91Q2	N7002	-		0.0	0
+C91Q2	N7004	-		0.0	0
+C91Q2	N7010	-		0.0	0
+C91Q2	N7014	-		0.0	0
+C91Q2	N7016	-		0.0	0
+C91Q2	N7024	-		0.0	0
+C91Q2	N7026	-		0.0	0
+C91Q2	N7028	-		0.0	0
+C91Q2	N7034	-		0.0	0
+C91Q2	N7038	-		0.0	0
+C91Q2	N7040	-		0.0	0
+RuleT	N68168	ERR	Capped('search over the node cap')	22.14	303
+RuleT79	N68168	-		0.0	0
+C26halfOrb	N68168	-		0.0	0
+RuleT	N68169	K	('T', 'p', 2, 'r', 7, 't', 9, 'q', 1, 'M', 396, 'B', 70)	0.0	0
+RuleT79	N68169	SKIP	another criterion already kills it	0	0
+C26halfOrb	N68169	SKIP	another criterion already kills it	0	0
+RuleT	N68171	K	('T', 'p', 2, 'r', 7, 't', 9, 'q', 1, 'M', 44, 'B', 70)	0.0	0
+RuleT79	N68171	SKIP	another criterion already kills it	0	0
+C26halfOrb	N68171	SKIP	another criterion already kills it	0	0
+RuleT	N68172	K	('T', 'p', 2, 'r', 7, 't', 9, 'q', 1, 'M', 44, 'B', 70)	0.0	0
+RuleT79	N68172	SKIP	another criterion already kills it	0	0
+C26halfOrb	N68172	SKIP	another criterion already kills it	0	0
+RuleT	N68191	-		0.0	0
+RuleT79	N68191	-		0.0	0
+C26halfOrb	N68191	-		0.0	0
+RuleT	N68205	-		0.0	0
+RuleT79	N68205	-		0.0	0
+C26halfOrb	N68205	-		0.0	0
+RuleT	N68208	-		0.0	0
+RuleT79	N68208	-		0.0	0
+C26halfOrb	N68208	-		0.0	0
+RuleT	N68221	-		0.0	0
+RuleT79	N68221	-		0.0	0
+C26halfOrb	N68221	-		0.0	0
+RuleT	N68244	-		0.0	0
+RuleT79	N68244	-		0.0	0
+C26halfOrb	N68244	-		0.0	0
+RuleT	N68294	-		0.0	0
+RuleT79	N68294	-		0.0	0
+C26halfOrb	N68294	-		0.0	0
+RuleT	N68296	-		0.0	0
+RuleT79	N68296	-		0.0	0
+C26halfOrb	N68296	-		0.0	0
+RuleT	N68297	-		0.0	0
+RuleT79	N68297	-		0.0	0
+C26halfOrb	N68297	-		0.0	0
+RuleT	N68357	-		0.0	0
+RuleT79	N68357	-		0.0	0
+C26halfOrb	N68357	-		0.0	0
+RuleT	N68364	-		0.0	0
+RuleT79	N68364	-		0.0	0
+C26halfOrb	N68364	-		0.0	0
+RuleT	N68371	-		0.0	0
+RuleT79	N68371	-		0.0	0
+C26halfOrb	N68371	-		0.0	0
+RuleT	N68377	-		0.0	0
+RuleT79	N68377	-		0.0	0
+C26halfOrb	N68377	-		0.0	0
+RuleT	N68419	-		0.0	0
+RuleT79	N68419	-		0.0	0
+C26halfOrb	N68419	-		0.0	0
+RuleT	N68420	-		0.0	0
+RuleT79	N68420	-		0.0	0
+C26halfOrb	N68420	-		0.0	0
+RuleT	N68426	-		0.0	0
+C91S	N46296	TIMEOUT	over 60 s	60.08	44
+RuleT79	N68426	-		0.0	0
+C26halfOrb	N68426	-		0.0	0
+RuleT	N68429	-		0.0	0
+RuleT79	N68429	-		0.0	0
+C26halfOrb	N68429	-		0.0	0
+RuleT	N68431	-		0.0	0
+RuleT79	N68431	-		0.0	0
+C26halfOrb	N68431	-		0.0	0
+RuleT	N68433	-		0.0	0
+RuleT79	N68433	-		0.0	0
+C26halfOrb	N68433	-		0.0	0
+RuleT	N68440	ERR	Capped('search over the node cap')	1.63	303
+RuleT79	N68440	-		0.0	0
+C26halfOrb	N68440	-		0.0	0
+RuleT	N68441	ERR	Capped('search over the node cap')	1.78	303
+RuleT79	N68441	-		0.0	0
+C26halfOrb	N68441	-		0.0	0
+RuleT	N68445	K	('T', 'p', 2, 'r', 41, 't', 51, 'q', 2, 'M', 37, 'B', 6)	0.0	0
+RuleT79	N68445	SKIP	another criterion already kills it	0	0
+C26halfOrb	N68445	SKIP	another criterion already kills it	0	0
+RuleT	N68455	K	('T', 'p', 2, 'r', 41, 't', 51, 'q', 2, 'M', 37, 'B', 6)	0.0	0
+RuleT79	N68455	SKIP	another criterion already kills it	0	0
+C26halfOrb	N68455	SKIP	another criterion already kills it	0	0
+C91Q2	N7044	TIMEOUT	over 60 s	60.01	17
+C91Q2	N7045	K	(('C73', 43), 'm', 2, 'g', (86,), 'r', 2)	0.06	18
+C91Q2	N7048	-		0.0	0
+C91Q2	N7050	-		0.0	0
+C91Q2	N7052	-		0.0	0
+C91Q2	N7054	-		0.0	0
+C91Q2	N7188	-		0.0	0
+C91Q2	N7190	-		0.0	0
+C91Q2	N7196	-		0.0	0
+C91Q2	N7198	-		0.0	0
+C91Q2	N7200	K	('C9', 'm', 5, 'g', (1, 0), 'r', 5)	0.01	0
+C91Q2	N7214	-		0.0	0
+C91Q2	N7226	-		0.0	0
+C91Q2	N7270	-		0.0	0
+C91Q2	N7288	-		0.0	0
+C91Q2	N7298	-		1.09	17
+C91Q2	N7314	-		3.06	20
+C91Q2	N7315	-		2.96	25
+C91Q2	N7344	SKIP	another criterion already kills it	0	0
+C91Q2	N7345	SKIP	another criterion already kills it	0	0
+C91Q2	N7346	SKIP	another criterion already kills it	0	0
+C91Q2	N7349	SKIP	another criterion already kills it	0	0
+C91Q2	N7351	SKIP	another criterion already kills it	0	0
+C91Q2	N7359	SKIP	another criterion already kills it	0	0
+C91Q2	N7360	SKIP	another criterion already kills it	0	0
+C91Q2	N7361	SKIP	another criterion already kills it	0	0
+C91Q2	N7379	SKIP	another criterion already kills it	0	0
+C91Q2	N7380	SKIP	another criterion already kills it	0	0
+C91Q2	N7381	SKIP	another criterion already kills it	0	0
+C91Q2	N7404	SKIP	another criterion already kills it	0	0
+C91Q2	N7406	SKIP	another criterion already kills it	0	0
+C91Q2	N7429	-		0.0	0
+C91Q2	N7430	-		0.0	0
+C91Q2	N7431	-		0.0	0
+C91Q2	N7474	-		0.0	0
+C91Q2	N7475	-		0.0	0
+C91Q2	N7476	-		0.0	0
+C91Q2	N7477	-		0.0	0
+C91Q2	N7479	SKIP	another criterion already kills it	0	0
+C91Q2	N7481	SKIP	another criterion already kills it	0	0
+C91Q2	N7565	SKIP	another criterion already kills it	0	0
+C91Q2	N7570	SKIP	another criterion already kills it	0	0
+C91Q2	N7574	SKIP	another criterion already kills it	0	0
+C91Q2	N7576	SKIP	another criterion already kills it	0	0
+C91Q2	N7577	SKIP	another criterion already kills it	0	0
+C91Q2	N7582	SKIP	another criterion already kills it	0	0
+C91Q2	N7586	SKIP	another criterion already kills it	0	0
+C91Q2	N7590	SKIP	another criterion already kills it	0	0
+C91Q2	N7591	SKIP	another criterion already kills it	0	0
+C91Q2	N7595	SKIP	another criterion already kills it	0	0
+C91Q2	N7596	SKIP	another criterion already kills it	0	0
+C91Q2	N7774	K	(('C73', 5), 'm', 2, 'g', (0, 30), 'r', 2)	0.12	0
+C91Q2	N7775	K	(('C73', 5), 'm', 2, 'g', (0, 15), 'r', 3)	0.13	0
+C91Q2	N7794	K	(('C73', 5), 'm', 2, 'g', (0, 30), 'r', 2)	0.18	0
+C91Q2	N7795	K	(('C73', 5), 'm', 2, 'g', (0, 15), 'r', 3)	0.2	0
+C91Q2	N8013	SKIP	another criterion already kills it	0	0
+C91Q2	N8016	SKIP	another criterion already kills it	0	0
+C91Q2	N8018	SKIP	another criterion already kills it	0	0
+C91Q2	N8022	SKIP	another criterion already kills it	0	0
+C91Q2	N8025	SKIP	another criterion already kills it	0	0
+C91Q2	N8028	SKIP	another criterion already kills it	0	0
+C91Q2	N8043	SKIP	another criterion already kills it	0	0
+C91Q2	N8046	SKIP	another criterion already kills it	0	0
+C91Q2	N8048	SKIP	another criterion already kills it	0	0
+C91Q2	N8052	SKIP	another criterion already kills it	0	0
+C91Q2	N8058	SKIP	another criterion already kills it	0	0
+C91Q2	N8067	SKIP	another criterion already kills it	0	0
+C91Q2	N8069	SKIP	another criterion already kills it	0	0
+C91Q2	N8073	SKIP	another criterion already kills it	0	0
+C91Q2	N8079	SKIP	another criterion already kills it	0	0
+C91S	N46299	TIMEOUT	over 60 s	60.25	57
+C91S	N46306	-		0.0	0
+C91S	N46307	-		0.0	0
+C91S	N46309	-		0.0	0
+RuleT	N68485	TIMEOUT	over 60 s	60.02	303
+RuleT79	N68485	-		0.0	16
+C26halfOrb	N68485	-		0.0	0
+RuleT	N68495	K	('T', 'p', 2, 'r', 41, 't', 43, 'q', 2, 'M', 61, 'B', 6)	0.0	0
+RuleT79	N68495	SKIP	another criterion already kills it	0	0
+C26halfOrb	N68495	SKIP	another criterion already kills it	0	0
+C91Q2	N8088	TIMEOUT	over 60 s	60.06	182
+C91Q2	N8089	K	(('C73', 23), 'm', 2, 'g', (0, 46), 'r', 2)	0.22	16
+C91Q2	N8090	K	(('C73', 23), 'm', 2, 'g', (92,), 'r', 2)	0.22	0
+C91Q2	N8094	SKIP	another criterion already kills it	0	0
+C91Q2	N8096	SKIP	another criterion already kills it	0	0
+C91Q2	N8103	SKIP	another criterion already kills it	0	0
+C91Q2	N8112	SKIP	another criterion already kills it	0	0
+C91Q2	N8114	SKIP	another criterion already kills it	0	0
+C91S	N46311	TIMEOUT	over 60 s	60.08	45
+RuleT	N68511	TIMEOUT	over 60 s	60.03	14
+RuleT79	N68511	-		0.0	0
+C26halfOrb	N68511	-		0.0	0
+RuleT	N68513	K	('T', 'p', 2, 'r', 41, 't', 43, 'q', 2, 'M', 61, 'B', 6)	0.0	0
+RuleT79	N68513	SKIP	another criterion already kills it	0	0
+C26halfOrb	N68513	SKIP	another criterion already kills it	0	0
+C91Q2	N8126	TIMEOUT	over 60 s	60.02	658
+C91S	N46314	TIMEOUT	over 60 s	60.11	60
+C91S	N46353	-		0.0	0
+RuleT	N68525	TIMEOUT	over 60 s	60.1	16
+RuleT79	N68525	-		0.0	16
+C26halfOrb	N68525	-		0.0	0
+RuleT	N68548	-		0.0	0
+RuleT79	N68548	-		0.0	0
+C26halfOrb	N68548	-		0.0	0
+RuleT	N68549	-		0.0	0
+RuleT79	N68549	-		0.0	0
+C26halfOrb	N68549	-		0.0	0
+C91Q2	N8177	TIMEOUT	over 60 s	60.02	754
+C91Q2	N8188	K	(('C73', 3), 'm', 2, 'g', (93,), 'r', 3)	0.01	0
+C91Q2	N8200	-		0.0	0
+C91Q2	N8203	-		0.0	0
+C91Q2	N8218	K	(('C73', 3), 'm', 2, 'g', (93,), 'r', 3)	0.08	0
+C91Q2	N8220	SKIP	another criterion already kills it	0	0
+C91Q2	N8224	SKIP	another criterion already kills it	0	0
+C91Q2	N8312	SKIP	another criterion already kills it	0	0
+C91Q2	N8328	SKIP	another criterion already kills it	0	0
+C91Q2	N8334	SKIP	another criterion already kills it	0	0
+C91Q2	N8336	SKIP	another criterion already kills it	0	0
+C91Q2	N8346	SKIP	another criterion already kills it	0	0
+C91Q2	N8350	SKIP	another criterion already kills it	0	0
+C91Q2	N8354	SKIP	another criterion already kills it	0	0
+C91Q2	N8356	SKIP	another criterion already kills it	0	0
+C91Q2	N8372	SKIP	another criterion already kills it	0	0
+C91Q2	N8374	SKIP	another criterion already kills it	0	0
+C91Q2	N8392	K	('C9', 'm', 3, 'g', (0, 21), 'r', 3)	0.0	0
+C91Q2	N8404	K	('C9', 'm', 3, 'g', (0, 21), 'r', 3)	0.0	0
+C91Q2	N8407	K	('C9', 'm', 3, 'g', (0, 21), 'r', 3)	0.0	0
+C91Q2	N8412	K	('C9', 'm', 3, 'g', (0, 1, 0), 'r', 3)	0.75	19
+C91Q2	N8413	K	('C9', 'm', 3, 'g', (0, 21), 'r', 3)	0.01	0
+C91Q2	N8414	K	('C9', 'm', 3, 'g', (63,), 'r', 3)	0.0	0
+C91Q2	N8424	K	('C9', 'm', 3, 'g', (0, 1, 0), 'r', 3)	1.21	18
+C91Q2	N8425	K	('C9', 'm', 3, 'g', (0, 21), 'r', 3)	0.01	0
+C91Q2	N8433	K	('C9', 'm', 3, 'g', (0, 0, 7), 'r', 7)	0.01	0
+C91Q2	N8434	K	('C9', 'm', 3, 'g', (0, 21), 'r', 3)	0.01	0
+C91Q2	N8439	K	('C9', 'm', 3, 'g', (0, 1, 0), 'r', 3)	0.03	0
+C91Q2	N8440	K	('C9', 'm', 3, 'g', (0, 21), 'r', 3)	0.01	0
+C91S	N46356	TIMEOUT	over 60 s	60.1	45
+C91Q2	N8457	K	(('C73', 7), 'm', 3, 'g', (0, 0, 7), 'r', 7)	2.6	21
+C91Q2	N8458	K	(('C73', 7), 'm', 3, 'g', (0, 21), 'r', 3)	0.02	0
+C91Q2	N8461	K	('C9', 'm', 3, 'g', (0, 21), 'r', 3)	0.02	0
+C91Q2	N8462	K	('C9', 'm', 3, 'g', (63,), 'r', 3)	0.02	0
+C91Q2	N8469	K	('C9', 'm', 3, 'g', (0, 1, 0), 'r', 3)	0.03	0
+C91Q2	N8470	K	('C9', 'm', 3, 'g', (0, 21), 'r', 3)	0.02	0
+C91Q2	N8472	K	('C9', 'm', 3, 'g', (0, 0, 7), 'r', 7)	0.01	0
+C91Q2	N8473	K	('C9', 'm', 3, 'g', (0, 21), 'r', 3)	0.02	0
+C91Q2	N8484	SKIP	another criterion already kills it	0	0
+C91Q2	N8488	K	('C9', 'm', 3, 'g', (0, 21), 'r', 3)	0.03	0
+C91Q2	N8489	K	('C9', 'm', 3, 'g', (63,), 'r', 3)	0.04	0
+C91Q2	N8490	K	(('C73', 7), 'm', 3, 'g', (0, 0, 7), 'r', 7)	3.96	20
+C91Q2	N8491	K	(('C73', 7), 'm', 3, 'g', (0, 21), 'r', 3)	0.05	0
+RuleT	N68551	TIMEOUT	over 60 s	60.1	14
+RuleT79	N68551	-		0.0	14
+C26halfOrb	N68551	-		0.0	0
+RuleT	N68572	-		0.0	0
+RuleT79	N68572	-		0.0	0
+C26halfOrb	N68572	-		0.0	0
+RuleT	N68573	-		0.0	0
+RuleT79	N68573	-		0.0	0
+C26halfOrb	N68573	-		0.0	0
+RuleT	N68578	-		0.0	0
+RuleT79	N68578	-		0.0	0
+C26halfOrb	N68578	-		0.0	0
+RuleT	N68579	-		0.0	0
+RuleT79	N68579	-		0.0	0
+C26halfOrb	N68579	-		0.0	0
+RuleT	N68587	K	('T', 'p', 2, 'r', 41, 't', 43, 'q', 2, 'M', 61, 'B', 6)	0.0	0
+RuleT79	N68587	SKIP	another criterion already kills it	0	0
+C26halfOrb	N68587	SKIP	another criterion already kills it	0	0
+RuleT	N68595	K	('T', 'p', 2, 'r', 41, 't', 51, 'q', 2, 'M', 37, 'B', 6)	0.0	0
+RuleT79	N68595	SKIP	another criterion already kills it	0	0
+C26halfOrb	N68595	SKIP	another criterion already kills it	0	0
+C91Q2	N8493	K	('C9', 'm', 3, 'g', (0, 0, 7), 'r', 7)	10.34	34
+C91Q2	N8494	K	('C9', 'm', 3, 'g', (0, 21), 'r', 3)	0.09	0
+C91Q2	N8502	SKIP	another criterion already kills it	0	0
+C91Q2	N8526	K	('C9', 'm', 3, 'g', (0, 0, 7), 'r', 7)	9.86	34
+C91Q2	N8527	K	('C9', 'm', 3, 'g', (0, 21), 'r', 3)	0.17	0
+C91Q2	N8547	K	('C9', 'm', 3, 'g', (0, 1, 0), 'r', 3)	2.78	22
+C91Q2	N8548	K	('C9', 'm', 3, 'g', (0, 21), 'r', 3)	0.03	0
+C91Q2	N8551	K	('C9', 'm', 3, 'g', (0, 21), 'r', 3)	0.02	0
+C91Q2	N8553	SKIP	another criterion already kills it	0	0
+C91Q2	N8556	K	('C9', 'm', 3, 'g', (0, 1, 0), 'r', 3)	13.66	39
+C91Q2	N8557	K	('C9', 'm', 3, 'g', (0, 21), 'r', 3)	0.1	0
+C91Q2	N8559	K	('C9', 'm', 3, 'g', (0, 1, 0), 'r', 3)	0.14	0
+C91Q2	N8560	K	('C9', 'm', 3, 'g', (0, 21), 'r', 3)	0.08	0
+C91Q2	N8565	SKIP	another criterion already kills it	0	0
+C91Q2	N8575	K	('C9', 'm', 3, 'g', (0, 21), 'r', 3)	0.02	0
+C91Q2	N8577	SKIP	another criterion already kills it	0	0
+C91Q2	N8590	K	('C9', 'm', 3, 'g', (0, 21), 'r', 3)	0.11	0
+C91Q2	N8591	K	('C9', 'm', 3, 'g', (63,), 'r', 3)	0.13	0
+C91Q2	N8595	-		6.9	32
+C91S	N46361	TIMEOUT	over 60 s	60.02	48
+C91S	N46366	-		0.0	14
+C91S	N46367	-		0.0	0
+C91S	N46369	-		0.0	0
+C91Q2	N8598	-		7.27	31
+C91Q2	N8599	-		7.04	32
+C91Q2	N8600	-		5.15	39
+C91Q2	N8601	-		0.0	0
+C91Q2	N8604	-		0.0	0
+C91Q2	N8611	-		0.0	0
+RuleT	N68603	TIMEOUT	over 60 s	60.01	14
+C91Q2	N8623	SKIP	another criterion already kills it	0	0
+RuleT79	N68603	-		0.0	0
+C91Q2	N8630	-		0.0	0
+C91Q2	N8636	SKIP	another criterion already kills it	0	0
+C26halfOrb	N68603	-		0.0	0
+C91Q2	N8639	-		0.0	0
+RuleT	N68630	-		0.0	0
+C91Q2	N8803	-		0.0	0
+RuleT79	N68630	-		0.0	0
+C91Q2	N8804	-		0.0	0
+C26halfOrb	N68630	-		0.0	0
+C91Q2	N8828	K	(('C73', 3), 'm', 2, 'g', (0, 0, 0, 0, 0, 3), 'r', 3)	0.04	0
+RuleT	N68631	-		0.0	0
+C91Q2	N8829	K	(('C73', 3), 'm', 2, 'g', (0, 0, 0, 0, 6), 'r', 2)	0.03	0
+RuleT79	N68631	-		0.0	0
+C91Q2	N8830	K	(('C73', 3), 'm', 2, 'g', (0, 0, 0, 12), 'r', 2)	0.04	0
+C26halfOrb	N68631	-		0.0	0
+C91Q2	N8831	K	(('C73', 3), 'm', 2, 'g', (0, 0, 0, 6), 'r', 2)	0.03	0
+RuleT	N68641	-		0.0	0
+C91Q2	N8832	K	(('C73', 3), 'm', 2, 'g', (0, 0, 24), 'r', 2)	0.03	0
+RuleT79	N68641	-		0.0	0
+C91Q2	N8833	K	(('C73', 3), 'm', 2, 'g', (0, 0, 12), 'r', 2)	0.03	0
+C26halfOrb	N68641	-		0.0	0
+C91Q2	N8834	K	(('C73', 3), 'm', 2, 'g', (0, 48), 'r', 2)	0.03	0
+C91Q2	N8835	K	(('C73', 3), 'm', 2, 'g', (0, 0, 6), 'r', 2)	0.03	0
+C91Q2	N8836	K	(('C73', 3), 'm', 2, 'g', (0, 24), 'r', 2)	0.03	0
+C91Q2	N8837	K	(('C73', 3), 'm', 2, 'g', (0, 12), 'r', 2)	0.04	0
+C91Q2	N8854	-		1.05	17
+C91Q2	N8858	-		0.85	19
+C91Q2	N8869	-		0.0	0
+C91Q2	N8870	-		0.0	0
+C91Q2	N8871	-		0.0	0
+C91Q2	N8916	K	('C9', 'm', 2, 'g', (0, 0, 0, 0, 0, 3), 'r', 3)	0.06	0
+C91Q2	N8917	K	('C9', 'm', 2, 'g', (0, 0, 0, 0, 6), 'r', 2)	0.06	0
+C91Q2	N8918	K	('C9', 'm', 2, 'g', (0, 0, 0, 12), 'r', 2)	0.05	0
+C91Q2	N8919	K	('C9', 'm', 2, 'g', (0, 0, 0, 6), 'r', 2)	0.08	0
+C91Q2	N8920	K	('C9', 'm', 2, 'g', (0, 0, 24), 'r', 2)	0.06	0
+C91Q2	N8921	K	('C9', 'm', 2, 'g', (0, 0, 12), 'r', 2)	0.07	0
+C91Q2	N8923	K	('C9', 'm', 2, 'g', (0, 0, 6), 'r', 2)	0.07	0
+C91Q2	N8924	K	('C9', 'm', 2, 'g', (0, 24), 'r', 2)	0.05	0
+C91Q2	N8925	K	('C9', 'm', 2, 'g', (0, 12), 'r', 2)	0.07	0
+C91Q2	N8944	-		0.0	0
+C91Q2	N8949	K	('C9', 'm', 2, 'g', (0, 0, 0, 0, 0, 3), 'r', 3)	0.07	0
+C91Q2	N8950	K	('C9', 'm', 2, 'g', (0, 0, 0, 0, 6), 'r', 2)	0.08	0
+C91Q2	N8951	K	('C9', 'm', 2, 'g', (0, 0, 0, 12), 'r', 2)	0.07	0
+C91Q2	N8952	K	('C9', 'm', 2, 'g', (0, 0, 0, 6), 'r', 2)	0.07	0
+C91Q2	N8953	K	('C9', 'm', 2, 'g', (0, 0, 24), 'r', 2)	0.05	0
+C91Q2	N8954	K	('C9', 'm', 2, 'g', (0, 0, 12), 'r', 2)	0.07	0
+C91Q2	N8956	K	('C9', 'm', 2, 'g', (0, 0, 6), 'r', 2)	0.07	0
+C91Q2	N8957	K	('C9', 'm', 2, 'g', (0, 24), 'r', 2)	0.05	0
+C91Q2	N8958	K	('C9', 'm', 2, 'g', (0, 12), 'r', 2)	0.07	0
+C91Q2	N8979	-		0.0	0
+C91Q2	N8980	-		0.0	0
+C91Q2	N8999	-		0.0	0
+C91Q2	N9023	-		0.0	0
+C91Q2	N9024	-		0.0	0
+C91Q2	N9025	-		0.0	0
+C91Q2	N9043	-		0.0	0
+C91Q2	N9052	-		0.0	0
+C91Q2	N9056	-		0.0	0
+C91Q2	N9136	SKIP	another criterion already kills it	0	0
+C91Q2	N9138	SKIP	another criterion already kills it	0	0
+C91Q2	N9142	SKIP	another criterion already kills it	0	0
+C91Q2	N9152	SKIP	another criterion already kills it	0	0
+C91Q2	N9154	SKIP	another criterion already kills it	0	0
+C91Q2	N9159	SKIP	another criterion already kills it	0	0
+C91Q2	N9164	SKIP	another criterion already kills it	0	0
+C91Q2	N9167	-		0.0	0
+C91Q2	N9172	K	(('C73', 5), 'm', 3, 'g', (65,), 'r', 13)	0.04	0
+C91Q2	N9178	K	(('C73', 3), 'm', 3, 'g', (65,), 'r', 5)	0.05	0
+C91Q2	N9181	K	(('C73', 3), 'm', 3, 'g', (65,), 'r', 5)	0.05	0
+C91Q2	N9186	K	('C9', 'm', 3, 'g', (65,), 'r', 5)	0.01	0
+C91Q2	N9190	K	(('C73', 5), 'm', 3, 'g', (65,), 'r', 13)	0.05	0
+C91Q2	N9192	K	('C9', 'm', 3, 'g', (65,), 'r', 5)	0.02	0
+C91Q2	N9195	K	(('C73', 5), 'm', 3, 'g', (65,), 'r', 13)	0.06	0
+C91Q2	N9196	-		0.0	0
+C91Q2	N9200	-		0.0	0
+C91Q2	N9204	-		0.0	0
+C91Q2	N9209	SKIP	another criterion already kills it	0	0
+C91Q2	N9217	-		0.0	0
+C91Q2	N9222	-		0.0	0
+C91Q2	N9223	K	(('C73', 3), 'm', 3, 'g', (65,), 'r', 5)	0.09	0
+C91Q2	N9226	SKIP	another criterion already kills it	0	0
+C91Q2	N9227	K	('C9', 'm', 3, 'g', (65,), 'r', 5)	0.07	0
+C91Q2	N9229	-		0.0	0
+C91Q2	N9234	K	('C9', 'm', 3, 'g', (65,), 'r', 5)	0.11	0
+C91Q2	N9235	K	(('C73', 3), 'm', 3, 'g', (65,), 'r', 5)	0.12	0
+C91Q2	N9238	K	(('C73', 3), 'm', 3, 'g', (65,), 'r', 5)	0.14	0
+C91Q2	N9245	K	('C9', 'm', 3, 'g', (65,), 'r', 5)	0.17	0
+C91Q2	N9246	-		0.0	0
+C91Q2	N9247	K	('C9', 'm', 3, 'g', (65,), 'r', 13)	3.99	19
+C91Q2	N9250	K	(('C73', 5), 'm', 3, 'g', (65,), 'r', 5)	0.43	20
+C91Q2	N9255	K	('C9', 'm', 3, 'g', (65,), 'r', 5)	0.19	0
+C91Q2	N9274	-		0.0	0
+C91Q2	N9275	-		0.0	0
+C91Q2	N9278	-		0.0	0
+C91Q2	N9279	-		0.0	0
+C91Q2	N9301	SKIP	another criterion already kills it	0	0
+C91Q2	N9303	SKIP	another criterion already kills it	0	0
+C91Q2	N9305	SKIP	another criterion already kills it	0	0
+C91Q2	N9307	SKIP	another criterion already kills it	0	0
+C91Q2	N9309	SKIP	another criterion already kills it	0	0
+C91Q2	N9311	SKIP	another criterion already kills it	0	0
+C91Q2	N9313	-		0.0	0
+C91Q2	N9314	-		0.0	0
+C91Q2	N9315	-		0.0	0
+C91Q2	N9326	-		0.0	0
+C91Q2	N9327	-		0.0	0
+C91Q2	N9329	SKIP	another criterion already kills it	0	0
+C91Q2	N9331	SKIP	another criterion already kills it	0	0
+C91Q2	N9333	SKIP	another criterion already kills it	0	0
+C91Q2	N9335	SKIP	another criterion already kills it	0	0
+C91Q2	N9354	-		0.0	0
+C91Q2	N9355	-		0.0	0
+C91Q2	N9362	-		0.0	0
+C91Q2	N9363	-		0.0	0
+C91Q2	N9366	SKIP	another criterion already kills it	0	0
+C91Q2	N9367	SKIP	another criterion already kills it	0	0
+C91Q2	N9369	SKIP	another criterion already kills it	0	0
+C91Q2	N9370	SKIP	another criterion already kills it	0	0
+C91Q2	N9371	SKIP	another criterion already kills it	0	0
+C91Q2	N9379	-		0.0	0
+C91Q2	N9381	SKIP	another criterion already kills it	0	0
+C91Q2	N9383	SKIP	another criterion already kills it	0	0
+C91Q2	N9411	SKIP	another criterion already kills it	0	0
+C91Q2	N9415	-		0.0	0
+C91Q2	N9528	SKIP	another criterion already kills it	0	0
+C91Q2	N9529	SKIP	another criterion already kills it	0	0
+C91Q2	N9541	-		0.0	0
+C91Q2	N9543	-		0.0	0
+C91Q2	N9561	SKIP	another criterion already kills it	0	0
+C91Q2	N9573	SKIP	another criterion already kills it	0	0
+C91Q2	N9702	SKIP	another criterion already kills it	0	0
+C91Q2	N9704	SKIP	another criterion already kills it	0	0
+C91Q2	N9744	SKIP	another criterion already kills it	0	0
+C91Q2	N9746	SKIP	another criterion already kills it	0	0
+C91Q2	N9750	SKIP	another criterion already kills it	0	0
+C91Q2	N9752	SKIP	another criterion already kills it	0	0
+C91Q2	N9774	SKIP	another criterion already kills it	0	0
+C91Q2	N9776	SKIP	another criterion already kills it	0	0
+C91Q2	N9780	SKIP	another criterion already kills it	0	0
+C91Q2	N9782	SKIP	another criterion already kills it	0	0
+C91Q2	N9822	SKIP	another criterion already kills it	0	0
+C91Q2	N9824	SKIP	another criterion already kills it	0	0
+C91Q2	N9840	-		0.0	0
+C91Q2	N9841	-		0.0	0
+C91Q2	N9842	-		0.0	0
+C91Q2	N9858	-		0.0	0
+C91Q2	N9860	-		0.0	0
+C91Q2	N9864	-		0.0	0
+C91Q2	N9865	-		0.0	0
+C91Q2	N9866	-		0.0	0
+C91Q2	N9986	SKIP	another criterion already kills it	0	0
+C91Q2	N9987	SKIP	another criterion already kills it	0	0
+C91Q2	N9988	SKIP	another criterion already kills it	0	0
+C91Q2	N9997	SKIP	another criterion already kills it	0	0
+C91Q2	N9998	SKIP	another criterion already kills it	0	0
+C91Q2	N10002	SKIP	another criterion already kills it	0	0
+C91Q2	N10006	SKIP	another criterion already kills it	0	0
+C91Q2	N10011	SKIP	another criterion already kills it	0	0
+C91Q2	N10016	SKIP	another criterion already kills it	0	0
+C91Q2	N10020	SKIP	another criterion already kills it	0	0
+C91Q2	N10021	SKIP	another criterion already kills it	0	0
+C91S	N46376	TIMEOUT	over 60 s	60.06	32
+C91S	N46377	K	(('C73', 5), 'm', 3, 'g', (0, 0, 15))	1.48	31
+RuleT	N68669	TIMEOUT	over 60 s	60.05	93
+RuleT79	N68669	-		0.0	0
+C26halfOrb	N68669	-		0.0	0
+C91Q2	N10041	TIMEOUT	over 60 s	60.07	369
+C91S	N46379	TIMEOUT	over 60 s	60.12	61
+RuleT	N68675	TIMEOUT	over 60 s	60.12	90
+RuleT79	N68675	-		0.0	16
+C26halfOrb	N68675	-		0.0	0
+C91Q2	N10060	TIMEOUT	over 60 s	60.04	575
+C91S	N46381	TIMEOUT	over 60 s	60.1	50
+RuleT	N68702	TIMEOUT	over 60 s	60.1	93
+RuleT79	N68702	-		0.0	12
+C26halfOrb	N68702	-		0.0	0
+RuleT	N68721	-		0.0	0
+RuleT79	N68721	-		0.0	0
+C26halfOrb	N68721	-		0.0	0
+C91Q2	N10065	TIMEOUT	over 60 s	60.15	621
+C91Q2	N10124	SKIP	another criterion already kills it	0	0
+C91Q2	N10136	SKIP	another criterion already kills it	0	0
+C91Q2	N10138	SKIP	another criterion already kills it	0	0
+C91Q2	N10144	SKIP	another criterion already kills it	0	0
+C91Q2	N10174	SKIP	another criterion already kills it	0	0
+C91Q2	N10280	SKIP	another criterion already kills it	0	0
+C91Q2	N10281	SKIP	another criterion already kills it	0	0
+C91Q2	N10283	SKIP	another criterion already kills it	0	0
+C91Q2	N10284	SKIP	another criterion already kills it	0	0
+C91Q2	N10285	SKIP	another criterion already kills it	0	0
+C91Q2	N10287	SKIP	another criterion already kills it	0	0
+C91Q2	N10290	SKIP	another criterion already kills it	0	0
+C91Q2	N10291	SKIP	another criterion already kills it	0	0
+C91Q2	N10298	SKIP	another criterion already kills it	0	0
+C91Q2	N10299	SKIP	another criterion already kills it	0	0
+C91Q2	N10300	SKIP	another criterion already kills it	0	0
+C91Q2	N10302	SKIP	another criterion already kills it	0	0
+C91Q2	N10305	SKIP	another criterion already kills it	0	0
+C91Q2	N10306	SKIP	another criterion already kills it	0	0
+C91Q2	N10307	SKIP	another criterion already kills it	0	0
+C91Q2	N10308	SKIP	another criterion already kills it	0	0
+C91Q2	N10309	SKIP	another criterion already kills it	0	0
+C91Q2	N10310	SKIP	another criterion already kills it	0	0
+C91Q2	N10311	SKIP	another criterion already kills it	0	0
+C91Q2	N10312	SKIP	another criterion already kills it	0	0
+C91Q2	N10313	SKIP	another criterion already kills it	0	0
+C91Q2	N10318	SKIP	another criterion already kills it	0	0
+C91Q2	N10370	-		0.0	14
+C91Q2	N10371	SKIP	another criterion already kills it	0	0
+C91Q2	N10380	-		0.0	0
+C91S	N46382	TIMEOUT	over 60 s	60.05	50
+RuleT	N68743	TIMEOUT	over 60 s	60.0	74
+RuleT79	N68743	-		0.0	12
+C26halfOrb	N68743	-		0.0	0
+C91Q2	N10386	TIMEOUT	over 60 s	60.17	447
+C91Q2	N10398	-		0.0	13
+C91S	N46384	TIMEOUT	over 60 s	60.18	60
+RuleT	N68753	TIMEOUT	over 60 s	60.17	73
+RuleT79	N68753	-		0.0	12
+C26halfOrb	N68753	-		0.0	0
+C91Q2	N10414	TIMEOUT	over 60 s	60.12	353
+C91S	N46391	TIMEOUT	over 60 s	60.14	41
+C91S	N46392	K	('C9', 'm', 3, 'g', (0, 0, 15))	1.99	38
+RuleT	N68767	TIMEOUT	over 60 s	60.07	93
+RuleT79	N68767	-		0.0	14
+C26halfOrb	N68767	-		0.0	0
+RuleT	N68769	-		0.0	0
+RuleT79	N68769	-		0.0	0
+C26halfOrb	N68769	-		0.0	0
+C91Q2	N10424	TIMEOUT	over 60 s	60.03	421
+C91Q2	N10426	-		0.0	16
+C91S	N46394	TIMEOUT	over 60 s	60.07	73
+RuleT	N68794	TIMEOUT	over 60 s	60.07	88
+RuleT79	N68794	-		0.0	14
+C26halfOrb	N68794	-		0.0	0
+C91Q2	N10468	TIMEOUT	over 60 s	60.05	342
+C91Q2	N10484	-		0.0	16
+C91Q2	N10512	-		0.03	0
+C91Q2	N10514	SKIP	another criterion already kills it	0	0
+C91Q2	N10515	SKIP	another criterion already kills it	0	0
+C91Q2	N10516	SKIP	another criterion already kills it	0	0
+C91Q2	N10519	SKIP	another criterion already kills it	0	0
+C91Q2	N10520	SKIP	another criterion already kills it	0	0
+C91Q2	N10521	SKIP	another criterion already kills it	0	0
+C91Q2	N10524	SKIP	another criterion already kills it	0	0
+C91Q2	N10526	SKIP	another criterion already kills it	0	0
+C91Q2	N10529	SKIP	another criterion already kills it	0	0
+C91Q2	N10530	SKIP	another criterion already kills it	0	0
+C91Q2	N10531	SKIP	another criterion already kills it	0	0
+C91Q2	N10532	SKIP	another criterion already kills it	0	0
+C91Q2	N10544	SKIP	another criterion already kills it	0	0
+C91Q2	N10545	SKIP	another criterion already kills it	0	0
+C91Q2	N10546	SKIP	another criterion already kills it	0	0
+C91Q2	N10549	SKIP	another criterion already kills it	0	0
+C91Q2	N10550	SKIP	another criterion already kills it	0	0
+C91Q2	N10551	SKIP	another criterion already kills it	0	0
+C91Q2	N10624	SKIP	another criterion already kills it	0	0
+C91Q2	N10626	SKIP	another criterion already kills it	0	0
+C91Q2	N10629	SKIP	another criterion already kills it	0	0
+C91Q2	N10630	SKIP	another criterion already kills it	0	0
+C91Q2	N10631	SKIP	another criterion already kills it	0	0
+C91Q2	N10639	SKIP	another criterion already kills it	0	0
+C91Q2	N10640	SKIP	another criterion already kills it	0	0
+C91Q2	N10641	SKIP	another criterion already kills it	0	0
+C91Q2	N10644	SKIP	another criterion already kills it	0	0
+C91Q2	N10645	SKIP	another criterion already kills it	0	0
+C91Q2	N10646	SKIP	another criterion already kills it	0	0
+C91Q2	N10665	-		0.0	0
+C91Q2	N10679	SKIP	another criterion already kills it	0	0
+C91Q2	N10681	SKIP	another criterion already kills it	0	0
+C91Q2	N10699	SKIP	another criterion already kills it	0	0
+C91Q2	N10701	SKIP	another criterion already kills it	0	0
+C91S	N46397	-		52.52	61
+RuleT	N68797	TIMEOUT	over 60 s	60.06	93
+RuleT79	N68797	-		0.0	0
+C26halfOrb	N68797	-		0.0	0
+RuleT	N68801	-		0.0	0
+RuleT79	N68801	-		0.0	0
+C26halfOrb	N68801	-		0.0	0
+C91Q2	N10736	TIMEOUT	over 60 s	60.24	478
+C91S	N46398	-		59.46	140
+RuleT	N68813	TIMEOUT	over 60 s	60.03	94
+RuleT79	N68813	-		0.0	0
+C26halfOrb	N68813	-		0.0	0
+RuleT	N68824	-		0.0	0
+RuleT79	N68824	-		0.0	0
+C26halfOrb	N68824	-		0.0	0
+C91Q2	N10768	TIMEOUT	over 60 s	60.24	237
+C91Q2	N10804	K	(('C73', 5), 'm', 2, 'g', (105,), 'r', 3)	0.01	16
+C91Q2	N10809	K	(('C73', 5), 'm', 2, 'g', (105,), 'r', 3)	0.02	0
+C91Q2	N10814	-		0.0	0
+C91Q2	N10818	K	(('C73', 5), 'm', 2, 'g', (105,), 'r', 3)	0.03	0
+C91Q2	N10819	SKIP	another criterion already kills it	0	0
+C91Q2	N10829	SKIP	another criterion already kills it	0	0
+C91Q2	N10833	SKIP	another criterion already kills it	0	0
+C91Q2	N10836	SKIP	another criterion already kills it	0	0
+C91Q2	N10837	K	(('C73', 5), 'm', 2, 'g', (105,), 'r', 3)	0.13	0
+C91Q2	N10841	-		0.0	0
+C91Q2	N10937	-		0.0	0
+C91Q2	N10939	-		0.0	0
+C91Q2	N10945	-		0.0	0
+C91Q2	N10963	-		0.0	0
+C91Q2	N10973	-		0.0	0
+C91Q2	N10981	-		0.0	0
+C91Q2	N10985	-		0.0	0
+C91Q2	N10987	-		0.0	0
+C91Q2	N10991	-		0.0	0
+C91Q2	N10993	-		0.0	0
+C91Q2	N11005	-		0.0	0
+C91Q2	N11013	-		0.0	0
+C91S	N46399	-		56.14	61
+C91Q2	N11015	-		0.0	0
+C91Q2	N11097	SKIP	another criterion already kills it	0	0
+C91Q2	N11110	SKIP	another criterion already kills it	0	0
+C91Q2	N11124	SKIP	another criterion already kills it	0	0
+C91Q2	N11125	SKIP	another criterion already kills it	0	0
+C91Q2	N11128	SKIP	another criterion already kills it	0	0
+C91Q2	N11129	SKIP	another criterion already kills it	0	0
+C91Q2	N11137	SKIP	another criterion already kills it	0	0
+C91Q2	N11138	SKIP	another criterion already kills it	0	0
+C91Q2	N11139	SKIP	another criterion already kills it	0	0
+C91Q2	N11142	SKIP	another criterion already kills it	0	0
+C91Q2	N11144	SKIP	another criterion already kills it	0	0
+C91Q2	N11147	SKIP	another criterion already kills it	0	0
+C91Q2	N11150	SKIP	another criterion already kills it	0	0
+C91S	N46400	K	('C9', 'm', 3, 'g', (135,))	0.73	27
+C91S	N46403	-		0.0	0
+RuleT	N68829	TIMEOUT	over 60 s	60.0	98
+RuleT79	N68829	-		0.0	16
+C26halfOrb	N68829	-		0.0	0
+RuleT	N68831	-		0.0	0
+RuleT79	N68831	-		0.0	0
+C26halfOrb	N68831	-		0.0	0
+RuleT	N68842	-		0.0	0
+RuleT79	N68842	-		0.0	0
+C26halfOrb	N68842	-		0.0	0
+RuleT	N68843	-		0.0	0
+RuleT79	N68843	-		0.0	0
+C26halfOrb	N68843	-		0.0	0
+RuleT	N68844	-		0.0	0
+RuleT79	N68844	-		0.0	0
+C26halfOrb	N68844	-		0.0	0
+RuleT	N68845	-		0.0	0
+RuleT79	N68845	-		0.0	0
+C26halfOrb	N68845	-		0.0	0
+RuleT	N68856	-		0.0	0
+RuleT79	N68856	-		0.0	0
+C26halfOrb	N68856	-		0.0	0
+RuleT	N68857	-		0.0	0
+RuleT79	N68857	-		0.0	0
+C26halfOrb	N68857	-		0.0	0
+RuleT	N68971	K	('T', 'p', 2, 'r', 13, 't', 15, 'q', 2, 'M', 77, 'B', 19)	0.0	0
+RuleT79	N68971	SKIP	another criterion already kills it	0	0
+C26halfOrb	N68971	SKIP	another criterion already kills it	0	0
+RuleT	N68972	K	('T', 'p', 2, 'r', 13, 't', 3, 'q', 2, 'M', 66, 'B', 19)	0.07	0
+RuleT79	N68972	SKIP	another criterion already kills it	0	0
+C26halfOrb	N68972	SKIP	another criterion already kills it	0	0
+RuleT	N68974	-		0.0	0
+RuleT79	N68974	-		0.0	0
+C26halfOrb	N68974	-		0.0	0
+RuleT	N68976	-		0.0	0
+RuleT79	N68976	-		0.0	0
+C26halfOrb	N68976	-		0.0	0
+RuleT	N68977	K	('T', 'p', 3, 'r', 11, 't', 25, 'q', 1, 'M', 45, 'B', 30)	0.03	0
+RuleT79	N68977	SKIP	another criterion already kills it	0	0
+C26halfOrb	N68977	SKIP	another criterion already kills it	0	0
+C91Q2	N11179	TIMEOUT	over 60 s	60.0	555
+C91S	N46406	TIMEOUT	over 60 s	60.09	49
+RuleT	N68979	RAM	over 1024 MB	24.2	1035
+RuleT79	N68979	-		0.0	16
+C26halfOrb	N68979	-		0.0	0
+RuleT	N68980	RAM	over 1024 MB	23.33	1049
+RuleT79	N68980	-		0.0	0
+C26halfOrb	N68980	-		0.0	0
+RuleT	N68983	-		0.0	0
+RuleT79	N68983	-		0.0	0
+C26halfOrb	N68983	-		0.0	0
+RuleT	N68987	-		0.0	0
+RuleT79	N68987	-		0.0	0
+C26halfOrb	N68987	-		0.0	0
+RuleT	N68988	-		0.0	0
+RuleT79	N68988	-		0.0	0
+C26halfOrb	N68988	-		0.0	0
+RuleT	N68993	ERR	Capped('search over the node cap')	21.67	71
+RuleT79	N68993	-		0.0	0
+C26halfOrb	N68993	-		0.0	0
+C91Q2	N11188	TIMEOUT	over 60 s	60.02	654
+C91S	N46416	TIMEOUT	over 60 s	60.1	53
+RuleT	N68994	ERR	Capped('search over the node cap')	20.97	65
+RuleT79	N68994	-		0.0	0
+C26halfOrb	N68994	-		0.0	0
+RuleT	N68995	K	('T', 'p', 3, 'r', 5, 't', 4, 'q', 3, 'M', 14, 'B', 22)	0.04	0
+RuleT79	N68995	SKIP	another criterion already kills it	0	0
+C26halfOrb	N68995	SKIP	another criterion already kills it	0	0
+RuleT	N68997	-		0.0	0
+RuleT79	N68997	-		0.0	0
+C26halfOrb	N68997	-		0.0	0
+RuleT	N68998	-		0.0	0
+RuleT79	N68998	-		0.0	0
+C26halfOrb	N68998	-		0.0	0
+RuleT	N68999	-		0.0	0
+RuleT79	N68999	-		0.0	0
+C26halfOrb	N68999	-		0.0	0
+RuleT	N69001	K	('T', 'p', 3, 'r', 5, 't', 4, 'q', 3, 'M', 14, 'B', 22)	0.03	0
+RuleT79	N69001	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69001	SKIP	another criterion already kills it	0	0
+RuleT	N69003	-		0.0	0
+RuleT79	N69003	-		0.0	0
+C26halfOrb	N69003	-		0.0	0
+RuleT	N69004	-		0.0	0
+RuleT79	N69004	-		0.0	0
+C26halfOrb	N69004	-		0.0	0
+RuleT	N69005	K	('T', 'p', 3, 'r', 5, 't', 4, 'q', 3, 'M', 14, 'B', 22)	0.03	0
+RuleT79	N69005	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69005	SKIP	another criterion already kills it	0	0
+RuleT	N69009	-		0.0	0
+RuleT79	N69009	-		0.0	0
+C26halfOrb	N69009	-		0.0	0
+RuleT	N69010	-		0.0	0
+RuleT79	N69010	-		0.0	0
+C26halfOrb	N69010	-		0.0	0
+RuleT	N69011	K	('T', 'p', 3, 'r', 5, 't', 4, 'q', 3, 'M', 14, 'B', 22)	0.03	0
+RuleT79	N69011	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69011	SKIP	another criterion already kills it	0	0
+RuleT	N69025	-		0.0	0
+RuleT79	N69025	-		0.0	0
+C26halfOrb	N69025	-		0.0	0
+RuleT	N69026	-		0.0	0
+RuleT79	N69026	-		0.0	0
+C26halfOrb	N69026	-		0.0	0
+RuleT	N69031	K	('T', 'p', 3, 'r', 11, 't', 25, 'q', 1, 'M', 180, 'B', 30)	0.28	65
+RuleT79	N69031	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69031	SKIP	another criterion already kills it	0	0
+RuleT	N69037	-		0.0	0
+RuleT79	N69037	-		0.0	0
+C26halfOrb	N69037	-		0.0	0
+RuleT	N69038	-		0.0	0
+RuleT79	N69038	-		0.0	0
+C26halfOrb	N69038	-		0.0	0
+RuleT	N69039	K	('T', 'p', 3, 'r', 11, 't', 25, 'q', 1, 'M', 180, 'B', 30)	0.29	65
+RuleT79	N69039	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69039	SKIP	another criterion already kills it	0	0
+RuleT	N69055	K	('T', 'p', 3, 'r', 5, 't', 4, 'q', 3, 'M', 14, 'B', 22)	0.03	0
+RuleT79	N69055	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69055	SKIP	another criterion already kills it	0	0
+RuleT	N69065	K	('T', 'p', 3, 'r', 5, 't', 4, 'q', 3, 'M', 26, 'B', 22)	0.1	0
+RuleT79	N69065	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69065	SKIP	another criterion already kills it	0	0
+RuleT	N69068	-		0.0	0
+RuleT79	N69068	-		0.0	0
+C26halfOrb	N69068	-		0.0	0
+RuleT	N69069	ERR	Capped('search over the node cap')	24.52	65
+RuleT79	N69069	-		0.0	0
+C26halfOrb	N69069	-		0.0	0
+RuleT	N69071	K	('T', 'p', 3, 'r', 11, 't', 25, 'q', 1, 'M', 135, 'B', 30)	0.17	0
+RuleT79	N69071	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69071	SKIP	another criterion already kills it	0	0
+RuleT	N69073	K	('T', 'p', 3, 'r', 5, 't', 4, 'q', 3, 'M', 26, 'B', 22)	0.1	0
+RuleT79	N69073	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69073	SKIP	another criterion already kills it	0	0
+RuleT	N69075	-		0.0	0
+RuleT79	N69075	-		0.0	0
+C26halfOrb	N69075	-		0.0	0
+RuleT	N69076	-		0.0	0
+RuleT79	N69076	-		0.0	0
+C26halfOrb	N69076	-		0.0	0
+C91Q2	N11210	TIMEOUT	over 60 s	60.22	22
+C91Q2	N11266	-		0.0	0
+C91Q2	N11268	-		0.0	0
+C91Q2	N11271	-		0.0	0
+C91S	N46419	TIMEOUT	over 60 s	60.23	71
+C91Q2	N11347	-		0.0	0
+C91Q2	N11349	-		0.0	0
+C91Q2	N11352	-		0.0	0
+C91Q2	N11356	-		0.0	0
+C91Q2	N11358	-		0.0	0
+C91Q2	N11361	-		0.0	0
+C91Q2	N11410	-		0.0	0
+C91Q2	N11412	-		0.0	0
+C91Q2	N11415	-		0.0	0
+C91Q2	N11465	K	('C9', 'm', 2, 'g', (0, 0, 12), 'r', 2)	0.15	0
+C91Q2	N11466	K	('C9', 'm', 2, 'g', (0, 0, 6), 'r', 2)	0.13	0
+C91Q2	N11468	K	('C9', 'm', 2, 'g', (0, 0, 3), 'r', 3)	0.16	0
+C91Q2	N11473	-		0.0	0
+C91Q2	N11475	-		0.0	0
+C91Q2	N11478	-		0.0	0
+C91Q2	N11501	K	('C9', 'm', 2, 'g', (0, 0, 12), 'r', 2)	0.23	0
+C91Q2	N11502	K	('C9', 'm', 2, 'g', (0, 0, 6), 'r', 2)	0.22	0
+C91Q2	N11504	K	('C9', 'm', 2, 'g', (0, 0, 3), 'r', 3)	0.22	0
+RuleT	N69077	ERR	Capped('search over the node cap')	21.42	65
+RuleT79	N69077	-		0.0	0
+C26halfOrb	N69077	-		0.0	0
+RuleT	N69078	ERR	Capped('search over the node cap')	22.34	65
+RuleT79	N69078	-		0.0	0
+C26halfOrb	N69078	-		0.0	0
+RuleT	N69079	K	('T', 'p', 3, 'r', 5, 't', 4, 'q', 3, 'M', 14, 'B', 22)	0.03	0
+RuleT79	N69079	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69079	SKIP	another criterion already kills it	0	0
+RuleT	N69081	K	('T', 'p', 3, 'r', 5, 't', 4, 'q', 3, 'M', 26, 'B', 22)	0.14	0
+RuleT79	N69081	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69081	SKIP	another criterion already kills it	0	0
+C91S	N46421	TIMEOUT	over 60 s	60.17	50
+RuleT	N69083	ERR	Capped('search over the node cap')	20.43	65
+RuleT79	N69083	-		0.0	0
+C26halfOrb	N69083	-		0.0	0
+C91Q2	N11595	TIMEOUT	over 60 s	60.19	610
+C91S	N46431	-		0.0	0
+RuleT	N69084	ERR	Capped('search over the node cap')	20.92	65
+RuleT79	N69084	-		0.0	0
+C26halfOrb	N69084	-		0.0	0
+RuleT	N69085	K	('T', 'p', 3, 'r', 5, 't', 4, 'q', 3, 'M', 14, 'B', 22)	0.04	0
+RuleT79	N69085	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69085	SKIP	another criterion already kills it	0	0
+RuleT	N69087	-		0.0	0
+RuleT79	N69087	-		0.0	0
+C26halfOrb	N69087	-		0.0	0
+RuleT	N69088	-		0.0	0
+RuleT79	N69088	-		0.0	0
+C26halfOrb	N69088	-		0.0	0
+RuleT	N69089	ERR	Capped('search over the node cap')	23.39	65
+RuleT79	N69089	-		0.0	0
+C26halfOrb	N69089	-		0.0	0
+C91Q2	N11637	TIMEOUT	over 60 s	60.21	679
+C91S	N46441	TIMEOUT	over 60 s	60.31	51
+RuleT	N69090	ERR	Capped('search over the node cap')	20.09	65
+RuleT79	N69090	-		0.0	0
+C26halfOrb	N69090	-		0.0	0
+RuleT	N69095	-		0.0	0
+RuleT79	N69095	-		0.0	0
+C26halfOrb	N69095	-		0.0	0
+RuleT	N69096	-		0.0	0
+RuleT79	N69096	-		0.0	0
+C26halfOrb	N69096	-		0.0	0
+RuleT	N69098	-		0.0	0
+RuleT79	N69098	-		0.0	0
+C26halfOrb	N69098	-		0.0	0
+RuleT	N69105	K	('T', 'p', 3, 'r', 5, 't', 4, 'q', 3, 'M', 26, 'B', 22)	0.1	0
+RuleT79	N69105	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69105	SKIP	another criterion already kills it	0	0
+RuleT	N69107	-		0.0	0
+RuleT79	N69107	-		0.0	0
+C26halfOrb	N69107	-		0.0	0
+RuleT	N69108	-		0.0	0
+RuleT79	N69108	-		0.0	0
+C26halfOrb	N69108	-		0.0	0
+RuleT	N69111	ERR	Capped('search over the node cap')	21.73	65
+RuleT79	N69111	-		0.0	0
+C26halfOrb	N69111	-		0.0	0
+RuleT	N69112	ERR	Capped('search over the node cap')	23.19	65
+RuleT79	N69112	-		0.0	0
+C26halfOrb	N69112	-		0.0	0
+C91Q2	N11653	TIMEOUT	over 60 s	60.18	116
+C91S	N46444	TIMEOUT	over 60 s	60.22	94
+RuleT	N69113	ERR	Capped('search over the node cap')	32.95	65
+RuleT79	N69113	-		0.0	0
+C26halfOrb	N69113	-		0.0	0
+RuleT	N69118	-		0.0	0
+RuleT79	N69118	-		0.0	0
+C26halfOrb	N69118	-		0.0	0
+RuleT	N69121	K	('T', 'p', 3, 'r', 11, 't', 25, 'q', 1, 'M', 135, 'B', 30)	0.27	65
+RuleT79	N69121	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69121	SKIP	another criterion already kills it	0	0
+RuleT	N69123	ERR	Capped('search over the node cap')	25.32	65
+RuleT79	N69123	-		0.0	0
+C26halfOrb	N69123	-		0.0	0
+C91Q2	N11654	TIMEOUT	over 60 s	60.06	416
+C91S	N46447	TIMEOUT	over 60 s	60.08	67
+RuleT	N69124	ERR	Capped('search over the node cap')	29.73	65
+RuleT79	N69124	-		0.0	0
+C26halfOrb	N69124	-		0.0	0
+RuleT	N69127	-		0.0	0
+RuleT79	N69127	-		0.0	0
+C26halfOrb	N69127	-		0.0	0
+RuleT	N69128	-		0.0	0
+RuleT79	N69128	-		0.0	0
+C26halfOrb	N69128	-		0.0	0
+RuleT	N69129	K	('T', 'p', 3, 'r', 5, 't', 4, 'q', 3, 'M', 14, 'B', 22)	0.03	0
+RuleT79	N69129	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69129	SKIP	another criterion already kills it	0	0
+RuleT	N69132	-		0.0	0
+RuleT79	N69132	-		0.0	0
+C26halfOrb	N69132	-		0.0	0
+RuleT	N69140	-		0.0	0
+RuleT79	N69140	-		0.0	0
+C26halfOrb	N69140	-		0.0	0
+RuleT	N69142	-		0.0	0
+RuleT79	N69142	-		0.0	0
+C26halfOrb	N69142	-		0.0	0
+RuleT	N69143	K	('T', 'p', 3, 'r', 11, 't', 25, 'q', 1, 'M', 180, 'B', 30)	0.27	65
+RuleT79	N69143	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69143	SKIP	another criterion already kills it	0	0
+RuleT	N69153	K	('T', 'p', 3, 'r', 5, 't', 4, 'q', 3, 'M', 34, 'B', 22)	0.11	0
+RuleT79	N69153	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69153	SKIP	another criterion already kills it	0	0
+RuleT	N69155	K	('T', 'p', 3, 'r', 5, 't', 4, 'q', 3, 'M', 26, 'B', 22)	0.1	0
+RuleT79	N69155	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69155	SKIP	another criterion already kills it	0	0
+RuleT	N69159	ERR	Capped('search over the node cap')	14.48	65
+RuleT79	N69159	-		0.0	0
+C26halfOrb	N69159	-		0.0	0
+RuleT	N69162	-		0.0	0
+RuleT79	N69162	-		0.0	0
+C26halfOrb	N69162	-		0.0	0
+C91Q2	N11657	TIMEOUT	over 60 s	60.03	420
+C91S	N46448	TIMEOUT	over 60 s	60.09	169
+RuleT	N69163	ERR	Capped('search over the node cap')	18.02	65
+RuleT79	N69163	-		0.0	0
+C26halfOrb	N69163	-		0.0	0
+RuleT	N69167	K	('T', 'p', 3, 'r', 11, 't', 25, 'q', 1, 'M', 180, 'B', 30)	0.4	65
+RuleT79	N69167	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69167	SKIP	another criterion already kills it	0	0
+C91Q2	N11661	-		24.96	63
+C91Q2	N11668	SKIP	another criterion already kills it	0	0
+C91Q2	N11674	SKIP	another criterion already kills it	0	0
+C91Q2	N11677	SKIP	another criterion already kills it	0	0
+C91Q2	N11678	SKIP	another criterion already kills it	0	0
+C91Q2	N11679	SKIP	another criterion already kills it	0	0
+C91Q2	N11680	SKIP	another criterion already kills it	0	0
+C91Q2	N11683	SKIP	another criterion already kills it	0	0
+C91Q2	N11684	SKIP	another criterion already kills it	0	0
+C91Q2	N11692	SKIP	another criterion already kills it	0	0
+C91Q2	N11693	SKIP	another criterion already kills it	0	0
+C91Q2	N11700	SKIP	another criterion already kills it	0	0
+C91Q2	N11701	SKIP	another criterion already kills it	0	0
+C91Q2	N11707	SKIP	another criterion already kills it	0	0
+C91Q2	N11708	SKIP	another criterion already kills it	0	0
+C91Q2	N11827	SKIP	another criterion already kills it	0	0
+C91Q2	N11873	-		0.0	0
+C91Q2	N11883	SKIP	another criterion already kills it	0	0
+C91Q2	N11897	SKIP	another criterion already kills it	0	0
+RuleT	N69171	ERR	Capped('search over the node cap')	20.73	65
+RuleT79	N69171	-		0.0	0
+C26halfOrb	N69171	-		0.0	0
+RuleT	N69172	ERR	Capped('search over the node cap')	21.23	65
+RuleT79	N69172	-		0.0	0
+C26halfOrb	N69172	-		0.0	0
+RuleT	N69173	K	('T', 'p', 3, 'r', 5, 't', 4, 'q', 3, 'M', 34, 'B', 22)	0.12	0
+RuleT79	N69173	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69173	SKIP	another criterion already kills it	0	0
+RuleT	N69175	-		0.0	0
+RuleT79	N69175	-		0.0	0
+C26halfOrb	N69175	-		0.0	0
+RuleT	N69181	K	('T', 'p', 3, 'r', 5, 't', 4, 'q', 3, 'M', 34, 'B', 22)	0.12	0
+RuleT79	N69181	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69181	SKIP	another criterion already kills it	0	0
+RuleT	N69186	-		0.0	0
+RuleT79	N69186	-		0.0	0
+C26halfOrb	N69186	-		0.0	0
+RuleT	N69195	-		0.0	0
+RuleT79	N69195	-		0.0	0
+C26halfOrb	N69195	-		0.0	0
+C91S	N46449	TIMEOUT	over 60 s	60.03	67
+RuleT	N69197	ERR	Capped('search over the node cap')	14.61	65
+RuleT79	N69197	-		0.0	0
+C26halfOrb	N69197	-		0.0	0
+RuleT	N69201	K	('T', 'p', 3, 'r', 5, 't', 4, 'q', 3, 'M', 34, 'B', 22)	0.11	0
+RuleT79	N69201	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69201	SKIP	another criterion already kills it	0	0
+RuleT	N69207	K	('T', 'p', 3, 'r', 5, 't', 4, 'q', 3, 'M', 26, 'B', 22)	0.12	0
+RuleT79	N69207	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69207	SKIP	another criterion already kills it	0	0
+RuleT	N69210	-		0.0	0
+RuleT79	N69210	-		0.0	0
+C26halfOrb	N69210	-		0.0	0
+RuleT	N69211	-		0.0	0
+RuleT79	N69211	-		0.0	0
+C26halfOrb	N69211	-		0.0	0
+C91S	N46450	K	('C9', 'm', 9, 'g', (45,))	5.54	64
+C91Q2	N11905	TIMEOUT	over 60 s	60.03	602
+RuleT	N69215	ERR	Capped('search over the node cap')	26.51	65
+RuleT79	N69215	-		0.0	0
+C26halfOrb	N69215	-		0.0	0
+RuleT	N69216	ERR	Capped('search over the node cap')	27.37	65
+RuleT79	N69216	-		0.0	0
+C26halfOrb	N69216	-		0.0	0
+RuleT	N69220	-		0.05	0
+RuleT79	N69220	-		0.0	0
+C26halfOrb	N69220	-		0.0	0
+RuleT	N69227	-		0.0	0
+RuleT79	N69227	-		0.0	0
+C26halfOrb	N69227	-		0.0	0
+RuleT	N69239	K	('T', 'p', 3, 'r', 5, 't', 4, 'q', 3, 'M', 26, 'B', 22)	0.1	0
+RuleT79	N69239	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69239	SKIP	another criterion already kills it	0	0
+RuleT	N69246	-		0.02	0
+RuleT79	N69246	-		0.0	0
+C26halfOrb	N69246	-		0.0	0
+C91S	N46451	TIMEOUT	over 60 s	60.1	57
+C91S	N46456	SKIP	another criterion already kills it	0	0
+C91Q2	N11910	TIMEOUT	over 60 s	60.04	444
+C91S	N46467	-		14.24	24
+C91S	N46468	K	('C9', 'm', 3, 'g', (0, 45))	0.11	0
+RuleT	N69257	RAM	over 1024 MB	25.96	1026
+RuleT79	N69257	-		0.0	14
+C26halfOrb	N69257	-		0.0	0
+C91S	N46469	-		10.06	27
+RuleT	N69258	RAM	over 1024 MB	27.63	1029
+RuleT79	N69258	-		0.0	14
+C26halfOrb	N69258	-		0.0	0
+RuleT	N69269	K	('T', 'p', 3, 'r', 5, 't', 4, 'q', 3, 'M', 34, 'B', 22)	0.12	0
+RuleT79	N69269	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69269	SKIP	another criterion already kills it	0	0
+RuleT	N69272	-		0.0	0
+RuleT79	N69272	-		0.0	0
+C26halfOrb	N69272	-		0.0	0
+RuleT	N69277	-		0.0	0
+RuleT79	N69277	-		0.0	0
+C26halfOrb	N69277	-		0.0	0
+C91Q2	N11960	TIMEOUT	over 60 s	60.08	326
+RuleT	N69283	ERR	Capped('search over the node cap')	24.0	71
+RuleT79	N69283	-		0.0	0
+C26halfOrb	N69283	-		0.0	0
+RuleT	N69291	-		0.0	0
+RuleT79	N69291	-		0.0	0
+C26halfOrb	N69291	-		0.0	0
+RuleT	N69292	-		0.0	0
+RuleT79	N69292	-		0.0	0
+C26halfOrb	N69292	-		0.0	0
+RuleT	N69293	-		0.0	0
+RuleT79	N69293	-		0.0	0
+C26halfOrb	N69293	-		0.0	0
+RuleT	N69294	-		0.0	0
+RuleT79	N69294	-		0.0	0
+C26halfOrb	N69294	-		0.0	0
+C91S	N46471	TIMEOUT	over 60 s	60.04	59
+RuleT	N69297	ERR	Capped('search over the node cap')	24.18	65
+RuleT79	N69297	-		0.0	0
+C26halfOrb	N69297	-		0.0	0
+C91S	N46474	-		43.78	60
+C91Q2	N11967	TIMEOUT	over 60 s	60.03	429
+RuleT	N69298	ERR	Capped('search over the node cap')	24.29	65
+RuleT79	N69298	-		0.0	0
+C26halfOrb	N69298	-		0.0	0
+RuleT	N69301	-		0.0	0
+RuleT79	N69301	-		0.0	0
+C26halfOrb	N69301	-		0.0	0
+RuleT	N69303	-		0.0	0
+RuleT79	N69303	-		0.0	0
+C26halfOrb	N69303	-		0.0	0
+RuleT	N69304	-		0.0	0
+RuleT79	N69304	-		0.0	0
+C26halfOrb	N69304	-		0.0	0
+RuleT	N69307	RAM	over 1024 MB	26.1	1040
+RuleT79	N69307	-		0.0	0
+C26halfOrb	N69307	-		0.0	0
+RuleT	N69308	RAM	over 1024 MB	24.59	1040
+RuleT79	N69308	-		0.0	16
+C26halfOrb	N69308	-		0.0	0
+RuleT	N69311	-		0.0	0
+RuleT79	N69311	-		0.0	0
+C26halfOrb	N69311	-		0.0	0
+RuleT	N69319	K	('T', 'p', 3, 'r', 5, 't', 4, 'q', 3, 'M', 34, 'B', 22)	0.12	0
+RuleT79	N69319	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69319	SKIP	another criterion already kills it	0	0
+RuleT	N69323	-		0.0	0
+RuleT79	N69323	-		0.0	0
+C26halfOrb	N69323	-		0.0	0
+RuleT	N69324	-		0.0	0
+RuleT79	N69324	-		0.0	0
+C26halfOrb	N69324	-		0.0	0
+C91Q2	N11973	K	('C9', 'm', 13, 'g', (17,), 'r', 17)	58.7	95
+RuleT	N69327	K	('T', 'p', 3, 'r', 5, 't', 4, 'q', 3, 'M', 26, 'B', 22)	0.11	0
+RuleT79	N69327	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69327	SKIP	another criterion already kills it	0	0
+RuleT	N69329	K	('T', 'p', 3, 'r', 5, 't', 4, 'q', 3, 'M', 14, 'B', 22)	0.03	0
+RuleT79	N69329	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69329	SKIP	another criterion already kills it	0	0
+C91S	N46486	TIMEOUT	over 60 s	60.01	29
+C91Q2	N11985	K	(('C73', 13), 'm', 13, 'g', (17,), 'r', 17)	0.96	30
+RuleT	N69336	-		1.25	69
+RuleT79	N69336	-		0.0	0
+C26halfOrb	N69336	-		0.0	0
+RuleT	N69340	-		0.0	0
+RuleT79	N69340	-		0.0	0
+C26halfOrb	N69340	-		0.0	0
+RuleT	N69347	-		0.0	0
+RuleT79	N69347	-		0.0	0
+C26halfOrb	N69347	-		0.0	0
+RuleT	N69348	-		0.0	0
+RuleT79	N69348	-		0.0	0
+C26halfOrb	N69348	-		0.0	0
+RuleT	N69349	K	('T', 'p', 3, 'r', 11, 't', 25, 'q', 1, 'M', 405, 'B', 30)	2.26	65
+RuleT79	N69349	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69349	SKIP	another criterion already kills it	0	0
+RuleT	N69357	-		0.0	0
+RuleT79	N69357	-		0.0	0
+C26halfOrb	N69357	-		0.0	0
+RuleT	N69358	-		0.0	0
+RuleT79	N69358	-		0.0	0
+C26halfOrb	N69358	-		0.0	0
+RuleT	N69361	K	('T', 'p', 3, 'r', 5, 't', 4, 'q', 3, 'M', 34, 'B', 22)	0.14	0
+RuleT79	N69361	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69361	SKIP	another criterion already kills it	0	0
+RuleT	N69364	-		0.0	0
+RuleT79	N69364	-		0.0	0
+C26halfOrb	N69364	-		0.0	0
+RuleT	N69371	RAM	over 1024 MB	25.12	1028
+RuleT79	N69371	-		0.0	13
+C26halfOrb	N69371	-		0.0	0
+RuleT	N69372	RAM	over 1024 MB	24.35	1037
+RuleT79	N69372	-		0.0	12
+C26halfOrb	N69372	-		0.0	0
+C91S	N46487	TIMEOUT	over 60 s	60.09	56
+RuleT	N69373	-		0.0	0
+C91Q2	N11989	TIMEOUT	over 60 s	60.12	574
+RuleT79	N69373	-		0.0	0
+C26halfOrb	N69373	-		0.0	0
+RuleT	N69375	-		0.0	0
+C91Q2	N12013	-		0.0	13
+RuleT79	N69375	-		0.0	0
+C26halfOrb	N69375	-		0.0	0
+RuleT	N69376	-		0.0	0
+RuleT79	N69376	-		0.0	0
+C26halfOrb	N69376	-		0.0	0
+RuleT	N69379	K	('T', 'p', 3, 'r', 11, 't', 25, 'q', 1, 'M', 45, 'B', 30)	0.04	0
+RuleT79	N69379	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69379	SKIP	another criterion already kills it	0	0
+RuleT	N69392	-		0.0	0
+RuleT79	N69392	-		0.0	0
+C26halfOrb	N69392	-		0.0	0
+RuleT	N69395	K	('T', 'p', 3, 'r', 5, 't', 4, 'q', 3, 'M', 14, 'B', 22)	0.04	0
+RuleT79	N69395	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69395	SKIP	another criterion already kills it	0	0
+RuleT	N69401	-		0.0	0
+RuleT79	N69401	-		0.0	0
+C26halfOrb	N69401	-		0.0	0
+RuleT	N69405	K	('T', 'p', 3, 'r', 5, 't', 4, 'q', 3, 'M', 14, 'B', 22)	0.04	0
+RuleT79	N69405	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69405	SKIP	another criterion already kills it	0	0
+RuleT	N69417	-		0.0	0
+RuleT79	N69417	-		0.0	0
+C26halfOrb	N69417	-		0.0	0
+RuleT	N69421	-		0.0	0
+RuleT79	N69421	-		0.0	0
+C26halfOrb	N69421	-		0.0	0
+RuleT	N69425	ERR	Capped('search over the node cap')	28.17	69
+RuleT79	N69425	-		0.0	0
+C26halfOrb	N69425	-		0.0	0
+RuleT	N69435	-		0.0	0
+RuleT79	N69435	-		0.0	0
+C26halfOrb	N69435	-		0.0	0
+RuleT	N69437	-		0.0	0
+RuleT79	N69437	-		0.0	0
+C26halfOrb	N69437	-		0.0	0
+RuleT	N69439	K	('T', 'p', 3, 'r', 5, 't', 4, 'q', 3, 'M', 26, 'B', 22)	0.12	0
+RuleT79	N69439	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69439	SKIP	another criterion already kills it	0	0
+RuleT	N69441	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 32, 'B', 16)	0.0	0
+RuleT79	N69441	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69441	SKIP	another criterion already kills it	0	0
+RuleT	N69444	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 32, 'B', 16)	0.0	0
+RuleT79	N69444	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69444	SKIP	another criterion already kills it	0	0
+RuleT	N69461	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 112, 'B', 16)	0.0	0
+RuleT79	N69461	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69461	SKIP	another criterion already kills it	0	0
+RuleT	N69464	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 112, 'B', 16)	0.0	0
+RuleT79	N69464	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69464	SKIP	another criterion already kills it	0	0
+RuleT	N69476	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 132, 'B', 16)	0.0	0
+RuleT79	N69476	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69476	SKIP	another criterion already kills it	0	0
+RuleT	N69479	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 132, 'B', 16)	0.0	0
+RuleT79	N69479	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69479	SKIP	another criterion already kills it	0	0
+RuleT	N69480	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 132, 'B', 16)	0.0	0
+RuleT79	N69480	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69480	SKIP	another criterion already kills it	0	0
+RuleT	N69481	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 128, 'B', 16)	0.0	0
+RuleT79	N69481	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69481	SKIP	another criterion already kills it	0	0
+RuleT	N69484	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 128, 'B', 16)	0.0	0
+RuleT79	N69484	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69484	SKIP	another criterion already kills it	0	0
+RuleT	N69485	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 128, 'B', 16)	0.0	0
+RuleT79	N69485	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69485	SKIP	another criterion already kills it	0	0
+RuleT	N69491	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 132, 'B', 16)	0.04	0
+RuleT79	N69491	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69491	SKIP	another criterion already kills it	0	0
+RuleT	N69494	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 132, 'B', 16)	0.0	0
+RuleT79	N69494	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69494	SKIP	another criterion already kills it	0	0
+RuleT	N69495	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 132, 'B', 16)	0.0	0
+RuleT79	N69495	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69495	SKIP	another criterion already kills it	0	0
+RuleT	N69496	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 164, 'B', 16)	13.17	65
+RuleT79	N69496	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69496	SKIP	another criterion already kills it	0	0
+C91S	N46489	TIMEOUT	over 60 s	60.14	59
+C91Q2	N12024	TIMEOUT	over 60 s	60.08	329
+C91Q2	N12035	SKIP	another criterion already kills it	0	0
+C91Q2	N12202	-		0.0	16
+C91Q2	N12223	-		0.0	0
+C91Q2	N12224	SKIP	another criterion already kills it	0	0
+C91Q2	N12238	SKIP	another criterion already kills it	0	0
+C91Q2	N12243	SKIP	another criterion already kills it	0	0
+C91Q2	N12286	-		0.0	0
+C91Q2	N12294	SKIP	another criterion already kills it	0	0
+C91Q2	N12299	SKIP	another criterion already kills it	0	0
+C91Q2	N12301	SKIP	another criterion already kills it	0	0
+C91Q2	N12406	SKIP	another criterion already kills it	0	0
+C91Q2	N12448	SKIP	another criterion already kills it	0	0
+C91Q2	N12453	SKIP	another criterion already kills it	0	0
+C91Q2	N12467	SKIP	another criterion already kills it	0	0
+C91Q2	N12469	SKIP	another criterion already kills it	0	0
+C91Q2	N12491	-		0.0	0
+C91Q2	N12493	-		0.0	0
+C91Q2	N12532	K	('C9', 'm', 3, 'g', (0, 15), 'r', 3)	0.02	0
+C91Q2	N12533	K	('C9', 'm', 3, 'g', (0, 5), 'r', 5)	0.02	0
+C91Q2	N12539	-		0.0	0
+C91Q2	N12541	-		0.0	0
+C91Q2	N12552	K	('C9', 'm', 3, 'g', (0, 15), 'r', 3)	0.02	0
+C91Q2	N12559	SKIP	another criterion already kills it	0	0
+C91Q2	N12561	SKIP	another criterion already kills it	0	0
+C91Q2	N12576	K	('C9', 'm', 3, 'g', (0, 15), 'r', 3)	0.03	0
+C91Q2	N12577	K	('C9', 'm', 3, 'g', (0, 5), 'r', 5)	0.04	0
+C91Q2	N12579	SKIP	another criterion already kills it	0	0
+C91Q2	N12581	SKIP	another criterion already kills it	0	0
+C91Q2	N12587	-		0.0	0
+C91Q2	N12589	-		0.0	0
+C91Q2	N12627	SKIP	another criterion already kills it	0	0
+C91Q2	N12629	SKIP	another criterion already kills it	0	0
+C91Q2	N12655	-		0.0	0
+C91Q2	N12657	-		0.0	0
+C91Q2	N12671	K	('C9', 'm', 3, 'g', (0, 25), 'r', 5)	0.56	19
+RuleT	N69499	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 164, 'B', 16)	13.24	65
+C91Q2	N12673	K	('C9', 'm', 3, 'g', (0, 5), 'r', 5)	0.45	17
+RuleT79	N69499	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69499	SKIP	another criterion already kills it	0	0
+RuleT	N69501	-		0.0	0
+C91Q2	N12675	-		0.0	0
+RuleT79	N69501	-		0.0	0
+C91Q2	N12677	-		0.0	0
+C26halfOrb	N69501	-		0.0	0
+C91Q2	N12693	K	('C9', 'm', 3, 'g', (0, 5), 'r', 5)	0.21	0
+RuleT	N69504	-		0.0	0
+RuleT79	N69504	-		0.0	0
+C26halfOrb	N69504	-		0.0	0
+RuleT	N69506	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 112, 'B', 16)	0.0	0
+C91Q2	N12727	K	('C9', 'm', 3, 'g', (0, 25), 'r', 5)	0.97	22
+RuleT79	N69506	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69506	SKIP	another criterion already kills it	0	0
+RuleT	N69509	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 112, 'B', 16)	0.0	0
+RuleT79	N69509	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69509	SKIP	another criterion already kills it	0	0
+C91Q2	N12729	K	('C9', 'm', 3, 'g', (0, 5), 'r', 5)	1.21	21
+C91Q2	N12731	SKIP	another criterion already kills it	0	0
+C91Q2	N12733	SKIP	another criterion already kills it	0	0
+RuleT	N69516	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 164, 'B', 16)	18.68	65
+RuleT79	N69516	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69516	SKIP	another criterion already kills it	0	0
+RuleT	N69519	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 164, 'B', 16)	15.6	65
+RuleT79	N69519	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69519	SKIP	another criterion already kills it	0	0
+C91Q2	N12748	-		46.76	29
+RuleT	N69520	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 164, 'B', 16)	14.87	65
+RuleT79	N69520	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69520	SKIP	another criterion already kills it	0	0
+RuleT	N69526	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 132, 'B', 16)	0.0	0
+RuleT79	N69526	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69526	SKIP	another criterion already kills it	0	0
+RuleT	N69529	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 132, 'B', 16)	0.0	0
+RuleT79	N69529	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69529	SKIP	another criterion already kills it	0	0
+RuleT	N69531	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 128, 'B', 16)	0.0	0
+RuleT79	N69531	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69531	SKIP	another criterion already kills it	0	0
+C91S	N46491	TIMEOUT	over 60 s	60.18	60
+RuleT	N69541	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 164, 'B', 16)	13.52	65
+RuleT79	N69541	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69541	SKIP	another criterion already kills it	0	0
+RuleT	N69544	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 164, 'B', 16)	16.32	65
+RuleT79	N69544	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69544	SKIP	another criterion already kills it	0	0
+RuleT	N69546	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 132, 'B', 16)	0.0	0
+RuleT79	N69546	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69546	SKIP	another criterion already kills it	0	0
+RuleT	N69549	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 132, 'B', 16)	0.0	0
+RuleT79	N69549	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69549	SKIP	another criterion already kills it	0	0
+C91Q2	N12749	-		42.46	25
+C91Q2	N12753	K	('C9', 'm', 3, 'g', (0, 5), 'r', 5)	0.63	20
+RuleT	N69571	ERR	Capped('search over the node cap')	23.31	65
+RuleT79	N69571	-		0.0	0
+C26halfOrb	N69571	-		0.0	0
+C91S	N46494	TIMEOUT	over 60 s	60.08	64
+RuleT	N69574	ERR	Capped('search over the node cap')	22.47	66
+RuleT79	N69574	-		0.0	0
+C26halfOrb	N69574	-		0.0	0
+RuleT	N69581	-		0.0	0
+RuleT79	N69581	-		0.0	0
+C26halfOrb	N69581	-		0.0	0
+RuleT	N69584	-		0.0	0
+RuleT79	N69584	-		0.0	0
+C26halfOrb	N69584	-		0.0	0
+C91Q2	N12761	-		41.71	24
+C91Q2	N12779	SKIP	another criterion already kills it	0	0
+C91Q2	N12786	SKIP	another criterion already kills it	0	0
+C91Q2	N12787	SKIP	another criterion already kills it	0	0
+C91Q2	N12788	SKIP	another criterion already kills it	0	0
+C91Q2	N12812	SKIP	another criterion already kills it	0	0
+C91Q2	N12818	SKIP	another criterion already kills it	0	0
+C91Q2	N12819	SKIP	another criterion already kills it	0	0
+C91Q2	N12936	-		0.0	0
+C91Q2	N12937	-		0.0	0
+C91Q2	N12940	-		0.0	0
+C91Q2	N12982	SKIP	another criterion already kills it	0	0
+C91Q2	N12986	-		0.0	0
+C91Q2	N12987	-		0.0	0
+C91Q2	N13146	K	(('C73', 23), 'm', 2, 'g', (115,), 'r', 5)	0.36	19
+C91Q2	N13159	SKIP	another criterion already kills it	0	0
+C91Q2	N13165	SKIP	another criterion already kills it	0	0
+C91Q2	N13166	-		0.0	0
+C91Q2	N13168	SKIP	another criterion already kills it	0	0
+RuleT	N69596	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 164, 'B', 16)	17.61	66
+RuleT79	N69596	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69596	SKIP	another criterion already kills it	0	0
+RuleT	N69599	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 164, 'B', 16)	17.86	66
+RuleT79	N69599	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69599	SKIP	another criterion already kills it	0	0
+C91Q2	N13169	K	(('C73', 11), 'm', 3, 'g', (77,), 'r', 11)	28.95	225
+C91Q2	N13178	K	(('C73', 7), 'm', 3, 'g', (77,), 'r', 7)	1.76	23
+C91S	N46496	TIMEOUT	over 60 s	60.07	59
+RuleT	N69600	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 164, 'B', 16)	15.99	66
+RuleT79	N69600	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69600	SKIP	another criterion already kills it	0	0
+RuleT	N69611	-		0.0	0
+RuleT79	N69611	-		0.0	0
+C26halfOrb	N69611	-		0.0	0
+RuleT	N69612	-		0.0	0
+RuleT79	N69612	-		0.0	0
+C26halfOrb	N69612	-		0.0	0
+RuleT	N69613	-		0.0	0
+RuleT79	N69613	-		0.0	0
+C26halfOrb	N69613	-		0.0	0
+RuleT	N69614	-		0.0	0
+RuleT79	N69614	-		0.0	0
+C26halfOrb	N69614	-		0.0	0
+RuleT	N69615	-		0.0	0
+RuleT79	N69615	-		0.0	0
+C26halfOrb	N69615	-		0.0	0
+RuleT	N69641	ERR	Capped('search over the node cap')	23.93	66
+RuleT79	N69641	-		0.0	0
+C26halfOrb	N69641	-		0.0	0
+RuleT	N69644	ERR	Capped('search over the node cap')	24.43	66
+RuleT79	N69644	-		0.0	0
+C26halfOrb	N69644	-		0.0	0
+C91Q2	N13183	TIMEOUT	over 60 s	60.08	288
+C91Q2	N13188	SKIP	another criterion already kills it	0	0
+C91Q2	N13197	SKIP	another criterion already kills it	0	0
+C91S	N46497	TIMEOUT	over 60 s	60.13	58
+C91Q2	N13198	K	(('C73', 7), 'm', 3, 'g', (77,), 'r', 7)	5.07	20
+C91Q2	N13200	K	('C9', 'm', 3, 'g', (77,), 'r', 7)	8.01	34
+C91Q2	N13201	SKIP	another criterion already kills it	0	0
+C91Q2	N13202	K	(('C73', 7), 'm', 3, 'g', (77,), 'r', 7)	5.48	23
+RuleT	N69676	ERR	Capped('search over the node cap')	21.36	66
+RuleT79	N69676	-		0.0	0
+C26halfOrb	N69676	-		0.0	0
+C91Q2	N13203	K	('C9', 'm', 3, 'g', (77,), 'r', 7)	10.27	34
+C91Q2	N13204	SKIP	another criterion already kills it	0	0
+RuleT	N69679	ERR	Capped('search over the node cap')	16.6	66
+RuleT79	N69679	-		0.0	0
+C26halfOrb	N69679	-		0.0	0
+RuleT	N69691	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 132, 'B', 16)	0.0	0
+RuleT79	N69691	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69691	SKIP	another criterion already kills it	0	0
+RuleT	N69694	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 132, 'B', 16)	0.0	0
+RuleT79	N69694	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69694	SKIP	another criterion already kills it	0	0
+RuleT	N69701	-		0.0	0
+RuleT79	N69701	-		0.0	0
+C26halfOrb	N69701	-		0.0	0
+RuleT	N69704	-		0.0	0
+RuleT79	N69704	-		0.0	0
+C26halfOrb	N69704	-		0.0	0
+RuleT	N69706	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 164, 'B', 16)	13.8	66
+RuleT79	N69706	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69706	SKIP	another criterion already kills it	0	0
+C91S	N46499	TIMEOUT	over 60 s	60.07	70
+C91S	N46503	-		0.0	0
+RuleT	N69709	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 164, 'B', 16)	13.16	66
+RuleT79	N69709	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69709	SKIP	another criterion already kills it	0	0
+RuleT	N69710	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 164, 'B', 16)	13.93	66
+RuleT79	N69710	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69710	SKIP	another criterion already kills it	0	0
+RuleT	N69711	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 128, 'B', 16)	0.0	0
+RuleT79	N69711	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69711	SKIP	another criterion already kills it	0	0
+RuleT	N69718	-		0.0	0
+RuleT79	N69718	-		0.0	0
+C26halfOrb	N69718	-		0.0	0
+RuleT	N69741	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 112, 'B', 16)	0.0	0
+RuleT79	N69741	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69741	SKIP	another criterion already kills it	0	0
+RuleT	N69744	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 112, 'B', 16)	0.0	0
+RuleT79	N69744	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69744	SKIP	another criterion already kills it	0	0
+RuleT	N69751	-		0.0	0
+RuleT79	N69751	-		0.0	0
+C26halfOrb	N69751	-		0.0	0
+RuleT	N69754	-		0.0	0
+RuleT79	N69754	-		0.0	0
+C26halfOrb	N69754	-		0.0	0
+RuleT	N69756	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 132, 'B', 16)	0.0	0
+RuleT79	N69756	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69756	SKIP	another criterion already kills it	0	0
+RuleT	N69759	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 132, 'B', 16)	0.0	0
+RuleT79	N69759	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69759	SKIP	another criterion already kills it	0	0
+RuleT	N69793	-		0.0	0
+RuleT79	N69793	-		0.0	0
+C26halfOrb	N69793	-		0.0	0
+RuleT	N69821	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 388, 'B', 16)	0.0	0
+RuleT79	N69821	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69821	SKIP	another criterion already kills it	0	0
+RuleT	N69824	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 388, 'B', 16)	0.0	0
+RuleT79	N69824	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69824	SKIP	another criterion already kills it	0	0
+RuleT	N69826	ERR	Capped('search over the node cap')	20.17	66
+RuleT79	N69826	-		0.0	0
+C26halfOrb	N69826	-		0.0	0
+C91Q2	N13206	TIMEOUT	over 60 s	60.07	219
+C91Q2	N13207	SKIP	another criterion already kills it	0	0
+C91Q2	N13208	SKIP	another criterion already kills it	0	0
+C91Q2	N13209	SKIP	another criterion already kills it	0	0
+C91S	N46512	TIMEOUT	over 60 s	60.11	59
+C91Q2	N13211	K	('C9', 'm', 3, 'g', (77,), 'r', 7)	10.57	34
+C91Q2	N13214	SKIP	another criterion already kills it	0	0
+RuleT	N69829	ERR	Capped('search over the node cap')	17.02	66
+RuleT79	N69829	-		0.0	0
+C26halfOrb	N69829	-		0.0	0
+RuleT	N69831	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 164, 'B', 16)	12.76	66
+RuleT79	N69831	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69831	SKIP	another criterion already kills it	0	0
+RuleT	N69834	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 164, 'B', 16)	13.27	66
+RuleT79	N69834	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69834	SKIP	another criterion already kills it	0	0
+RuleT	N69841	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 388, 'B', 16)	0.0	0
+RuleT79	N69841	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69841	SKIP	another criterion already kills it	0	0
+RuleT	N69844	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 388, 'B', 16)	0.0	0
+RuleT79	N69844	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69844	SKIP	another criterion already kills it	0	0
+RuleT	N69845	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 388, 'B', 16)	0.0	0
+RuleT79	N69845	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69845	SKIP	another criterion already kills it	0	0
+RuleT	N69848	-		0.0	0
+RuleT79	N69848	-		0.0	0
+C26halfOrb	N69848	-		0.0	0
+RuleT	N69851	-		0.0	0
+RuleT79	N69851	-		0.0	0
+C26halfOrb	N69851	-		0.0	0
+RuleT	N69854	-		0.0	0
+RuleT79	N69854	-		0.0	0
+C26halfOrb	N69854	-		0.0	0
+RuleT	N69891	ERR	Capped('search over the node cap')	25.48	66
+RuleT79	N69891	-		0.0	0
+C26halfOrb	N69891	-		0.0	0
+C91S	N46513	TIMEOUT	over 60 s	60.06	64
+C91Q2	N13217	TIMEOUT	over 60 s	60.03	262
+C91Q2	N13219	-		0.0	0
+C91Q2	N13222	SKIP	another criterion already kills it	0	0
+C91Q2	N13229	SKIP	another criterion already kills it	0	0
+C91Q2	N13233	SKIP	another criterion already kills it	0	0
+C91Q2	N13234	-		0.0	0
+C91Q2	N13237	SKIP	another criterion already kills it	0	0
+C91Q2	N13254	-		0.0	0
+C91Q2	N13255	SKIP	another criterion already kills it	0	0
+C91Q2	N13257	SKIP	another criterion already kills it	0	0
+RuleT	N69894	ERR	Capped('search over the node cap')	21.83	66
+RuleT79	N69894	-		0.0	0
+C26halfOrb	N69894	-		0.0	0
+RuleT	N69926	-		0.0	0
+RuleT79	N69926	-		0.0	0
+C26halfOrb	N69926	-		0.0	0
+RuleT	N69927	-		0.0	0
+RuleT79	N69927	-		0.0	0
+C26halfOrb	N69927	-		0.0	0
+RuleT	N69928	-		0.0	0
+RuleT79	N69928	-		0.0	0
+C26halfOrb	N69928	-		0.0	0
+RuleT	N69929	-		0.0	0
+RuleT79	N69929	-		0.0	0
+C26halfOrb	N69929	-		0.0	0
+RuleT	N69930	-		0.0	0
+RuleT79	N69930	-		0.0	0
+C26halfOrb	N69930	-		0.0	0
+RuleT	N69931	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 452, 'B', 16)	0.0	0
+RuleT79	N69931	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69931	SKIP	another criterion already kills it	0	0
+RuleT	N69934	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 452, 'B', 16)	0.0	0
+RuleT79	N69934	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69934	SKIP	another criterion already kills it	0	0
+RuleT	N69936	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 388, 'B', 16)	0.0	0
+RuleT79	N69936	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69936	SKIP	another criterion already kills it	0	0
+RuleT	N69939	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 388, 'B', 16)	0.0	0
+RuleT79	N69939	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69939	SKIP	another criterion already kills it	0	0
+RuleT	N69946	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 112, 'B', 16)	0.0	0
+RuleT79	N69946	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69946	SKIP	another criterion already kills it	0	0
+RuleT	N69949	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 112, 'B', 16)	0.0	0
+RuleT79	N69949	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69949	SKIP	another criterion already kills it	0	0
+RuleT	N69951	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 448, 'B', 16)	0.0	0
+RuleT79	N69951	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69951	SKIP	another criterion already kills it	0	0
+RuleT	N69954	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 448, 'B', 16)	0.0	0
+RuleT79	N69954	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69954	SKIP	another criterion already kills it	0	0
+RuleT	N69955	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 448, 'B', 16)	0.0	0
+RuleT79	N69955	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69955	SKIP	another criterion already kills it	0	0
+RuleT	N69956	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 388, 'B', 16)	0.0	0
+RuleT79	N69956	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69956	SKIP	another criterion already kills it	0	0
+RuleT	N69959	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 388, 'B', 16)	0.0	0
+RuleT79	N69959	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69959	SKIP	another criterion already kills it	0	0
+RuleT	N69960	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 388, 'B', 16)	0.0	0
+RuleT79	N69960	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69960	SKIP	another criterion already kills it	0	0
+RuleT	N69961	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 452, 'B', 16)	0.0	0
+RuleT79	N69961	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69961	SKIP	another criterion already kills it	0	0
+RuleT	N69964	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 452, 'B', 16)	0.0	0
+RuleT79	N69964	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69964	SKIP	another criterion already kills it	0	0
+RuleT	N69971	ERR	Capped('search over the node cap')	21.48	66
+RuleT79	N69971	-		0.0	0
+C26halfOrb	N69971	-		0.0	0
+RuleT	N69974	ERR	Capped('search over the node cap')	18.31	66
+RuleT79	N69974	-		0.0	0
+C26halfOrb	N69974	-		0.0	0
+RuleT	N69976	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 32, 'B', 16)	0.0	0
+RuleT79	N69976	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69976	SKIP	another criterion already kills it	0	0
+RuleT	N69979	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 32, 'B', 16)	0.0	0
+RuleT79	N69979	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69979	SKIP	another criterion already kills it	0	0
+RuleT	N69981	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 132, 'B', 16)	0.0	0
+RuleT79	N69981	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69981	SKIP	another criterion already kills it	0	0
+RuleT	N69984	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 132, 'B', 16)	0.0	0
+RuleT79	N69984	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69984	SKIP	another criterion already kills it	0	0
+RuleT	N69985	K	('T', 'p', 2, 'r', 31, 't', 33, 'q', 1, 'M', 132, 'B', 16)	0.0	0
+RuleT79	N69985	SKIP	another criterion already kills it	0	0
+C26halfOrb	N69985	SKIP	another criterion already kills it	0	0
+RuleT	N69990	-		0.0	0
+RuleT79	N69990	-		0.0	0
+C26halfOrb	N69990	-		0.0	0
+RuleT	N70004	-		0.0	0
+RuleT79	N70004	-		0.0	0
+C26halfOrb	N70004	-		0.0	0
+RuleT	N70011	-		0.0	0
+RuleT79	N70011	-		0.0	0
+C26halfOrb	N70011	-		0.0	0
+RuleT	N70013	-		0.0	0
+RuleT79	N70013	-		0.0	0
+C26halfOrb	N70013	-		0.0	0
+RuleT	N70014	-		0.0	0
+RuleT79	N70014	-		0.0	0
+C26halfOrb	N70014	-		0.0	0
+RuleT	N70022	-		0.0	0
+RuleT79	N70022	-		0.0	0
+C26halfOrb	N70022	-		0.0	0
+RuleT	N70026	-		0.0	0
+RuleT79	N70026	-		0.0	0
+C26halfOrb	N70026	-		0.0	0
+RuleT	N70027	-		0.0	0
+RuleT79	N70027	-		0.0	0
+C26halfOrb	N70027	-		0.0	0
+RuleT	N70033	-		0.0	0
+RuleT79	N70033	-		0.0	0
+C26halfOrb	N70033	-		0.0	0
+RuleT	N70071	-		0.0	0
+RuleT79	N70071	-		0.0	0
+C91S	N46514	TIMEOUT	over 60 s	60.16	60
+C91Q2	N13260	TIMEOUT	over 60 s	60.15	176
+C91Q2	N13261	SKIP	another criterion already kills it	0	0
+C91Q2	N13269	SKIP	another criterion already kills it	0	0
+C91Q2	N13278	SKIP	another criterion already kills it	0	0
+C91Q2	N13299	SKIP	another criterion already kills it	0	0
+C91Q2	N13305	SKIP	another criterion already kills it	0	0
+C26halfOrb	N70071	-		0.0	0
+RuleT	N70074	-		0.0	0
+RuleT79	N70074	-		0.0	0
+C26halfOrb	N70074	-		0.0	0
+C91Q2	N13313	-		0.0	0
+C91Q2	N13326	SKIP	another criterion already kills it	0	0
+C91Q2	N13329	SKIP	another criterion already kills it	0	0
+C91Q2	N13332	SKIP	another criterion already kills it	0	0
+RuleT	N70075	-		0.0	0
+RuleT79	N70075	-		0.0	0
+C26halfOrb	N70075	-		0.0	0
+RuleT	N70081	-		0.0	0
+RuleT79	N70081	-		0.0	0
+C26halfOrb	N70081	-		0.0	0
+RuleT	N70082	-		0.0	0
+RuleT79	N70082	-		0.0	0
+C26halfOrb	N70082	-		0.0	0
+RuleT	N70083	-		0.0	0
+RuleT79	N70083	-		0.0	0
+C26halfOrb	N70083	-		0.0	0
+RuleT	N70095	-		0.0	0
+RuleT79	N70095	-		0.0	0
+C26halfOrb	N70095	-		0.0	0
+RuleT	N70099	-		0.0	0
+RuleT79	N70099	-		0.0	0
+C26halfOrb	N70099	-		0.0	0
+RuleT	N70105	-		0.0	0
+RuleT79	N70105	-		0.0	0
+C26halfOrb	N70105	-		0.0	0
+RuleT	N70114	-		0.0	0
+RuleT79	N70114	-		0.0	0
+C26halfOrb	N70114	-		0.0	0
+RuleT	N70116	-		0.0	0
+RuleT79	N70116	-		0.0	0
+C26halfOrb	N70116	-		0.0	0
+RuleT	N70140	-		0.0	0
+RuleT79	N70140	-		0.0	0
+C26halfOrb	N70140	-		0.0	0
+RuleT	N70163	-		0.0	0
+RuleT79	N70163	-		0.0	0
+C26halfOrb	N70163	-		0.0	0
+RuleT	N70168	-		0.0	0
+RuleT79	N70168	-		0.0	0
+C26halfOrb	N70168	-		0.0	0
+RuleT	N70181	-		0.0	0
+RuleT79	N70181	-		0.0	0
+C26halfOrb	N70181	-		0.0	0
+RuleT	N70183	-		0.0	0
+RuleT79	N70183	-		0.0	0
+C26halfOrb	N70183	-		0.0	0
+RuleT	N70184	-		0.0	0
+RuleT79	N70184	-		0.0	0
+C26halfOrb	N70184	-		0.0	0
+RuleT	N70186	ERR	Capped('search over the node cap')	45.84	66
+RuleT79	N70186	-		0.0	0
+C26halfOrb	N70186	-		0.0	0
+RuleT	N70188	-		0.0	0
+RuleT79	N70188	-		0.0	0
+C91S	N46519	TIMEOUT	over 60 s	60.08	81
+C26halfOrb	N70188	-		0.0	0
+C91Q2	N13361	TIMEOUT	over 60 s	60.11	413
+C91S	N46526	-		0.0	0
+RuleT	N70189	-		0.0	0
+RuleT79	N70189	-		0.0	0
+C26halfOrb	N70189	-		0.0	0
+C91Q2	N13362	K	(('C73', 29), 'm', 2, 'g', (0, 58), 'r', 2)	0.27	21
+C91Q2	N13363	K	(('C73', 29), 'm', 2, 'g', (116,), 'r', 2)	0.27	21
+C91Q2	N13389	SKIP	another criterion already kills it	0	0
+C91Q2	N13392	SKIP	another criterion already kills it	0	0
+C91Q2	N13398	SKIP	another criterion already kills it	0	0
+C91Q2	N13439	-		0.25	0
+C91Q2	N13518	SKIP	another criterion already kills it	0	0
+C91Q2	N13519	SKIP	another criterion already kills it	0	0
+C91Q2	N13520	-		0.0	0
+C91Q2	N13521	-		0.0	0
+C91Q2	N13538	-		0.0	0
+C91Q2	N13543	-		0.0	0
+C91Q2	N13592	-		0.0	0
+C91Q2	N13712	-		0.0	0
+C91Q2	N13716	-		0.0	0
+C91Q2	N13718	-		0.0	0
+C91Q2	N13720	-		0.0	0
+C91Q2	N13722	-		0.0	0
+C91Q2	N13726	-		0.0	0
+C91Q2	N13728	-		0.0	0
+C91Q2	N13736	-		0.0	0
+C91Q2	N13744	-		0.0	0
+C91Q2	N13750	-		0.0	0
+C91Q2	N13752	-		0.0	0
+C91Q2	N13762	-		0.0	0
+C91S	N46531	TIMEOUT	over 60 s	60.06	59
+RuleT	N70192	TIMEOUT	over 60 s	60.04	66
+RuleT79	N70192	-		0.0	0
+C26halfOrb	N70192	-		0.0	0
+RuleT	N70193	-		0.0	0
+C91Q2	N13764	TIMEOUT	over 60 s	60.08	20
+RuleT79	N70193	-		0.0	0
+C26halfOrb	N70193	-		0.0	0
+RuleT	N70212	K	('T', 'p', 3, 'r', 83, 't', 169, 'q', 1, 'M', 189, 'B', 4)	0.0	0
+RuleT79	N70212	SKIP	another criterion already kills it	0	0
+C26halfOrb	N70212	SKIP	another criterion already kills it	0	0
+RuleT	N70222	K	('T', 'p', 3, 'r', 83, 't', 169, 'q', 1, 'M', 177, 'B', 4)	0.05	0
+RuleT79	N70222	SKIP	another criterion already kills it	0	0
+C26halfOrb	N70222	SKIP	another criterion already kills it	0	0
+RuleT	N70226	-		0.0	0
+C91Q2	N13765	K	(('C73', 59), 'm', 2, 'g', (118,), 'r', 2)	0.46	23
+RuleT79	N70226	-		0.0	0
+C91Q2	N13768	-		0.0	0
+C26halfOrb	N70226	-		0.0	0
+C91Q2	N13770	-		0.0	0
+RuleT	N70227	K	('T', 'p', 2, 'r', 83, 't', 3, 'q', 2, 'M', 63, 'B', 3)	0.0	0
+C91Q2	N13772	-		0.0	0
+RuleT79	N70227	SKIP	another criterion already kills it	0	0
+C26halfOrb	N70227	SKIP	another criterion already kills it	0	0
+RuleT	N70228	-		0.0	0
+C91Q2	N13774	-		0.0	0
+RuleT79	N70228	-		0.0	0
+C91Q2	N13780	-		0.0	0
+C26halfOrb	N70228	-		0.0	0
+C91Q2	N13788	-		0.0	0
+RuleT	N70248	K	('T', 'p', 3, 'r', 83, 't', 169, 'q', 1, 'M', 177, 'B', 4)	0.05	0
+C91Q2	N13790	-		0.0	0
+RuleT79	N70248	SKIP	another criterion already kills it	0	0
+C26halfOrb	N70248	SKIP	another criterion already kills it	0	0
+RuleT	N70255	-		0.0	0
+C91Q2	N13796	-		0.0	0
+RuleT79	N70255	-		0.0	0
+C91Q2	N13798	-		0.0	0
+C26halfOrb	N70255	-		0.0	0
+RuleT	N70256	-		0.0	0
+RuleT79	N70256	-		0.0	0
+C26halfOrb	N70256	-		0.0	0
+RuleT	N70261	-		0.0	0
+RuleT79	N70261	-		0.0	0
+C26halfOrb	N70261	-		0.0	0
+RuleT	N70262	K	('T', 'p', 3, 'r', 83, 't', 169, 'q', 1, 'M', 333, 'B', 4)	0.0	0
+RuleT79	N70262	SKIP	another criterion already kills it	0	0
+C26halfOrb	N70262	SKIP	another criterion already kills it	0	0
+RuleT	N70265	-		0.0	0
+RuleT79	N70265	-		0.0	0
+C26halfOrb	N70265	-		0.0	0
+RuleT	N70267	K	('T', 'p', 3, 'r', 83, 't', 169, 'q', 1, 'M', 285, 'B', 4)	0.0	0
+RuleT79	N70267	SKIP	another criterion already kills it	0	0
+C26halfOrb	N70267	SKIP	another criterion already kills it	0	0
+RuleT	N70269	K	('T', 'p', 3, 'r', 83, 't', 169, 'q', 1, 'M', 357, 'B', 4)	0.0	0
+RuleT79	N70269	SKIP	another criterion already kills it	0	0
+C26halfOrb	N70269	SKIP	another criterion already kills it	0	0
+RuleT	N70270	K	('T', 'p', 3, 'r', 83, 't', 169, 'q', 1, 'M', 285, 'B', 4)	0.0	0
+RuleT79	N70270	SKIP	another criterion already kills it	0	0
+C26halfOrb	N70270	SKIP	another criterion already kills it	0	0
+RuleT	N70292	-		0.0	0
+RuleT79	N70292	-		0.0	0
+C26halfOrb	N70292	-		0.0	0
+RuleT	N70299	K	('T', 'p', 3, 'r', 83, 't', 169, 'q', 1, 'M', 189, 'B', 4)	0.0	0
+RuleT79	N70299	SKIP	another criterion already kills it	0	0
+C26halfOrb	N70299	SKIP	another criterion already kills it	0	0
+RuleT	N70308	-		0.0	0
+RuleT79	N70308	-		0.0	0
+C26halfOrb	N70308	-		0.0	0
+RuleT	N70313	-		0.0	0
+RuleT79	N70313	-		0.0	0
+C26halfOrb	N70313	-		0.0	0
+RuleT	N70322	-		0.0	0
+RuleT79	N70322	-		0.0	0
+C26halfOrb	N70322	-		0.0	0
+RuleT	N70325	-		0.0	0
+RuleT79	N70325	-		0.0	0
+C26halfOrb	N70325	-		0.0	0
+RuleT	N70326	-		0.0	0
+RuleT79	N70326	-		0.0	0
+C26halfOrb	N70326	-		0.0	0
+RuleT	N70327	-		0.0	0
+RuleT79	N70327	-		0.0	0
+C26halfOrb	N70327	-		0.0	0
+RuleT	N70330	-		0.0	0
+RuleT79	N70330	-		0.0	0
+C26halfOrb	N70330	-		0.0	0
+RuleT	N70340	-		0.0	0
+RuleT79	N70340	-		0.0	0
+C26halfOrb	N70340	-		0.0	0
+RuleT	N70383	-		0.0	0
+RuleT79	N70383	-		0.0	0
+C26halfOrb	N70383	-		0.0	0
+RuleT	N70395	-		0.0	0
+RuleT79	N70395	-		0.0	0
+C26halfOrb	N70395	-		0.0	0
+RuleT	N70403	-		0.0	0
+RuleT79	N70403	-		0.0	0
+C26halfOrb	N70403	-		0.0	0
+RuleT	N70405	-		0.0	0
+RuleT79	N70405	-		0.0	0
+C26halfOrb	N70405	-		0.0	0
+RuleT	N70406	-		0.0	0
+RuleT79	N70406	-		0.0	0
+C26halfOrb	N70406	-		0.0	0
+RuleT	N70411	-		0.0	0
+RuleT79	N70411	-		0.0	0
+C26halfOrb	N70411	-		0.0	0
+RuleT	N70418	-		0.0	0
+RuleT79	N70418	-		0.0	0
+C26halfOrb	N70418	-		0.0	0
+RuleT	N70445	-		0.0	0
+RuleT79	N70445	-		0.0	0
+C26halfOrb	N70445	-		0.0	0
+RuleT	N70448	-		0.0	0
+RuleT79	N70448	-		0.0	0
+C26halfOrb	N70448	-		0.0	0
+RuleT	N70449	-		0.0	0
+RuleT79	N70449	-		0.0	0
+C26halfOrb	N70449	-		0.0	0
+RuleT	N70460	-		0.0	0
+RuleT79	N70460	-		0.0	0
+C26halfOrb	N70460	-		0.0	0
+RuleT	N70473	-		0.0	0
+RuleT79	N70473	-		0.0	0
+C26halfOrb	N70473	-		0.0	0
+RuleT	N70496	-		0.0	0
+RuleT79	N70496	-		0.0	0
+C26halfOrb	N70496	-		0.0	0
+RuleT	N70509	-		0.0	0
+RuleT79	N70509	-		0.0	0
+C26halfOrb	N70509	-		0.0	0
+RuleT	N70510	-		0.0	0
+RuleT79	N70510	-		0.0	0
+C26halfOrb	N70510	-		0.0	0
+RuleT	N70535	-		0.0	0
+RuleT79	N70535	-		0.0	0
+C26halfOrb	N70535	-		0.0	0
+RuleT	N70536	-		0.0	0
+RuleT79	N70536	-		0.0	0
+C26halfOrb	N70536	-		0.0	0
+C91S	N46534	TIMEOUT	over 60 s	60.12	61
+C91Q2	N13887	TIMEOUT	over 60 s	60.07	21
+C91Q2	N13897	SKIP	another criterion already kills it	0	0
+C91Q2	N13900	SKIP	another criterion already kills it	0	0
+C91Q2	N13904	K	(('C73', 17), 'm', 2, 'g', (119,), 'r', 7)	0.02	16
+C91Q2	N13926	K	(('C73', 17), 'm', 2, 'g', (119,), 'r', 7)	0.04	0
+C91Q2	N13929	SKIP	another criterion already kills it	0	0
+C91Q2	N13930	-		0.0	0
+C91Q2	N13931	SKIP	another criterion already kills it	0	0
+C91Q2	N13934	SKIP	another criterion already kills it	0	0
+C91Q2	N13943	K	(('C73', 17), 'm', 2, 'g', (119,), 'r', 7)	34.24	60
+C91Q2	N14049	-		0.0	0
+C91Q2	N14072	-		0.0	0
+C91Q2	N14073	-		0.0	0
+C91Q2	N14074	-		0.0	0
+C91Q2	N14075	-		0.0	0
+C91Q2	N14076	-		0.0	0
+C91Q2	N14079	-		0.0	0
+C91Q2	N14089	-		0.0	0
+C91Q2	N14112	K	(('C73', 5), 'm', 2, 'g', (0, 0, 0, 15), 'r', 3)	0.09	0
+C91Q2	N14113	K	(('C73', 5), 'm', 2, 'g', (0, 0, 30), 'r', 2)	0.1	0
+C91Q2	N14114	K	(('C73', 5), 'm', 2, 'g', (0, 60), 'r', 2)	0.11	0
+C91Q2	N14115	K	(('C73', 5), 'm', 2, 'g', (0, 30), 'r', 2)	0.12	0
+C91Q2	N14116	K	(('C73', 5), 'm', 2, 'g', (120,), 'r', 2)	0.08	0
+C91Q2	N14127	K	(('C73', 5), 'm', 2, 'g', (0, 0, 0, 15), 'r', 3)	0.12	0
+C91Q2	N14128	K	(('C73', 5), 'm', 2, 'g', (0, 0, 30), 'r', 2)	0.12	0
+C91Q2	N14129	K	(('C73', 5), 'm', 2, 'g', (0, 60), 'r', 2)	0.11	0
+C91Q2	N14130	K	(('C73', 5), 'm', 2, 'g', (0, 30), 'r', 2)	0.11	0
+C91Q2	N14131	K	(('C73', 5), 'm', 2, 'g', (120,), 'r', 2)	0.11	0
+C91Q2	N14213	-		0.0	0
+C91Q2	N14224	-		0.0	0
+C91Q2	N14225	-		0.0	0
+C91Q2	N14229	-		0.0	0
+C91Q2	N14230	-		0.0	0
+C91Q2	N14318	SKIP	another criterion already kills it	0	0
+C91Q2	N14336	-		0.0	0
+C91Q2	N14344	-		0.0	0
+C91Q2	N14352	SKIP	another criterion already kills it	0	0
+C91Q2	N14354	-		0.0	0
+C91Q2	N14356	SKIP	another criterion already kills it	0	0
+C91Q2	N14358	SKIP	another criterion already kills it	0	0
+C91Q2	N14362	-		0.0	0
+C91Q2	N14370	SKIP	another criterion already kills it	0	0
+C91Q2	N14371	SKIP	another criterion already kills it	0	0
+C91Q2	N14374	SKIP	another criterion already kills it	0	0
+C91Q2	N14388	SKIP	another criterion already kills it	0	0
+C91Q2	N14389	SKIP	another criterion already kills it	0	0
+C91Q2	N14412	SKIP	another criterion already kills it	0	0
+C91Q2	N14416	SKIP	another criterion already kills it	0	0
+C91S	N46551	TIMEOUT	over 60 s	60.24	60
+C91Q2	N14418	TIMEOUT	over 60 s	60.24	173
+C91S	N46554	TIMEOUT	over 60 s	60.03	101
+C91S	N46571	-		0.04	0
+C91S	N46577	K	('C9', 'm', 2, 'g', (203,))	0.0	0
+C91S	N46579	-		0.0	0
+C91S	N46594	-		0.0	0
+C91S	N46609	-		0.0	0
+C91S	N46616	-		31.64	60
+C91S	N46628	-		0.0	0
+C91S	N46656	-		0.0	0
+C91S	N46661	-		2.34	37
+C91S	N46671	K	('C9', 'm', 11, 'g', (37,))	0.01	0
+C91S	N46682	K	('C9', 'm', 11, 'g', (37,))	0.01	0
+C91S	N46684	K	('C9', 'm', 11, 'g', (37,))	0.01	0
+C91S	N46687	-		0.34	19
+C91S	N46691	-		0.55	22
+C91S	N46710	-		2.3	35
+C91S	N46715	K	('C9', 'm', 11, 'g', (37,))	0.03	0
+C91S	N46720	K	('C9', 'm', 11, 'g', (37,))	0.03	0
+C91S	N46722	K	('C9', 'm', 11, 'g', (37,))	0.11	0
+C91S	N46729	K	('C9', 'm', 11, 'g', (37,))	0.13	0
+C91Q2	N14419	TIMEOUT	over 60 s	60.03	171
+C91S	N46731	K	('C9', 'm', 11, 'g', (37,))	0.25	25
+C91S	N46732	K	('C9', 'm', 11, 'g', (37,))	0.14	0
+C91S	N46737	K	('C9', 'm', 11, 'g', (37,))	0.28	23
+C91S	N46740	K	('C9', 'm', 11, 'g', (37,))	0.39	24
+C91S	N46752	K	('C9', 'm', 11, 'g', (37,))	0.53	31
+C91Q2	N14422	-		1.63	17
+C91Q2	N14423	K	('C9', 'm', 3, 'g', (0, 0, 0, 3), 'r', 3)	0.03	0
+C91Q2	N14454	-		0.0	0
+C91S	N46775	K	('C9', 'm', 11, 'g', (37,))	0.74	28
+C91Q2	N14461	-		0.0	0
+C91Q2	N14464	K	('C9', 'm', 3, 'g', (0, 0, 0, 1, 0), 'r', 3)	0.04	0
+C91S	N46783	K	('C9', 'm', 11, 'g', (37,))	0.32	22
+C91Q2	N14465	K	('C9', 'm', 3, 'g', (0, 0, 0, 3), 'r', 3)	0.02	0
+C91Q2	N14467	K	('C9', 'm', 3, 'g', (0, 0, 3), 'r', 3)	0.02	0
+C91S	N46789	K	('C9', 'm', 11, 'g', (37,))	0.48	25
+C91Q2	N14506	-		5.78	19
+C91Q2	N14548	K	('C9', 'm', 3, 'g', (0, 0, 0, 1, 0), 'r', 3)	0.04	0
+C91Q2	N14549	K	('C9', 'm', 3, 'g', (0, 0, 0, 3), 'r', 3)	0.02	0
+C91Q2	N14551	K	('C9', 'm', 3, 'g', (0, 0, 3), 'r', 3)	0.02	0
+C91Q2	N14580	-		0.0	0
+C91S	N46801	-		8.89	125
+C91S	N46805	K	('C9', 'm', 11, 'g', (37,))	0.63	38
+C91S	N46807	K	('C9', 'm', 11, 'g', (37,))	0.5	32
+C91S	N46823	K	('C9', 'm', 11, 'g', (37,))	0.81	38
+C91S	N46832	K	('C9', 'm', 11, 'g', (37,))	1.97	70
+C91Q2	N14583	-		11.69	20
+C91S	N46834	K	('C9', 'm', 11, 'g', (37,))	3.61	104
+C91S	N46845	K	(('C73', 37), 'm', 11, 'g', (37,))	6.54	88
+C91S	N46848	K	('C9', 'm', 11, 'g', (37,))	1.25	38
+C91Q2	N14584	-		12.08	21
+C91Q2	N14590	-		11.85	20
+C91Q2	N14608	-		0.0	0
+C91Q2	N14629	-		0.0	0
+C91Q2	N14636	-		0.0	0
+C91Q2	N14653	K	('C9', 'm', 3, 'g', (0, 0, 0, 1, 0), 'r', 3)	0.12	0
+C91Q2	N14656	K	('C9', 'm', 3, 'g', (0, 0, 3), 'r', 3)	0.04	0
+C91S	N46849	-		25.96	208
+C91Q2	N14688	-		20.34	20
+C91Q2	N14717	K	('C9', 'm', 3, 'g', (0, 0, 0, 3), 'r', 3)	0.07	0
+C91Q2	N14719	K	('C9', 'm', 3, 'g', (0, 0, 3), 'r', 3)	0.07	0
+C91Q2	N14723	K	('C9', 'm', 3, 'g', (0, 0, 0, 1, 0), 'r', 3)	0.24	0
+C91Q2	N14726	K	('C9', 'm', 3, 'g', (0, 0, 3), 'r', 3)	0.06	0
+C91S	N46850	K	('C9', 'm', 11, 'g', (37,))	2.82	81
+C91S	N46851	K	('C9', 'm', 11, 'g', (37,))	4.5	101
+C91S	N46854	K	('C9', 'm', 11, 'g', (37,))	1.22	38
+C91S	N46857	K	('C9', 'm', 11, 'g', (37,))	3.02	65
+C91S	N46859	K	('C9', 'm', 11, 'g', (37,))	4.66	146
+C91S	N46865	SKIP	another criterion already kills it	0	0
+C91S	N46871	SKIP	another criterion already kills it	0	0
+C91S	N46882	K	('C9', 'm', 17, 'g', (0, 0, 6))	0.32	18
+C91S	N46883	K	('C9', 'm', 17, 'g', (0, 12))	0.29	17
+C91S	N46884	K	('C9', 'm', 17, 'g', (24,))	0.21	0
+C91S	N46888	K	('C9', 'm', 2, 'g', (0, 0, 51))	0.04	0
+C91S	N46889	K	('C9', 'm', 2, 'g', (0, 102))	0.04	0
+C91S	N46890	K	('C9', 'm', 2, 'g', (204,))	0.04	0
+C91S	N46891	K	('C9', 'm', 3, 'g', (0, 0, 34))	0.29	18
+C91S	N46892	K	('C9', 'm', 3, 'g', (0, 68))	0.13	0
+C91S	N46893	K	('C9', 'm', 3, 'g', (136,))	0.07	0
+C91S	N46910	SKIP	another criterion already kills it	0	0
+C91S	N46915	K	('C9', 'm', 3, 'g', (0, 0, 34))	0.67	18
+C91S	N46916	K	('C9', 'm', 3, 'g', (0, 68))	0.36	18
+C91S	N46917	K	('C9', 'm', 3, 'g', (136,))	0.2	0
+C91S	N46934	SKIP	another criterion already kills it	0	0
+C91S	N46935	SKIP	another criterion already kills it	0	0
+C91S	N46940	SKIP	another criterion already kills it	0	0
+C91S	N46964	-		0.0	0
+C91S	N46970	SKIP	another criterion already kills it	0	0
+C91S	N46971	SKIP	another criterion already kills it	0	0
+C91S	N46981	K	('C9', 'm', 17, 'g', (0, 0, 6))	3.74	54
+C91S	N46982	K	('C9', 'm', 17, 'g', (0, 12))	4.38	57
+C91S	N46983	K	('C9', 'm', 17, 'g', (24,))	3.23	59
+C91S	N46991	SKIP	another criterion already kills it	0	0
+C91S	N46992	SKIP	another criterion already kills it	0	0
+C91S	N47015	SKIP	another criterion already kills it	0	0
+C91S	N47016	SKIP	another criterion already kills it	0	0
+C91S	N47024	SKIP	another criterion already kills it	0	0
+C91S	N47036	SKIP	another criterion already kills it	0	0
+C91S	N47037	SKIP	another criterion already kills it	0	0
+C91S	N47039	SKIP	another criterion already kills it	0	0
+C91S	N47040	SKIP	another criterion already kills it	0	0
+C91S	N47047	SKIP	another criterion already kills it	0	0
+C91S	N47048	SKIP	another criterion already kills it	0	0
+C91S	N47049	SKIP	another criterion already kills it	0	0
+C91S	N47054	SKIP	another criterion already kills it	0	0
+C91S	N47057	SKIP	another criterion already kills it	0	0
+C91Q2	N14751	-		50.0	21
+C91Q2	N14758	K	('C9', 'm', 3, 'g', (0, 0, 0, 1, 0), 'r', 3)	0.47	18
+C91Q2	N14761	K	('C9', 'm', 3, 'g', (0, 0, 3), 'r', 3)	0.12	0
+C91S	N47073	-		35.18	159
+C91S	N47078	SKIP	another criterion already kills it	0	0
+C91S	N47081	SKIP	another criterion already kills it	0	0
+C91S	N47086	K	(('C73', 3), 'm', 17, 'g', (0, 0, 6))	17.04	60
+C91Q2	N14772	-		45.63	22
+C91S	N47087	K	(('C73', 3), 'm', 17, 'g', (0, 12))	18.43	61
+C91S	N47088	K	(('C73', 3), 'm', 17, 'g', (24,))	12.29	62
+C91S	N47089	SKIP	another criterion already kills it	0	0
+C91S	N47090	SKIP	another criterion already kills it	0	0
+C91S	N47091	SKIP	another criterion already kills it	0	0
+C91S	N47097	K	('C9', 'm', 409, 'g', (1,))	0.34	15
+C91S	N47102	K	('C9', 'm', 409, 'g', (1,))	0.34	16
+C91S	N47151	K	('C9', 'm', 409, 'g', (1,))	5.41	228
+C91S	N47153	K	('C9', 'm', 409, 'g', (1,))	3.78	188
+C91Q2	N14773	-		49.8	24
+C91Q2	N14804	-		0.0	0
+C91Q2	N14818	-		0.0	0
+C91S	N47158	K	('C9', 'm', 409, 'g', (1,))	9.54	347
+C91Q2	N14821	K	('C9', 'm', 3, 'g', (0, 0, 0, 1, 0), 'r', 3)	0.46	18
+C91Q2	N14824	K	('C9', 'm', 3, 'g', (0, 0, 3), 'r', 3)	0.08	0
+C91Q2	N14860	-		0.0	0
+C91Q2	N14874	-		0.0	0
+C91S	N47168	K	('C9', 'm', 409, 'g', (1,))	2.88	141
+C91S	N47181	K	('C9', 'm', 409, 'g', (1,))	13.31	451
+C91S	N47220	K	('C9', 'm', 409, 'g', (1,))	22.78	663
+C91S	N47230	K	('C9', 'm', 409, 'g', (1,))	6.58	153
+C91S	N47242	K	('C9', 'm', 409, 'g', (1,))	3.58	131
+C91Q2	N14884	TIMEOUT	over 60 s	60.24	23
+C91S	N47244	TIMEOUT	over 60 s	60.04	1122
+C91Q2	N14885	TIMEOUT	over 60 s	60.01	24
+C91Q2	N14912	K	('C9', 'm', 3, 'g', (0, 0, 0, 1, 0), 'r', 3)	0.97	22
+C91Q2	N14913	K	('C9', 'm', 3, 'g', (0, 0, 0, 3), 'r', 3)	0.57	21
+C91Q2	N14915	K	('C9', 'm', 3, 'g', (0, 0, 3), 'r', 3)	0.62	20
+C91S	N47247	TIMEOUT	over 60 s	60.03	1893
+C91Q2	N14926	TIMEOUT	over 60 s	60.14	23
+C91S	N47249	TIMEOUT	over 60 s	60.04	1573
+C91Q2	N14927	TIMEOUT	over 60 s	60.1	23
+C91Q2	N14969	K	('C9', 'm', 3, 'g', (0, 0, 0, 3), 'r', 3)	0.33	25
+C91Q2	N14971	K	('C9', 'm', 3, 'g', (0, 0, 3), 'r', 3)	0.33	23
+C91Q2	N14976	K	('C9', 'm', 3, 'g', (0, 0, 0, 3), 'r', 3)	0.24	0
+C91Q2	N14977	K	('C9', 'm', 3, 'g', (0, 0, 9), 'r', 3)	0.24	0
+C91Q2	N14978	K	('C9', 'm', 3, 'g', (0, 0, 3), 'r', 3)	0.26	22
+C91Q2	N14980	K	('C9', 'm', 3, 'g', (0, 9), 'r', 3)	0.26	20
+C91Q2	N14982	SKIP	another criterion already kills it	0	0
+C91S	N47250	K	('C9', 'm', 409, 'g', (1,))	12.58	468
+C91Q2	N14989	TIMEOUT	over 60 s	60.22	22
+C91S	N47252	TIMEOUT	over 60 s	60.02	1666
+C91Q2	N15017	TIMEOUT	over 60 s	60.07	24
+C91S	N47253	TIMEOUT	over 60 s	60.03	1812

@@ -64,3 +64,5 @@ C26half 467 → 98, C69 410 → 384, C48 284 → 189, C7 199 → 153, C23 126 �
 the 15,140, and stops a case at its second criterion). `curate_reach.py`, `overview.py`, `census.py` re-run 2026-12-01:
 no change. The completion's counts are the ones the examples and only-it sentences need (criteria of Table reach,
 all deciders).
+
+**Completion run, final (2026-12-01 16:29, pool ended).** 30,537 runs (K 5,298, no fire 18,769, skipped 5,296, TIMEOUT 701, ERR 437, RAM 36). Of the 15,140 single-criterion cases, 5,298 now have a second criterion (RuleT 3,138, C91S 1,864, Q2 296); 9,842 still have one, of which 5,178 with an undecided or missing run. Only-it per criterion before -> after: experiments/E26/complete/summary.out. The reach table (data/reach.tsv) still counts complete scans only; the only-it numbers here are upper bounds where runs stayed undecided.
