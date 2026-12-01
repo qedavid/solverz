@@ -3,7 +3,7 @@
 **Holds.**
 - Gordon's table has 70,543 rows (`instances.csv`); He–Wu's four obstructions and three
   constructions leave 22,459 open (README, reproduced by the importer). On 2026-12-01 the table
-  is 95.28% settled, 3,330 open (P2 `numbers.tex`, p2-baseline-4); our Lean-checked rules and objects settle 19,086 rows
+  is 95.28% settled, 3,330 open (P2 `numbers.tex`, p2-baseline-4; 2026-12-01 evening: 3,098 after Johnson's 232 sets certified in Lean, minus the 11 cases settled that night once recorded); our Lean-checked rules and objects settle 19,086 rows
   Gordon lists Open (`solutions.md`, Z1–Z110).
 - Until I23 every `none` rule was local (tomography, C40–C44, is the global exception): one quotient H, one prime p, a congruence modulus
   (p^(e/2) from self-conjugacy C5/C13/C14/C23, Ma's lemma C21, the Sylow trace C22, the
@@ -71,7 +71,7 @@ oLossExists`
   carries over: on any Z_p² quotient (175 more rows, 160 through Z_7²), through hyperplanes of Z_p^r (48), on Z_p² × Z_m (69,
   unchecked). It is strong where p is large (p(p − 1)/2 conditions mod p) and weak at p = 3, 5 alone; Z_{p^a} × Z_p gave
   nothing. The cost moves to listing the line vectors (multipliers, lattices for p ≥ 11).
-- Open 2026-11-19: 5,566 rows (2026-12-01: 3,330). The rounds of 2026-11-15/17 (outside this worktree; hand-over `scratch/handover/` in the main
+- Open 2026-11-19: 5,566 rows (2026-12-01: 3,330; evening: 3,098, see above). The rounds of 2026-11-15/17 (outside this worktree; hand-over `scratch/handover/` in the main
   folder) decide about 3,087 of them in exploration: 2,615 `none` by rules and engines (the channel join on Tan's Thm 3.4, the
   ant round's character-value lists and spectral decision, lattice closing of the mod-q branch tree, block classification,
   complement positivity, Ma towers, I25's quotient split), 416 sets, 56 tomography rows; 2,631 stay undecided. Most of the
@@ -83,3 +83,5 @@ Lean check for that row; and, before it is proposed, a check against the known
 constructions of Gordon, He–Chen–Ge and He–Wu. For the core K, a rule that reads the
 {0, ±1} values on G itself (several quotients or primes at once, or the lift from a quotient
 to G as in I16, which today reaches only v ≤ 36), with a certificate the kernel can check.
+
+**New criteria of 2026-12-01 (night 1).** C113 (the E-pattern: coset sums Y = a∘π + p^b E with the difference identity (E1); excludes 27 open rows, 4 already in Lean), C115 (Arasu–Ma for SDS on non-cyclic G; 5 open rows once in Lean), C114 (signed unions of octic classes: two new Pell-type families beyond the table). Johnson's Theorem A excludes 4 more open rows conditionally (E35). The exhaustive-search labels were traced case by case (E: 565 after E34, R128).

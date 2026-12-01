@@ -2,6 +2,18 @@
 
 ## 2026-12-01
 
+- 20:10 Eleven cases settled in Lean overnight approved by the user as four Solutions (pending a refuter pass): N28227; N16674, N16721, N41357, N61286 (C113); N51446, N60368; N23549, N23579, N3985.
+- 18:30 R128: E34 survives (the 35 exact-re-run E labels stand).
+- 18:10 C113 step 2 in Lean: full E-pattern check and soundness built (N341's row queued).
+- 17:30 KleinJoinRows.Part16, Part05 and JoinCosetRows.Part36/37 built and imported (generator fixes); root build --wfail passed.
+- 16:40 C115 (signed Arasu–Ma, non-cyclic) proved; R127 survives.
+- 16:30 C114 (signed-Lehmer classification) proved; R126 survives (after R123 FLAWED and the fixes).
+- 16:20 C113's E-only end in Lean: N16674, N16721, N41357, N61286 settled.
+- 15:40 R125: E36 (DDG) survives but is known (Goryainov–Shalaginov 2014).
+- 15:00 C113 (E-pattern criterion) proved; R124 survives.
+- 14:10 Johnson's 232 sets for open cases certified in Lean; root build passed; open 3,330 -> 3,098.
+- 07:10 R122: McFarland's M-form for SDS survives; credit McFarland.
+- 05:30 N28227 settled in Lean via Koval's PDS (Answer.N28227.hasSDS).
 - 01:20 Records cleanup (WP3): C105, C106, C107 (in the root since 425657c9) and C110 (in the root since 17f2b965, R110) recorded verified; idea statuses set (9 solved, 16 alive); E23 (DS(4606,1536,512): none on Z₂ × Z₇² × Z₄₇, computed), E24 (no building set for the (243,177,96) twins, HiGHS) and E25 (N74: 108 sets, Gordon's Yes stands) recorded; Z39, Z47 texts reconciled with their tags.
 - 01:12 P2 completeness decisions WP1–WP3 (`papers/P2/drafts/completeness-decisions.md`).
 - 00:13 Inventory of the Lean files for open cases outside the root (`papers/P2/drafts/lean-outside-inventory.md`).
