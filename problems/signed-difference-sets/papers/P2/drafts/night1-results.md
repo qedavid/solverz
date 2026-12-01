@@ -401,3 +401,23 @@ Not yet reviewed by the refuter.
   Quot.sound]) and `SignedThroughThirty.log`'s axioms line; for each heavy module that built clean and passes batch 2,
   add its import to the root (`QuotSplitRows.Part30`, `TomographyQuotRows.N36257`, `MFGRows.Part10/09/03`) and run one
   root `lake build --wfail`; MFG modules need ≥ 15 GB free, which today's load rarely gives.
+- **Step 2 (after the commit of step 1), state at hand-off** (details: `scratch/epattern-lean/log.md`):
+  - Built clean (`--wfail`), not yet in the root (no row checked yet, axioms not printed):
+    - `MaEPatternSearch.lean`: the check `fullDead` (root DFS `rootGo`, column search `searchGo` with prefix test
+      `okP` and leaf `leafP`, box on the support's columns and C7 `boxM`).
+    - `MaEPatternSound.lean`: `MaEPattern.false_of_fullDead`. Columns and a root with (F2), (S2), (E1) in column
+      form, the root relations, box and C7 contradict a passing check; includes the translation of the support to 0.
+    - `MaEPatternFull.lean`: `IsSDS.false_of_fullDead` (the bridge from an SDS on a j = 1, c < p^b quotient),
+      `EPatternCert`, `EPatternCert.not_hasSDS`.
+    - `MaEPatternChunks.lean`: the same check in pieces (root search; slices of supports), `EPatternCert.kills_of`.
+  - Mirror (`solver/epatternrows.py full-check`, `scratch/epattern-lean/epfull.out`): N341 and 18 more cases in the
+    scope are dead; N27293 and N27294 were not run (they need a root index).
+  - Kernel: **N341 not yet settled.** The first whole-row attempt ran 369 s and was killed by the RAM watchdog. The
+    box was then restricted to the support's columns (still sound). The split row `MaEPatternFullRows/Part01.lean`
+    waits for 8.5 GB free RAM.
+  - `Tests/MaEPatternFull.lean` is written but not built: the control (60, 36, 0) on ZMod 3 × ZMod 10, and N341's
+    certificate refused with a root removed, a wrong s, and n' = 5.
+  - Next: build N341's row; time the pieces; generate the other rows with `full-split` (one part each); build the
+    tests; print the axioms; then add to the root.
+  - Running at hand-off (18:31): N341's row build (queued until 9 GB free; `scratch/epattern-lean/row341.out`) and the
+    Python controls (`scratch/epattern-lean/full_controls.out`).
