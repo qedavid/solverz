@@ -14,9 +14,9 @@ Read first after a context reset: this file, then `papers/P2/roadmap.md` §0, `d
 - MUSTs: all decided (see review-decisions.md). SHOULDs: accepted as one batch except six choices:
   St5 split §6 (DONE: §6 Field descent, §7 Multipliers), St14 (DONE: notation paragraph, no glossary),
   St10 (DONE: appendices before references), Cv15 (DONE: classes 91/94/3/1,976/934), Vo8 (DONE: cite AI
-  sources by account/platform), **Cv30 PENDING** (notation: DD^(−1) = n + λG, δ for functions, [g] only for group
-  elements, no Iverson brackets; recommended yes; the user interrupted the dialog to request this handoff).
-- After Cv30: the TASTE findings (20), then plan the FIX PASS.
+  sources by account/platform), Cv30 (DONE: the group-ring equation aa^(−1) = n + μH in statements, δ for formulas on values, [g] only for
+  group elements, no Iverson brackets).
+- Now: the TASTE findings (20), then plan the FIX PASS.
 
 ## Decided shape of P2 (St1)
 - ONE research paper (not a survey), Leung–Schmidt 2016 / Nelson–Swartz 2025 shape, EJC first; about 45–60 EJC
