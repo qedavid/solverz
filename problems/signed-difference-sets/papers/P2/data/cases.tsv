@@ -2379,13 +2379,13 @@ N2377	SDS(108,44,8,[2,54])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS
 N2378	SDS(108,44,8,[3,3,12])	Open	Open	none	SignedDifferenceSets.HalfRows.n2378_not_hasSDS	Z29	4	halving	ours	2026-11-07	johnson:none:lean
 N2379	SDS(108,44,8,[3,6,6])	Open	Open	exists	SignedDifferenceSets.SetRows.N2379.hasSDS	Z50	8	sets	johnson	2026-11-25	johnson:exists:set-verified
 N2380	SDS(108,44,8,[3,36])	Open	Open	none	SignedDifferenceSets.HalfRows.n2380_not_hasSDS	Z29	4	halving	ours	2026-11-07	johnson:none:lean
-N2381	SDS(108,44,8,[6,18])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N2381	SDS(108,44,8,[6,18])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N2381.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N2382	SDS(108,44,8,[108])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N2383	SDS(108,52,16,[2,54])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N2384	SDS(108,52,16,[3,3,12])	Open	Open	none	SignedDifferenceSets.HalfRows.n2384_not_hasSDS	Z29	4	halving	ours	2026-11-07	johnson:none:lean
 N2385	SDS(108,52,16,[3,6,6])	Open	Open	exists	SignedDifferenceSets.SetRows.N2385.hasSDS	Z50	8	sets	johnson	2026-11-25	johnson:exists:set-verified
 N2386	SDS(108,52,16,[3,36])	Open	Open	none	SignedDifferenceSets.HalfRows.n2386_not_hasSDS	Z29	4	halving	ours	2026-11-07	johnson:none:lean
-N2387	SDS(108,52,16,[6,18])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N2387	SDS(108,52,16,[6,18])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N2387.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N2388	SDS(108,52,16,[108])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N2389	SDS(108,56,4,[2,54])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N2390	SDS(108,56,4,[3,3,12])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
@@ -4090,7 +4090,7 @@ N4088	SDS(135,37,6,[135])	No	No	none					gordon-v1.2	2026-04-24	gordon-v2.0:none
 N4089	SDS(135,39,3,[3,3,15])	Open	Open	open					johnson	2026-11-25	johnson:none:claim
 N4090	SDS(135,39,3,[3,45])	Open	Open	open					johnson	2026-11-25	johnson:none:claim
 N4091	SDS(135,39,3,[135])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N4092	SDS(135,40,4,[3,3,15])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N4092	SDS(135,40,4,[3,3,15])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N4092.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N4093	SDS(135,40,4,[3,45])	Open	Open	open					johnson	2026-11-25	johnson:none:claim
 N4094	SDS(135,40,4,[135])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N4095	SDS(135,47,11,[3,3,15])	Open	Open	open					johnson	2026-11-25	johnson:none:claim
@@ -4683,8 +4683,8 @@ N4681	SDS(144,42,6,[2,6,12])	Open	Open	exists	SignedDifferenceSets.SetRows.N4681
 N4682	SDS(144,42,6,[2,72])	Open	Open	none	SignedDifferenceSets.MaDividedRows.N4682.not_hasSDS	Z39	4	divided	ours	2026-11-19	johnson:none:replay
 N4683	SDS(144,42,6,[3,48])	Open	Open	none	SignedDifferenceSets.descentRows1_not_hasSDS	Z29	4	mod8	ours	2026-11-07	johnson:none:lean
 N4684	SDS(144,42,6,[4,36])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N4685	SDS(144,42,6,[6,24])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N4686	SDS(144,42,6,[12,12])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N4685	SDS(144,42,6,[6,24])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N4685.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N4686	SDS(144,42,6,[12,12])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N4686.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N4687	SDS(144,42,6,[144])	Open	Open	none	SignedDifferenceSets.descentRows1_not_hasSDS	Z29	4	mod8	ours	2026-11-07	johnson:none:lean
 N4688	SDS(144,48,12,[2,2,2,18])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N4689	SDS(144,48,12,[2,2,6,6])	Open	Open	open					johnson	2026-11-25	johnson:none:claim
@@ -4693,7 +4693,7 @@ N4691	SDS(144,48,12,[2,6,12])	Open	Open	open					johnson	2026-11-25	johnson:none
 N4692	SDS(144,48,12,[2,72])	Open	Open	none	SignedDifferenceSets.MaDividedRows.N4692.not_hasSDS	Z39	4	divided	ours	2026-11-19	johnson:none:replay
 N4693	SDS(144,48,12,[3,48])	Open	Open	none	SignedDifferenceSets.HalfRows.n4693_not_hasSDS	Z29	4	halving	ours	2026-11-07	johnson:none:lean
 N4694	SDS(144,48,12,[4,36])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N4695	SDS(144,48,12,[6,24])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N4695	SDS(144,48,12,[6,24])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N4695.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N4696	SDS(144,48,12,[12,12])	Open	Open	open					johnson	2026-11-25	johnson:none:claim
 N4697	SDS(144,48,12,[144])	Open	Open	none	SignedDifferenceSets.HalfRows.n4697_not_hasSDS	Z29	4	halving	ours	2026-11-07	johnson:none:lean
 N4698	SDS(144,53,4,[2,2,2,18])	Open	Open	none	SignedDifferenceSets.OrbitFibreRows.Part02.N4698.not_hasSDS	Z56	6	orbitfibres	johnson	2026-11-25	johnson:none:claim
@@ -4997,7 +4997,7 @@ N4995	SDS(147,57,8,[7,21])	Open	Open	exists	SignedDifferenceSets.SetRows.N4995.h
 N4996	SDS(147,57,8,[147])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N4997	SDS(147,61,10,[7,21])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper;4ndrxxs:none:lean
 N4998	SDS(147,61,10,[147])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper;4ndrxxs:none:lean
-N4999	SDS(147,65,16,[7,21])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N4999	SDS(147,65,16,[7,21])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N4999.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N5000	SDS(147,65,16,[147])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N5001	SDS(147,67,7,[7,21])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper;4ndrxxs:none:lean
 N5002	SDS(147,67,7,[147])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper;4ndrxxs:none:lean
@@ -5021,7 +5021,7 @@ N5019	SDS(147,77,38,[7,21])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;g
 N5020	SDS(147,77,38,[147])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper;4ndrxxs:none:lean
 N5021	SDS(147,79,1,[7,21])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper;4ndrxxs:none:lean
 N5022	SDS(147,79,1,[147])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper;4ndrxxs:none:lean
-N5023	SDS(147,82,33,[7,21])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N5023	SDS(147,82,33,[7,21])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N5023.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N5024	SDS(147,82,33,[147])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N5025	SDS(147,82,39,[7,21])	Open	Open	none	SignedDifferenceSets.TomographyQuotRows.N5025.not_hasSDS	Z44	7	ils	ours	2026-11-19	
 N5026	SDS(147,82,39,[147])	Open	No	none	SignedDifferenceSets.unramifiedRows1_not_hasSDS	Z30	6	unram	ours	2026-11-07	gordon-v2.0:none:computed
@@ -5029,7 +5029,7 @@ N5027	SDS(147,85,6,[7,21])	Open	Open	none	SignedDifferenceSets.TomographyQuotRow
 N5028	SDS(147,85,6,[147])	Open	Open	none	SignedDifferenceSets.QuotSplitRows.Part01.n5028_not_hasSDS	Z80	5	modqsplit	johnson	2026-11-25	johnson:none:claim
 N5029	SDS(147,89,32,[7,21])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper;4ndrxxs:none:lean
 N5030	SDS(147,89,32,[147])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper;4ndrxxs:none:lean
-N5031	SDS(147,89,40,[7,21])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N5031	SDS(147,89,40,[7,21])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N5031.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N5032	SDS(147,89,40,[147])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N5033	SDS(147,91,3,[7,21])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N5034	SDS(147,91,3,[147])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
@@ -5264,7 +5264,7 @@ N5262	SDS(150,86,22,[5,30])	Open	Open	none	SignedDifferenceSets.BoxRows.part01_n
 N5263	SDS(150,86,22,[150])	Open	Open	none	SignedDifferenceSets.BoxRows.part01_not_hasSDS	Z10	4	box	ours	2026-11-07	johnson:none:lean
 N5264	SDS(150,95,26,[5,30])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper;4ndrxxs:none:lean
 N5265	SDS(150,95,26,[150])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper;4ndrxxs:none:lean
-N5266	SDS(150,102,2,[5,30])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N5266	SDS(150,102,2,[5,30])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N5266.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N5267	SDS(150,102,2,[150])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N5268	SDS(150,104,8,[5,30])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N5269	SDS(150,104,8,[150])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
@@ -6231,7 +6231,7 @@ N6229	SDS(162,141,44,[3,3,18])	Open	No	none					he-wu	2026-08-24	he-wu:none:pape
 N6230	SDS(162,141,44,[3,54])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N6231	SDS(162,141,44,[9,18])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N6232	SDS(162,141,44,[162])	No	No	none					gordon-v1.2	2026-04-24	gordon-v2.0:none:computed
-N6233	SDS(162,141,60,[3,3,3,6])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N6233	SDS(162,141,60,[3,3,3,6])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N6233.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N6234	SDS(162,141,60,[3,3,18])	Open	Open	open					johnson	2026-11-25	johnson:none:claim
 N6235	SDS(162,141,60,[3,54])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N6236	SDS(162,141,60,[9,18])	Open	Open	open					johnson	2026-11-25	johnson:none:claim
@@ -8980,10 +8980,10 @@ N8978	SDS(192,158,58,[4,4,12])	Open	Open	none	SignedDifferenceSets.BoxRows.part0
 N8979	SDS(192,158,58,[4,48])	Open	Open	none	SignedDifferenceSets.RuleERows.n8979_not_hasSDS	Z68	4	rulee	johnson	2026-11-25	johnson:none:claim
 N8980	SDS(192,158,58,[8,24])	Open	Open	none	SignedDifferenceSets.RuleERows.n8980_not_hasSDS	Z68	4	rulee	johnson	2026-11-25	johnson:none:claim
 N8981	SDS(192,158,58,[192])	Open	Open	none	SignedDifferenceSets.descentRows1_not_hasSDS	Z29	4	mod8	ours	2026-11-07	johnson:none:lean
-N8982	SDS(192,160,96,[2,2,2,2,2,6])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N8982	SDS(192,160,96,[2,2,2,2,2,6])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N8982.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N8983	SDS(192,160,96,[2,2,2,2,12])	Open	Open	open					johnson	2026-11-25	johnson:none:claim
 N8984	SDS(192,160,96,[2,2,2,24])	Open	Open	open					johnson	2026-11-25	johnson:none:claim
-N8985	SDS(192,160,96,[2,2,4,12])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N8985	SDS(192,160,96,[2,2,4,12])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N8985.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N8986	SDS(192,160,96,[2,2,48])	Open	Open	none	SignedDifferenceSets.EdgeSplitRows.n8986_not_hasSDS	Z66	4	edge	johnson	2026-11-25	johnson:none:sketch
 N8987	SDS(192,160,96,[2,4,24])	Open	Open	open					johnson	2026-11-25	johnson:none:claim
 N8988	SDS(192,160,96,[2,96])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02	Z24	4	ma	ours	2026-11-07	johnson:none:lean
@@ -9717,10 +9717,10 @@ N9715	SDS(200,102,6,[5,40])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;g
 N9716	SDS(200,102,6,[10,20])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N9717	SDS(200,102,6,[200])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N9718	SDS(200,104,4,[2,2,50])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N9719	SDS(200,104,4,[2,10,10])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N9719	SDS(200,104,4,[2,10,10])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N9719.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N9720	SDS(200,104,4,[2,100])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N9721	SDS(200,104,4,[5,40])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N9722	SDS(200,104,4,[10,20])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N9721	SDS(200,104,4,[5,40])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N9721.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N9722	SDS(200,104,4,[10,20])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N9722.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N9723	SDS(200,104,4,[200])	Open	Open	none	SignedDifferenceSets.HalfRows.n9723_not_hasSDS	Z29	4	halving	ours	2026-11-07	johnson:none:lean
 N9724	SDS(200,106,42,[2,2,50])	Open	Open	none	SignedDifferenceSets.realCharsRows_not_hasSDS	Z17	4	smallexp2	ours	2026-11-07	johnson:none:lean
 N9725	SDS(200,106,42,[2,10,10])	Open	Open	none	SignedDifferenceSets.realCharsRows_not_hasSDS	Z17	4	smallexp2	ours	2026-11-07	johnson:none:lean
@@ -9735,10 +9735,10 @@ N9733	SDS(200,111,22,[5,40])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;
 N9734	SDS(200,111,22,[10,20])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N9735	SDS(200,111,22,[200])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N9736	SDS(200,112,12,[2,2,50])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N9737	SDS(200,112,12,[2,10,10])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N9737	SDS(200,112,12,[2,10,10])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N9737.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N9738	SDS(200,112,12,[2,100])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N9739	SDS(200,112,12,[5,40])	Open	Open	open					johnson	2026-11-29	johnson:exists:set-verified
-N9740	SDS(200,112,12,[10,20])	Open	Open	open					johnson	2026-11-29	johnson:exists:set-verified
+N9739	SDS(200,112,12,[5,40])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N9739.hasSDS				johnson	2026-11-29	johnson:exists:set-verified
+N9740	SDS(200,112,12,[10,20])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N9740.hasSDS				johnson	2026-11-29	johnson:exists:set-verified
 N9741	SDS(200,112,12,[200])	Open	Open	none	SignedDifferenceSets.HalfRows.n9741_not_hasSDS	Z29	4	halving	ours	2026-11-07	johnson:none:lean
 N9742	SDS(200,114,30,[2,2,50])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N9743	SDS(200,114,30,[2,10,10])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
@@ -11425,12 +11425,12 @@ N11423	SDS(216,154,10,[6,6,6])	Open	Open	none	SignedDifferenceSets.realCharsRows
 N11424	SDS(216,154,10,[6,36])	Open	Open	none	SignedDifferenceSets.gaussCharsRows2_not_hasSDS	Z18	4	smallexp4	ours	2026-11-07	johnson:none:lean
 N11425	SDS(216,154,10,[216])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N11426	SDS(216,160,16,[2,2,54])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N11427	SDS(216,160,16,[2,6,18])	Open	Open	open					johnson	2026-11-29	johnson:exists:set-verified
+N11427	SDS(216,160,16,[2,6,18])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N11427.hasSDS				johnson	2026-11-29	johnson:exists:set-verified
 N11428	SDS(216,160,16,[2,108])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N11429	SDS(216,160,16,[3,3,24])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N11430	SDS(216,160,16,[3,6,12])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N11430	SDS(216,160,16,[3,6,12])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N11430.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N11431	SDS(216,160,16,[3,72])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N11432	SDS(216,160,16,[6,6,6])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N11432	SDS(216,160,16,[6,6,6])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N11432.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N11433	SDS(216,160,16,[6,36])	Open	Open	open					johnson	2026-11-29	johnson:none:claim
 N11434	SDS(216,160,16,[216])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N11435	SDS(216,164,4,[2,2,54])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
@@ -11479,12 +11479,12 @@ N11477	SDS(216,170,22,[6,6,6])	Open	No	none					he-wu	2026-08-24	he-wu:none:pape
 N11478	SDS(216,170,22,[6,36])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N11479	SDS(216,170,22,[216])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N11480	SDS(216,176,32,[2,2,54])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N11481	SDS(216,176,32,[2,6,18])	Open	Open	open					johnson	2026-11-29	johnson:exists:set-verified
+N11481	SDS(216,176,32,[2,6,18])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N11481.hasSDS				johnson	2026-11-29	johnson:exists:set-verified
 N11482	SDS(216,176,32,[2,108])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N11483	SDS(216,176,32,[3,3,24])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N11484	SDS(216,176,32,[3,6,12])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N11484	SDS(216,176,32,[3,6,12])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N11484.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N11485	SDS(216,176,32,[3,72])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N11486	SDS(216,176,32,[6,6,6])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N11486	SDS(216,176,32,[6,6,6])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N11486.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N11487	SDS(216,176,32,[6,36])	Open	Open	open							
 N11488	SDS(216,176,32,[216])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N11489	SDS(216,176,140,[2,2,54])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02	Z24	4	ma	ours	2026-11-07	johnson:none:lean
@@ -11581,7 +11581,7 @@ N11579	SDS(217,28,3,[217])	No	No	none					gordon-v1.2	2026-04-24	gordon-v2.0:non
 N11580	SDS(217,36,4,[217])	No	No	none					gordon-v1.2	2026-04-24	gordon-v2.0:none:computed
 N11581	SDS(217,40,1,[217])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N11582	SDS(217,49,10,[217])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
-N11583	SDS(217,52,2,[217])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N11583	SDS(217,52,2,[217])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N11583.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N11584	SDS(217,73,1,[217])	Open	Open	none	SignedDifferenceSets.SelfConjugacyRows.part02_not_hasSDS	Z8	4	turyn	gokanakonda	2026-09-13	gokanakonda:none:paper;johnson:none:lean
 N11585	SDS(217,73,6,[217])	Open	Open	open					johnson	2026-11-29	johnson:none:claim
 N11586	SDS(217,73,23,[217])	Open	Open	open							
@@ -12199,7 +12199,7 @@ N12197	SDS(224,112,48,[2,2,2,28])	Open	Open	exists	SignedDifferenceSets.SetRows.
 N12198	SDS(224,112,48,[2,2,56])	Open	Open	exists	SignedDifferenceSets.SetRows.N12198.hasSDS	Z50	8	sets	johnson	2026-11-29	johnson:exists:set-verified
 N12199	SDS(224,112,48,[2,4,28])	Open	Open	exists	SignedDifferenceSets.SetRows.N12199.hasSDS	Z50	8	sets	johnson	2026-11-25	johnson:exists:set-verified
 N12200	SDS(224,112,48,[2,112])	Open	Open	open					johnson	2026-11-29	johnson:none:claim
-N12201	SDS(224,112,48,[4,56])	Open	Open	open					johnson	2026-11-29	johnson:exists:set-verified
+N12201	SDS(224,112,48,[4,56])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N12201.hasSDS				johnson	2026-11-29	johnson:exists:set-verified
 N12202	SDS(224,112,48,[224])	Open	Open	none	SignedDifferenceSets.ConfinementRows.n12202_not_hasSDS	Z78	6	confinement	johnson	2026-11-25	johnson:none:replay
 N12203	SDS(224,124,24,[2,2,2,2,14])	Open	Open	none	SignedDifferenceSets.SelfConjugacyRows.part02_not_hasSDS	Z8	4	turyn	gokanakonda	2026-09-13	gokanakonda:none:paper;johnson:none:lean
 N12204	SDS(224,124,24,[2,2,2,28])	Open	Open	none	SignedDifferenceSets.SelfConjugacyRows.part02_not_hasSDS	Z8	4	turyn	ours	2026-11-07	johnson:none:lean
@@ -12217,10 +12217,10 @@ N12215	SDS(224,127,14,[4,56])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper
 N12216	SDS(224,127,14,[224])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N12217	SDS(224,128,64,[2,2,2,2,14])	Open	Open	exists	SignedDifferenceSets.SetRows.N12217.hasSDS	Z50	8	sets	johnson	2026-11-25	johnson:exists:set-verified
 N12218	SDS(224,128,64,[2,2,2,28])	Open	Open	exists	SignedDifferenceSets.SetRows.N12218.hasSDS	Z50	8	sets	johnson	2026-11-25	johnson:exists:set-verified
-N12219	SDS(224,128,64,[2,2,56])	Open	Open	open					johnson	2026-11-29	johnson:exists:set-verified
+N12219	SDS(224,128,64,[2,2,56])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N12219.hasSDS				johnson	2026-11-29	johnson:exists:set-verified
 N12220	SDS(224,128,64,[2,4,28])	Open	Open	exists	SignedDifferenceSets.SetRows.N12220.hasSDS	Z50	8	sets	johnson	2026-11-25	johnson:exists:set-verified
 N12221	SDS(224,128,64,[2,112])	Open	Open	open					johnson	2026-11-29	johnson:none:claim
-N12222	SDS(224,128,64,[4,56])	Open	Open	open					johnson	2026-11-29	johnson:exists:set-verified
+N12222	SDS(224,128,64,[4,56])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N12222.hasSDS				johnson	2026-11-29	johnson:exists:set-verified
 N12223	SDS(224,128,64,[224])	Open	Open	none	SignedDifferenceSets.ConfinementRows.n12223_not_hasSDS	Z78	6	confinement	johnson	2026-11-25	johnson:none:replay
 N12224	SDS(224,130,2,[2,2,2,2,14])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N12225	SDS(224,130,2,[2,2,2,28])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
@@ -14448,14 +14448,14 @@ N14446	SDS(243,58,3,[3,9,9])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;
 N14447	SDS(243,58,3,[3,81])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N14448	SDS(243,58,3,[9,27])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N14449	SDS(243,58,3,[243])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
-N14450	SDS(243,69,6,[3,3,3,3,3])	Open	Open	open					johnson	2026-11-29	johnson:exists:set-verified
+N14450	SDS(243,69,6,[3,3,3,3,3])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N14450.hasSDS				johnson	2026-11-29	johnson:exists:set-verified
 N14451	SDS(243,69,6,[3,3,3,9])	Open	Open	open					johnson	2026-11-29	johnson:none:claim
 N14452	SDS(243,69,6,[3,3,27])	Open	Open	open					johnson	2026-11-25	johnson:none:claim
 N14453	SDS(243,69,6,[3,9,9])	Open	Open	open					johnson	2026-11-29	johnson:none:claim
 N14454	SDS(243,69,6,[3,81])	Open	Open	none	SignedDifferenceSets.fieldDescentChainRows_not_hasSDS	Z36	6	fboundchain	ours	2026-11-19	johnson:none:replay
 N14455	SDS(243,69,6,[9,27])	Open	Open	open					johnson	2026-11-25	johnson:none:claim
 N14456	SDS(243,69,6,[243])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N14457	SDS(243,70,7,[3,3,3,3,3])	Open	Open	open					johnson	2026-11-29	johnson:exists:set-verified
+N14457	SDS(243,70,7,[3,3,3,3,3])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N14457.hasSDS				johnson	2026-11-29	johnson:exists:set-verified
 N14458	SDS(243,70,7,[3,3,3,9])	Open	Open	open					johnson	2026-11-29	johnson:none:claim
 N14459	SDS(243,70,7,[3,3,27])	Open	Open	open					johnson	2026-11-25	johnson:none:claim
 N14460	SDS(243,70,7,[3,9,9])	Open	Open	open					johnson	2026-11-29	johnson:none:claim
@@ -14471,24 +14471,24 @@ N14469	SDS(243,80,10,[9,27])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;
 N14470	SDS(243,80,10,[243])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N14471	SDS(243,82,1,[3,3,3,3,3])	Open	Open	exists	SignedDifferenceSets.Answer.N14471.hasSDS				literature	2024	johnson:exists:set-verified
 N14472	SDS(243,82,1,[3,3,3,9])	Open	Open	exists	SignedDifferenceSets.Answer.N14472.hasSDS	Z49	8	sets	ours	2026-11-07	johnson:exists:set-verified
-N14473	SDS(243,82,1,[3,3,27])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N14473	SDS(243,82,1,[3,3,27])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N14473.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N14474	SDS(243,82,1,[3,9,9])	Open	Open	exists	SignedDifferenceSets.SetRows.N14474.hasSDS	Z50	8	sets	johnson	2026-11-25	johnson:exists:set-verified
 N14475	SDS(243,82,1,[3,81])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N14476	SDS(243,82,1,[9,27])	Open	Open	exists	SignedDifferenceSets.SetRows.N14476.hasSDS	Z50	8	sets	johnson	2026-11-25	johnson:exists:set-verified
 N14477	SDS(243,82,1,[243])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N14478	SDS(243,86,5,[3,3,3,3,3])	Open	Open	exists	SignedDifferenceSets.SetRows.N14478.hasSDS	Z50	8	sets	johnson	2026-11-25	johnson:exists:set-verified
-N14479	SDS(243,86,5,[3,3,3,9])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N14480	SDS(243,86,5,[3,3,27])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N14481	SDS(243,86,5,[3,9,9])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N14479	SDS(243,86,5,[3,3,3,9])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N14479.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N14480	SDS(243,86,5,[3,3,27])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N14480.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N14481	SDS(243,86,5,[3,9,9])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N14481.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N14482	SDS(243,86,5,[3,81])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N14483	SDS(243,86,5,[9,27])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N14483	SDS(243,86,5,[9,27])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N14483.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N14484	SDS(243,86,5,[243])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N14485	SDS(243,89,8,[3,3,3,3,3])	Open	Open	exists	SignedDifferenceSets.SetRows.N14485.hasSDS	Z50	8	sets	johnson	2026-11-25	johnson:exists:set-verified
-N14486	SDS(243,89,8,[3,3,3,9])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N14487	SDS(243,89,8,[3,3,27])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N14488	SDS(243,89,8,[3,9,9])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N14486	SDS(243,89,8,[3,3,3,9])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N14486.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N14487	SDS(243,89,8,[3,3,27])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N14487.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N14488	SDS(243,89,8,[3,9,9])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N14488.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N14489	SDS(243,89,8,[3,81])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N14490	SDS(243,89,8,[9,27])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N14490	SDS(243,89,8,[9,27])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N14490.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N14491	SDS(243,89,8,[243])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N14492	SDS(243,91,15,[3,3,3,3,3])	Open	Open	none	SignedDifferenceSets.SelfConjugacyRows.part03_not_hasSDS	Z9	4	turyn	gokanakonda	2026-09-13	gokanakonda:none:paper;johnson:none:lean
 N14493	SDS(243,91,15,[3,3,3,9])	Open	Open	none	SignedDifferenceSets.SelfConjugacyRows.part03_not_hasSDS	Z9	4	turyn	gokanakonda	2026-09-13	gokanakonda:none:paper;johnson:none:lean
@@ -14511,19 +14511,19 @@ N14509	SDS(243,93,14,[3,9,9])	Open	Open	none	SignedDifferenceSets.OrbitImageRows
 N14510	SDS(243,93,14,[3,81])	Open	Open	none	SignedDifferenceSets.CosetRows.n14510_not_hasSDS	Z28	6	contracted	ours	2026-11-07	johnson:none:lean
 N14511	SDS(243,93,14,[9,27])	Open	Open	none	SignedDifferenceSets.CosetRows.n14511_not_hasSDS	Z28	6	contracted	ours	2026-11-07	johnson:none:lean
 N14512	SDS(243,93,14,[243])	No	No	none					gordon-v1.2	2026-04-24	gordon-v2.0:none:computed
-N14513	SDS(243,97,16,[3,3,3,3,3])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N14514	SDS(243,97,16,[3,3,3,9])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N14515	SDS(243,97,16,[3,3,27])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N14516	SDS(243,97,16,[3,9,9])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N14513	SDS(243,97,16,[3,3,3,3,3])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N14513.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N14514	SDS(243,97,16,[3,3,3,9])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N14514.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N14515	SDS(243,97,16,[3,3,27])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N14515.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N14516	SDS(243,97,16,[3,9,9])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N14516.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N14517	SDS(243,97,16,[3,81])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N14518	SDS(243,97,16,[9,27])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N14518	SDS(243,97,16,[9,27])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N14518.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N14519	SDS(243,97,16,[243])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N14520	SDS(243,102,21,[3,3,3,3,3])	Open	Open	exists	SignedDifferenceSets.SetRows.N14520.hasSDS	Z50	8	sets	johnson	2026-11-25	johnson:exists:set-verified
 N14521	SDS(243,102,21,[3,3,3,9])	Open	Open	exists	SignedDifferenceSets.SetRows.N14521.hasSDS	Z50	8	sets	johnson	2026-11-25	johnson:exists:set-verified
 N14522	SDS(243,102,21,[3,3,27])	Open	Open	exists	SignedDifferenceSets.SetRows.N14522.hasSDS	Z50	8	sets	johnson	2026-11-25	johnson:exists:set-verified
 N14523	SDS(243,102,21,[3,9,9])	Open	Open	exists	SignedDifferenceSets.SetRows.N14523.hasSDS	Z50	8	sets	johnson	2026-11-25	johnson:exists:set-verified
 N14524	SDS(243,102,21,[3,81])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N14525	SDS(243,102,21,[9,27])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N14525	SDS(243,102,21,[9,27])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N14525.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N14526	SDS(243,102,21,[243])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N14527	SDS(243,103,13,[3,3,3,3,3])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N14528	SDS(243,103,13,[3,3,3,9])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
@@ -14558,7 +14558,7 @@ N14556	SDS(243,114,33,[3,3,3,9])	Open	Open	exists	SignedDifferenceSets.SetRows.N
 N14557	SDS(243,114,33,[3,3,27])	Open	Open	exists	SignedDifferenceSets.SetRows.N14557.hasSDS	Z50	8	sets	johnson	2026-11-25	johnson:exists:set-verified
 N14558	SDS(243,114,33,[3,9,9])	Open	Open	exists	SignedDifferenceSets.SetRows.N14558.hasSDS	Z50	8	sets	johnson	2026-11-25	johnson:exists:set-verified
 N14559	SDS(243,114,33,[3,81])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N14560	SDS(243,114,33,[9,27])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N14560	SDS(243,114,33,[9,27])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N14560.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N14561	SDS(243,114,33,[243])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N14562	SDS(243,115,3,[3,3,3,3,3])	Open	Open	none	SignedDifferenceSets.SelfConjugacyRows.part03_not_hasSDS	Z8	4	turyn	gokanakonda	2026-09-13	gokanakonda:none:paper;johnson:none:lean
 N14563	SDS(243,115,3,[3,3,3,9])	Open	Open	none	SignedDifferenceSets.SelfConjugacyRows.part03_not_hasSDS	Z8	4	turyn	gokanakonda	2026-09-13	gokanakonda:none:paper;johnson:none:lean
@@ -14623,7 +14623,7 @@ N14621	SDS(243,125,58,[3,9,9])	Open	Open	open					johnson	2026-11-25	johnson:non
 N14622	SDS(243,125,58,[3,81])	Open	Open	none	SignedDifferenceSets.CosetRows.n14622_not_hasSDS	Z28	6	contracted	ours	2026-11-07	johnson:none:lean
 N14623	SDS(243,125,58,[9,27])	Open	Open	none	SignedDifferenceSets.OrbitImageRows.Part05.N14623.not_hasSDS	Z56	6	orbitfibres	johnson	2026-11-25	johnson:none:claim
 N14624	SDS(243,125,58,[243])	No	No	none					gordon-v1.2	2026-04-24	gordon-v2.0:none:computed
-N14625	SDS(243,125,62,[3,3,3,3,3])	Open	Open	open					johnson	2026-11-29	johnson:exists:set-verified
+N14625	SDS(243,125,62,[3,3,3,3,3])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N14625.hasSDS				johnson	2026-11-29	johnson:exists:set-verified
 N14626	SDS(243,125,62,[3,3,3,9])	Open	Open	open					johnson	2026-11-25	johnson:none:claim
 N14627	SDS(243,125,62,[3,3,27])	Open	Open	open					johnson	2026-11-25	johnson:none:claim
 N14628	SDS(243,125,62,[3,9,9])	Open	Open	open					johnson	2026-11-29	johnson:none:claim
@@ -14672,10 +14672,10 @@ N14670	SDS(243,136,30,[3,9,9])	Open	No	none					he-wu	2026-08-24	he-wu:none:pape
 N14671	SDS(243,136,30,[3,81])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N14672	SDS(243,136,30,[9,27])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N14673	SDS(243,136,30,[243])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
-N14674	SDS(243,137,56,[3,3,3,3,3])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N14675	SDS(243,137,56,[3,3,3,9])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N14676	SDS(243,137,56,[3,3,27])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N14677	SDS(243,137,56,[3,9,9])	Open	Open	open					johnson	2026-11-29	johnson:exists:set-verified
+N14674	SDS(243,137,56,[3,3,3,3,3])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N14674.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N14675	SDS(243,137,56,[3,3,3,9])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N14675.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N14676	SDS(243,137,56,[3,3,27])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N14676.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N14677	SDS(243,137,56,[3,9,9])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N14677.hasSDS				johnson	2026-11-29	johnson:exists:set-verified
 N14678	SDS(243,137,56,[3,81])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N14679	SDS(243,137,56,[9,27])	Open	Open	open					johnson	2026-11-29	johnson:none:claim
 N14680	SDS(243,137,56,[243])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02	Z24	4	ma	ours	2026-11-07	johnson:none:lean
@@ -14701,11 +14701,11 @@ N14699	SDS(243,146,55,[3,81])	Open	Open	none	SignedDifferenceSets.CosetRows.n146
 N14700	SDS(243,146,55,[9,27])	Open	Open	none	SignedDifferenceSets.OrbitImageRows.Part06.N14700.not_hasSDS	Z56	6	orbitfibres	johnson	2026-11-25	johnson:none:claim
 N14701	SDS(243,146,55,[243])	Open	Open	none	SignedDifferenceSets.OrbitRows.n14701_not_hasSDS	Z15	6	mcfarland	ours	2026-11-07	johnson:none:lean
 N14702	SDS(243,146,65,[3,3,3,3,3])	Open	Open	exists	SignedDifferenceSets.SetRows.N14702.hasSDS	Z50	8	sets	johnson	2026-11-25	johnson:exists:set-verified
-N14703	SDS(243,146,65,[3,3,3,9])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N14704	SDS(243,146,65,[3,3,27])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N14705	SDS(243,146,65,[3,9,9])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N14703	SDS(243,146,65,[3,3,3,9])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N14703.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N14704	SDS(243,146,65,[3,3,27])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N14704.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N14705	SDS(243,146,65,[3,9,9])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N14705.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N14706	SDS(243,146,65,[3,81])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N14707	SDS(243,146,65,[9,27])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N14707	SDS(243,146,65,[9,27])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N14707.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N14708	SDS(243,146,65,[243])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N14709	SDS(243,147,11,[3,3,3,3,3])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N14710	SDS(243,147,11,[3,3,3,9])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
@@ -14778,7 +14778,7 @@ N14776	SDS(243,166,39,[3,81])	Open	Open	none	SignedDifferenceSets.unramifiedRows
 N14777	SDS(243,166,39,[9,27])	Open	Open	none	SignedDifferenceSets.RuleQRows.n14777_not_hasSDS	Z57	6	ruleqplain	johnson	2026-11-25	johnson:none:claim
 N14778	SDS(243,166,39,[243])	Open	Open	none	SignedDifferenceSets.unramifiedRows1_not_hasSDS	Z30	6	unram	ours	2026-11-07	johnson:none:replay
 N14779	SDS(243,166,85,[3,3,3,3,3])	Open	Open	exists	SignedDifferenceSets.SetRows.N14779.hasSDS	Z50	8	sets	johnson	2026-11-25	johnson:exists:set-verified
-N14780	SDS(243,166,85,[3,3,3,9])	Open	Open	open					johnson	2026-11-29	johnson:exists:set-verified
+N14780	SDS(243,166,85,[3,3,3,9])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N14780.hasSDS				johnson	2026-11-29	johnson:exists:set-verified
 N14781	SDS(243,166,85,[3,3,27])	Open	Open	open					johnson	2026-11-29	johnson:none:claim
 N14782	SDS(243,166,85,[3,9,9])	Open	Open	open							
 N14783	SDS(243,166,85,[3,81])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02	Z24	4	ma	ours	2026-11-07	johnson:none:lean
@@ -14931,7 +14931,7 @@ N14929	SDS(243,201,20,[3,9,9])	Open	Open	open					johnson	2026-11-25	johnson:non
 N14930	SDS(243,201,20,[3,81])	Open	Open	none	SignedDifferenceSets.unramifiedRows1_not_hasSDS	Z30	6	unram	ours	2026-11-07	johnson:none:lean
 N14931	SDS(243,201,20,[9,27])	Open	Open	none	SignedDifferenceSets.IndexQRows.n14931_not_hasSDS	Z102	6	forcedzeros	johnson	2026-11-25	johnson:none:claim
 N14932	SDS(243,201,20,[243])	Open	Open	none	SignedDifferenceSets.unramifiedRows1_not_hasSDS	Z30	6	unram	ours	2026-11-07	johnson:none:replay
-N14933	SDS(243,201,120,[3,3,3,3,3])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N14933	SDS(243,201,120,[3,3,3,3,3])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N14933.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N14934	SDS(243,201,120,[3,3,3,9])	Open	Open	open							
 N14935	SDS(243,201,120,[3,3,27])	Open	Open	open					johnson	2026-11-29	johnson:none:claim
 N14936	SDS(243,201,120,[3,9,9])	Open	Open	open							
@@ -15029,7 +15029,7 @@ N15027	SDS(243,214,15,[3,9,9])	Open	Open	open					johnson	2026-11-25	johnson:non
 N15028	SDS(243,214,15,[3,81])	Open	Open	none	SignedDifferenceSets.unramifiedRows1_not_hasSDS	Z30	6	unram	ours	2026-11-07	johnson:none:lean
 N15029	SDS(243,214,15,[9,27])	Open	Open	none	SignedDifferenceSets.IndexQRows.n15029_not_hasSDS	Z102	6	forcedzeros	johnson	2026-11-25	johnson:none:claim
 N15030	SDS(243,214,15,[243])	Open	Open	none	SignedDifferenceSets.unramifiedRows1_not_hasSDS	Z30	6	unram	ours	2026-11-07	johnson:none:replay
-N15031	SDS(243,214,133,[3,3,3,3,3])	Open	Open	open					johnson	2026-11-29	johnson:exists:set-verified
+N15031	SDS(243,214,133,[3,3,3,3,3])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N15031.hasSDS				johnson	2026-11-29	johnson:exists:set-verified
 N15032	SDS(243,214,133,[3,3,3,9])	Open	Open	open							
 N15033	SDS(243,214,133,[3,3,27])	Open	Open	open					johnson	2026-11-25	johnson:none:claim
 N15034	SDS(243,214,133,[3,9,9])	Open	Open	open							
@@ -16015,8 +16015,8 @@ N16013	SDS(250,93,4,[250])	No	No	none					gordon-v1.2	2026-04-24	gordon-v2.0:non
 N16014	SDS(250,99,30,[5,5,10])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N16015	SDS(250,99,30,[5,50])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N16016	SDS(250,99,30,[250])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
-N16017	SDS(250,106,6,[5,5,10])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N16018	SDS(250,106,6,[5,50])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N16017	SDS(250,106,6,[5,5,10])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N16017.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N16018	SDS(250,106,6,[5,50])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N16018.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N16019	SDS(250,106,6,[250])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N16020	SDS(250,108,24,[5,5,10])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N16021	SDS(250,108,24,[5,50])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
@@ -16027,7 +16027,7 @@ N16025	SDS(250,111,10,[250])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;
 N16026	SDS(250,112,16,[5,5,10])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N16027	SDS(250,112,16,[5,50])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N16028	SDS(250,112,16,[250])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
-N16029	SDS(250,114,14,[5,5,10])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N16029	SDS(250,114,14,[5,5,10])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N16029.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N16030	SDS(250,114,14,[5,50])	Open	Open	open					johnson	2026-11-25	johnson:none:claim
 N16031	SDS(250,114,14,[250])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N16032	SDS(250,124,8,[5,5,10])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
@@ -16815,7 +16815,7 @@ N16813	SDS(256,70,6,[2,2,4,16])	Open	Open	exists	SignedDifferenceSets.SetRows.N1
 N16814	SDS(256,70,6,[2,2,8,8])	Open	Open	exists	SignedDifferenceSets.SetRows.N16814.hasSDS	Z96	8	sets	johnson	2026-11-25	johnson:exists:set-verified
 N16815	SDS(256,70,6,[2,2,64])	Open	Open	none	SignedDifferenceSets.MaDivided2Rows.N16815.not_hasSDS	Z42	4	divided	ours	2026-11-19	johnson:none:lean
 N16816	SDS(256,70,6,[2,4,4,8])	Open	Open	exists	SignedDifferenceSets.SetRows.N16816.hasSDS	Z96	8	sets	johnson	2026-11-25	johnson:exists:set-verified
-N16817	SDS(256,70,6,[2,4,32])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N16817	SDS(256,70,6,[2,4,32])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N16817.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N16818	SDS(256,70,6,[2,8,16])	Open	Open	exists	SignedDifferenceSets.SetRows.N16818.hasSDS	Z96	8	sets	johnson	2026-11-25	johnson:exists:set-verified
 N16819	SDS(256,70,6,[2,128])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N16820	SDS(256,70,6,[4,4,4,4])	Open	Open	exists	SignedDifferenceSets.SetRows.N16820.hasSDS	Z96	8	sets	johnson	2026-11-25	johnson:exists:set-verified
@@ -16859,7 +16859,7 @@ N16857	SDS(256,76,12,[2,2,4,16])	Open	Open	exists	SignedDifferenceSets.SetRows.N
 N16858	SDS(256,76,12,[2,2,8,8])	Open	Open	exists	SignedDifferenceSets.SetRows.N16858.hasSDS	Z96	8	sets	johnson	2026-11-25	johnson:exists:set-verified
 N16859	SDS(256,76,12,[2,2,64])	Open	Open	none	SignedDifferenceSets.EdgeSplitRows.n16859_not_hasSDS	Z66	4	edge	johnson	2026-11-25	johnson:none:sketch
 N16860	SDS(256,76,12,[2,4,4,8])	Open	Open	exists	SignedDifferenceSets.SetRows.N16860.hasSDS	Z96	8	sets	johnson	2026-11-25	johnson:exists:set-verified
-N16861	SDS(256,76,12,[2,4,32])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N16861	SDS(256,76,12,[2,4,32])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N16861.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N16862	SDS(256,76,12,[2,8,16])	Open	Open	exists	SignedDifferenceSets.SetRows.N16862.hasSDS	Z96	8	sets	johnson	2026-11-25	johnson:exists:set-verified
 N16863	SDS(256,76,12,[2,128])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N16864	SDS(256,76,12,[4,4,4,4])	Open	Open	exists	SignedDifferenceSets.SetRows.N16864.hasSDS	Z96	8	sets	johnson	2026-11-25	johnson:exists:set-verified
@@ -16881,11 +16881,11 @@ N16879	SDS(256,84,20,[2,2,4,16])	Open	Open	exists	SignedDifferenceSets.SetRows.N
 N16880	SDS(256,84,20,[2,2,8,8])	Open	Open	exists	SignedDifferenceSets.SetRows.N16880.hasSDS	Z96	8	sets	johnson	2026-11-25	johnson:exists:set-verified
 N16881	SDS(256,84,20,[2,2,64])	Open	Open	none	SignedDifferenceSets.EdgeSplitRows.n16881_not_hasSDS	Z66	4	edge	johnson	2026-11-25	johnson:none:sketch
 N16882	SDS(256,84,20,[2,4,4,8])	Open	Open	exists	SignedDifferenceSets.SetRows.N16882.hasSDS	Z96	8	sets	johnson	2026-11-25	johnson:exists:set-verified
-N16883	SDS(256,84,20,[2,4,32])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N16883	SDS(256,84,20,[2,4,32])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N16883.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N16884	SDS(256,84,20,[2,8,16])	Open	Open	exists	SignedDifferenceSets.SetRows.N16884.hasSDS	Z96	8	sets	johnson	2026-11-25	johnson:exists:set-verified
 N16885	SDS(256,84,20,[2,128])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N16886	SDS(256,84,20,[4,4,4,4])	Open	Open	exists	SignedDifferenceSets.SetRows.N16886.hasSDS	Z96	8	sets	johnson	2026-11-25	johnson:exists:set-verified
-N16887	SDS(256,84,20,[4,4,16])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N16887	SDS(256,84,20,[4,4,16])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N16887.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N16888	SDS(256,84,20,[4,8,8])	Open	Open	exists	SignedDifferenceSets.SetRows.N16888.hasSDS	Z96	8	sets	johnson	2026-11-25	johnson:exists:set-verified
 N16889	SDS(256,84,20,[4,64])	Open	Open	none	SignedDifferenceSets.EdgeSplitRows.n16889_not_hasSDS	Z66	4	edge	johnson	2026-11-25	johnson:none:sketch
 N16890	SDS(256,84,20,[8,32])	Open	Open	exists	SignedDifferenceSets.SetRows.N16890.hasSDS	Z96	8	sets	johnson	2026-11-25	johnson:exists:set-verified
@@ -16917,7 +16917,7 @@ N16915	SDS(256,94,30,[2,2,2,2,2,2,2,2])	Open	Open	exists	SignedDifferenceSets.Se
 N16916	SDS(256,94,30,[2,2,2,2,2,2,4])	Open	Open	exists	SignedDifferenceSets.SetRows.N16916.hasSDS	Z96	8	sets	johnson	2026-11-25	johnson:exists:set-verified
 N16917	SDS(256,94,30,[2,2,2,2,2,8])	Open	Open	exists	SignedDifferenceSets.SetRows.N16917.hasSDS	Z96	8	sets	johnson	2026-11-25	johnson:exists:set-verified
 N16918	SDS(256,94,30,[2,2,2,2,4,4])	Open	Open	exists	SignedDifferenceSets.SetRows.N16918.hasSDS	Z96	8	sets	johnson	2026-11-25	johnson:exists:set-verified
-N16919	SDS(256,94,30,[2,2,2,2,16])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N16919	SDS(256,94,30,[2,2,2,2,16])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N16919.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N16920	SDS(256,94,30,[2,2,2,4,8])	Open	Open	exists	SignedDifferenceSets.SetRows.N16920.hasSDS	Z96	8	sets	johnson	2026-11-25	johnson:exists:set-verified
 N16921	SDS(256,94,30,[2,2,2,32])	Open	Open	none	SignedDifferenceSets.TwoPowerSlicesRows.n16921_not_hasSDS	Z73	4	sc2	johnson	2026-11-25	johnson:none:claim
 N16922	SDS(256,94,30,[2,2,4,4,4])	Open	Open	exists	SignedDifferenceSets.SetRows.N16922.hasSDS	Z96	8	sets	johnson	2026-11-25	johnson:exists:set-verified
@@ -16929,7 +16929,7 @@ N16927	SDS(256,94,30,[2,4,32])	Open	Open	open
 N16928	SDS(256,94,30,[2,8,16])	Open	Open	exists	SignedDifferenceSets.SetRows.N16928.hasSDS	Z96	8	sets	johnson	2026-11-25	johnson:exists:set-verified
 N16929	SDS(256,94,30,[2,128])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N16930	SDS(256,94,30,[4,4,4,4])	Open	Open	exists	SignedDifferenceSets.SetRows.N16930.hasSDS	Z96	8	sets	johnson	2026-11-25	johnson:exists:set-verified
-N16931	SDS(256,94,30,[4,4,16])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N16931	SDS(256,94,30,[4,4,16])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N16931.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N16932	SDS(256,94,30,[4,8,8])	Open	Open	exists	SignedDifferenceSets.SetRows.N16932.hasSDS	Z96	8	sets	johnson	2026-11-25	johnson:exists:set-verified
 N16933	SDS(256,94,30,[4,64])	Open	Open	none	SignedDifferenceSets.MaDivided2Rows.N16933.not_hasSDS	Z42	4	divided	ours	2026-11-19	johnson:none:lean
 N16934	SDS(256,94,30,[8,32])	Open	Open	exists	SignedDifferenceSets.SetRows.N16934.hasSDS	Z96	8	sets	johnson	2026-11-25	johnson:exists:set-verified
@@ -17192,7 +17192,7 @@ N17190	SDS(256,154,54,[2,4,4,8])	Open	Open	open
 N17191	SDS(256,154,54,[2,4,32])	Open	Open	open					johnson	2026-11-29	johnson:none:claim
 N17192	SDS(256,154,54,[2,8,16])	Open	Open	open							
 N17193	SDS(256,154,54,[2,128])	Open	Open	none	SignedDifferenceSets.fieldDescentChainRows_not_hasSDS	Z36	6	fboundchain	ours	2026-11-19	johnson:none:lean
-N17194	SDS(256,154,54,[4,4,4,4])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N17194	SDS(256,154,54,[4,4,4,4])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N17194.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N17195	SDS(256,154,54,[4,4,16])	Open	Open	open							
 N17196	SDS(256,154,54,[4,8,8])	Open	Open	exists	SignedDifferenceSets.SetRows.N17196.hasSDS	Z96	8	sets	johnson	2026-11-25	johnson:exists:set-verified
 N17197	SDS(256,154,54,[4,64])	Open	Open	open					johnson	2026-11-25	johnson:none:claim
@@ -17203,7 +17203,7 @@ N17201	SDS(256,154,90,[2,2,2,2,2,2,2,2])	Open	Open	exists	SignedDifferenceSets.A
 N17202	SDS(256,154,90,[2,2,2,2,2,2,4])	Open	Open	exists	SignedDifferenceSets.SetRows.N17202.hasSDS	Z96	8	sets	johnson	2026-11-25	johnson:exists:set-verified
 N17203	SDS(256,154,90,[2,2,2,2,2,8])	Open	Open	exists	SignedDifferenceSets.SetRows.N17203.hasSDS	Z96	8	sets	johnson	2026-11-25	johnson:exists:set-verified
 N17204	SDS(256,154,90,[2,2,2,2,4,4])	Open	Open	exists	SignedDifferenceSets.SetRows.N17204.hasSDS	Z96	8	sets	johnson	2026-11-25	johnson:exists:set-verified
-N17205	SDS(256,154,90,[2,2,2,2,16])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N17205	SDS(256,154,90,[2,2,2,2,16])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N17205.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N17206	SDS(256,154,90,[2,2,2,4,8])	Open	Open	exists	SignedDifferenceSets.SetRows.N17206.hasSDS	Z96	8	sets	johnson	2026-11-25	johnson:exists:set-verified
 N17207	SDS(256,154,90,[2,2,2,32])	Open	Open	none	SignedDifferenceSets.TwoPowerSlicesRows.n17207_not_hasSDS	Z73	4	sc2	johnson	2026-11-25	johnson:none:claim
 N17208	SDS(256,154,90,[2,2,4,4,4])	Open	Open	exists	SignedDifferenceSets.SetRows.N17208.hasSDS	Z96	8	sets	johnson	2026-11-25	johnson:exists:set-verified
@@ -17219,7 +17219,7 @@ N17217	SDS(256,154,90,[4,4,16])	Open	Open	open
 N17218	SDS(256,154,90,[4,8,8])	Open	Open	exists	SignedDifferenceSets.SetRows.N17218.hasSDS	Z96	8	sets	johnson	2026-11-25	johnson:exists:set-verified
 N17219	SDS(256,154,90,[4,64])	Open	Open	none	SignedDifferenceSets.MaDivided2Rows.N17219.not_hasSDS	Z42	4	divided	ours	2026-11-19	johnson:none:lean
 N17220	SDS(256,154,90,[8,32])	Open	Open	open							
-N17221	SDS(256,154,90,[16,16])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N17221	SDS(256,154,90,[16,16])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N17221.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N17222	SDS(256,154,90,[256])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N17223	SDS(256,166,2,[2,2,2,2,2,2,2,2])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N17224	SDS(256,166,2,[2,2,2,2,2,2,4])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
@@ -17379,12 +17379,12 @@ N17377	SDS(256,174,110,[2,2,2,2,2,2,2,2])	Open	Open	exists	SignedDifferenceSets.
 N17378	SDS(256,174,110,[2,2,2,2,2,2,4])	Open	Open	exists	SignedDifferenceSets.SetRows.N17378.hasSDS	Z96	8	sets	johnson	2026-11-25	johnson:exists:set-verified
 N17379	SDS(256,174,110,[2,2,2,2,2,8])	Open	Open	exists	SignedDifferenceSets.SetRows.N17379.hasSDS	Z96	8	sets	johnson	2026-11-25	johnson:exists:set-verified
 N17380	SDS(256,174,110,[2,2,2,2,4,4])	Open	Open	exists	SignedDifferenceSets.SetRows.N17380.hasSDS	Z96	8	sets	johnson	2026-11-25	johnson:exists:set-verified
-N17381	SDS(256,174,110,[2,2,2,2,16])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N17381	SDS(256,174,110,[2,2,2,2,16])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N17381.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N17382	SDS(256,174,110,[2,2,2,4,8])	Open	Open	exists	SignedDifferenceSets.SetRows.N17382.hasSDS	Z96	8	sets	johnson	2026-11-25	johnson:exists:set-verified
 N17383	SDS(256,174,110,[2,2,2,32])	Open	Open	none	SignedDifferenceSets.TwoPowerSlicesRows.n17383_not_hasSDS	Z73	4	sc2	johnson	2026-11-25	johnson:none:claim
 N17384	SDS(256,174,110,[2,2,4,4,4])	Open	Open	exists	SignedDifferenceSets.SetRows.N17384.hasSDS	Z96	8	sets	johnson	2026-11-25	johnson:exists:set-verified
-N17385	SDS(256,174,110,[2,2,4,16])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N17386	SDS(256,174,110,[2,2,8,8])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N17385	SDS(256,174,110,[2,2,4,16])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N17385.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N17386	SDS(256,174,110,[2,2,8,8])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N17386.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N17387	SDS(256,174,110,[2,2,64])	Open	Open	none	SignedDifferenceSets.MaDivided2Rows.N17387.not_hasSDS	Z42	4	divided	ours	2026-11-19	johnson:none:lean
 N17388	SDS(256,174,110,[2,4,4,8])	Open	Open	exists	SignedDifferenceSets.SetRows.N17388.hasSDS	Z96	8	sets	johnson	2026-11-25	johnson:exists:set-verified
 N17389	SDS(256,174,110,[2,4,32])	Open	Open	none	SignedDifferenceSets.TwoPowerSlicesRows.n17389_not_hasSDS	Z73	4	sc2	johnson	2026-11-25	johnson:none:claim
@@ -17505,7 +17505,7 @@ N17503	SDS(256,196,52,[4,4,16])	Open	Open	none	SignedDifferenceSets.BoxRows.part
 N17504	SDS(256,196,52,[4,8,8])	Open	Open	none	SignedDifferenceSets.BoxRows.part01_not_hasSDS	Z10	4	box	ours	2026-11-07	johnson:none:lean
 N17505	SDS(256,196,52,[4,64])	Open	Open	open					johnson	2026-11-25	johnson:none:claim
 N17506	SDS(256,196,52,[8,32])	Open	Open	open					johnson	2026-11-25	johnson:none:claim
-N17507	SDS(256,196,52,[16,16])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N17507	SDS(256,196,52,[16,16])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N17507.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N17508	SDS(256,196,52,[256])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N17509	SDS(256,196,132,[2,2,2,2,2,2,2,2])	Open	Open	exists	SignedDifferenceSets.SetRows.N17509.hasSDS	Z96	8	sets	johnson	2026-11-25	johnson:exists:set-verified
 N17510	SDS(256,196,132,[2,2,2,2,2,2,4])	Open	Open	exists	SignedDifferenceSets.SetRows.N17510.hasSDS	Z96	8	sets	johnson	2026-11-25	johnson:exists:set-verified
@@ -17515,16 +17515,16 @@ N17513	SDS(256,196,132,[2,2,2,2,16])	Open	Open	exists	SignedDifferenceSets.SetRo
 N17514	SDS(256,196,132,[2,2,2,4,8])	Open	Open	exists	SignedDifferenceSets.SetRows.N17514.hasSDS	Z96	8	sets	johnson	2026-11-25	johnson:exists:set-verified
 N17515	SDS(256,196,132,[2,2,2,32])	Open	Open	none	SignedDifferenceSets.TwoPowerSlicesRows.n17515_not_hasSDS	Z73	4	sc2	johnson	2026-11-25	johnson:none:claim
 N17516	SDS(256,196,132,[2,2,4,4,4])	Open	Open	exists	SignedDifferenceSets.SetRows.N17516.hasSDS	Z96	8	sets	johnson	2026-11-25	johnson:exists:set-verified
-N17517	SDS(256,196,132,[2,2,4,16])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N17518	SDS(256,196,132,[2,2,8,8])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N17517	SDS(256,196,132,[2,2,4,16])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N17517.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N17518	SDS(256,196,132,[2,2,8,8])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N17518.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N17519	SDS(256,196,132,[2,2,64])	Open	Open	none	SignedDifferenceSets.EdgeSplitRows.n17519_not_hasSDS	Z66	4	edge	johnson	2026-11-25	johnson:none:sketch
 N17520	SDS(256,196,132,[2,4,4,8])	Open	Open	exists	SignedDifferenceSets.SetRows.N17520.hasSDS	Z96	8	sets	johnson	2026-11-25	johnson:exists:set-verified
 N17521	SDS(256,196,132,[2,4,32])	Open	Open	open					johnson	2026-11-25	johnson:none:claim
-N17522	SDS(256,196,132,[2,8,16])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N17522	SDS(256,196,132,[2,8,16])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N17522.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N17523	SDS(256,196,132,[2,128])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N17524	SDS(256,196,132,[4,4,4,4])	Open	Open	exists	SignedDifferenceSets.SetRows.N17524.hasSDS	Z96	8	sets	johnson	2026-11-25	johnson:exists:set-verified
-N17525	SDS(256,196,132,[4,4,16])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N17526	SDS(256,196,132,[4,8,8])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N17525	SDS(256,196,132,[4,4,16])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N17525.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N17526	SDS(256,196,132,[4,8,8])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N17526.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N17527	SDS(256,196,132,[4,64])	Open	Open	none	SignedDifferenceSets.EdgeSplitRows.n17527_not_hasSDS	Z66	4	edge	johnson	2026-11-25	johnson:none:sketch
 N17528	SDS(256,196,132,[8,32])	Open	Open	open					johnson	2026-11-25	johnson:none:claim
 N17529	SDS(256,196,132,[16,16])	Open	Open	open							
@@ -17648,7 +17648,7 @@ N17646	SDS(256,220,156,[2,2,2,4,8])	Open	Open	exists	SignedDifferenceSets.SetRow
 N17647	SDS(256,220,156,[2,2,2,32])	Open	Open	none	SignedDifferenceSets.TwoPowerSlicesRows.n17647_not_hasSDS	Z73	4	sc2	johnson	2026-11-25	johnson:none:claim
 N17648	SDS(256,220,156,[2,2,4,4,4])	Open	Open	exists	SignedDifferenceSets.SetRows.N17648.hasSDS	Z96	8	sets	johnson	2026-11-25	johnson:exists:set-verified
 N17649	SDS(256,220,156,[2,2,4,16])	Open	Open	open							
-N17650	SDS(256,220,156,[2,2,8,8])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N17650	SDS(256,220,156,[2,2,8,8])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N17650.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N17651	SDS(256,220,156,[2,2,64])	Open	Open	none	SignedDifferenceSets.MaCosetCountRows.N17651.not_hasSDS	Z46	4	defect	johnson	2026-11-25	johnson:none:sketch
 N17652	SDS(256,220,156,[2,4,4,8])	Open	Open	exists	SignedDifferenceSets.SetRows.N17652.hasSDS	Z96	8	sets	johnson	2026-11-25	johnson:exists:set-verified
 N17653	SDS(256,220,156,[2,4,32])	Open	Open	none	SignedDifferenceSets.TwoPowerSlicesRows.n17653_not_hasSDS	Z73	4	sc2	johnson	2026-11-25	johnson:none:claim
@@ -17656,7 +17656,7 @@ N17654	SDS(256,220,156,[2,8,16])	Open	Open	open
 N17655	SDS(256,220,156,[2,128])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N17656	SDS(256,220,156,[4,4,4,4])	Open	Open	exists	SignedDifferenceSets.SetRows.N17656.hasSDS	Z96	8	sets	johnson	2026-11-25	johnson:exists:set-verified
 N17657	SDS(256,220,156,[4,4,16])	Open	Open	open							
-N17658	SDS(256,220,156,[4,8,8])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N17658	SDS(256,220,156,[4,8,8])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N17658.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N17659	SDS(256,220,156,[4,64])	Open	Open	none	SignedDifferenceSets.MaCosetCountRows.N17659.not_hasSDS	Z46	4	defect	johnson	2026-11-25	johnson:none:sketch
 N17660	SDS(256,220,156,[8,32])	Open	Open	open					johnson	2026-11-25	johnson:none:claim
 N17661	SDS(256,220,156,[16,16])	Open	Open	open							
@@ -21849,18 +21849,18 @@ N21847	SDS(288,141,44,[6,48])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper
 N21848	SDS(288,141,44,[12,24])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N21849	SDS(288,141,44,[288])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N21850	SDS(288,148,4,[2,2,2,2,18])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N21851	SDS(288,148,4,[2,2,2,6,6])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N21851	SDS(288,148,4,[2,2,2,6,6])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N21851.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N21852	SDS(288,148,4,[2,2,2,36])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N21853	SDS(288,148,4,[2,2,6,12])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N21853	SDS(288,148,4,[2,2,6,12])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N21853.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N21854	SDS(288,148,4,[2,2,72])	Open	Open	none	SignedDifferenceSets.MaEdgeRows.n21854_not_hasSDS	Z35	4	maedge	ours	2026-11-19	johnson:none:replay
 N21855	SDS(288,148,4,[2,4,36])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N21856	SDS(288,148,4,[2,6,24])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N21857	SDS(288,148,4,[2,12,12])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N21856	SDS(288,148,4,[2,6,24])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N21856.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N21857	SDS(288,148,4,[2,12,12])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N21857.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N21858	SDS(288,148,4,[2,144])	Open	Open	none	SignedDifferenceSets.MaEdgeRows.n21858_not_hasSDS	Z35	4	maedge	ours	2026-11-19	johnson:none:replay
 N21859	SDS(288,148,4,[3,96])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N21860	SDS(288,148,4,[4,72])	Open	Open	none	SignedDifferenceSets.MaEdgeRows.n21860_not_hasSDS	Z35	4	maedge	ours	2026-11-19	johnson:none:replay
-N21861	SDS(288,148,4,[6,48])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N21862	SDS(288,148,4,[12,24])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N21861	SDS(288,148,4,[6,48])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N21861.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N21862	SDS(288,148,4,[12,24])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N21862.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N21863	SDS(288,148,4,[288])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N21864	SDS(288,148,48,[2,2,2,2,18])	Open	Open	none	SignedDifferenceSets.SelfConjugacyRows.part04_not_hasSDS	Z8	4	turyn	gokanakonda	2026-09-13	gokanakonda:none:paper;johnson:none:lean
 N21865	SDS(288,148,48,[2,2,2,6,6])	Open	Open	none	SignedDifferenceSets.SelfConjugacyRows.part04_not_hasSDS	Z8	4	turyn	gokanakonda	2026-09-13	gokanakonda:none:paper;johnson:none:lean
@@ -21905,18 +21905,18 @@ N21903	SDS(288,155,10,[6,48])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper
 N21904	SDS(288,155,10,[12,24])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N21905	SDS(288,155,10,[288])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N21906	SDS(288,156,12,[2,2,2,2,18])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N21907	SDS(288,156,12,[2,2,2,6,6])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N21907	SDS(288,156,12,[2,2,2,6,6])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N21907.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N21908	SDS(288,156,12,[2,2,2,36])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N21909	SDS(288,156,12,[2,2,6,12])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N21909	SDS(288,156,12,[2,2,6,12])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N21909.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N21910	SDS(288,156,12,[2,2,72])	Open	Open	open							
 N21911	SDS(288,156,12,[2,4,36])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N21912	SDS(288,156,12,[2,6,24])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N21913	SDS(288,156,12,[2,12,12])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N21912	SDS(288,156,12,[2,6,24])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N21912.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N21913	SDS(288,156,12,[2,12,12])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N21913.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N21914	SDS(288,156,12,[2,144])	Open	Open	none	SignedDifferenceSets.EdgeSplitRows.n21914_not_hasSDS	Z66	4	edge	johnson	2026-11-25	johnson:none:replay
 N21915	SDS(288,156,12,[3,96])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N21916	SDS(288,156,12,[4,72])	Open	Open	open							
-N21917	SDS(288,156,12,[6,48])	Open	Open	open					johnson	2026-11-29	johnson:exists:set-verified
-N21918	SDS(288,156,12,[12,24])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N21917	SDS(288,156,12,[6,48])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N21917.hasSDS				johnson	2026-11-29	johnson:exists:set-verified
+N21918	SDS(288,156,12,[12,24])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N21918.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N21919	SDS(288,156,12,[288])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N21920	SDS(288,162,62,[2,2,2,2,18])	Open	Open	none	SignedDifferenceSets.SelfConjugacyRows.part04_not_hasSDS	Z8	4	turyn	gokanakonda	2026-09-13	gokanakonda:none:paper;johnson:none:lean
 N21921	SDS(288,162,62,[2,2,2,6,6])	Open	Open	none	SignedDifferenceSets.SelfConjugacyRows.part04_not_hasSDS	Z8	4	turyn	gokanakonda	2026-09-13	gokanakonda:none:paper;johnson:none:lean
@@ -21966,13 +21966,13 @@ N21964	SDS(288,168,24,[2,2,2,36])	Open	Open	none	SignedDifferenceSets.MaRows.not
 N21965	SDS(288,168,24,[2,2,6,12])	Open	Open	open							
 N21966	SDS(288,168,24,[2,2,72])	Open	Open	open							
 N21967	SDS(288,168,24,[2,4,36])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N21968	SDS(288,168,24,[2,6,24])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N21968	SDS(288,168,24,[2,6,24])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N21968.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N21969	SDS(288,168,24,[2,12,12])	Open	Open	open							
 N21970	SDS(288,168,24,[2,144])	Open	Open	none	SignedDifferenceSets.EdgeSplitRows.n21970_not_hasSDS	Z66	4	edge	johnson	2026-11-25	johnson:none:replay
 N21971	SDS(288,168,24,[3,96])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N21972	SDS(288,168,24,[4,72])	Open	Open	open							
-N21973	SDS(288,168,24,[6,48])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N21974	SDS(288,168,24,[12,24])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N21973	SDS(288,168,24,[6,48])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N21973.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N21974	SDS(288,168,24,[12,24])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N21974.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N21975	SDS(288,168,24,[288])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N21976	SDS(288,169,16,[2,2,2,2,18])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N21977	SDS(288,169,16,[2,2,2,6,6])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
@@ -22087,18 +22087,18 @@ N22085	SDS(288,204,8,[6,48])	Open	Open	open
 N22086	SDS(288,204,8,[12,24])	Open	Open	open					johnson	2026-11-29	johnson:none:claim
 N22087	SDS(288,204,8,[288])	Open	Open	none	SignedDifferenceSets.fieldDescentChainRows_not_hasSDS	Z36	6	fboundchain	ours	2026-11-19	johnson:none:lean
 N22088	SDS(288,204,60,[2,2,2,2,18])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N22089	SDS(288,204,60,[2,2,2,6,6])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N22089	SDS(288,204,60,[2,2,2,6,6])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N22089.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N22090	SDS(288,204,60,[2,2,2,36])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N22091	SDS(288,204,60,[2,2,6,12])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N22091	SDS(288,204,60,[2,2,6,12])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N22091.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N22092	SDS(288,204,60,[2,2,72])	Open	Open	open							
 N22093	SDS(288,204,60,[2,4,36])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N22094	SDS(288,204,60,[2,6,24])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N22095	SDS(288,204,60,[2,12,12])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N22094	SDS(288,204,60,[2,6,24])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N22094.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N22095	SDS(288,204,60,[2,12,12])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N22095.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N22096	SDS(288,204,60,[2,144])	Open	Open	open					johnson	2026-11-25	johnson:none:sketch
 N22097	SDS(288,204,60,[3,96])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N22098	SDS(288,204,60,[4,72])	Open	Open	open							
 N22099	SDS(288,204,60,[6,48])	Open	Open	open							
-N22100	SDS(288,204,60,[12,24])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N22100	SDS(288,204,60,[12,24])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N22100.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N22101	SDS(288,204,60,[288])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N22102	SDS(288,205,52,[2,2,2,2,18])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N22103	SDS(288,205,52,[2,2,2,6,6])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
@@ -22227,18 +22227,18 @@ N22225	SDS(288,226,30,[6,48])	Open	Open	open					johnson	2026-11-29	johnson:none
 N22226	SDS(288,226,30,[12,24])	Open	Open	none	SignedDifferenceSets.SelfConjugacyRows.part04_not_hasSDS	Z9	4	turyn	ours	2026-11-07	johnson:none:lean
 N22227	SDS(288,226,30,[288])	Open	Open	none	SignedDifferenceSets.descentRows2_not_hasSDS	Z29	4	mod8	ours	2026-11-07	johnson:none:lean
 N22228	SDS(288,228,84,[2,2,2,2,18])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N22229	SDS(288,228,84,[2,2,2,6,6])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N22229	SDS(288,228,84,[2,2,2,6,6])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N22229.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N22230	SDS(288,228,84,[2,2,2,36])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N22231	SDS(288,228,84,[2,2,6,12])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N22231	SDS(288,228,84,[2,2,6,12])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N22231.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N22232	SDS(288,228,84,[2,2,72])	Open	Open	none	SignedDifferenceSets.MaCosetCountRows.N22232.not_hasSDS	Z46	4	defect	johnson	2026-11-29	johnson:none:replay
 N22233	SDS(288,228,84,[2,4,36])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N22234	SDS(288,228,84,[2,6,24])	Open	Open	open							
-N22235	SDS(288,228,84,[2,12,12])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N22235	SDS(288,228,84,[2,12,12])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N22235.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N22236	SDS(288,228,84,[2,144])	Open	Open	none	SignedDifferenceSets.MaCosetCountRows.N22236.not_hasSDS	Z46	4	defect	johnson	2026-11-25	johnson:none:replay
 N22237	SDS(288,228,84,[3,96])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N22238	SDS(288,228,84,[4,72])	Open	Open	none	SignedDifferenceSets.MaCosetCountRows.N22238.not_hasSDS	Z46	4	defect	johnson	2026-11-29	johnson:none:replay
 N22239	SDS(288,228,84,[6,48])	Open	Open	none	SignedDifferenceSets.MaCosetCountRows.N22239.not_hasSDS	Z46	4	defect	johnson	2026-11-29	johnson:none:replay
-N22240	SDS(288,228,84,[12,24])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N22240	SDS(288,228,84,[12,24])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N22240.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N22241	SDS(288,228,84,[288])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N22242	SDS(288,238,174,[2,2,2,2,18])	Open	Open	none	SignedDifferenceSets.realCharsRows_not_hasSDS	Z17	4	smallexp2	ours	2026-11-07	johnson:none:lean
 N22243	SDS(288,238,174,[2,2,2,6,6])	Open	Open	none	SignedDifferenceSets.realCharsRows_not_hasSDS	Z17	4	smallexp2	ours	2026-11-07	johnson:none:lean
@@ -23182,7 +23182,7 @@ N23180	SDS(294,193,24,[7,42])	Open	Open	none	SignedDifferenceSets.SelfConjugacyR
 N23181	SDS(294,193,24,[294])	Open	No	none	SignedDifferenceSets.SelfConjugacyRows.part04_not_hasSDS	Z8	4	turyn	ours	2026-11-07	gordon-v2.0:none:computed
 N23182	SDS(294,197,4,[7,42])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N23183	SDS(294,197,4,[294])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
-N23184	SDS(294,198,2,[7,42])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N23184	SDS(294,198,2,[7,42])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N23184.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N23185	SDS(294,198,2,[294])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N23186	SDS(294,199,90,[7,42])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N23187	SDS(294,199,90,[294])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
@@ -24194,11 +24194,11 @@ N24192	SDS(300,104,20,[10,30])	Open	No	none					he-wu	2026-08-24	he-wu:none:pape
 N24193	SDS(300,104,20,[300])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper;4ndrxxs:none:lean
 N24194	SDS(300,108,8,[2,150])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N24195	SDS(300,108,8,[5,60])	Open	Open	open							
-N24196	SDS(300,108,8,[10,30])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N24196	SDS(300,108,8,[10,30])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N24196.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N24197	SDS(300,108,8,[300])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N24198	SDS(300,116,16,[2,150])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N24199	SDS(300,116,16,[5,60])	Open	Open	open							
-N24200	SDS(300,116,16,[10,30])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N24200	SDS(300,116,16,[10,30])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N24200.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N24201	SDS(300,116,16,[300])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N24202	SDS(300,131,2,[2,150])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N24203	SDS(300,131,2,[5,60])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
@@ -25929,7 +25929,7 @@ N25927	SDS(312,107,2,[2,156])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper
 N25928	SDS(312,107,2,[312])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N25929	SDS(312,112,12,[2,2,78])	Open	Open	none	SignedDifferenceSets.SelfConjugacyRows.part05_not_hasSDS	Z9	4	turyn	ours	2026-11-07	johnson:none:lean
 N25930	SDS(312,112,12,[2,156])	Open	Open	open					johnson	2026-11-25	johnson:none:claim
-N25931	SDS(312,112,12,[312])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N25931	SDS(312,112,12,[312])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N25931.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N25932	SDS(312,113,8,[2,2,78])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N25933	SDS(312,113,8,[2,156])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N25934	SDS(312,113,8,[312])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
@@ -27087,7 +27087,7 @@ N27085	SDS(320,80,16,[2,2,4,20])	Open	Open	exists	SignedDifferenceSets.SetRows.N
 N27086	SDS(320,80,16,[2,2,80])	Open	Open	none	SignedDifferenceSets.EdgeSplitRows.n27086_not_hasSDS	Z66	4	edge	johnson	2026-11-25	johnson:none:sketch
 N27087	SDS(320,80,16,[2,4,40])	Open	Open	none	SignedDifferenceSets.FibreQuotRows.Part06.N27087.not_hasSDS	Z65	4	block	this-paper		
 N27088	SDS(320,80,16,[2,160])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N27089	SDS(320,80,16,[4,4,20])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N27089	SDS(320,80,16,[4,4,20])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N27089.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N27090	SDS(320,80,16,[4,80])	Open	Open	none	SignedDifferenceSets.EdgeSplitRows.n27090_not_hasSDS	Z66	4	edge	johnson	2026-11-25	johnson:none:sketch
 N27091	SDS(320,80,16,[8,40])	Open	Open	none	SignedDifferenceSets.FibreQuotRows.Part06.N27091.not_hasSDS	Z65	4	block	this-paper		
 N27092	SDS(320,80,16,[320])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03	Z24	4	ma	ours	2026-11-07	johnson:none:lean
@@ -27494,7 +27494,7 @@ N27492	SDS(320,256,192,[2,2,4,20])	Open	Open	exists	SignedDifferenceSets.SetRows
 N27493	SDS(320,256,192,[2,2,80])	Open	Open	none	SignedDifferenceSets.EdgeSplitRows.n27493_not_hasSDS	Z66	4	edge	johnson	2026-11-25	johnson:none:sketch
 N27494	SDS(320,256,192,[2,4,40])	Open	Open	open					johnson	2026-11-25	johnson:none:claim
 N27495	SDS(320,256,192,[2,160])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N27496	SDS(320,256,192,[4,4,20])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N27496	SDS(320,256,192,[4,4,20])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N27496.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N27497	SDS(320,256,192,[4,80])	Open	Open	none	SignedDifferenceSets.EdgeSplitRows.n27497_not_hasSDS	Z66	4	edge	johnson	2026-11-25	johnson:none:sketch
 N27498	SDS(320,256,192,[8,40])	Open	Open	open					johnson	2026-11-25	johnson:none:claim
 N27499	SDS(320,256,192,[320])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03	Z24	4	ma	ours	2026-11-07	johnson:none:lean
@@ -28150,8 +28150,8 @@ N28148	SDS(324,101,20,[3,3,36])	Open	Open	exists	SignedDifferenceSets.SetRows.N2
 N28149	SDS(324,101,20,[3,6,18])	Open	Open	exists	SignedDifferenceSets.SetRows.N28149.hasSDS	Z96	8	sets	johnson	2026-11-25	johnson:exists:set-verified
 N28150	SDS(324,101,20,[3,108])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N28151	SDS(324,101,20,[6,54])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N28152	SDS(324,101,20,[9,36])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N28153	SDS(324,101,20,[18,18])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N28152	SDS(324,101,20,[9,36])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N28152.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N28153	SDS(324,101,20,[18,18])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N28153.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N28154	SDS(324,101,20,[324])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N28155	SDS(324,102,14,[2,162])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N28156	SDS(324,102,14,[3,3,3,12])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
@@ -28224,8 +28224,8 @@ N28222	SDS(324,134,10,[9,36])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper
 N28223	SDS(324,134,10,[18,18])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N28224	SDS(324,134,10,[324])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N28225	SDS(324,137,56,[2,162])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N28226	SDS(324,137,56,[3,3,3,12])	Open	Open	open					johnson	2026-11-29	johnson:exists:set-verified
-N28227	SDS(324,137,56,[3,3,6,6])	Open	Open	open					johnson	2026-11-29	johnson:exists:set-verified
+N28226	SDS(324,137,56,[3,3,3,12])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N28226.hasSDS				johnson	2026-11-29	johnson:exists:set-verified
+N28227	SDS(324,137,56,[3,3,6,6])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N28227.hasSDS				johnson	2026-11-29	johnson:exists:set-verified
 N28228	SDS(324,137,56,[3,3,36])	Open	Open	open					johnson	2026-11-29	johnson:none:claim
 N28229	SDS(324,137,56,[3,6,18])	Open	Open	open					johnson	2026-11-29	johnson:none:claim
 N28230	SDS(324,137,56,[3,108])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03	Z24	4	ma	ours	2026-11-07	johnson:none:lean
@@ -28314,8 +28314,8 @@ N28312	SDS(324,191,70,[9,36])	Open	Open	none	SignedDifferenceSets.SelfConjugacyR
 N28313	SDS(324,191,70,[18,18])	Open	Open	none	SignedDifferenceSets.SelfConjugacyRows.part05_not_hasSDS	Z8	4	turyn	gokanakonda	2026-09-13	gokanakonda:none:paper;johnson:none:lean
 N28314	SDS(324,191,70,[324])	Open	Open	none	SignedDifferenceSets.SelfConjugacyRows.part05_not_hasSDS	Z8	4	turyn	gokanakonda	2026-09-13	gokanakonda:none:paper;johnson:none:lean
 N28315	SDS(324,191,110,[2,162])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N28316	SDS(324,191,110,[3,3,3,12])	Open	Open	open					johnson	2026-11-29	johnson:exists:set-verified
-N28317	SDS(324,191,110,[3,3,6,6])	Open	Open	open					johnson	2026-11-29	johnson:exists:set-verified
+N28316	SDS(324,191,110,[3,3,3,12])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N28316.hasSDS				johnson	2026-11-29	johnson:exists:set-verified
+N28317	SDS(324,191,110,[3,3,6,6])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N28317.hasSDS				johnson	2026-11-29	johnson:exists:set-verified
 N28318	SDS(324,191,110,[3,3,36])	Open	Open	open					johnson	2026-11-29	johnson:none:claim
 N28319	SDS(324,191,110,[3,6,18])	Open	Open	open					johnson	2026-11-29	johnson:none:claim
 N28320	SDS(324,191,110,[3,108])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part03	Z24	4	ma	ours	2026-11-07	johnson:none:lean
@@ -31725,7 +31725,7 @@ N31723	SDS(343,54,5,[343])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS
 N31724	SDS(343,58,1,[7,7,7])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N31725	SDS(343,58,1,[7,49])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N31726	SDS(343,58,1,[343])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
-N31727	SDS(343,58,9,[7,7,7])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N31727	SDS(343,58,9,[7,7,7])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N31727.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N31728	SDS(343,58,9,[7,49])	Open	Open	open					johnson	2026-11-25	johnson:none:lean
 N31729	SDS(343,58,9,[343])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part04	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N31730	SDS(343,61,10,[7,7,7])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
@@ -31887,7 +31887,7 @@ N31885	SDS(343,199,15,[343])	Open	Open	none	SignedDifferenceSets.OrbitRows.n3188
 N31886	SDS(343,207,7,[7,7,7])	Open	Open	none	SignedDifferenceSets.SelfConjugacyRows.part06_not_hasSDS	Z8	4	turyn	gokanakonda	2026-09-13	gokanakonda:none:paper;johnson:none:lean
 N31887	SDS(343,207,7,[7,49])	Open	Open	none	SignedDifferenceSets.SelfConjugacyRows.part06_not_hasSDS	Z8	4	turyn	gokanakonda	2026-09-13	gokanakonda:none:paper;johnson:none:lean
 N31888	SDS(343,207,7,[343])	Open	Open	none	SignedDifferenceSets.SelfConjugacyRows.part06_not_hasSDS	Z8	4	turyn	gokanakonda	2026-09-13	gokanakonda:none:paper;johnson:none:lean
-N31889	SDS(343,207,11,[7,7,7])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N31889	SDS(343,207,11,[7,7,7])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N31889.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N31890	SDS(343,207,11,[7,49])	Open	Open	open					johnson	2026-11-25	johnson:none:claim
 N31891	SDS(343,207,11,[343])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part04	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N31892	SDS(343,207,79,[7,7,7])	Open	Open	open					johnson	2026-11-29	johnson:none:replay
@@ -31905,7 +31905,7 @@ N31903	SDS(343,214,31,[343])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;
 N31904	SDS(343,216,2,[7,7,7])	Open	Open	none	SignedDifferenceSets.TomographyQuotRows.N31904.not_hasSDS	Z44	5	wilbrink	ours	2026-11-19	
 N31905	SDS(343,216,2,[7,49])	Open	Open	none	SignedDifferenceSets.CosetRows.n31905_not_hasSDS	Z28	5	wilbrink	ours	2026-11-07	johnson:none:lean
 N31906	SDS(343,216,2,[343])	Open	Open	none	SignedDifferenceSets.OrbitRows.n31906_not_hasSDS	Z15	5	wilbrink	ours	2026-11-07	johnson:none:lean
-N31907	SDS(343,216,20,[7,7,7])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N31907	SDS(343,216,20,[7,7,7])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N31907.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N31908	SDS(343,216,20,[7,49])	Open	Open	open					johnson	2026-11-25	johnson:none:claim
 N31909	SDS(343,216,20,[343])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part04	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N31910	SDS(343,216,60,[7,7,7])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
@@ -33119,7 +33119,7 @@ N33117	SDS(350,48,4,[5,70])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;g
 N33118	SDS(350,48,4,[350])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N33119	SDS(350,86,2,[5,70])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper;4ndrxxs:none:lean
 N33120	SDS(350,86,2,[350])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper;4ndrxxs:none:lean
-N33121	SDS(350,110,10,[5,70])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N33121	SDS(350,110,10,[5,70])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N33121.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N33122	SDS(350,110,10,[350])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part04	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N33123	SDS(350,115,6,[5,70])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N33124	SDS(350,115,6,[350])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
@@ -36343,7 +36343,7 @@ N36341	SDS(364,135,30,[2,182])	Open	No	none					he-wu	2026-08-24	he-wu:none:pape
 N36342	SDS(364,135,30,[364])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper;4ndrxxs:none:lean
 N36343	SDS(364,136,20,[2,182])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N36344	SDS(364,136,20,[364])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
-N36345	SDS(364,148,4,[2,182])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N36345	SDS(364,148,4,[2,182])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N36345.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N36346	SDS(364,148,4,[364])	Open	Open	open							
 N36347	SDS(364,157,36,[2,182])	Open	Open	none	SignedDifferenceSets.BoxRows.part02_not_hasSDS	Z10	4	box	ours	2026-11-07	johnson:none:lean
 N36348	SDS(364,157,36,[364])	Open	Open	none	SignedDifferenceSets.BoxRows.part02_not_hasSDS	Z10	4	box	ours	2026-11-07	johnson:none:lean
@@ -39416,7 +39416,7 @@ N39414	SDS(378,352,36,[378])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;
 N39415	SDS(378,352,324,[3,3,42])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper;4ndrxxs:none:lean
 N39416	SDS(378,352,324,[3,126])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper;4ndrxxs:none:lean
 N39417	SDS(378,352,324,[378])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper;4ndrxxs:none:lean
-N39418	SDS(378,354,30,[3,3,42])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N39418	SDS(378,354,30,[3,3,42])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N39418.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N39419	SDS(378,354,30,[3,126])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part04	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N39420	SDS(378,354,30,[378])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part04	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N39421	SDS(378,354,210,[3,3,42])	Open	Open	open							
@@ -40753,18 +40753,18 @@ N40751	SDS(384,266,10,[4,4,24])	Open	Open	none	SignedDifferenceSets.gaussCharsRo
 N40752	SDS(384,266,10,[4,96])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part04	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N40753	SDS(384,266,10,[8,48])	Open	Open	none	SignedDifferenceSets.sylowTwoRows1_not_hasSDS	Z25	4	sylow	ours	2026-11-07	johnson:none:lean
 N40754	SDS(384,266,10,[384])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part04	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N40755	SDS(384,272,16,[2,2,2,2,2,2,6])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N40756	SDS(384,272,16,[2,2,2,2,2,12])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N40757	SDS(384,272,16,[2,2,2,2,24])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N40758	SDS(384,272,16,[2,2,2,4,12])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N40755	SDS(384,272,16,[2,2,2,2,2,2,6])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N40755.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N40756	SDS(384,272,16,[2,2,2,2,2,12])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N40756.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N40757	SDS(384,272,16,[2,2,2,2,24])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N40757.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N40758	SDS(384,272,16,[2,2,2,4,12])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N40758.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N40759	SDS(384,272,16,[2,2,2,48])	Open	Open	open					johnson	2026-11-25	johnson:none:claim
-N40760	SDS(384,272,16,[2,2,4,24])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N40760	SDS(384,272,16,[2,2,4,24])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N40760.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N40761	SDS(384,272,16,[2,2,96])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part04	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N40762	SDS(384,272,16,[2,4,4,12])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N40762	SDS(384,272,16,[2,4,4,12])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N40762.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N40763	SDS(384,272,16,[2,4,48])	Open	Open	open					johnson	2026-11-25	johnson:none:claim
-N40764	SDS(384,272,16,[2,8,24])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N40764	SDS(384,272,16,[2,8,24])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N40764.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N40765	SDS(384,272,16,[2,192])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part04	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N40766	SDS(384,272,16,[4,4,24])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N40766	SDS(384,272,16,[4,4,24])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N40766.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N40767	SDS(384,272,16,[4,96])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part04	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N40768	SDS(384,272,16,[8,48])	Open	Open	open					johnson	2026-11-25	johnson:none:claim
 N40769	SDS(384,272,16,[384])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part04	Z24	4	ma	ours	2026-11-07	johnson:none:lean
@@ -40843,18 +40843,18 @@ N40841	SDS(384,286,58,[4,4,24])	Open	No	none					he-wu	2026-08-24	he-wu:none:pap
 N40842	SDS(384,286,58,[4,96])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N40843	SDS(384,286,58,[8,48])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N40844	SDS(384,286,58,[384])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
-N40845	SDS(384,288,32,[2,2,2,2,2,2,6])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N40846	SDS(384,288,32,[2,2,2,2,2,12])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N40847	SDS(384,288,32,[2,2,2,2,24])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N40848	SDS(384,288,32,[2,2,2,4,12])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N40845	SDS(384,288,32,[2,2,2,2,2,2,6])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N40845.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N40846	SDS(384,288,32,[2,2,2,2,2,12])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N40846.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N40847	SDS(384,288,32,[2,2,2,2,24])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N40847.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N40848	SDS(384,288,32,[2,2,2,4,12])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N40848.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N40849	SDS(384,288,32,[2,2,2,48])	Open	Open	none	SignedDifferenceSets.EdgeSplitRows.n40849_not_hasSDS	Z66	4	edge	johnson	2026-11-25	johnson:none:claim
-N40850	SDS(384,288,32,[2,2,4,24])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N40850	SDS(384,288,32,[2,2,4,24])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N40850.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N40851	SDS(384,288,32,[2,2,96])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part04	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N40852	SDS(384,288,32,[2,4,4,12])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N40852	SDS(384,288,32,[2,4,4,12])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N40852.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N40853	SDS(384,288,32,[2,4,48])	Open	Open	open					johnson	2026-11-25	johnson:none:claim
 N40854	SDS(384,288,32,[2,8,24])	Open	Open	open							
 N40855	SDS(384,288,32,[2,192])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part04	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N40856	SDS(384,288,32,[4,4,24])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N40856	SDS(384,288,32,[4,4,24])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N40856.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N40857	SDS(384,288,32,[4,96])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part04	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N40858	SDS(384,288,32,[8,48])	Open	Open	open					johnson	2026-11-25	johnson:none:claim
 N40859	SDS(384,288,32,[384])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part04	Z24	4	ma	ours	2026-11-07	johnson:none:lean
@@ -41068,10 +41068,10 @@ N41066	SDS(384,331,18,[4,4,24])	Open	No	none					he-wu	2026-08-24	he-wu:none:pap
 N41067	SDS(384,331,18,[4,96])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N41068	SDS(384,331,18,[8,48])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N41069	SDS(384,331,18,[384])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
-N41070	SDS(384,336,80,[2,2,2,2,2,2,6])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N41071	SDS(384,336,80,[2,2,2,2,2,12])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N41072	SDS(384,336,80,[2,2,2,2,24])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N41073	SDS(384,336,80,[2,2,2,4,12])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N41070	SDS(384,336,80,[2,2,2,2,2,2,6])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N41070.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N41071	SDS(384,336,80,[2,2,2,2,2,12])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N41071.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N41072	SDS(384,336,80,[2,2,2,2,24])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N41072.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N41073	SDS(384,336,80,[2,2,2,4,12])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N41073.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N41074	SDS(384,336,80,[2,2,2,48])	Open	Open	none	SignedDifferenceSets.EdgeSplitRows.n41074_not_hasSDS	Z66	4	edge	johnson	2026-11-25	johnson:none:claim
 N41075	SDS(384,336,80,[2,2,4,24])	Open	Open	open							
 N41076	SDS(384,336,80,[2,2,96])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part04	Z24	4	ma	ours	2026-11-07	johnson:none:lean
@@ -42636,10 +42636,10 @@ N42634	SDS(392,188,88,[7,56])	Open	Open	none	SignedDifferenceSets.BoxRows.part02
 N42635	SDS(392,188,88,[14,28])	Open	Open	none	SignedDifferenceSets.SelfConjugacyRows.part08_not_hasSDS	Z8	4	turyn	ours	2026-11-07	johnson:none:lean
 N42636	SDS(392,188,88,[392])	Open	Open	none	SignedDifferenceSets.BoxRows.part02_not_hasSDS	Z10	4	box	ours	2026-11-07	johnson:none:lean
 N42637	SDS(392,200,4,[2,2,98])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part04	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N42638	SDS(392,200,4,[2,14,14])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N42638	SDS(392,200,4,[2,14,14])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N42638.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N42639	SDS(392,200,4,[2,196])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part04	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N42640	SDS(392,200,4,[7,56])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N42641	SDS(392,200,4,[14,28])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N42640	SDS(392,200,4,[7,56])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N42640.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N42641	SDS(392,200,4,[14,28])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N42641.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N42642	SDS(392,200,4,[392])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part04	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N42643	SDS(392,202,54,[2,2,98])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N42644	SDS(392,202,54,[2,14,14])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
@@ -42648,10 +42648,10 @@ N42646	SDS(392,202,54,[7,56])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper
 N42647	SDS(392,202,54,[14,28])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N42648	SDS(392,202,54,[392])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N42649	SDS(392,208,12,[2,2,98])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part04	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N42650	SDS(392,208,12,[2,14,14])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N42650	SDS(392,208,12,[2,14,14])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N42650.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N42651	SDS(392,208,12,[2,196])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part04	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N42652	SDS(392,208,12,[7,56])	Open	Open	open					johnson	2026-11-25	johnson:none:claim
-N42653	SDS(392,208,12,[14,28])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N42653	SDS(392,208,12,[14,28])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N42653.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N42654	SDS(392,208,12,[392])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part04	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N42655	SDS(392,208,108,[2,2,98])	Open	Open	none	SignedDifferenceSets.SelfConjugacyRows.part08_not_hasSDS	Z8	4	turyn	gokanakonda	2026-09-13	gokanakonda:none:paper;johnson:none:lean
 N42656	SDS(392,208,108,[2,14,14])	Open	Open	none	SignedDifferenceSets.SelfConjugacyRows.part08_not_hasSDS	Z8	4	turyn	gokanakonda	2026-09-13	gokanakonda:none:paper;johnson:none:lean
@@ -44237,24 +44237,24 @@ N44235	SDS(400,85,4,[10,40])	Open	Open	none	SignedDifferenceSets.SelfConjugacyRo
 N44236	SDS(400,85,4,[20,20])	Open	Open	none	SignedDifferenceSets.SelfConjugacyRows.part08_not_hasSDS	Z8	4	turyn	ours	2026-11-07	johnson:none:lean
 N44237	SDS(400,85,4,[400])	Open	Open	none	SignedDifferenceSets.OrbitFibreRows.Part09.N44237.not_hasSDS	Z56	6	orbitfibres	johnson	2026-11-25	johnson:none:lean
 N44238	SDS(400,102,2,[2,2,2,50])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N44239	SDS(400,102,2,[2,2,10,10])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N44239	SDS(400,102,2,[2,2,10,10])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N44239.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N44240	SDS(400,102,2,[2,2,100])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N44241	SDS(400,102,2,[2,10,20])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N44241	SDS(400,102,2,[2,10,20])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N44241.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N44242	SDS(400,102,2,[2,200])	Open	Open	none	SignedDifferenceSets.MaEdgeRows.n44242_not_hasSDS	Z35	4	maedge	ours	2026-11-19	johnson:none:lean
 N44243	SDS(400,102,2,[4,100])	Open	Open	none	SignedDifferenceSets.MaEdgeRows.n44243_not_hasSDS	Z35	4	maedge	ours	2026-11-19	johnson:none:lean
 N44244	SDS(400,102,2,[5,80])	Open	Open	none	SignedDifferenceSets.descentRows3_not_hasSDS	Z29	4	mod8	ours	2026-11-07	johnson:none:lean
-N44245	SDS(400,102,2,[10,40])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N44246	SDS(400,102,2,[20,20])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N44245	SDS(400,102,2,[10,40])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N44245.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N44246	SDS(400,102,2,[20,20])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N44246.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N44247	SDS(400,102,2,[400])	Open	Open	none	SignedDifferenceSets.descentRows3_not_hasSDS	Z29	4	mod8	ours	2026-11-07	johnson:none:lean
 N44248	SDS(400,106,6,[2,2,2,50])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N44249	SDS(400,106,6,[2,2,10,10])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N44249	SDS(400,106,6,[2,2,10,10])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N44249.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N44250	SDS(400,106,6,[2,2,100])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N44251	SDS(400,106,6,[2,10,20])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N44251	SDS(400,106,6,[2,10,20])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N44251.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N44252	SDS(400,106,6,[2,200])	Open	Open	none	SignedDifferenceSets.MaEdgeRows.n44252_not_hasSDS	Z35	4	maedge	ours	2026-11-19	johnson:none:lean
 N44253	SDS(400,106,6,[4,100])	Open	Open	none	SignedDifferenceSets.MaEdgeRows.n44253_not_hasSDS	Z35	4	maedge	ours	2026-11-19	johnson:none:lean
 N44254	SDS(400,106,6,[5,80])	Open	Open	none	SignedDifferenceSets.descentRows3_not_hasSDS	Z29	4	mod8	ours	2026-11-07	johnson:none:lean
-N44255	SDS(400,106,6,[10,40])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N44256	SDS(400,106,6,[20,20])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N44255	SDS(400,106,6,[10,40])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N44255.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N44256	SDS(400,106,6,[20,20])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N44256.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N44257	SDS(400,106,6,[400])	Open	Open	none	SignedDifferenceSets.descentRows3_not_hasSDS	Z29	4	mod8	ours	2026-11-07	johnson:none:lean
 N44258	SDS(400,106,10,[2,2,2,50])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N44259	SDS(400,106,10,[2,2,10,10])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
@@ -45729,7 +45729,7 @@ N45727	SDS(405,85,9,[3,3,45])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper
 N45728	SDS(405,85,9,[3,135])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N45729	SDS(405,85,9,[9,45])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N45730	SDS(405,85,9,[405])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
-N45731	SDS(405,88,7,[3,3,3,15])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N45731	SDS(405,88,7,[3,3,3,15])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N45731.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N45732	SDS(405,88,7,[3,3,45])	Open	Open	none	SignedDifferenceSets.FibreRows.Blocking.N45732.not_hasSDS	Z65	4	block	johnson	2026-11-25	johnson:none:claim
 N45733	SDS(405,88,7,[3,135])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N45734	SDS(405,88,7,[9,45])	Open	Open	none	SignedDifferenceSets.FibreRows.Blocking.N45734.not_hasSDS	Z65	4	block	this-paper		
@@ -46254,8 +46254,8 @@ N46252	SDS(405,324,119,[3,3,45])	Open	No	none					he-wu	2026-08-24	he-wu:none:pa
 N46253	SDS(405,324,119,[3,135])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N46254	SDS(405,324,119,[9,45])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N46255	SDS(405,324,119,[405])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
-N46256	SDS(405,325,1,[3,3,3,15])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N46257	SDS(405,325,1,[3,3,45])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N46256	SDS(405,325,1,[3,3,3,15])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N46256.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N46257	SDS(405,325,1,[3,3,45])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N46257.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N46258	SDS(405,325,1,[3,135])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N46259	SDS(405,325,1,[9,45])	Open	Open	open							
 N46260	SDS(405,325,1,[405])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05	Z24	4	ma	ours	2026-11-07	johnson:none:lean
@@ -46289,8 +46289,8 @@ N46287	SDS(405,328,234,[3,3,45])	Open	No	none					he-wu	2026-08-24	he-wu:none:pa
 N46288	SDS(405,328,234,[3,135])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N46289	SDS(405,328,234,[9,45])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N46290	SDS(405,328,234,[405])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
-N46291	SDS(405,333,9,[3,3,3,15])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N46292	SDS(405,333,9,[3,3,45])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N46291	SDS(405,333,9,[3,3,3,15])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N46291.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N46292	SDS(405,333,9,[3,3,45])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N46292.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N46293	SDS(405,333,9,[3,135])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N46294	SDS(405,333,9,[9,45])	Open	Open	open							
 N46295	SDS(405,333,9,[405])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05	Z24	4	ma	ours	2026-11-07	johnson:none:lean
@@ -46384,10 +46384,10 @@ N46382	SDS(405,357,17,[3,3,45])	Open	No	none					he-wu	2026-08-24	he-wu:none:pap
 N46383	SDS(405,357,17,[3,135])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N46384	SDS(405,357,17,[9,45])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N46385	SDS(405,357,17,[405])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
-N46386	SDS(405,357,33,[3,3,3,15])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N46387	SDS(405,357,33,[3,3,45])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N46386	SDS(405,357,33,[3,3,3,15])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N46386.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N46387	SDS(405,357,33,[3,3,45])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N46387.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N46388	SDS(405,357,33,[3,135])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N46389	SDS(405,357,33,[9,45])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N46389	SDS(405,357,33,[9,45])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N46389.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N46390	SDS(405,357,33,[405])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N46391	SDS(405,357,203,[3,3,3,15])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N46392	SDS(405,357,203,[3,3,45])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
@@ -46474,8 +46474,8 @@ N46472	SDS(405,381,5,[3,3,45])	Open	No	none					he-wu	2026-08-24	he-wu:none:pape
 N46473	SDS(405,381,5,[3,135])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N46474	SDS(405,381,5,[9,45])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N46475	SDS(405,381,5,[405])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
-N46476	SDS(405,381,57,[3,3,3,15])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N46477	SDS(405,381,57,[3,3,45])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N46476	SDS(405,381,57,[3,3,3,15])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N46476.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N46477	SDS(405,381,57,[3,3,45])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N46477.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N46478	SDS(405,381,57,[3,135])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N46479	SDS(405,381,57,[9,45])	Open	Open	open							
 N46480	SDS(405,381,57,[405])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05	Z24	4	ma	ours	2026-11-07	johnson:none:lean
@@ -52506,15 +52506,15 @@ N52504	SDS(432,329,16,[432])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;
 N52505	SDS(432,330,6,[2,2,2,54])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N52506	SDS(432,330,6,[2,2,6,18])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N52507	SDS(432,330,6,[2,2,108])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N52508	SDS(432,330,6,[2,6,6,6])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N52508	SDS(432,330,6,[2,6,6,6])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N52508.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N52509	SDS(432,330,6,[2,6,36])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N52510	SDS(432,330,6,[2,216])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N52511	SDS(432,330,6,[3,3,48])	Open	Open	none	SignedDifferenceSets.descentRows4_not_hasSDS	Z29	4	mod8	ours	2026-11-07	johnson:none:lean
-N52512	SDS(432,330,6,[3,6,24])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N52513	SDS(432,330,6,[3,12,12])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N52512	SDS(432,330,6,[3,6,24])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N52512.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N52513	SDS(432,330,6,[3,12,12])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N52513.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N52514	SDS(432,330,6,[3,144])	Open	Open	none	SignedDifferenceSets.descentRows4_not_hasSDS	Z29	4	mod8	ours	2026-11-07	johnson:none:lean
 N52515	SDS(432,330,6,[4,108])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N52516	SDS(432,330,6,[6,6,12])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N52516	SDS(432,330,6,[6,6,12])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N52516.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N52517	SDS(432,330,6,[6,72])	Open	Open	open							
 N52518	SDS(432,330,6,[12,36])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N52519	SDS(432,330,6,[432])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05	Z24	4	ma	ours	2026-11-07	johnson:none:lean
@@ -52551,15 +52551,15 @@ N52549	SDS(432,338,46,[432])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;
 N52550	SDS(432,342,18,[2,2,2,54])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N52551	SDS(432,342,18,[2,2,6,18])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N52552	SDS(432,342,18,[2,2,108])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N52553	SDS(432,342,18,[2,6,6,6])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N52553	SDS(432,342,18,[2,6,6,6])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N52553.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N52554	SDS(432,342,18,[2,6,36])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N52555	SDS(432,342,18,[2,216])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N52556	SDS(432,342,18,[3,3,48])	Open	Open	none	SignedDifferenceSets.descentRows4_not_hasSDS	Z29	4	mod8	ours	2026-11-07	johnson:none:lean
-N52557	SDS(432,342,18,[3,6,24])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N52558	SDS(432,342,18,[3,12,12])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N52557	SDS(432,342,18,[3,6,24])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N52557.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N52558	SDS(432,342,18,[3,12,12])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N52558.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N52559	SDS(432,342,18,[3,144])	Open	Open	none	SignedDifferenceSets.descentRows4_not_hasSDS	Z29	4	mod8	ours	2026-11-07	johnson:none:lean
 N52560	SDS(432,342,18,[4,108])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N52561	SDS(432,342,18,[6,6,12])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N52561	SDS(432,342,18,[6,6,12])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N52561.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N52562	SDS(432,342,18,[6,72])	Open	Open	open							
 N52563	SDS(432,342,18,[12,36])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N52564	SDS(432,342,18,[432])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05	Z24	4	ma	ours	2026-11-07	johnson:none:lean
@@ -52641,15 +52641,15 @@ N52639	SDS(432,358,258,[432])	Open	Open	none	SignedDifferenceSets.BoxRows.part03
 N52640	SDS(432,360,36,[2,2,2,54])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N52641	SDS(432,360,36,[2,2,6,18])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N52642	SDS(432,360,36,[2,2,108])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N52643	SDS(432,360,36,[2,6,6,6])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N52643	SDS(432,360,36,[2,6,6,6])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N52643.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N52644	SDS(432,360,36,[2,6,36])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N52645	SDS(432,360,36,[2,216])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N52646	SDS(432,360,36,[3,3,48])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N52647	SDS(432,360,36,[3,6,24])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N52648	SDS(432,360,36,[3,12,12])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N52646	SDS(432,360,36,[3,3,48])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N52646.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N52647	SDS(432,360,36,[3,6,24])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N52647.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N52648	SDS(432,360,36,[3,12,12])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N52648.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N52649	SDS(432,360,36,[3,144])	Open	Open	open							
 N52650	SDS(432,360,36,[4,108])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N52651	SDS(432,360,36,[6,6,12])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N52651	SDS(432,360,36,[6,6,12])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N52651.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N52652	SDS(432,360,36,[6,72])	Open	Open	open							
 N52653	SDS(432,360,36,[12,36])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N52654	SDS(432,360,36,[432])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05	Z24	4	ma	ours	2026-11-07	johnson:none:lean
@@ -52776,15 +52776,15 @@ N52774	SDS(432,380,124,[432])	Open	Open	none	SignedDifferenceSets.BoxRows.part03
 N52775	SDS(432,384,60,[2,2,2,54])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N52776	SDS(432,384,60,[2,2,6,18])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N52777	SDS(432,384,60,[2,2,108])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N52778	SDS(432,384,60,[2,6,6,6])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N52778	SDS(432,384,60,[2,6,6,6])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N52778.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N52779	SDS(432,384,60,[2,6,36])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N52780	SDS(432,384,60,[2,216])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N52781	SDS(432,384,60,[3,3,48])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N52782	SDS(432,384,60,[3,6,24])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N52783	SDS(432,384,60,[3,12,12])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N52781	SDS(432,384,60,[3,3,48])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N52781.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N52782	SDS(432,384,60,[3,6,24])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N52782.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N52783	SDS(432,384,60,[3,12,12])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N52783.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N52784	SDS(432,384,60,[3,144])	Open	Open	open							
 N52785	SDS(432,384,60,[4,108])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N52786	SDS(432,384,60,[6,6,12])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N52786	SDS(432,384,60,[6,6,12])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N52786.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N52787	SDS(432,384,60,[6,72])	Open	Open	open							
 N52788	SDS(432,384,60,[12,36])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N52789	SDS(432,384,60,[432])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05	Z24	4	ma	ours	2026-11-07	johnson:none:lean
@@ -54532,7 +54532,7 @@ N54530	SDS(441,185,16,[21,21])	Open	Open	none	SignedDifferenceSets.BoxRows.part0
 N54531	SDS(441,185,16,[441])	Open	Open	none	SignedDifferenceSets.BoxRows.part03_not_hasSDS	Z10	4	box	ours	2026-11-07	johnson:none:lean
 N54532	SDS(441,185,41,[3,147])	Open	Open	open							
 N54533	SDS(441,185,41,[7,63])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N54534	SDS(441,185,41,[21,21])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N54534	SDS(441,185,41,[21,21])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N54534.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N54535	SDS(441,185,41,[441])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part05	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N54536	SDS(441,196,12,[3,147])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N54537	SDS(441,196,12,[7,63])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
@@ -54603,8 +54603,8 @@ N54601	SDS(441,224,26,[7,63])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper
 N54602	SDS(441,224,26,[21,21])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N54603	SDS(441,224,26,[441])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N54604	SDS(441,224,28,[3,147])	Open	Open	open					johnson	2026-11-25	johnson:none:replay
-N54605	SDS(441,224,28,[7,63])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N54606	SDS(441,224,28,[21,21])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N54605	SDS(441,224,28,[7,63])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N54605.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N54606	SDS(441,224,28,[21,21])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N54606.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N54607	SDS(441,224,28,[441])	Open	Open	none	SignedDifferenceSets.fieldDescentRows_not_hasSDS	Z36	6	fboundstep	ours	2026-11-19	johnson:none:lean
 N54608	SDS(441,224,52,[3,147])	Open	Open	none	SignedDifferenceSets.IndexQRows.n54608_not_hasSDS	Z102	6	forcedzeros	johnson	2026-11-25	johnson:none:replay
 N54609	SDS(441,224,52,[7,63])	Open	Open	open							
@@ -56811,14 +56811,14 @@ N56809	SDS(448,345,40,[4,4,28])	Open	No	none					he-wu	2026-08-24	he-wu:none:pap
 N56810	SDS(448,345,40,[4,112])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N56811	SDS(448,345,40,[8,56])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N56812	SDS(448,345,40,[448])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
-N56813	SDS(448,352,96,[2,2,2,2,2,14])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N56814	SDS(448,352,96,[2,2,2,2,28])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N56813	SDS(448,352,96,[2,2,2,2,2,14])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N56813.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N56814	SDS(448,352,96,[2,2,2,2,28])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N56814.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N56815	SDS(448,352,96,[2,2,2,56])	Open	Open	open							
-N56816	SDS(448,352,96,[2,2,4,28])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N56816	SDS(448,352,96,[2,2,4,28])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N56816.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N56817	SDS(448,352,96,[2,2,112])	Open	Open	open							
 N56818	SDS(448,352,96,[2,4,56])	Open	Open	open							
 N56819	SDS(448,352,96,[2,224])	Open	Open	open					johnson	2026-11-25	johnson:none:replay
-N56820	SDS(448,352,96,[4,4,28])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N56820	SDS(448,352,96,[4,4,28])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N56820.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N56821	SDS(448,352,96,[4,112])	Open	Open	open							
 N56822	SDS(448,352,96,[8,56])	Open	Open	open							
 N56823	SDS(448,352,96,[448])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part06	Z24	4	ma	ours	2026-11-07	johnson:none:lean
@@ -56888,14 +56888,14 @@ N56886	SDS(448,379,210,[4,4,28])	Open	Open	none	SignedDifferenceSets.SelfConjuga
 N56887	SDS(448,379,210,[4,112])	Open	Open	none	SignedDifferenceSets.SelfConjugacyRows.part10_not_hasSDS	Z9	4	turyn	ours	2026-11-07	johnson:none:lean
 N56888	SDS(448,379,210,[8,56])	Open	Open	none	SignedDifferenceSets.SelfConjugacyRows.part10_not_hasSDS	Z9	4	turyn	ours	2026-11-07	johnson:none:lean
 N56889	SDS(448,379,210,[448])	Open	Open	none	SignedDifferenceSets.BoxRows.part03_not_hasSDS	Z10	4	box	ours	2026-11-07	johnson:none:lean
-N56890	SDS(448,384,128,[2,2,2,2,2,14])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N56891	SDS(448,384,128,[2,2,2,2,28])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N56890	SDS(448,384,128,[2,2,2,2,2,14])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N56890.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N56891	SDS(448,384,128,[2,2,2,2,28])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N56891.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N56892	SDS(448,384,128,[2,2,2,56])	Open	Open	open							
-N56893	SDS(448,384,128,[2,2,4,28])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N56893	SDS(448,384,128,[2,2,4,28])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N56893.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N56894	SDS(448,384,128,[2,2,112])	Open	Open	open							
 N56895	SDS(448,384,128,[2,4,56])	Open	Open	open							
 N56896	SDS(448,384,128,[2,224])	Open	Open	open					johnson	2026-11-25	johnson:none:replay
-N56897	SDS(448,384,128,[4,4,28])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N56897	SDS(448,384,128,[4,4,28])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N56897.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N56898	SDS(448,384,128,[4,112])	Open	Open	open							
 N56899	SDS(448,384,128,[8,56])	Open	Open	open							
 N56900	SDS(448,384,128,[448])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part06	Z24	4	ma	ours	2026-11-07	johnson:none:lean
@@ -57415,7 +57415,7 @@ N57413	SDS(450,222,6,[15,30])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper
 N57414	SDS(450,222,6,[450])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N57415	SDS(450,229,4,[3,150])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part06	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N57416	SDS(450,229,4,[5,90])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part06	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N57417	SDS(450,229,4,[15,30])	Open	Open	open					johnson	2026-11-29	johnson:exists:set-verified
+N57417	SDS(450,229,4,[15,30])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N57417.hasSDS				johnson	2026-11-29	johnson:exists:set-verified
 N57418	SDS(450,229,4,[450])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part06	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N57419	SDS(450,230,94,[3,150])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N57420	SDS(450,230,94,[5,90])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
@@ -59385,7 +59385,7 @@ N59383	SDS(459,218,1,[459])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;g
 N59384	SDS(459,220,18,[3,3,51])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N59385	SDS(459,220,18,[3,153])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N59386	SDS(459,220,18,[459])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
-N59387	SDS(459,224,80,[3,3,51])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N59387	SDS(459,224,80,[3,3,51])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N59387.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N59388	SDS(459,224,80,[3,153])	Open	Open	open					johnson	2026-11-25	johnson:none:claim
 N59389	SDS(459,224,80,[459])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part06	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N59390	SDS(459,226,3,[3,3,51])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
@@ -66412,15 +66412,15 @@ N66410	SDS(486,54,2,[3,9,18])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper
 N66411	SDS(486,54,2,[3,162])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N66412	SDS(486,54,2,[9,54])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N66413	SDS(486,54,2,[486])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
-N66414	SDS(486,85,4,[3,3,3,3,6])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N66415	SDS(486,85,4,[3,3,3,18])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N66414	SDS(486,85,4,[3,3,3,3,6])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N66414.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N66415	SDS(486,85,4,[3,3,3,18])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N66415.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N66416	SDS(486,85,4,[3,3,54])	Open	Open	open					johnson	2026-11-29	johnson:none:claim
 N66417	SDS(486,85,4,[3,9,18])	Open	Open	open							
 N66418	SDS(486,85,4,[3,162])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part06	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N66419	SDS(486,85,4,[9,54])	Open	Open	open							
 N66420	SDS(486,85,4,[486])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part06	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N66421	SDS(486,89,8,[3,3,3,3,6])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N66422	SDS(486,89,8,[3,3,3,18])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N66421	SDS(486,89,8,[3,3,3,3,6])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N66421.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N66422	SDS(486,89,8,[3,3,3,18])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N66422.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N66423	SDS(486,89,8,[3,3,54])	Open	Open	open					johnson	2026-11-29	johnson:none:claim
 N66424	SDS(486,89,8,[3,9,18])	Open	Open	open							
 N66425	SDS(486,89,8,[3,162])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part06	Z24	4	ma	ours	2026-11-07	johnson:none:lean
@@ -66433,7 +66433,7 @@ N66431	SDS(486,99,14,[3,9,18])	Open	No	none					he-wu	2026-08-24	he-wu:none:pape
 N66432	SDS(486,99,14,[3,162])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N66433	SDS(486,99,14,[9,54])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N66434	SDS(486,99,14,[486])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
-N66435	SDS(486,101,20,[3,3,3,3,6])	Open	Open	open					johnson	2026-11-29	johnson:exists:set-verified
+N66435	SDS(486,101,20,[3,3,3,3,6])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N66435.hasSDS				johnson	2026-11-29	johnson:exists:set-verified
 N66436	SDS(486,101,20,[3,3,3,18])	Open	Open	open							
 N66437	SDS(486,101,20,[3,3,54])	Open	Open	open					johnson	2026-11-29	johnson:none:claim
 N66438	SDS(486,101,20,[3,9,18])	Open	Open	open							
@@ -66685,19 +66685,19 @@ N66683	SDS(486,324,92,[3,9,18])	Open	No	none					he-wu	2026-08-24	he-wu:none:pap
 N66684	SDS(486,324,92,[3,162])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N66685	SDS(486,324,92,[9,54])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N66686	SDS(486,324,92,[486])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
-N66687	SDS(486,326,2,[3,3,3,3,6])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N66688	SDS(486,326,2,[3,3,3,18])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N66689	SDS(486,326,2,[3,3,54])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N66690	SDS(486,326,2,[3,9,18])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N66687	SDS(486,326,2,[3,3,3,3,6])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N66687.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N66688	SDS(486,326,2,[3,3,3,18])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N66688.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N66689	SDS(486,326,2,[3,3,54])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N66689.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N66690	SDS(486,326,2,[3,9,18])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N66690.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N66691	SDS(486,326,2,[3,162])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part06	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N66692	SDS(486,326,2,[9,54])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N66692	SDS(486,326,2,[9,54])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N66692.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N66693	SDS(486,326,2,[486])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part06	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N66694	SDS(486,334,10,[3,3,3,3,6])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N66695	SDS(486,334,10,[3,3,3,18])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N66696	SDS(486,334,10,[3,3,54])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N66697	SDS(486,334,10,[3,9,18])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N66694	SDS(486,334,10,[3,3,3,3,6])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N66694.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N66695	SDS(486,334,10,[3,3,3,18])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N66695.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N66696	SDS(486,334,10,[3,3,54])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N66696.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N66697	SDS(486,334,10,[3,9,18])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N66697.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N66698	SDS(486,334,10,[3,162])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part06	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N66699	SDS(486,334,10,[9,54])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N66699	SDS(486,334,10,[9,54])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N66699.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N66700	SDS(486,334,10,[486])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part06	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N66701	SDS(486,334,30,[3,3,3,3,6])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N66702	SDS(486,334,30,[3,3,3,18])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
@@ -66720,12 +66720,12 @@ N66718	SDS(486,339,38,[3,9,18])	Open	No	none					he-wu	2026-08-24	he-wu:none:pap
 N66719	SDS(486,339,38,[3,162])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N66720	SDS(486,339,38,[9,54])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N66721	SDS(486,339,38,[486])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
-N66722	SDS(486,340,16,[3,3,3,3,6])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N66723	SDS(486,340,16,[3,3,3,18])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N66724	SDS(486,340,16,[3,3,54])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N66725	SDS(486,340,16,[3,9,18])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N66722	SDS(486,340,16,[3,3,3,3,6])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N66722.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N66723	SDS(486,340,16,[3,3,3,18])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N66723.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N66724	SDS(486,340,16,[3,3,54])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N66724.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N66725	SDS(486,340,16,[3,9,18])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N66725.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N66726	SDS(486,340,16,[3,162])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part06	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N66727	SDS(486,340,16,[9,54])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N66727	SDS(486,340,16,[9,54])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N66727.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N66728	SDS(486,340,16,[486])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part06	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N66729	SDS(486,341,100,[3,3,3,3,6])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N66730	SDS(486,341,100,[3,3,3,18])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
@@ -66762,10 +66762,10 @@ N66760	SDS(486,355,22,[3,9,18])	Open	No	none					he-wu	2026-08-24	he-wu:none:pap
 N66761	SDS(486,355,22,[3,162])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N66762	SDS(486,355,22,[9,54])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N66763	SDS(486,355,22,[486])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
-N66764	SDS(486,356,32,[3,3,3,3,6])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N66765	SDS(486,356,32,[3,3,3,18])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N66766	SDS(486,356,32,[3,3,54])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N66767	SDS(486,356,32,[3,9,18])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N66764	SDS(486,356,32,[3,3,3,3,6])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N66764.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N66765	SDS(486,356,32,[3,3,3,18])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N66765.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N66766	SDS(486,356,32,[3,3,54])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N66766.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N66767	SDS(486,356,32,[3,9,18])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N66767.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N66768	SDS(486,356,32,[3,162])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part06	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N66769	SDS(486,356,32,[9,54])	Open	Open	open							
 N66770	SDS(486,356,32,[486])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part06	Z24	4	ma	ours	2026-11-07	johnson:none:lean
@@ -66783,10 +66783,10 @@ N66781	SDS(486,364,120,[3,9,18])	Open	No	none					he-wu	2026-08-24	he-wu:none:pa
 N66782	SDS(486,364,120,[3,162])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N66783	SDS(486,364,120,[9,54])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N66784	SDS(486,364,120,[486])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
-N66785	SDS(486,366,42,[3,3,3,3,6])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N66786	SDS(486,366,42,[3,3,3,18])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N66787	SDS(486,366,42,[3,3,54])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N66788	SDS(486,366,42,[3,9,18])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N66785	SDS(486,366,42,[3,3,3,3,6])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N66785.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N66786	SDS(486,366,42,[3,3,3,18])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N66786.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N66787	SDS(486,366,42,[3,3,54])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N66787.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N66788	SDS(486,366,42,[3,9,18])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N66788.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N66789	SDS(486,366,42,[3,162])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part06	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N66790	SDS(486,366,42,[9,54])	Open	Open	open							
 N66791	SDS(486,366,42,[486])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part06	Z24	4	ma	ours	2026-11-07	johnson:none:lean
@@ -66874,17 +66874,17 @@ N66872	SDS(486,389,76,[3,9,18])	Open	No	none					he-wu	2026-08-24	he-wu:none:pap
 N66873	SDS(486,389,76,[3,162])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N66874	SDS(486,389,76,[9,54])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N66875	SDS(486,389,76,[486])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
-N66876	SDS(486,389,308,[3,3,3,3,6])	Open	Open	open					johnson	2026-11-29	johnson:exists:set-verified
-N66877	SDS(486,389,308,[3,3,3,18])	Open	Open	open					johnson	2026-11-29	johnson:exists:set-verified
+N66876	SDS(486,389,308,[3,3,3,3,6])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N66876.hasSDS				johnson	2026-11-29	johnson:exists:set-verified
+N66877	SDS(486,389,308,[3,3,3,18])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N66877.hasSDS				johnson	2026-11-29	johnson:exists:set-verified
 N66878	SDS(486,389,308,[3,3,54])	Open	Open	open					johnson	2026-11-29	johnson:none:claim
 N66879	SDS(486,389,308,[3,9,18])	Open	Open	open							
 N66880	SDS(486,389,308,[3,162])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part06	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N66881	SDS(486,389,308,[9,54])	Open	Open	open							
 N66882	SDS(486,389,308,[486])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part06	Z24	4	ma	ours	2026-11-07	johnson:none:lean
-N66883	SDS(486,390,66,[3,3,3,3,6])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N66884	SDS(486,390,66,[3,3,3,18])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N66885	SDS(486,390,66,[3,3,54])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
-N66886	SDS(486,390,66,[3,9,18])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N66883	SDS(486,390,66,[3,3,3,3,6])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N66883.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N66884	SDS(486,390,66,[3,3,3,18])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N66884.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N66885	SDS(486,390,66,[3,3,54])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N66885.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
+N66886	SDS(486,390,66,[3,9,18])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N66886.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N66887	SDS(486,390,66,[3,162])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part06	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N66888	SDS(486,390,66,[9,54])	Open	Open	open							
 N66889	SDS(486,390,66,[486])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part06	Z24	4	ma	ours	2026-11-07	johnson:none:lean
@@ -67991,7 +67991,7 @@ N67989	SDS(490,199,50,[7,70])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper
 N67990	SDS(490,199,50,[490])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N67991	SDS(490,199,58,[7,70])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
 N67992	SDS(490,199,58,[490])	Open	No	none					he-wu	2026-08-24	he-wu:none:paper;gordon-v2.0:none:paper
-N67993	SDS(490,202,6,[7,70])	Open	Open	open					johnson	2026-11-25	johnson:exists:set-verified
+N67993	SDS(490,202,6,[7,70])	Open	Open	exists	SignedDifferenceSets.JohnsonSets.N67993.hasSDS				johnson	2026-11-25	johnson:exists:set-verified
 N67994	SDS(490,202,6,[490])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part06	Z24	4	ma	ours	2026-11-07	johnson:none:lean
 N67995	SDS(490,210,14,[7,70])	Open	Open	open					johnson	2026-11-25	johnson:none:claim
 N67996	SDS(490,210,14,[490])	Open	Open	none	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part06	Z24	4	ma	ours	2026-11-07	johnson:none:lean
