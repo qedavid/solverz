@@ -78,3 +78,4 @@
 - E37: N51446, N53236 exhaustive by two engines; both labelled E. C71: all 13 B rows open, so its B part is worth doing (WP2.12).
 - Evidence scan (night 1): E34's pass 2 used 300 s per case (the scans' rule is 60 s; RAM < 0.6 GB) - for the user to confirm. The E26 completion pool (experiments/E26/pool.py, pid 14096) runs on unsupervised; the heartbeat runs 'python experiments/E26/complete.py summary' when it ends and commits E26. Open: Q2 on N785 (9 GB retry queued), N839, N851; E34's 12 undecided; the 10 undecided E28 pairs; Reviews for E26-E28 and E34 (new agents, wait for the user).
 - C113 (E-pattern) recorded: proved, R124 SURVIVES; Lean (3-4 days, the (E1)-only end ~1 day first) on the night list after the user's go on new agents.
+- R125 (DDG, E36): survives but not new; §9.5 prints the refuter's sentence (cite Panasenko-Shalaginov 2022 and Goryainov-Shalaginov 2014; ours as an independent check of the abelian case); add both bib entries. Goes to B2.

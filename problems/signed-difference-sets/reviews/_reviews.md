@@ -128,3 +128,4 @@ The refuter's reports that statuses here rest on, oldest first.
 | [R122](R122.md) | McFarland's M-form for SDS (WP2.8 paper proof) | SURVIVES; credit McFarland's rigidity (LMS 2014 §5, Miller 2025 Thm 6), not Johnson; corollary of thm:partial | 2026-12-01 |
 | [R123](R123.md) | signed-Lehmer classification (octic signed unions) | FLAWED: classification holds; Pell list misses 783552089 (bug), 12 curve classes untreated, L2 parity unproved, credit for the p = 73, 89 sets; families (iii), (iv) found in no source | 2026-12-01 |
 | [R124](R124.md) | the E-pattern criterion (C113) | SURVIVES; all 27 kills re-derived independently; credit Ma, Arasu-Ma 2001 Thm 3.1 | 2026-12-01 |
+| [R125](R125.md) | E36: DDGs (32,15,6,7,4,8), (32,17,8,9,4,8) | SURVIVES, not new (Goryainov-Shalaginov 2014 enumerate all Cayley cases); (32,15,6,7,4,8) not open; corrected §9.5 sentence | 2026-12-01 |
