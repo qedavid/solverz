@@ -131,3 +131,4 @@ The refuter's reports that statuses here rest on, oldest first.
 | [R125](R125.md) | E36: DDGs (32,15,6,7,4,8), (32,17,8,9,4,8) | SURVIVES, not new (Goryainov-Shalaginov 2014 enumerate all Cayley cases); (32,15,6,7,4,8) not open; corrected §9.5 sentence | 2026-12-01 |
 | [R126](R126.md) | signed-Lehmer classification, second review (C114) | SURVIVES; lists complete, certificates verified, full f-odd table matched (Huczynska-Kalayci); two wording fixes | 2026-12-01 |
 | [R127](R127.md) | the C88 bundle, signed Arasu-Ma non-cyclic (C115) | SURVIVES; five kills stand; credit Arasu-Ma Props 2.1/2.3, Tan 2018 Thm 4.3 | 2026-12-01 |
+| [R128](R128.md) | E34, exact re-run of the float cases | SURVIVES; 30 of 62 decisive lists rest on one engine (spectral path); prime-power u only | 2026-12-01 |
