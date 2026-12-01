@@ -2,9 +2,11 @@
 
 **Focus (2026-12-01).** P2 from draft to release. Every remaining step, its order, dependencies and status: `papers/P2/roadmap.md`; the decisions behind each item: `papers/P2/drafts/completeness-decisions.md`.
 
-**HANDOFF (2026-12-01 ~21:40): read `papers/P2/drafts/handoff.md` first.** Current step: structure-review choice Cv30 (pending), then TASTE findings, then the fix pass.
+**Now (2026-12-01 22:45): read `papers/P2/drafts/handoff.md` first.** The structure review is fully decided (`papers/P2/drafts/review-decisions.md`); the fix pass runs by `papers/P2/drafts/fix-plan.md`. §2 Preliminaries is rewritten (first version, `build/main.pdf` pp. 4-8, record `papers/P2/drafts/fix/s02-preliminaries.md`) and waits for the user's feedback; we iterate on it, then Fable agents write the other sections in waves, each with the user's go.
 
-**2026-12-01 ~15:00, the user: new agents allowed again; overnight mode for ~4 h (no dialogs, do not stop); RAM rule 4 GB free.** Running: the Lean lane (heavy builds N36257, Part30, MFG x3; then 4ndrxxs); C113 in Lean (the (E1)-only end first); the signed-Lehmer fixes (R123); a refuter on E36 (DDG); the E26 completion pool (pid 14096, unsupervised). Results: `papers/P2/drafts/night1-results.md`. Heartbeat: session cron 3350c031 (handle results, resume interrupted agents, start the next list items when slots allow). Where we are: `papers/P2/roadmap.md` section 0.
+**Running (no new agents without the user):** the 4ndrxxs build, second pass (`scratch/night1/chain2.sh`, started 21:52 by the Lean-lane agent: 410/498 at 22:42), then its check of our 21 cases (`scratch/night1/4n/cases4n.out`; the file there now is the failed early run), then the heavy lane (N36257, QuotSplitRows.Part30, MFGRows 10/09/03; `scratch/night1/heavy.log`), then `ax_batch2.out`. E26's pool (`experiments/E26/pool.py`, appends to `complete/runs.tsv`, not committed until it ends). Agents: none active (Lean lane and line tomography reported; E38 committed).
+
+**Needs the user:** feedback on §2; the two model papers for the writing guide (Leung-Schmidt 2016, Nelson-Swartz 2025); the go for each wave of writers; the ten approved cases enter solutions.md after `scratch/r-batch11/Batch11.lean` and a root build; pushes.
 
 **Older notes below** (2026-11-19 to 11-30) are history; the roadmap supersedes their plans.
 

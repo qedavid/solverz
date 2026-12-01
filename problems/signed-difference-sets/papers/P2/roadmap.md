@@ -25,6 +25,8 @@ Status: `[ ]` open · `[~]` running · `[x]` done.
 
 - **Handoff 2026-12-01 ~21:40:** `drafts/handoff.md` (current step, decisions, inputs of the fix pass, waiting results).
 
+- **2026-12-01 22:45:** the structure review is fully decided; the fix pass has started (`drafts/fix-plan.md`): the draft is frozen (tag `signed-difference-sets/P2-pre-fix`), §2 is rewritten and waits for the user's feedback (`build/main.pdf` pp. 4-8); after §2, agents write the other sections in waves with the user's go. Line tomography recorded as E38 (lists certified for the 29 rows, no row built).
+
 ## 1. Running now (started 2026-12-01)
 
 - [x] A: §10 Formalization (C9), Fable (d6888b63). Output `sections/method.tex` or `formalization.tex`, log `drafts/c9-log.md`.
