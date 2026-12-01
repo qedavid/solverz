@@ -2,7 +2,7 @@
 
 **Focus (2026-12-01).** P2 from draft to release. Every remaining step, its order, dependencies and status: `papers/P2/roadmap.md`; the decisions behind each item: `papers/P2/drafts/completeness-decisions.md`.
 
-**Running (2026-12-01, evening).** Johnson's 232 sets in Lean (one agent, a lean build in progress). Everything else is committed. Where we are and where tomorrow starts: `papers/P2/roadmap.md` section 0.
+**Night 1 (2026-12-01/02), the user away until they stop it: do not stop, no dialogs.** Running: Johnson's 232 sets in Lean; agent 1 Lean lane (N28227, E6 sets, broken-file fixes, Part30, N36257, MFG, 4ndrxxs); agent 2 E-pattern theorem (Fable); a refuter on McFarland's proof; agent 3 evidence scan (E26 finish, E28 gaps, Q2 heavy cases, float re-run); agent 4 small computations (Theorem A orbit tests, DDG, N51446/N53236, E30). Results: `papers/P2/drafts/night1-results.md`. Hourly heartbeat (session cron 2842bf13): handle results, commit, start the next night items from `papers/P2/drafts/overnight-plan.md` section 3 when slots and RAM allow. Where we are: `papers/P2/roadmap.md` section 0.
 
 **Older notes below** (2026-11-19 to 11-30) are history; the roadmap supersedes their plans.
 

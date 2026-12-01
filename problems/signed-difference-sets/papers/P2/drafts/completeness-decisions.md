@@ -69,3 +69,4 @@
 - Cleanup 3b: I8 stays alive with its note (C12 known, Lean later).
 - Cleanup 3c: C110 notes 445 at p2-baseline-4 next to the 441 at baseline-3.
 - The 47 float-enumerated cases (35 structure-round + 12 join.py-only): N now; an exact re-run on the night list (E restored for each it confirms).
+- Night 1 (2026-12-01/02), the user's pick: agent 1 Lean lane (items 1, 2, 4, 5, 6, 7), agent 2 Fable E-pattern (17) + McFarland refuter (18, separate refuter agent), agent 3 evidence scan (8, 9, 10), agent 4 small computations (11, 12, 13, 14). Results to papers/P2/drafts/night1-results.md for the morning fold-in.
