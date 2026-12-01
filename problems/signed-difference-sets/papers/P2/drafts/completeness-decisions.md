@@ -49,3 +49,8 @@
 - WP4.8 4ndrxxs: compile their repository separately in its own Lean 4.36 toolchain (download of toolchain + Mathlib cache approved), build --wfail, #print axioms; our library untouched; if clean, the 21 cases count as theirs, Lean-checked by us (like Johnson's sets). Timing: overnight list.
 - WP4.9 untracked Lean files: left as they are (never archived); the 286 for open cases get tracked as they build; the generator scripts named by tracked Lean files committed (chanpowrows, exemptrows, joinrows, mfgrows, oddfibrerows).
 - WP4.1 result (scratch/gordon-stored/report.md): 147 v1.2 stored sets in 21 cyclic keys are real errors (wrong P/N split), all replaced by valid sets in v2.0. Nothing in P2; one confirmation line in the preprint note to Gordon.
+- WP4.10a E21's own review: skipped.
+- WP4.10b Gordon 2021 download: skipped (nothing depends on it). DDG side result ((32,15,6,7,4,8), (32,17,8,9,4,8): no abelian Cayley DDG with a split involution in the class subgroup; 219 of 239 pairs): overnight list (finish the 20 pairs, record as an experiment, refuter pass), then one careful sentence in §9.5 (one construction route excluded; the entries stay open).
+- WP4.10c RAM watchdog: moved to main's tools later (maintenance on main).
+- WP4.10d release (Zenodo, co-author approach, cover email): decided at the end, after P2 is checked.
+- WP5 layout (the user, 2026-12-01): A §10 (Fable) and C credit checks (Opus) started now; Johnson's 232 sets in Lean started as slot 3 (low priority, one build at a time: the user is using the PC); Theorem A orbit tests not now (CPU). B (WP1 writing + appendices, B1 then B2) after A. The overnight list is a list: before each night we pick that night's items; the rest waits. Up to 4 agents for now.
