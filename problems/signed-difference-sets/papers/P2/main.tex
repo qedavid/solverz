@@ -3,6 +3,15 @@
 \documentclass[12pt]{article}
 \usepackage[amsmath]{e-jc} % EJC's style file (www.combinatorics.org/files/e-jc.sty); loads geometry, amsthm, amssymb, hyperref and the theorem environments
 
+% e-jc.sty is used for its layout only. The journal's own marks are taken out: the footer line with the journal's name,
+% volume and paper number, and the title's line of submission dates and copyright. They return with the style file's
+% defaults (delete this block, restore \dateline and \Copyright) if the paper is submitted there.
+\makeatletter
+\renewcommand{\ps@plain}{\renewcommand{\@oddfoot}{\hfil\thepage\hfil}\let\@evenfoot\@oddfoot}
+\pagestyle{plain}
+\renewcommand{\maketitle}{\date{}\old@maketitle}
+\makeatother
+
 \usepackage{fontspec}
 \setmonofont{DejaVu Sans Mono}[Scale=MatchLowercase]
 \usepackage{booktabs}
@@ -41,9 +50,7 @@
 \newtheorem{resultd}[theorem]{Result\textsuperscript{\textdagger}}
 \numberwithin{equation}{section}
 
-\dateline{TBD}{TBD}{TBD} % submission, acceptance, publication (the editors fill the last)
 \MSC{05B10, 05B20, 68V20}
-\Copyright{The author.}
 % Keywords (EJC takes them as metadata on submission): signed difference sets, difference sets, weighing matrices, multipliers, formal verification, Lean.
 \title{Signed difference sets in abelian groups:\\
 classical methods, new nonexistence criteria\\
