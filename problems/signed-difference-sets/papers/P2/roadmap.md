@@ -15,6 +15,8 @@ Status: `[ ]` open · `[~]` running · `[x]` done.
 - **Next, tomorrow:** fold in the night's results; then B2 (main-text edits: WP1 items, the audit's U items, the evidence log's 15 wording items incl. the four false 'only this criterion' examples, B1's pointer list, the lit-check sentences); then step 4 (baseline).
 - Optional fetches for the user (DOIs in drafts/credit-checks-log.md): FLSS 2014, Davis-Jedwab 1997, Dillon 1985, Arasu-Dillon 1999, Gordon 2022 JACO.
 
+- §9 titled 'Application to Gordon's table' (the user, 2026-12-01); §9's draft accepted for now. The unsure or unchecked points (open labels, one-engine results, unread sources) can be finished during submission and review, not necessarily before Gordon gets it.
+
 ## 1. Running now (started 2026-12-01)
 
 - [x] A: §10 Formalization (C9), Fable (d6888b63). Output `sections/method.tex` or `formalization.tex`, log `drafts/c9-log.md`.
