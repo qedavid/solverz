@@ -4,17 +4,17 @@ AI agents attack open problems in mathematics. A result counts only when
 it is a Lean 4 proof the computer has checked, so it can be trusted
 without trusting the AI or the search code behind it.
 
-## Solutions
+## Papers
 
-| Date | Problem | Solution | Proof | Paper |
-|---|---|---|---|---|
-| 2026-11-05 – 2026-11-07 | [Signed difference sets](problems/signed-difference-sets/README.md) | 16,101 open entries of Gordon's table settled: 50 sets found, 16,051 proved impossible by about twenty Lean-checked rules | [solutions.md](problems/signed-difference-sets/solutions.md) | [P2](problems/signed-difference-sets/papers/P2/) (draft) |
+| Problem | Paper | Summary |
+|---|---|---|
+| [Signed difference sets](problems/signed-difference-sets/README.md) | [P2](problems/signed-difference-sets/papers/P2/) (draft): *Signed difference sets in abelian groups: classical methods, new nonexistence criteria and constructions, formally verified in Lean* | The classical nonexistence methods for difference sets carried over to signed difference sets in abelian groups, with where they fail (Hall's multiplier theorems in their classical form) and new criteria and constructions. Applied to Gordon's table, they settle 19,086 of its 22,459 open cases (481 sets found, 18,605 cases impossible), each with a Lean proof; earlier public answers by others exist for part of them and are credited. The same methods show that no circulant weighing matrix CW(195,100) exists. |
 
 ## Problems
 
 | Problem | The question | Status |
 |---|---|---|
-| [Signed difference sets](problems/signed-difference-sets/README.md) | Which ±1 patterns with perfectly flat autocorrelation exist? Settling open entries of Gordon's table. | 16,101 open entries settled: 50 sets found, 16,051 proved impossible; 91% of Gordon's table settled, counting results from the literature |
+| [Signed difference sets](problems/signed-difference-sets/README.md) | Which ±1 patterns with perfectly flat autocorrelation exist? Settling open entries of Gordon's table. | 19,086 of 22,459 open cases settled (481 sets found, 18,605 impossible); 95% of Gordon's table settled |
 | [Catch-Up](problems/catch-up/README.md) | Is the number game Catch-Up on 1..N always a draw when the total is even? | open; partial results |
 | [R(K₃, K₄−e, K₄−e)](problems/ramsey-k3-k4e-k4e/README.md) | Is this three-colour Ramsey number 21 or 22? | open; search engine being built |
 
