@@ -2,6 +2,8 @@
 
 **Focus (2026-12-01).** P2 from draft to release. Every remaining step, its order, dependencies and status: `papers/P2/roadmap.md`; the decisions behind each item: `papers/P2/drafts/completeness-decisions.md`.
 
+**HANDOFF (2026-12-01 ~21:40): read `papers/P2/drafts/handoff.md` first.** Current step: structure-review choice Cv30 (pending), then TASTE findings, then the fix pass.
+
 **2026-12-01 ~15:00, the user: new agents allowed again; overnight mode for ~4 h (no dialogs, do not stop); RAM rule 4 GB free.** Running: the Lean lane (heavy builds N36257, Part30, MFG x3; then 4ndrxxs); C113 in Lean (the (E1)-only end first); the signed-Lehmer fixes (R123); a refuter on E36 (DDG); the E26 completion pool (pid 14096, unsupervised). Results: `papers/P2/drafts/night1-results.md`. Heartbeat: session cron 3350c031 (handle results, resume interrupted agents, start the next list items when slots allow). Where we are: `papers/P2/roadmap.md` section 0.
 
 **Older notes below** (2026-11-19 to 11-30) are history; the roadmap supersedes their plans.

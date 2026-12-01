@@ -23,6 +23,8 @@ Status: `[ ]` open · `[~]` running · `[x]` done.
 
 - **End of night 1 (2026-12-01 evening), where we are:** §9 (titled 'Application to Gordon's table'), §10, §11 and the appendices accepted as drafts; the structure review (drafts/structure-review.md) and the refuter pass on the 11 new cases run; then the appendix reorder and B2. Night results: drafts/night1-results.md; decisions: drafts/completeness-decisions.md (end); new claims C113-C115, reviews R122-R128.
 
+- **Handoff 2026-12-01 ~21:40:** `drafts/handoff.md` (current step, decisions, inputs of the fix pass, waiting results).
+
 ## 1. Running now (started 2026-12-01)
 
 - [x] A: §10 Formalization (C9), Fable (d6888b63). Output `sections/method.tex` or `formalization.tex`, log `drafts/c9-log.md`.
