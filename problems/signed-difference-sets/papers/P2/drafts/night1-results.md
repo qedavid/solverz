@@ -351,3 +351,39 @@ committed (the researcher commits).
 - **Controls**: `epatternrows.py controls`: the 5 (exists row, quotient) pairs in the regime are not killed.
 - **Left (step 2)**: the checker for roots + box + (M) + pattern search (plan in the log, "State of step 2");
   N341 first.
+
+## C88 bundle
+
+Item: WP2.12, Arasu–Ma 2001 for signed sets on non-cyclic groups (C88, with C76's and C72's non-cyclic parts). Notes,
+proofs and scripts: `scratch/c88-full/notes.md`. Mathematics and a Lean plan only; nothing built, nothing committed.
+Not yet reviewed by the refuter.
+
+- **Classical statement (paper opened, EMIS copy):** Props 2.1–2.3, Lemma 3.2, Thms 3.1, 3.8, 3.11 are stated for an
+  abelian `G = <α> × H`, `o(α) = p^s`, and any `A ∈ Z[G]` with `|χ(A)|² = n` on the characters faithful on `<α>`. The
+  paper is about CW matrices (coefficients 0, ±1, λ = 0): `D ≥ 0` is used nowhere. Only the counting steps use λ = 0
+  and the coefficients. C88 today: cyclic `Z_p × Z_w`, `n = p^e`, `n/p ≡ 3 (mod 4)`.
+- **Signed form, proved on paper for every abelian `H`** (hypotheses: `p` odd, `p ∤ |H|`, `gcd(n, |H|) = 1`,
+  `t ≡ 1 mod exp H` fixing the primes over `n`):
+  - S1 (any `n`, any integer coefficients): `D^(t) = ± α^a δ D + P·Y`, by the group-ring argument over `Z[ζ_(p^s)][H]`.
+  - Theorem A (`s = 1`, `t` primitive mod `p`, `n/p` not a square, every twist seen by a real character or by one of
+    order 4 with `n/p` not a sum of two squares): a translate is `t`-fixed, `D' = X_0 + P·A_1`, `X_0 X_0^(−1) = n` on `H`.
+    Kills: `n` not a square; `n > 4|H|` (C76's bound); the count `b + c + 4d = n`, `(p − 2)c + (p − 4)d + pe = λ`,
+    in particular the new `(p − 4)(n − |H|) ≤ 3λ` for `p ≥ 5`; the `X_0` search.
+  - Theorem B (`s ≥ 2`, `t ≡ 1 + p^(s−1)`; no twist condition): a translate is `t`-fixed (confinement), so
+    `(p − 1) n ≤ (v/p²)(p² − 1)` (C72's bound).
+- **Second proof, the Lean route:** the non-cyclic statements follow from the cyclic ones applied to the contractions
+  onto cyclic quotients, glued by an inversion identity on indicator functions (`Z_2²`: 3 lines − socle = 2δ; `Z_2³`:
+  7 planes − 3·socle = 4δ; `Z_3²`: 4 lines − socle = 3δ). So S1 over `Z[ζ_p][H]` is not needed in Lean.
+- **Tests:** S1 on 259 cases of the 1,226 stored sets and on 6,787 cases of their contractions (448 with non-cyclic
+  `H`): 0 failures; the fixed translate of A and B in 3,474 and 1,008 contraction cases (270 and 72 non-cyclic):
+  0 failures; twists do occur where the twist condition fails (56 cases). All 70,543 rows scanned: no `exists` row
+  killed. Limit: no stored SDS lies in a non-cyclic group under A or B, so that regime is tested on contractions only.
+- **Cases (all `open` in `instances.csv` today):** killed N25493, N25503 (A; `121 > 4·28`), N54221 (A; `137 > 60`),
+  N43541 (B; `450 > 352`), N54604 (B; `1176 > 432`); these are exactly the open rows the criteria kill. N60380 is
+  cyclic and not a case of this tool: it dies by the existing `A1Row` statement (no `X_0` on `Z_42`, re-checked,
+  0 solutions); what is open there is the kernel cost of that search.
+- **C76's non-cyclic part and C72's non-cyclic V:** both follow (Theorem A with C76's count; Theorem B).
+- **Lean plan:** `QuotientGlue.lean` (the glue and the common translate), `ArasuMaAbelian.lean` (C82 on contractions,
+  a 2-torsion sign lemma for N54221, the counts on `G`), `ConfinementAbelian.lean` (the translate factored out of
+  `mul_le_of_confined`), tests, 5 rows; certificates: the existing cyclic certificate plus the list of quotient maps
+  and the decided indicator identity, no search. About 1,300 lines, 4–5 days, modules of the usual 2.7 GB.
