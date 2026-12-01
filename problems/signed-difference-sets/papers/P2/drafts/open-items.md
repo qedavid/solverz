@@ -10,7 +10,8 @@
 
 ## Compute / Lean list (not started or unfinished)
 - Heavy builds left from the 52: Klein3Rows 05-10, RigidRows 16/17 (16 cases, 30-60 h); 20 heavy cases not feasible as generated (Klein3Rows 12-14 incl. N58697, N9050, ImageRows x5, N18641, N52090, N53236).
-- Line tomography: the 17 heavy rows (about 8 GB each).
+- Line tomography (E38, report 2026-12-01 21:30): lists certified for all 29 rows; 17 rows generated, none built (untracked in lean/.../TomographyLatRows/, 15 with old generator errors). Next quiet night, in order: find why the skeleton of N3042 elaborates for 3 h at 5.8 GB (the membership `simp only` proofs on large literals, or maxHeartbeats 0); regenerate all 17 (`python solver/tomolat.py write <ids>`); skeleton-check N3066, then N3042; build one at a time (`FREEMIN=12000 DECL=8 sh scratch/tomo-lists/lane2.sh <ids>`, about 8 GB each); a Tests file (controls N49, N352, a list missing a vector). 12 rows need a stronger reduction first (N6698, N6720, N6790, N3078, N22484, N22514, N35706, N35778, N35618, N35724, N35796, N35800).
+- E26's pool (`experiments/E26/pool.py scratch/night1-a3/queue`, started 13:31) still appends to `experiments/E26/complete/runs.tsv` (37,018 runs at 21:28): commit the file and update E26's README when it ends.
 - C113: the other 18 cases in scope (rows per case), N27293/N27294 (root index first); fix the full-criterion controls (node cap, caching).
 - C115 in Lean (4-5 days, 5 cases).
 - C112 in Lean (3-6 days, 7 cases).
