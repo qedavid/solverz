@@ -20,7 +20,7 @@ Status: `[ ]` open · `[~]` running · `[x]` done.
 - [x] A: §10 Formalization (C9), Fable (d6888b63). Output `sections/method.tex` or `formalization.tex`, log `drafts/c9-log.md`.
 - [x] C: credit and bibliography checks, Opus (committed; open: FLSS number, the fold's first source, Davis-Jedwab, Dillon, ALMNR, Lander §4.4, Gordon 2022 'Lemma 1'; Tan Result 2.3 vs 2.6 in thm:selfconjvalue and the printed almnr06 note go to B2). Log `drafts/credit-checks-log.md`; the user may need to fetch the
   unread sources (DOIs in the log).
-- [~] Johnson's 232 sets in Lean (D3), Opus, low priority. `lean/SignedDifferenceSets/JohnsonSets/`,
+- [x] Johnson's 232 sets in Lean (D3; 4b711658): all certified, root build --wfail passed; still open 3,330 -> 3,098. The text's \ifJohnsonCertified branch is now active: check its wording in B2. `lean/SignedDifferenceSets/JohnsonSets/`,
   `data/census/johnson_certified.tsv`; the root build may move to the night.
 - [x] PDS lookup for the 49 thm:pds targets (WP2.9), Opus (02c26194; N28227 via Koval ready for Lean, N28317 needs a download). `scratch/pds-lookup/report.md`.
 - [x] Gordon's source for the O35/O36 family and the E6 credit (WP1.8, WP1.11), Opus (cd543a0d; FMX 2016). `scratch/lit-checks/report.md`.
