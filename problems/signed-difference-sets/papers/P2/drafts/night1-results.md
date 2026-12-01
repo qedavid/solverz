@@ -170,4 +170,17 @@ Item: the E-pattern criterion (C63's "Tried", R63's idea) on paper, tested, with
   tests, rows, `solver/epatternrows.py`; `MaTower.lean` unchanged. Estimate 3–4 days with refuter and builds; the
   E-only end alone (N16674, N16721, N41357, N61286) about 1 day.
 - **Open points.** Kernel cost unmeasured; N27293/N27294 need a root index (2·10⁷ tests); controls in the exact kill
-  regime are few; literature for (E1) not searched tonight; the second-engine run for N61286 had not finished.
+  regime are few; literature for (E1) not searched tonight. The four "(E1) alone" cases also follow from a direct count: no
+  admissible support exists in C₁₇, C₁₁, C₃₁ (`s2_cyclic.out`).
+- **Second interruption (usage limit), about 08:05–13:29.** The pool kept running throughout (13:29: 22,070 runs);
+  E34's pass 1 finished (47 of 47).
+- **Item 4, E34 pass 1 (60 s per case): 30 EQUAL, 0 DIFFER, 17 undecided.** Every list the decision used has
+  exactly the recorded size on 30 cases: join 11 of 12 (N16297, N27530, N29670, N31656, N49463, N52090, N52420, N54352,
+  N54397, N60399, N69738; not N31358, contraction cut), structure 19 of 35 (N24896, N24956, N25001, N30801, N52050,
+  N54532, N60736, N60751, N60845, N69017, N69219, N69365, N69383, N69553, N69554, N69578, N69579, N69688, N69689).
+  Stronger than the record on three join cases: N31656 (u = 3), N52090 and N52420 (u = 8, a list the join had cut)
+  have a **complete empty exact list**, so they are `none` from the lists alone (given C10 and Thm 3.4). No list
+  differed anywhere: no floating-point drop found. Undecided at 60 s: 7 contraction cuts (N31358, N43586, N43587,
+  N43598, N43599, N58764, N58878, N61688, N69161, N69339 are 10; with the lists: N24870, N24895, N24955, N25000 u = 8,
+  N35235 u = 3, N49366 u = 6/12, N49464 u = 3–12). Pass 2 on these 17 at 300 s per case (a longer time cap than the
+  scans' 60 s; RAM cap 1 GB, peak 0.56 GB): running since 13:31.
