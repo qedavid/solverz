@@ -2,7 +2,7 @@
 
 **Focus (2026-12-01).** P2 from draft to release. Every remaining step, its order, dependencies and status: `papers/P2/roadmap.md`; the decisions behind each item: `papers/P2/drafts/completeness-decisions.md`.
 
-**2026-12-01 ~13:45, the user: NO NEW AGENTS until they say otherwise; RAM rule: 4 GB free.** Running (resumed after the usage limits): Johnson's 232 sets in Lean; the Lean lane (queues A/B, heavy lane, imports, axioms batch, 4ndrxxs); the evidence scan (E26 finish, E28 gaps, E34 exact lists); small computations (Theorem A, DDG, N51446/N53236, E30); the signed-Lehmer refuter; the E-pattern refuter. Done tonight: N28227 in Lean (Solution pending the user), O530/O531 built, generator fixes, R122 (McFarland survives), signed-Lehmer classification drafted, E-pattern criterion proved on paper (27 open cases). Results: `papers/P2/drafts/night1-results.md`. Hourly heartbeat (session cron 6c1a511f): only handle results and resume interrupted agents. Where we are: `papers/P2/roadmap.md` section 0.
+**2026-12-01 ~15:00, the user: new agents allowed again; overnight mode for ~4 h (no dialogs, do not stop); RAM rule 4 GB free.** Running: the Lean lane (heavy builds N36257, Part30, MFG x3; then 4ndrxxs); C113 in Lean (the (E1)-only end first); the signed-Lehmer fixes (R123); a refuter on E36 (DDG); the E26 completion pool (pid 14096, unsupervised). Results: `papers/P2/drafts/night1-results.md`. Heartbeat: session cron 3350c031 (handle results, resume interrupted agents, start the next list items when slots allow). Where we are: `papers/P2/roadmap.md` section 0.
 
 **Older notes below** (2026-11-19 to 11-30) are history; the roadmap supersedes their plans.
 
