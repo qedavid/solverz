@@ -80,3 +80,4 @@
 - C113 (E-pattern) recorded: proved, R124 SURVIVES; Lean (3-4 days, the (E1)-only end ~1 day first) on the night list after the user's go on new agents.
 - R125 (DDG, E36): survives but not new; §9.5 prints the refuter's sentence (cite Panasenko-Shalaginov 2022 and Goryainov-Shalaginov 2014; ours as an independent check of the abelian case); add both bib entries. Goes to B2.
 - Signed-Lehmer fixed per R123 (scratch/signed-lehmer/notes.md, pell.py, primality.py, curves12.py): 783552089 in (iii); 12 curve classes written (q square); L2 parity proved; Lehmer cited via Li-Momihara / Huczynska-Johnson; credit corrected; primes certified (N-1) except three probable. Second refuter pass started before a claim is recorded.
+- C114 (signed-Lehmer) recorded: proved, R126 SURVIVES; §8 remark with R126's two wording fixes (B2); bib: lehmer53, Huczynska-Kalayci, Li-Momihara, Huczynska-Johnson.
