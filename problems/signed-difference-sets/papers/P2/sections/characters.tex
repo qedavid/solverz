@@ -8,7 +8,7 @@ of $H$ is cyclic (Ma's lemma, Section~\ref{sec:ma}). On a quotient of prime-powe
 ring, whose arithmetic restricts them directly (Section~\ref{sec:pgroup}). All of these are character arguments, so they
 hold for signed difference sets (Section~\ref{sec:carryover}); only the box changes, from $[0,c]$ to $[-c,c]$. The
 published results are stated as Results. Ours are the box bound (Proposition~\ref{prop:box}), Ma's lemma at its edge
-(Proposition~\ref{prop:maedge}), the divided contraction (Proposition~\ref{prop:divided}), the signed forms of rigidity and
+(Proposition~\ref{prop:maedge}), the divided contraction (Proposition~\ref{prop:divided}), rigidity for every $\lambda$ and the signed form
 of halving (Theorems~\ref{thm:rigid} and~\ref{thm:halving}), and the three theorems of Section~\ref{sec:pgroup}.
 Table~\ref{tab:reach}, in Appendix~\ref{app:reach}, gives the cases each criterion settles and its reach.
 
@@ -23,7 +23,7 @@ sums meet this congruence together with their moments (Result~\ref{lem:contracti
 subsection states the congruence and three results that rest on it, for the values of the characters, for a descent to a
 smaller set and for the shape of the coset sums at $n = q^2$; the box bound decides the test without a search.
 
-\begin{result}[Turyn~\cite{turyn}; see {\cite[Thms.~4.17, 4.33]{lander}}; for signed difference sets {\cite[Thm.~3.2]{he-wu}}]\label{thm:turyn} % C5, C13, C45
+\begin{result}[Turyn~\cite{turyn}; see {\cite[Thms.~4.17, 4.33]{lander}}]\label{thm:turyn} % C5, C13, C45
 Let $D$ be a signed difference set on $G$, $p$ a prime with $p^{2j}\mid n$, and $H\neq0$ a quotient of $G$
 with $p\nmid |H|$ such that $p$ is self-conjugate modulo $\exp H$. Then the coset sums $a$ on $H$
 satisfy $a(h)\equiv a(h')\pmod{p^j}$ for all $h,h'\in H$.
@@ -112,7 +112,7 @@ prime; the set the proof builds is $(a-b)/m$.
 When $n = q^2$ and every prime of $q$ is self-conjugate, Turyn's theorem makes the coset sums constant modulo $q$. Their
 moments then leave a single shape, constant except at one point, and the searches start from it.
 
-\begin{theorem}[rigidity; signed form of the rigid image for $\lambda = 0$, cf.\ the remark after {\cite[Thm.~2.2]{agz}} and {\cite[Thms.~4.6, 4.10]{tan}}]\label{thm:rigid} % C54
+\begin{theorem}[rigidity; for $\lambda = 0$ cf.\ the remark after {\cite[Lemma~2.5]{agz}} and {\cite[Thms.~4.6, 4.10]{tan}}]\label{thm:rigid} % C54
 Let $a\colon H\to\mathbb{Z}$, $|H| = N\ge2$, have autocorrelation $q^2[g=0]+\mu$ with $q\neq0$ and be constant modulo $q$.
 Then $a = b + \varepsilon q[h_0]$ for some $b\in\mathbb{Z}$, $h_0\in H$ and $\varepsilon = \pm1$. In particular, if $D$ is a
 signed difference set with $n = q^2$, $q\ge1$, and $H$ a quotient with $|H|\ge2$ and $\gcd(|H|,q)=1$ such that every prime
@@ -132,7 +132,7 @@ $q$ and the Chinese remainder theorem make $a$ constant modulo $q$, and Result~\
 autocorrelation.
 \end{proof}
 
-For $\lambda = 0$ this is the remark after~\cite[Thm.~2.2]{agz} and~\cite[Thms.~4.6, 4.10]{tan}; the form for every
+For $\lambda = 0$ this is the remark after~\cite[Lemma~2.5]{agz} and~\cite[Thms.~4.6, 4.10]{tan}; the form for every
 $\lambda$ is ours, and the proof above uses no characters. With a multiplier fixing a translate of the coset sums on a larger quotient $\tilde H\to H$
 (Result~\ref{thm:mcfarland}), the point $h_0$ is fixed by the multiplier, and a search over the vectors on $\tilde H$ whose
 fibre sums are $b+\varepsilon q[h_0]$ (Section~\ref{sec:method}) settles \lrows{RigidRows} cases.
