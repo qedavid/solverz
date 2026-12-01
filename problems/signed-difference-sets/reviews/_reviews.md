@@ -127,3 +127,4 @@ The refuter's reports that statuses here rest on, oldest first.
 | [R121](R121.md) | Masselot, Gokanakonda, 4ndrxxs vs our records | FLAWED (credit): 0 conflicts; Gokanakonda first on 2,972 rows (Z8-Z10, Z2), Masselot on 68 (Z1-Z6, Z12, Z26, Z33, parts); 4ndrxxs Lean for 21 open rows UNCLEAR (v4.36, unbuilt) | 2026-11-30 |
 | [R122](R122.md) | McFarland's M-form for SDS (WP2.8 paper proof) | SURVIVES; credit McFarland's rigidity (LMS 2014 §5, Miller 2025 Thm 6), not Johnson; corollary of thm:partial | 2026-12-01 |
 | [R123](R123.md) | signed-Lehmer classification (octic signed unions) | FLAWED: classification holds; Pell list misses 783552089 (bug), 12 curve classes untreated, L2 parity unproved, credit for the p = 73, 89 sets; families (iii), (iv) found in no source | 2026-12-01 |
+| [R124](R124.md) | the E-pattern criterion (C113) | SURVIVES; all 27 kills re-derived independently; credit Ma, Arasu-Ma 2001 Thm 3.1 | 2026-12-01 |
