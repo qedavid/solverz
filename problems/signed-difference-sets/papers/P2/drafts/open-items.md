@@ -2,7 +2,7 @@
 
 ## Running
 - Lean lane: 4ndrxxs compile (~350/498 modules; their theorem on our 21 cases follows), then the heavy builds N36257, QuotSplitRows.Part30, MFGRows 10/09/03 (11 cases; MFG need 15 GB free).
-- C113 step 2: N341's split row, queued until 9 GB free.
+- C113 step 2: N341's split row did NOT run (its 7000 s queue timeout passed without 9 GB free). Rerun on a quiet machine: `FREE_MB=9216 sh scratch/epattern-lean/b.sh SignedDifferenceSets.MaEPatternFullRows.Part01 5` (from the problem folder).
 - Line tomography: last list computations; 17 heavy row builds moved to the next night (E38).
 - Structure review (Fable xhigh): drafts/structure-review.md.
 - Refuter pass on the 11 new cases' Lean statements (before solutions.md).
