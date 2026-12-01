@@ -327,3 +327,27 @@ paper untouched. This replaces the prime lists and counts of the "Signed-Lehmer"
 - **Limits.** Three members are probable primes only (L2 287, S1 193, S2 89 digits). Prime powers above 10⁵ not
   examined for the four families (the statement is for primes). The corrected statement has not been to the refuter.
 - Compute: one thread, below-normal priority, under 100 MB, about 8 min.
+
+## C113 Lean
+
+Item: C113 (the E-pattern criterion) in Lean, the E-only end first. Log: `scratch/epattern-lean/log.md`. Nothing
+committed (the researcher commits).
+
+- **Built clean** (`lake build --wfail`, each 40–55 s, peak ≤ 3.3 GB; no sorry, no native_decide; `#print axioms`:
+  propext, Classical.choice, Quot.sound only, `scratch/epattern-lean/axioms.out`, `axioms2.out`):
+  - `MaEPattern.lean`: Theorem E for any `ZMod (r p) × K` (`IsSDS.exists_epattern`: Y = a∘π + p^b E, E ≥ 0, a zero on
+    every P-coset, p^b E ≤ 2c, (E1)); (F2) `MaEPattern.sum_cosetSum_defect` and (S2) `MaEPattern.cosetSum_pair` for
+    0/1 patterns.
+  - `MaEPatternCheck.lean`: the support check `supportsDead` (supports ∋ 0 by translation, size profiles, (S2) in
+    pair form), `false_of_supportsDead`, `IsSDS.false_of_eOnly`, `EOnlyCert`, `EOnlyCert.not_hasSDS`.
+  - `MaEPatternRows/Part01.lean` (generator `solver/epatternrows.py`): **N16674, N16721, N41357, N61286 have no SDS**
+    (`SignedDifferenceSets.MaEPatternRows.N<id>.not_hasSDS`; 680, 680, 175, 4,060 supports; whole part 37 s).
+  - `Tests/MaEPattern.lean`: profile and (S2) checks, near-misses (ZMod 2 × ZMod 2, ZMod 10 keep a support; the
+    ZMod 17 kill needs both (S2) and the profile), controls (60,36,0) on ZMod 3 × ZMod 10 and (42,36,0) on
+    ZMod 3 × ZMod 14 not killed, broken certificates refused (b = 0, wrong n', n' = 0, wrong K, wrong i).
+  - `MaEPatternRoots.lean` (step 2's mathematics): `IsSDS.exists_epattern_root` ((R) p ζ = contraction to
+    ZMod r × K, |ζ| ≤ c, p Σζ = s, p² C_ζ = λpc + n[g = 0], box).
+  - All five modules added to the library root (root not rebuilt here).
+- **Controls**: `epatternrows.py controls`: the 5 (exists row, quotient) pairs in the regime are not killed.
+- **Left (step 2)**: the checker for roots + box + (M) + pattern search (plan in the log, "State of step 2");
+  N341 first.

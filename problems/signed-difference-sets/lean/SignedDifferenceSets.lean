@@ -1941,6 +1941,11 @@ public import SignedDifferenceSets.JohnsonSets.Big106
 public import SignedDifferenceSets.JohnsonSets.Big107
 public import SignedDifferenceSets.JohnsonSets.Big108
 public import SignedDifferenceSets.JohnsonSets.Big109
+public import SignedDifferenceSets.MaEPattern
+public import SignedDifferenceSets.MaEPatternCheck
+public import SignedDifferenceSets.MaEPatternRoots
+public import SignedDifferenceSets.MaEPatternRows.Part01
+public import SignedDifferenceSets.Tests.MaEPattern
 
 /-!
 # Signed difference sets
