@@ -17,6 +17,8 @@ Status: `[ ]` open · `[~]` running · `[x]` done.
 
 - §9 titled 'Application to Gordon's table' (the user, 2026-12-01); §9's draft accepted for now. The unsure or unchecked points (open labels, one-engine results, unread sources) can be finished during submission and review, not necessarily before Gordon gets it.
 
+- §10 Formalization accepted as a draft (the user, 2026-12-01).
+
 ## 1. Running now (started 2026-12-01)
 
 - [x] A: §10 Formalization (C9), Fable (d6888b63). Output `sections/method.tex` or `formalization.tex`, log `drafts/c9-log.md`.
