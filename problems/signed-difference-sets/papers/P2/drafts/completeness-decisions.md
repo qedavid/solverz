@@ -65,3 +65,6 @@
 - Audit 1c: re-run the tests on the four Z110 sets (N14598-N14600, N14602) so '650' is true; same agent as 1b.
 - Audit 1d: bookkeeping scripts (sieve.py, existence.py, census.py, ...) stay as the paper's number scripts and §10 says so; real computations (the reach scan, noloss.py, R101's search, the searches behind E/N, worked.py if it computes evidence) recorded as experiments. One agent for 1a-1d.
 - §10 open points: a final night before release runs a clean timed full build and the full axiom scan at the final tag; §10 prints those numbers (until then it says what is partial). The key check (keycheck.py) re-runs once Johnson's sets are certified.
+- Cleanup 3a: the leftover process 14996 stopped.
+- Cleanup 3b: I8 stays alive with its note (C12 known, Lean later).
+- Cleanup 3c: C110 notes 445 at p2-baseline-4 next to the 441 at baseline-3.
