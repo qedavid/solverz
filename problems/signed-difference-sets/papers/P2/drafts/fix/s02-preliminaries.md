@@ -51,3 +51,23 @@ environment, since labels are kept when kinds change), nine sections' references
 
 - After the model papers arrive: compare with the writing guide.
 - At assembly: `sec:multipliers` becomes §7; Table 5's rows for these statements go with the table (St11).
+
+## Second version (2026-12-02), after the user's feedback on the first
+
+The user: the start (2.1) reads like the field's papers, the middle and end are still dense blocks of text. Changed in
+2.2-2.4 (2.1 untouched; 1,660 words, still pp. 4-8):
+
+- Key equations displayed: the coset sums, the quotient form of the G -+ D identity (2.4), the weighing-matrix
+  condition, rho(D) and rho(G) in the fold's proof, the translate identity in the proof of Corollary 2.10, W (2.6).
+- The multiplier condition stated once: the set M(n, e) of (2.5); the Result and both corollaries say
+  't in M(n, exp G) prime to v'.
+- One object per paragraph in 2.3, with the run-in heads Difference sets, Weighing matrices, Partial difference sets
+  (`\paragraph`, the paper's one run-in level).
+- The closing paragraph on multiplier proofs cut from about 130 words to about 70: the element W, the criterion
+  W = n[g], and one sentence each on McFarland's theorem and on the First and Second Multiplier Theorems.
+- Proofs broken at their key step by a displayed line.
+
+For the writing guide (if the user accepts this version): display what the argument turns on; say a recurring
+condition once and name it; one object per paragraph; no explanation of what the reader knows; the budget is counted in
+words, not pages.
+

@@ -58,9 +58,12 @@ If $D$ is a signed difference set, then so are $[g]D$ for every $g\in G$ and $-D
 The elements $[g]D$ are the \emph{translates} of $D$. By Result~\ref{lem:translate} the sign of $s$ is not
 determined by the parameters, and we may take $s\ge0$.
 
-A surjective homomorphism $\pi\colon G\to H$ extends to a ring homomorphism
-$\mathbb{Z}[G]\to\mathbb{Z}[H]$. The image $\pi(D)$ is the \emph{contraction} of $D$ to $H$; its coefficients
-$\pi(D)(h) = \sum_{\pi(x)=h}D(x)$ are the \emph{coset sums} of $D$. The fibres of $\pi$ have size $c = v/|H|$.
+A surjective homomorphism $\pi\colon G\to H$ extends to a ring homomorphism $\mathbb{Z}[G]\to\mathbb{Z}[H]$. The
+image $\pi(D)$ is the \emph{contraction} of $D$ to $H$. Its coefficients are the \emph{coset sums}
+\[
+  \pi(D)(h) = \sum_{\pi(x)=h}D(x),\qquad h\in H,
+\]
+and the fibres of $\pi$ have size $c = v/|H|$.
 
 \begin{result}[the contraction lemma; {\cite[Lemma~4.1]{he-wu}}, {\cite[Lemma~5.2]{gordon}}]\label{lem:contraction} % C3, C4
 Let $D$ be a signed difference set with parameters $(v,k,\lambda)$ in $G$, let $\pi\colon G\to H$ be a surjective
@@ -79,25 +82,36 @@ $GD = sG = GD^{(-1)}$, equation~\eqref{eq:sds} gives
 \begin{equation}\label{eq:complement}
   (G\mp D)(G\mp D)^{(-1)} = n+\mu' G,\qquad \mu' = v\mp2s+\lambda .
 \end{equation}
-So $G\mp D$ has the character values $\mp\chi(D)$ at every $\chi\neq\chi_0$. In the same way a contraction $a$ to a
-quotient $H$ with fibres of size $c$ gives the nonnegative elements $cH\mp a$, with
-$(cH\mp a)(cH\mp a)^{(-1)} = n+c\mu'H$. These elements take the place of a difference set and its complement in the
-arguments that need nonnegativity (Section~\ref{sec:multipliers}).
+In the same way, a contraction $a$ to a quotient $H$ with fibres of size $c$ gives the nonnegative elements
+$cH\mp a$, and
+\begin{equation}\label{eq:complementquot}
+  (cH\mp a)(cH\mp a)^{(-1)} = n+c\mu' H .
+\end{equation}
+These elements take the place of a difference set and its complement in the arguments that need nonnegativity
+(Section~\ref{sec:multipliers}).
 
 \subsection{Difference sets, weighing matrices and partial difference sets}\label{sec:beside}
 
+Three classical objects are, or give, signed difference sets.
+
+\paragraph{Difference sets.}
 A \emph{difference set} with parameters $(v,k,\lambda)$ is a subset $D$ of $G$ with $k$ elements such that every
-$g\neq0$ is a difference of two elements of $D$ in exactly $\lambda$ ways, that is, $DD^{(-1)} = n+\lambda G$. So the
-difference sets are the signed difference sets without the coefficient $-1$~\cite[\S1]{gordon}; for them $s = k$.
+$g\neq0$ is a difference of two elements of $D$ in exactly $\lambda$ ways. In the group ring this is
+equation~\eqref{eq:sds}. So the difference sets are the signed difference sets without the coefficient
+$-1$~\cite[\S1]{gordon}, and for them $s = k$.
 
+\paragraph{Weighing matrices.}
 A \emph{weighing matrix} of order $v$ and weight $k$ is a $v\times v$ matrix $W$ with entries in $\{0,\pm1\}$ and
-$WW^{\mathsf T} = kI$. It is \emph{$G$-invariant} if its rows and columns are indexed by $G$ and $W_{x,y} = D(y-x)$
-for some $D\colon G\to\{0,\pm1\}$; for cyclic $G$ it is a \emph{circulant} weighing matrix $\mathrm{CW}(v,k)$. Such a
-matrix $W$ is a weighing matrix of weight $k$ exactly if $D$ is a signed difference set with parameters
-$(v,k,0)$~\cite[\S1]{gordon}; see also~\cite{arasu-hollon,tan}. In this case $k = s^2$ by Result~\ref{lem:square}.
+$WW^{\mathsf T} = kI$. It is \emph{$G$-invariant} if its rows and columns are indexed by $G$ and
+\[
+  W_{x,y} = D(y-x)\qquad\text{for some } D\colon G\to\{0,\pm1\} ;
+\]
+for cyclic $G$ it is a \emph{circulant} weighing matrix $\mathrm{CW}(v,k)$. Such a matrix $W$ is a weighing matrix of
+weight $k$ exactly if $D$ is a signed difference set with parameters $(v,k,0)$~\cite[\S1]{gordon}; see
+also~\cite{arasu-hollon,tan}. In this case $k = s^2$ by Result~\ref{lem:square}.
 
-A difference set in a group with a direct factor $\mathbb{Z}_2$ gives a signed difference set with $\lambda = 0$ in
-the complementary factor.
+A difference set in a group with a direct factor $\mathbb{Z}_2$ gives a signed difference set with $\lambda = 0$,
+and so a weighing matrix, in the complementary factor.
 
 \begin{lemma}[folding]\label{rem:fold}
 Let $G = \langle u\rangle\times H$ with $u$ of order $2$, and let $D = D_0+[u]D_1$ with $D_0,D_1\subseteq H$ be a
@@ -107,18 +121,22 @@ $(v/2,n,0)$.
 
 \begin{proof}
 Let $\rho\colon\mathbb{Z}[G]\to\mathbb{Z}[H]$ be the ring homomorphism with $\rho([u]) = -1$ and $\rho([h]) = [h]$ for
-$h\in H$. Then $\rho(D) = D_0-D_1$ and $\rho(G) = (1-1)H = 0$, and $\rho$ commutes with $A\mapsto A^{(-1)}$ because
-$-u = u$. Applying $\rho$ to $DD^{(-1)} = n+\lambda G$ gives $(D_0-D_1)(D_0-D_1)^{(-1)} = n$. The coefficients of
-$D_0-D_1$ lie in $\{0,\pm1\}$ since $D_0$ and $D_1$ are sets.
+$h\in H$. Then
+\[
+  \rho(D) = D_0-D_1\qquad\text{and}\qquad \rho(G) = H-H = 0,
+\]
+and $\rho$ commutes with $A\mapsto A^{(-1)}$ because $-u = u$. Applying $\rho$ to $DD^{(-1)} = n+\lambda G$ gives
+$(D_0-D_1)(D_0-D_1)^{(-1)} = n$. The coefficients of $D_0-D_1$ lie in $\{0,\pm1\}$ since $D_0$ and $D_1$ are sets.
 \end{proof}
 
 We call $D_0-D_1$ the \emph{fold} of $D$. The same homomorphism takes a relative difference set in $G$ whose
-forbidden subgroup contains $u$ to a group-invariant weighing matrix on $H$;
-see~\cite[Lemma~3.3.1]{pott} and~\cite[Thm.~2.1]{almnr06}.
+forbidden subgroup contains $u$ to a group-invariant weighing matrix on $H$; see~\cite[Lemma~3.3.1]{pott}
+and~\cite[Thm.~2.1]{almnr06}.
 
+\paragraph{Partial difference sets.}
 A \emph{partial difference set} with parameters $(v,k_P,\lambda_P,\mu_P)$ is a subset $P$ of $G$ with $k_P$ elements
 such that every $g\neq0$ is a difference of two elements of $P$ in exactly $\lambda_P$ ways if $g\in P$ and in exactly
-$\mu_P$ ways otherwise.
+$\mu_P$ ways otherwise. For two values of $\lambda_P-\mu_P$ it gives a signed difference set.
 
 \begin{result}[{\cite[proof of Thm.~5.3]{he-wu}}]\label{thm:pds} % C11, C68 (D)
 Let $P$ be a partial difference set in $G$ with parameters $(v,k_P,\lambda_P,\mu_P)$ such that $P = P^{(-1)}$ and
@@ -140,50 +158,52 @@ $D^{(t)} = [g]D$ for some $g\in G$, and a \emph{multiplier up to sign} if $D^{(t
 translate $D'$ of $D$ is \emph{fixed} by $t$ if $D'^{(t)} = D'$.
 \end{definition}
 
-McFarland's multiplier theorem holds for all elements of the group ring that satisfy an equation of the
-form~\eqref{eq:sds}, and so for signed difference sets.
+McFarland's multiplier theorem produces multipliers from the prime divisors of $n$. For a nonzero integer $n$ and a
+positive integer $e$ let
+\begin{equation}\label{eq:mset}
+  M(n,e) = \{\,t\in\mathbb{Z} : \text{each prime } p\mid n \text{ has an } f\ge0 \text{ with } t\equiv p^f\pmod e\,\}.
+\end{equation}
 
-\begin{result}[McFarland~\cite{mcfarland-thesis}; in this form {\cite[Thm.~5.1]{gordon}}, {\cite[Result~3.2]{tan}}]\label{res:mcfarland}
-Let $G$ have exponent $e$, and let $D\in\mathbb{Z}[G]$ satisfy $DD^{(-1)} = n+\mu G$ for integers $n\ge1$ and $\mu$
-with $\gcd(v,n) = 1$. Let $t$ be an integer prime to $v$ such that for every prime $p$ dividing $n$ there is an
-integer $f_p\ge0$ with $t\equiv p^{f_p}\pmod e$. Then $t$ is a multiplier of $D$, and some translate of $D$ is fixed
-by $t$.
+\begin{result}[McFarland~\cite{mcfarland-thesis}; see {\cite[Thm.~5.1]{gordon}}, {\cite[Result~3.2]{tan}}]\label{res:mcfarland}
+Let $D\in\mathbb{Z}[G]$ satisfy $DD^{(-1)} = n+\mu G$ for integers $n\ge1$ and $\mu$ with $\gcd(v,n) = 1$. Then every
+$t\in M(n,\exp G)$ prime to $v$ is a multiplier of $D$, and some translate of $D$ is fixed by $t$.
 \end{result}
 
-We use this theorem in the following two forms. In both, one translate is fixed by all the multipliers that the
-theorem gives; for difference sets this is~\cite[Thm.~5.10]{lander}.
+The theorem is stated for all elements of the group ring that satisfy an equation of the form~\eqref{eq:sds}, so it
+holds for signed difference sets and for their contractions. We use it in the following two forms, in which one
+translate is fixed by all these multipliers at once; for difference sets this is~\cite[Thm.~5.10]{lander}.
 
 \begin{corollary}\label{thm:mcfarland} % C9, C15
 Let $D$ be a signed difference set in $G$ with $n\neq0$ and $\gcd(v,n) = 1$. Then some translate of $D$ is fixed by
-every integer $t$ prime to $v$ such that $t\equiv p^{f_p}\pmod{\exp G}$ for every prime $p$ dividing $n$, with
-integers $f_p\ge0$.
+every $t\in M(n,\exp G)$ prime to $v$.
 \end{corollary}
 
 \begin{proof}
-By Result~\ref{res:mcfarland} every such $t$ is a multiplier of $D$. Since $s^2 = n+\lambda v$, the integers $s$ and
-$v$ are coprime, so $g\mapsto sg$ is a bijection of $G$. The translate $D' = [g]D$ has
-$\sum_x D'(x)\,x = \sum_x D(x)\,x+sg$, so exactly one translate $D'$ of $D$ satisfies $\sum_x D'(x)\,x = 0$. If $t$ is
-a multiplier of $D$, then $D'^{(t)}$ is a translate of $D$ with $\sum_x D'^{(t)}(x)\,x = t\sum_x D'(x)\,x = 0$, hence
-$D'^{(t)} = D'$.
+Here $n\ge1$ by~\eqref{eq:sdschar}, so by Result~\ref{res:mcfarland} every such $t$ is a multiplier of $D$. Since $s^2 = n+\lambda v$, the integers $s$ and
+$v$ are coprime, so $g\mapsto sg$ is a bijection of $G$. For the translate $D' = [g]D$,
+\[
+  \sum_x D'(x)\,x = \sum_x D(x)\,x+sg ,
+\]
+so exactly one translate $D'$ of $D$ satisfies $\sum_x D'(x)\,x = 0$. If $t$ is a multiplier of $D$, then $D'^{(t)}$
+is again a translate of $D$, and $\sum_x D'^{(t)}(x)\,x = t\sum_x D'(x)\,x = 0$. Hence $D'^{(t)} = D'$.
 \end{proof}
 
 \begin{corollary}[contractions; cf.\ {\cite[Thm.~5.6]{lander}}, {\cite[Thm.~4.1]{agz}}]\label{thm:contracted} % C10, C16
 Let $a$ be the contraction of a signed difference set $D$ to a quotient $H$ of $G$, with $n\neq0$ and
-$\gcd(|H|,n) = 1$. Then some translate of $a$ is fixed by every integer $t$ prime to $|H|$ such that
-$t\equiv p^{f_p}\pmod{\exp H}$ for every prime $p$ dividing $n$, with integers $f_p\ge0$.
+$\gcd(|H|,n) = 1$. Then some translate of $a$ is fixed by every $t\in M(n,\exp H)$ prime to $|H|$.
 \end{corollary}
 
 \begin{proof}
-By Result~\ref{lem:contraction}, $aa^{(-1)} = n+\lambda cH$ and $a$ has coefficient sum $s$, which is prime to $|H|$.
-Now apply Result~\ref{res:mcfarland} to $a\in\mathbb{Z}[H]$ and argue as in the proof of
-Corollary~\ref{thm:mcfarland}.
+By Result~\ref{lem:contraction}, $aa^{(-1)} = n+\lambda cH$, and the coefficient sum $s$ of $a$ is prime to $|H|$.
+Apply Result~\ref{res:mcfarland} to $a\in\mathbb{Z}[H]$ and argue as in the proof of Corollary~\ref{thm:mcfarland}.
 \end{proof}
 
-For later use we recall how a multiplier theorem is proved. Let $D$ be a signed difference set, $t$ an integer prime
-to $v$ and $W = D^{(t)}D^{(-1)}-\lambda G$, so that $\chi_0(W) = n$ and $\chi(W) = \chi(D^{(t)})\overline{\chi(D)}$ for
-$\chi\neq\chi_0$. The first step shows that a divisor $n_1$ of $n$ divides every coefficient of $W$; this is an
-argument about character values. The second step shows that $W/n_1$ is a multiple of a single group element, and
-then $t$ is a multiplier of $D$. For $n_1 = n$ and $\gcd(v,n) = 1$ the second step is again an argument about character
-values, and the outcome is Result~\ref{res:mcfarland}. For $n_1<n$ the classical theorems take the second step from
-the nonnegativity of $D^{(t)}D^{(-1)}$; what becomes of them for signed difference sets is the subject of
+For a signed difference set $D$ with $n\neq0$ and an integer $t$ prime to $v$, multiplier theorems are proved
+through the element
+\begin{equation}\label{eq:w}
+  W = D^{(t)}D^{(-1)}-\lambda G ,
+\end{equation}
+for which $t$ is a multiplier of $D$ exactly if $W = n[g]$ for some $g\in G$. Result~\ref{res:mcfarland} obtains this
+from the character values of $W$ alone. The First and Second Multiplier Theorems for difference sets put their condition
+on a divisor of $n$ only, and use in addition that $D^{(t)}D^{(-1)}\ge0$; what becomes of them for signed difference sets is the subject of
 Section~\ref{sec:multipliers}.
