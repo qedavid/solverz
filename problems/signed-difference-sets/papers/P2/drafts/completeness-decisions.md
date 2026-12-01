@@ -1,0 +1,41 @@
+# Completeness: the user's decisions (2026-11-30)
+
+- WP1.1 C42: own Proposition in App. B (B.5, next to the joins), Lean names and credit (mod-4 form ours; twists Turyn/Iiams/Tan); the sieve labels its 52 cases with it instead of thm:ils (totals unchanged).
+- WP1.2 C52: 'Baumert's method' as a paragraph in App. C (what the level-by-level search does, correctness checked in Lean: not_hasSDS_of_cycSearch, 11 cases), listed in App. A; one sentence in §6 next to the descent pointing there.
+- WP1.3 C103: App. C paragraph 'contraction, then lift' (two phases; credit Gordon 2023 §5 after Arasu-Gordon-Zhang Algorithm 1; Lean not_hasSDS_of_lift; 9 cases, Masselot first); §8/§9 search mentions point there.
+- WP1.4 C45: Example right after C42's Proposition in App. B (Lean not_hasSDS_90_18_2, not_hasSDS_90_72_8; credit Turyn Lemma 3 + twist, kills ours); family §7; the sieve labels N1575, N1593 with it; remove the % C45 hint at thm:turyn.
+- WP1.5 C7: one sentence in prop:marked (App. B): N27692 (320,306,162) needs the integer form (LP bound 306.4 >= k; integers give 304 < 306), Lean MarkedCountsInt.not_hasSDS_of_counts.
+- WP1.6 C86: one sentence in prop:ruleT (the exemption at self-conjugate primes; credit Gordon-Schmidt 2016 proof of Thm 3.1 eq. (9)(ii), Tan 2018 Thm 3.4; Lean KroneckerExempt.not_hasSDS_sc_exempt, 4 cases); App. A entry moved from thm:exempt to prop:ruleT.
+- WP1.7 C63: label the Ma-tower sentence in App. B (Lean MaTowerCert.not_hasSDS already there); tab:reach cites it instead of prop:divided. The N341 E-pattern lead goes to WP2.
+- WP1.8 O35/O36 family: short remark in §8 (series (3t^2+3t+1, 3t^2+1, 3t(t-1)), member whenever 3t+1 is a prime power, our O35/O36 are members q = 19, 25, found independently); first check that Gordon's source states the Singer-projection construction: 'proved in [Gordon]' if so, else 'fit the series suggested by Gordon's sets'.
+- WP1.9 v=343 twins: clause in rem:c7c49 (the twins on Z7 x Z49 of our Z7^3 sets O66 (343,199,3) and the (343,247,51) set do not exist, by the remark; proved on paper, not counted) plus a pointer from §11's twins problem.
+- WP1.10 C11/I7 (49 open parameter sets reachable by thm:pds if a PDS with lambda'-mu = 2 exists): nothing in the paper until the PDS literature lookup (WP2) is done; then decide.
+- WP1.11 E6: one clause in §8 naming the method (unions of the octic cyclotomic classes of GF(q), all sign choices, q <= 10^5) for (361,316,141); one labelled sentence on the beyond-table sets ((601,225,9), (1289,484,20), (4201,2625,65), (87641,32865,1369), Lehmer's (26041,3256,407)) after a credit check of which are known.
+- WP1.12 P1's existence frontier: one sentence in §9.4 (open cases in p-groups with n a power of p; nonexistence tools have no prime to work with; constructions live there), count as a macro from opencases.py.
+- WP1.13 negative results, all six: plain contraction 0 of 3,428 (I22); line tomography on Z_{p^a} x Z_p 0 of 609; field descent at p = 2 needs 8 | d; the mod-q split's limits; sharpness p^j = 2c; what doubling does not reach (short paragraph in §8.3 with computed labels: N963, N9540/N9542, N9799/N9829, N16017, N16018, N16152). One clause each at its statement; counts as macros.
+- WP1.14: rem:fold and §2.4's (9,8,-1) sentence corrected to their Lean names (HasDS.hasSDS_fold; the MaNonCyclic test); rem:sc2 checked against TwoPowerSlices.one_active and TwoPowerRing.two_pow_dvd_of_negacyclic and made a numbered statement if they match (then off list L).
+- WP1.15 §11 Lander: replace 'no later progress' by Gordon 2020 (gordon20 §4: the lambda = 2 members excluded in cyclic groups for t <= 15, R114 F8); widen to both LMS Thm 1.3 p = 2 families after rechecking the statement (R94 F7).
+- Lander side quest (maybe, overnight; Fable): test whether the even-fibre conclusion of the spike rule can follow from local conditions alone (search integer functions on small quotients of Z2 x V meeting the projected equations with an odd fibre; validate first). Outcomes, judged: route dead ~55-65% (one sentence in §11), none found in range ~20-25% (evidence sentence), settles part of the family ~5-10% (real partial progress, P2 or P3), inconclusive ~10-15%. Half a day to a day; does not block P2.
+- WP1.16 §6: careful sentence (the failures concern the theorems that use nonnegativity; McFarland's M-function form does not, and its signed form is open, R109 F5); the proof attempt (1-2 days, a positive multiplier theorem with n1 < n) goes to WP2.
+- WP1.17 §9.5: one clause that the scans are partial (time limits, rules stopped early, large DS rows only via the fold; R112 F10, E20), so the counts are lower bounds.
+- WP1.18: credit clause at the planar-zeros equality statement: for lambda = 0 it is the classical weighing-matrix equality case (Christian-Shader, EJC 11 (2004) N1; R66); bib entry; the signed form stays ours.
+- WP1.19: App. B's (27,14,5) credit: Masselot first (R121).
+- WP1.20 N51446 (429,357,249), N53236 (434,416,160): our own exhaustive re-run (1-2 h), recorded as an Experiment; label E if confirmed (still open, no Lean); Lean feasibility weighed in WP2.
+- WP1.21: one batch: refuter pass on the written-out Wilbrink proof (C59), the C95 macro, ex:ruleR's stale sentence, rule P's count placement, 276 vs 278 (macro), thm:lineblocks forward reference, 163 -> 162 triples.
+- WP2.1 Johnson's 232 sets in Lean: decided (D3), overnight.
+- WP2.2 the 52 open cases with Lean files outside the root: inventory now (drafts/lean-outside-inventory.md, running); builds scheduled after it, cheapest first, one heavy build at a time. Covers Klein3Rows 12-14 (11), QuotSplitRows.Part30 (7), the C55 list and CycRows parts.
+- WP2.3 line tomography on the 10 open Z_p^2 cases (certified projection lists, ~2 days, +10): on the overnight candidate list.
+- WP2.4 Theorem A: orbit tests on its 15 open cases (2-4 h) on the overnight list; the full remark and our Lean lemma decided after the result.
+- WP2.2 builds (inventory 10f856d1): all 27 cases that fit this PC (40-65 h single lane, cheapest first: N36257, MFGRows 03/09/10, QuotSplitRows.Part30, then Klein3Rows/RigidRows) and the 5 broken files (JoinCosetRows Part36/37 duplicate declaration; KleinJoinRows.Part05 without N58697's false certificate) on the overnight list; the 20 heavy cases stay open. N58697's false certificate refused by Lean: an example for §10.
+- WP2.5 C63's E-pattern theorem (N341 (48,42,6), N1824, N6058, N6059, N20958, N16721; proof, refuter, Lean, certificates; 1-2 days): overnight list.
+- WP2.6 Lean Turyn lemma for ramified primes (N10153, N33149; a day or more): overnight list, low priority.
+- WP2.7 C112 in Lean (3-6 days, R116's plan; 7 cases incl. the v = 343 twins): overnight list, multi-night, after the cheaper items (the user, replacing the earlier 'later').
+- WP2.8 McFarland's M-function multiplier form for SDS (R109 F5 sketch; paper proof, refuter, Lean reusing MultiplierWitt; 1-2 days; Fable for the proof): overnight list.
+- WP2.9 PDS lookup for the 49 thm:pds targets (literature: Ma's survey, Brouwer's SRG tables, cyclotomic families; a few hours), then build and Lean-check any matches: overnight list; WP1.10's text decided from its result.
+- WP2.10a on the overnight list: C34 (N8416, N8422; cheaper leaf check), C58 (12 image-search rows; leaner kernel layout), C41 with the larger multiplier group (count still-open first).
+- WP2.10b on the overnight list: C78 rule G2 (up to 6 cases), C57 N38249 (blocking-set fact in PG(2,5) + rule B), C50 N3079 (norm test), C54 N10825 (RL2).
+- WP2.11 on the overnight list: the doubling targets (N9540/N9542, N9799/N9829, N16017, N16018, N16152, N963) and N24175 (300,55,6) via an RDS in Z5 x Z60.
+- WP2.12 overnight list: C88 Arasu-Ma 2001 in its full (non-cyclic) form, bundled with C76's non-cyclic part and C72's non-cyclic V if the same tool gives it; C71: count the still-open B rows first, do it if >= 10. Skipped for P2: C68, C74, C79, C84, C76 at p = 2, 3. The one-minus-sign structure: one §11 sentence with the count (258), no exploration.
+- WP2.13 C62's 249 long-list cases: out of P2 (follow-up); P2 states the split in its proved scope, §11 points there.
+- WP2.14 NL m = 7 member in Lean: skipped.
+- WP3 records cleanup: now (one agent).
