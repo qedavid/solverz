@@ -421,3 +421,8 @@ Not yet reviewed by the refuter.
     tests; print the axioms; then add to the root.
   - Running at hand-off (18:31): N341's row build (queued until 9 GB free; `scratch/epattern-lean/row341.out`) and the
     Python controls (`scratch/epattern-lean/full_controls.out`).
+- **Unverified (21:30):** skeleton checks (kernel checks replaced by a scratch axiom) found generator errors; fixed,
+  N3042 and N3066 regenerated (the other 15 not yet). The fixed N3042 skeleton then ran 3 h 10 min at 5.8 GB without
+  finishing (stopped by the coordinator; elaboration cost, cause not identified). No row has elaborated. First step of
+  the next quiet night: find the elaboration cost, rerun the skeleton check on N3066 and N3042, then build
+  (`experiments/E38/out/queue.tsv`).
