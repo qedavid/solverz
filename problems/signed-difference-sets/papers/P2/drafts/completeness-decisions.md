@@ -68,3 +68,4 @@
 - Cleanup 3a: the leftover process 14996 stopped.
 - Cleanup 3b: I8 stays alive with its note (C12 known, Lean later).
 - Cleanup 3c: C110 notes 445 at p2-baseline-4 next to the 441 at baseline-3.
+- The 47 float-enumerated cases (35 structure-round + 12 join.py-only): N now; an exact re-run on the night list (E restored for each it confirms).
