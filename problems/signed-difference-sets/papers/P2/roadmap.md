@@ -24,7 +24,7 @@ below.
 
 ## 2. Writing that is not overnight work
 
-- [ ] B1 (after A): appendices (C10) with the WP1 appendix items: App. A rerun (`appendix.py`: res:onezero, C42, C45,
+- [~] B1 (after A; started 2026-12-01, Fable, log `drafts/b1-log.md`): appendices (C10) with the WP1 appendix items: App. A rerun (`appendix.py`: res:onezero, C42, C45,
   C52, C86's place); App. B: C42 Proposition, C45 Example, C7 integer sentence, C86 sentence, C63 label, rem:sc2 (if
   the Lean matches), (27,14,5) credit, `moved-to-appB.tex` merged; App. C: Baumert's method, contraction then lift,
   the searches on open cases with labels, the twins' program (E24); App. D stays. Sieve labels for C42's 52 and C45's 2
