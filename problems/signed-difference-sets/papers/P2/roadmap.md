@@ -71,6 +71,8 @@ below.
   number against its data file, each credit against its source; the pre-refuter notes in frame.md per section.
 - [ ] Fixes; recorded as Reviews; `_papers.md` status `draft` → `checked`.
 
+- [ ] Final night: clean timed full build and full axiom scan at the final tag; rerun size.py and keycheck.py (incl. Johnson's sets); §10's numbers follow.
+
 ## 7. Approval
 
 - [ ] The user approves; `P2-v1.pdf` committed, tag `signed-difference-sets/P2-v1`; `_papers.md` status `approved`.
