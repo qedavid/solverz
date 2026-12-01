@@ -1,10 +1,110 @@
 # Journal
 
+## 2026-12-01
+
+- 01:20 Records cleanup (WP3): C105, C106, C107 (in the root since 425657c9) and C110 (in the root since 17f2b965, R110) recorded verified; idea statuses set (9 solved, 16 alive); E23 (DS(4606,1536,512): none on Z₂ × Z₇² × Z₄₇, computed), E24 (no building set for the (243,177,96) twins, HiGHS) and E25 (N74: 108 sets, Gordon's Yes stands) recorded; Z39, Z47 texts reconciled with their tags.
+- 01:12 P2 completeness decisions WP1–WP3 (`papers/P2/drafts/completeness-decisions.md`).
+- 00:13 Inventory of the Lean files for open cases outside the root (`papers/P2/drafts/lean-outside-inventory.md`).
+
+## 2026-11-30
+
+- 23:14 P2 completeness check, parts A and B and the merged work list.
+- 21:36 P2 §9 number pipeline (step C8): census, state of the table, smallest open cases, open-case statistics.
+- 21:00 Credits after R121: Gokanakonda, Masselot and 4ndrxxs named where they were first.
+- 19:23 R121 recorded: Masselot, Gokanakonda and 4ndrxxs compared case by case.
+- 19:01 E20 (cross-table scan) and E21 (independent Rust re-check) recorded.
+- 18:15 P2 §8 'Constructions' and Appendix C (step C7).
+- 18:13 R120 recorded: Johnson's Theorem A SURVIVES (informal, no Lean).
+- 17:34 P2 §7 'Lines and channels' (step C6).
+- 17:26 Credit fixes after R118, R119; first-public-record notes on 63 Solutions.
+- 17:05 R119 recorded: Johnson's dataset, no conflicts.
+- 16:58 P2 §6 'Field descent and multipliers' (step C5).
+- 16:41 R118 recorded: the two ProofXiv papers were first on 27 Solution rows and on support parity.
+- 16:30 P2 §5 'A prime dividing n once' (step C4).
+- 16:24 R117 recorded: the NL family is in Polhill 2009 (C12 known); the transfer theorem's credit SURVIVES.
+- 16:08 P2 numbers from p2-baseline-4: 110 Solutions, 3,330 open.
+- 16:06 Z110: four new (243, 121, 40) SDS (N14598, N14599, N14600, N14602) settled `exists`.
+- 15:57 R116 recorded; C112 (no SDS with n = 196 on C7 × C49) proved on paper. Tier 3 Lean (cross-constant subgroups, the ramified theorem at a second prime, skew Hadamard minus PDS).
+- 11:59 R115 recorded: the four (243, 121, 40) sets SURVIVE as new Solutions.
+- 11:56 The fold (`HasDS.hasSDS_fold`) in Lean; the signed Johnsen condition at 11:48.
+- 11:47 Lean existence of the four (243, 121, 40) sets (N14598, N14600, N14602 at 11:43; N14599).
+- 11:27 R114 recorded: Lander round-1 lemmas SURVIVE. Tier 1 Lean at 11:26.
+- 06:54 R113 recorded: the NL family construction SURVIVES; C12 proved on paper.
+- 01:05 `xcheck_tables`, the independent Rust re-check of the cross-table hits.
+- 00:43 P2 §4 'Characters and self-conjugacy' (step C3); §3 'Counting conditions' (C2) at 00:18.
+- 00:21 R112 recorded: the cross-table pipeline SURVIVES.
+
+## 2026-11-29
+
+- 23:47 P2 §2 rewritten along the frame (step C1).
+- 23:25 R111 recorded: credits for C33 (ours), C104, C105 (Arasu–Ma Prop. 2.3) and the transfer theorem (counts 330 and 116).
+- 23:19 P2 `sieve.py`, the census by method family (step B1).
+- 22:30 R110 recorded: C109, C110 (single-subgroup form) and C111 SURVIVE. C109 verified.
+- 22:28 P2 `frame.md`, the plan for the reframed paper (decisions 44–49); old frame tagged p2-old-frame.
+- 22:14 R109 recorded: C108 SURVIVES (the Second Multiplier Theorem fails too). C108 verified.
+- 22:08 C110 (Ma's lemma needs a cyclic Sylow subgroup) in the root; C109 (Johnsen, Lean) at 22:07.
+- 22:04 C111 (local versus global) recorded, proved by computation.
+- 21:54 C108 (Hall's First Multiplier Theorem and the multiplier conjecture fail) recorded; its Lean in the root since 24294269.
+- 17:15 R108 recorded: five rewritten P2 statements FLAWED in wording.
+- 16:16 Ma's lemma without condition (C) in Lean (`General/Ma.lean`).
+- 16:05 P2 numbers from p2-baseline-3.
+- 16:03 Z105–Z109: 13 open rows settled `none` (rigid lift, quotient split, Klein join, orbit search, tomography).
+- 10:44 Full axiom check at p2-baseline-2: 114,731 constants in 2,933 modules, only `propext`, `Classical.choice`, `Quot.sound`.
+- 10:37 P2 numbers from p2-baseline-2 (19,069 cases ours, 3,347 open, 104 Solutions).
+- 10:33 Z102–Z104: 87 open rows settled `none` (C104–C106); 3 rows settled as a correction (C107, literature).
+- 10:33 Integration: the IndexQ, IndexQSign and OneZero rows and 13 newly checked row modules in the root; root build `--wfail` passed.
+
+## 2026-11-28
+
+- 18:57 The transfer theorem in Lean; the doubling construction (18:35) and general forms of P2's main theorems (18:34).
+- 16:58 R107 recorded: the Lander case behind the full spike rule is still open.
+- 16:14 Non-multiplier facts in Lean (O63, O448, O500, CW(91, 36)).
+- 16:08 The user approves the 87 C104–C106 cases as Solutions and the 3 C107 cases as corrections.
+- 16:04 C104–C107 recorded (C104 verified: `IndexQ.lean` in the root); R105 (C104–C107 SURVIVE; C107 known) and R106 (E1/E2/E4 refuted as stated) recorded.
+- 15:07 N2996 out of Z50, credited to Gordon; our cases decided by Gordon's 0363d5b: 105 (87 none, 18 exists).
+- 14:39 P2 revision decisions (25 points with the user).
+
+## 2026-11-27
+
+- 17:53 O33, the (4096, 2146, 1122) SDS in Z2^12, checked in Lean.
+- 17:42 R104 recorded: C12's NL family open from m = 7 in the literature reached.
+- 17:04 P2 appendix of statements and Lean names (`appendix.py`); §6 (16:47) and §7 (16:29) first drafts.
+- 16:19 R103 SURVIVES; C18 (conditional form) and C30 verified (general Lean at 15:56).
+- 15:39 P2 §5 first draft; §4 at 15:24.
+- 15:18 P2 §3.2–§3.8 first drafts (from 14:41); §3 complete.
+- 00:03 P2 §3.1 citations closed.
+
+## 2026-11-26
+
+- 23:12 P2 §3.1 first draft.
+- 22:19 P2 §2 corrected per R102.
+- 22:08 R102 recorded: P2's five open statements refuted as drafted; credits of C56, C60, C68 D, C72, C74, C92 and Z29, Z53, Z67, Z69, Z77, Z78, Z97 corrected.
+- 20:58 P2 preliminaries, first draft; introduction and abstract at 20:27; P2 restarted from a clean skeleton at 20:16.
+- 20:40 C103 (the lift search of Z33) recorded as a claim.
+- 20:05 R101 recorded; Z101 approved (six (64, 22, 6) sets, N670–N677). P2 baseline set (Z1–Z101).
+- 19:57 Z100 approved (no CW(195, 100), C31); C31 verified in the root at 19:28.
+- 18:25 Correction P5 approved (N14604, N31832, N63319: Gordon's constructions, database lag).
+- 14:10 R100 recorded: credit gaps closed.
+- 09:23 Z98 (C82, order-4 channels) and Z99 (C102, order-2 join) approved; R99 SURVIVES C82's row statement and C102 (07:55).
+- 07:39 C102 (the order-2 channel join) recorded.
+- 07:38 Z97 approved (planar zero set, 3 rows); Z96 (241 further sets) at 07:37.
+- 07:36 Z92 (slice lemma, 132), Z93 (6), Z94 (6), Z95 (order-8 join, 23) approved; Z91 (Tan's channels, 21) at 07:35.
+- 07:34 Z87 (rule T, 52), Z88 (23), Z89 (48), Z90 (line tomography, 12) approved.
+- 07:33 Z79–Z86 approved (mod-q splits, Wilbrink at p = 2, line blocks, Z3 × Z3 coset counts, coset ownership, rule D).
+- 07:31 Z75 (9), Z76 (Baumert, 11), Z77 (inertia, 44), Z78 (35) approved; Z73, Z74 at 07:29.
+- 07:28 Z69–Z72 approved (halving, halved join, odd-fibre split, spike rule).
+- 07:26 Z66 (45), Z67 (6), Z68 (25) approved; Z63–Z65 at 07:25; Z62 at 07:24.
+- 07:23 Z60, Z61 approved; Z57–Z59 at 07:22; Z55, Z56 at 07:21; Z53, Z54 at 07:19; Z52 at 07:18; Z51 at 07:17.
+- 07:15 Z51–Z56 as first approved (07:09–07:13, by P2 section) reverted: regrouped by rule.
+- 06:43 R98 recorded: C62, C56, C64, C80 rows SURVIVE; N70039 finished (no SDS); all 212 rows reproduced.
+- 03:18 R97 recorded (review of the Solution proposals); C63 verified (R96, R97).
+
 ## 2026-11-25
 
 - 23:12 Solution tags written for the approved Z34–Z50: 969 rows in `instances.csv`.
 - 23:09 Imported from Gordon's sds.json 0363d5b (approved by the user): N1797, N2714, N3844, N3846, N6434, N11104 settled `none` (Character search, Gordon 2026; no Lean of ours). Table 95.13%.
 - 23:09 N63320 switched exists → none (approved by the user): our Lean proves no SDS on C475; Gordon's 0363d5b agrees. corrections.md updated.
+- 23:04 R96 recorded: the credit check of everything ours; credit corrected in 23 claims (23:03).
 - 22:44 C90 split joins: N7435 built, a second proof beside C98 (in the root; the table keeps C98 as its evidence). All 11 Z4 × Z2 rows done.
 - 22:16 C99 (odd-fibre split), C100 (spike rule), C101 (fibre residues) verified; 37 rows settled `none`. Table 95.12%.
 - 08:42 12 stored sets checked in Lean (SetRows Part02, Big.Part34; approved by the user 2026-11-24): N3010, N3245, N3387, N3389, N3406, N3540–N3543, N16891, N16915, N16916 settled `exists`. Table 95.07%.

@@ -350,3 +350,10 @@ negative results that never reached the text.
 - User: Gordon communication (stored sets, unsent corrections, co-authorship); 4ndrxxs Lean (bump vs re-proof); the 1,290
   untracked Lean files (before the archive); Johnson's 232 sets (scheduling, new baseline tag); C112 / Johnson Theorem A /
   NL family in Lean ("later").
+
+## Corrections (2026-12-01, from `lean-outside-inventory.md` §6)
+
+- N16721 and N41357 are not among the 52 open cases with a Lean file outside the root (\openLeanOutside): they are at the
+  rule stage and have no Lean file (state.md table row "Klein3Rows 12–14 …" and its echoes in Category 2).
+- Untracked Lean files: 1,599, not 1,290 (state.md table, Undecided list).
+- C52: the unbuilt CycRows parts do not belong to the \openLeanOutside count; all 35 CycRows files serve settled cases.

@@ -2,9 +2,9 @@
 
 **Holds.**
 - Gordon's table has 70,543 rows (`instances.csv`); He–Wu's four obstructions and three
-  constructions leave 22,459 open (README, reproduced by the importer). On 2026-11-07 the table
-  is 91.03% settled, 6,331 open (journal); our Lean-checked rules and objects settle 16,101 rows
-  Gordon lists Open (`solutions.md`, Z1–Z33).
+  constructions leave 22,459 open (README, reproduced by the importer). On 2026-12-01 the table
+  is 95.28% settled, 3,330 open (P2 `numbers.tex`, p2-baseline-4); our Lean-checked rules and objects settle 19,086 rows
+  Gordon lists Open (`solutions.md`, Z1–Z110).
 - Until I23 every `none` rule was local (tomography, C40–C44, is the global exception): one quotient H, one prime p, a congruence modulus
   (p^(e/2) from self-conjugacy C5/C13/C14/C23, Ma's lemma C21, the Sylow trace C22, the
   character rules C17/C19/C20) or a multiplier orbit structure (C9/C10 for every n, I13; the
@@ -53,8 +53,9 @@ folder `scratch/ideator/2026-11-06-core-{none,exists}.md`):
   No exponent bound helps there (D14x, 2026-11-09, `scratch/d14x/report.md`): the published
   non-cyclic forms (Ma–Schmidt 1995 Lemma 3.2, the Hadamard descents) need D ≥ 0 or a ±1
   array, and apply only at C21 margin ≥ ½, which no open K-arith row reaches (≤ 0.444); a
-  Ma lemma without the |S|/exp loss is false for SDS (it would kill 70 `exists` rows, e.g.
-  N2, N127, N658). Of the 2,070 open K-arith rows, 698 have no non-cyclic Sylow subgroup at
+  Ma lemma without the |S|/exp loss is false for SDS (it would kill 445 `exists` rows, P2's `
+oLossExists`
+  at p2-baseline-4, 441 at p2-baseline-3 (C110); e.g. N2, N127, N658). Of the 2,070 open K-arith rows, 698 have no non-cyclic Sylow subgroup at
   stake (227 with no p | gcd(v, n), b ≥ 1; 471 with cyclic ones).
 - The near-miss classes still give way to sharper local rules: Ma's lemma at its edge (C33, and its divided search
   C34) and Schmidt's field descent (C32 one step, C35 chains) reach 257 open rows together (class C 142, D2 55, D3 36,
@@ -70,7 +71,7 @@ folder `scratch/ideator/2026-11-06-core-{none,exists}.md`):
   carries over: on any Z_p² quotient (175 more rows, 160 through Z_7²), through hyperplanes of Z_p^r (48), on Z_p² × Z_m (69,
   unchecked). It is strong where p is large (p(p − 1)/2 conditions mod p) and weak at p = 3, 5 alone; Z_{p^a} × Z_p gave
   nothing. The cost moves to listing the line vectors (multipliers, lattices for p ≥ 11).
-- Open 2026-11-19: 5,566 rows. The rounds of 2026-11-15/17 (outside this worktree; hand-over `scratch/handover/` in the main
+- Open 2026-11-19: 5,566 rows (2026-12-01: 3,330). The rounds of 2026-11-15/17 (outside this worktree; hand-over `scratch/handover/` in the main
   folder) decide about 3,087 of them in exploration: 2,615 `none` by rules and engines (the channel join on Tan's Thm 3.4, the
   ant round's character-value lists and spectral decision, lattice closing of the mod-q branch tree, block classification,
   complement positivity, Ma towers, I25's quotient split), 416 sets, 56 tomography rows; 2,631 stay undecided. Most of the

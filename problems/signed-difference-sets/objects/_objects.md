@@ -18,7 +18,7 @@ marked element per line: its coordinates, then `+` or `-`. The Lean form is a
 | O10 | [O10.txt](O10.txt) | (27, 14, 5) SDS in C₃ × C₉ | N68 | E4 | 0 | `Answer.N68.hasSDS` |
 | O11 | [O11.txt](O11.txt) | (27, 17, 8) SDS in C₃ × C₃ × C₃ | N73 | E4 | 0 | `Answer.N73.hasSDS` |
 | O12 | [O12.txt](O12.txt) | (361, 316, 141) SDS in C₁₉ × C₁₉: on GF(361), −(C₀ ∪ … ∪ C₅ ∪ {0}) + C₇ over the octic classes, up to an automorphism and sign | N35840 | E6 | 0 | `Answer.N35840.hasSDS` |
-| O13 | [O13.txt](O13.txt) | (32, 20, 4) SDS in C₂ × C₁₆ | N131 | E7 | 0 | — (pending) |
+| O13 | [O13.txt](O13.txt) | (32, 20, 4) SDS in C₂ × C₁₆ | N131 | E7 | 0 | `Answer.N131.hasSDS` |
 | O14 | [O14.txt](O14.txt) | (32, 20, 4) SDS in C₂⁵ | N127 | E4 (worktree `scratch/r4.out`); refuter SURVIVES ([R6](../reviews/R6.md)) | 0 | — |
 | O15 | [O15.txt](O15.txt) | (32, 20, 4) SDS in C₂³ × C₄ | N128 | E4; refuter SURVIVES ([R6](../reviews/R6.md)) | 0 | — |
 | O16 | [O16.txt](O16.txt) | (32, 20, 4) SDS in C₂² × C₈ | N129 | E4; refuter SURVIVES ([R6](../reviews/R6.md)) | 0 | — |
@@ -39,12 +39,12 @@ marked element per line: its coordinates, then `+` or `-`. The Lean form is a
 | O31 | [O31.txt](O31.txt) | (256, 106, 42) SDS in C₁₆ × C₁₆: P − {0}, P an L₁₆(7) PDS (C11) | N16957 | refuter ([R9](../reviews/R9.md)) | 0 | — |
 | O32 | [O32.txt](O32.txt) | (256, 154, 90) SDS in C₂⁸: P − {0}, P three of the five order-5 classes of GF(256), NL₁₆(9) (C11, C12) | N17201 | other session; refuter SURVIVES ([R9](../reviews/R9.md)) | 0 | — |
 | O33 | [O33.txt](O33.txt) | (4096, 2146, 1122) SDS in C₂¹²: P − {0}, P an NL₆₄(33) PDS from 30 norm classes of GF(2¹²) (C11, C12); beyond the table | — | refuter ([R9](../reviews/R9.md), `verify_m6.py`), checked on every shift | 0 | `O33.hasSDS` (Lean 2026-11-27, `O33/Set.lean`; NL_64(33) PDS `O33.isPDS`) |
-| O34 | [O34.txt](O34.txt) | (79, 61, 38) SDS in C₇₉, constant on the orbits of a multiplier group of order 3 (27 orbits) | N1164 | E10 | 0 | — (pending) |
-| O35 | [O35.txt](O35.txt) | (127, 109, 90) SDS in C₁₂₇, constant on the orbits of a multiplier group of order 3 (43 orbits) | N3486 | E10 | 0 | — (pending) |
-| O36 | [O36.txt](O36.txt) | (217, 193, 168) SDS in C₂₁₇, constant on the orbits of a multiplier group of order 6 (42 orbits) | N11650 | E10 | 0 | — (pending) |
-| O37 | [O37.txt](O37.txt) | (222, 69, 20) SDS in C₂₂₂, constant on the orbits of a multiplier group of order 9 (30 orbits) | N11991 | E10 | 0 | — (pending) |
+| O34 | [O34.txt](O34.txt) | (79, 61, 38) SDS in C₇₉, constant on the orbits of a multiplier group of order 3 (27 orbits) | N1164 | E10 | 0 | `Answer.N1164.hasSDS` |
+| O35 | [O35.txt](O35.txt) | (127, 109, 90) SDS in C₁₂₇, constant on the orbits of a multiplier group of order 3 (43 orbits) | N3486 | E10 | 0 | `Answer.N3486.hasSDS` |
+| O36 | [O36.txt](O36.txt) | (217, 193, 168) SDS in C₂₁₇, constant on the orbits of a multiplier group of order 6 (42 orbits) | N11650 | E10 | 0 | `Answer.N11650.hasSDS` |
+| O37 | [O37.txt](O37.txt) | (222, 69, 20) SDS in C₂₂₂, constant on the orbits of a multiplier group of order 9 (30 orbits) | N11991 | E10 | 0 | `Answer.N11991.hasSDS` |
 | O38 | [O38.txt](O38.txt) | (455, 71, 7) SDS in C₄₅₅, constant on the orbits of a multiplier group of order 12 (41 orbits) | N58470 | E10 | 0 | `Answer.N58470.hasSDS` |
-| O39 | [O39.txt](O39.txt) | (300, 55, 6) SDS in C₃₀₀: R − H, R a (50, 6, 49, 8) relative difference set (Bose, projected) relative to the subgroup H of order 6 (C18) | N24177 | refuter ([R14](../reviews/R14.md), F2) | 0 | — (pending) |
+| O39 | [O39.txt](O39.txt) | (300, 55, 6) SDS in C₃₀₀: R − H, R a (50, 6, 49, 8) relative difference set (Bose, projected) relative to the subgroup H of order 6 (C18) | N24177 | refuter ([R14](../reviews/R14.md), F2) | 0 | `Answer.N24177.hasSDS` |
 | O40 | [O40.txt](O40.txt) | (125, 28, 3) SDS in C₅ × C₂₅: R − N, R a semiregular (n², n, n², n) relative difference set, N its forbidden subgroup (I15, F1) | N3243 | ideator round 2 (B4); `solver/rdscomb.py` | 0 | `Answer.N3243.hasSDS` |
 | O41 | [O41.txt](O41.txt) | (343, 54, 5) SDS in C₇ × C₇ × C₇: R − N, R a semiregular (n², n, n², n) relative difference set, N its forbidden subgroup (I15, F1) | N31721 | ideator round 2 (B4); `solver/rdscomb.py` | 0 | `Answer.N31721.hasSDS` |
 | O42 | [O42.txt](O42.txt) | (343, 54, 5) SDS in C₇ × C₄₉: R − N, R a semiregular (n², n, n², n) relative difference set, N its forbidden subgroup (I15, F1) | N31722 | ideator round 2 (B4); `solver/rdscomb.py` | 0 | `Answer.N31722.hasSDS` |

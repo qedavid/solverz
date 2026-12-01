@@ -146,8 +146,8 @@ To App. B: `thm:z3z3`, `prop:ownership`, `prop:ruleD`, `thm:dichotomy`, `prop:ru
 
 Numbered: the transfer theorem (Lean `Transfer/Basic`, in the root; reviewed R111, F17), stated in three parts as R111 §3e
 gives it: (a) the coset-sum identity, (b) the carried form along β, (c) (i) same N and quotient, (ii) flat coset sums; heading
-"signed form of Davis–Jedwab's building sets; cf. Dillon, Hagita–Schmidt"; open: (b) and (c)(i) count as ours only after
-someone reads Hagita–Schmidt, DCC 24(3) (2001) 243–254; with the remark |N|² ≥ n (proved on paper; list L); its uses as
+"signed form of Davis–Jedwab's building sets; cf. Dillon, Hagita–Schmidt"; (b) and (c)(i) are ours: R117 (2026-11-30) read
+Hagita–Schmidt, DCC 24(3) (2001) 243–254 (Thms 4.5–4.6 a different transfer; cite as cf.); with the remark |N|² ≥ n (proved on paper; list L); its uses as
 R111 counts them: it carries a stored set to 330 other existence cases and reaches no open case (computed; not checked in
 Lean), and the 142 transfer-class sets come from the E4 search (it reaches 116 of them); `thm:rdsminus` and `thm:rdscomb` (ours); doubling as a Theorem (ours: signed form of ALMNR 2006; Lean
 `Doubling/General`, in the root; the converse of halving, §4); `ex:pds` (the PDS bridge at work); `rem:skewpds` (proved on
@@ -256,7 +256,7 @@ Each step: state → done (commit). Status lives here.
   exactly one coset piece, so |N|² ≥ n (R111 §3b) — §8.
 
 **Open credit points** (before the affected statements print)
-- Hagita–Schmidt, DCC 24(3) 2001 243–254: read it to settle whether transfer parts (b), (c)(i) are ours (R111).
+- Closed (R117, 2026-11-30): Hagita–Schmidt, DCC 24(3) 2001 243–254 contains neither transfer part (b), (c)(i) nor |N|² ≥ n; ours, HS cited as cf.
 - FLSS, J. Algebra 403 (2014): check the theorem number of the G/P step in the journal version (R111 read the preprint).
 - C106: credit still open from R96.
 
@@ -313,7 +313,7 @@ Log:
 - NL family (C12): a Remark in P2 only (no separate note, no Lean for now): §8 gets the infinite family of SDS from it,
   §9's open NL question is answered; credit exactly as R113 (Polhill 2008 Thm 2.1; Jedwab–Li 2021 Thm 6.8, Cor 6.13(i);
   the union lemma Brouwer–Van Maldeghem 2022 §7.1.8 / van Dam 2003; the observation ours). Polhill, J. Combin. Des. 17
-  (2009) 266–282 still unread (the one place it might be stated).
+  (2009) 266–282 read by R117 (2026-11-30): it states the family (Thm 5.2 with Cor 6.1, p. 276); C12 known.
 - Lander leftovers (the user): DS(4606,1536,512) on Z2 x Z7^2 x Z47 is decided together with the cross-table results at C8 (§9); the t = 5–6 solver work is dropped.
 - Now in Lean (overnight), so the paper's 'proved on paper' remarks become Lean-backed statements when their sections are (re)written: rem:fold (§2, Fold.lean), rem:parity equality case (§3, PlanarZeros), rem:halving k', lambda' (§4, HalvingParams), the Ma-Schmidt decomposition in rem:ma-noncyclic (§4), the signed Johnsen condition (§6, JohnsenSigned; a Proposition), rem:ramified second prime (§6, General/RamifiedTwo), |N|^2 >= n (§8, Transfer/Bound), rem:skewpds (§8, SkewPds). List L shrinks accordingly. Still open from the night: N14830, N14831, N14833 (243,177,96; no building set exists), no further action decided.
 - §5: Wilbrink's written-out proof (from WilbrinkTwo.lean's doc) and its credit sentence (C59) need a refuter; the C95 sentence (no macro for its 20); §5 is ≈ 3 pp against ≈ 2.5; `ex:ruleR` still ends with the old tab:reach sentence (retarget at C6); rule P's count sentence sits after thm:ruleR, not next to cor:ruleP.
