@@ -83,6 +83,7 @@ below.
 - [ ] Zenodo archive (code, Lean, data at the tag) with a DOI; cite it in §10.
 - [ ] Contacts with the preprint: Gordon (co-author question, the 14 corrections still open in v2.0, the v1.2 stored-set
   confirmation, the RDS(469) and cross-table results), Johnson, Masselot, Gokanakonda.
+- [ ] Root README on main (Papers table, done 2026-12-01: title links to the P2 folder): switch the link to `P2-v1.pdf`, drop "(draft)", update the summary's numbers.
 - [ ] Push and merge into main.
 
 ## Outside P2
