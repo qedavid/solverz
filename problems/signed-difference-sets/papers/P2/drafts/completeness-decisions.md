@@ -83,3 +83,4 @@
 - C114 (signed-Lehmer) recorded: proved, R126 SURVIVES; §8 remark with R126's two wording fixes (B2); bib: lehmer53, Huczynska-Kalayci, Li-Momihara, Huczynska-Johnson.
 - C115 (C88 bundle) recorded: proved, R127 SURVIVES; Lean 4-5 days on the night list.
 - Queue (the user, 2026-12-01 evening: work down the candidates): (1) C115 in Lean; (2) C113 step 2 continued; (3) remaining heavy builds (Klein3Rows 05-10, RigidRows 16/17); (4) C112 in Lean; (5) reviews of E26, E28; (6) C78 G2, C57, C50, C54; (7) C34/C58/C41; (8) doubling targets, N24175. Heartbeat cron f3d1a2b3 starts them as slots free.
+- C113 step 2: full check and soundness built in Lean (not in the root, axioms pending); N341's row building unattended (scratch/epattern-lean/row341.out); 18 more cases dead in the mirror. Side observation for the user: the mirror kills (42,36,0) on Z3 x Z14, i.e. no CW(42,36) on that group: check against the CW literature.
