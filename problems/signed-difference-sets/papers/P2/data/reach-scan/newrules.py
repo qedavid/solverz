@@ -590,3 +590,25 @@ def rule_t79(v, k, lam, ms, key):
     if capped:
         raise Capped("search over the node cap")
     return None
+
+
+# --- C91 Q2: the two-level count on top of the signs (ruleq2rows.q2; added 2026-12-01 for E27, not in the 11-27 scan) -
+
+import ruleq2rows  # noqa: E402
+
+
+@rule("C91Q2")
+def c91_q2(v, k, lam, ms, key):
+    """As C91S over every cyclic P of prime-power order and every multiplier mode, killing by Q2's masked DP. Rule Q's
+    narrow, relax and bits variants need no scan: each kills only rows that C91S's DP already kills (narrow widths and
+    the (a, t) projection only add reachable states; bits keeps the verdict)."""
+    n = k - lam
+    if n <= 0 or sign_sum(v, k, lam) is None:
+        return None
+    modes = ([None] if math.gcd(v, n) == 1 else []) + ram_primes(v, k, lam, ms)
+    for mode in modes:
+        for m, g in cyclic_pp_subgroups(ms):
+            res = ruleq2rows.q2(key, g, None) if mode is None else with_ram(mode, ruleq2rows.q2, key, g)
+            if res:
+                return ("C9" if mode is None else ("C73", mode), "m", m, "g", g, "r", res[1])
+    return None

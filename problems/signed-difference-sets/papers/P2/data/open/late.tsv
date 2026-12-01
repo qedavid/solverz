@@ -1,0 +1,67 @@
+id	review	search	output	kind	why	evidence
+N2450	R76	G6 Rule U (class counts on fibres)	none	exhaustive		R76: open rows killed exactly by ruleu_indep.py (independent)
+N2451	R76	G6 Rule U (class counts on fibres)	none	exhaustive		R76: open rows killed exactly by ruleu_indep.py (independent)
+N8538	R76	G6 Rule U (class counts on fibres)	none	exhaustive		R76: open rows killed exactly by ruleu_indep.py (independent)
+N11547	R76	G6 Rule U (class counts on fibres)	none	exhaustive		R76: open rows killed exactly by ruleu_indep.py (independent)
+N11549	R76	G6 Rule U (class counts on fibres)	none	exhaustive		R76: open rows killed exactly by ruleu_indep.py (independent)
+N19378	R76	G6 Rule U (class counts on fibres)	none	exhaustive		R76: open rows killed exactly by ruleu_indep.py (independent)
+N27084	R76	G6 E1_d (A6)	none	exhaustive		R76: e1d_indep.py, independent exact
+N6046	R76	G6 angles A, C, D	no verdict	no-proof	cut or time limit (no verdict)	R76: left (undecided)
+N4034	R77	G3 rules B1/B2 at the next level (slice lemma S, rule R)	none	exhaustive		R77: refuter's b12.py (own Z lists, own leaf test) kills all 17 rows
+N8415	R77	G3 rules B1/B2 at the next level (slice lemma S, rule R)	none	exhaustive		R77: refuter's b12.py (own Z lists, own leaf test) kills all 17 rows
+N8416	R77	G3 rules B1/B2 at the next level (slice lemma S, rule R)	none	exhaustive		R77: refuter's b12.py (own Z lists, own leaf test) kills all 17 rows
+N8421	R77	G3 rules B1/B2 at the next level (slice lemma S, rule R)	none	exhaustive		R77: refuter's b12.py (own Z lists, own leaf test) kills all 17 rows
+N8422	R77	G3 rules B1/B2 at the next level (slice lemma S, rule R)	none	exhaustive		R77: refuter's b12.py (own Z lists, own leaf test) kills all 17 rows
+N33330	R77	G3 rules B1/B2 at the next level (slice lemma S, rule R)	none	exhaustive		R77: refuter's b12.py (own Z lists, own leaf test) kills all 17 rows
+N33331	R77	G3 rules B1/B2 at the next level (slice lemma S, rule R)	none	exhaustive		R77: refuter's b12.py (own Z lists, own leaf test) kills all 17 rows
+N33405	R77	G3 rules B1/B2 at the next level (slice lemma S, rule R)	none	exhaustive		R77: refuter's b12.py (own Z lists, own leaf test) kills all 17 rows
+N33406	R77	G3 rules B1/B2 at the next level (slice lemma S, rule R)	none	exhaustive		R77: refuter's b12.py (own Z lists, own leaf test) kills all 17 rows
+N41317	R77	G3 rules B1/B2 at the next level (slice lemma S, rule R)	none	exhaustive		R77: refuter's b12.py (own Z lists, own leaf test) kills all 17 rows
+N41355	R77	G3 rules B1/B2 at the next level (slice lemma S, rule R)	none	exhaustive		R77: refuter's b12.py (own Z lists, own leaf test) kills all 17 rows
+N41435	R77	G3 rules B1/B2 at the next level (slice lemma S, rule R)	none	exhaustive		R77: refuter's b12.py (own Z lists, own leaf test) kills all 17 rows
+N62969	R77	G3 rule T6 (uncapped Z enumeration)	none	exhaustive		R77: zlb.py and ideator's zvec agree, 704 Z vectors, T6 dead
+N43541	R78	G4/G5 confinement A3 (n > bound)	none	exhaustive		R78: tablescan.py (own code), the claimed 24 open rows
+N54604	R78	G4/G5 confinement A3 (n > bound)	none	exhaustive		R78: tablescan.py (own code), the claimed 24 open rows
+N25493	R78	G4/G5 class B3 (pure p, n > 4|V| / no character value)	none	exhaustive		R78: bclass.py (own code)
+N25503	R78	G4/G5 class B3 (pure p, n > 4|V| / no character value)	none	exhaustive		R78: bclass.py (own code)
+N60380	R78	G4/G5 class B3 (pure p, n > 4|V| / no character value)	none	exhaustive		R78: bclass.py (own code)
+N52045	R80	G2 Z4 defect test (join on Z4 lists)	none	exhaustive		R80: z4check.py own lists and join, 0 solutions
+N6890	R82	G1e Angle 2: tomography R1/R2 on reductions	none	exhaustive		R82 F5: red4_r1.out, red4_full.out, complete, exact
+N6906	R82	G1e Angle 2: tomography R1/R2 on reductions	none	exhaustive		R82 F5: red4_r1.out, red4_full.out, complete, exact
+N6856	R82	G1e Angle 2: tomography R1/R2 on reductions	none	exhaustive		R82 F5: red4_r1.out, red4_full.out, complete, exact
+N20668	R82	G1e Angle 2: tomography R1/R2 on reductions	none	exhaustive		R82 F5: red4_r1.out, red4_full.out, complete, exact
+N6852	R82	G1e Angle 2: tomography R1/R2 on reductions	none	exhaustive		R82 F5: red4_r1.out, red4_full.out, complete, exact
+N26393	R82	G1e Angle 1 on the triple (3; Z35; 16)	none	no-proof	reduction not reviewed and not in Lean	R82: not checked
+N26441	R82	G1e Angle 1 on the triple (3; Z35; 16)	none	no-proof	reduction not reviewed and not in Lean	R82: not checked
+N26481	R82	G1e Angle 1 on the triple (3; Z35; 16)	none	no-proof	reduction not reviewed and not in Lean	R82: not checked
+N12471	R83	L2 round 2: C66 autocorrelation congruences	none	no-proof	reduction not reviewed and not in Lean	R83: only the linear part recomputed (HiGHS)
+N20770	R84	join angles: Angle 1 channel lists	none	exhaustive		R84: chan_rest.out, own exact enumeration, 0 channels
+N7734	R85	G6 Lemma M (divided lists)	none	exhaustive		R85 A2: re-derived, independent uncapped code
+N7230	R85	contrast: weave form W1-W3	none	exhaustive		R85: weave_ind.out, 0 of 625 configurations, exhaustive second implementation
+N7256	R85	contrast: weave form W1-W3	none	exhaustive		R85: weave_ind.out, 0 of 625 configurations, exhaustive second implementation
+N2032	R85	contrast: '5 by hand' (every channel a spike)	none	no-proof	reduction not reviewed and not in Lean	R85 B4: not kills, the hypothesis fails
+N2056	R85	contrast: '5 by hand' (every channel a spike)	none	no-proof	reduction not reviewed and not in Lean	R85 B4: not kills, the hypothesis fails
+N54221	R86	Arasu-Ma 2001 Lemma 3.2 in SDS form (count system)	none	exhaustive		R86: no twist survives, count system has no solution (own code)
+N49237	R86	C66 under M* (congruence)	none	exhaustive		R86: 290 = 4 mod 11, recomputed
+N32118	R88	SC0 shape-sum step	none	exhaustive		R88: r4q/sc0.py own enumeration (1e8-node run, complete)
+N32157	R88	SC0 shape-sum step	none	exhaustive		R88: r4q/sc0.py own enumeration (1e8-node run, complete)
+N53303	R88	Rule Q2 (sign-aware DP)	none	exhaustive		R88: r4q/q2-q2new.tsv, 36/36 killed, own DP
+N53308	R88	Rule Q2 (sign-aware DP)	none	exhaustive		R88: r4q/q2-q2new.tsv, 36/36 killed, own DP
+N51446	R89	RM ramified multiplier + orbit exhaust (Rust)	none	no-proof	single run, by the refuter; our own re-run (WP1.20) pending	R89: r5/exh_extra.out, 0 sets, both orbit orders
+N53236	R89	RM ramified multiplier + orbit exhaust (Rust)	none	no-proof	single run, by the refuter; our own re-run (WP1.20) pending	R89: r5/exh_extra.out, 0 sets, both orbit orders
+N26013	R89	RM + orbit exhaust	no verdict	no-proof	cut or time limit (no verdict)	R89: 1,500 s without finishing
+N7390	R91	G2 split involution / halved join	none	no-proof	partly reproduced: case (a) open	R91 F5-F7
+N7410	R91	G2 split involution / halved join	none	no-proof	partly reproduced: case (a) open	R91 F5-F7
+N33938	R91	G2 split involution / halved join	none	no-proof	partly reproduced: case (a) open	R91 F5-F7
+N33902	R91	G2 split involution, order-32 quotients	none	no-proof	one engine only (t2v3.py inv)	R91 F7
+N34252	R91	G2 split involution, order-32 quotients	none	no-proof	one engine only (t2v3.py inv)	R91 F7
+N30598	R73	L2 rule F3 on the ideator's quotients	none	no-proof	reduction not reviewed and not in Lean	R73: confirmed with the refuter's code, out of its scope ('leads')
+N30613	R73	L2 rule F3 on the ideator's quotients	none	no-proof	reduction not reviewed and not in Lean	R73: confirmed with the refuter's code, out of its scope ('leads')
+N34032	R73	L2 rule F3 on the ideator's quotients	none	no-proof	reduction not reviewed and not in Lean	R73: confirmed with the refuter's code, out of its scope ('leads')
+N56636	R73	L2 rule F3 on the ideator's quotients	none	no-proof	reduction not reviewed and not in Lean	R73: confirmed with the refuter's code, out of its scope ('leads')
+N59798	R73	L2 rule F3 on the ideator's quotients	none	no-proof	reduction not reviewed and not in Lean	R73: confirmed with the refuter's code, out of its scope ('leads')
+N64656	R73	L2 rule F3 on the ideator's quotients	none	no-proof	reduction not reviewed and not in Lean	R73: confirmed with the refuter's code, out of its scope ('leads')
+N64663	R73	L2 rule F3 on the ideator's quotients	none	no-proof	reduction not reviewed and not in Lean	R73: confirmed with the refuter's code, out of its scope ('leads')
+N14830	E24	index-3 building sets (piece MILPs, HiGHS)	no set	no-proof	partial search for a set (constructions, capped orbit exhaust)	E24: building sets only, floating point
+N14831	E24	index-3 building sets (piece MILPs, HiGHS)	no set	no-proof	partial search for a set (constructions, capped orbit exhaust)	E24: building sets only, floating point
+N14833	E24	index-3 building sets (piece MILPs, HiGHS)	no set	no-proof	partial search for a set (constructions, capped orbit exhaust)	E24: building sets only, floating point

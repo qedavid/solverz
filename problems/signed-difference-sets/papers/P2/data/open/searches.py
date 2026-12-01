@@ -9,17 +9,25 @@ its output, an exact independent re-run of that row, the review of its reduction
               = cut/capped, a construction or partial search, float-only, or a reduction no review covers.
 Sources (all exploration, re-read on every run): the merge of 2026-11-18 (decided.tsv, single_engine.tsv,
 still_open_after.tsv), the exact re-checks it folded in (parallel checks 3/4/5, O4, E10/E11), refuter round 2's row
-lists (reviews R57-R71, main folder scratch/parallel/round2), round 4's kills-union.tsv (2026-11-23).
+lists (reviews R57-R71, main folder scratch/parallel/round2), round 4's kills-union.tsv (2026-11-23), and late.tsv
+(the per-row results of the reviews R73-R91 and E24, 2026-11-21 to 2026-11-30, curated by hand from the review texts).
+Audit 1a (2026-12-01): every exhaustive record is traced to its output by trace.py; a record that is not traced becomes
+no-proof ("not traced: <reason>"). e-audit.tsv lists every case that had or has the label E, with the reason.
 """
 import collections
 import os
 import re
 
 import common as c
+import search_trace as trace
 
 MERGE = os.path.join(c.MAIN, "scratch", "ideator", "merge")
 ROUND2 = os.path.join(c.MAIN, "scratch", "parallel", "round2")
 ROUND4 = os.path.join(c.MAIN, "scratch", "parallel", "round4", "kills-union.tsv")
+LATE = os.path.join(c.HERE, "late.tsv")
+E_AUDIT = os.path.join(c.HERE, "e-audit.tsv")
+LATE_SOURCE = "late review"
+WHY_UNTRACED = "not traced: "
 
 EXHAUSTIVE = "exhaustive"
 NO_PROOF = "no-proof"
@@ -188,14 +196,64 @@ def main():
             recs.append(dict(id=r["id"], source="round 4", search=f"{a}: {s}", engine=a, reduction=red, output="none",
                              confirmed_by="", kind=EXHAUSTIVE if ok else NO_PROOF,
                              why="" if ok else WHY_UNREVIEWED, note="exploration rule; per-row finite check"))
+    old_e = {x["id"] for x in recs if x["kind"] == EXHAUSTIVE}  # the labels before audit 1a
+    tr = trace.Tracer()
+    for x in recs:
+        x["evidence"] = ""
+        if x["kind"] == EXHAUSTIVE:
+            ok, ev = tr.trace(x["id"], x["search"])
+            x["evidence"] = ev
+            if not ok:
+                x["kind"], x["why"] = NO_PROOF, WHY_UNTRACED + ev
+    recs += late_records(R)
     recs.sort(key=lambda x: (int(x["id"][1:]), x["source"], x["search"]))
-    cols = ["id", "key", "source", "search", "engine", "reduction", "output", "confirmed_by", "kind", "why", "note"]
+    write_audit(R, recs, old_e)
+    cols = ["id", "key", "source", "search", "engine", "reduction", "output", "confirmed_by", "kind", "why", "note",
+            "evidence"]
     with open(os.path.join(c.HERE, "searches.tsv"), "w", encoding="utf-8") as f:
         f.write("\t".join(cols) + "\n")
         for x in recs:
             x["key"] = R[x["id"]]["key"]
             f.write("\t".join(str(x[k]) for k in cols) + "\n")
     write_md(R, recs)
+
+
+def late_records(R):
+    """late.tsv: one record per (open row, review). An exhaustive one must name the row in its review."""
+    out = []
+    for r in c.read_tsv(LATE):
+        if r["id"] not in R:
+            continue
+        kind, why, ev = r["kind"], r["why"], r["evidence"]
+        src = r["review"]
+        path = os.path.join(trace.REVIEWS, src + ".md") if src.startswith("R") else \
+            os.path.join(c.PROB, "experiments", src, "README.md")
+        if kind == EXHAUSTIVE and not re.search(r"\b" + r["id"] + r"\b", open(path, encoding="utf-8").read()):
+            kind, why = NO_PROOF, WHY_UNTRACED + f"{src} does not name the row"
+        out.append(dict(id=r["id"], source=LATE_SOURCE, search=f"{src}: {r['search']}", engine=src,
+                        reduction=f"reviewed ({src})" if src.startswith("R") else src, output=r["output"],
+                        confirmed_by="", kind=kind, why=why, note="", evidence=ev))
+    return out
+
+
+def write_audit(R, recs, old_e):
+    """e-audit.tsv: every case labelled E before or after audit 1a, its new label and the reason."""
+    by_row = collections.defaultdict(list)
+    for x in recs:
+        by_row[x["id"]].append(x)
+    rows = sorted(old_e | {i for i, xs in by_row.items() if any(x["kind"] == EXHAUSTIVE for x in xs)},
+                  key=lambda i: int(i[1:]))
+    with open(E_AUDIT, "w", encoding="utf-8", newline="\n") as f:
+        f.write("id\tkey\told\tnew\twhy\n")
+        for i in rows:
+            xs = by_row[i]
+            good = [x for x in xs if x["kind"] == EXHAUSTIVE]
+            if good:
+                why = "; ".join(f"{x['search'].split(' (')[0]}: {x['evidence']}" for x in good)
+            else:
+                why = "; ".join(sorted({f"{x['search'].split(' (')[0]}: {x['why'][len(WHY_UNTRACED):]}"
+                                        for x in xs if x["why"].startswith(WHY_UNTRACED)}))
+            f.write("\t".join([i, R[i]["key"], "E" if i in old_e else "-", "E" if good else "N", why]) + "\n")
 
 
 def cost_bands(rows):
@@ -246,11 +304,14 @@ def write_md(R, recs):
           "## Records by source and search", "",
           table(["source", "search", EXHAUSTIVE, NO_PROOF],
                 [[s, e, src_kind[(s, e, EXHAUSTIVE)], src_kind[(s, e, NO_PROOF)]] for s, e in srcs]), "",
-          "## Not covered", "",
-          "Searches after 2026-11-23 (worktree ideator rounds l1/l2/g*, w19 Lean lanes) are not parsed here; their kills "
-          "that rest on verified rules show up in `typology.md` (rules_open, Lean rows outside the root). `rules_open/` "
-          "results are rules, not searches. The engines' kinds come from their reviews; a per-node audit of each "
-          "engine was not redone.", ""]
+          "## Audit 1a (2026-12-01)", "",
+          "Every exhaustive record is traced to its output (`search_trace.py`): a complete `none` for that row, exact or "
+          "re-done exactly, by an engine with validation runs. Records that are not traced are no-proof with the reason "
+          "\"not traced: ...\". `e-audit.tsv` lists every case labelled E before or after the audit. Searches of "
+          "2026-11-21 to 2026-11-30 (the reviews R73-R91 and E24) come from `late.tsv`, curated by hand from the review "
+          "texts; an exhaustive one there is a kill that its review recomputed with independent exact code. Not parsed: "
+          "the w19 Lean lanes (their rows count as Lean rows, `typology.md`) and rule mirrors (`rules_open/`, rules, "
+          "not searches). A per-node audit of each engine was not redone.", ""]
     open(os.path.join(c.HERE, "searches.md"), "w", encoding="utf-8").write("\n".join(md) + "\n")
 
 
