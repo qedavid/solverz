@@ -70,3 +70,4 @@
 - Cleanup 3c: C110 notes 445 at p2-baseline-4 next to the 441 at baseline-3.
 - The 47 float-enumerated cases (35 structure-round + 12 join.py-only): N now; an exact re-run on the night list (E restored for each it confirms).
 - Night 1 (2026-12-01/02), the user's pick: agent 1 Lean lane (items 1, 2, 4, 5, 6, 7), agent 2 Fable E-pattern (17) + McFarland refuter (18, separate refuter agent), agent 3 evidence scan (8, 9, 10), agent 4 small computations (11, 12, 13, 14). Results to papers/P2/drafts/night1-results.md for the morning fold-in.
+- R122 (McFarland M-form) SURVIVES: §6 gets the refuter's sentence after thm:partial (credit McFarland's thesis via LMS 2014 §5 and Miller 2025 Thm 6; not Johnson; rigidity cited, not in Lean); add miller25 to refs.bib; fix the thesis theorem number (GS/LMS cite 'Thm 6, p. 68'); proof.md's counts not printed. Goes to B2.
