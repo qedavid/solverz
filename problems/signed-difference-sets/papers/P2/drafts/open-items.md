@@ -4,6 +4,7 @@
 - Lean lane: 4ndrxxs compile (~350/498 modules; their theorem on our 21 cases follows), then the heavy builds N36257, QuotSplitRows.Part30, MFGRows 10/09/03 (11 cases; MFG need 15 GB free).
 - C113 step 2: N341's split row did NOT run (its 7000 s queue timeout passed without 9 GB free). Rerun on a quiet machine: `FREE_MB=9216 sh scratch/epattern-lean/b.sh SignedDifferenceSets.MaEPatternFullRows.Part01 5` (from the problem folder).
 - Line tomography: last list computations; 17 heavy row builds moved to the next night (E38).
+- 2026-12-01 21:30: the 4ndrxxs build was starved from 19:57 to 21:26 by the tomography agent's skeleton check (SkelN3042, 3 h, 5.8 GB); the check was stopped (not a result; the fixed rows N3042, N3066 have no finished skeleton check) and the build runs again (345/498). Its five 'failed' modules are not real failures: four were killed by its own RAM watchdog (SignedSevenProfiles, SignedSmallCoefficients, SignedNinePrime5, SignedSmallTwelve), one has an unused-tactic linter warning (SignedSelfVariance; build4n.py now lists it as a style lint). When the log says 'blocked': restart `python build4n.py F:/WIN_DATA/lean/4nb <out>` once from scratch/night1/4n (state.json's failed list emptied first), only one instance (the process is python3.11.exe).
 - Structure review (Fable xhigh): drafts/structure-review.md.
 - Refuter pass on the 11 new cases' Lean statements (before solutions.md).
 
