@@ -60,3 +60,7 @@
 - WP2.8 McFarland: one §6 sentence with credit (carries over, proved on paper; cf. Johnson Thm A(c), Leung-Ma-Schmidt Thm 3.2), after a refuter pass on proof.md; no Lean for P2.
 - E6's beyond-table sets: record (601,225,9), (1289,484,20), (4201,2625,65) as objects and Lean-check them (overnight list); (87641,...) stays computed; the signed-Lehmer characterization (exact cyclotomic conditions per sign pattern, Fable) on the overnight list.
 - PDS cases: N28227 SDS(324,137,56) into Lean via Koval's Construction 5.4 + thm:pds (overnight list); N28317: no download for now.
+- Audit 1a: re-audit the 553 'E' records (trace each to its search output, check completeness; unbacked -> N).
+- Audit 1b: record the reach scan as an experiment; run the skipped rules (T, C91 signed, halving search, rule Q variants) on the eight example cases now so the 'only this criterion' claims are exact (or the example changes); the full scan of those rules over all cases on the night list (lower-bound clause only if it does not finish).
+- Audit 1c: re-run the tests on the four Z110 sets (N14598-N14600, N14602) so '650' is true; same agent as 1b.
+- Audit 1d: bookkeeping scripts (sieve.py, existence.py, census.py, ...) stay as the paper's number scripts and §10 says so; real computations (the reach scan, noloss.py, R101's search, the searches behind E/N, worked.py if it computes evidence) recorded as experiments. One agent for 1a-1d.
