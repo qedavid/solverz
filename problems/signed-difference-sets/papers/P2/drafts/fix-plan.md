@@ -1,9 +1,21 @@
-# Plan of the fix pass (proposal, 2026-12-01; the user decides the points marked **Choice**)
+# Plan of the fix pass (2026-12-01; the choices were decided by the user, see 'Decided' below)
 
 The fix pass rewrites P2's content and structure in the new style, from the decisions already taken. It does not
 decide anything new: every instruction comes from a decision file. Target: one research paper, 45–60 EJC pages of
 main text and appendices together where possible (today 112: main 1–72, appendices 77–112), about 20,000–30,000
 words (today about 44,000 in `sections/`, without the generated tables).
+
+## Decided (the user, 2026-12-01)
+
+- No two-section pilot. §2 Preliminaries is written first, by the main session; the user gives feedback and we
+  iterate on it until style and frame are right; the guide is fixed from that; then the same is applied to the
+  rest.
+- After §2: Fable agents write the other sections in waves of at most three, each wave only with the user's go.
+- Review: the user is told as soon as an agent's section is done (checked against its work order and built into
+  `build/main.pdf`) and reviews that rewritten section; no waiting for the whole wave.
+- Model papers: the user fetches Leung–Schmidt 2016 (JCTA 139, 87–131; DOI not confirmed by our search, free
+  author version on B. Schmidt's page) and Nelson–Swartz (arXiv:2507.23039) and gives the path; they go to
+  `scratch/lit-p2/`, read only. The guide waits for them; freeze, map and work orders do not.
 
 ## Inputs (nothing else)
 
