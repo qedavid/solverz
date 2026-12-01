@@ -4,7 +4,8 @@ A record keeps the kind `exhaustive` only if an output file shows, for that row:
 (no cut, cap or time limit), in exact arithmetic (or re-done exactly on that row), by an engine validated against
 known sets or brute force; the reviews named below hold the validation. Otherwise it becomes `no-proof`, and the
 reason is recorded. Sources: the committed reviews (reviews/R<n>/), the worktree's scratch/e10.out, e11.out, and the
-experiment E32 (brief 5's Lat5 runs, no Review; its validation runs are in E32).
+experiment E32 (brief 5's Lat5 runs, no Review; its validation runs are in E32), and E34 (the float-enumerated
+lists of the structure and join records recomputed exactly: a case whose lists all have their recorded size is traced).
 """
 import csv
 import os
@@ -15,6 +16,7 @@ import common as c
 REVIEWS = os.path.join(c.PROB, "reviews")
 SEARCH5 = os.path.join(c.PROB, "experiments", "E32", "out")  # brief 5 (Lat5), recorded as E32
 SEARCH5_FILES = ("main_A.tsv", "main_B.tsv", "retry_A.tsv", "nosym.tsv")
+E34 = os.path.join(c.PROB, "experiments", "E34", "compare.tsv")  # the float lists recomputed exactly (2026-12-01)
 E10_FILES = (os.path.join(c.PROB, "scratch", "e10.out"), os.path.join(c.PROB, "scratch", "e11.out"))
 NONE = "none"
 
@@ -85,6 +87,8 @@ class Tracer:
         self.f2 = {line.split()[0] for line in _lines(R(REVIEWS, "R59", "rows_os.tsv")) if "\tNONE\t" in line}
         self.r58_cut = set("N10666 N14058 N14132 N20646 N24871 N24954 N25930 N26337 N30800 N30802 N58877 N60734 "
                            "N60749 N60844 N54298".split())  # R58 (4): own join cut at 600 s, or not run
+        # E34: every list the decision used has its recorded size in exact arithmetic (so the lists are equal)
+        self.e34 = {r["id"]: r["verdict"] for r in _tsv(E34)} if os.path.exists(E34) else {}
         self.md = {f: "\n".join(_lines(R(REVIEWS, f))) for f in {e[0] for d in MD_EVIDENCE.values() for e in d.values()}}
 
     def _md(self, src, rid):
@@ -118,12 +122,16 @@ class Tracer:
             return False, NT_NO_OUTPUT
         if src == "join":
             ok, ev = self._join(rid)
+            if not ok and self.e34.get(rid, "").startswith("EQUAL"):
+                return True, "E34/compare.tsv: the join's lists equal the exact lists; join.py's join (R53)"
             return (True, ev) if ok else (False, NT_JOIN_FLOAT + f" (R53: {self.join.get(rid, 'not run')})")
         if src in ("search", "search-final"):
             return self._lat5(rid)
         if src == "ant":
             return self._ant(rid)
         if src == "structure":
+            if rid not in self.r58_cut and self.e34.get(rid, "").startswith("EQUAL"):
+                return True, "E34/compare.tsv: the lists equal the exact lists; R58's own join on them"
             return False, NT_STRUCT_CUT if rid in self.r58_cut else \
                 "R58's own join decided it, on " + NT_FLOAT_LISTS + " (channel lists by join.py)"
         if src == "O3":

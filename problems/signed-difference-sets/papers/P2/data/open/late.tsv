@@ -47,8 +47,8 @@ N32118	R88	SC0 shape-sum step	none	exhaustive		R88: r4q/sc0.py own enumeration (
 N32157	R88	SC0 shape-sum step	none	exhaustive		R88: r4q/sc0.py own enumeration (1e8-node run, complete)
 N53303	R88	Rule Q2 (sign-aware DP)	none	exhaustive		R88: r4q/q2-q2new.tsv, 36/36 killed, own DP
 N53308	R88	Rule Q2 (sign-aware DP)	none	exhaustive		R88: r4q/q2-q2new.tsv, 36/36 killed, own DP
-N51446	R89	RM ramified multiplier + orbit exhaust (Rust)	none	no-proof	single run, by the refuter; our own re-run (WP1.20) pending	R89: r5/exh_extra.out, 0 sets, both orbit orders
-N53236	R89	RM ramified multiplier + orbit exhaust (Rust)	none	no-proof	single run, by the refuter; our own re-run (WP1.20) pending	R89: r5/exh_extra.out, 0 sets, both orbit orders
+N51446	R89	RM ramified multiplier + orbit exhaust (Rust)	none	exhaustive		R89: r5/exh_extra.out, 0 sets, both orbit orders; own re-run E37/exh3.out: 0 sets, same node counts
+N53236	R89	RM ramified multiplier + orbit exhaust (Rust)	none	exhaustive		R89: r5/exh_extra.out, 0 sets, both orbit orders; own re-run E37/exh3.out: 0 sets, same node counts
 N26013	R89	RM + orbit exhaust	no verdict	no-proof	cut or time limit (no verdict)	R89: 1,500 s without finishing
 N7390	R91	G2 split involution / halved join	none	no-proof	partly reproduced: case (a) open	R91 F5-F7
 N7410	R91	G2 split involution / halved join	none	no-proof	partly reproduced: case (a) open	R91 F5-F7
