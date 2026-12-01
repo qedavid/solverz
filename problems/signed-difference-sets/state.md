@@ -6,7 +6,7 @@
 
 **Running:** wave 1 of the fix pass, three Fable agents started 00:25 with the user's go: §3 (`sections/new/counting.tex`), §4 (`sections/new/characters.tex`), §5 (`sections/new/primeonce.tex`), each with a report `papers/P2/drafts/fix/s0N-report.md`. When one reports: check it against its work order and the map, cut the moved statements from their old files, put it into `main.tex`, build, send the pages to the user. The heavy Lean lane (N36257, QuotSplitRows.Part30, MFGRows 10/09/03; `scratch/night1/heavy.log`), then `ax_batch2.out`. E26's pool (appends to `experiments/E26/complete/runs.tsv`).
 
-**Queued (decided by the user, 2026-12-02):** a refuter pass comparing 4ndrxxs' definition of a signed difference set with ours (`reviews/R121/Cases4n.lean`), to start when one of the three writer slots is free; if it survives, the 21 cases move into the census sub-class 'formal proof elsewhere, compiled here'.
+**4ndrxxs' 21 rows:** R130 SURVIVES (statement check); to do: move them into the census sub-class 'formal proof elsewhere, compiled here' (census.py; `papers/P2/drafts/open-items.md`).
 
 **Needs the user:** review of each rewritten section as it arrives; the go for wave 2 (§6, §7, §8); the two model papers (optional now); the ten approved cases enter solutions.md after `scratch/r-batch11/Batch11.lean` and a root build; pushes.
 

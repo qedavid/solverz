@@ -1,5 +1,10 @@
 # Journal
 
+## 2026-12-02
+
+- 00:50 R130: the 21 rows that follow from 4ndrxxs' theorem survive the statement check; they enter the census as 'formal proof elsewhere, compiled here' (the user's decision), not as our Solutions.
+- 00:00 4ndrxxs' repository compiled in full in its own environment (498 modules); `Cases4n.lean` derives our 21 open rows from `norm_cofactor_through_thirty`, standard axioms.
+
 ## 2026-12-01
 
 - 20:10 Eleven cases settled in Lean overnight approved by the user as four Solutions (pending a refuter pass): N28227; N16674, N16721, N41357, N61286 (C113); N51446, N60368; N23549, N23579, N3985.

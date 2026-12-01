@@ -133,3 +133,4 @@ The refuter's reports that statuses here rest on, oldest first.
 | [R127](R127.md) | the C88 bundle, signed Arasu-Ma non-cyclic (C115) | SURVIVES; five kills stand; credit Arasu-Ma Props 2.1/2.3, Tan 2018 Thm 4.3 | 2026-12-01 |
 | [R128](R128.md) | E34, exact re-run of the float cases | SURVIVES; 30 of 62 decisive lists rest on one engine (spectral path); prime-power u only | 2026-12-01 |
 | [R129](R129.md) | Lean statements of the ten new settled cases | SURVIVES; axioms batch and root build still to run; thm:pds credit He-Wu (proof of Thm 5.3) | 2026-12-01 |
+| [R130](R130.md) | the 21 rows from 4ndrxxs' theorem (Cases4n.lean): the statements | SURVIVES; their IsSDS equivalent to ours, all 21 rows match, nothing hidden behind the compile; the step to our HasSDS is by hand (F5) | 2026-12-02 |
