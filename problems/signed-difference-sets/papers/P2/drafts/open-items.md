@@ -4,7 +4,7 @@
 - Lean lane: 4ndrxxs compile (~350/498 modules; their theorem on our 21 cases follows), then the heavy builds N36257, QuotSplitRows.Part30, MFGRows 10/09/03 (11 cases; MFG need 15 GB free).
 - C113 step 2: N341's split row did NOT run (its 7000 s queue timeout passed without 9 GB free). Rerun on a quiet machine: `FREE_MB=9216 sh scratch/epattern-lean/b.sh SignedDifferenceSets.MaEPatternFullRows.Part01 5` (from the problem folder).
 - Line tomography: last list computations; 17 heavy row builds moved to the next night (E38).
-- 4ndrxxs build, second pass (22:45): the first pass ended 21:51 with 357 built and 6 'failed' (four RAM kills, two linter notices: an unused tactic, a deprecated lemma name; no failed proof). The Lean-lane agent restarted it at 21:52 with the two notices logged as lints (`4n/out/lints.tsv`); `scratch/night1/chain2.sh` then runs Cases4n (our 21 cases), the heavy lane and axioms batch 2. When it ends: read `cases4n.out` (the present file is the failed early run), import the heavy modules that built into the root, one root `lake build --wfail`. The tomography agent's skeleton check was stopped at 21:25 (not a result).
+- 4ndrxxs (done 2026-12-01 23:59): 498/498 modules built; our 21 cases follow from their theorem, standard axioms (`scratch/night1/4n/cases4n.out`; record in drafts/night1-results.md). Open: a refuter pass on their `IsSDS` against ours; the user's confirmation that the 21 enter the census as 'formal proof elsewhere, compiled here' (WP4.8). The heavy lane (N36257, QuotSplitRows.Part30, MFGRows 10/09/03) started 23:59 (`scratch/night1/heavy.log`), then axioms batch 2.
 - Structure review (Fable xhigh): drafts/structure-review.md.
 - Refuter pass on the 11 new cases' Lean statements (before solutions.md).
 

@@ -434,3 +434,23 @@ Not yet reviewed by the refuter.
   The first Cases4n check ran on the incomplete build (exit 1, missing imports) and the heavy lane had just started
   waiting; both stopped and re-chained in `scratch/night1/chain2.sh`: build4n → Cases4n (`4n/cases4n.out`) → heavy
   lane → axioms batch 2 (`ax_batch2.out`).
+
+## 4ndrxxs: the build and our 21 cases (result, 2026-12-01 23:59)
+
+- **Their repository compiles in full.** `scratch/night1/4n/out/build4n.log`: 498 of 498 modules built, 0 failed, in
+  their environment (Lean and Mathlib v4.36.0, `F:/WIN_DATA/lean/4nb`, commit c2dc261), one module per `lake build`,
+  every warning failing a module except three style linters logged in `out/lints.tsv` (an unused `simp` argument, an
+  unused tactic, a deprecated lemma name). The six failures of the first pass were four RAM kills by the build's own
+  watchdog and two of these linter notices; none was a failed proof.
+- **Our 21 cases follow from their theorem.** `scratch/night1/4n/Cases4n.lean` derives each of the 21 open rows of
+  R121 finding 3 (N4034, N5629, N8415, N8416, N8421, N8422, N8481, N8482, N10739, N11615, N33330, N33331, N33405,
+  N33406, N33705, N41317, N41435, N62969, N41355, N44082, N44088) from `norm_cofactor_through_thirty`, on our group
+  for each case; `cases4n.out`: exit 0, 21 theorems, each `#print axioms` = [propext, Classical.choice, Quot.sound].
+- **What this is and is not.** The statements use their definition (`Signed39.Contraction.IsSDS k l f` for
+  `f : G → ℤ`), in their toolchain; nothing of it is in our library (v4.35.0), so by the trust rule these are not
+  our Solutions. They are formal proofs by 4ndrxxs that we compiled and specialised to our rows. Still to do before
+  the paper says so: read their `IsSDS` against ours (a refuter pass on the statement), and keep `Cases4n.lean`
+  with the record.
+- **Needs the user (WP4.8):** confirm that the 21 enter the census as "formal proof elsewhere, compiled here",
+  credited to 4ndrxxs.
+
