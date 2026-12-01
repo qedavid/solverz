@@ -92,3 +92,4 @@
 - Theorem A (the user): a full §6 remark in B2 (R120 §7's draft; credit Johnson v1.1; the 4 conditional exclusions N31416, N9542, N33766, N33768 from E35, not counted); §11's problem names them; our Lean lemma (1-2 days) on the list.
 - E34's 300 s per case accepted; recorded experiments may state their own per-case time limit within the machine rules (the user).
 - CW(42,36) side observation (C113 mirror kills (42,36,0) on Z3 x Z14 = Z42): already known: Gordon's CW table lists CW(42,6) (weight 36) as No, Arasu-Seberry 1996 Thm 5. Nothing new; at most a consistency check.
+- R129: the ten new cases (not eleven: N23550, N23580 were already settled) survive; before solutions.md: run scratch/r-batch11/Batch11.lean (axioms, controls) and the root build. thm:pds and O529/N28227 credit He-Wu (the step D = P - 0 in their proof of Thm 5.3) besides Koval's PDS.
