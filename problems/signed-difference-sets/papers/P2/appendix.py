@@ -60,6 +60,7 @@ CLOSER = {
     "thm:pds": ["IsPDS.isSDS_minusZero", "IsPDS.hasSDS"],
     # sections 3 and 4
     "thm:parity": ["IsSDS.exists_zeros_of_parity"],
+    "rem:parity": ["IsSDS.odd_card_zeros_pairs", "IsSDS.existsUnique_zeros_of_planar", "IsSDS.zeros_autocorr"],  # Corollary (the equality case)
     "thm:complement": ["General.complement_bounds", "IsSDS.compBounds"],
     "thm:pdsconverse": ["FullWeight.e_neg", "FullWeight.e_add_N"],
     "cor:fullweight": ["not_hasSDS_of_d2"],

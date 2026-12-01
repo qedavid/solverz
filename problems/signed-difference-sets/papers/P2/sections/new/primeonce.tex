@@ -1,0 +1,273 @@
+\section{Primes dividing \texorpdfstring{$n$}{n} exactly once}\label{sec:family5}
+
+The congruences of Section~\ref{sec:family4} come from a prime $p$ with $p^2\mid n$ and say nothing for a prime that
+divides $n$ exactly once, written $p\,\|\,n$. Two classical tools remain: the vanishing of character values in
+characteristic $p$ (Corollary~\ref{thm:modq}) and, for $p = 2$, Wilbrink's theorem (Theorem~\ref{thm:wilbrink}). The
+new result of this section, Theorem~\ref{thm:slice}, treats a prime $p\,\|\,n$ that divides $v$, where McFarland's
+theorem does not apply: it gives congruences modulo $p$ between the restrictions of $D$ to the cosets of the subgroup
+of index $p$. Its consequences are the nonexistence of signed difference sets with $p\,\|\,n$ in groups of order $pw$
+with $3\le w\le p-2$ (Corollary~\ref{cor:ruleP}), congruences for the number of nonzero coefficients of $D$ on each
+coset (Corollary~\ref{cor:ruleW}), and a multiplier theorem at the prime $p$ (Theorem~\ref{thm:ruleR}).
+
+\subsection{Vanishing modulo \texorpdfstring{$p$}{p} and Wilbrink's theorem}\label{sec:primeonce-classical}
+
+For a field $\mathbb{F}$, a homomorphism $\psi\colon G\to\mathbb{F}^\times$ and $A\in\mathbb{Z}[G]$ let
+$\psi(A) = \sum_xA(x)\psi(x)$.
+
+\begin{result}[{\cite[\S6.3, p.~160]{pott}}; cf.\ {\cite[\S4.2]{lander}}]\label{res:modq}
+Let $D$ be a difference set in $G$, let $p$ be a prime dividing $n$, and let $\psi$ be a nontrivial character of
+$G$ into a field of characteristic $p$. Then at least one of $\psi(D)$ and $\psi(D^{(-1)})$ is $0$.
+\end{result}
+
+\begin{corollary}\label{thm:modq} % C24
+Let $D$ be a signed difference set in $G$, $p$ a prime dividing $n$, $\mathbb{F}$ a field of characteristic $p$, and
+$\psi\colon G\to\mathbb{F}^\times$ a homomorphism with $\psi(G) = 0$. Then
+\[
+  \psi(D)\,\psi(D^{(-1)}) = 0\qquad\text{in } \mathbb{F}.
+\]
+\end{corollary}
+
+\begin{proof}
+As in~\cite{pott}, apply $\psi$ to $DD^{(-1)} = n+\lambda G$.
+\end{proof}
+
+Every $\psi\neq1$ has $\psi(G) = 0$, so one of $\psi(D)$ and $\psi(D^{(-1)}) = \psi^{-1}(D)$ vanishes, and each
+alternative is a system of linear congruences modulo $p$ on the coefficients of $D$. The proofs below decide between
+the two through complex characters.
+
+\paragraph{Lifting characters.}
+Let $p$ be a prime, $H$ a finite abelian group with $p\nmid|H|$ and $e = \exp H$, let $\mathfrak p$ be a prime ideal of
+$\mathbb{Z}[\zeta_e]$ above $p$, and let $\mathbb{F} = \mathbb{Z}[\zeta_e]/\mathfrak p$. Every homomorphism
+$\psi\colon H\to\mathbb{F}^\times$ is the reduction modulo $\mathfrak p$ of exactly one complex character $\chi$ of
+$H$, and for $A\in\mathbb{Z}[H]$
+\begin{equation}\label{eq:lift}
+  \psi(A) = \chi(A)+\mathfrak p,\qquad \psi(A^{(-1)}) = \overline{\chi(A)}+\mathfrak p .
+\end{equation}
+Fourier inversion holds over $\mathbb{F}$: two elements of $\mathbb{F}[H]$ are equal if all $\psi$ agree on them.
+Since $p$ is unramified in $\mathbb{Q}(\zeta_e)$, an integer in $\mathfrak p^2$ is divisible by $p^2$.
+
+\begin{theorem}[Wilbrink~\cite{wilbrink}, Arasu~\cite{arasu-wilbrink}; for difference sets]\label{thm:wilbrink} % C59
+Let $D$ be a signed difference set with parameters $(v,k,\lambda)$ in $G$ such that $v$ is odd, $n\equiv2\pmod 4$,
+$\gcd(v,n) = 1$ and $2\in M(n,\exp G)$. Then $k = (v-1)/2$ or $k = (v+1)/2$.
+\end{theorem}
+
+\begin{proof}
+By Corollary~\ref{thm:mcfarland} we may replace $D$ by a translate with $D^{(2)} = D$. Let $\mathbb{F}$ and
+$\mathfrak p$ be as above for $p = 2$ and $H = G$, let $\psi\colon G\to\mathbb{F}^\times$ be a nontrivial character,
+and put $A = \psi(D)$ and $B = \psi(D^{(-1)})$. Squaring is additive on $\mathbb{F}$, and $D(x)^2\equiv D(x)\pmod2$, so
+\[
+  A^2 = \sum_xD(x)\,\psi(2x) = \psi(D^{(2)}) = A ,
+\]
+and likewise $B^2 = B$. So $A$ and $B$ lie in $\{0,1\}$, and $AB = 0$ by Corollary~\ref{thm:modq}.
+
+Let $\chi$ be the complex character with reduction $\psi$. If $A = B = 0$, then by~\eqref{eq:lift} both $\chi(D)$
+and $\overline{\chi(D)}$ lie in $\mathfrak p$, so $n = \chi(D)\overline{\chi(D)}$ lies in $\mathfrak p^2$ and
+$4\mid n$, which is excluded. Hence $A+B = 1$ for every
+$\psi\neq1$, while $A+B = 2s = 0$ for $\psi = 1$. Since $v$ is odd, $G-1$ has the same values under all $\psi$, and
+therefore
+\[
+  D+D^{(-1)}\equiv G-1\pmod 2 .
+\]
+So for every $g\neq0$ exactly one of $D(g)$ and $D(-g)$ is nonzero. Counting the nonzero coefficients gives
+$k = (v-1)/2$ if $D(0) = 0$ and $k = (v+1)/2$ otherwise.
+\end{proof}
+
+The proof follows that of~\cite[Prop.~6.3.6]{pott} for difference sets, which for $n\equiv2\pmod 4$ is
+Arasu's~\cite{arasu-wilbrink}; Wilbrink~\cite{wilbrink} treated planar difference sets.
+
+\begin{remark}\label{rem:wilbrinkquot} % C95
+The same proof applies to the contraction $a$ of $D$ to a quotient $H$ of odd order prime to $n$, with
+$n\equiv2\pmod 4$, if some translate of $a$ is fixed by $2$, as Corollary~\ref{thm:contracted} gives for
+$2\in M(n,\exp H)$. For this translate $a(g)+a(-g)$ is odd for every $g\neq0$, so the number $\omega$ of odd coset
+sums is $(|H|\pm1)/2$. With $c = v/|H|$ it satisfies
+\[
+  \omega\le k,\qquad \omega\equiv k\pmod 2,\qquad \omega\le n+\lambda c,\qquad \omega\equiv n+\lambda c\pmod 4 .
+\]
+\end{remark}
+
+\subsection{The slice congruences and their consequences}\label{sec:slice}
+
+Let $D$ be a signed difference set and $p$ a prime with $p\,\|\,n$ and $p\mid v$. Then $p^2\nmid v$: otherwise $p$
+divides $s^2 = n+\lambda v$, hence $p^2\mid s^2$ and $p^2\mid n$. So $G = \mathbb{Z}_p\times V$ with $p\nmid|V|$, and
+we compare the restrictions of $D$ to the cosets of $V$.
+
+\begin{definition}\label{def:slice}
+Let $p$ be a prime, $V$ a finite abelian group and $a\in\mathbb{Z}[\mathbb{Z}_p\times V]$. For $i\in\mathbb{Z}_p$
+the \emph{slice} $a_i$ of $a$ is the element
+\[
+  a_i = \sum_{y\in V}a(i,y)\,[y]
+\]
+of $\mathbb{Z}[V]$, and $z_i = \sum_ya_i(y)$ is its coefficient sum.
+\end{definition}
+
+\begin{theorem}[slice congruences]\label{thm:slice} % C69
+Let $p$ be a prime, $V$ a finite abelian group with $p\nmid|V|$, and $G = \mathbb{Z}_p\times V$. Let
+$a\in\mathbb{Z}[G]$ satisfy $aa^{(-1)} = n+\mu G$ for integers $n$ and $\mu$ with $p\,\|\,n$. Then, for all
+$i,j\in\mathbb{Z}_p$,
+\begin{equation}\label{eq:slice}
+  |V|\,a_ia_j^{(-1)}\equiv z_iz_j\,V\pmod p ,
+\end{equation}
+that is,
+\[
+  |V|\sum_{y\in V}a_i(y+g)\,a_j(y)\equiv z_iz_j\pmod p\qquad\text{for all } g\in V .
+\]
+More generally, \eqref{eq:slice} holds with $a_i^{(p^f)}$ in place of $a_i$, for every integer $f\ge0$.
+\end{theorem}
+
+\begin{proof}
+Let $\mathbb{F}$ and $\mathfrak p$ be as in Section~\ref{sec:primeonce-classical} for $H = V$, let
+$\psi\colon V\to\mathbb{F}^\times$ be a nontrivial character, and put $A_j = \psi(a_j)$ and
+$B_j = \psi(a_j^{(-1)})$ for $j\in\mathbb{Z}_p$. The ring homomorphism $\mathbb{Z}[G]\to\mathbb{F}[\mathbb{Z}_p]$
+with $[(i,y)]\mapsto\psi(y)[i]$ maps $a$ to $A = \sum_jA_j[j]$, $a^{(-1)}$ to $\tilde B = \sum_jB_j[-j]$ and $G$ to
+$\psi(V)\,\mathbb{Z}_p = 0$. Since $p\mid n$, the equation $aa^{(-1)} = n+\mu G$ becomes
+\begin{equation}\label{eq:sliceab}
+  A\tilde B = 0\qquad\text{in } \mathbb{F}[\mathbb{Z}_p] .
+\end{equation}
+
+The $p$-th power map is additive on $\mathbb{F}[\mathbb{Z}_p]$ and takes every $[j]$ to $[0]$, so
+\[
+  \tilde B^{\,p} = \Bigl(\sum_jB_j\Bigr)^{p}\,[0] .
+\]
+Multiplying~\eqref{eq:sliceab} by $\tilde B^{\,p-1}$ gives $(\sum_jB_j)^pA = 0$. Hence $A = 0$ if $\sum_jB_j\neq0$,
+and by symmetry $\tilde B = 0$ if $\sum_jA_j\neq0$.
+
+The two sums do not both vanish. Let $b = \sum_ja_j$ be the contraction of $a$ to $V$, and $\chi$ the complex
+character of $V$ with reduction $\psi$. Then $bb^{(-1)} = n+\mu pV$, so $\chi(b)\overline{\chi(b)} = n$, and
+by~\eqref{eq:lift} the sums $\sum_jA_j = \psi(b)$ and $\sum_jB_j = \psi(b^{(-1)})$ are the classes of $\chi(b)$ and
+$\overline{\chi(b)}$. If both vanished, $n$ would lie in $\mathfrak p^2$, and $p^2\mid n$, which is excluded. So
+\begin{equation}\label{eq:slicezero}
+  A_iB_j = 0\qquad\text{for all } i,j\in\mathbb{Z}_p \text{ and every } \psi\neq1 .
+\end{equation}
+
+Now fix $i$, $j$ and $f\ge0$. In characteristic $p$ we have
+$\psi(a_i^{(p^f)}) = \sum_xa_i(x)\,\psi(x)^{p^f} = A_i^{p^f}$, so every $\psi\neq1$ takes the value
+$A_i^{p^f}B_j = 0$ on $a_i^{(p^f)}a_j^{(-1)}$, and the trivial character takes the value $z_iz_j$. Fourier inversion
+over $\mathbb{F}$ gives, for every $g\in V$,
+\[
+  |V|\sum_{y\in V}a_i^{(p^f)}(y+g)\,a_j(y) = z_iz_j+\sum_{\psi\neq1}A_i^{p^f}B_j\,\psi(g)^{-1} = z_iz_j
+  \qquad\text{in } \mathbb{F} .
+\]
+Both sides are classes of integers, so this is~\eqref{eq:slice} for $a_i^{(p^f)}$.
+\end{proof}
+
+For difference sets the decomposition of the characters at a prime dividing $n$ exactly once is in Leung, Ma and
+Schmidt~\cite{leung-ma-schmidt14} and in Leung and Schmidt~\cite[Thm.~4.1]{leung-schmidt}; see
+also~\cite[Prop.~6.3.6]{pott}.
+
+\begin{corollary}[large primes]\label{cor:ruleP} % C69 (P)
+Let $p$ be a prime and $G$ an abelian group of order $pw$ with $p\nmid w$, $w\ge3$ and $w+2\le p$. Then $G$ has no
+signed difference set with parameters $(pw,k,\lambda)$ such that $p\,\|\,n$.
+\end{corollary}
+
+\begin{proof}
+Let $D$ be such a set, and write $G = \mathbb{Z}_p\times V$ with $|V| = w$. For $j\in\mathbb{Z}_p$ let
+\[
+  c_j(g) = \sum_{y\in V}D_j(y+g)\,D_j(y),\qquad g\in V,
+\]
+be the coefficients of $D_jD_j^{(-1)}$, so that $\kappa_j = c_j(0)$ is the number of nonzero coefficients of $D_j$.
+Theorem~\ref{thm:slice} with $i = j$ gives $w\,c_j(g)\equiv z_j^2\equiv w\kappa_j\pmod p$, hence
+$c_j(g)\equiv\kappa_j\pmod p$. Since $|c_j(g)|\le\kappa_j\le w<p-1$,
+\begin{equation}\label{eq:twovalues}
+  c_j(g)\in\{\kappa_j,\ \kappa_j-p\}\qquad\text{for all } j\in\mathbb{Z}_p \text{ and } g\in V .
+\end{equation}
+The sum $\sum_jc_j(g)$ is the coefficient of $[(0,g)]$ in $DD^{(-1)}$, which is $\lambda$ for $g\neq0$, while
+$\sum_j\kappa_j = k\neq\lambda$. So $c_j(g_0) = \kappa_j-p$ for some $j$ and some $g_0\neq0$; we fix this $j$.
+
+Let $P$ be the group of periods of $D_j$, which consists of the $g\in V$ with $c_j(g) = \kappa_j$. Since $D_j$ is
+constant on the cosets of $P$, the order of $P$ divides $\kappa_j$ and every $c_j(g)$. So $|P|$ divides $p$ and $w$,
+and $P = 0$. By~\eqref{eq:twovalues}, $c_j(g) = \kappa_j-p$ for every $g\neq0$, that is,
+$D_jD_j^{(-1)} = p+(\kappa_j-p)\,V$. Comparing the coefficient sums gives
+\[
+  z_j^2 = w\kappa_j-(w-1)p\le w^2-(w-1)(w+2) = 2-w<0 ,
+\]
+a contradiction.
+\end{proof}
+
+\begin{example}\label{ex:ruleP}
+There is no signed difference set with parameters $(77,45,1)$ in $\mathbb{Z}_{77}$: here $n = 44 = 4\cdot11$, so
+Corollary~\ref{cor:ruleP} applies with $p = 11$ and $w = 7$.
+\end{example}
+
+\begin{corollary}[slice weights]\label{cor:ruleW} % C71
+Let $p$ be a prime, $V$ a finite abelian group of order $w$ with $p\nmid w$, and $D$ a signed difference set in
+$\mathbb{Z}_p\times V$ with $p\,\|\,n$. For $j\in\mathbb{Z}_p$ let $\kappa_j$ be the \emph{weight} of the slice
+$D_j$, the number of its nonzero coefficients. Then $k = \sum_j\kappa_j$, and for every $j$
+\[
+  |z_j|\le\kappa_j\le w,\qquad \kappa_j\equiv z_j\pmod 2,\qquad w\kappa_j\equiv z_j^2\pmod p .
+\]
+If $p$ is odd, the two congruences determine $\kappa_j$ modulo $2p$ from $|z_j|$.
+\end{corollary}
+
+\begin{proof}
+The coefficient of $[0]$ in $D_jD_j^{(-1)}$ is $\kappa_j$, so Theorem~\ref{thm:slice} with $i = j$ gives the
+congruence modulo $p$. The other statements hold because $D(x)^2 = |D(x)|\equiv D(x)\pmod 2$. If $p$ is odd, then
+$\kappa_j$ is determined modulo $p$ by $z_j^2$, as $p\nmid w$, and modulo $2$ by $|z_j|$.
+\end{proof}
+
+\begin{theorem}[a multiplier theorem for $p\,\|\,n$]\label{thm:ruleR} % C73
+Let $p$ be a prime, $V$ a finite abelian group with $p\nmid|V|$, and $G = \mathbb{Z}_p\times V$. Let
+$a\in\mathbb{Z}[G]$ satisfy $aa^{(-1)} = n+\mu G$ for integers $n$ and $\mu$ with $p\,\|\,n$ and $\gcd(n,|V|) = 1$.
+Let $t$ be an integer prime to $|G|$ such that
+\begin{equation}\label{eq:ramhyp}
+  t\equiv1\pmod p,\qquad t\equiv p^f\pmod{\exp V}\ \text{ for some } f\ge0,\qquad t\in M(n/p,\exp G) .
+\end{equation}
+\begin{itemize}
+\item[\textup{(a)}] The integer $t$ is a multiplier of $a$.
+\item[\textup{(b)}] If the coefficient sum of $a$ is prime to $|V|$, then there is a $c\in V$ such that the translate
+  $a' = [(0,c)]\,a$ is fixed by every $t$ that satisfies~\eqref{eq:ramhyp}; every slice of $a'$ then satisfies
+  $a_j'^{(t)} = a'_j$.
+\end{itemize}
+\end{theorem}
+
+\begin{proof}
+(a) Let $W = a^{(t)}a^{(-1)}-\mu G$, as in~\eqref{eq:w}. Since $t(j,y) = (j,p^fy)$ for all $(j,y)\in G$, the slices
+of $a^{(t)}$ are the elements $a_j^{(p^f)}$, and the slice of $a^{(t)}a^{(-1)}$ at $i$ is
+$\sum_ja_{j+i}^{(p^f)}a_j^{(-1)}$. By Theorem~\ref{thm:slice},
+\[
+  |V|\sum_ja_{j+i}^{(p^f)}a_j^{(-1)}\equiv\Bigl(\sum_jz_{j+i}z_j\Bigr)V = (n\,\delta_{i,0}+\mu|V|)\,V
+  \equiv\mu|V|\,V\pmod p ,
+\]
+where the equality is the equation $zz^{(-1)} = n+\mu|V|\,\mathbb{Z}_p$ for the contraction $z = \sum_jz_j[j]$ of
+$a$ to $\mathbb{Z}_p$. As $p\nmid|V|$, every coefficient of $a^{(t)}a^{(-1)}$ is congruent to $\mu$ modulo $p$, so
+$p$ divides $W$.
+
+Let $q\neq p$ be a prime with $q^m\,\|\,n$, $m\ge1$. Then $q\nmid|G|$ and $t\equiv q^{f_q}\pmod{\exp G}$, so $q^m$
+divides $W$ as in the proof of Result~\ref{res:mcfarland}; see~\cite[Thm.~5.1]{gordon}. Hence $n$ divides $W$. Since
+$WW^{(-1)} = n^2$, the element $W/n$ of $\mathbb{Z}[G]$ satisfies $(W/n)(W/n)^{(-1)} = 1$, so $W/n = \pm[g]$ for some
+$g\in G$, and the sign is $+$ because the coefficient sum of $W$ is $n$. Thus $W = n[g]$, and $a^{(t)} = [g]\,a$.
+
+(b) As in the proof of Corollary~\ref{thm:mcfarland}, exactly one translate $a' = [(0,c)]\,a$ with $c\in V$ has a
+contraction $b$ to $V$ with $\sum_yb(y)\,y = 0$. Let $t$ satisfy~\eqref{eq:ramhyp}, so that
+$a'^{(t)} = [(g_1,g_2)]\,a'$ by~(a). Contracting to $V$ gives $b^{(t)} = [g_2]\,b$, hence $g_2 = 0$ as in that proof.
+Contracting to $\mathbb{Z}_p$ gives $z' = [g_1]\,z'$ for the contraction $z'$ of $a'$, because $t\equiv1\pmod p$. If
+$g_1\neq0$, then $z'$ is constant and $z'z'^{(-1)}$ is a multiple of $\mathbb{Z}_p$, so $n = 0$, which is excluded.
+Hence $a'^{(t)} = a'$.
+\end{proof}
+
+The proof uses no nonnegativity, so Theorem~\ref{thm:ruleR} applies to signed difference sets and to their
+contractions alike. Miller's multiplier theorem for difference sets~\cite[Thm.~7]{miller} also allows primes
+dividing $\gcd(v,n)$, for a divisor $n_1$ of $n$ with $n_1/\gcd(n_1,v)>\lambda$ or under a coprimality condition of
+McFarland's type; Theorem~\ref{thm:ruleR} needs neither, but it needs $t\equiv1\pmod p$. Compare also
+Theorem~\ref{thm:ramified}.
+
+As tests, Corollary~\ref{cor:ruleW} and Theorem~\ref{thm:ruleR} are applied in a search over the candidates $(z_j)$
+for the contraction of $D$ to $\mathbb{Z}_p$ (Appendix~\ref{app:searches}): a candidate is discarded if it admits no
+weights $\kappa_j$ with sum $k$ as in Corollary~\ref{cor:ruleW}, where under Theorem~\ref{thm:ruleR}(b) the slices
+are fixed by $y\mapsto ty$.
+
+\begin{example}\label{ex:ruleR}
+There is no signed difference set with parameters $(69,64,25)$ in
+$\mathbb{Z}_{69} = \mathbb{Z}_3\times\mathbb{Z}_{23}$. Here $n = 39 = 3\cdot13$ and $\gcd(v,n) = 3$, so
+Corollary~\ref{thm:mcfarland} does not apply. For $p = 3$ and $t = 4$ we have
+\[
+  t\equiv1\pmod 3,\qquad t\equiv3^3\pmod{23},\qquad t\equiv13^5\pmod{69},
+\]
+and $s = 42$ is prime to $23$. By Theorem~\ref{thm:ruleR} some translate of $D$ has every slice fixed by
+$y\mapsto4y$ on $\mathbb{Z}_{23}$, whose orbits are $\{0\}$, the squares and the non-squares. So every slice has a
+weight $\kappa\in\{0,1,11,12,22,23\}$, and the congruence $23\kappa\equiv z^2\pmod 3$ of Corollary~\ref{cor:ruleW}
+leaves $\kappa\in\{0,11,12,23\}$. Three such weights do not add up to $k = 64$: the two largest sums are $69$ and
+$58$.
+\end{example}
+
+A further criterion for a prime $p\mid n$, which decides between the two alternatives of Corollary~\ref{thm:modq} on
+a quotient by a search, is in Appendix~\ref{app:technical}.

@@ -1,104 +1,129 @@
 \section{Counting conditions}\label{sec:family3}
 
-A signed difference set takes only the values $0$ and $\pm1$, and its autocorrelation is $\lambda$ at every $g\neq0$. The
-criteria of this section count the pairs $(x,x+g)$ by the values at their two ends; they use no characters. For $v$ odd and
-$\lambda$ even, parity forces the zeros to cover every difference (Theorem~\ref{thm:parity}); the nonnegativity of $1-D$
-bounds the minus points (Theorem~\ref{thm:complement}). Both are ours: the first is the signed form of a classical
-condition on weighing matrices, obtained independently in~\cite[Thm.~1]{proofxiv-b}, and we found no earlier statement of
-the second. They settle cases with few zeros or with
-large $s$; Table~\ref{tab:reach}, in Appendix~\ref{app:reach}, gives the cases each settles and its reach.
+The criteria of this section use no characters: they count the pairs $(x,x+g)$ by the coefficients of a signed
+difference set $D$ at $x$ and at $x+g$. For $v$ odd and $\lambda$ even, parity makes every $g\neq0$ a difference of two
+zeros of $D$. The nonnegativity of $G-D$ bounds the number of coefficients $-1$, and for $k = v-1$ and
+$n\equiv1\pmod4$ either $s = 0$ or $n$ is a square.
 
-For a signed difference set $D$ let $Z$ be its zero set, $d = v-k = |Z|$, and $k_- = (k-s)/2$ the number of $x$ with
-$D(x) = -1$.
+For a signed difference set $D$ with parameters $(v,k,\lambda)$ let $Z$ be the set of its zeros, $d = v-k = |Z|$, and
+$k_- = (k-s)/2$ the number of its \emph{minus points}, the $x$ with $D(x) = -1$.
 
 \subsection{Support parity}\label{sec:parity}
 
-\begin{theorem}[support parity; signed form of the condition of Wallis and Whiteman for $\lambda=0$, cf.~{\cite[\S2]{wallis-whiteman}}]\label{thm:parity} % C8
-Let $D$ be a signed difference set with parameters $(v,k,\lambda)$, $v$ odd and $\lambda$ even. Then every $g\neq 0$ is a
-difference of two elements of $Z$; in particular $d(d-1)\ge v-1$.
+\begin{theorem}[support parity]\label{thm:parity} % C8
+Let $D$ be a signed difference set with parameters $(v,k,\lambda)$, where $v$ is odd and $\lambda$ is even. Then every
+$g\neq0$ is a difference of two elements of $Z$. In particular, $d(d-1)\ge v-1$.
 \end{theorem}
 
 \begin{proof}
-For $g\neq0$, $D(x)D(x+g)$ is odd exactly when $x$ and $x+g$ both lie outside $Z$. By inclusion and
-exclusion their number is $v-2d+u(g)$, where $u(g)$ counts the $x$ with $x,x+g\in Z$. So
-$\lambda\equiv v-2d+u(g)\equiv 1+u(g)\pmod 2$, and $u(g)$ is odd, hence at least~$1$. Summing over
-$g\neq0$ gives $d(d-1) = \sum_{g\neq0}u(g)\ge v-1$.
+For $g\in G$ let $u(g)$ be the number of $x$ with $x,x+g\in Z$, which is the coefficient of $[g]$ in $ZZ^{(-1)}$. Let
+$g\neq0$. The product $D(x)D(x+g)$ is odd exactly when $x$ and $x+g$ both lie outside $Z$, and by inclusion and
+exclusion this holds for $v-2d+u(g)$ elements $x$. Hence
+\[
+  \lambda = \sum_x D(x)D(x+g)\equiv v-2d+u(g)\equiv 1+u(g)\pmod 2 ,
+\]
+so $u(g)$ is odd, hence at least $1$. Therefore $d(d-1) = \sum_{g\neq0}u(g)\ge v-1$.
 \end{proof}
 
-\begin{remark}\label{rem:parity} % Lean: IsSDS.odd_card_zeros_pairs, IsSDS.existsUnique_zeros_of_planar, IsSDS.zeros_autocorr
-The proof gives more: every $g\neq0$ is a difference of two elements of $Z$ an odd number of times, and if
-$d(d-1) = v-1$, then $u(g) = 1$ for every $g\neq0$, so $Z$ is a planar difference set: $1_Z$ has autocorrelation
-$(d-1)[g=0]+1$.
-\end{remark}
-
-For $\lambda=0$ this is the classical bound for weighing matrices of odd order (Wallis and
+For $\lambda = 0$ this is the classical bound for weighing matrices of odd order (Wallis and
 Whiteman~\cite[\S2]{wallis-whiteman}, who credit Geramita, Geramita and Wallis; Arasu and
-Seberry~\cite[Thm.~1(iii)]{arasu-seberry}), and the parity argument is Eades' proof as given by Seberry. For general
-$\lambda$ we found no statement in print before~\cite[Thm.~1]{proofxiv-b}, which obtained it independently, with the
-equality case and a Lean proof.\footnote{This criterion was posted in the project's public repository on 6~November~2026,
-and the cases it settles on 7~November~2026.} Its case $d=2$ is also~\cite[Prop.~5.1]{proofxiv-a}, its case $d=1$ in
-part~\cite[Cor.~4.5]{he-wu}. The hypothesis of~\cite{proofxiv-b}, that $v$ and $\lambda$ have opposite parities, is the
-same as ours: for $v$ even an element $g$ of order~$2$ pairs the $x$ with $x,x+g\in Z$, so $u(g)$ is even, and
-$\lambda\equiv v-2d+u(g)$ is even. The bound settles \lrows{ParityRows} cases.
+Seberry~\cite[Thm.~1(iii)]{arasu-seberry}), and part of the case $d = 1$ is due to He and
+Wu~\cite[Cor.~4.5]{he-wu}. The hypothesis says only that $v$ and $\lambda$ have opposite parities, because $\lambda$
+is even whenever $v$ is: if $g$ has order $2$, then $x\mapsto x+g$ pairs up the $x$ with $x,x+g\in Z$, so $u(g)$ is
+even, and $\lambda\equiv v-2d+u(g)$ is even.
+
+\begin{corollary}[the equality case]\label{rem:parity}
+Let $D$ be a signed difference set with parameters $(v,k,\lambda)$, where $v$ is odd and $\lambda$ is even. Then every
+$g\neq0$ is a difference of two elements of $Z$ in an odd number of ways. If $d(d-1) = v-1$, then $Z$ is a planar
+difference set:
+\[
+  ZZ^{(-1)} = (d-1)+G .
+\]
+\end{corollary}
+
+\begin{proof}
+In the proof of Theorem~\ref{thm:parity}, $u(g)$ is odd for every $g\neq0$. If $d(d-1) = v-1$, then these $v-1$
+positive integers have the sum $v-1$, so $u(g) = 1$ for every $g\neq0$, while $u(0) = d$.
+\end{proof}
+
+For $\lambda = 0$ and $v>1$ the bound of Theorem~\ref{thm:parity} reads $v\ge k+\sqrt k+1$. For weighing matrices of
+odd order, equality is known to hold only if there is a projective plane of order $\sqrt k = d-1$;
+see~\cite[p.~1]{christian-shader}.
 
 \begin{example}\label{ex:parity}
-There is no signed difference set with parameters $(47,41,20)$ in $\mathbb{Z}_{47}$: here $d = 6$ and $d(d-1) = 30 < 46$.
-This is also the example of~\cite{proofxiv-b}. The smallest case of the table that only this bound excludes is $(11,9,4)$ in $\mathbb{Z}_{11}$, with $d = 2$; the
-database had settled it by a search.
+There is no signed difference set with parameters $(47,41,20)$ in $\mathbb{Z}_{47}$: here $d = 6$ and
+$d(d-1) = 30 < 46$.
 \end{example}
-
-Remark~\ref{rem:parity} is the starting point of a special criterion: under further hypotheses on $G$ and $d$ the equality
-case $d(d-1) = v-1$ is excluded (Theorem~\ref{thm:planar} in Appendix~\ref{app:technical}).
 
 \subsection{Complement bounds}\label{sec:complement}
 
-The second criterion is the first use of the route through $G\mp D$ of Section~\ref{sec:carryover}. As a function on $G$,
-the element $G-D$ is $1-D$: it is nonnegative, and by~\eqref{eq:complement} its autocorrelation is $n[g=0]+\mu'$ with
-$\mu' = v-2s+\lambda$. For $g\in G$ let $c_-(g)$ be the number of $x$ with $D(x)=D(x+g)=-1$.
-
 \begin{theorem}[complement bounds]\label{thm:complement} % C48
-% Lean: General.complement_bounds (General/)
-Let $D$ be a signed difference set with parameters $(v,k,\lambda)$, and $E\le G$ a subgroup of order $e$ with $2x=0$
-for all $x\in E$. Then
-\[
-  k_-(k_--1)\le (v-e)\Big\lfloor\frac{\mu'}{4}\Big\rfloor + (e-1)\cdot 2\Big\lfloor\frac{\mu'}{8}\Big\rfloor
-  \quad\text{and}\quad
-  2r\,e\,k_- - v\,r(r+1) \le e(e-1)\cdot 2\Big\lfloor\frac{\mu'}{8}\Big\rfloor \quad (r\in\mathbb{Z}).
-\]
+Let $D$ be a signed difference set with parameters $(v,k,\lambda)$, let $\mu' = v-2s+\lambda$, and let $E$ be a
+subgroup of $G$ of order $e$ with $2x = 0$ for all $x\in E$. Then
+\begin{equation}\label{eq:comp1}
+  k_-(k_--1)\le (v-e)\Big\lfloor\frac{\mu'}{4}\Big\rfloor + 2(e-1)\Big\lfloor\frac{\mu'}{8}\Big\rfloor
+\end{equation}
+and, for every integer $r$,
+\begin{equation}\label{eq:comp2}
+  2r\,e\,k_- - v\,r(r+1) \le 2e(e-1)\Big\lfloor\frac{\mu'}{8}\Big\rfloor .
+\end{equation}
 \end{theorem}
 
 \begin{proof}
-The function $X = 1-D$ takes the value $0$ on the plus points, $1$ on the zeros and $2$ on the minus points, and
-$\sum_x X(x)X(x+g) = v-2s+\lambda = \mu'$ for $g\neq0$. Expanding by the values, $\mu'$ is a sum of nonnegative pair
-counts in which the minus--minus pairs carry weight $4$, so $4c_-(g)\le\mu'$. If $2g=0$, the minus pairs at
-difference $g$ come in pairs $\{x,x+g\}$ counted twice, so $c_-(g)$ is even and $c_-(g)\le 2\lfloor\mu'/8\rfloor$. Since
-$\sum_{g\neq0}c_-(g) = k_-(k_--1)$, the first inequality follows by splitting the sum into $g\notin E$ and
-$g\in E\setminus\{0\}$. For the second, let $f_y$ be the number of minus points in $y+E$. Counting pairs of minus points
-with difference in $E$ gives $e\sum_{g\in E}c_-(g) = \sum_{y\in G}f_y^2$, and $\sum_y f_y = ek_-$. From
-$(f_y-r)(f_y-r-1)\ge0$ we get $\sum_y f_y^2\ge (2r+1)ek_- - vr(r+1)$; with $c_-(0) = k_-$ and the bound on $E\setminus\{0\}$
-this is the second inequality.
+For $g\in G$ let $c_-(g)$ be the number of $x$ such that $x$ and $x+g$ are minus points. The coefficients of
+$X = G-D$ are $1-D(x)\in\{0,1,2\}$, and they are $2$ exactly at the minus points. By~\eqref{eq:complement}, for
+$g\neq0$,
+\[
+  \sum_x X(x)X(x+g) = \mu' ,
+\]
+where every term is nonnegative and exactly $c_-(g)$ terms are equal to $4$. Hence $4c_-(g)\le\mu'$, that is,
+$c_-(g)\le\lfloor\mu'/4\rfloor$. If $2g = 0$, then $x\mapsto x+g$ pairs up the $x$ counted by $c_-(g)$, so $c_-(g)$ is
+even and $c_-(g)\le2\lfloor\mu'/8\rfloor$.
+Since $\sum_{g\neq0}c_-(g) = k_-(k_--1)$, splitting this sum into $g\notin E$ and $g\in E\setminus\{0\}$
+gives~\eqref{eq:comp1}.
+
+For~\eqref{eq:comp2}, let $f_y$ be the number of minus points in $y+E$, so that
+$\sum_{y\in G}f_y = e\,k_-$. Since $f_y-r$ is an integer, $(f_y-r)(f_y-r-1)\ge0$, that is,
+$f_y^2\ge(2r+1)f_y-r(r+1)$. Counting the pairs of minus points with difference in $E$ in two ways therefore gives
+\[
+  e\sum_{g\in E}c_-(g) = \sum_{y\in G}f_y^2 \ge (2r+1)\,e\,k_- - v\,r(r+1) .
+\]
+On the other side, $c_-(0) = k_-$ and $c_-(g)\le2\lfloor\mu'/8\rfloor$ for $g\in E\setminus\{0\}$, which
+gives~\eqref{eq:comp2}.
 \end{proof}
 
-The bounds hold for both signs of $s$; they bite when $s>0$ is large, so that $\mu'$ is small
-(Section~\ref{sec:carryover}). We found no earlier statement of them. The nonexistence of $\mathrm{CW}(88,81)$ by Arasu,
-Bayes and Nabavi~\cite[Thm.~3.4]{abn}, the nearest counting argument we know, contracts to $\mathbb{Z}_{44}$ and counts how
-the zeros pair up under the multiplier orbits; it does not use $1-D$. Theorem~\ref{thm:complement} settles
-\lrows{ComplementRows} cases; one further parameter set needs a longer count of the same kind
-(Theorem~\ref{thm:twotorsion} in Appendix~\ref{app:technical}).
+The theorem does not assume $s\ge0$, and it is strong when $s>0$ is large, so that $\mu'$ is small. A related
+counting argument is the proof of Arasu, Bayes and Nabavi~\cite[Thm.~3.4]{abn} that there is no
+$\mathrm{CW}(88,81)$: it contracts to $\mathbb{Z}_{44}$ and counts how the zeros pair up under the multiplier orbits,
+and it does not use $G-D$.
 
 \begin{example}\label{ex:complement}
-There is no signed difference set with parameters $(9,8,1)$ in $\mathbb{Z}_3^2$: $s^2 = 16$; for $s = 4$ we get $k_- = 2$ and
-$\mu' = 2$, and the first bound with $E = 0$ reads $2\le 0$. This is the smallest case that only
-Theorem~\ref{thm:complement} excludes among the criteria of Table~\ref{tab:reach}; Lean settles it by a direct check;
-\cite[Thm.~3.1]{proofxiv-a} gives another proof, through the subgroups of order~$3$, with a Lean check. The case was
-settled first, by exhaustive search, in Masselot's census of the open cases of order at most $36$~\cite{masselot}. The
-smallest case whose Lean certificate is the bound is $(54,52,16)$ in $\mathbb{Z}_3\times\mathbb{Z}_{18}$ and in
-$\mathbb{Z}_3^2\times\mathbb{Z}_6$: $s = 30$, $k_- = 11$, $\mu' = 10$, and $110\le 53\cdot 2$ fails.
+There is no signed difference set with parameters $(9,8,1)$ in $\mathbb{Z}_3^2$. Here $s^2 = 16$, and we may take
+$s = 4$. Then $k_- = 2$ and $\mu' = 2$, so that~\eqref{eq:comp1} with $E = 0$ reads $2\le0$. In the same way there is
+none with parameters $(54,52,16)$ in $\mathbb{Z}_3\times\mathbb{Z}_{18}$ or in $\mathbb{Z}_3^2\times\mathbb{Z}_6$: for
+$s = 30$ we get $k_- = 11$ and $\mu' = 10$, and~\eqref{eq:comp1} reads $110\le 53\cdot2$.
 \end{example}
 
-\subsection*{The reach of the counting conditions}
+\subsection{Signed difference sets with one zero}\label{sec:onezero}
 
-Table~\ref{tab:reach} lists the two criteria of this section and, below them, the special criteria of this
-family, which are in Appendix~\ref{app:technical}: the planar zero sets of Theorem~\ref{thm:planar}; the case $k = v-1$,
-where the minus set is a partial difference set (Theorem~\ref{thm:pdsconverse}, Corollary~\ref{cor:fullweight} and
-Proposition~\ref{prop:exp27}); and the parameters $(256,246,182)$ (Theorem~\ref{thm:twotorsion}).
+\begin{proposition}[after Delsarte, Goethals and Seidel, and Arasu, Jungnickel, Ma and Pott]\label{res:onezero} % C107
+Let $D$ be a signed difference set with parameters $(v,v-1,\lambda)$ such that $n = v-1-\lambda$ is positive and
+$n\equiv1\pmod4$. Then $s = 0$, or $n = m^2$ for an integer $m$ that divides $s$.
+\end{proposition}
+
+\begin{proof}
+Such a $D$ has one zero, and for $n\equiv1\pmod4$ it is symmetric up to a translate~\cite[Thm.~2.1 and \S2, remark~(ii)]{dgs71}, so we may assume
+$D(0) = 0$ and $D^{(-1)} = D$. Its minus points then form a partial difference set~\cite{ajmp}, whose eigenvalues have
+integral multiplicities. In terms of $D$, every $\chi(D)$ is real, so $\chi(D) = \pm\sqrt n$ for $\chi\neq\chi_0$
+by~\eqref{eq:sdschar}. If $m_\pm$ is the number of $\chi\neq\chi_0$ with $\chi(D) = \pm\sqrt n$, then Fourier
+inversion at $0$ gives
+\[
+  s+(m_+-m_-)\sqrt n = \sum_\chi\chi(D) = v\,D(0) = 0 .
+\]
+If $s\neq0$, then $\sqrt n$ is rational, hence an integer $m$, and $m$ divides $s$.
+\end{proof}
+
+Further criteria of this kind are in Appendix~\ref{app:technical}: for the equality case of
+Corollary~\ref{rem:parity} (Theorem~\ref{thm:planar}), for $k = v-1$ (Theorem~\ref{thm:pdsconverse},
+Corollary~\ref{cor:fullweight}, Proposition~\ref{prop:exp27}) and for the parameters $(256,246,182)$
+(Theorem~\ref{thm:twotorsion}).

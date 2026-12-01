@@ -143,17 +143,9 @@ decides cases.
 \subsubsection*{Corrections}\label{sec:corrections}
 Published results settle \correctionsOpen{} cases that version~1.2 of~\cite{gordon-db} lists as open
 (Table~\ref{tab:corrections}): \correctionsConstr{} by constructions of Gordon~\cite{gordon} and of He, Chen and
-Ge~\cite{hcg}, for each of which Lean checks a set, and \correctionsRule{} by the following result, whose Lean proof is
-ours.
+Ge~\cite{hcg}, for each of which Lean checks a set, and \correctionsRule{} by Proposition~\ref{res:onezero}.
 
-\begin{result}[Delsarte, Goethals and Seidel~{\cite[Thm.~2.1 and \S2, remark~(ii)]{dgs71}}; Arasu, Jungnickel, Ma and Pott~{\cite{ajmp}}]\label{res:onezero} % C107
-Let $D$ be a signed difference set with parameters $(v,v-1,\lambda)$ such that $n = v-1-\lambda$ is positive and
-$n\equiv1\pmod4$. Then $\sum_xD(x) = 0$, or $n = m^2$ for an integer $m$ that divides $\sum_xD(x)$.
-\end{result}
-
-Such a $D$ has one zero; for $n\equiv1\pmod4$ it is symmetric up to a translate~\cite{dgs71}, its minus points form a
-partial difference set~\cite{ajmp}, and the integrality of the eigenvalue multiplicities gives the conclusion
-(\lean{IsSDS.sum\_eq\_zero\_or}). In the other direction, \correctionsOther{} case listed in version~1.2 as having a
+In the other direction, \correctionsOther{} case listed in version~1.2 as having a
 set, $(475,241,120)$ in $\mathbb{Z}_{475}$, has none (\lean{Tests.n63320\_not\_hasSDS}); version~2.0 corrects it. Of these corrections,
 Gordon's version~2.0 already records \correctionsVtwoDecided{}, the two cases in $\mathbb{Z}_3^3$ and $(475,241,120)$
 in $\mathbb{Z}_5\times\mathbb{Z}_{95}$; the other \correctionsStillOpen{} are still listed as open. The corrections for
@@ -175,7 +167,7 @@ $(421,316,25)$, cyclic & a set: quartic residue classes~\cite[Prop.~5.5(2)]{hcg}
 $(243,82,1)$ in $\mathbb{Z}_3^5$ & \raggedright a set: \cite[Thm.~4.1]{hcg} at $m = 2$ with $x_1 = 0$ (the printed
 Example~4.2 is not a signed set)\tabularnewline
 \raggedright $(243,242,49)$ in $\mathbb{Z}_3^5$; $(244,243,74)$ in $\mathbb{Z}_2\times\mathbb{Z}_{122}$ and in
-$\mathbb{Z}_{244}$ & no set: Result~\ref{res:onezero}\tabularnewline
+$\mathbb{Z}_{244}$ & no set: Proposition~\ref{res:onezero}\tabularnewline
 \bottomrule
 \end{tabular}
 \end{table}
