@@ -1,9 +1,10 @@
 # State
 
-**Running (2026-12-01 01:20).** Only the WP3 records cleanup (one agent, started 2026-12-01 ~01:15; log
-`papers/P2/drafts/wp3-log.md`). No Lean build, no experiment. Leftover: a Python process (PID 14996, started 2026-11-23 18:08)
-runs `scratch/w19/q2/exists_ctl.py` (Q2's negative control; its output `exists_ctl.out` last written 2026-11-23 19:58), not
-stopped.
+**Focus (2026-12-01).** P2 from draft to release. Every remaining step, its order, dependencies and status: `papers/P2/roadmap.md`; the decisions behind each item: `papers/P2/drafts/completeness-decisions.md`.
+
+**Running (2026-12-01, day).** Seven agents (roadmap section 1): A §10 Formalization (Fable); C credit and bibliography checks; Johnson's 232 sets in Lean (low priority, one build at a time); PDS lookup; Gordon's family source and the E6 credit; McFarland's M-function form, paper proof (Fable); the overnight plan table (`papers/P2/drafts/overnight-plan.md`). The user is using the PC: no heavy builds by day. Leftover: a Python process (PID 14996, started 2026-11-23) runs `scratch/w19/q2/exists_ctl.py`, not stopped.
+
+**Older notes below** (2026-11-19 to 11-30) are history; the roadmap supersedes their plans.
 
 **Resumed (the user, 2026-11-20 12:20)** after a pause from 2026-11-19 23:13 (lat's runner kept retrying until 06:21; the watchdog killed each build, nothing changed). Heartbeat cron 21959921 hourly at :23 (session-only).
 

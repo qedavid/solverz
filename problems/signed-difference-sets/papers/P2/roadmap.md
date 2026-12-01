@@ -1,0 +1,88 @@
+# P2 roadmap: from draft to release
+
+Every remaining step to release, in order, with its dependencies and status. The decisions behind each item are in
+`drafts/completeness-decisions.md` (WP1–WP5), the paper's rules and section plans in `frame.md`, the merged work list
+in `drafts/completeness.md`. Tick an item when it is committed; add the commit.
+
+Status: `[ ]` open · `[~]` running · `[x]` done.
+
+## 1. Running now (started 2026-12-01)
+
+- [~] A: §10 Formalization (C9), Fable. Output `sections/method.tex` or `formalization.tex`, log `drafts/c9-log.md`.
+- [~] C: credit and bibliography checks, Opus. Log `drafts/credit-checks-log.md`; the user may need to fetch the
+  unread sources (DOIs in the log).
+- [~] Johnson's 232 sets in Lean (D3), Opus, low priority. `lean/SignedDifferenceSets/JohnsonSets/`,
+  `data/census/johnson_certified.tsv`; the root build may move to the night.
+- [~] PDS lookup for the 49 thm:pds targets (WP2.9), Opus. `scratch/pds-lookup/report.md`.
+- [~] Gordon's source for the O35/O36 family and the E6 credit (WP1.8, WP1.11), Opus. `scratch/lit-checks/report.md`.
+- [~] McFarland's M-function form for SDS, paper proof (WP2.8), Fable. `scratch/mcfarland-m/proof.md`; a refuter after.
+- [~] Overnight plan table, Opus. `drafts/overnight-plan.md`.
+
+Each result is handled when it arrives: recorded (review, claim, experiment), committed, its paper consequence noted
+below.
+
+## 2. Writing that is not overnight work
+
+- [ ] B1 (after A): appendices (C10) with the WP1 appendix items: App. A rerun (`appendix.py`: res:onezero, C42, C45,
+  C52, C86's place); App. B: C42 Proposition, C45 Example, C7 integer sentence, C86 sentence, C63 label, rem:sc2 (if
+  the Lean matches), (27,14,5) credit, `moved-to-appB.tex` merged; App. C: Baumert's method, contraction then lift,
+  the searches on open cases with labels, the twins' program (E24); App. D stays. Sieve labels for C42's 52 and C45's 2
+  cases.
+- [ ] B2 (after B1): main-text WP1 edits: §2 fold remark and (9,8,−1) sentence; §4 Christian–Shader credit; §5
+  slice-lemma wording; §6 Hall sentence (WP4.4), McFarland sentence (WP1.16), pointer to Baumert; §8 E6 method clause;
+  §9.2 closing F15 sentence; §9.4 frontier sentence and negative-result clauses; §9.5 partial-scan clause, RDS(469)
+  sentence; §11 Lander fixes, one-minus-sign sentence; the small-fixes batch with the Wilbrink refuter pass (WP1.21);
+  the v = 343 twins clause in rem:c7c49.
+- [ ] Waiting on a check: O35/O36 family remark (lit-checks), E6 beyond-table sentence (lit-checks), WP1.10 PDS
+  sentence (PDS lookup), N51446/N53236 labels (re-run, WP1.20), DDG sentence (WP4.10b), Theorem A remark (orbit tests,
+  WP2.4).
+- [ ] Unread sources: the user fetches what C lists; the sentences are confirmed or fixed after.
+
+## 3. Nights
+
+- [ ] Before each night: pick that night's items from `drafts/overnight-plan.md` with the user; the rest waits.
+- The list (decisions in `drafts/completeness-decisions.md`): WP2.2 builds (27 + 5 fixes), WP2.3 line tomography on
+  Z_p², WP2.4 Theorem A orbit tests, WP2.5 E-pattern theorem, WP2.6 ramified Turyn lemma, WP2.7 C112 in Lean
+  (multi-night), WP2.8 McFarland in Lean, WP2.9 PDS builds, WP2.10a/b (C34, C58, C41; C78 G2, C57, C50, C54),
+  WP2.11 doubling targets and N24175, WP2.12 C88 bundle and C71 count, WP4.8 4ndrxxs compile, WP4.10b DDG check,
+  WP1.20 re-run, Lander test (maybe), Johnson root build if not done.
+
+## 4. Fold in the results
+
+- [ ] Per result: claim/experiment/review recorded; new settled cases proposed as Solutions (the user approves);
+  credits; the paper consequence applied (statement, remark, count).
+- [ ] New baseline tag (`signed-difference-sets/p2-baseline-5` or later); every number regenerated (`latexmk`);
+  `build/main.pdf` rebuilt; frame.md's stale numbers fixed.
+
+## 5. Introduction and abstract (C11), last
+
+- [ ] Final numbers and framing ("settled in Lean by us; earlier public answers exist for part", \oursFirst, tab:state);
+  prior-work paragraph naming Gordon 2022, He–Wu, Masselot, Gokanakonda, ProofXiv A/B, Johnson, 4ndrxxs; the
+  contribution list checked against the credits (rule P not ours first; hyperoval families Gokanakonda's); Figure open
+  and the family table moved in, `moved-from-s2.tex` deleted; sec:tables alias removed; organization paragraph; the AI
+  statement; the date.
+
+## 6. Refuter checks
+
+- [ ] One refuter round per section or group of sections: each numbered statement against its Lean theorem, each
+  number against its data file, each credit against its source; the pre-refuter notes in frame.md per section.
+- [ ] Fixes; recorded as Reviews; `_papers.md` status `draft` → `checked`.
+
+## 7. Approval
+
+- [ ] The user approves; `P2-v1.pdf` committed, tag `signed-difference-sets/P2-v1`; `_papers.md` status `approved`.
+
+## 8. Release (the user decides each)
+
+- [ ] Venue: arXiv first, which journal (revision decision 45).
+- [ ] Zenodo archive (code, Lean, data at the tag) with a DOI; cite it in §10.
+- [ ] Contacts with the preprint: Gordon (co-author question, the 14 corrections still open in v2.0, the v1.2 stored-set
+  confirmation, the RDS(469) and cross-table results), Johnson, Masselot, Gokanakonda.
+- [ ] Push and merge into main.
+
+## Outside P2
+
+- Follow-up (P3 candidates): C62's 249 cases, C68, C74, C79, C84, C76 at p = 2, 3, the one-minus-sign structure, the
+  Lander link if the test shows a route, NL family in Lean, Theorem A's Lean lemma if not done for P2.
+- Main-folder maintenance: the RAM watchdog into the repo's tools; the refuter agent's rule "paper texts stay in
+  scratch".
