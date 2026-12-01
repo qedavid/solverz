@@ -9,7 +9,7 @@
 
 **Outcome.** (`run.out`; per run `examples.tsv`)
 - Exact: ex:complement (9,8,1) in Z₃²; ex:halving (72,48,12) in Z₇₂; ex:cube (81,20,1) in Z₃⁴; ex:inertia (all 58 cases C56 excludes have another criterion; it excludes none of the 103 newer cases).
-- False: ex:parity, (11,9,4) is also excluded by Rule Q with signs (C91S); the smallest case only the parity bound excludes is (43,37,2) in Z₄₃ (N252). ex:ruleP, (35,15,1) is also excluded by C91S and rule T; N160, N264, N265, N840 are excluded by Q2; N785, N789, N839, N851 undecided (Q2 needs about 5 GB each: night item). ex:ruleR, (69,64,25) is also excluded by C91S.
+- False: ex:parity, (11,9,4) is also excluded by Rule Q with signs (C91S); the smallest case only the parity bound excludes is (43,37,2) in Z₄₃ (N252). ex:ruleP, (35,15,1) is also excluded by C91S and rule T; N160, N264, N265, N840 are excluded by Q2; N789 excluded by Q2 too (night run); N785, N839, N851 Q2 undecided (over a 6.5 GB cap). ex:ruleR, (69,64,25) is also excluded by C91S.
 - ex:sylow: as "smallest case part 1 (odd p) excludes" false, (90,85,4) in Z₃ × Z₃₀ is smaller; as "smallest case only part 1 excludes" (275,126,1) holds for every rule but rule T, whose search hits its 2M-node cap on all six v = 275 cases in Z₅ × Z₅₅; the first case decided by every rule is (297,249,6) in Z₃ × Z₉₉.
 **Data.** `validate.tsv`, `validate.out`, `tasks.tsv`, `examples.tsv`, `run.out`.
 
@@ -20,5 +20,5 @@ A rule's verdict on a case comes from E26's matrix when the scan decided it ther
 ## Limits
 
 - Node caps: rule T stays undecided on the v = 275 cases of ex:sylow (and N2295, N160 in the candidate lists).
-- RAM: Q2 on N785, N789, N839, N851 (about 5 GB each) not run; ex:ruleP's replacement waits on them (night).
+- RAM: Q2 on N785, N789, N839, N851, night of 2026-12-01 (`night_q2.tsv`; `../E26/pool.py`, one at a time, 3,600 s and 6.5 GB cap, started only with ≥ 11 GB available): **N789 (65,49,23) killed by Q2** (C73 mode, p = 13, after 501 s, peak 4.4 GB), so it is not an only-rule-P case; N785 (65,36,10), N839 (68,21,4) and N851 (68,55,38) went over the 6.5 GB cap (after 454, 330 and 653 s): Q2 undecided there. ex:ruleP's replacement candidates are N785, N839, N851, only rule P among the decided rules, Q2 open.
 - Only the criteria of Table reach with a decider; ex:ruleR's own rules R and W have no decider and are not counted.

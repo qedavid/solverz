@@ -1,0 +1,33 @@
+cases exactly one criterion kills in the matrix: 15140
+runs: 25634 {'ERR': 327, 'K': 4550, 'TIMEOUT': 526, '-': 15886, 'RAM': 28, 'SKIP': 4317}
+KILLs by rule: {'C91Q2': 20, 'RuleT': 2769, 'C91S': 1761}
+cases with a second criterion now: 4550
+only one criterion still: 10590 (of them with an undecided or missing run: 6470)
+per criterion: only-it before -> after (after counts the cases still with one criterion, undecided incl.)
+  C91	4314 -> 4229
+  C20	3943 -> 2573
+  C39	2000 -> 1013
+  C59	1189 -> 571
+  C46	885 -> 288
+  C8	499 -> 295
+  C26half	467 -> 42
+  C69	410 -> 371
+  RuleT	305 -> 304
+  C48	284 -> 171
+  C7	199 -> 148
+  C23	126 -> 91
+  C96	119 -> 119
+  C33	80 -> 77
+  C64	75 -> 75
+  C22	64 -> 59
+  C35	55 -> 49
+  C89	28 -> 28
+  C93	22 -> 22
+  C72	22 -> 19
+  C76	16 -> 10
+  C70	14 -> 14
+  C21	9 -> 8
+  C29	6 -> 5
+  C49	4 -> 4
+  C60	3 -> 3
+  C44	2 -> 2

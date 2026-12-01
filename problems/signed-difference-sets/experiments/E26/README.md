@@ -40,3 +40,27 @@ RAM cap (4–6 GB, at most 2–3 Q2 processes on 32 GB). The useful restriction:
 that exactly one criterion excludes in the matrix (the only-it counts and the examples), with a 60 s cap per case:
 about 15,140 × 2 × 5 s ≈ 40 process-hours, one night at 4 processes; cases over the cap are listed, not counted. Add
 E28's `gaps` (about 1,000 runs on the `exists` cases) and E27's four Q2 cases.
+
+## Completion run (night of 2026-12-01, still running at the last update)
+
+**What.** The stopped rules and Q2 on the 15,140 `none` cases that exactly one criterion excludes in the matrix
+(criteria grouped as in E27: C22/C22two, C72/C72two, C91L0/C91S/C91Q2, RuleT/RuleT79, C26half/C26halfOrb each one
+criterion), to find which of them have a second criterion. Per case only the unknown rules of the *other* criteria
+run (beyond the rule's prefix, or undecided there; Q2 everywhere), cheap rules first; a run is skipped once another
+criterion kills the case. At most 23,703 cheap runs (RuleT 14,226, RuleT79 8,775, C26halfOrb 702), 9,571 C91S, 10,826 Q2.
+**Command.** `python complete.py plan <queue dir>` (task files for `pool.py`), `python pool.py <queue dir>`,
+`python complete.py summary` → `complete/summary.tsv` (per case), `complete/summary.out` (counts).
+`pool.py`: persistent workers at below-normal priority; 60 s per run; RAM cap per rule (cheap 1 GB, C91S 2 GB, Q2 2 GB:
+within 60 s Q2 stayed under 0.5 GB on E28's runs), a run over its cap killed (`RAM`/`TIMEOUT`: undecided); a run
+starts only with its cap + 6 GB available (+ 4 GB from 13:31); at most 3 workers, at most 2 on Q2. Also used for
+E27's and E28's night runs.
+**Interim outcome (14:50, `complete/summary.out`).** 25,628 runs; KILLs: RuleT 2,769, C91S 1,759, Q2 20 (none on a
+case with a set: E28's `gaps`). **4,548 of the 15,140 cases now have a second criterion**; 10,592 still have one
+(6,472 of them with an undecided or not yet run rule). Only-it per criterion, matrix → now (upper bounds while runs
+remain): C91 4,314 → 4,229, C20 3,943 → 2,790, C39 2,000 → 1,209, C59 1,189 → 663, C46 885 → 391, C8 499 → 316,
+C26half 467 → 98, C69 410 → 384, C48 284 → 189, C7 199 → 153, C23 126 → 98; the full list in `summary.out`.
+**Reach.** Unchanged in `reach.tsv` and `data/reach.tsv`: their reach and "Only it" count complete scans only
+(`curate_reach.py`, `sieve.py`), and RuleT, RuleT79, C91S, C26halfOrb stay prefix scans (the completion runs them only on
+the 15,140, and stops a case at its second criterion). `curate_reach.py`, `overview.py`, `census.py` re-run 2026-12-01:
+no change. The completion's counts are the ones the examples and only-it sentences need (criteria of Table reach,
+all deciders).

@@ -253,16 +253,16 @@ N23766	SDS(297,201,38,[3,99])	E	E	I25: I25 lattice: R57/exact_*.out: exact NONE
 N23767	SDS(297,201,38,[297])	E	E	I25: I25 lattice: R57/exact_*.out: exact NONE
 N23910	SDS(297,284,5,[3,99])	E	E	ant: A1: R54/checked.tsv: row none (exact lists, own search); check: parallel 4-ant: R54/checked.tsv: row none (exact lists, own search)
 N24175	SDS(300,55,6,[5,60])	E	E	check: parallel 5-search: E32/main_A.tsv: NONE (Lat5, exact; validated, no Review); search: I1a/b: E32/main_A.tsv: NONE (Lat5, exact; validated, no Review)
-N24870	SDS(304,208,12,[2,152])	E	N	structure: S1: R58's own join decided it, on lists built by floating-point enumeration, not redone exactly on this row (channel lists by join.py)
+N24870	SDS(304,208,12,[2,152])	E	E	structure: S1: E34/compare.tsv: the lists equal the exact lists; R58's own join on them
 N24871	SDS(304,208,12,[4,76])	E	N	structure: S1: R58's independent join was cut at 600 s on this row; only the same code reproduced it
-N24895	SDS(304,222,26,[2,152])	E	N	structure: S1: R58's own join decided it, on lists built by floating-point enumeration, not redone exactly on this row (channel lists by join.py)
+N24895	SDS(304,222,26,[2,152])	E	E	structure: S1: E34/compare.tsv: the lists equal the exact lists; R58's own join on them
 N24896	SDS(304,222,26,[4,76])	E	E	structure: S1: E34/compare.tsv: the lists equal the exact lists; R58's own join on them
 N24954	SDS(304,258,62,[2,2,76])	E	N	structure: S1: R58's independent join was cut at 600 s on this row; only the same code reproduced it
-N24955	SDS(304,258,62,[2,152])	E	N	structure: S1: R58's own join decided it, on lists built by floating-point enumeration, not redone exactly on this row (channel lists by join.py)
+N24955	SDS(304,258,62,[2,152])	E	E	structure: S1: E34/compare.tsv: the lists equal the exact lists; R58's own join on them
 N24956	SDS(304,258,62,[4,76])	E	E	structure: S1: E34/compare.tsv: the lists equal the exact lists; R58's own join on them
 N24998	SDS(304,286,90,[2,2,2,38])	E	E	check: parallel 3-join: R53/checked.tsv (exact Rust join): none (join empty (levels)); join: join empty: R53/checked.tsv (exact Rust join): none (join empty (levels))
 N24999	SDS(304,286,90,[2,2,76])	E	E	check: parallel 3-join: R53/checked.tsv (exact Rust join): none (partial join empty (levels)); join: partial join empty: R53/checked.tsv (exact Rust join): none (partial join empty (levels))
-N25000	SDS(304,286,90,[2,152])	E	N	structure: S1: R58's own join decided it, on lists built by floating-point enumeration, not redone exactly on this row (channel lists by join.py)
+N25000	SDS(304,286,90,[2,152])	E	E	structure: S1: E34/compare.tsv: the lists equal the exact lists; R58's own join on them
 N25001	SDS(304,286,90,[4,76])	E	E	structure: S1: E34/compare.tsv: the lists equal the exact lists; R58's own join on them
 N25197	SDS(306,186,42,[3,102])	E	E	check: parallel 3-join: R53/checked.tsv (exact Rust join): none (join empty (levels)); join: join empty: R53/checked.tsv (exact Rust join): none (join empty (levels))
 N25447	SDS(308,68,4,[2,154])	E	E	check: parallel 3-join: R53/checked.tsv (exact Rust join): none (join empty); join: join empty: R53/checked.tsv (exact Rust join): none (join empty)
@@ -353,7 +353,7 @@ N34232	SDS(352,324,180,[4,88])	E	E	check: parallel 3-join: R53/checked.tsv (exac
 N34250	SDS(352,334,10,[2,2,88])	E	E	check: parallel 3-join: R53/checked.tsv (exact Rust join): none (partial join empty (levels)); join: partial join empty: R53/checked.tsv (exact Rust join): none (partial join empty (levels))
 N34253	SDS(352,334,10,[4,88])	E	E	check: parallel 3-join: R53/checked.tsv (exact Rust join): none (partial join empty (levels)); join: partial join empty: R53/checked.tsv (exact Rust join): none (partial join empty (levels))
 N34298	SDS(353,132,1,[353])	E	E	check: parallel 5-search: E32/main_A.tsv: NONE (Lat5, exact; validated, no Review); search: I1a/b: E32/main_A.tsv: NONE (Lat5, exact; validated, no Review)
-N35235	SDS(360,99,18,[3,120])	E	N	structure: S1: R58's own join decided it, on lists built by floating-point enumeration, not redone exactly on this row (channel lists by join.py)
+N35235	SDS(360,99,18,[3,120])	E	E	structure: S1: E34/compare.tsv: the lists equal the exact lists; R58's own join on them
 N35348	SDS(360,216,20,[2,180])	E	E	check: parallel 5-search: E32/main_A.tsv: NONE (Lat5, exact; validated, no Review); check: parallel 5-search: E32/main_A.tsv: NONE (Lat5, exact; validated, no Review); search: I1c: E32/main_A.tsv: NONE (Lat5, exact; validated, no Review)
 N35351	SDS(360,216,20,[360])	E	E	check: parallel 5-search: E32/main_A.tsv: NONE (Lat5, exact; validated, no Review); search: I1c: E32/main_A.tsv: NONE (Lat5, exact; validated, no Review)
 N35352	SDS(360,220,24,[2,2,90])	E	E	ant: A1: R54/checked.tsv: row none (exact lists, own search); check: parallel 4-ant: R54/checked.tsv: row none (exact lists, own search); check: parallel 5-search: E32/main_A.tsv: NONE (Lat5, exact; validated, no Review); search: I1c: E32/main_A.tsv: NONE (Lat5, exact; validated, no Review)

@@ -253,3 +253,37 @@ only with free RAM >= its peak + 4 GB (the user is away); one heavy build at a t
   their build needs no Mathlib compile. Prepared: `scratch/night1/4n/build4n.py` (module-at-a-time scheduler, imports
   first, ≤ 3 jobs, RAM gate peak + 4 GB, watchdog at 4 GB, below normal) and `scratch/night1/4n/Cases4n.lean` (our 21
   rows, each `¬ ∃ f : <our group> → ℤ, IsSDS k λ f` from their `norm_cofactor_through_thirty`). Runs after the heavy lane.
+- **Axioms batch 1 (14:03–14:05, 1 min 50 s, not 7.5 min):** all 10 depend only on [propext, Classical.choice,
+  Quot.sound]: O530/O531/O532 `hasSDS`, JoinCosetRows `n51446_not_hasSDS`, `n60368_not_hasSDS`, KleinJoinRows
+  `n23549`, `n23550`, `n23579`, `n23580`, `n3985_not_hasSDS` (`scratch/night1/ax_batch1.out`).
+- **Newly settled (none), pending the user, instances.csv untouched:** N51446 SDS(429,357,249) `JoinCosetRows.Part36`;
+  N60368 SDS(462,297,72) `JoinCosetRows.Part37`; N23549 SDS(296,256,60,[2,2,74]) and N23579 SDS(296,284,88,[2,2,74])
+  `KleinJoinRows.Part05`; N3985 SDS(132,108,8,[2,66]) `KleinJoinRows.Part16`. (N23550, N23580 in Part05 are already
+  `none`: a second proof.) O530–O532: beyond the table, no case.
+- **Root build --wfail, about 14:16: passes** (`lake build --wfail SignedDifferenceSets`: "Build completed successfully
+  (12155 jobs)", nothing left to build; the root with the 7 new imports had been built at 14:05 by Johnson's lane).
+  Note for the commit: 4b711658 committed the root with these imports, but `KleinJoinRows/Part16.lean` (untracked),
+  `Part05.lean` and `solver/kleinjoinrows.py` (modified) are not committed yet.
+- **4ndrxxs build running since 14:11** (`scratch/night1/4n/out/`, log `build4n.log`, per-module logs). Lake 4.36
+  warns on every non-`module` file importing Mathlib ("designed for use with the module system; consider adding
+  `module`"), which fails `--wfail` on their unmodified files. So the scheduler builds without `--wfail` and fails a
+  module on any *other* warning (same check as `--wfail` minus that one notice). First modules 14–94 s, ≤ 2.8 GB.
+  The heavy lane (restarted 14:07, N36257 at 8.3 GB = its twin's measured peak) waits for free RAM ≥ 12.3 GB and
+  starts when the 4ndrxxs jobs leave room; the scheduler starts nothing while a heavy-lane job runs.
+- **14:49:** the heavy lane's first slot request (N36257) starved beside the 4ndrxxs jobs, so I stopped it before any build and chained it after the 4ndrxxs build (`scratch/night1/after4n.sh`): 4ndrxxs first (21 cases), then N36257 → Part30 → MFG.
+- **Item 4, E34: done. 35 of 47 EQUAL, 0 DIFFER, 12 undecided** (pass 2, 300 s, on 17: N24870, N24895, N24955,
+  N25000 u = 8 = 5,776 each and N35235 u = 3 = 6,240 now equal). Equal: join 11 of 12, structure 24 of 35. No list
+  differed anywhere. Undecided: N31358, N43586, N43587, N43598, N43599, N49366, N49464, N58764, N58878, N61688, N69161,
+  N69339 (contraction or a u = 2/3/6/12 list not finished in 300 s). `search_trace.py` now accepts E34's EQUAL as the
+  exact trace (structure: "the lists equal the exact lists; R58's own join on them"; join: "...; join.py's join (R53)");
+  `searches.py` and `opencases.py` re-run: **35 cases back to E**; \openSearchExh 565, \openSearchNoProof 500,
+  \openSearchCut 978, \openSearchNever 1,055 (the last two moved with other agents' changes too). Recorded as E34
+  (README, `_experiments.md`); `e-audit.tsv`, `searches.tsv`, `searches.md` regenerated.
+- **Item 1, E26 completion: still running (14:50)** in the pool (pid 14096, 3 workers; it keeps running after this
+  agent stops; `scratch/night1-a3/queue/stop` ends it after the running runs). 25,634 runs done of at most 44,100;
+  **4,550 of the 15,140 cases have a second criterion now** (RuleT 2,769, C91S 1,761, Q2 20); left: about 1,300 RuleT,
+  1,300 RuleT79, 702 C26halfOrb, 4,400 C91S, most of the 10,826 Q2 (many will be skipped). Interim only-it counts and
+  the method in E26's README (section "Completion run"); `python experiments/E26/complete.py summary` refreshes them.
+  data/reach.tsv regenerated (analyze.py, curate_reach.py) with **no change**: its reach and Only-it count complete
+  scans only, and the four stopped rules stay prefix scans; overview.py and census.py re-run.
+- **Queued:** Q2 on N785 with a 9 GB cap (starts only with ≥ 13 GB available).

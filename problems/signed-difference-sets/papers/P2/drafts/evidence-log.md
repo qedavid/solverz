@@ -275,3 +275,7 @@ of unions): `python experiments/E30/run_all.py 1` resumes both (night, < 50 MB R
 - 1d: classification above; new experiments E26-E33.
 - Executor note: `newrules.py` now registers C91Q2, so `rules_open.py` or `run.py` without rule names would also run Q2
   (RAM: give it a per-case cap first).
+
+Addendum (after the report): E30's C4^3 DFS finished at 05:24 (run started by another session, scratch/agent4/lowrun.py):
+0 PDS, 56,202,132 nodes, equal to R101. That session is also running bf.py on C2 x C4 x C8 (out/bf_2_4_8.out); I left it
+alone. Night item 4 is down to that one run.
