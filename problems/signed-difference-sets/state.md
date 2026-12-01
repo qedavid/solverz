@@ -2,7 +2,7 @@
 
 **Focus (2026-12-01).** P2 from draft to release. Every remaining step, its order, dependencies and status: `papers/P2/roadmap.md`; the decisions behind each item: `papers/P2/drafts/completeness-decisions.md`.
 
-**Running (2026-12-01, day).** Seven agents (roadmap section 1): A §10 Formalization (Fable); C credit and bibliography checks; Johnson's 232 sets in Lean (low priority, one build at a time); PDS lookup; Gordon's family source and the E6 credit; McFarland's M-function form, paper proof (Fable); the overnight plan table (`papers/P2/drafts/overnight-plan.md`). The user is using the PC: no heavy builds by day. The leftover process 14996 (`scratch/w19/q2/exists_ctl.py`, since 2026-11-23) was stopped on 2026-12-01 (the user).
+**Running (2026-12-01, evening).** Johnson's 232 sets in Lean (one agent, a lean build in progress). Everything else is committed. Where we are and where tomorrow starts: `papers/P2/roadmap.md` section 0.
 
 **Older notes below** (2026-11-19 to 11-30) are history; the roadmap supersedes their plans.
 

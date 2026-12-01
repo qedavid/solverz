@@ -6,6 +6,15 @@ in `drafts/completeness.md`. Tick an item when it is committed; add the commit.
 
 Status: `[ ]` open · `[~]` running · `[x]` done.
 
+## 0. Where we are (end of 2026-12-01) and where tomorrow starts
+
+- Done today: §9 restructured; §10 written; §11 open problems; appendices A-D (B1); credit and bibliography checks; support audit and its evidence records (E26-E33); records cleanup (WP3); Johnson v1.0 credits; Gordon's stored sets (real v1.2 errors, fixed in v2.0); lit checks (FMX 2016 for the O35/O36 series; E6's four signed sets unknown in print); PDS lookup (N28227 reachable); McFarland's M-form proved on paper (not new); root README on main has a Papers table.
+- `build/main.pdf` (85 pp.) is current up to B1.
+- **For the user to review** (since §9's first version): §9 pp. 40-50, §10 pp. 50-53, §11 pp. 53-54, App. A-C pp. 57-80; small credit changes in §4 (thm:turyn heading, thm:rigid), §5 (4ndrxxs), §6 (Theorem A sentence), §8 (Gokanakonda, prop:exp27, Ebert).
+- **Open decision:** the 47 'float' cases (35 + 12 of the 65 E->N downgrades; float enumeration with 1e-6 slack, judged safe by R53/R58): N now with an exact re-run, or E (529 vs 576).
+- **Next, tomorrow:** fold in the night's results; then B2 (main-text edits: WP1 items, the audit's U items, the evidence log's 15 wording items incl. the four false 'only this criterion' examples, B1's pointer list, the lit-check sentences); then step 4 (baseline).
+- Optional fetches for the user (DOIs in drafts/credit-checks-log.md): FLSS 2014, Davis-Jedwab 1997, Dillon 1985, Arasu-Dillon 1999, Gordon 2022 JACO.
+
 ## 1. Running now (started 2026-12-01)
 
 - [x] A: §10 Formalization (C9), Fable (d6888b63). Output `sections/method.tex` or `formalization.tex`, log `drafts/c9-log.md`.
