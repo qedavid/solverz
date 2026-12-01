@@ -18,6 +18,7 @@ Status: `[ ]` open · `[~]` running · `[x]` done.
 - [x] McFarland's M-function form for SDS, paper proof (WP2.8), Fable (proved on paper, not new, 0 new multipliers; §6 sentence after a refuter pass, no Lean). `scratch/mcfarland-m/proof.md`; a refuter after.
 - [~] Overnight plan table, Opus. `drafts/overnight-plan.md`.
 - [x] Support audit (d6888b63), Opus: every claim in P2 classed L/C/P/X/S/U (Lean, cited, on paper, computed, standard, unsupported); `drafts/support-audit.md`. Its U items get fixed in B2; its P items ranked for Lean join the night list. Re-run briefly after B1/B2.
+- [~] Evidence records (support-audit decisions 1a-1d), Opus: re-audit the 553 E labels; the reach scan as an experiment and the eight 'only this criterion' examples made exact; the four Z110 sets through the test battery; real computations recorded as experiments. Log `drafts/evidence-log.md`; its wording list goes to B2; the full scan of rules T, C91, halving goes to the night list.
 
 Each result is handled when it arrives: recorded (review, claim, experiment), committed, its paper consequence noted
 below.
