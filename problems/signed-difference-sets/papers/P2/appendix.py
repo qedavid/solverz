@@ -57,6 +57,7 @@ CLOSER = {
     "thm:fbound": ["IsSDS.totient_mul_le_of_chain"],
     "thm:kronecker": ["IsSDS.exists_translate_fixed_of_prime"],
     "thm:wilbrink": ["IsSDS.wilbrink_two"],
+    "rem:wilbrinkquot": ["IsSDS.w2q", "IsSDS.w2q_counts"],  # Remark (Wilbrink on a quotient)
     "thm:pds": ["IsPDS.isSDS_minusZero", "IsPDS.hasSDS"],
     # sections 3 and 4
     "thm:parity": ["IsSDS.exists_zeros_of_parity"],

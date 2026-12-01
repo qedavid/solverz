@@ -53,7 +53,7 @@ given case $(v,k,\lambda)$ in $G$, with $n = k-\lambda$: run the tests in this o
   $p$-subgroup (Ma's lemma, halving), or for a quotient that is a $p$-group. The tests are arithmetic on the coset
   sums, at most a short search.
 \item \emph{A prime dividing $n$ once} (Section~\ref{sec:family5}). Here the tests of the previous step say nothing;
-  Wilbrink's theorem and the slice lemma with its rules apply.
+  Wilbrink's theorem and the slice congruences with their consequences apply.
 \item \emph{Field descent and multipliers} (Section~\ref{sec:family6}). Field descent bounds $n$ on a cyclic
   quotient; where $\gcd(v,n) = 1$, or $\gcd(|H|,n) = 1$ on a quotient $H$, a multiplier theorem fixes a translate, and a
   search over the orbits of the multipliers decides. These are the most expensive of the general tests.
@@ -403,7 +403,7 @@ Result~\ref{thm:turyn}, Proposition~\ref{prop:box} and Theorem~\ref{thm:rigid} n
 Result~\ref{thm:selfconjvalue} needs $n$ to be a square; none applies.
 
 \emph{$p$-local tools.} Ma's lemma and the results of Sections~\ref{sec:family4} and~\ref{sec:family5} built on a prime
-dividing both $v$ and $n$ need such a prime; there is none. Wilbrink's theorem (Result~\ref{thm:wilbrink}) needs
+dividing both $v$ and $n$ need such a prime; there is none. Wilbrink's theorem (Theorem~\ref{thm:wilbrink}) needs
 $n\equiv2\pmod4$, and the quotients of exponent $2$ and $4$ of Theorem~\ref{thm:smallexp} need $v$ even.
 
 \emph{Quotients.} Integer vectors with the properties of Result~\ref{lem:contraction} exist on every quotient we
@@ -414,7 +414,7 @@ case either. Our implementations of the tests of Table~\ref{tab:reach}, run on t
 
 \emph{Searches on $G$.} What is left is a search on $G$ itself. The exhaustive search that settles the smallest cases,
 a contraction followed by a lift coset by coset, has not finished at this order without a multiplier to reduce it. A
-search through the mod-$\wkN$ branch tree of Result~\ref{thm:modq} with lattice closing was stopped \wkCutRuns{} times
+search through the mod-$\wkN$ branch tree of Corollary~\ref{thm:modq} with lattice closing was stopped \wkCutRuns{} times
 at its time limit, the longest run after \wkCutSeconds~s and $\wkCutNodes$ nodes. The same engine with a spectral
 metric ($\wkMetricNodes$ nodes), and a spectral decision over all quotients of $G$ in the manner of Baumert
 (\wkSpecLattices{} lattices of rank \wkSpecRank, \wkSpecSeconds~s), both report none, but both in floating point and

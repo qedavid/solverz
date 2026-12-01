@@ -290,3 +290,11 @@ the mechanical rules; the fifth page holds 38 lines of text). Pages read as PNG:
 11. **Theorem 5.3's hypothesis** "2 ∈ M(n, exp G)" is what Lean has (for every prime p | n some f with 2x = p^f x on G);
     the frozen "2 a multiplier in the sense of Corollary 2.10" meant this.
 12. **The refuter pass on the written-out proof of Wilbrink's theorem (WP1.21) is still open**; not a writer's task.
+
+## Added by the main session at integration (2026-12-02)
+
+- Cut from the section (search method, belongs to the searches appendix): "As tests, Corollary~\ref{cor:ruleW} and Theorem~\ref{thm:ruleR} are applied in a search over the candidates $(z_j)$ for the contraction of $D$ to $\mathbb{Z}_p$ (Appendix~\ref{app:searches}): a candidate is discarded if it admits no weights $\kappa_j$ with sum $k$ as in Corollary~\ref{cor:ruleW}, where under Theorem~\ref{thm:ruleR}(b) the slices are fixed by $y\mapsto ty$."
+- The figure `figures/slice` stays out (the writer's judgment 2); the user is told.
+- The mathematics was read line by line against the frozen statements: Theorem 5.3, Remark 5.4, Theorem 5.6,
+  Corollaries 5.7 and 5.9, Theorem 5.10 with the restated hypotheses (equivalent to the frozen ones), both examples.
+
