@@ -2,8 +2,9 @@
 
 A statement's claims are read from the `% C<n>` comment on its \\begin line (or on its \\label line); each claim's Lean names come
 from the Lean column of ../../claims/_claims.md, corrected by RENAME and preceded by the statement's own theorems in CLOSER (not
-repeated; REPLACED: the claims' names are dropped, as they are not this statement's theorem). Every name is checked to be declared
-in the Lean library. Run it after a change to the statements or the claims. How the cited Lean relates to each printed statement is
+repeated; REPLACED: the claims' names are dropped, as they are not this statement's theorem). A remark gets a row only if CLOSER
+lists it; NOTE gives the text of a row without a single Lean name; EXTRA lists the searches of Appendix C, which are not numbered
+statements. Every name is checked to be declared in the Lean library. Run it after a change to the statements or the claims. How the cited Lean relates to each printed statement is
 audited in data/scope.tsv (an internal file, not printed).
 """
 import re
@@ -12,8 +13,9 @@ from pathlib import Path
 HERE = Path(__file__).parent
 PROBLEM = HERE.parents[1]
 LEAN = PROBLEM / "lean" / "SignedDifferenceSets"
-SECTIONS = ["preliminaries", "counting", "characters", "primeonce", "descent", "lines", "constructions", "moved-from-s2", "moved-to-appB", "technical", "census"]
-ENVS = ("theorem", "lemma", "proposition", "corollary", "example", "result")
+SECTIONS = ["introduction", "preliminaries", "counting", "characters", "primeonce", "descent", "lines", "constructions", "moved-from-s2", "census", "technical"]
+REMARK = "remark"  # listed only when CLOSER names it
+ENVS = ("theorem", "lemma", "proposition", "corollary", "example", "result", REMARK)
 BEGIN = re.compile(r"\\begin\{(" + "|".join(ENVS) + r")\}(?:\[[^\n]*?\])?(?:\\label\{([^}]*)\})?\s*(?:%\s*(.*))?$")
 GENERAL = "General."  # names of lean/SignedDifferenceSets/General/
 DECL = re.compile(r"^(?:@\[[^\]]*\]\s*)*(?:(?:private|protected|noncomputable|nonrec)\s+)*(?:theorem|lemma|def|abbrev)\s+(\S+)", re.M)
@@ -28,6 +30,9 @@ RENAME = {
     ("C47", "not_hasSDS_of_modQ"): "ModQSplit.not_hasSDS_of_modQ",
     ("C62", "not_hasSDS_of_orbLat"): "OrbitLattice.not_hasSDS_of_orbLat",
     ("C101", "false_of_resSearch_fixed"): "FibreResidue.false_of_resSearch_fixed",
+    ("C86", "not_hasSDS_sc_exempt"): "KroneckerExempt.not_hasSDS_sc_exempt",
+    ("C52", "not_hasSDS_of_cycSearch"): "CyclicSearch.not_hasSDS_of_cycSearch",
+    ("C103", "not_hasSDS_of_lift"): "LiftSearch.not_hasSDS_of_lift",
 }
 # label -> the library theorems that state the statement as printed, the general form first
 CLOSER = {
@@ -130,7 +135,32 @@ CLOSER = {
     "ex:skewpds": ["Tests.SkewPdsO64.isSkewHadamard_q", "Tests.SkewPdsO64.isPDS_b", "Tests.SkewPdsO64.skewMinus_eq",
                    "Tests.SkewPdsO64.isSDS_sds", "Tests.SkewPdsO64.params"],
     "ex:n49": ["Answer.N49.isSDS", "Answer.N49.hasSDS"],
+    # the examples of sections 3 to 7: the Lean theorem of the case (step C10)
+    "ex:parity": ["ParityRows.parityRows_not_hasSDS"],
+    "ex:complement": ["Answer.N3.not_hasSDS"],
+    "ex:halving": ["HalfRows.n941_not_hasSDS"],
+    "ex:sylow": ["sylowTwoRows1_not_hasSDS", "sylowRows2_not_hasSDS"],
+    "ex:cube": ["CubeRuleRows.n14422_not_hasSDS", "TomographyFlatRows.N1227.not_hasSDS"],
+    "ex:ruleP": ["G3Rows.n1110_not_hasSDS"],
+    "ex:ruleR": ["G3RRows.n884_not_hasSDS"],
+    "ex:inertia": ["InertiaRows.n473_not_hasSDS"],
+    "ex:tomosq": ["TomographySquareRows.N5091.not_hasSDS"],
+    # the technical appendix, new in step C10
+    "prop:marked": ["not_hasSDS_of_marked", "MarkedCountsInt.not_hasSDS_of_counts"],
+    "rem:matower": ["MaTowerCert.not_hasSDS"],
+    "prop:sc2": ["TwoPowerSlices.level_of_ac", "TwoPowerRing.two_pow_dvd_of_negacyclic", "TwoPowerSlices.one_active"],
+    "prop:klein": ["KleinTomography.klein_demands", "not_hasSDS_of_kleinKills", "KleinCert.not_hasSDS"],
 }
+# label -> the text of a row that has no single Lean name
+NOTE = {
+    "thm:main": r"one theorem for each case: the column \texttt{lean} of \texttt{instances.csv} and of "
+                r"\texttt{papers/P2/data/cases.tsv}",
+}
+# the searches of Appendix C (paragraphs, not numbered statements): row heading, claim
+EXTRA = [
+    (r"Baumert's method (Appendix~\ref{app:searches})", "C52", ["CyclicSpectrum.prim_descent"]),
+    (r"Contraction, then lift (Appendix~\ref{app:searches})", "C103", []),
+]
 REPLACED = {"ex:fmt", "ex:smt", "ex:multconj", "ex:johnsen", "prop:johnsensigned", "thm:pds", "thm:pdsconverse", "cor:fullweight", "prop:exp27", "thm:edge", "cor:edgeblocks", "thm:slice", "thm:block",
             "prop:blockB", "prop:blockM", "prop:blockZ", "prop:join4", "prop:join8", "cor:mod8"}
 
@@ -171,7 +201,9 @@ def statements() -> list[tuple[str, str, list[str]]]:
                 if nxt:
                     label, comment = nxt.group(1), comment or (nxt.group(2) or "")
             claims = re.findall(r"C\d+", comment)
-            if label and (claims or label in CLOSER):  # a statement without a claim has its names in CLOSER
+            if env == REMARK and label not in CLOSER:
+                continue
+            if label and (claims or label in CLOSER or label in NOTE):  # a statement without a claim has its names in CLOSER
                 out.append((env, label, claims))
     return out
 
@@ -184,7 +216,12 @@ def main() -> None:
     names, known = lean_names(), declared(rows=False)
     rows, labels, missing = [], [], []
     for env, label, claims in statements():
-        ref = {"theorem": "Thm.", "lemma": "Lemma", "proposition": "Prop.", "corollary": "Cor.", "example": "Ex.", "result": "Result"}[env]
+        ref = {"theorem": "Thm.", "lemma": "Lemma", "proposition": "Prop.", "corollary": "Cor.", "example": "Ex.", "result": "Result",
+               REMARK: "Rem."}[env]
+        if label in NOTE:
+            rows.append(f"{ref}~\\ref{{{label}}} & {NOTE[label]}\\\\")
+            labels.append(label)
+            continue
         claims = list(dict.fromkeys(claims))
         groups = [CLOSER[label]] if label in CLOSER else []
         if label not in REPLACED:
@@ -195,12 +232,16 @@ def main() -> None:
         missing += [(label, n) for g in groups for n in g if n.split(".")[-1] not in known]
         rows.append(f"{ref}~\\ref{{{label}}} & {'; '.join(tex_lean(g) for g in groups)}\\\\")
         labels.append(label)
+    for heading, claim, own in EXTRA:
+        group = own + [n for n in names[claim] if n not in own]
+        missing += [(heading, n) for n in group if n.split(".")[-1] not in known]
+        rows.append(f"{{\\raggedright {heading}\\par}} & {tex_lean(group)}\\\\")
     if missing:  # a name of a single case lives in its case file
         in_rows = declared(rows=True)
         missing = [(label, n) for label, n in missing if n.split(".")[-1] not in in_rows]
     assert not missing, missing
     assert len(labels) == len(set(labels)), [l for l in labels if labels.count(l) > 1]
-    assert set(CLOSER) <= set(labels) and REPLACED <= set(CLOSER), (set(CLOSER) - set(labels), REPLACED - set(CLOSER))
+    assert set(CLOSER) | set(NOTE) <= set(labels) and REPLACED <= set(CLOSER), (set(CLOSER) - set(labels), REPLACED - set(CLOSER))
     body = "\n".join(rows)
     (HERE / "sections" / "appendix.tex").write_text(r"""\section{Statements and their Lean names}\label{app:lean}
 
@@ -208,7 +249,8 @@ Every statement of this paper that a case or a set rests on is a theorem of the 
 \texttt{\baselineTag}, namespace \lean{SignedDifferenceSets}. The table lists the Lean names of each numbered
 statement: first the theorems that state it as printed, then, after a semicolon, the tests and certificates that apply it to the
 cases. For a statement headed \emph{proved on paper} only the tests are in Lean. Names beginning with \lean{General.} are the general
-forms of the main theorems, in the library's folder \texttt{General}. Every settled case is a theorem \lean{¬ HasSDS G k λ} or
+forms of the main theorems, in the library's folder \texttt{General}. For an Example the table gives the theorem of its case. The
+last rows are the two searches of Appendix~\ref{app:searches} that are not numbered statements. Every settled case is a theorem \lean{¬ HasSDS G k λ} or
 \lean{HasSDS G k λ} in a case file, listed with the case in the repository's table \texttt{instances.csv}; every set is in
 \texttt{objects/}.
 

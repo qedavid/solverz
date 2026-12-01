@@ -40,8 +40,8 @@ KEY = re.compile(r"SDS\((\d+),(-?\d+),(-?\d+),\[([\d,]+)\]\)")
 EXAMPLE_CASE = re.compile(r"parameters \$\((\d+),(-?\d+),(-?\d+)\)\$ in \$([^$]*)\$")
 GROUP_FACTOR = re.compile(r"\\mathbb\{Z\}_\{?(\d+)\}?(?:\^\{?(\d+)\}?)?")
 LABEL = re.compile(r"\\label\{([^}]*)\}")
-LEAN_TEXT = ("preliminaries", "counting", "characters", "primeonce", "descent", "lines", "constructions", "moved-from-s2", "moved-to-appB", "technical")  # sections whose text may name a Lean name (lean_ok)
-LABEL_TEXT = ("preliminaries", "counting", "characters", "primeonce", "descent", "lines", "moved-from-s2", "moved-to-appB", "technical", "constructions", "census", "data")  # sections whose labels a row may cite
+LEAN_TEXT = ("preliminaries", "counting", "characters", "primeonce", "descent", "lines", "constructions", "moved-from-s2", "technical", "data")  # sections whose text may name a Lean name (lean_ok)
+LABEL_TEXT = ("preliminaries", "counting", "characters", "primeonce", "descent", "lines", "moved-from-s2", "technical", "constructions", "census", "data")  # sections whose labels a row may cite
 
 
 @dataclass(frozen=True)
@@ -485,9 +485,9 @@ FAMILIES = (
                  ("Z68",), tests=(Test("Rule E"),)),
                crit("Edge splitting", "thm:edge", r"a non-cyclic Sylow $2$-subgroup; surjections with (A1); block bound",
                  ("Z66",)),
-               crit("Slice profiles at $n = 4^e$", "rem:sc2", r"$n = 4^e$, a quotient $\mathbb{Z}_{2^l}$: one active slice",
+               crit("Slice profiles at $n = 4^e$", "prop:sc2", r"$n = 4^e$, a quotient $\mathbb{Z}_{2^l}$: one active slice",
                  ("Z73",), tests=(Test("Slice profiles at $n = 4^e$"),)),
-               crit("The Ma tower", "prop:divided", r"Ma's lemma repeated up $\mathbb{Z}_{p^m}\times K$; value lists", ("Z64",)),
+               crit("The Ma tower", "rem:matower", r"Ma's lemma repeated up $\mathbb{Z}_{p^m}\times K$; value lists", ("Z64",)),
            ),
            classical=(Item("Turyn's congruence", "thm:turyn", ("turyn",)),
                       Item("self-conjugate values", "thm:selfconjvalue", ("turyn",)),
@@ -642,7 +642,7 @@ REACH_COLS = "pprrrrpp"  # the combined table's column kinds
 NO_TEST = "---"
 PER_CASE = "per case"
 # Sieve criteria whose cases the sieve counts in another family than the row that holds their Lean certificate: the
-# Z2-twist (C45; 2 cases, Lean module TwistSelfConjRows, in the Turyn row) is counted with thm:tomosq in Section 7.
+# Z2-twist (C45, ex:twist; 2 cases, Lean module TwistSelfConjRows, in the Turyn row) is counted with thm:tomosq in Section 7.
 SIEVE_ROW = {"twist": "Tomography at $n = p^2$"}
 SETS_FOUND = ("Z3", "Z4", "Z5", "Z6", "Z7", "Z12", "Z13", "Z20", "Z34", "Z49", "Z50", "Z96", "Z101", "Z110")
 

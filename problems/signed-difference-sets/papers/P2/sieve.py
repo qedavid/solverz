@@ -107,8 +107,8 @@ CRITERIA = [Criterion(*c) for c in [
     ("block", "thm:block", Family.CHARACTERS),
     ("rulee", "thm:rulee", Family.CHARACTERS),
     ("edge", "thm:edge", Family.CHARACTERS),
-    ("sc2", "rem:sc2", Family.CHARACTERS),
-    ("matower", "C63", Family.CHARACTERS),
+    ("sc2", "prop:sc2", Family.CHARACTERS),
+    ("matower", "rem:matower", Family.CHARACTERS),
     ("modqsplit", "prop:modqsplit", Family.PRIME_ONCE),
     ("wilbrink", "thm:wilbrink", Family.PRIME_ONCE),
     ("ruleP", "cor:ruleP", Family.PRIME_ONCE),
@@ -119,7 +119,7 @@ CRITERIA = [Criterion(*c) for c in [
     ("unram", "thm:unram", Family.DESCENT),
     ("kronecker", "thm:kronecker", Family.DESCENT),
     ("inertia", "thm:inertia", Family.DESCENT),
-    ("baumert", "C52", Family.DESCENT),  # Baumert's spectral search (placement.md: §6's table; the text puts it in the searches)
+    ("baumert", "app:searches", Family.DESCENT),  # Baumert's method (C52): §6's family, described with the searches of App. C
     ("mcfarland", "thm:mcfarland", Family.DESCENT),  # with the orbit exhaustion
     ("contracted", "C10", Family.DESCENT),  # the contracted multiplier theorem, with the coset search
     ("exempt", "thm:exempt", Family.DESCENT),
@@ -136,9 +136,10 @@ CRITERIA = [Criterion(*c) for c in [
     ("crosslink", "prop:crosslink", Family.DESCENT),
     ("orbitfibres", "prop:orbitfibres", Family.DESCENT),
     ("periodpair", "thm:periodpair", Family.DESCENT),
-    ("ils", "thm:ils", Family.LINES),  # Z_p^2 quotients, hyperplanes, Klein mod 4 (C40-C43)
+    ("ils", "thm:ils", Family.LINES),  # Z_p^2 quotients, hyperplanes (C40, C41, C43)
+    ("klein", "prop:klein", Family.LINES),  # tomography modulo 4 on Z_2^2 x Z_3 (C42)
     ("tomosq", "thm:tomosq", Family.LINES),
-    ("twist", "thm:tomosq", Family.LINES),  # the Z2-twist (C45), counted with thm:tomosq
+    ("twist", "ex:twist", Family.LINES),  # the Z2-twist (C45)
     ("lineblocks", "thm:lineblocks", Family.LINES),
     ("z3z3", "thm:z3z3", Family.LINES),
     ("ownership", "prop:ownership", Family.LINES),
@@ -156,7 +157,7 @@ CRITERIA = [Criterion(*c) for c in [
     ("spike", "prop:spike", Family.LINES),
     ("exhaustive", "C2", Family.SEARCH),  # the whole group
     ("contraction", "C3", Family.SEARCH),  # contraction to a quotient, then a search
-    ("lift", "C103", Family.SEARCH),  # contraction, then a lift coset by coset
+    ("lift", "app:searches", Family.SEARCH),  # contraction, then a lift coset by coset (C103)
     ("pds", "ex:pds", Family.CONSTRUCTIONS),
     ("rdsminus", "thm:rdsminus", Family.CONSTRUCTIONS),
     ("rdscomb", "thm:rdscomb", Family.CONSTRUCTIONS),
@@ -226,7 +227,8 @@ LEAN = {
     "Z102": "forcedzeros", "Z103": "forcedzeros",
     "Z78": {"ConfinementRows": "confinement", "IntegerChannelRows": "intchannel"}, "Z59": "fibreres",
     "Z55": "crosslink", "Z56": "orbitfibres", "Z58": "periodpair",
-    "Z44": "ils", "Z90": "ils", "Z109": "ils", "Z45": {"TomographySquareRows": "tomosq", "TwistSelfConjRows": "twist"},
+    "Z44": {"KleinTomographyRows": "klein", "TomographyRows": "ils", "TomographyQuotRows": "ils",
+            "TomographyFlatRows": "ils"}, "Z90": "ils", "Z109": "ils", "Z45": {"TomographySquareRows": "tomosq", "TwistSelfConjRows": "twist"},
     "Z83": "lineblocks", "Z84": "z3z3", "Z85": "ownership", "Z86": "ruleD", "Z91": "tan", "Z98": "tan",
     "Z94": "signedam", "Z93": "dichotomy", "Z87": "ruleT", "Z99": "join2", "Z88": "join4", "Z107": "join4",
     "Z95": "join8", "Z70": "halvedjoin", "Z71": "oddfibre", "Z89": "twoadic", "Z72": "spike",

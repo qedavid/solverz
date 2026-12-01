@@ -4,7 +4,8 @@ Every statement of this paper that a case or a set rests on is a theorem of the 
 \texttt{\baselineTag}, namespace \lean{SignedDifferenceSets}. The table lists the Lean names of each numbered
 statement: first the theorems that state it as printed, then, after a semicolon, the tests and certificates that apply it to the
 cases. For a statement headed \emph{proved on paper} only the tests are in Lean. Names beginning with \lean{General.} are the general
-forms of the main theorems, in the library's folder \texttt{General}. Every settled case is a theorem \lean{¬ HasSDS G k λ} or
+forms of the main theorems, in the library's folder \texttt{General}. For an Example the table gives the theorem of its case. The
+last rows are the two searches of Appendix~\ref{app:searches} that are not numbered statements. Every settled case is a theorem \lean{¬ HasSDS G k λ} or
 \lean{HasSDS G k λ} in a case file, listed with the case in the repository's table \texttt{instances.csv}; every set is in
 \texttt{objects/}.
 
@@ -14,13 +15,16 @@ forms of the main theorems, in the library's folder \texttt{General}. Every sett
 Statement & Lean\\
 \midrule
 \endhead
+Thm.~\ref{thm:main} & one theorem for each case: the column \texttt{lean} of \texttt{instances.csv} and of \texttt{papers/P2/data/cases.tsv}\\
 Result~\ref{lem:square} & \lean{IsSDS.sum\_sq}\\
 Result~\ref{lem:translate} & \lean{IsSDS.translate}, \lean{IsSDS.neg}\\
 Result~\ref{lem:contraction} & \lean{abs\_contract\_le}, \lean{card\_fibre\_eq}, \lean{sum\_fibre}, \lean{IsSDS.contract\_sq}, \lean{IsSDS.contract\_autocorr}, \lean{IsSDS.sum\_abs\_contract\_le}, \lean{IsSDS.sum\_abs\_contract\_parity}\\
 Result~\ref{thm:pds} & \lean{IsPDS.isSDS\_minusZero}, \lean{IsPDS.hasSDS}\\
 Thm.~\ref{thm:parity} & \lean{IsSDS.exists\_zeros\_of\_parity}; \lean{not\_hasSDS\_of\_supportParity}\\
+Ex.~\ref{ex:parity} & \lean{ParityRows.parityRows\_not\_hasSDS}\\
 Thm.~\ref{thm:complement} & \lean{General.complement\_bounds}, \lean{IsSDS.compBounds}; \lean{CompRow.not\_hasSDS}\\
-Result~\ref{thm:turyn} & \lean{IsSDS.contract\_congr\_pow}; \lean{not\_hasSDS\_of\_selfConj}; \lean{not\_hasSDS\_of\_moments}; \lean{not\_hasSDS\_90\_18\_2}, \lean{not\_hasSDS\_90\_72\_8}\\
+Ex.~\ref{ex:complement} & \lean{Answer.N3.not\_hasSDS}\\
+Result~\ref{thm:turyn} & \lean{IsSDS.contract\_congr\_pow}; \lean{not\_hasSDS\_of\_selfConj}; \lean{not\_hasSDS\_of\_moments}\\
 Prop.~\ref{prop:box} & \lean{not\_hasSDS\_of\_box}\\
 Result~\ref{thm:selfconjvalue} & \lean{ImageSearch.exists\_tv\_eq}; \lean{not\_hasSDS\_of\_imageSearch}\\
 Result~\ref{thm:descent} & \lean{IsSDS.hasSDS\_divided}\\
@@ -30,24 +34,30 @@ Prop.~\ref{prop:maedge} & \lean{General.ma\_dvd\_lam\_mul}, \lean{IsSDS.dvd\_lam
 Ex.~\ref{ex:ma-noncyclic} & \lean{Tests.sds981\_isSDS}, \lean{Tests.MaNonCyclic.sds981\_ma\_noncyclic\_fails}, \lean{Tests.MaNonCyclic.sds981\_not\_modEq\_on\_coset}, \lean{Tests.MaNonCyclic.sds981\_chi}\\
 Result~\ref{cor:macomb} & \lean{maCombRule}\\
 Thm.~\ref{thm:halving} & \lean{hasSDS\_half\_of\_parity}, \lean{halves\_of\_isSDS}; \lean{DescentCert.not\_hasSDS}, \lean{HalfCert.not\_hasSDS}; \lean{n464\_not\_hasSDS}; \lean{HalvingCert.not\_hasSDS}, \lean{not\_hasSDS\_of\_kleinJoinRow}\\
+Ex.~\ref{ex:halving} & \lean{HalfRows.n941\_not\_hasSDS}\\
 Cor.~\ref{cor:mod8} & \lean{not\_hasSDS\_of\_maDescent}, \lean{DescentCert.not\_hasSDS}\\
 Prop.~\ref{prop:divided} & \lean{General.ma\_exists\_divided}, \lean{General.ma\_exists\_divided2}, \lean{General.ma\_dvd\_contract\_quot\_sub}, \lean{IsSDS.exists\_divided}, \lean{IsSDS.exists\_divided2}, \lean{Ma.dvd\_contract\_quot\_sub}, \lean{IsSDS.prod\_dvd\_divided\_sub}; \lean{not\_hasSDS\_of\_evenContraction}; \lean{IsSDS.false\_of\_maDivided}; \lean{IsSDS.false\_of\_maDivided2}; \lean{IsSDS.false\_of\_maDividedRes}; \lean{DividedDemands.false\_of\_anyCountsMag}\\
 Thm.~\ref{thm:smallexp} & \lean{not\_hasSDS\_of\_realChars}; \lean{not\_hasSDS\_of\_gaussChars}; \lean{not\_hasSDS\_of\_eisensteinChars}\\
 Thm.~\ref{thm:sylow} & \lean{General.sylow\_odd\_quot}, \lean{General.exists\_sq\_of\_two\_quot}, \lean{General.sylow\_two\_dvd\_quot}, \lean{General.sylow\_two\_not\_dvd\_quot}; \lean{not\_hasSDS\_of\_sylow}, \lean{not\_hasSDS\_of\_sylow\_two}\\
+Ex.~\ref{ex:sylow} & \lean{sylowTwoRows1\_not\_hasSDS}, \lean{sylowRows2\_not\_hasSDS}\\
 Thm.~\ref{thm:cube} & \lean{General.cube\_rule}; \lean{IsSDS.cube\_rule}\\
+Ex.~\ref{ex:cube} & \lean{CubeRuleRows.n14422\_not\_hasSDS}, \lean{TomographyFlatRows.N1227.not\_hasSDS}\\
 Result~\ref{thm:modq} & \lean{IsSDS.charSum\_mul\_charSum\_neg}; \lean{IsSDS.charSum\_eq\_zero\_or}\\
 Result~\ref{thm:wilbrink} & \lean{IsSDS.wilbrink\_two}; \lean{not\_hasSDS\_of\_w2qRow}\\
 Thm.~\ref{thm:slice} & \lean{General.slice\_lemma}, \lean{General.slice\_lemma\_twist}, \lean{Slice.slice\_congr}, \lean{Ramified.slice\_congr\_twist}\\
 Cor.~\ref{cor:ruleP} & \lean{Slice.not\_hasSDS\_of\_large\_prime}\\
+Ex.~\ref{ex:ruleP} & \lean{G3Rows.n1110\_not\_hasSDS}\\
 Cor.~\ref{cor:ruleW} & \lean{General.slice\_weights}, \lean{General.slice\_weight\_class}, \lean{SliceW.okK\_marked}; \lean{not\_hasSDS\_of\_wRow}\\
 Thm.~\ref{thm:ruleR} & \lean{General.ruleR\_multiplier}, \lean{General.ruleR\_slices\_fixed}, \lean{Ramified.exists\_multiplier\_ram}, \lean{Ramified.exists\_translate\_slices\_fixed}; \lean{not\_hasSDS\_of\_rRow}\\
+Ex.~\ref{ex:ruleR} & \lean{G3RRows.n884\_not\_hasSDS}\\
 Result~\ref{thm:fbound} & \lean{IsSDS.totient\_mul\_le\_of\_chain}; \lean{IsSDS.totient\_mul\_le\_of\_descent}\\
 Thm.~\ref{thm:unram} & \lean{IsSDS.totient\_mul\_le}\\
 Result~\ref{thm:kronecker} & \lean{IsSDS.exists\_translate\_fixed\_of\_prime}; \lean{not\_hasSDS\_of\_rcosetRow}\\
 Thm.~\ref{thm:inertia} & \lean{General.no\_autocorr\_inertia}, \lean{General.IsSDS.no\_contraction\_inertia}, \lean{InertiaDescent.false\_of\_inertia}; \lean{not\_hasSDS\_of\_inertiaRow}\\
+Ex.~\ref{ex:inertia} & \lean{InertiaRows.n473\_not\_hasSDS}\\
 Result~\ref{thm:mcfarland} & \lean{IsSDS.exists\_translate\_fixed'}; \lean{IsSDS.exists\_translate\_fixed}\\
 Result~\ref{thm:contracted} & \lean{IsSDS.exists\_translate\_fixed\_contract'}; \lean{IsSDS.exists\_translate\_fixed\_contract}\\
-Result~\ref{thm:exempt} & \lean{IsSDS.exists\_translate\_fixed\_contract\_selfConj}; \lean{not\_hasSDS\_sc\_exempt}\\
+Result~\ref{thm:exempt} & \lean{IsSDS.exists\_translate\_fixed\_contract\_selfConj}\\
 Result~\ref{thm:partial} & \lean{MF.exists\_multiplier\_of\_partial}; \lean{not\_hasSDS\_of\_mfRow}; \lean{not\_hasSDS\_of\_mfgOrbitRow}\\
 Ex.~\ref{ex:fmt} & \lean{Multipliers.N31752.not\_isMultiplier\_two}, \lean{Multipliers.N31752.not\_exists\_neg\_two}, \lean{Multipliers.CW91.isSDS}, \lean{Multipliers.CW91.not\_isMultiplier\_two}, \lean{Multipliers.CW91.not\_exists\_neg\_two}, \lean{Multipliers.CW91.not\_isMultiplier\_three}, \lean{Multipliers.CW91.not\_exists\_neg\_three}\\
 Ex.~\ref{ex:smt} & \lean{Multipliers.N21455.not\_isMultiplier\_seven}, \lean{Multipliers.N21455.not\_exists\_neg\_seven}\\
@@ -59,8 +69,9 @@ Thm.~\ref{thm:defectmult} & \lean{IsSDS.exists\_fixed\_of\_defect}; \lean{G2Cert
 Thm.~\ref{thm:ramified} & \lean{RM.pow\_dvd\_cross\_ram}, \lean{General.pointmass}, \lean{General.pow\_mul\_pow\_dvd\_cross\_ram}, \lean{General.exists\_fixed\_of\_ramified}; \lean{not\_hasSDS\_of\_rmRow}\\
 Prop.~\ref{prop:ruleq} & \lean{RuleQ.mul\_le\_unforced}; \lean{not\_hasSDS\_of\_qRow}\\
 Prop.~\ref{prop:forced} & \lean{IndexQ.two\_mul\_le\_forced}, \lean{IndexQ.two\_mul\_le\_forced\_minus}, \lean{IndexQ.not\_hasSDS\_of\_forcedRow}, \lean{IndexQ.not\_hasSDS\_of\_forcedSignRow}\\
-Result~\ref{thm:ils} & \lean{TomographyFlat.sum\_contract\_flat}, \lean{Tomography.sum\_contract\_lines}; \lean{Tomography.not\_hasSDS}, \lean{Tomography.not\_hasSDS\_prime}; \lean{Tomography.not\_hasSDS\_grp}, \lean{not\_hasSDS\_grp\_nc}; \lean{not\_hasSDS\_of\_kleinKills}, \lean{KleinCert.not\_hasSDS}; \lean{not\_hasSDS\_flat}, \lean{not\_hasSDS\_flat\_nc}\\
+Result~\ref{thm:ils} & \lean{TomographyFlat.sum\_contract\_flat}, \lean{Tomography.sum\_contract\_lines}; \lean{Tomography.not\_hasSDS}, \lean{Tomography.not\_hasSDS\_prime}; \lean{Tomography.not\_hasSDS\_grp}, \lean{not\_hasSDS\_grp\_nc}; \lean{not\_hasSDS\_flat}, \lean{not\_hasSDS\_flat\_nc}\\
 Thm.~\ref{thm:tomosq} & \lean{Tomography.not\_hasSDS\_sq}, \lean{not\_hasSDS\_grp\_sq}\\
+Ex.~\ref{ex:tomosq} & \lean{TomographySquareRows.N5091.not\_hasSDS}\\
 Thm.~\ref{thm:lineblocks} & \lean{LineBlocks.IsSDS.fibreTypes}, \lean{FibreBlock.IsSDS.rigid\_fibres}; \lean{LineBlocks.not\_hasSDS\_data}\\
 Result~\ref{thm:tan} & \lean{IsSDS.exists\_channel\_twist}, \lean{IsSDS.exists\_channel\_shift}; \lean{not\_hasSDS\_of\_twistRow}; \lean{IsSDS.shiftProfile}; \lean{not\_hasSDS\_sc}, \lean{not\_hasSDS\_nsc}; \lean{IsSDS.shiftProfilePow}; \lean{RuleTQuot.not\_hasSDS\_quot}, \lean{not\_hasSDS\_quot\_sc}\\
 Thm.~\ref{thm:signedam} & \lean{ArasuMa.exists\_x0\_of\_a1Base}, \lean{ArasuMa.two\_mul\_sub\_le}; \lean{not\_hasSDS\_of\_a1Row}\\
@@ -74,35 +85,42 @@ Thm.~\ref{thm:doubling} & \lean{isSDS\_double}, \lean{isSDS\_double\_quot}, \lea
 Prop.~\ref{prop:skewpds} & \lean{isSDS\_skewMinus}, \lean{skewMinus\_params}, \lean{hasSDS\_skewMinus}\\
 Ex.~\ref{ex:skewpds} & \lean{Tests.SkewPdsO64.isSkewHadamard\_q}, \lean{Tests.SkewPdsO64.isPDS\_b}, \lean{Tests.SkewPdsO64.skewMinus\_eq}, \lean{Tests.SkewPdsO64.isSDS\_sds}, \lean{Tests.SkewPdsO64.params}\\
 Ex.~\ref{ex:n49} & \lean{Answer.N49.isSDS}, \lean{Answer.N49.hasSDS}\\
+Result~\ref{res:onezero} & \lean{IsSDS.sum\_eq\_zero\_or}, \lean{OneZero.not\_hasSDS\_of\_oneZeroRow}\\
+Thm.~\ref{thm:cw195} & \lean{cw195\_100\_not\_hasSDS}\\
 Thm.~\ref{thm:planar} & \lean{IsSDS.false\_of\_planarZeros}\\
 Thm.~\ref{thm:pdsconverse} & \lean{FullWeight.e\_neg}, \lean{FullWeight.e\_add\_N}\\
 Cor.~\ref{cor:fullweight} & \lean{not\_hasSDS\_of\_d2}\\
-Thm.~\ref{thm:block} & \lean{FibreBlock.IsSDS.block\_cls}\\
-Thm.~\ref{thm:confinement} & \lean{Confinement.mul\_le\_of\_confined}; \lean{not\_hasSDS\_of\_confineRow}\\
-Prop.~\ref{prop:splitsearch} & \lean{IndexQSplit.autocorr\_split}, \lean{IndexQSplit.abs\_shiftDiff\_le}, \lean{IndexQSplit.shiftDiff\_nsmul}, \lean{IndexQSplit.false\_of\_splitCheck}; \lean{IndexQRows.not\_hasSDS\_z140}\\
-Thm.~\ref{thm:dichotomy} & \lean{CentreDichotomy.dichotomy}, \lean{CentreDichotomy.sq\_dvd\_of\_const\_mod}; \lean{not\_hasSDS\_dich}\\
 Thm.~\ref{thm:twotorsion} & \lean{TwoTorsion.not\_hasSDS}\\
 Prop.~\ref{prop:exp27} & \lean{not\_hasSDS\_of\_d3}\\
-Prop.~\ref{prop:marked} & \lean{not\_hasSDS\_of\_marked}\\
+Prop.~\ref{prop:marked} & \lean{not\_hasSDS\_of\_marked}, \lean{MarkedCountsInt.not\_hasSDS\_of\_counts}\\
 Ex.~\ref{ex:n464} & \lean{n464\_not\_hasSDS}\\
-Thm.~\ref{thm:edge} & \lean{IsSDS.two\_dvd\_sub\_of\_edge}, \lean{hasSDS\_half\_of\_parity}, \lean{HasSDS.add\_le\_sq}, \lean{EdgeCert.not\_hasSDS}\\
-Cor.~\ref{cor:edgeblocks} & \lean{EdgeBlocks.not\_hasSDS\_of\_blocks}, \lean{BlockCert.not\_hasSDS}\\
-Thm.~\ref{thm:rulee} & \lean{RuleE.even\_contract}; \lean{RuleECert.not\_hasSDS}\\
 Thm.~\ref{thm:defect} & \lean{IsSDS.false\_of\_cosetWeights}, \lean{MaCosetCert.not\_hasSDS}\\
+Thm.~\ref{thm:block} & \lean{FibreBlock.IsSDS.block\_cls}\\
 Prop.~\ref{prop:blockB} & \lean{false\_of\_blocking}\\
 Prop.~\ref{prop:blockM} & \lean{false\_of\_mass}\\
 Prop.~\ref{prop:blockZ} & \lean{false\_of\_count3}\\
 Prop.~\ref{prop:blockquot} & \lean{FibreQuot.not\_hasSDS\_of\_quot}, \lean{not\_hasSDS\_of\_quotRes}\\
+Rem.~\ref{rem:matower} & \lean{MaTowerCert.not\_hasSDS}\\
+Thm.~\ref{thm:edge} & \lean{IsSDS.two\_dvd\_sub\_of\_edge}, \lean{hasSDS\_half\_of\_parity}, \lean{HasSDS.add\_le\_sq}, \lean{EdgeCert.not\_hasSDS}\\
+Cor.~\ref{cor:edgeblocks} & \lean{EdgeBlocks.not\_hasSDS\_of\_blocks}, \lean{BlockCert.not\_hasSDS}\\
+Thm.~\ref{thm:rulee} & \lean{RuleE.even\_contract}; \lean{RuleECert.not\_hasSDS}\\
+Prop.~\ref{prop:sc2} & \lean{TwoPowerSlices.level\_of\_ac}, \lean{TwoPowerRing.two\_pow\_dvd\_of\_negacyclic}, \lean{TwoPowerSlices.one\_active}; \lean{not\_hasSDS\_of\_sc2Row}\\
+Prop.~\ref{prop:modqsplit} & \lean{ModQSplit.not\_hasSDS\_of\_modQ}; \lean{QuotSplit.not\_hasSDS\_of\_quot}; \lean{OrbitLattice.not\_hasSDS\_of\_orbLat}\\
+Thm.~\ref{thm:confinement} & \lean{Confinement.mul\_le\_of\_confined}; \lean{not\_hasSDS\_of\_confineRow}\\
+Prop.~\ref{prop:levels} & \lean{Confinement.exists\_level}, \lean{Confinement.uniform}; \lean{not\_hasSDS\_of\_confineRow}\\
+Thm.~\ref{thm:intchannel} & \lean{IntegerChannel.exists\_level\_sign}, \lean{IntegerChannel.fixed\_of\_rel}, \lean{IntegerChannel.mul\_le\_of\_fixed}; \lean{not\_hasSDS\_of\_channelRow}\\
 Prop.~\ref{prop:fibreres} & \lean{FibreResidue.false\_of\_resSearch\_fixed}, \lean{FibreResidue.false\_of\_varCheck}\\
 Prop.~\ref{prop:crosslink} & \lean{not\_hasSDS\_of\_linkRow}\\
 Prop.~\ref{prop:orbitfibres} & \lean{OrbitFibres.not\_hasSDS\_of\_row}, \lean{OrbitImage.not\_hasSDS\_of\_f2Row}\\
 Thm.~\ref{thm:periodpair} & \lean{PeriodPair.not\_hasSDS\_pair}\\
-Prop.~\ref{prop:levels} & \lean{Confinement.exists\_level}, \lean{Confinement.uniform}; \lean{not\_hasSDS\_of\_confineRow}\\
-Thm.~\ref{thm:intchannel} & \lean{IntegerChannel.exists\_level\_sign}, \lean{IntegerChannel.fixed\_of\_rel}, \lean{IntegerChannel.mul\_le\_of\_fixed}; \lean{not\_hasSDS\_of\_channelRow}\\
+Prop.~\ref{prop:splitsearch} & \lean{IndexQSplit.autocorr\_split}, \lean{IndexQSplit.abs\_shiftDiff\_le}, \lean{IndexQSplit.shiftDiff\_nsmul}, \lean{IndexQSplit.false\_of\_splitCheck}; \lean{IndexQRows.not\_hasSDS\_z140}\\
 Thm.~\ref{thm:z3z3} & \lean{LineBudgets.not\_hasSDS\_data}\\
 Prop.~\ref{prop:ownership} & \lean{not\_hasSDS\_pigeon}, \lean{not\_hasSDS\_of\_not\_dvd}\\
 Prop.~\ref{prop:ruleD} & \lean{RuleD.not\_hasSDS}, \lean{RuleD.not\_hasSDS\_joint}, \lean{RuleD.not\_hasSDS\_vec}\\
-Prop.~\ref{prop:ruleT} & \lean{not\_hasSDS\_sc}, \lean{not\_hasSDS\_nsc}; \lean{RuleTQuot.not\_hasSDS\_quot}, \lean{not\_hasSDS\_quot\_sc}\\
+Thm.~\ref{thm:dichotomy} & \lean{CentreDichotomy.dichotomy}, \lean{CentreDichotomy.sq\_dvd\_of\_const\_mod}; \lean{not\_hasSDS\_dich}\\
+Prop.~\ref{prop:ruleT} & \lean{not\_hasSDS\_sc}, \lean{not\_hasSDS\_nsc}; \lean{RuleTQuot.not\_hasSDS\_quot}, \lean{not\_hasSDS\_quot\_sc}; \lean{KroneckerExempt.not\_hasSDS\_sc\_exempt}\\
+Prop.~\ref{prop:klein} & \lean{KleinTomography.klein\_demands}, \lean{not\_hasSDS\_of\_kleinKills}, \lean{KleinCert.not\_hasSDS}\\
+Ex.~\ref{ex:twist} & \lean{not\_hasSDS\_90\_18\_2}, \lean{not\_hasSDS\_90\_72\_8}\\
 Prop.~\ref{prop:join2} & \lean{not\_hasSDS\_of\_join1Row}\\
 Prop.~\ref{prop:join4} & \lean{not\_hasSDS\_of\_kleinJoinRow}\\
 Prop.~\ref{prop:join8} & \lean{not\_hasSDS\_of\_klein3Row}, \lean{not\_hasSDS\_of\_z4z2Row}\\
@@ -110,8 +128,8 @@ Prop.~\ref{prop:halvedjoin} & \lean{HalvedJoin.exists\_halfPair}, \lean{HalfPair
 Prop.~\ref{prop:oddfibre} & \lean{not\_hasSDS\_of\_liftJoinRow}, \lean{not\_hasSDS\_of\_noTwistRow}\\
 Prop.~\ref{prop:twoadic} & \lean{TwoAdicJoin.exists\_normal}; \lean{TwoAdicJoin.not\_hasSDS\_of\_row}\\
 Prop.~\ref{prop:spike} & \lean{SpikeRule.even\_of\_spike}; \lean{not\_hasSDS\_of\_spikeNoTRow}\\
-Prop.~\ref{prop:modqsplit} & \lean{ModQSplit.not\_hasSDS\_of\_modQ}; \lean{QuotSplit.not\_hasSDS\_of\_quot}; \lean{OrbitLattice.not\_hasSDS\_of\_orbLat}\\
-Thm.~\ref{thm:cw195} & \lean{cw195\_100\_not\_hasSDS}\\
+{\raggedright Baumert's method (Appendix~\ref{app:searches})\par} & \lean{CyclicSpectrum.prim\_descent}, \lean{CyclicSearch.not\_hasSDS\_of\_cycSearch}\\
+{\raggedright Contraction, then lift (Appendix~\ref{app:searches})\par} & \lean{LiftSearch.not\_hasSDS\_of\_lift}\\
 \bottomrule
 \end{longtable}
 \endgroup

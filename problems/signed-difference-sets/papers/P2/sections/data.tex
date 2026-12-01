@@ -1,7 +1,8 @@
 \section{Searches and the parameters of our sets}\label{app:data}
 
-% Appendix C (frame.md): the searches (from Section sec:method, step C7; C10 adds exhaustion, contraction and lift,
-% Baumert's spectral method and the orbit searches) and the table of the parameter triples (existence.py).
+% Appendix C (frame.md): the searches (the engine and the table of finite tests; Baumert's method, C52; contraction,
+% then lift, C103; the searches on the open cases; the building-set search E24) and the table of the parameter triples
+% (existence.py).
 
 \subsection{Searches}\label{app:searches}
 
@@ -33,16 +34,78 @@ Fibre residues, cross-link & residue-constrained search; class-value search on $
 Ma's lemma & divided contraction search; coset-type counts with an integer Farkas certificate; blocks: inversion modulo $27$, mass, class count, exact cover & {\raggedright Result~\ref{thm:ma}, Thms~\ref{thm:defect}, \ref{thm:block}, Props.~\ref{prop:divided}, \ref{prop:blockB}--\ref{prop:blockquot}\par}\\
 Halving & search for the halved row; pair search for $(Z,T)$ & Thm~\ref{thm:halving}\\
 Mod-$q$ vanishing & split into relations exact over $\mathbb{Z}$, branch search, verified Fincke--Pohst lattice enumeration & {\raggedright Result~\ref{thm:modq}, Prop.~\ref{prop:modqsplit}\par}\\
-Field descent & Baumert's spectral levels on cyclic groups; Kronecker coset search; agreement of the level shifts and signs & {\raggedright Results~\ref{thm:fbound}, \ref{thm:kronecker}, Thms~\ref{thm:inertia}, \ref{thm:intchannel}, Prop.~\ref{prop:levels}\par}\\
+Field descent & Baumert's method on cyclic groups (below); Kronecker coset search; agreement of the level shifts and signs & {\raggedright Results~\ref{thm:fbound}, \ref{thm:kronecker}, Thms~\ref{thm:inertia}, \ref{thm:intchannel}, Prop.~\ref{prop:levels}\par}\\
 Lines and blocks & line certificates for tomography; fibre types; ownership certificate; rule D's knapsack and joined columns & {\raggedright Result~\ref{thm:ils}, Thm~\ref{thm:lineblocks}, Props.~\ref{prop:ownership}, \ref{prop:ruleD}\par}\\
-Channels and joins & complete channel lists and the join~\eqref{eq:join}; subgroup integrality tests; $X_0$ search & {\raggedright Result~\ref{thm:tan}, Thm~\ref{thm:signedam}, \eqref{eq:join}, Props.~\ref{prop:join2}--\ref{prop:oddfibre}, \ref{prop:twoadic}\par}\\
-$p$-groups & residue reachability of character sums; slice profiles with a Lagrangian bound & {\raggedright Thms~\ref{thm:smallexp}, \ref{thm:sylow}, Rem.~\ref{rem:sc2}\par}\\
+Channels and joins & complete channel lists and the join~\eqref{eq:join}; residues modulo $4$ of the twisted contractions; subgroup integrality tests; $X_0$ search & {\raggedright Result~\ref{thm:tan}, Thm~\ref{thm:signedam}, \eqref{eq:join}, Props.~\ref{prop:klein}, \ref{prop:join2}--\ref{prop:oddfibre}, \ref{prop:twoadic}\par}\\
+$p$-groups & residue reachability of character sums; slice profiles with a Lagrangian bound & {\raggedright Thms~\ref{thm:smallexp}, \ref{thm:sylow}, Prop.~\ref{prop:sc2}\par}\\
 Slices & slice-weight search over $t$-fixed contractions & Cor.~\ref{cor:ruleW}, Thm~\ref{thm:ruleR}\\
-Small cases & exhaustion of all sign patterns; contraction followed by a coset-by-coset lift with a symmetry cut & Result~\ref{lem:contraction}\\
+Small cases & exhaustion of all sign patterns; contraction, then a lift coset by coset with a symmetry cut (below) & Result~\ref{lem:contraction}\\
 \bottomrule
 \end{longtable}
 \endgroup
 
+\subsubsection*{Baumert's method}
+% C52
+On a cyclic group $\mathbb{Z}_v$, Baumert's spectral method~\cite{baumert} decides existence level by level over the
+divisors $d>1$ of $v$, in increasing order. The coset sums $a_d$ on $\mathbb{Z}_d$ split as $d\,a_d = \sum_{e\mid d}P_e$,
+where $P_e$ carries the characters of order $e$; the levels $e<d$ fix $P_e$, so the level $d$ chooses $P_d$. For an
+integer $t$ in the decomposition group of every prime ideal above $n$ on the level $d$, Kronecker descent (as in
+Result~\ref{thm:kronecker}) gives $P_d(te) = \varepsilon P_d(e+j)$ for all $e$, with a sign $\varepsilon$ and a shift
+$j$; along the cycles of $y\mapsto t(y-j)$ each value of $a_d$ then determines the next, and one value in each cycle is
+free. A complete level must meet the conditions of Result~\ref{lem:contraction}, contract to the lower levels and meet
+the bounds $\sum_h|a(h)|\le k\le\sum_h\bar m(a(h))$ of Proposition~\ref{prop:marked}. If no choice survives the last
+level $d = v$, for both signs of $s$ and every pair $(\varepsilon,j)$, then $\mathbb{Z}_v$ has no signed difference set
+with parameters $(v,k,\lambda)$. Lean proves this (\lean{CyclicSearch.not\_hasSDS\_of\_cycSearch}) and evaluates the
+search in \zrows{Z76} cases. The method is classical (Baumert~\cite{baumert}); the search as a certificate that Lean
+checks is ours.
+
+\subsubsection*{Contraction, then lift}
+% C103
+For the smallest cases the search runs on $G$ itself, organised by a quotient $G\to H$ with fibres of size $c$. The
+first phase lists every integer vector on $H$ that can be the coset sums of a signed difference set, up to translation
+and negation: a vector with sum $s$, its largest absolute value at $0$, and the conditions of
+Result~\ref{lem:contraction}. The second phase shows, for each listed vector $b$, that no $D\colon G\to\{0,\pm1\}$ with
+coset sums $b$ has autocorrelation $\lambda$ off $0$. It assigns the cosets one by one, each with every sign pattern of
+the right sum; it cuts a branch when at some shift the autocorrelation of the assigned part is further from $\lambda$
+than the pairs not yet assigned can repair, and it keeps only the lexicographically least image under the affine maps of
+$G$ that fix every coset. Lean proves that the two phases together exclude a signed difference set
+(\lean{LiftSearch.not\_hasSDS\_of\_lift}) and evaluates them in \zrows{Z33} cases. Contraction followed by a lift is the
+method of Gordon~\cite[\S5]{gordon}, after Algorithm~1 of Arasu, Gordon and Zhang~\cite{agz}; the search as a
+certificate that Lean checks is ours. The \zrows{Z33} cases, of order at most $36$, were settled first in Masselot's
+census~\cite{masselot}.
+
+\subsubsection*{Searches on the open cases}
+The programs of this appendix also ran on \openSearched{} of the open cases (Section~\ref{sec:open-search}). The runs
+are orbit exhaustions on the orbits of the multipliers of Result~\ref{thm:mcfarland}, stopped at a node limit; the
+lattice closing of the mod-$q$ split (Proposition~\ref{prop:modqsplit}) and the spectral decision over the quotients of
+$G$ in the manner of Baumert, run in floating point and on part of the cases repeated in exact arithmetic; the joins of
+complete lists of channels (Propositions~\ref{prop:join2}--\ref{prop:oddfibre}) and the tower and block searches of
+Appendix~\ref{app:tech-characters}, in exact arithmetic; and searches for a set by the methods of
+Section~\ref{sec:setsfound}. A case has the label E when one of its searches is exhaustive in the sense of
+Section~\ref{sec:open-search}: complete, in exact arithmetic or repeated in exact arithmetic by an independent program,
+and with every reduction a Lean theorem, a published result or examined in a recorded review. Every other searched case
+has the label N; these are the cases with complete runs in floating point only or with a reduction not checked, with
+runs stopped at a limit, and with searches for a set that found none. Table~\ref{tab:searches} gives the counts, and
+the file \texttt{papers/P2/data/open/searches.tsv} in~\repo{} lists each search with its program, its reductions and its
+label. No case with either label counts as settled.
+
+\subsubsection*{The building-set search for $(243,177,96)$}
+% E24
+For the \twinsCases{} open cases with parameters $(243,177,96)$ (Section~\ref{sec:problems}, Problem~1) we searched for
+a building set of the kind of Example~\ref{ex:twins}: three pieces $A_0,A_1,A_2\colon N\to\{0,\pm1\}$ on a subgroup $N$
+of index $3$, with sums $54$, $54$ and $45$, such that every nontrivial character $\psi$ of $N$ is nonzero on exactly
+one piece, with $|\psi(A_t)| = 9$ there. The pieces do not interact. So the program first decides, for each set of
+classes of characters up to the automorphisms of $N$ and each sum, whether a piece that owns exactly these classes
+exists, by an integer program solved with HiGHS; then it looks for a partition of the classes into three feasible
+pieces; a piece left undecided at its time limit counts as feasible or is decided by a longer run. It finds no partition on $N = \mathbb{Z}_9^2$ and none on
+$N = \mathbb{Z}_3^2\times\mathbb{Z}_9$. On the sums $36$, $36$ and $27$ of the parameters $(243,121,40)$ the same
+program finds building sets on both subgroups, among them one that gives the set on
+$\mathbb{Z}_3^2\times\mathbb{Z}_{27}$ of Example~\ref{ex:twins}. HiGHS runs in floating point and its verdicts are not
+certified, so the label is N: our search found none, but we have no proof that none exists. The search covers building
+sets on these two subgroups only; the cases stay open. It is recorded as experiment E24 in the repository
+(\texttt{experiments/E24}).
+
+\subsubsection*{Searches for a set}
 The sets of Section~\ref{sec:family8} were found by searches with a prescribed automorphism group, by cyclotomy, and by transfers and
 combinations of known objects; a set needs no search certificate, since Lean checks it directly.
 

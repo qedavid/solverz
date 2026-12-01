@@ -45,7 +45,7 @@ LABEL = {  # criterion name in reach.tsv -> (paper label, paper name, settled ov
     "Wilbrink at 2": ("thm:wilbrink", "Wilbrink at $2$", None),
     "Slice lemma, rule P": ("cor:ruleP", "Rule P", None),
     "Cube rule": ("thm:cube", "Cube rule", None),
-    "SC2 (2-groups, n = 4^e)": ("rem:sc2", "Slice profiles at $n = 4^e$", None),
+    "SC2 (2-groups, n = 4^e)": ("prop:sc2", "Slice profiles at $n = 4^e$", None),
 }
 rows = list(csv.DictReader(SRC.open(encoding="utf-8"), delimiter="\t"))
 # kills per curated criterion: the union of its rule files' KILL rows on `none` cases (as analyze.py); only complete scans count
