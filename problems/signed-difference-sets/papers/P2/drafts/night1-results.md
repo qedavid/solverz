@@ -25,7 +25,7 @@ exhaust under any given unit group), `solver/src/bin/x_dds_search.rs` (DDS exhau
   Independent cross-check with R89's `exh.rs` (X = G − D model, own orbit BFS, solutions rechecked on G): controls
   N1216 16 sets and N3408 24 sets (= R89's counts); N9542 0 sets (1.7·10⁶ nodes, done), N31416 0 (1 node);
   N33766/N33768 interrupted (the harness reaped the job under memory pressure), resuming. (Usage-limit pause
-  ~07:30–13:29; resumed 13:29.) R89's engine is slower here: N33766 not done in 550 s, N33768 not in 170 s; a 1-hour run on both started 13:56 (`scratch/agent4/e_thA/exh_out4.txt`, still running at hand-off). Recorded as **E35** + index row (`experiments/E35/`, groups reproduce from the folder).
+  ~07:30–13:29; resumed 13:29.) R89's engine is slower here: N33766 not done in 550 s, N33768 not in 170 s; a 1-hour run on both (13:56–14:56): **N33768 0 sets (233,517,003 nodes, 706 s, done)**; N33766 not finished in the hour, so it rests on one engine. Recorded as **E35** + index row (`experiments/E35/`, groups reproduce from the folder).
 - **DDG (item 2), E36 claimed.** Direct exhaust instead of the fold: `x_dds_search` lists every D ∋ 0, |D| = 15, with
   D D⁽⁻¹⁾ = 15 + 6(N − 1) + 7(G − N), for every subgroup N of order 8 of each abelian G of order 32 (all 239 pairs; the
   complement covers (32,17,8,9)). Validation: on all 5 groups of order 16 × 5 parameter sets (N of order 4), counts
