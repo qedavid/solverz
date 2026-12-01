@@ -1,4 +1,4 @@
-key	verdict	evidence	tier	record_date	version_proxy	census_4ndrxxs
+key	verdict	evidence	tier	record_date	first_version	census_4ndrxxs
 SDS(27,25,16,[3,9])	none	lean	lean	2026-11-15	v1.0	no
 SDS(32,20,4,[32])	none	replay	multiple	2026-11-15	v1.0	no
 SDS(36,29,4,[2,18])	none	lean	lean	2026-11-15	v1.0	no
@@ -2781,13 +2781,13 @@ SDS(192,138,38,[8,24])	none	claim	single route, independently re-derived	2026-11
 SDS(192,150,6,[192])	none	lean	lean	2026-11-15	v1.0	no
 SDS(192,150,6,[2,2,2,2,12])	none	lean	lean	2026-11-15	v1.0	no
 SDS(192,150,6,[2,2,2,2,2,6])	none	lean	lean	2026-11-15	v1.0	no
-SDS(192,150,6,[2,2,2,24])	none	claim	single route, independently re-derived	2026-11-25	v1.0	no
+SDS(192,150,6,[2,2,2,24])	none	claim	single route, independently re-derived	2026-11-25	v1.1	no
 SDS(192,150,6,[2,2,4,12])	none	lean	lean	2026-11-15	v1.0	no
-SDS(192,150,6,[2,2,48])	none	claim	single route, independently re-derived	2026-11-25	v1.0	no
+SDS(192,150,6,[2,2,48])	none	claim	single route, independently re-derived	2026-11-25	v1.1	no
 SDS(192,150,6,[2,4,24])	none	claim	single route, independently re-derived	2026-11-27	v1.1	no
 SDS(192,150,6,[2,96])	none	lean	lean	2026-11-16	v1.0	no
 SDS(192,150,6,[4,4,12])	none	lean	lean	2026-11-15	v1.0	no
-SDS(192,150,6,[4,48])	none	claim	single route, independently re-derived	2026-11-25	v1.0	no
+SDS(192,150,6,[4,48])	none	claim	single route, independently re-derived	2026-11-25	v1.1	no
 SDS(192,150,6,[8,24])	none	claim	single route, independently re-derived	2026-11-27	v1.1	no
 SDS(192,158,58,[192])	none	lean	lean	2026-11-16	v1.0	no
 SDS(192,158,58,[2,2,2,2,12])	none	lean	lean	2026-11-15	v1.0	no
@@ -3099,9 +3099,9 @@ SDS(201,176,76,[201])	none	lean	lean	2026-11-15	v1.0	yes
 SDS(201,184,147,[201])	none	claim	multiple	2026-11-17	v1.0	no
 SDS(203,33,4,[203])	none	lean	lean	2026-11-18	v1.0	yes
 SDS(203,107,7,[203])	none	lean	lean	2026-11-15	v1.0	yes
-SDS(203,110,47,[203])	none	replay	single route, independently re-derived	2026-11-24	v1.0	yes
+SDS(203,110,47,[203])	none	replay	single route, independently re-derived	2026-11-24	v1.1	yes
 SDS(203,115,23,[203])	none	lean	lean	2026-11-16	v1.0	no
-SDS(203,117,54,[203])	none	replay	single route, independently re-derived	2026-11-24	v1.0	yes
+SDS(203,117,54,[203])	none	replay	single route, independently re-derived	2026-11-24	v1.1	yes
 SDS(203,120,28,[203])	none	lean	lean	2026-11-16	v1.0	no
 SDS(203,131,19,[203])	none	replay	single route, independently re-derived	2026-11-27	v1.1	yes
 SDS(203,132,16,[203])	none	replay	single route, independently re-derived	2026-11-27	v1.1	yes
@@ -3151,16 +3151,16 @@ SDS(207,98,17,[3,69])	none	lean	lean	2026-11-16	v1.0	no
 SDS(207,110,29,[207])	none	lean	lean	2026-11-16	v1.0	no
 SDS(207,110,29,[3,69])	none	lean	lean	2026-11-16	v1.0	no
 SDS(207,111,3,[207])	none	replay	single	2026-11-17	v1.0	no
-SDS(207,111,3,[3,69])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(207,111,3,[3,69])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(207,112,48,[3,69])	none	lean	lean	2026-11-16	v1.0	no
 SDS(207,116,8,[207])	none	lean	lean	2026-11-16	v1.0	no
 SDS(207,116,8,[3,69])	none	lean	lean	2026-11-16	v1.0	no
 SDS(207,118,1,[207])	none	lean	lean	2026-11-16	v1.0	no
-SDS(207,118,1,[3,69])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(207,118,1,[3,69])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(207,119,55,[3,69])	none	replay	single	2026-11-16	v1.0	no
 SDS(207,126,5,[3,69])	none	lean	lean	2026-11-15	v1.0	yes
 SDS(207,129,12,[207])	none	lean	lean	2026-11-17	v1.0	no
-SDS(207,129,12,[3,69])	none	replay	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(207,129,12,[3,69])	none	replay	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(207,132,32,[207])	none	lean	lean	2026-11-15	v1.0	yes
 SDS(207,132,32,[3,69])	none	lean	lean	2026-11-15	v1.0	yes
 SDS(207,133,6,[207])	none	lean	lean	2026-11-16	v1.0	no
@@ -3174,7 +3174,7 @@ SDS(207,149,10,[3,69])	none	claim	single route, independently re-derived	2026-11
 SDS(207,152,44,[207])	none	lean	lean	2026-11-16	v1.0	no
 SDS(207,152,44,[3,69])	none	lean	lean	2026-11-16	v1.0	no
 SDS(207,153,36,[207])	none	lean	lean	2026-11-17	v1.0	no
-SDS(207,153,36,[3,69])	none	replay	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(207,153,36,[3,69])	none	replay	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(207,158,7,[3,69])	none	lean	lean	2026-11-16	v1.0	no
 SDS(207,159,15,[207])	none	lean	lean	2026-11-17	v1.0	no
 SDS(207,159,15,[3,69])	none	claim	single	2026-11-22	v1.0	no
@@ -3309,11 +3309,11 @@ SDS(209,192,148,[209])	none	lean	lean	2026-11-15	v1.0	yes
 SDS(209,192,169,[209])	none	lean	lean	2026-11-16	v1.0	no
 SDS(209,196,20,[209])	none	lean	lean	2026-11-15	v1.0	yes
 SDS(209,196,96,[209])	none	lean	lean	2026-11-15	v1.0	yes
-SDS(210,42,6,[210])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
-SDS(210,66,2,[210])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(210,42,6,[210])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
+SDS(210,66,2,[210])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(210,82,18,[210])	none	claim	single	2026-11-17	v1.0	no
-SDS(210,93,12,[210])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
-SDS(210,104,40,[210])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(210,93,12,[210])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
+SDS(210,104,40,[210])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(210,125,4,[210])	none	claim	single	2026-11-22	v1.0	no
 SDS(210,130,30,[210])	none	lean	lean	2026-11-15	v1.0	no
 SDS(210,130,66,[210])	none	lean	lean	2026-11-17	v1.0	no
@@ -3324,7 +3324,7 @@ SDS(210,169,48,[210])	none	lean	lean	2026-11-16	v1.0	no
 SDS(210,177,8,[210])	none	claim	single	2026-11-17	v1.0	no
 SDS(210,177,56,[210])	none	claim	single	2026-11-17	v1.0	no
 SDS(210,180,80,[210])	none	lean	lean	2026-11-15	v1.0	no
-SDS(210,180,144,[210])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(210,180,144,[210])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(210,201,32,[210])	none	lean	lean	2026-11-15	v1.0	no
 SDS(210,201,120,[210])	none	lean	lean	2026-11-15	v1.0	no
 SDS(211,46,1,[211])	none	lean	lean	2026-11-15	v1.0	yes
@@ -3628,7 +3628,7 @@ SDS(219,184,84,[219])	none	lean	lean	2026-11-15	v1.0	no
 SDS(219,211,15,[219])	none	lean	lean	2026-11-15	v1.0	no
 SDS(220,55,6,[2,110])	none	lean	lean	2026-11-15	v1.0	no
 SDS(220,76,12,[2,110])	none	replay	single route, independently re-derived	2026-11-27	v1.1	no
-SDS(220,76,12,[220])	none	replay	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(220,76,12,[220])	none	replay	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(220,85,4,[2,110])	none	lean	lean	2026-11-16	v1.0	no
 SDS(220,109,28,[2,110])	none	lean	lean	2026-11-15	v1.0	no
 SDS(220,127,46,[2,110])	none	lean	lean	2026-11-15	v1.0	no
@@ -4051,13 +4051,13 @@ SDS(231,69,2,[231])	none	claim	single	2026-11-22	v1.0	no
 SDS(231,85,18,[231])	none	claim	single	2026-11-22	v1.0	no
 SDS(231,101,34,[231])	none	claim	single	2026-11-22	v1.0	no
 SDS(231,104,4,[231])	none	lean	lean	2026-11-16	v1.0	no
-SDS(231,105,24,[231])	none	replay	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(231,105,24,[231])	none	replay	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(231,110,43,[231])	none	claim	single	2026-11-22	v1.0	no
 SDS(231,119,19,[231])	none	claim	single	2026-11-16	v1.0	no
 SDS(231,141,74,[231])	none	claim	single	2026-11-22	v1.0	no
 SDS(231,151,3,[231])	none	lean	lean	2026-11-16	v1.0	no
 SDS(231,151,51,[231])	none	lean	lean	2026-11-16	v1.0	no
-SDS(231,154,33,[231])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(231,154,33,[231])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(231,154,87,[231])	none	claim	single	2026-11-22	v1.0	no
 SDS(231,156,12,[231])	none	lean	lean	2026-11-17	v1.0	no
 SDS(231,164,16,[231])	none	lean	lean	2026-11-16	v1.0	no
@@ -4269,7 +4269,7 @@ SDS(240,68,4,[4,60])	none	lean	lean	2026-11-16	v1.0	no
 SDS(240,87,6,[2,120])	none	lean	lean	2026-11-15	v1.0	no
 SDS(240,87,6,[2,2,2,30])	none	lean	lean	2026-11-15	v1.0	no
 SDS(240,87,6,[2,2,60])	none	lean	lean	2026-11-15	v1.0	no
-SDS(240,87,6,[240])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(240,87,6,[240])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(240,87,6,[4,60])	none	lean	lean	2026-11-15	v1.0	no
 SDS(240,96,32,[2,120])	none	claim	single route, independently re-derived	2026-11-27	v1.1	no
 SDS(240,96,32,[2,2,2,30])	none	claim	single route, independently re-derived	2026-11-27	v1.1	no
@@ -4642,7 +4642,7 @@ SDS(243,166,39,[3,81])	none	replay	multiple	2026-11-16	v1.0	no
 SDS(243,166,39,[3,9,9])	none	claim	single	2026-11-22	v1.0	no
 SDS(243,166,39,[9,27])	none	claim	single	2026-11-16	v1.0	no
 SDS(243,166,85,[243])	none	lean	lean	2026-11-15	v1.0	no
-SDS(243,166,85,[3,3,27])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(243,166,85,[3,3,27])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(243,166,85,[3,3,3,3,3])	exists	set-verified	set verified	2026-11-16	v1.0	no
 SDS(243,166,85,[3,3,3,9])	exists	set-verified	set verified	2026-11-28	v1.1	no
 SDS(243,166,85,[3,81])	none	lean	lean	2026-11-15	v1.0	no
@@ -4677,7 +4677,7 @@ SDS(243,174,3,[3,81])	none	lean	lean	2026-11-17	v1.0	no
 SDS(243,174,3,[3,9,9])	open					no
 SDS(243,174,3,[9,27])	none	claim	single route, independently re-derived	2026-11-28	v1.1	no
 SDS(243,177,96,[243])	none	lean	lean	2026-11-15	v1.0	no
-SDS(243,177,96,[3,3,27])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(243,177,96,[3,3,27])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(243,177,96,[3,3,3,3,3])	exists	set-verified	set verified	2026-11-16	v1.0	no
 SDS(243,177,96,[3,3,3,9])	exists	set-verified	set verified	2026-11-16	v1.0	no
 SDS(243,177,96,[3,81])	none	lean	lean	2026-11-15	v1.0	no
@@ -4733,7 +4733,7 @@ SDS(243,201,20,[3,81])	none	lean	lean	2026-11-17	v1.0	no
 SDS(243,201,20,[3,9,9])	none	claim	single	2026-11-22	v1.0	no
 SDS(243,201,20,[9,27])	none	claim	single	2026-11-17	v1.0	no
 SDS(243,201,120,[243])	none	lean	lean	2026-11-15	v1.0	no
-SDS(243,201,120,[3,3,27])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(243,201,120,[3,3,27])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(243,201,120,[3,3,3,3,3])	exists	set-verified	set verified	2026-11-16	v1.0	no
 SDS(243,201,120,[3,3,3,9])	open					no
 SDS(243,201,120,[3,81])	none	lean	lean	2026-11-15	v1.0	no
@@ -5283,7 +5283,7 @@ SDS(252,197,28,[252])	none	replay	single	2026-11-17	v1.0	no
 SDS(252,197,28,[3,84])	none	claim	single route, independently re-derived	2026-11-27	v1.1	no
 SDS(252,197,28,[6,42])	none	lean	lean	2026-11-15	v1.0	no
 SDS(252,204,140,[2,126])	open					no
-SDS(252,204,140,[252])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(252,204,140,[252])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(252,204,140,[3,84])	none	claim	single route, independently re-derived	2026-11-27	v1.1	no
 SDS(252,204,140,[6,42])	none	claim	single route, independently re-derived	2026-11-27	v1.1	no
 SDS(252,205,124,[2,126])	none	lean	lean	2026-11-15	v1.0	no
@@ -5334,13 +5334,13 @@ SDS(253,100,25,[253])	none	lean	lean	2026-11-15	v1.0	no
 SDS(253,109,1,[253])	none	lean	lean	2026-11-16	v1.0	no
 SDS(253,112,12,[253])	none	lean	lean	2026-11-16	v1.0	no
 SDS(253,112,19,[253])	none	lean	lean	2026-11-16	v1.0	no
-SDS(253,121,52,[253])	none	replay	single		v1.1	yes
+SDS(253,121,52,[253])	none	replay	single		v1.0	yes
 SDS(253,133,9,[253])	none	lean	lean	2026-11-16	v1.0	no
 SDS(253,144,3,[253])	none	claim	single route, independently re-derived	2026-11-27	v1.1	no
 SDS(253,144,20,[253])	none	lean	lean	2026-11-16	v1.0	no
 SDS(253,144,36,[253])	none	lean	lean	2026-11-16	v1.0	no
 SDS(253,144,51,[253])	none	lean	lean	2026-11-16	v1.0	no
-SDS(253,144,75,[253])	none	replay	single		v1.1	yes
+SDS(253,144,75,[253])	none	replay	single		v1.0	yes
 SDS(253,148,1,[253])	none	lean	lean	2026-11-15	v1.0	yes
 SDS(253,148,4,[253])	none	lean	lean	2026-11-16	v1.0	no
 SDS(253,169,6,[253])	none	lean	lean	2026-11-16	v1.0	no
@@ -5824,11 +5824,11 @@ SDS(259,219,7,[259])	none	lean	lean	2026-11-16	v1.0	no
 SDS(259,226,1,[259])	none	lean	lean	2026-11-15	v1.0	yes
 SDS(259,226,15,[259])	none	claim	single	2026-11-23	v1.0	no
 SDS(259,228,16,[259])	none	lean	lean	2026-11-15	v1.0	no
-SDS(259,229,54,[259])	none	claim	single route, independently re-derived	2026-11-24	v1.0	yes
+SDS(259,229,54,[259])	none	claim	single route, independently re-derived	2026-11-24	v1.1	yes
 SDS(259,232,84,[259])	none	lean	lean	2026-11-15	v1.0	yes
 SDS(259,238,41,[259])	none	claim	single	2026-11-16	v1.0	no
 SDS(259,250,53,[259])	none	claim	single	2026-11-16	v1.0	no
-SDS(259,250,75,[259])	none	replay	single route, independently re-derived	2026-11-24	v1.0	yes
+SDS(259,250,75,[259])	none	replay	single route, independently re-derived	2026-11-24	v1.1	yes
 SDS(259,250,197,[259])	none	lean	lean	2026-11-16	v1.0	no
 SDS(259,253,126,[259])	none	lean	lean	2026-11-15	v1.0	no
 SDS(260,53,4,[2,130])	none	lean	lean	2026-11-15	v1.0	no
@@ -6039,7 +6039,7 @@ SDS(264,88,24,[2,2,66])	none	lean	lean	2026-11-15	v1.0	no
 SDS(264,88,24,[264])	none	lean	lean	2026-11-15	v1.0	no
 SDS(264,93,12,[2,132])	none	claim	single route, independently re-derived	2026-11-27	v1.1	no
 SDS(264,93,12,[2,2,66])	none	claim	single route, independently re-derived	2026-11-27	v1.1	no
-SDS(264,93,12,[264])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(264,93,12,[264])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(264,104,4,[2,132])	none	claim	single	2026-11-22	v1.0	no
 SDS(264,104,4,[2,2,66])	none	claim	single	2026-11-22	v1.0	no
 SDS(264,104,4,[264])	none	claim	single	2026-11-18	v1.0	no
@@ -6488,13 +6488,13 @@ SDS(275,154,29,[5,55])	none	lean	lean	2026-11-18	v1.0	no
 SDS(275,155,31,[275])	none	lean	lean	2026-11-17	v1.0	no
 SDS(275,155,31,[5,55])	none	claim	single	2026-11-17	v1.0	no
 SDS(275,162,63,[275])	none	lean	lean	2026-11-17	v1.0	yes
-SDS(275,162,63,[5,55])	none	claim	single route, independently re-derived	2026-11-24	v1.0	yes
+SDS(275,162,63,[5,55])	none	claim	single route, independently re-derived	2026-11-24	v1.1	yes
 SDS(275,165,94,[275])	none	replay	multiple	2026-11-16	v1.0	no
 SDS(275,165,94,[5,55])	none	claim	single	2026-11-17	v1.0	no
 SDS(275,171,27,[275])	none	lean	lean	2026-11-15	v1.0	no
 SDS(275,171,27,[5,55])	none	lean	lean	2026-11-15	v1.0	no
 SDS(275,173,74,[275])	none	lean	lean	2026-11-17	v1.0	yes
-SDS(275,173,74,[5,55])	none	claim	single route, independently re-derived	2026-11-24	v1.0	yes
+SDS(275,173,74,[5,55])	none	claim	single route, independently re-derived	2026-11-24	v1.1	yes
 SDS(275,186,61,[275])	none	lean	lean	2026-11-16	v1.0	no
 SDS(275,186,61,[5,55])	none	lean	lean	2026-11-18	v1.0	no
 SDS(275,187,87,[275])	none	lean	lean	2026-11-16	v1.0	no
@@ -6510,14 +6510,14 @@ SDS(275,201,76,[5,55])	none	lean	lean	2026-11-18	v1.0	no
 SDS(275,206,25,[275])	none	claim	multiple	2026-11-17	v1.0	no
 SDS(275,206,25,[5,55])	none	claim	multiple	2026-11-17	v1.0	no
 SDS(275,211,35,[275])	none	lean	lean	2026-11-17	v1.0	yes
-SDS(275,211,35,[5,55])	none	claim	single route, independently re-derived	2026-11-24	v1.0	yes
+SDS(275,211,35,[5,55])	none	claim	single route, independently re-derived	2026-11-24	v1.1	yes
 SDS(275,211,111,[275])	none	lean	lean	2026-11-16	v1.0	no
 SDS(275,211,111,[5,55])	none	claim	single route, independently re-derived	2026-11-27	v1.1	no
 SDS(275,213,22,[275])	none	claim	multiple	2026-11-17	v1.0	no
 SDS(275,213,22,[5,55])	none	claim	single	2026-11-17	v1.0	no
 SDS(275,214,45,[275])	none	lean	lean	2026-11-16	v1.0	no
 SDS(275,214,45,[5,55])	none	lean	lean	2026-11-16	v1.0	no
-SDS(275,230,5,[275])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(275,230,5,[275])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(275,230,5,[5,55])	none	claim	single	2026-11-22	v1.0	no
 SDS(275,235,171,[275])	none	lean	lean	2026-11-15	v1.0	no
 SDS(275,235,171,[5,55])	none	lean	lean	2026-11-15	v1.0	no
@@ -6538,7 +6538,7 @@ SDS(275,265,96,[5,55])	none	lean	lean	2026-11-15	v1.0	no
 SDS(275,270,19,[275])	none	claim	single	2026-11-17	v1.0	no
 SDS(275,270,19,[5,55])	none	claim	single	2026-11-17	v1.0	no
 SDS(275,270,145,[275])	none	lean	lean	2026-11-17	v1.0	no
-SDS(275,270,145,[5,55])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(275,270,145,[5,55])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(275,272,128,[275])	none	lean	lean	2026-11-15	v1.0	no
 SDS(275,272,128,[5,55])	none	lean	lean	2026-11-15	v1.0	no
 SDS(276,59,10,[2,138])	none	lean	lean	2026-11-15	v1.0	no
@@ -6621,7 +6621,7 @@ SDS(279,122,1,[3,93])	none	lean	lean	2026-11-15	v1.0	yes
 SDS(279,125,22,[279])	none	lean	lean	2026-11-16	v1.0	no
 SDS(279,125,22,[3,93])	none	lean	lean	2026-11-16	v1.0	no
 SDS(279,127,3,[279])	none	replay	single	2026-11-23	v1.0	yes
-SDS(279,127,3,[3,93])	none	claim	single route, independently re-derived	2026-11-24	v1.0	yes
+SDS(279,127,3,[3,93])	none	claim	single route, independently re-derived	2026-11-24	v1.1	yes
 SDS(279,129,32,[279])	none	lean	lean	2026-11-16	v1.0	no
 SDS(279,129,32,[3,93])	none	lean	lean	2026-11-16	v1.0	no
 SDS(279,137,28,[279])	none	lean	lean	2026-11-16	v1.0	no
@@ -6672,8 +6672,8 @@ SDS(279,193,36,[279])	none	lean	lean	2026-11-16	v1.0	no
 SDS(279,193,36,[3,93])	none	lean	lean	2026-11-16	v1.0	no
 SDS(279,193,112,[279])	none	lean	lean	2026-11-15	v1.0	no
 SDS(279,193,112,[3,93])	none	lean	lean	2026-11-15	v1.0	no
-SDS(279,194,19,[279])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
-SDS(279,194,19,[3,93])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(279,194,19,[279])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
+SDS(279,194,19,[3,93])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(279,202,9,[279])	none	lean	lean	2026-11-16	v1.0	no
 SDS(279,202,9,[3,93])	none	lean	lean	2026-11-16	v1.0	no
 SDS(279,205,42,[279])	none	lean	lean	2026-11-16	v1.0	no
@@ -6694,8 +6694,8 @@ SDS(279,222,51,[279])	none	lean	lean	2026-11-15	v1.0	no
 SDS(279,222,51,[3,93])	none	lean	lean	2026-11-16	v1.0	no
 SDS(279,222,89,[279])	none	lean	lean	2026-11-17	v1.0	no
 SDS(279,222,89,[3,93])	none	lean	lean	2026-11-16	v1.0	no
-SDS(279,230,13,[279])	none	replay	single		v1.1	yes
-SDS(279,230,13,[3,93])	none	replay	single		v1.1	yes
+SDS(279,230,13,[279])	none	replay	single		v1.0	yes
+SDS(279,230,13,[3,93])	none	replay	single		v1.0	yes
 SDS(279,230,167,[279])	none	lean	lean	2026-11-15	v1.0	no
 SDS(279,230,167,[3,93])	none	lean	lean	2026-11-16	v1.0	no
 SDS(279,238,27,[279])	none	claim	single	2026-11-22	v1.0	no
@@ -6711,7 +6711,7 @@ SDS(279,246,143,[3,93])	none	lean	lean	2026-11-16	v1.0	no
 SDS(279,252,108,[279])	none	lean	lean	2026-11-15	v1.0	no
 SDS(279,252,108,[3,93])	none	replay	single	2026-11-23	v1.0	no
 SDS(279,255,3,[279])	none	lean	lean	2026-11-15	v1.0	no
-SDS(279,255,3,[3,93])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(279,255,3,[3,93])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(279,257,208,[279])	none	lean	lean	2026-11-16	v1.0	no
 SDS(279,257,208,[3,93])	none	lean	lean	2026-11-16	v1.0	no
 SDS(279,261,50,[279])	none	claim	single	2026-11-22	v1.0	no
@@ -6732,10 +6732,10 @@ SDS(279,276,8,[279])	none	lean	lean	2026-11-15	v1.0	no
 SDS(279,276,8,[3,93])	none	lean	lean	2026-11-15	v1.0	no
 SDS(280,40,4,[2,140])	none	lean	lean	2026-11-15	v1.0	no
 SDS(280,40,4,[2,2,70])	none	lean	lean	2026-11-15	v1.0	no
-SDS(280,40,4,[280])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(280,40,4,[280])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(280,72,8,[2,140])	none	claim	single route, independently re-derived	2026-11-27	v1.1	no
 SDS(280,72,8,[2,2,70])	none	claim	single route, independently re-derived	2026-11-27	v1.1	no
-SDS(280,72,8,[280])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(280,72,8,[280])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(280,94,30,[2,140])	none	lean	lean	2026-11-16	v1.0	no
 SDS(280,94,30,[2,2,70])	none	lean	lean	2026-11-16	v1.0	no
 SDS(280,94,30,[280])	none	lean	lean	2026-11-16	v1.0	no
@@ -8198,7 +8198,7 @@ SDS(307,298,21,[307])	none	lean	lean	2026-11-16	v1.0	no
 SDS(307,298,117,[307])	none	lean	lean	2026-11-16	v1.0	no
 SDS(307,306,135,[307])	none	lean	lean	2026-11-15	v1.0	yes
 SDS(308,68,4,[2,154])	none	claim	single	2026-11-22	v1.0	no
-SDS(308,68,4,[308])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(308,68,4,[308])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(308,99,18,[2,154])	none	lean	lean	2026-11-16	v1.0	no
 SDS(308,99,18,[308])	none	lean	lean	2026-11-16	v1.0	no
 SDS(308,101,20,[2,154])	none	lean	lean	2026-11-15	v1.0	no
@@ -8214,11 +8214,11 @@ SDS(308,176,32,[308])	none	lean	lean	2026-11-17	v1.0	no
 SDS(308,179,10,[2,154])	none	lean	lean	2026-11-15	v1.0	no
 SDS(308,179,10,[308])	none	lean	lean	2026-11-15	v1.0	no
 SDS(308,187,66,[2,154])	none	claim	single route, independently re-derived	2026-11-27	v1.1	no
-SDS(308,187,66,[308])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(308,187,66,[308])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(308,199,30,[2,154])	none	lean	lean	2026-11-15	v1.0	no
 SDS(308,199,30,[308])	none	lean	lean	2026-11-15	v1.0	no
 SDS(308,209,88,[2,154])	none	claim	single route, independently re-derived	2026-11-27	v1.1	no
-SDS(308,209,88,[308])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(308,209,88,[308])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(308,212,112,[2,154])	none	lean	lean	2026-11-17	v1.0	no
 SDS(308,212,112,[308])	none	lean	lean	2026-11-17	v1.0	no
 SDS(308,227,2,[2,154])	none	lean	lean	2026-11-15	v1.0	no
@@ -8436,7 +8436,7 @@ SDS(312,70,6,[2,2,78])	none	lean	lean	2026-11-16	v1.0	no
 SDS(312,70,6,[312])	none	lean	lean	2026-11-15	v1.0	no
 SDS(312,105,24,[2,156])	none	claim	single route, independently re-derived	2026-11-27	v1.1	no
 SDS(312,105,24,[2,2,78])	none	claim	single route, independently re-derived	2026-11-27	v1.1	no
-SDS(312,105,24,[312])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(312,105,24,[312])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(312,112,12,[2,156])	none	claim	single	2026-11-22	v1.0	no
 SDS(312,112,12,[2,2,78])	none	lean	lean	2026-11-15	v1.0	no
 SDS(312,112,12,[312])	exists	set-verified	set verified	2026-11-22	v1.0	no
@@ -8478,7 +8478,7 @@ SDS(312,240,44,[2,2,78])	none	lean	lean	2026-11-15	v1.0	no
 SDS(312,240,44,[312])	none	lean	lean	2026-11-17	v1.0	no
 SDS(312,243,162,[2,156])	none	replay	single route, independently re-derived	2026-11-26	v1.1	no
 SDS(312,243,162,[2,2,78])	none	claim	single route, independently re-derived	2026-11-27	v1.1	no
-SDS(312,243,162,[312])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(312,243,162,[312])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(312,245,124,[2,156])	none	lean	lean	2026-11-15	v1.0	no
 SDS(312,245,124,[2,2,78])	none	lean	lean	2026-11-15	v1.0	no
 SDS(312,245,124,[312])	none	lean	lean	2026-11-15	v1.0	no
@@ -8524,7 +8524,7 @@ SDS(315,76,12,[315])	none	claim	multiple	2026-11-16	v1.0	no
 SDS(315,89,8,[3,105])	none	lean	lean	2026-11-16	v1.0	no
 SDS(315,89,8,[315])	none	lean	lean	2026-11-16	v1.0	no
 SDS(315,90,9,[3,105])	none	claim	single route, independently re-derived	2026-11-27	v1.1	no
-SDS(315,90,9,[315])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(315,90,9,[315])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(315,110,29,[3,105])	none	lean	lean	2026-11-16	v1.0	no
 SDS(315,110,29,[315])	none	lean	lean	2026-11-16	v1.0	no
 SDS(315,120,20,[3,105])	none	lean	lean	2026-11-15	v1.0	no
@@ -9197,9 +9197,9 @@ SDS(324,137,56,[18,18])	none	claim	single	2026-11-22	v1.0	no
 SDS(324,137,56,[2,162])	none	lean	lean	2026-11-15	v1.0	no
 SDS(324,137,56,[3,108])	none	lean	lean	2026-11-15	v1.0	no
 SDS(324,137,56,[3,3,3,12])	exists	set-verified	set verified	2026-11-26	v1.1	no
-SDS(324,137,56,[3,3,36])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(324,137,56,[3,3,36])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(324,137,56,[3,3,6,6])	exists	set-verified	set verified	2026-11-26	v1.1	no
-SDS(324,137,56,[3,6,18])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(324,137,56,[3,6,18])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(324,137,56,[324])	none	lean	lean	2026-11-15	v1.0	no
 SDS(324,137,56,[6,54])	none	lean	lean	2026-11-15	v1.0	no
 SDS(324,137,56,[9,36])	none	claim	single	2026-11-22	v1.0	no
@@ -9237,9 +9237,9 @@ SDS(324,191,110,[18,18])	none	claim	single	2026-11-22	v1.0	no
 SDS(324,191,110,[2,162])	none	lean	lean	2026-11-15	v1.0	no
 SDS(324,191,110,[3,108])	none	lean	lean	2026-11-15	v1.0	no
 SDS(324,191,110,[3,3,3,12])	exists	set-verified	set verified	2026-11-26	v1.1	no
-SDS(324,191,110,[3,3,36])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(324,191,110,[3,3,36])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(324,191,110,[3,3,6,6])	exists	set-verified	set verified	2026-11-26	v1.1	no
-SDS(324,191,110,[3,6,18])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(324,191,110,[3,6,18])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(324,191,110,[324])	none	lean	lean	2026-11-15	v1.0	no
 SDS(324,191,110,[6,54])	none	lean	lean	2026-11-15	v1.0	no
 SDS(324,191,110,[9,36])	none	claim	single	2026-11-22	v1.0	no
@@ -9287,9 +9287,9 @@ SDS(324,237,156,[18,18])	none	claim	single	2026-11-22	v1.0	no
 SDS(324,237,156,[2,162])	none	lean	lean	2026-11-15	v1.0	no
 SDS(324,237,156,[3,108])	none	lean	lean	2026-11-15	v1.0	no
 SDS(324,237,156,[3,3,3,12])	open					no
-SDS(324,237,156,[3,3,36])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(324,237,156,[3,3,36])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(324,237,156,[3,3,6,6])	open					no
-SDS(324,237,156,[3,6,18])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(324,237,156,[3,6,18])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(324,237,156,[324])	none	lean	lean	2026-11-15	v1.0	no
 SDS(324,237,156,[6,54])	none	lean	lean	2026-11-15	v1.0	no
 SDS(324,237,156,[9,36])	none	claim	single	2026-11-22	v1.0	no
@@ -9426,14 +9426,14 @@ SDS(325,160,60,[5,65])	none	lean	lean	2026-11-15	v1.0	yes
 SDS(325,172,41,[325])	none	lean	lean	2026-11-17	v1.0	no
 SDS(325,172,41,[5,65])	open					no
 SDS(325,193,2,[325])	none	lean	lean	2026-11-17	v1.0	no
-SDS(325,193,2,[5,65])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(325,193,2,[5,65])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(325,193,112,[5,65])	none	replay	single	2026-11-16	v1.0	no
 SDS(325,205,105,[325])	none	lean	lean	2026-11-15	v1.0	yes
 SDS(325,205,105,[5,65])	none	lean	lean	2026-11-15	v1.0	yes
 SDS(325,208,12,[325])	none	lean	lean	2026-11-15	v1.0	yes
 SDS(325,208,12,[5,65])	none	lean	lean	2026-11-15	v1.0	yes
 SDS(325,220,9,[325])	none	lean	lean	2026-11-17	v1.0	no
-SDS(325,220,9,[5,65])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(325,220,9,[5,65])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(325,225,14,[325])	none	lean	lean	2026-11-17	v1.0	no
 SDS(325,225,14,[5,65])	none	claim	single route, independently re-derived	2026-11-27	v1.1	no
 SDS(325,229,129,[325])	none	lean	lean	2026-11-15	v1.0	yes
@@ -9444,7 +9444,7 @@ SDS(325,244,19,[325])	none	lean	lean	2026-11-15	v1.0	no
 SDS(325,244,19,[5,65])	none	claim	single	2026-11-23	v1.0	no
 SDS(325,244,180,[5,65])	none	lean	lean	2026-11-15	v1.0	yes
 SDS(325,256,65,[325])	none	lean	lean	2026-11-17	v1.0	no
-SDS(325,256,65,[5,65])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(325,256,65,[5,65])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(325,265,40,[325])	none	lean	lean	2026-11-15	v1.0	no
 SDS(325,265,40,[5,65])	none	claim	single	2026-11-23	v1.0	no
 SDS(325,265,134,[325])	none	replay	multiple	2026-11-16	v1.0	no
@@ -9744,8 +9744,8 @@ SDS(333,160,3,[3,111])	none	replay	multiple	2026-11-17	v1.0	no
 SDS(333,160,3,[333])	none	replay	multiple	2026-11-17	v1.0	no
 SDS(333,161,34,[3,111])	none	claim	single	2026-11-16	v1.0	no
 SDS(333,161,34,[333])	none	claim	single	2026-11-16	v1.0	no
-SDS(333,164,16,[3,111])	none	replay	single route, independently re-derived	2026-11-24	v1.0	yes
-SDS(333,164,16,[333])	none	replay	single route, independently re-derived	2026-11-24	v1.0	yes
+SDS(333,164,16,[3,111])	none	replay	single route, independently re-derived	2026-11-24	v1.1	yes
+SDS(333,164,16,[333])	none	replay	single route, independently re-derived	2026-11-24	v1.1	yes
 SDS(333,173,29,[3,111])	none	claim	single	2026-11-21	v1.0	no
 SDS(333,173,29,[333])	none	lean	lean	2026-11-15	v1.0	no
 SDS(333,176,7,[3,111])	none	lean	lean	2026-11-15	v1.0	no
@@ -9790,11 +9790,11 @@ SDS(333,253,189,[3,111])	none	lean	lean	2026-11-16	v1.0	no
 SDS(333,253,189,[333])	none	lean	lean	2026-11-16	v1.0	no
 SDS(333,256,99,[3,111])	none	lean	lean	2026-11-16	v1.0	no
 SDS(333,256,99,[333])	none	lean	lean	2026-11-16	v1.0	no
-SDS(333,260,8,[3,111])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(333,260,8,[3,111])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(333,260,8,[333])	none	lean	lean	2026-11-15	v1.0	no
 SDS(333,260,37,[3,111])	open					no
 SDS(333,260,37,[333])	none	lean	lean	2026-11-17	v1.0	no
-SDS(333,261,9,[3,111])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(333,261,9,[3,111])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(333,261,9,[333])	none	lean	lean	2026-11-15	v1.0	no
 SDS(333,261,149,[3,111])	none	claim	single	2026-11-16	v1.0	no
 SDS(333,261,149,[333])	none	claim	single	2026-11-17	v1.0	no
@@ -9822,8 +9822,8 @@ SDS(333,313,24,[3,111])	none	lean	lean	2026-11-15	v1.0	no
 SDS(333,313,24,[333])	none	lean	lean	2026-11-15	v1.0	no
 SDS(333,317,217,[3,111])	none	lean	lean	2026-11-15	v1.0	no
 SDS(333,317,217,[333])	none	lean	lean	2026-11-15	v1.0	no
-SDS(333,324,65,[3,111])	none	replay	single route, independently re-derived	2026-11-24	v1.0	yes
-SDS(333,324,65,[333])	none	claim	single route, independently re-derived	2026-11-24	v1.0	yes
+SDS(333,324,65,[3,111])	none	replay	single route, independently re-derived	2026-11-24	v1.1	yes
+SDS(333,324,65,[333])	none	claim	single route, independently re-derived	2026-11-24	v1.1	yes
 SDS(333,324,101,[3,111])	open					no
 SDS(333,324,101,[333])	none	lean	lean	2026-11-17	v1.0	no
 SDS(333,324,296,[3,111])	none	lean	lean	2026-11-15	v1.0	no
@@ -10962,8 +10962,8 @@ SDS(351,284,220,[351])	none	lean	lean	2026-11-15	v1.0	no
 SDS(351,289,228,[3,117])	none	lean	lean	2026-11-16	v1.0	no
 SDS(351,289,228,[3,3,39])	none	lean	lean	2026-11-16	v1.0	no
 SDS(351,289,228,[351])	none	lean	lean	2026-11-16	v1.0	no
-SDS(351,296,52,[3,117])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
-SDS(351,296,52,[3,3,39])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(351,296,52,[3,117])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
+SDS(351,296,52,[3,3,39])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(351,296,52,[351])	none	lean	lean	2026-11-16	v1.0	no
 SDS(351,309,66,[3,117])	none	lean	lean	2026-11-18	v1.0	no
 SDS(351,309,66,[3,3,39])	none	lean	lean	2026-11-18	v1.0	no
@@ -10977,14 +10977,14 @@ SDS(351,316,172,[351])	none	lean	lean	2026-11-16	v1.0	no
 SDS(351,319,3,[3,117])	none	claim	single	2026-11-22	v1.0	no
 SDS(351,319,3,[3,3,39])	open					no
 SDS(351,319,3,[351])	none	lean	lean	2026-11-16	v1.0	no
-SDS(351,319,75,[3,117])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(351,319,75,[3,117])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(351,319,75,[3,3,39])	none	claim	single	2026-11-17	v1.0	no
 SDS(351,319,75,[351])	none	lean	lean	2026-11-16	v1.0	no
 SDS(351,324,288,[3,117])	none	replay	single	2026-11-23	v1.0	no
 SDS(351,324,288,[3,3,39])	none	replay	single	2026-11-23	v1.0	no
 SDS(351,324,288,[351])	none	replay	single	2026-11-23	v1.0	no
 SDS(351,326,1,[3,117])	none	claim	single	2026-11-17	v1.0	yes
-SDS(351,326,1,[3,3,39])	none	claim	single route, independently re-derived	2026-11-24	v1.0	yes
+SDS(351,326,1,[3,3,39])	none	claim	single route, independently re-derived	2026-11-24	v1.1	yes
 SDS(351,326,1,[351])	none	lean	lean	2026-11-16	v1.0	yes
 SDS(351,326,299,[3,117])	none	replay	single	2026-11-22	v1.0	no
 SDS(351,326,299,[3,3,39])	none	claim	single route, independently re-derived	2026-11-27	v1.1	no
@@ -10992,8 +10992,8 @@ SDS(351,326,299,[351])	none	lean	lean	2026-11-16	v1.0	no
 SDS(351,329,16,[3,117])	none	claim	single	2026-11-17	v1.0	no
 SDS(351,329,16,[3,3,39])	open					no
 SDS(351,329,16,[351])	none	lean	lean	2026-11-16	v1.0	no
-SDS(351,329,212,[3,117])	none	claim	single route, independently re-derived	2026-11-24	v1.0	yes
-SDS(351,329,212,[3,3,39])	none	claim	single route, independently re-derived	2026-11-24	v1.0	yes
+SDS(351,329,212,[3,117])	none	claim	single route, independently re-derived	2026-11-24	v1.1	yes
+SDS(351,329,212,[3,3,39])	none	claim	single route, independently re-derived	2026-11-24	v1.1	yes
 SDS(351,329,212,[351])	none	lean	lean	2026-11-16	v1.0	yes
 SDS(351,344,100,[3,117])	none	lean	lean	2026-11-15	v1.0	no
 SDS(351,344,100,[3,3,39])	none	lean	lean	2026-11-15	v1.0	no
@@ -11581,7 +11581,7 @@ SDS(360,255,30,[2,180])	none	lean	lean	2026-11-15	v1.0	no
 SDS(360,255,30,[2,2,90])	none	lean	lean	2026-11-15	v1.0	no
 SDS(360,255,30,[2,6,30])	none	lean	lean	2026-11-15	v1.0	no
 SDS(360,255,30,[3,120])	open					no
-SDS(360,255,30,[360])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(360,255,30,[360])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(360,255,30,[6,60])	none	lean	lean	2026-11-15	v1.0	no
 SDS(360,264,8,[2,180])	none	claim	single route, independently re-derived	2026-11-28	v1.1	no
 SDS(360,264,8,[2,2,90])	none	claim	single route, independently re-derived	2026-11-28	v1.1	no
@@ -12405,7 +12405,7 @@ SDS(372,303,78,[372])	none	lean	lean	2026-11-15	v1.0	no
 SDS(372,305,16,[2,186])	none	lean	lean	2026-11-15	v1.0	no
 SDS(372,305,16,[372])	none	lean	lean	2026-11-15	v1.0	no
 SDS(372,308,52,[2,186])	open					no
-SDS(372,308,52,[372])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(372,308,52,[372])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(372,317,148,[2,186])	none	lean	lean	2026-11-15	v1.0	no
 SDS(372,317,148,[372])	none	lean	lean	2026-11-15	v1.0	no
 SDS(372,319,30,[2,186])	none	lean	lean	2026-11-15	v1.0	no
@@ -13590,7 +13590,7 @@ SDS(385,241,72,[385])	none	lean	lean	2026-11-15	v1.0	no
 SDS(385,256,80,[385])	open					no
 SDS(385,256,112,[385])	none	lean	lean	2026-11-16	v1.0	no
 SDS(385,265,9,[385])	none	lean	lean	2026-11-16	v1.0	no
-SDS(385,265,40,[385])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(385,265,40,[385])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(385,265,166,[385])	none	replay	single route, independently re-derived	2026-11-27	v1.1	yes
 SDS(385,289,5,[385])	none	claim	single route, independently re-derived	2026-11-27	v1.1	no
 SDS(385,289,113,[385])	open					no
@@ -13845,7 +13845,7 @@ SDS(389,377,278,[389])	none	lean	lean	2026-11-15	v1.0	yes
 SDS(389,380,65,[389])	none	lean	lean	2026-11-15	v1.0	yes
 SDS(389,384,304,[389])	none	lean	lean	2026-11-15	v1.0	yes
 SDS(389,388,96,[389])	none	lean	lean	2026-11-15	v1.0	yes
-SDS(390,93,12,[390])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(390,93,12,[390])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(390,125,4,[390])	none	lean	lean	2026-11-16	v1.0	no
 SDS(390,141,20,[390])	none	lean	lean	2026-11-16	v1.0	no
 SDS(390,150,50,[390])	none	replay	single	2026-11-22	v1.0	no
@@ -16022,13 +16022,13 @@ SDS(420,252,56,[420])	open					no
 SDS(420,259,138,[2,210])	none	claim	single	2026-11-22	v1.0	no
 SDS(420,259,138,[420])	none	claim	single	2026-11-22	v1.0	no
 SDS(420,260,4,[2,210])	open					no
-SDS(420,260,4,[420])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(420,260,4,[420])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(420,261,92,[2,210])	none	lean	lean	2026-11-15	v1.0	no
 SDS(420,261,92,[420])	none	claim	single	2026-11-22	v1.0	no
 SDS(420,287,118,[2,210])	none	lean	lean	2026-11-15	v1.0	no
 SDS(420,287,118,[420])	none	claim	single	2026-11-17	v1.0	no
 SDS(420,292,36,[2,210])	open					no
-SDS(420,292,36,[420])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(420,292,36,[420])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(420,293,172,[2,210])	none	lean	lean	2026-11-15	v1.0	no
 SDS(420,293,172,[420])	none	lean	lean	2026-11-15	v1.0	no
 SDS(420,295,6,[2,210])	none	lean	lean	2026-11-15	v1.0	no
@@ -16046,7 +16046,7 @@ SDS(420,321,152,[420])	none	claim	single	2026-11-17	v1.0	no
 SDS(420,333,44,[2,210])	none	lean	lean	2026-11-15	v1.0	no
 SDS(420,333,44,[420])	none	lean	lean	2026-11-15	v1.0	no
 SDS(420,336,80,[2,210])	open					no
-SDS(420,336,80,[420])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(420,336,80,[420])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(420,337,48,[2,210])	none	lean	lean	2026-11-15	v1.0	no
 SDS(420,337,48,[420])	none	lean	lean	2026-11-15	v1.0	no
 SDS(420,345,120,[2,210])	none	lean	lean	2026-11-15	v1.0	no
@@ -16072,7 +16072,7 @@ SDS(420,377,88,[420])	none	lean	lean	2026-11-15	v1.0	no
 SDS(420,379,18,[2,210])	none	lean	lean	2026-11-15	v1.0	no
 SDS(420,379,18,[420])	none	lean	lean	2026-11-15	v1.0	no
 SDS(420,388,132,[2,210])	none	claim	single route, independently re-derived	2026-11-27	v1.1	no
-SDS(420,388,132,[420])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(420,388,132,[420])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(420,393,224,[2,210])	none	lean	lean	2026-11-15	v1.0	no
 SDS(420,393,224,[420])	none	lean	lean	2026-11-15	v1.0	no
 SDS(420,395,34,[2,210])	none	lean	lean	2026-11-15	v1.0	no
@@ -17601,7 +17601,7 @@ SDS(440,95,14,[2,220])	none	lean	lean	2026-11-15	v1.0	no
 SDS(440,95,14,[440])	none	replay	multiple	2026-11-16	v1.0	no
 SDS(440,143,22,[2,2,110])	none	lean	lean	2026-11-15	v1.0	no
 SDS(440,143,22,[2,220])	none	lean	lean	2026-11-15	v1.0	no
-SDS(440,143,22,[440])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(440,143,22,[440])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(440,146,2,[2,2,110])	none	lean	lean	2026-11-16	v1.0	no
 SDS(440,146,2,[2,220])	none	lean	lean	2026-11-16	v1.0	no
 SDS(440,146,2,[440])	none	lean	lean	2026-11-16	v1.0	no
@@ -17682,7 +17682,7 @@ SDS(440,382,126,[2,220])	none	lean	lean	2026-11-16	v1.0	no
 SDS(440,382,126,[440])	none	lean	lean	2026-11-15	v1.0	no
 SDS(440,385,264,[2,2,110])	none	lean	lean	2026-11-15	v1.0	no
 SDS(440,385,264,[2,220])	none	lean	lean	2026-11-15	v1.0	no
-SDS(440,385,264,[440])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(440,385,264,[440])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(440,392,196,[2,2,110])	none	lean	lean	2026-11-15	v1.0	no
 SDS(440,392,196,[2,220])	none	lean	lean	2026-11-15	v1.0	no
 SDS(440,392,196,[440])	none	lean	lean	2026-11-15	v1.0	no
@@ -19240,7 +19240,7 @@ SDS(462,93,12,[462])	none	lean	lean	2026-11-16	v1.0	no
 SDS(462,102,2,[462])	none	lean	lean	2026-11-17	v1.0	no
 SDS(462,132,32,[462])	none	lean	lean	2026-11-15	v1.0	no
 SDS(462,150,6,[462])	none	lean	lean	2026-11-17	v1.0	no
-SDS(462,165,44,[462])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(462,165,44,[462])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(462,189,20,[462])	none	lean	lean	2026-11-15	v1.0	no
 SDS(462,229,60,[462])	none	lean	lean	2026-11-15	v1.0	no
 SDS(462,238,42,[462])	none	lean	lean	2026-11-15	v1.0	no
@@ -19251,7 +19251,7 @@ SDS(462,305,136,[462])	none	lean	lean	2026-11-15	v1.0	no
 SDS(462,317,28,[462])	none	lean	lean	2026-11-15	v1.0	yes
 SDS(462,318,62,[462])	none	lean	lean	2026-11-15	v1.0	no
 SDS(462,329,40,[462])	none	lean	lean	2026-11-15	v1.0	yes
-SDS(462,341,220,[462])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(462,341,220,[462])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(462,350,250,[462])	none	lean	lean	2026-11-15	v1.0	no
 SDS(462,357,188,[462])	none	lean	lean	2026-11-15	v1.0	no
 SDS(462,365,4,[462])	none	lean	lean	2026-11-15	v1.0	no
@@ -19823,7 +19823,7 @@ SDS(468,423,134,[468])	none	lean	lean	2026-11-15	v1.0	no
 SDS(468,423,134,[6,78])	none	lean	lean	2026-11-15	v1.0	no
 SDS(468,432,32,[2,234])	open					no
 SDS(468,432,32,[3,156])	none	claim	single route, independently re-derived	2026-11-27	v1.1	no
-SDS(468,432,32,[468])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(468,432,32,[468])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(468,432,32,[6,78])	none	claim	single route, independently re-derived	2026-11-27	v1.1	no
 SDS(468,443,154,[2,234])	none	lean	lean	2026-11-15	v1.0	no
 SDS(468,443,154,[3,156])	none	lean	lean	2026-11-15	v1.0	no
@@ -21153,21 +21153,21 @@ SDS(485,484,288,[485])	none	lean	lean	2026-11-15	v1.0	no
 SDS(486,85,4,[3,162])	none	lean	lean	2026-11-15	v1.0	no
 SDS(486,85,4,[3,3,3,18])	exists	set-verified	set verified	2026-11-16	v1.0	no
 SDS(486,85,4,[3,3,3,3,6])	exists	set-verified	set verified	2026-11-16	v1.0	no
-SDS(486,85,4,[3,3,54])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(486,85,4,[3,3,54])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(486,85,4,[3,9,18])	open					no
 SDS(486,85,4,[486])	none	lean	lean	2026-11-15	v1.0	no
 SDS(486,85,4,[9,54])	open					no
 SDS(486,89,8,[3,162])	none	lean	lean	2026-11-15	v1.0	no
 SDS(486,89,8,[3,3,3,18])	exists	set-verified	set verified	2026-11-16	v1.0	no
 SDS(486,89,8,[3,3,3,3,6])	exists	set-verified	set verified	2026-11-16	v1.0	no
-SDS(486,89,8,[3,3,54])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(486,89,8,[3,3,54])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(486,89,8,[3,9,18])	open					no
 SDS(486,89,8,[486])	none	lean	lean	2026-11-15	v1.0	no
 SDS(486,89,8,[9,54])	open					no
 SDS(486,101,20,[3,162])	none	lean	lean	2026-11-15	v1.0	no
 SDS(486,101,20,[3,3,3,18])	open					no
 SDS(486,101,20,[3,3,3,3,6])	exists	set-verified	set verified	2026-11-27	v1.1	no
-SDS(486,101,20,[3,3,54])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(486,101,20,[3,3,54])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(486,101,20,[3,9,18])	open					no
 SDS(486,101,20,[486])	none	lean	lean	2026-11-15	v1.0	no
 SDS(486,101,20,[9,54])	open					no
@@ -21205,21 +21205,21 @@ SDS(486,326,2,[3,3,3,3,6])	exists	set-verified	set verified	2026-11-16	v1.0	no
 SDS(486,326,2,[3,3,54])	exists	set-verified	set verified	2026-11-23	v1.0	no
 SDS(486,326,2,[3,9,18])	exists	set-verified	set verified	2026-11-23	v1.0	no
 SDS(486,326,2,[486])	none	lean	lean	2026-11-15	v1.0	no
-SDS(486,326,2,[9,54])	exists	set-verified	set verified		v1.1	no
+SDS(486,326,2,[9,54])	exists	set-verified	set verified		v1.0	no
 SDS(486,334,10,[3,162])	none	lean	lean	2026-11-15	v1.0	no
 SDS(486,334,10,[3,3,3,18])	exists	set-verified	set verified	2026-11-23	v1.0	no
 SDS(486,334,10,[3,3,3,3,6])	exists	set-verified	set verified	2026-11-23	v1.0	no
 SDS(486,334,10,[3,3,54])	exists	set-verified	set verified	2026-11-23	v1.0	no
 SDS(486,334,10,[3,9,18])	exists	set-verified	set verified	2026-11-23	v1.0	no
 SDS(486,334,10,[486])	none	lean	lean	2026-11-15	v1.0	no
-SDS(486,334,10,[9,54])	exists	set-verified	set verified		v1.1	no
+SDS(486,334,10,[9,54])	exists	set-verified	set verified		v1.0	no
 SDS(486,340,16,[3,162])	none	lean	lean	2026-11-15	v1.0	no
 SDS(486,340,16,[3,3,3,18])	exists	set-verified	set verified	2026-11-23	v1.0	no
 SDS(486,340,16,[3,3,3,3,6])	exists	set-verified	set verified	2026-11-23	v1.0	no
 SDS(486,340,16,[3,3,54])	exists	set-verified	set verified	2026-11-23	v1.0	no
 SDS(486,340,16,[3,9,18])	exists	set-verified	set verified	2026-11-23	v1.0	no
 SDS(486,340,16,[486])	none	lean	lean	2026-11-15	v1.0	no
-SDS(486,340,16,[9,54])	exists	set-verified	set verified		v1.1	no
+SDS(486,340,16,[9,54])	exists	set-verified	set verified		v1.0	no
 SDS(486,344,200,[3,162])	none	lean	lean	2026-11-15	v1.0	no
 SDS(486,344,200,[3,3,3,18])	none	lean	lean	2026-11-15	v1.0	no
 SDS(486,344,200,[3,3,3,3,6])	none	lean	lean	2026-11-15	v1.0	no
@@ -21251,7 +21251,7 @@ SDS(486,376,232,[9,54])	none	lean	lean	2026-11-15	v1.0	no
 SDS(486,389,308,[3,162])	none	lean	lean	2026-11-15	v1.0	no
 SDS(486,389,308,[3,3,3,18])	exists	set-verified	set verified	2026-11-27	v1.1	no
 SDS(486,389,308,[3,3,3,3,6])	exists	set-verified	set verified	2026-11-27	v1.1	no
-SDS(486,389,308,[3,3,54])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(486,389,308,[3,3,54])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(486,389,308,[3,9,18])	open					no
 SDS(486,389,308,[486])	none	lean	lean	2026-11-15	v1.0	no
 SDS(486,389,308,[9,54])	open					no
@@ -21286,7 +21286,7 @@ SDS(486,436,112,[9,54])	open					no
 SDS(486,449,368,[3,162])	none	lean	lean	2026-11-15	v1.0	no
 SDS(486,449,368,[3,3,3,18])	open					no
 SDS(486,449,368,[3,3,3,3,6])	open					no
-SDS(486,449,368,[3,3,54])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(486,449,368,[3,3,54])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(486,449,368,[3,9,18])	open					no
 SDS(486,449,368,[486])	none	lean	lean	2026-11-15	v1.0	no
 SDS(486,449,368,[9,54])	none	claim	single route, independently re-derived	2026-11-27	v1.1	no
@@ -21818,7 +21818,7 @@ SDS(494,342,18,[494])	none	claim	single	2026-11-23	v1.0	no
 SDS(494,349,60,[494])	none	lean	lean	2026-11-15	v1.0	no
 SDS(494,373,252,[494])	none	replay	single	2026-11-16	v1.0	no
 SDS(494,376,120,[494])	none	lean	lean	2026-11-15	v1.0	no
-SDS(494,382,126,[494])	none	replay	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(494,382,126,[494])	none	replay	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(494,406,6,[494])	open					no
 SDS(494,441,216,[494])	none	claim	single route, independently re-derived	2026-11-27	v1.1	no
 SDS(494,457,408,[494])	none	lean	lean	2026-11-15	v1.0	no
@@ -21863,7 +21863,7 @@ SDS(495,263,119,[495])	none	lean	lean	2026-11-15	v1.0	no
 SDS(495,264,68,[3,165])	none	claim	single route, independently re-derived	2026-11-27	v1.1	no
 SDS(495,264,68,[495])	none	lean	lean	2026-11-17	v1.0	no
 SDS(495,270,45,[3,165])	open					no
-SDS(495,270,45,[495])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(495,270,45,[495])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(495,272,128,[3,165])	none	lean	lean	2026-11-15	v1.0	no
 SDS(495,272,128,[495])	none	lean	lean	2026-11-15	v1.0	no
 SDS(495,282,3,[3,165])	none	claim	single route, independently re-derived	2026-11-27	v1.1	no
@@ -21965,7 +21965,7 @@ SDS(495,465,24,[495])	none	lean	lean	2026-11-17	v1.0	no
 SDS(495,465,44,[3,165])	none	claim	single	2026-11-17	v1.0	no
 SDS(495,465,44,[495])	none	lean	lean	2026-11-17	v1.0	no
 SDS(495,465,240,[3,165])	open					no
-SDS(495,465,240,[495])	none	claim	single route, independently re-derived	2026-11-24	v1.0	no
+SDS(495,465,240,[495])	none	claim	single route, independently re-derived	2026-11-24	v1.1	no
 SDS(495,465,296,[3,165])	none	lean	lean	2026-11-16	v1.0	no
 SDS(495,465,296,[495])	none	lean	lean	2026-11-16	v1.0	no
 SDS(495,480,80,[3,165])	none	lean	lean	2026-11-15	v1.0	no

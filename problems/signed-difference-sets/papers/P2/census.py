@@ -97,7 +97,7 @@ class Src:
     PAPER = "this-paper"  # ours, never pushed: first public in this paper
 
 
-# Public dates (SOURCES.md). Johnson: v1.0 or v1.1 by the record-date proxy of johnson-v1.1.tsv.
+# Public dates (SOURCES.md). Johnson: the first version deciding the case (johnson-v1.1.tsv `first_version`).
 DATE = {Src.GORDON_V1: "2026-04-24", Src.MASSELOT: "2026-08-12", Src.HE_WU: "2026-08-24", Src.GOKANAKONDA: "2026-09-13",
         Src.GORDON_V2: "2026-11-12", Src.PROOFXIV_A: "2026-11-16", Src.PROOFXIV_B: "2026-11-19",
         Src.FOURNDRXXS: "2026-11-28", Src.PAPER: "9999"}
@@ -377,7 +377,7 @@ def main() -> None:
 
     # --- the first public record of every case
     pushes = {r["id"]: r["first_push_date"][:10] for r in read_tsv(OUR_PUSHES_TSV) if r["first_push_date"]}
-    johnson_version = {r["key"]: r["version_proxy"] for r in read_tsv(JOHNSON_TSV)}
+    johnson_version = {r["key"]: r["first_version"] for r in read_tsv(JOHNSON_TSV)}
     set_first = {r["id"]: FIRST_PUBLIC_SRC[r["first_public"]] for r in read_tsv(FIRST_PUBLIC)}
     first = {r["id"]: first_public(r, claims, pushes, corr, johnson_version, set_first) for r in rows}
     first_ours = Counter(first[r["id"]].src for r in ours)

@@ -2,10 +2,12 @@
 they are). Run by hand when a source changes; census.py reads only the derived tables.
 
     python -I derive.py [--gordon <dir of Gordon's sds.json clone>] [--johnson <Johnson's sds-2026-11-v1.1 dir>]
+                        [--johnson-v10 <Johnson's v1.0 sds-2026-11 dir>]
 
 gordon-v2.tsv: every case of Gordon's table at 0363d5b (v2.0): key in our invariant-factor form, status, method (the
   comment up to its first comma), whether a set is stored. johnson-v1.1.tsv: every case of Johnson's v1.1: key, verdict
-  (our words), evidence class, tier, the earliest date in its record names and the version that date suggests."""
+  (our words), evidence class, tier, the earliest date in its record names and the first version that decides it (v1.0
+  if v1.0's classification.csv has the case with the same verdict, else v1.1)."""
 import argparse
 import csv
 import json
@@ -16,10 +18,10 @@ HERE = Path(__file__).resolve().parent
 GORDON_DIR = Path("F:/WIN_DATA/Documents/Coding/solverz/problems/signed-difference-sets/scratch/crosstables/data/"
                   "signed-difference-sets")
 JOHNSON_DIR = HERE.parents[3] / "scratch" / "johnson" / "raw" / "data" / "sds-2026-11-v1.1"
+JOHNSON_V10_DIR = HERE.parents[3] / "scratch" / "johnson-v10" / "raw" / "sds-2026-11"
 GORDON_TSV, JOHNSON_TSV = HERE / "gordon-v2.tsv", HERE / "johnson-v1.1.tsv"
 KEY = re.compile(r"SDS\((\d+),(-?\d+),(-?\d+),\[([\d,]+)\]\)")
 DATE = re.compile(r"20\d\d-\d\d-\d\d")
-JOHNSON_V11_FROM = "2026-11-26"  # a record dated on or after this, or undated, suggests v1.1 (v1.0: 2026-11-25); R119, R121
 
 
 class Evidence:
@@ -35,6 +37,13 @@ class Evidence:
 
 
 JOHNSON_VERDICT = {"set": "exists", "no set": "none", "open": "open"}
+JOHNSON_V10_VERDICT = {"set": "exists", "none": "none"}  # v1.0 lists decided cases only
+
+
+class JohnsonVersion:
+    """The first Johnson version that decides a case (johnson-v1.1.tsv `first_version`)."""
+    V10 = "v1.0"  # Zenodo 10.5281/zenodo.24543368, 2026-11-25
+    V11 = "v1.1"  # Zenodo 10.5281/zenodo.24643024, 2026-11-29
 JOHNSON_REPLAY = {"closed form", "bounded programme from the key", "search from the key", "certificate in the bundle"}
 JOHNSON_SKETCH, JOHNSON_REPOSITORY = "sketched criterion only", "needs the repository"
 JOHNSON_LEAN_TIER = "lean"
@@ -86,11 +95,25 @@ def gordon(src: Path) -> None:
     write(GORDON_TSV, ["key", "status", "method", "set_stored"], rows)
 
 
-def johnson(src: Path) -> None:
+def johnson_v10(src: Path) -> dict[str, str]:
+    """v1.0's verdict per case, key in invariant factors."""
+    out = {}
+    for r in csv.DictReader((src / "classification.csv").open(encoding="utf-8")):
+        nk = normal_key(r["key"])
+        assert nk not in out, nk
+        out[nk] = JOHNSON_V10_VERDICT[r["verdict"]]
+    return out
+
+
+def johnson(src: Path, v10: dict[str, str]) -> None:
     replay = {r["key"]: r["status"] for r in csv.DictReader((src / "exclusion-checks.csv").open(encoding="utf-8"))}
-    rows = []
+    rows, seen = [], set()
     for r in csv.DictReader((src / "classification.csv").open(encoding="utf-8")):
         verdict = JOHNSON_VERDICT[r["verdict"]]
+        nk = normal_key(r["key"])
+        assert nk == r["key"] and nk not in seen, r["key"]
+        seen.add(nk)
+        assert v10.get(nk, verdict) == verdict, f"{nk}: v1.0 and v1.1 disagree"
         if verdict == "exists":
             ev = Evidence.SET_VERIFIED  # all 701 pass R119's independent checker (reviews/R119/sets-check.tsv)
         elif verdict == "open":
@@ -106,19 +129,21 @@ def johnson(src: Path) -> None:
             ev = Evidence.CLAIM
         dates = DATE.findall(r["record"])
         first = min(dates) if dates else ""
-        version = "" if verdict == "open" else "v1.1" if not first or first >= JOHNSON_V11_FROM else "v1.0"
+        version = "" if verdict == "open" else JohnsonVersion.V10 if nk in v10 else JohnsonVersion.V11
         rows.append([r["key"], verdict, ev, r["tier"], first, version,
                      "yes" if "4ndrxxs" in r["novelty"] else "no"])
-    write(JOHNSON_TSV, ["key", "verdict", "evidence", "tier", "record_date", "version_proxy", "census_4ndrxxs"], rows)
+    write(JOHNSON_TSV, ["key", "verdict", "evidence", "tier", "record_date", "first_version", "census_4ndrxxs"], rows)
+    assert set(v10) <= seen, "a v1.0 case is not in v1.1"
 
 
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--gordon", type=Path, default=GORDON_DIR)
     ap.add_argument("--johnson", type=Path, default=JOHNSON_DIR)
+    ap.add_argument("--johnson-v10", type=Path, default=JOHNSON_V10_DIR)
     a = ap.parse_args()
     gordon(a.gordon)
-    johnson(a.johnson)
+    johnson(a.johnson, johnson_v10(a.johnson_v10))
 
 
 if __name__ == "__main__":
