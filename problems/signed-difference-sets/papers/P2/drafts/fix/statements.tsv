@@ -5,60 +5,60 @@ number	page	kind	label	name	claims	file	section
 2.3	5	result	lem:translate	{\cite[\S1]{gordon}}; see the proof of {\cite[Thm.~4.4]{he-wu}}	C2	preliminaries	Preliminaries}\label{sec:prelim / Basic identities and contractions}\label{sec:basics
 2.4	5	result	lem:contraction	the contraction lemma; {\cite[Lemma~4.1]{he-wu}}, {\cite[Lemma~5.2]{gordon}}	C3, C4	preliminaries	Preliminaries}\label{sec:prelim / Basic identities and contractions}\label{sec:basics
 2.5	6	lemma	rem:fold	folding		preliminaries	Preliminaries}\label{sec:prelim / Difference sets, weighing matrices and partial difference sets}\label{sec:beside
-2.6	6	result	thm:pds	{\cite[proof of Thm.~5.3]{he-wu}}	C11, C68	preliminaries	Preliminaries}\label{sec:prelim / Difference sets, weighing matrices and partial difference sets}\label{sec:beside
+2.6	7	result	thm:pds	{\cite[proof of Thm.~5.3]{he-wu}}	C11, C68	preliminaries	Preliminaries}\label{sec:prelim / Difference sets, weighing matrices and partial difference sets}\label{sec:beside
 2.8	7	definition	def:multiplier			preliminaries	Preliminaries}\label{sec:prelim / Multipliers}\label{sec:prelimmult
-2.9	7	result	res:mcfarland	McFarland~\cite{mcfarland-thesis}; in this form {\cite[Thm.~5.1]{gordon}}, {\cite[Result~3.2]{tan}}		preliminaries	Preliminaries}\label{sec:prelim / Multipliers}\label{sec:prelimmult
+2.9	7	result	res:mcfarland	McFarland~\cite{mcfarland-thesis}; see {\cite[Thm.~5.1]{gordon}}, {\cite[Result~3.2]{tan}}		preliminaries	Preliminaries}\label{sec:prelim / Multipliers}\label{sec:prelimmult
 2.10	7	corollary	thm:mcfarland		C9, C15	preliminaries	Preliminaries}\label{sec:prelim / Multipliers}\label{sec:prelimmult
-2.11	7	corollary	thm:contracted	contractions; cf.\ {\cite[Thm.~5.6]{lander}}, {\cite[Thm.~4.1]{agz}}	C10, C16	preliminaries	Preliminaries}\label{sec:prelim / Multipliers}\label{sec:prelimmult
+2.11	8	corollary	thm:contracted	contractions; cf.\ {\cite[Thm.~5.6]{lander}}, {\cite[Thm.~4.1]{agz}}	C10, C16	preliminaries	Preliminaries}\label{sec:prelim / Multipliers}\label{sec:prelimmult
 3.1	8	theorem	thm:parity	support parity; signed form of the condition of Wallis and Whiteman for $\lambda=0$, cf.~{\cite[\S2]{wallis-wh	C8	counting	Counting conditions}\label{sec:family3 / Support parity}\label{sec:parity
 3.2	8	remark	rem:parity			counting	Counting conditions}\label{sec:family3 / Support parity}\label{sec:parity
 3.3	9	example	ex:parity			counting	Counting conditions}\label{sec:family3 / Support parity}\label{sec:parity
 3.4	9	theorem	thm:complement	complement bounds	C48	counting	Counting conditions}\label{sec:family3 / Complement bounds}\label{sec:complement
-3.5	9	example	ex:complement			counting	Counting conditions}\label{sec:family3 / Complement bounds}\label{sec:complement
-4.1	10	result	thm:turyn	Turyn~\cite{turyn}; see {\cite[Thms.~4.17, 4.33]{lander}}	C5, C13	characters	Characters and self-conjugacy}\label{sec:family4 / Turyn's congruence}\label{sec:turyn
+3.5	10	example	ex:complement			counting	Counting conditions}\label{sec:family3 / Complement bounds}\label{sec:complement
+4.1	11	result	thm:turyn	Turyn~\cite{turyn}; see {\cite[Thms.~4.17, 4.33]{lander}}	C5, C13	characters	Characters and self-conjugacy}\label{sec:family4 / Turyn's congruence}\label{sec:turyn
 4.2	11	proposition	prop:box	box bound	C14	characters	Characters and self-conjugacy}\label{sec:family4 / Turyn's congruence}\label{sec:turyn
-4.3	11	result	thm:selfconjvalue	Turyn~\cite{turyn}; {\cite[Result~2.3]{tan}}	C58	characters	Characters and self-conjugacy}\label{sec:family4 / Turyn's congruence}\label{sec:turyn
+4.3	12	result	thm:selfconjvalue	Turyn~\cite{turyn}; {\cite[Result~2.3]{tan}}	C58	characters	Characters and self-conjugacy}\label{sec:family4 / Turyn's congruence}\label{sec:turyn
 4.4	12	remark	rem:selfconjvalue	proved in~{\cite{turyn}}, {\cite[Result~2.3]{tan}}		characters	Characters and self-conjugacy}\label{sec:family4 / Turyn's congruence}\label{sec:turyn
 4.5	12	result	thm:descent	McFarland~\cite{mcfarland90}; see {\cite[\S3]{miller}}	C94	characters	Characters and self-conjugacy}\label{sec:family4 / Turyn's congruence}\label{sec:turyn
 4.6	12	remark	rem:descent	proved in~\cite{mcfarland90}; see {\cite[\S3]{miller}}		characters	Characters and self-conjugacy}\label{sec:family4 / Turyn's congruence}\label{sec:turyn
-4.7	12	theorem	thm:rigid	rigidity; for $\lambda = 0$ cf.\ the remark after {\cite[Lemma~2.5]{agz}} and {\cite[Thms.~4.6, 4.10]{tan}}	C54	characters	Characters and self-conjugacy}\label{sec:family4 / Turyn's congruence}\label{sec:turyn
+4.7	13	theorem	thm:rigid	rigidity; for $\lambda = 0$ cf.\ the remark after {\cite[Lemma~2.5]{agz}} and {\cite[Thms.~4.6, 4.10]{tan}}	C54	characters	Characters and self-conjugacy}\label{sec:family4 / Turyn's congruence}\label{sec:turyn
 4.8	13	result	thm:ma	Ma's lemma~\cite{ma-thesis}; see {\cite[Result~2.7]{tan}}, {\cite[Thm.~4.2]{arasu-hollon}}	C21	characters	Characters and self-conjugacy}\label{sec:family4 / Ma's lemma}\label{sec:ma
-4.9	13	remark	rem:ma-general	proved in~{\cite[Lemma~5.2]{ma-thesis}}		characters	Characters and self-conjugacy}\label{sec:family4 / Ma's lemma}\label{sec:ma
-4.10	13	proposition	prop:maedge	Ma at its edge	C33	characters	Characters and self-conjugacy}\label{sec:family4 / Ma's lemma}\label{sec:ma
+4.9	14	remark	rem:ma-general	proved in~{\cite[Lemma~5.2]{ma-thesis}}		characters	Characters and self-conjugacy}\label{sec:family4 / Ma's lemma}\label{sec:ma
+4.10	14	proposition	prop:maedge	Ma at its edge	C33	characters	Characters and self-conjugacy}\label{sec:family4 / Ma's lemma}\label{sec:ma
 4.11	14	example	ex:ma-noncyclic		C110	characters	Characters and self-conjugacy}\label{sec:family4 / Ma's lemma}\label{sec:ma
 4.12	14	remark	rem:ma-noncyclic	the cyclic factor		characters	Characters and self-conjugacy}\label{sec:family4 / Ma's lemma}\label{sec:ma
 4.13	15	result	cor:macomb	Ma's lemma with self-conjugate moduli; Turyn~{\cite[Thm.~6, Lemma~5]{turyn}}	C29	characters	Characters and self-conjugacy}\label{sec:family4 / Ma's lemma}\label{sec:ma
-4.14	15	theorem	thm:halving	halving; signed form of the splitting of a circulant weighing matrix, cf.\ Arasu~{\cite[Thm.~4]{arasu98}}, Sch	C26, C37, C74	characters	Characters and self-conjugacy}\label{sec:family4 / Ma's lemma}\label{sec:ma
+4.14	16	theorem	thm:halving	halving; signed form of the splitting of a circulant weighing matrix, cf.\ Arasu~{\cite[Thm.~4]{arasu98}}, Sch	C26, C37, C74	characters	Characters and self-conjugacy}\label{sec:family4 / Ma's lemma}\label{sec:ma
 4.15	16	remark	rem:halving			characters	Characters and self-conjugacy}\label{sec:family4 / Ma's lemma}\label{sec:ma
 4.16	16	example	ex:halving			characters	Characters and self-conjugacy}\label{sec:family4 / Ma's lemma}\label{sec:ma
-4.17	16	corollary	cor:mod8	the condition modulo $8$	C26	characters	Characters and self-conjugacy}\label{sec:family4 / Ma's lemma}\label{sec:ma
+4.17	17	corollary	cor:mod8	the condition modulo $8$	C26	characters	Characters and self-conjugacy}\label{sec:family4 / Ma's lemma}\label{sec:ma
 4.18	17	proposition	prop:divided	the divided contraction	C28, C34, C36, C38, C39	characters	Characters and self-conjugacy}\label{sec:family4 / Ma's lemma}\label{sec:ma
 4.19	18	theorem	thm:smallexp	quotients of exponent $2$, $4$ and $3$	C17, C19, C20	characters	Characters and self-conjugacy}\label{sec:family4 / Characters of \texorpdfstring{$p$}{p}-group quotients}\label{sec:pgroup
 4.20	19	remark	rem:smallexp	proved on paper		characters	Characters and self-conjugacy}\label{sec:family4 / Characters of \texorpdfstring{$p$}{p}-group quotients}\label{sec:pgroup
 4.21	19	theorem	thm:sylow	Sylow divisibility	C22	characters	Characters and self-conjugacy}\label{sec:family4 / Characters of \texorpdfstring{$p$}{p}-group quotients}\label{sec:pgroup
 4.22	20	example	ex:sylow			characters	Characters and self-conjugacy}\label{sec:family4 / Characters of \texorpdfstring{$p$}{p}-group quotients}\label{sec:pgroup
 4.23	20	theorem	thm:cube	the cube rule	C96	characters	Characters and self-conjugacy}\label{sec:family4 / Characters of \texorpdfstring{$p$}{p}-group quotients}\label{sec:pgroup
-4.24	20	example	ex:cube			characters	Characters and self-conjugacy}\label{sec:family4 / Characters of \texorpdfstring{$p$}{p}-group quotients}\label{sec:pgroup
+4.24	21	example	ex:cube			characters	Characters and self-conjugacy}\label{sec:family4 / Characters of \texorpdfstring{$p$}{p}-group quotients}\label{sec:pgroup
 5.1	21	result	thm:modq	{\cite[Prop.~1.2.16]{pott}}; cf.\ {\cite[\S4.2]{lander}}	C24	primeonce	A prime dividing \texorpdfstring{$n$}{n} once}\label{sec:family5 / The classical results}\label{sec:primeonce-classical
-5.2	21	result	thm:wilbrink	Wilbrink~\cite{wilbrink}, Arasu~\cite{arasu-wilbrink}	C59, C95	primeonce	A prime dividing \texorpdfstring{$n$}{n} once}\label{sec:family5 / The classical results}\label{sec:primeonce-classical
+5.2	22	result	thm:wilbrink	Wilbrink~\cite{wilbrink}, Arasu~\cite{arasu-wilbrink}	C59, C95	primeonce	A prime dividing \texorpdfstring{$n$}{n} once}\label{sec:family5 / The classical results}\label{sec:primeonce-classical
 5.3	22	theorem	thm:slice	the slice lemma	C69	primeonce	A prime dividing \texorpdfstring{$n$}{n} once}\label{sec:family5 / The slice lemma}\label{sec:slice
 5.4	23	corollary	cor:ruleP	large primes; rule P	C69	primeonce	A prime dividing \texorpdfstring{$n$}{n} once}\label{sec:family5 / The slice lemma}\label{sec:slice
-5.5	23	example	ex:ruleP			primeonce	A prime dividing \texorpdfstring{$n$}{n} once}\label{sec:family5 / The slice lemma}\label{sec:slice
+5.5	24	example	ex:ruleP			primeonce	A prime dividing \texorpdfstring{$n$}{n} once}\label{sec:family5 / The slice lemma}\label{sec:slice
 5.6	24	corollary	cor:ruleW	slice weights; rule W	C71	primeonce	A prime dividing \texorpdfstring{$n$}{n} once}\label{sec:family5 / The slice lemma}\label{sec:slice
 5.7	24	theorem	thm:ruleR	a multiplier theorem for $p\,\|\,n$; rule R	C73	primeonce	A prime dividing \texorpdfstring{$n$}{n} once}\label{sec:family5 / The slice lemma}\label{sec:slice
-5.8	24	example	ex:ruleR			primeonce	A prime dividing \texorpdfstring{$n$}{n} once}\label{sec:family5 / The slice lemma}\label{sec:slice
+5.8	25	example	ex:ruleR			primeonce	A prime dividing \texorpdfstring{$n$}{n} once}\label{sec:family5 / The slice lemma}\label{sec:slice
 5.9	25	remark	rem:sliceh	proved on paper		primeonce	A prime dividing \texorpdfstring{$n$}{n} once}\label{sec:family5 / The slice lemma}\label{sec:slice
 6.1	26	result	thm:fbound	Schmidt~{\cite[Thms.~2.2.8, 2.3.2]{schmidt-lnm}}; for signed difference sets {\cite[Result~2.12]{tan}}	C32, C35	descent	Field descent and multipliers}\label{sec:family6 / Field descent}\label{sec:fielddescent
 6.2	26	theorem	thm:unram	unramified descent	C27	descent	Field descent and multipliers}\label{sec:family6 / Field descent}\label{sec:fielddescent
 6.3	27	result	thm:kronecker	Arasu and Ma~{\cite[Lemma~1]{arasu-ma98}}; {\cite[Result~2.5]{leung-schmidt}}	C51	descent	Field descent and multipliers}\label{sec:family6 / Field descent}\label{sec:fielddescent
 6.4	27	theorem	thm:inertia	the inertia theorem	C56	descent	Field descent and multipliers}\label{sec:family6 / Field descent}\label{sec:fielddescent
-6.5	27	example	ex:inertia			descent	Field descent and multipliers}\label{sec:family6 / Field descent}\label{sec:fielddescent
+6.5	28	example	ex:inertia			descent	Field descent and multipliers}\label{sec:family6 / Field descent}\label{sec:fielddescent
 6.6	28	remark	rem:leungschmidt	proved in~{\cite[Thms.~A, B]{leung-schmidt}}		descent	Field descent and multipliers}\label{sec:family6 / Field descent}\label{sec:fielddescent
 6.7	28	result	thm:exempt	{\cite[proof of Thm.~3.1]{gordon-schmidt}}, Arasu and Xiang~\cite{arasu-xiang}	C25	descent	Field descent and multipliers}\label{sec:family6 / Multipliers}\label{sec:multipliers
-6.8	28	remark	rem:exempt	proved in~{\cite[proof of Thm.~3.1]{gordon-schmidt}}, \cite{arasu-xiang}		descent	Field descent and multipliers}\label{sec:family6 / Multipliers}\label{sec:multipliers
-6.9	28	result	thm:partial	partial multiplier theorem: McFarland~\cite{mcfarland-thesis}; {\cite[Thm.~1.4]{leung-ma-schmidt14}}, {\cite[T	C50, C87	descent	Field descent and multipliers}\label{sec:family6 / Multipliers}\label{sec:multipliers
+6.8	29	remark	rem:exempt	proved in~{\cite[proof of Thm.~3.1]{gordon-schmidt}}, \cite{arasu-xiang}		descent	Field descent and multipliers}\label{sec:family6 / Multipliers}\label{sec:multipliers
+6.9	29	result	thm:partial	partial multiplier theorem: McFarland~\cite{mcfarland-thesis}; {\cite[Thm.~1.4]{leung-ma-schmidt14}}, {\cite[T	C50, C87	descent	Field descent and multipliers}\label{sec:family6 / Multipliers}\label{sec:multipliers
 6.10	29	remark	rem:partial	proved in~\cite{mcfarland-thesis}, {\cite[Thm.~1.4]{leung-ma-schmidt14}}, {\cite[Thm.~3.1]{gordon-schmidt}}		descent	Field descent and multipliers}\label{sec:family6 / Multipliers}\label{sec:multipliers
-6.11	29	example	ex:fmt	the First Multiplier Theorem fails	C108	descent	Field descent and multipliers}\label{sec:family6 / Multipliers}\label{sec:multipliers
+6.11	30	example	ex:fmt	the First Multiplier Theorem fails	C108	descent	Field descent and multipliers}\label{sec:family6 / Multipliers}\label{sec:multipliers
 6.12	30	example	ex:smt	the Second Multiplier Theorem fails	C108	descent	Field descent and multipliers}\label{sec:family6 / Multipliers}\label{sec:multipliers
 6.13	30	example	ex:multconj	the multiplier conjecture fails	C108	descent	Field descent and multipliers}\label{sec:family6 / Multipliers}\label{sec:multipliers
 6.14	31	example	ex:johnsen	Johnsen's conditions fail	C109	descent	Field descent and multipliers}\label{sec:family6 / Multipliers}\label{sec:multipliers
@@ -67,11 +67,11 @@ number	page	kind	label	name	claims	file	section
 6.17	32	theorem	thm:defectmult	the second multiplier theorem on $G-D$; Hall, Menon, see {\cite[Result~1.2]{leung-ma-schmidt14}}	C65	descent	Field descent and multipliers}\label{sec:family6 / Multipliers}\label{sec:multipliers
 6.18	33	theorem	thm:ramified	divisibility at a ramified prime; for difference sets Miller~{\cite[Thm.~7]{miller}}	C92	descent	Field descent and multipliers}\label{sec:family6 / Multipliers}\label{sec:multipliers
 6.19	33	remark	rem:ramified	a second prime		descent	Field descent and multipliers}\label{sec:family6 / Multipliers}\label{sec:multipliers
-6.20	33	proposition	prop:ruleq	forced cosets; rule Q	C91	descent	Field descent and multipliers}\label{sec:family6 / Orbit counting}\label{sec:orbits
+6.20	34	proposition	prop:ruleq	forced cosets; rule Q	C91	descent	Field descent and multipliers}\label{sec:family6 / Orbit counting}\label{sec:orbits
 6.21	34	proposition	prop:forced	forced zeros	C104, C105	descent	Field descent and multipliers}\label{sec:family6 / Orbit counting}\label{sec:orbits
-7.1	35	result	thm:ils	Iiams, Liebler and Smith~{\cite[\S2]{ils}}; Iiams~{\cite[\S2]{iiams}}	C40, C41, C43	lines	Lines and channels}\label{sec:family7 / Lines on a non-cyclic Sylow subgroup}\label{sec:lines
+7.1	36	result	thm:ils	Iiams, Liebler and Smith~{\cite[\S2]{ils}}; Iiams~{\cite[\S2]{iiams}}	C40, C41, C43	lines	Lines and channels}\label{sec:family7 / Lines on a non-cyclic Sylow subgroup}\label{sec:lines
 7.2	36	remark	rem:ils	proved in~{\cite[\S2]{ils}}		lines	Lines and channels}\label{sec:family7 / Lines on a non-cyclic Sylow subgroup}\label{sec:lines
-7.3	36	theorem	thm:tomosq	tomography at $n = p^2$	C44	lines	Lines and channels}\label{sec:family7 / Lines on a non-cyclic Sylow subgroup}\label{sec:lines
+7.3	37	theorem	thm:tomosq	tomography at $n = p^2$	C44	lines	Lines and channels}\label{sec:family7 / Lines on a non-cyclic Sylow subgroup}\label{sec:lines
 7.4	37	example	ex:tomosq			lines	Lines and channels}\label{sec:family7 / Lines on a non-cyclic Sylow subgroup}\label{sec:lines
 7.5	37	theorem	thm:lineblocks	line blocks	C64	lines	Lines and channels}\label{sec:family7 / Lines on a non-cyclic Sylow subgroup}\label{sec:lines
 7.6	38	result	thm:tan	Tan's channel multiplier theorem~{\cite[Thm.~3.4, Lemma~3.3]{tan}}	C53, C77, C79, C82, C83	lines	Lines and channels}\label{sec:family7 / Channels and joins}\label{sec:channels
@@ -81,25 +81,25 @@ number	page	kind	label	name	claims	file	section
 8.1	40	theorem	thm:transfer	transfer; signed form of Davis and Jedwab's building sets~{\cite{davis-jedwab}}; cf.\ Dillon~{\cite{dillon85}}		constructions	Constructions}\label{sec:family8 / The transfer theorem}\label{sec:transfer
 8.2	41	corollary	cor:transferbound			constructions	Constructions}\label{sec:family8 / The transfer theorem}\label{sec:transfer
 8.3	42	example	ex:twins	four sets with parameters $(243,121,40)$		constructions	Constructions}\label{sec:family8 / The transfer theorem}\label{sec:transfer
-8.4	42	example	ex:pds		C11	constructions	Constructions}\label{sec:family8 / Partial and relative difference sets}\label{sec:pdsrds
+8.4	43	example	ex:pds		C11	constructions	Constructions}\label{sec:family8 / Partial and relative difference sets}\label{sec:pdsrds
 8.5	43	remark	rem:nl	an infinite family; proved in~{\cite{polhill09}}	C12	constructions	Constructions}\label{sec:family8 / Partial and relative difference sets}\label{sec:pdsrds
 8.6	43	theorem	thm:rdsminus		C18	constructions	Constructions}\label{sec:family8 / Partial and relative difference sets}\label{sec:pdsrds
-8.7	43	theorem	thm:rdscomb		C30	constructions	Constructions}\label{sec:family8 / Partial and relative difference sets}\label{sec:pdsrds
+8.7	44	theorem	thm:rdscomb		C30	constructions	Constructions}\label{sec:family8 / Partial and relative difference sets}\label{sec:pdsrds
 8.8	44	theorem	thm:doubling	doubling; signed form of the doubling of weighing matrices of Arasu, Leung, Ma, Nabavi and Ray-Chaudhuri~{\cit		constructions	Constructions}\label{sec:family8 / Doubling}\label{sec:doubling
-8.9	45	proposition	prop:skewpds			constructions	Constructions}\label{sec:family8 / A skew Hadamard difference set minus a partial difference set}\label{sec:skewpds
+8.9	46	proposition	prop:skewpds			constructions	Constructions}\label{sec:family8 / A skew Hadamard difference set minus a partial difference set}\label{sec:skewpds
 8.10	46	example	ex:skewpds			constructions	Constructions}\label{sec:family8 / A skew Hadamard difference set minus a partial difference set}\label{sec:skewpds
 8.11	51	example	ex:n49	the smallest set		constructions	Constructions}\label{sec:family8 / The sets found}\label{sec:setsfound
 5	56	table	tab:overlap			census	Application to Gordon's table}\label{sec:census}\label{sec:tables / Settling the cases}\label{sec:settling
-9.1	56	result	res:onezero	Delsarte, Goethals and Seidel~{\cite[Thm.~2.1 and \S2, remark~(ii)]{dgs71}}; Arasu, Jungnickel, Ma and Pott~{\	C107	census	Application to Gordon's table}\label{sec:census}\label{sec:tables / Other sources and corrections}\label{sec:sources
+9.1	57	result	res:onezero	Delsarte, Goethals and Seidel~{\cite[Thm.~2.1 and \S2, remark~(ii)]{dgs71}}; Arasu, Jungnickel, Ma and Pott~{\	C107	census	Application to Gordon's table}\label{sec:census}\label{sec:tables / Other sources and corrections}\label{sec:sources
 6	57	table	tab:corrections			census	Application to Gordon's table}\label{sec:census}\label{sec:tables / Other sources and corrections}\label{sec:sources
 7	58	table	tab:state			census	Application to Gordon's table}\label{sec:census}\label{sec:tables / Other sources and corrections}\label{sec:sources
-8	59	table	tab:opentypes			census	Application to Gordon's table}\label{sec:census}\label{sec:tables / The open cases}\label{sec:open
+8	60	table	tab:opentypes			census	Application to Gordon's table}\label{sec:census}\label{sec:tables / The open cases}\label{sec:open
 9	61	table	tab:searches			census	Application to Gordon's table}\label{sec:census}\label{sec:tables / The open cases}\label{sec:open
 10	62	table	tab:smallest			census	Application to Gordon's table}\label{sec:census}\label{sec:tables / The open cases}\label{sec:open
 9.2	63	remark	rem:localglobal	local versus global; (a) proved on paper, (b) computed	C111	census	Application to Gordon's table}\label{sec:census}\label{sec:tables / The open cases}\label{sec:open
 9.3	63	remark	rem:c7c49	$\mathbb{Z}_7\times\mathbb{Z}_{49}$; proved on paper	C112	census	Application to Gordon's table}\label{sec:census}\label{sec:tables / The open cases}\label{sec:open
 9.4	64	theorem	thm:cw195		C31	census	Application to Gordon's table}\label{sec:census}\label{sec:tables / Difference sets and weighing matrices}\label{sec:beyond}\label{sec:dscw
-11	64	table	tab:crosstables			census	Application to Gordon's table}\label{sec:census}\label{sec:tables / Difference sets and weighing matrices}\label{sec:beyond}\label{sec:dscw
+11	65	table	tab:crosstables			census	Application to Gordon's table}\label{sec:census}\label{sec:tables / Difference sets and weighing matrices}\label{sec:beyond}\label{sec:dscw
 B.1	80	theorem	thm:planar	planar zero sets	C60	technical	Technical criteria}\label{app:technical / Counting conditions}\label{app:tech-counting
 B.2	81	remark	rem:planar	proved on paper		technical	Technical criteria}\label{app:technical / Counting conditions}\label{app:tech-counting
 B.3	81	theorem	thm:pdsconverse		C68	technical	Technical criteria}\label{app:technical / Counting conditions}\label{app:tech-counting
@@ -109,32 +109,32 @@ B.6	82	theorem	thm:twotorsion		C49	technical	Technical criteria}\label{app:techn
 B.7	82	proposition	prop:exp27		C68	technical	Technical criteria}\label{app:technical / Counting conditions}\label{app:tech-counting
 B.8	83	proposition	prop:marked	marked counts	C7	technical	Technical criteria}\label{app:technical / Characters and self-conjugacy}\label{app:tech-characters
 B.9	83	example	ex:n464		C37	technical	Technical criteria}\label{app:technical / Characters and self-conjugacy}\label{app:tech-characters
-B.10	83	remark	rem:defect	coset defects; proved on paper; for $\lambda = 0$, $c = 1$, $n = p^{2r}$: Arasu and Ma~{\cite[Thm.~3.1]{arasu-		technical	Technical criteria}\label{app:technical / Characters and self-conjugacy}\label{app:tech-characters
+B.10	84	remark	rem:defect	coset defects; proved on paper; for $\lambda = 0$, $c = 1$, $n = p^{2r}$: Arasu and Ma~{\cite[Thm.~3.1]{arasu-		technical	Technical criteria}\label{app:technical / Characters and self-conjugacy}\label{app:tech-characters
 B.11	84	theorem	thm:defect	coset-type weights	C46	technical	Technical criteria}\label{app:technical / Characters and self-conjugacy}\label{app:tech-characters
 B.12	84	theorem	thm:block	the block structure at $n = p^{2a}$	C57, C61	technical	Technical criteria}\label{app:technical / Characters and self-conjugacy}\label{app:tech-characters
 B.13	85	proposition	prop:blockB	pigeonhole on the owners	C57	technical	Technical criteria}\label{app:technical / Characters and self-conjugacy}\label{app:tech-characters
 B.14	85	proposition	prop:blockM	mass of a fibre	C57	technical	Technical criteria}\label{app:technical / Characters and self-conjugacy}\label{app:tech-characters
-B.15	85	proposition	prop:blockZ	class count on $\mathbb{Z}_3^3$	C57	technical	Technical criteria}\label{app:technical / Characters and self-conjugacy}\label{app:tech-characters
+B.15	86	proposition	prop:blockZ	class count on $\mathbb{Z}_3^3$	C57	technical	Technical criteria}\label{app:technical / Characters and self-conjugacy}\label{app:tech-characters
 B.16	86	proposition	prop:blockquot	blocks on a quotient	C61	technical	Technical criteria}\label{app:technical / Characters and self-conjugacy}\label{app:tech-characters
 B.17	86	remark	rem:matower	the Ma tower	C63	technical	Technical criteria}\label{app:technical / Characters and self-conjugacy}\label{app:tech-characters
 B.18	86	theorem	thm:edge	edge splitting	C68	technical	Technical criteria}\label{app:technical / Characters and self-conjugacy}\label{app:tech-characters
 B.19	87	corollary	cor:edgeblocks		C68	technical	Technical criteria}\label{app:technical / Characters and self-conjugacy}\label{app:tech-characters
 B.20	87	theorem	thm:rulee		C89	technical	Technical criteria}\label{app:technical / Characters and self-conjugacy}\label{app:tech-characters
-B.21	87	proposition	prop:sc2	one active slice per direction	C93	technical	Technical criteria}\label{app:technical / Characters and self-conjugacy}\label{app:tech-characters
+B.21	88	proposition	prop:sc2	one active slice per direction	C93	technical	Technical criteria}\label{app:technical / Characters and self-conjugacy}\label{app:tech-characters
 B.22	88	proposition	prop:modqsplit	the mod-$q$ split	C47, C55, C62	technical	Technical criteria}\label{app:technical / A prime dividing \texorpdfstring{$n$}{n} once}\label{app:tech-primeonce
-B.23	88	remark	rem:leungschmidtAB	proved in~{\cite[Thms.~A, B]{leung-schmidt}}		technical	Technical criteria}\label{app:technical / Field descent and multipliers}\label{app:tech-descent
+B.23	89	remark	rem:leungschmidtAB	proved in~{\cite[Thms.~A, B]{leung-schmidt}}		technical	Technical criteria}\label{app:technical / Field descent and multipliers}\label{app:tech-descent
 B.24	89	theorem	thm:confinement	confinement	C72	technical	Technical criteria}\label{app:technical / Field descent and multipliers}\label{app:tech-descent
 B.25	90	proposition	prop:levels	levels of the descent	C72	technical	Technical criteria}\label{app:technical / Field descent and multipliers}\label{app:tech-descent
 B.26	90	theorem	thm:intchannel	integer channels	C76	technical	Technical criteria}\label{app:technical / Field descent and multipliers}\label{app:tech-descent
-B.27	90	proposition	prop:fibreres	fibre residues	C101	technical	Technical criteria}\label{app:technical / Field descent and multipliers}\label{app:tech-descent
+B.27	91	proposition	prop:fibreres	fibre residues	C101	technical	Technical criteria}\label{app:technical / Field descent and multipliers}\label{app:tech-descent
 B.28	91	proposition	prop:crosslink	cross-link	C81	technical	Technical criteria}\label{app:technical / Field descent and multipliers}\label{app:tech-descent
 B.29	92	proposition	prop:orbitfibres	orbit fibres	C67, C78	technical	Technical criteria}\label{app:technical / Field descent and multipliers}\label{app:tech-descent
-B.30	92	theorem	thm:periodpair	the quadratic period pair	C97	technical	Technical criteria}\label{app:technical / Field descent and multipliers}\label{app:tech-descent
+B.30	93	theorem	thm:periodpair	the quadratic period pair	C97	technical	Technical criteria}\label{app:technical / Field descent and multipliers}\label{app:tech-descent
 B.31	93	proposition	prop:splitsearch	the split search	C106	technical	Technical criteria}\label{app:technical / Field descent and multipliers}\label{app:tech-descent
 B.32	94	theorem	thm:z3z3	coset counts on $\mathbb{Z}_3^2$	C70	technical	Technical criteria}\label{app:technical / Lines and channels}\label{app:tech-lines
 B.33	94	proposition	prop:ownership	ownership	C75	technical	Technical criteria}\label{app:technical / Lines and channels}\label{app:tech-lines
 B.34	95	proposition	prop:ruleD	line signs; rule D	C85	technical	Technical criteria}\label{app:technical / Lines and channels}\label{app:tech-lines
-B.35	95	theorem	thm:dichotomy	the centre dichotomy	C84	technical	Technical criteria}\label{app:technical / Lines and channels}\label{app:tech-lines
+B.35	96	theorem	thm:dichotomy	the centre dichotomy	C84	technical	Technical criteria}\label{app:technical / Lines and channels}\label{app:tech-lines
 B.36	96	proposition	prop:ruleT	no channel on $\mathbb{Z}_p\times\mathbb{Z}_r$; rule T	C79, C83, C86	technical	Technical criteria}\label{app:technical / Lines and channels}\label{app:tech-lines
 B.37	97	proposition	prop:klein	tomography modulo $4$ on $\mathbb{Z}_2^2\times K$	C42	technical	Technical criteria}\label{app:technical / Lines and channels}\label{app:tech-lines
 B.38	97	example	ex:twist		C45	technical	Technical criteria}\label{app:technical / Lines and channels}\label{app:tech-lines
