@@ -19,6 +19,8 @@ Status: `[ ]` open · `[~]` running · `[x]` done.
 
 - §10 Formalization accepted as a draft (the user, 2026-12-01).
 
+- §11 Open problems accepted as a draft (the user, 2026-12-01); its items update after the night's results (4ndrxxs, Theorem A) and B2's Lander fix.
+
 ## 1. Running now (started 2026-12-01)
 
 - [x] A: §10 Formalization (C9), Fable (d6888b63). Output `sections/method.tex` or `formalization.tex`, log `drafts/c9-log.md`.
