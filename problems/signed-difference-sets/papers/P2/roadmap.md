@@ -8,16 +8,16 @@ Status: `[ ]` open · `[~]` running · `[x]` done.
 
 ## 1. Running now (started 2026-12-01)
 
-- [~] A: §10 Formalization (C9), Fable. Output `sections/method.tex` or `formalization.tex`, log `drafts/c9-log.md`.
+- [x] A: §10 Formalization (C9), Fable (d6888b63). Output `sections/method.tex` or `formalization.tex`, log `drafts/c9-log.md`.
 - [~] C: credit and bibliography checks, Opus. Log `drafts/credit-checks-log.md`; the user may need to fetch the
   unread sources (DOIs in the log).
 - [~] Johnson's 232 sets in Lean (D3), Opus, low priority. `lean/SignedDifferenceSets/JohnsonSets/`,
   `data/census/johnson_certified.tsv`; the root build may move to the night.
-- [~] PDS lookup for the 49 thm:pds targets (WP2.9), Opus. `scratch/pds-lookup/report.md`.
-- [~] Gordon's source for the O35/O36 family and the E6 credit (WP1.8, WP1.11), Opus. `scratch/lit-checks/report.md`.
-- [~] McFarland's M-function form for SDS, paper proof (WP2.8), Fable. `scratch/mcfarland-m/proof.md`; a refuter after.
+- [x] PDS lookup for the 49 thm:pds targets (WP2.9), Opus (02c26194; N28227 via Koval ready for Lean, N28317 needs a download). `scratch/pds-lookup/report.md`.
+- [x] Gordon's source for the O35/O36 family and the E6 credit (WP1.8, WP1.11), Opus (cd543a0d; FMX 2016). `scratch/lit-checks/report.md`.
+- [x] McFarland's M-function form for SDS, paper proof (WP2.8), Fable (proved on paper, not new, 0 new multipliers; §6 sentence after a refuter pass, no Lean). `scratch/mcfarland-m/proof.md`; a refuter after.
 - [~] Overnight plan table, Opus. `drafts/overnight-plan.md`.
-- [~] Support audit, Opus: every claim in P2 classed L/C/P/X/S/U (Lean, cited, on paper, computed, standard, unsupported); `drafts/support-audit.md`. Its U items get fixed in B2; its P items ranked for Lean join the night list. Re-run briefly after B1/B2.
+- [x] Support audit (d6888b63), Opus: every claim in P2 classed L/C/P/X/S/U (Lean, cited, on paper, computed, standard, unsupported); `drafts/support-audit.md`. Its U items get fixed in B2; its P items ranked for Lean join the night list. Re-run briefly after B1/B2.
 
 Each result is handled when it arrives: recorded (review, claim, experiment), committed, its paper consequence noted
 below.
@@ -34,6 +34,7 @@ below.
   §9.2 closing F15 sentence; §9.4 frontier sentence and negative-result clauses; §9.5 partial-scan clause, RDS(469)
   sentence; §11 Lander fixes, one-minus-sign sentence; the small-fixes batch with the Wilbrink refuter pass (WP1.21);
   the v = 343 twins clause in rem:c7c49.
+- [ ] From the support audit (`drafts/support-audit.md`) into B1/B2: its 10 U items (label the reach-scan claims in the examples or record the scan; 650 vs 646 validated; label §9.4's Ma-congruence claim; Eades/Seberry source; thm:cube's sharpness numbers; the (99,49,24) citation; CW(195,100) 'halving' -> McFarland's descent; soften §9.2's cost wording; rule P's hypotheses in §5's opening; prop:spike's Tan citation; the intro's slice/ruleP pointer; 'proved once for every group'); the 'not in Lean' mismatches; App. A rows for thm:main, res:onezero and the examples; ~20 sec:method pointers in §4-§7 and App. B retargeted to app:searches; §10's E-number list vs the scripts the computed claims rest on; list L shrinks to C111(a), rem:sliceh, rem:defect; duplicate AJMP bib entry.
 - [ ] Waiting on a check: O35/O36 family remark (lit-checks), E6 beyond-table sentence (lit-checks), WP1.10 PDS
   sentence (PDS lookup), N51446/N53236 labels (re-run, WP1.20), DDG sentence (WP4.10b), Theorem A remark (orbit tests,
   WP2.4).
