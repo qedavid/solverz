@@ -8,7 +8,7 @@ without trusting the AI or the search code behind it.
 
 | Problem | Paper | Summary |
 |---|---|---|
-| [Signed difference sets](problems/signed-difference-sets/README.md) | [P2](problems/signed-difference-sets/papers/P2/) (draft): *Signed difference sets in abelian groups: classical methods, new nonexistence criteria and constructions, formally verified in Lean* | The classical nonexistence methods for difference sets carried over to signed difference sets in abelian groups, with where they fail (Hall's multiplier theorems in their classical form) and new criteria and constructions. Applied to Gordon's table, they settle 19,086 of its 22,459 open cases (481 sets found, 18,605 cases impossible), each with a Lean proof; earlier public answers by others exist for part of them and are credited. The same methods show that no circulant weighing matrix CW(195,100) exists. |
+| [Signed difference sets](problems/signed-difference-sets/README.md) | [Signed difference sets in abelian groups: classical methods, new nonexistence criteria and constructions, formally verified in Lean](problems/signed-difference-sets/papers/P2/) (draft) | The classical nonexistence methods for difference sets carried over to signed difference sets in abelian groups, with where they fail (Hall's multiplier theorems in their classical form) and new criteria and constructions. Applied to Gordon's table, they settle 19,086 of its 22,459 open cases (481 sets found, 18,605 cases impossible), each with a Lean proof; earlier public answers by others exist for part of them and are credited. The same methods show that no circulant weighing matrix CW(195,100) exists. |
 
 ## Problems
 
