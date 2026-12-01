@@ -17,7 +17,8 @@ Read first after a context reset: this file, then `papers/P2/roadmap.md` §0, `d
   sources by account/platform), Cv30 (DONE: the group-ring equation aa^(−1) = n + μH in statements, δ for formulas on values, [g] only for
   group elements, no Iverson brackets).
 - TASTE findings: DONE (16 as a batch; Cv1 title and Hd8 Introduction headings decided at C11; Cv21 Figure 1 dropped;
-  En15 'Theorem 5.3 (slice congruences)'). Now: plan the FIX PASS.
+  En15 'Theorem 5.3 (slice congruences)'). Now: the FIX PASS's plan is proposed in
+  `drafts/fix-plan.md`; its choices (pilot, who writes, review mode, model papers) go to the user one by one.
 
 ## Decided shape of P2 (St1)
 - ONE research paper (not a survey), Leung–Schmidt 2016 / Nelson–Swartz 2025 shape, EJC first; about 45–60 EJC
