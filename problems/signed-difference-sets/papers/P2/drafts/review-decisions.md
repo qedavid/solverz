@@ -19,3 +19,4 @@ Findings: drafts/structure-review.md. Applied in one fix pass before polishing (
 - SHOULDs (the user): accepted as one batch, as instructions for the fix pass, every SHOULD that follows from the decisions above (St6, St8, St12, Mt1-Mt14, Ap1-Ap7, En4, En6-En13, Hd1-Hd6, Hd10, Cv8-Cv14, Cv17, Cv19, Cv22, Cv23, Cv25, Cv27, Cv29, Cv31-Cv37, Vo2-Vo6); the six real choices (St5, St14, St10/Ap5, Cv15, Vo8, Cv30) decided one by one below. Appendix order: A further criteria, B searches, C tables, D Lean index (last).
 - St5: §6 splits into §6 'Field descent' (Schmidt's method, inertia, orbit counting) and §7 'Multipliers' (what survives, what fails with the counterexamples printed, the repair); later sections renumber.
 - St14 (the field's way): a notation paragraph in §2; few coined terms, each a Definition at first use; no glossary (glossaries are for books and theses).
+- St10, Ap5: appendices before the references (the field's order).
