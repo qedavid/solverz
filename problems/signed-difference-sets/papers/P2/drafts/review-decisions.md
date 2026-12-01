@@ -21,3 +21,4 @@ Findings: drafts/structure-review.md. Applied in one fix pass before polishing (
 - St14 (the field's way): a notation paragraph in §2; few coined terms, each a Definition at first use; no glossary (glossaries are for books and theses).
 - St10, Ap5: appendices before the references (the field's order).
 - Cv15: the 3,098 are 'not settled here', classed by the strongest public evidence: formal proof elsewhere 91, public computation 94, sketch 3, claimed without evidence 1,976, open in every source 934 (census macros); our search labels a second layer; 'open' means the 934 only. On the list: compile Johnson's 70 Lean proofs, run his 94 replay scripts.
+- Vo8: AI-written sources cited by the posting account or platform + title (not the AI as author), one neutral note 'generated with AI tools, as stated by the deposit' where discussed.
