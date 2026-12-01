@@ -139,3 +139,35 @@ Agent, started about 05:30; files in `scratch/signed-lehmer/` (`notes.md` first)
   (`scratch/night1/heavy.sh heavy.txt heavy.log`; waits for Johnson's build, stopped at Big084), root imports for
   O530/O531/O532/JoinCoset/KleinJoin, the axioms batch, the root build, the 4ndrxxs build.
 - **Cases settled tonight (pending the user):** N28227 only (`Answer.N28227.hasSDS`, axioms clean, in the root).
+
+## Agent 2
+
+Item: the E-pattern criterion (C63's "Tried", R63's idea) on paper, tested, with a Lean plan. Work files:
+`scratch/epattern/` (`proof.md` is the full text; engines `epat.py`, `lean_mock.py`, `lean_mock2.py`, `mock_general.py`,
+`differential.py`; outputs named there). Nothing committed, no Lean built, paper not touched, instances.csv not changed.
+
+- **Statement (proof.md §2).** Under Result thm:ma's hypotheses with b ≥ 1 (H = ℤ_{p^j} × K, P of order p, fibres c,
+  n′ = n/p^(2b)) the coset sums are Y = a + p^b E with a constant on the cosets of P, E ≥ 0 with minimum 0 on each coset,
+  E ≤ ⌊2c/p^b⌋, and (E1) C_E(g) − C_E(g + du) = n′([g = 0] − [g + du = 0]) for all g and d ≢ 0; ζ = a + p^(b−1)σ_E is
+  the divided contraction on H/P (prop:divided); box and C7's count hold. No such (ζ, E) ⇒ no SDS. Corollaries of (E1):
+  the defect identity, at most n′ non-constant cosets, and no difference of H/P occurs exactly once among them.
+- **Proof: complete on paper, journal level, no gap found; not yet reviewed.** Uses C3, C7, C21
+  (`Ma.dvd_contract_sub`, `IsSDS.dvd_contract_nsmul`); C5 and C46 are not needed. A converse holds: the criterion is
+  exactly "no Y on H meets C3, F1, box, C7", i.e. the tower's top-level test, factored so that E is searched without a.
+- **Kill test.** All six cases excluded in 5 s (N341, N1824 by box + count; N6058, N6059, N20958 by box alone; N16721
+  because (E1) has no solution at all on C₅ × C₁₇ — also by hand), confirmed by two further implementations and, for
+  N341, by brute force from the definitions (0 vectors, 6.9·10⁷ nodes). Nothing that exists is excluded: 0 violations
+  on 13,395 (set, quotient) pairs from 1,233 known sets (532 objects, Johnson's 701), 13,395 of 13,395 broken inputs
+  caught; pipeline on the 487 `exists` rows with a Ma quotient: 679 FOUND, 151 CUT, 0 KILL, every CUT row covered by a
+  real set; differential against brute force: 425 + 111 parameter sets agree, 0 disagree.
+- **Reach: 27 open cases** (lower bound; 2,309 of 4,692 runs cut): the six, plus N1821, N14149, N14150, N16674, N20898,
+  N27293, N27294, N35295, N35297, N35325, N35327, N41357, N49404, N49478, N56610, N56698, N61286 (all j = 1, c < p^b,
+  n′ = 4), plus N24376, N2447, N32118, N32157 outside that regime (single engine for the last three). N49404 and N49478
+  are open in Johnson's release too.
+- **Lean plan (proof.md §5).** Scope j = 1, c < p^b (23 cases). Certificate = `MaTowerCert`'s quotient fields + the list
+  of roots ζ; the checker recomputes supports, sizes and patterns. Counted work 5·10⁴ – 5·10⁶ steps per case for the six
+  and N1821 (N16721: none beyond the supports), not measured in the kernel. New `MaEPattern.lean` (~700–1,000 lines),
+  tests, rows, `solver/epatternrows.py`; `MaTower.lean` unchanged. Estimate 3–4 days with refuter and builds; the
+  E-only end alone (N16674, N16721, N41357, N61286) about 1 day.
+- **Open points.** Kernel cost unmeasured; N27293/N27294 need a root index (2·10⁷ tests); controls in the exact kill
+  regime are few; literature for (E1) not searched tonight; the second-engine run for N61286 had not finished.
