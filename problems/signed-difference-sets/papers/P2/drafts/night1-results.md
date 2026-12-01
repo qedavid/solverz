@@ -387,3 +387,17 @@ Not yet reviewed by the refuter.
   a 2-torsion sign lemma for N54221, the counts on `G`), `ConfinementAbelian.lean` (the translate factored out of
   `mul_le_of_confined`), tests, 5 rows; certificates: the existing cyclic certificate plus the list of quotient maps
   and the decided indicator identity, no search. About 1,300 lines, 4–5 days, modules of the usual 2.7 GB.
+- **Handback at ~17:37 (Agent 1b stops here; context).** 4ndrxxs: 276 of 498 modules built, 0 failed, 1 style lint
+  (`lints.tsv`); about 1 module/min, because other agents' jobs leave 6–10 GB free (one job at a time, two watchdog
+  kills retried alone): about 3.5–4 h left. Still running detached, chained:
+  1. `scratch/night1/4n/build4n.py` (state `4n/out/state.json`, log `4n/out/build4n.log`; restart with the same
+     command, it resumes from the state; their files' own `#print axioms` lines print in the per-module logs, e.g.
+     `4n/out/SignedThroughThirty.log`, `4n/out/Result.log`).
+  2. then `4n/aftercases.sh`: `lake env lean Cases4n.lean` in `F:\WIN_DATA\lean\4nb` → `4n/cases4n.out` (21 theorems
+     `Cases4n.n<id>_not_sds`, each followed by its `#print axioms`).
+  3. then `after4n.sh` → `heavy.sh` (N36257 8.3 GB, Part30 10, MFG Part10/09/03 11 GB; each when free ≥ peak + 4 GB;
+     log `heavy.log`), then `afterheavy.sh`: axioms batch 2 over the heavy modules that built → `ax_batch2.out`.
+- **Left for whoever picks this up:** read `cases4n.out` (all 21 must elaborate with only [propext, Classical.choice,
+  Quot.sound]) and `SignedThroughThirty.log`'s axioms line; for each heavy module that built clean and passes batch 2,
+  add its import to the root (`QuotSplitRows.Part30`, `TomographyQuotRows.N36257`, `MFGRows.Part10/09/03`) and run one
+  root `lake build --wfail`; MFG modules need ≥ 15 GB free, which today's load rarely gives.

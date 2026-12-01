@@ -108,6 +108,20 @@ def jb_proof(name, i, c, E0, A):
     return "".join(out)
 
 
+def multiplier(ds, n, p):
+    """C10's t (as `CosetRow` checks it): a power of every prime q | n modulo lcm(ds). p if it is one, else the element
+    of largest order in the intersection of the groups <q> (2 always divides n = 4m², so p alone is not enough)."""
+    L = math.lcm(*ds)
+    if L == 1:
+        return p
+    qs = [q for q in range(2, n + 1) if n % q == 0 and all(q % r for r in range(2, math.isqrt(q) + 1))]
+    common = set.intersection(*({pow(q, f, L) for f in range(L)} for q in qs))
+    if p % L in common:
+        return p
+    order = lambda a: next(e for e in range(1, L + 1) if pow(a, e, L) == 1)
+    return max(sorted(common), key=order)
+
+
 def row_data(R, nid):
     v, k, lam, ms = R[nid]
     n = k - lam
@@ -123,7 +137,7 @@ def row_data(R, nid):
     assert s * s == k + lam * (v - 1)
     unit = lambda a: [1 if t == a else 0 for t in range(len(ms))]
     us = lambda a: [ds[a] if t == a else 0 for t in range(len(ms))]
-    return dict(nid=nid, v=v, k=k, lam=lam, n=n, m=m, ms=ms, ds=ds, c=U // 4, C4=U, t=p, s=s, s2=2 * m,
+    return dict(nid=nid, v=v, k=k, lam=lam, n=n, m=m, ms=ms, ds=ds, c=U // 4, C4=U, t=multiplier(ds, n, p), s=s, s2=2 * m,
                 as1=unit(i), as2=unit(j), us1=us(i), us2=us(j))
 
 
@@ -175,10 +189,10 @@ def theorem(g):
     v, add = math.prod(g["ds"]), add_idx(g["ds"])
     T = [[tau * E[add(y, gm)] for y in range(v)] for E in g["VL1"] for gm in range(v) for tau in (1, -1)]
     As = [[a for a in T if all(pair_pt(c, x, y) for x, y in zip(E0, a))] for E0 in g["VL0"]]
-    adefs = "\n".join(f"set_option maxHeartbeats 0 in\ndef {name}A{i} : List (List ℤ) :=\n{wl([zv(a) for a in A])}\n"
+    adefs = "\n".join(f"set_option maxHeartbeats 0 in -- large literal lists and kernel decide\ndef {name}A{i} : List (List ℤ) :=\n{wl([zv(a) for a in A])}\n"
                       for i, A in enumerate(As))
     bdefs = "\n".join(
-        f"set_option maxHeartbeats 0 in\ndef {name}B{i} : List (List ℤ × List (List ℤ)) :=\n"
+        f"set_option maxHeartbeats 0 in -- large literal lists and kernel decide\ndef {name}B{i} : List (List ℤ × List (List ℤ)) :=\n"
         + wl([f"(zk{PART[0]} {lean_list(list(k))}, {lean_list([zv(x) for x in bk])})" for k, bk in buckets(A).items()])
         + "\n" for i, A in enumerate(As))
     jv = "\n".join(f"theorem {name}_a{i} :\n    onGrp {ds} (fun v add => decide\n      "
@@ -210,7 +224,7 @@ def {name}L1 : List (List ℕ) :=
 def {name}VL0 : List (List ℤ) :=
 {wl([f"{name}V0_{i}" for i in range(len(g['VL0']))])}
 
-set_option maxHeartbeats 0 in
+set_option maxHeartbeats 0 in -- large literal lists and kernel decide
 def {name}VL1 : List (List ℤ) :=
 {wl([zv(v) for v in g['VL1']])}
 
