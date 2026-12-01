@@ -108,7 +108,7 @@ def write(tasks_path, search_path, split_path, first):
         if CHUNK and len(texts) - 1 > CHUNK:
             # slices in modules Part<NN>S<jj> of CHUNK slices each (a module stays short, so a
             # watchdog kill loses little); the part imports them and holds the row theorem
-            subs = [texts[i:i + CHUNK] for i in range(0, len(texts) - 1, CHUNK)]
+            subs = [texts[i:min(i + CHUNK, len(texts) - 1)] for i in range(0, len(texts) - 1, CHUNK)]
             for jj, chunk in enumerate(subs):
                 sub = f"""module
 

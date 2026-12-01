@@ -7,15 +7,24 @@ Work files: `scratch/agent4/`. New binaries (uncommitted): `solver/src/bin/x_gro
 exhaust under any given unit group), `solver/src/bin/x_dds_search.rs` (DDS exhaust for item 2).
 
 - **E30 C₄³ (item 4a), done.** `pds_dfs.py 4,4,4`: PDS count **0**, **56,202,132 nodes** = R101's count exactly;
-  05:10–05:24 (14 min, one process, below normal) → `experiments/E30/out/dfs_4_4_4.out`.
-- **E30 bf on C₂×C₄×C₈ (item 4b):** running since about 05:30 → `experiments/E30/out/bf_2_4_8.out`.
+  05:10–05:24 (14 min, one process; it ran at normal priority by mistake: the Store-Python alias dropped the
+  wrapper's priority) → `experiments/E30/out/dfs_4_4_4.out`.
+- **E30 bf on C₂×C₄×C₈ (item 4b), done.** `bf.py 2,4,8 21 8 6`: 27 classes, **2,452,011 unions, PDS count 0**;
+  05:27–06:00 (33 min, below normal). (A first start at 05:24 died after 3 min with no output, cause unknown; rerun.)
+  Both of E30's open checks are done; E30's README to update.
 - **Theorem A (item 1).** Groups: `scratch/agent4/e_thA/theorem_a.py` (R120's `thm.py` for M_t, goodness, R1/R2, (c)):
   per row the units (a)/(b) fire on, H = ⟨them⟩, F = the translate step's fixing group. Adding (c) and R1/R2 changes
   nothing on the 15 rows. |F| / orbits: N9542 10/30, N19291 4/82, N26013 6/80, N26014 12/60, N31416 150/6,
   N31660 3/126, N31661 3/118, N31670 3/126, N31671 3/118, N33765 5/96, N33766 10/72, N33768 10/60, N39199 6/84,
   N39200 6/72, N39376 6/84. Validation on all 117 `exists` rows with F ≠ 1: 96 found, 21 cut (cap 10⁸ for the first
   100 by orbit count, 10⁷ for the last 17), **0 none**; the binary's own checks (orbits by hand, E10's known sets,
-  (79,40,2) killed) pass. Exhaust of the 15 at cap 5·10⁸: running.
+  (79,40,2) killed) pass. Experiment number **E35** (claimed; E34 is agent 3's).
+  **Exhaust of the 15:** killed (no F-orbit union is an SDS): **N31416** (1 node: 6 orbits, no union of size 20 + 1),
+  **N9542** (926,969 nodes), **N33768** (1.2·10⁶), **N33766** (3.3·10⁷). Candidates remain (cut): N26014 at 5·10⁸;
+  N39200, N26013, N19291, N39199, N33765, N39376, N31661, N31671, N31660, N31670 at 10⁸ (60–126 orbits).
+  Independent cross-check with R89's `exh.rs` (X = G − D model, own orbit BFS, solutions rechecked on G): controls
+  N1216 16 sets and N3408 24 sets (= R89's counts); N9542 0 sets (1.7·10⁶ nodes, done), N31416 0 (1 node);
+  N33766/N33768 interrupted (the harness reaped the job under memory pressure), resuming.
 
 ## Agent 1
 
@@ -108,3 +117,25 @@ Agent, started about 05:30; files in `scratch/signed-lehmer/` (`notes.md` first)
   Miller–Rabin probable primes; the continuation of Lehmer's lists is matched from memory only. None of this is in
   Lean.
 - **Proposed statement:** `scratch/signed-lehmer/notes.md`, last section.
+- 07:30 status: JoinCosetRows.Part36S00–S09 built (S00–S09 except S02: 429–782 s, 4.0–4.7 GB each); BeyondSets.O532
+  Set, Part01, Part03–Part07 built (~12–18 min, 3.86 GB each). Part36S02 and O532.Part02 were killed by lean-build's
+  watchdog at ~06:05 (machine free RAM fell under 4 GB) and are re-queued. Johnson's build stopped at Big084 (06:18,
+  89/114 oleans; its agent was interrupted), so the heavy lane is not started yet.
+- **Interruption (usage limit), about 06:35–07:28.** The pool kept running; the E34 runner was stopped by the harness
+  (machine low on memory while idle; lean at 4.5–4.9 GB ×2) after 24 of 47 cases; resumed 07:29 on the other 23.
+- **Item 2, E28 gaps: done, no fire.** 1,066 runs on the 650 `exists` cases (RuleT 499, RuleT79 130, C91S 308,
+  C26halfOrb 5, Q2 124 with v > 300): **0 KILL**; 10 undecided (Q2 60 s timeouts N24490, N35840, N36846, N62263,
+  N70459; C91S N35840, N36846, N70459; rule T node cap N44181, N5644). "No test rules out any of the 650" now holds
+  for every rule on every case except these 10 pairs and E27's 4 Q2 timeouts (N4642, N9959, N11602, N22837 at 600 s).
+  Recorded in E28 (`gaps.tsv`, `gaps.out`).
+- **Item 3, Q2 on the rule P candidates: done.** N789 (65,49,23): **Q2 kills it** (C73 mode, p = 13; 501 s, 4.4 GB).
+  N785 (65,36,10), N839 (68,21,4) Z2×Z34, N851 (68,55,38) Z2×Z34: Q2 went over the 6.5 GB cap (454 / 330 / 653 s):
+  undecided. So ex:ruleP's replacement: the smallest is N785 (65,36,10) in Z65 if Q2 counts as open there; Q2 itself
+  would need > 6.5 GB (not run larger: the machine's free RAM). Recorded in E27 (`night_q2.tsv`).
+- **Handback at ~07:35 (Agent 1 stopped here).** Still running detached (not supervised any more):
+  `scratch/night1/queue2.sh` lane A (`laneA2.txt`: Part36S10, S11, S02 retry, Part36, Part37S00–S16, Part37) and lane B
+  (`laneB2.txt`: O532.Part08, KleinJoinRows.Part05, O532.Part00, O532.Part02 retry, O532 join); logs
+  `scratch/night1/lane{A,B}.log`, per-module `scratch/build-<Module>.log`. Not started: heavy lane
+  (`scratch/night1/heavy.sh heavy.txt heavy.log`; waits for Johnson's build, stopped at Big084), root imports for
+  O530/O531/O532/JoinCoset/KleinJoin, the axioms batch, the root build, the 4ndrxxs build.
+- **Cases settled tonight (pending the user):** N28227 only (`Answer.N28227.hasSDS`, axioms clean, in the root).
