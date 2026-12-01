@@ -16,7 +16,8 @@ Read first after a context reset: this file, then `papers/P2/roadmap.md` §0, `d
   St10 (DONE: appendices before references), Cv15 (DONE: classes 91/94/3/1,976/934), Vo8 (DONE: cite AI
   sources by account/platform), Cv30 (DONE: the group-ring equation aa^(−1) = n + μH in statements, δ for formulas on values, [g] only for
   group elements, no Iverson brackets).
-- Now: the TASTE findings (20), then plan the FIX PASS.
+- TASTE findings: DONE (16 as a batch; Cv1 title and Hd8 Introduction headings decided at C11; Cv21 Figure 1 dropped;
+  En15 'Theorem 5.3 (slice congruences)'). Now: plan the FIX PASS.
 
 ## Decided shape of P2 (St1)
 - ONE research paper (not a survey), Leung–Schmidt 2016 / Nelson–Swartz 2025 shape, EJC first; about 45–60 EJC
