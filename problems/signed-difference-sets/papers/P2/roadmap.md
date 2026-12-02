@@ -29,78 +29,72 @@ Status: `[ ]` open · `[~]` running · `[x]` done.
 
 - **2026-12-02 01:15:** §2 accepted by the user as the working standard; the writing guide (`drafts/writing-guide.md`), the statement map and the per-section item lists exist; wave 1 (§3, §4, §5) is rewritten and in the paper, under the user's review; wave 2 (§6 Field descent, §7 Multipliers, §8 Combining several quotients) is being written. 4ndrxxs' repository compiled; our 21 rows follow from their theorem (R130 SURVIVES); the census change is open.
 
-## 1. Running now (started 2026-12-01)
+## 1. The fix pass (replaces the old steps B2 and "writing"; plan: `drafts/fix-plan.md`)
 
-- [x] A: §10 Formalization (C9), Fable (d6888b63). Output `sections/method.tex` or `formalization.tex`, log `drafts/c9-log.md`.
-- [x] C: credit and bibliography checks, Opus (committed; open: FLSS number, the fold's first source, Davis-Jedwab, Dillon, ALMNR, Lander §4.4, Gordon 2022 'Lemma 1'; Tan Result 2.3 vs 2.6 in thm:selfconjvalue and the printed almnr06 note go to B2). Log `drafts/credit-checks-log.md`; the user may need to fetch the
-  unread sources (DOIs in the log).
-- [x] Johnson's 232 sets in Lean (D3; 4b711658): all certified, root build --wfail passed; still open 3,330 -> 3,098. The text's \ifJohnsonCertified branch is now active: check its wording in B2. `lean/SignedDifferenceSets/JohnsonSets/`,
-  `data/census/johnson_certified.tsv`; the root build may move to the night.
-- [x] PDS lookup for the 49 thm:pds targets (WP2.9), Opus (02c26194; N28227 via Koval ready for Lean, N28317 needs a download). `scratch/pds-lookup/report.md`.
-- [x] Gordon's source for the O35/O36 family and the E6 credit (WP1.8, WP1.11), Opus (cd543a0d; FMX 2016). `scratch/lit-checks/report.md`.
-- [x] McFarland's M-function form for SDS, paper proof (WP2.8), Fable (proved on paper, not new, 0 new multipliers; §6 sentence after a refuter pass, no Lean). `scratch/mcfarland-m/proof.md`; a refuter after.
-- [~] Overnight plan table, Opus. `drafts/overnight-plan.md`.
-- [x] Support audit (d6888b63), Opus: every claim in P2 classed L/C/P/X/S/U (Lean, cited, on paper, computed, standard, unsupported); `drafts/support-audit.md`. Its U items get fixed in B2; its P items ranked for Lean join the night list. Re-run briefly after B1/B2.
-- [x] Evidence records (support-audit decisions 1a-1d; 3f9889a6), Opus: re-audit the 553 E labels; the reach scan as an experiment and the eight 'only this criterion' examples made exact; the four Z110 sets through the test battery; real computations recorded as experiments. Log `drafts/evidence-log.md`; its wording list goes to B2; the full scan of rules T, C91, halving goes to the night list.
+After the appendices (B1) the user asked for a structure review (`drafts/structure-review.md`, 108 findings, all
+decided in `drafts/review-decisions.md`). Its decisions turned the planned main-text edits (B2) into a rewrite of
+every section in the field's style: the fix pass. Inputs, tools and records are in `drafts/fix/` (the writers' brief
+`README.md`, work orders `sNN-order.md`, item lists `items-*.md`, reports `sNN-report.md`, the statement map
+`drafts/fix-map.tsv`, the guide `drafts/writing-guide.md`). The frozen draft is the tag
+`signed-difference-sets/P2-pre-fix` (`build/main-pre-fix.pdf`).
 
-Each result is handled when it arrives: recorded (review, claim, experiment), committed, its paper consequence noted
-below.
+- [x] Structure review decided (2026-12-01). EJC layout without the journal's marks.
+- [x] Preparation: freeze, statement map, item lists, guide, brief, single-section build, statement comparison.
+- [x] §2 Preliminaries, written in the main session, iterated with the user, accepted as the working standard.
+- [x] Wave 1 (2026-12-02): §3 Counting conditions, §4 Self-conjugacy and character values, §5 Primes dividing n
+  exactly once. Read line by line by the main session; in the paper. [ ] The user's review.
+- [x] Wave 2 (2026-12-02): §6 Field descent, §7 Multipliers, §8 Combining several quotients. Read line by line; in
+  the paper. [ ] The user's review.
+- [ ] **The length** (see below): decide before wave 3 what leaves the paper or moves.
+- [ ] Wave 3: §9 Constructions, §10 Application to Gordon's table, Appendix A Further criteria (work orders to
+  write; `drafts/fix/appA-carry.md` holds what they inherit). Needs the user's go.
+- [ ] Wave 4: §11 The Lean formalization, §12 Open problems, Appendices B (searches), C (tables), D (index).
+- [ ] Assembly: numbering, cross-references, the scripts that write tables and macros, bibliography (Cv7, Cv10),
+  captions, the map's check that nothing is lost, the drop of Table 5 and the holding file.
+- [ ] §1 Introduction, abstract, title (C11): planned with the user (main results, family table, method, related
+  work with the credits collected in the reports, conventions with the dagger), written by a Fable agent.
+- [ ] Refuter check per section (statement against Lean, number against data, credit against source), recorded as
+  Reviews; then status `checked`.
+- [ ] Final polish against the guide; final night (clean timed build, axioms scan, `size.py`, `keycheck.py`).
 
-## 2. Writing that is not overnight work
+### The length (found 2026-12-02; not yet decided)
 
-- [x] B1 (done 2026-12-01, log `drafts/b1-log.md`; its pointer list for B2 is in the log): appendices (C10) with the WP1 appendix items: App. A rerun (`appendix.py`: res:onezero, C42, C45,
-  C52, C86's place); App. B: C42 Proposition, C45 Example, C7 integer sentence, C86 sentence, C63 label, rem:sc2 (if
-  the Lean matches), (27,14,5) credit, `moved-to-appB.tex` merged; App. C: Baumert's method, contraction then lift,
-  the searches on open cases with labels, the twins' program (E24); App. D stays. Sieve labels for C42's 52 and C45's 2
-  cases.
-- [ ] B2 (after B1): main-text WP1 edits: §2 fold remark and (9,8,−1) sentence; §4 Christian–Shader credit; §5
-  slice-lemma wording; §6 Hall sentence (WP4.4), McFarland sentence (WP1.16), pointer to Baumert; §8 E6 method clause;
-  §9.2 closing F15 sentence; §9.4 frontier sentence and negative-result clauses; §9.5 partial-scan clause, RDS(469)
-  sentence; §11 Lander fixes, one-minus-sign sentence; the small-fixes batch with the Wilbrink refuter pass (WP1.21);
-  the v = 343 twins clause in rem:c7c49.
-- [ ] From the support audit (`drafts/support-audit.md`) into B1/B2: its 10 U items (label the reach-scan claims in the examples or record the scan; 650 vs 646 validated; label §9.4's Ma-congruence claim; Eades/Seberry source; thm:cube's sharpness numbers; the (99,49,24) citation; CW(195,100) 'halving' -> McFarland's descent; soften §9.2's cost wording; rule P's hypotheses in §5's opening; prop:spike's Tan citation; the intro's slice/ruleP pointer; 'proved once for every group'); the 'not in Lean' mismatches; App. A rows for thm:main, res:onezero and the examples; ~20 sec:method pointers in §4-§7 and App. B retargeted to app:searches; §10's E-number list vs the scripts the computed claims rest on; list L shrinks to C111(a), rem:sliceh, rem:defect; duplicate AJMP bib entry.
-- [ ] Waiting on a check: O35/O36 family remark (lit-checks), E6 beyond-table sentence (lit-checks), WP1.10 PDS
-  sentence (PDS lookup), N51446/N53236 labels (re-run, WP1.20), DDG sentence (WP4.10b), Theorem A remark (orbit tests,
-  WP2.4).
-- [ ] Unread sources: the user fetches what C lists; the sentences are confirmed or fixed after.
+Decided target (St1): one paper of about 45-60 EJC pages, 20,000-30,000 words in all. Measured after waves 1 and 2:
+§2-§8 are 19,785 words on 46 pages (§2 1,660; §3 1,005; §4 4,975; §5 2,136; §6 1,894; §7 4,358; §8 3,757); every
+writer was about 20 per cent over its budget (hypotheses restated in each named statement, Result + Corollary
+pairs, the printed counterexamples, proofs completed). Projection: main text near 30,000 words and 70 pages, the
+appendices on top (the further-criteria appendix alone has 10,700 words today). The rewrite fixes form and
+structure; it does not shrink the paper. Shrinking needs a decision on content: what moves to the appendix, to an
+online supplement or out.
 
-## 3. Nights
+### Open questions for the user (collected from the waves)
 
-- [ ] Before each night: pick that night's items from `drafts/overnight-plan.md` with the user; the rest waits.
-- The list (decisions in `drafts/completeness-decisions.md`): WP2.2 builds (27 + 5 fixes), WP2.3 line tomography on
-  Z_p², WP2.4 Theorem A orbit tests, WP2.5 E-pattern theorem, WP2.6 ramified Turyn lemma, WP2.7 C112 in Lean
-  (multi-night), WP2.8 McFarland in Lean, WP2.9 PDS builds, WP2.10a/b (C34, C58, C41; C78 G2, C57, C50, C54),
-  WP2.11 doubling targets and N24175, WP2.12 C88 bundle and C71 count, WP4.8 4ndrxxs compile, WP4.10b DDG check,
-  WP1.20 re-run, Lander test (maybe), Johnson root build if not done. From the evidence records (drafts/evidence-log.md): finish the E26 scan (C91S and Q2 on the 15,140 single-criterion cases, about one night); Q2 on N785, N789, N839, N851 (about 5 GB each); the E28 gaps run (about 1,000 runs); E30's C4^3 and C2xC4xC8 checks; a Review of E32. Also: the three E6 sets as objects + Lean; the signed-Lehmer characterization; N28227 via Koval's PDS; McFarland's refuter pass.
+- The length, above. §4: three blocks could move to the appendix (quotients of exponent 2, 3, 4; McFarland's
+  descent; the character-value corollary).
+- Johnson's "Theorem A" remark: in §7 (a ready text is in `drafts/fix/s07-report.md`, part 5, point 10) or only in
+  the Introduction's related work (its source is a non-archival deposit).
+- Credits to preprints and repositories left the theory sections and are collected in the reports for the
+  Introduction. One of them needs care: by the old text 4ndrxxs had the large-primes bound (Corollary `cor:ruleP`)
+  and the first statement of the multiplier theorem for p || n (Theorem `thm:ruleR`), not only the diagonal case of
+  the slice congruences. How prominently the Introduction says so is decided at C11.
+- §5: the slice figure is out; §8: Theorem `thm:lineblocks` and the proposition on Z7 x Z49 carry a dagger.
+- The two model papers for the guide (Leung-Schmidt 2016, DOI 10.1016/j.jcta.2015.11.005; Nelson-Swartz,
+  arXiv:2507.23039): optional now.
 
-## 4. Fold in the results
+## 2. Results and compute beside the fix pass (list: `drafts/open-items.md`)
 
-- [ ] Per result: claim/experiment/review recorded; new settled cases proposed as Solutions (the user approves);
-  credits; the paper consequence applied (statement, remark, count).
-- [ ] New baseline tag (`signed-difference-sets/p2-baseline-5` or later); every number regenerated (`latexmk`);
-  `build/main.pdf` rebuilt; frame.md's stale numbers fixed.
+- [ ] The ten approved cases into `solutions.md` after `scratch/r-batch11/Batch11.lean` and a root build; then a new
+  baseline tag (every number regenerates).
+- [ ] 4ndrxxs' 21 rows into the census sub-class 'formal proof elsewhere, compiled here' (R130 SURVIVES).
+- [ ] Heavy Lean builds (N36257 to rerun; QuotSplitRows.Part30, MFGRows 10/09/03 waiting for memory), line
+  tomography rows (E38), C113 rows, C115, C112 in Lean, the rest of the list.
+- [ ] E26's pool: commit `experiments/E26/complete/runs.tsv` and update its README when it ends.
 
-## 5. Introduction and abstract (C11), last
-
-- [ ] Final numbers and framing ("settled in Lean by us; earlier public answers exist for part", \oursFirst, tab:state);
-  prior-work paragraph naming Gordon 2022, He–Wu, Masselot, Gokanakonda, ProofXiv A/B, Johnson, 4ndrxxs; the
-  contribution list checked against the credits (rule P not ours first; hyperoval families Gokanakonda's); Figure open
-  and the family table moved in, `moved-from-s2.tex` deleted; sec:tables alias removed; organization paragraph; the AI
-  statement; the date.
-
-## 6. Refuter checks
-
-- [ ] One refuter round per section or group of sections: each numbered statement against its Lean theorem, each
-  number against its data file, each credit against its source; the pre-refuter notes in frame.md per section.
-- [ ] Fixes; recorded as Reviews; `_papers.md` status `draft` → `checked`.
-
-- [ ] Final night: clean timed full build and full axiom scan at the final tag; rerun size.py and keycheck.py (incl. Johnson's sets); §10's numbers follow.
-
-## 7. Approval
+## 3. Approval
 
 - [ ] The user approves; `P2-v1.pdf` committed, tag `signed-difference-sets/P2-v1`; `_papers.md` status `approved`.
 
-## 8. Release (the user decides each)
+## 4. Release (the user decides each)
 
 - [ ] Venue: arXiv first, which journal (revision decision 45).
 - [ ] Zenodo archive (code, Lean, data at the tag) with a DOI; cite it in §10.
