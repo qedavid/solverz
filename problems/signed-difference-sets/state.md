@@ -10,7 +10,7 @@
 
 **Next:** wave 3 (§9 Constructions, §10 Application to Gordon's table, Appendix A Further criteria) needs its work orders (`papers/P2/drafts/fix/appA-carry.md` holds what the appendix inherits) and the user's go.
 
-**Running:** the heavy Lean lane waits for 12.6 GB free (`scratch/night1/heavy.sh`), then `ax_batch2.out`. E26's pool (appends to `experiments/E26/complete/runs.tsv`). No agent is running.
+**Running:** the heavy Lean lane (`scratch/night1/heavy.sh`): N36257 was killed by the RAM watchdog at 06:12 beside a 6.5 GB Q2 run of E26's pool (to rerun, `papers/P2/drafts/open-items.md`); it now waits for 14 GB free for QuotSplitRows.Part30; then `ax_batch2.out`. E26's pool (appends to `experiments/E26/complete/runs.tsv`). No agent is running.
 
 **4ndrxxs' 21 rows:** R130 SURVIVES (statement check); to do: move them into the census sub-class 'formal proof elsewhere, compiled here' (census.py; `papers/P2/drafts/open-items.md`).
 
