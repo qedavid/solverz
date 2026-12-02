@@ -45,10 +45,10 @@ FAMILY_SECTION = {  # where the family sits in the paper; data/sieve.tsv's famil
 FAMILY_HEAD = {f: rf"\S{sec}" for f, sec in FAMILY_SECTION.items() if sec.isdigit()} | {Family.SEARCH: "App.~C"}
 FAMILY_TITLE = {
     Family.COUNTING: "Counting conditions",
-    Family.CHARACTERS: "Characters and self-conjugacy",
-    Family.PRIME_ONCE: "A prime dividing $n$ once",
+    Family.CHARACTERS: "Self-conjugacy and character values",
+    Family.PRIME_ONCE: "Primes dividing $n$ exactly once",
     Family.DESCENT: "Field descent and multipliers",
-    Family.LINES: "Lines and channels",
+    Family.LINES: "Combining several quotients",
     Family.SEARCH: "Direct search",
     Family.CONSTRUCTIONS: "Constructions",
 }

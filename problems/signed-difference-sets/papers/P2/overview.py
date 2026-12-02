@@ -86,11 +86,11 @@ CRITERIA = (
               ("ComplementRows",), ("General.complement_bounds",), "ex:complement", (Test("Complement positivity"),)),
     Criterion("Full weight", "cor:fullweight", r"$k = v-1$, $v$ odd, $\lambda\equiv v-2\pmod 4$",
               ("FullWeightRows",), ("not_hasSDS_of_d2",)),
-    Criterion("Rule P", "cor:ruleP", r"$v = pw$, $p\nmid w$, $p\,\|\,n$, $3\le w\le p-2$",
+    Criterion("Large primes", "cor:ruleP", r"$v = pw$, $p\nmid w$, $p\,\|\,n$, $3\le w\le p-2$",
               ("G3Rows",), ("Slice.not_hasSDS_of_large_prime",), "ex:ruleP", (Test("Rule P"),)),
-    Criterion("Rule W", "cor:ruleW", r"$p\,\|\,n$, $p\,\|\,v$: slice weights; a search",
+    Criterion("Slice weights", "cor:ruleW", r"$p\,\|\,n$, $p\,\|\,v$: slice weights; a search",
               ("G3WRows",), ("General.slice_weights",)),
-    Criterion("Rule R", "thm:ruleR", r"$p\,\|\,n$, $p\,\|\,v$: a multiplier at $p$; a search",
+    Criterion(r"Multipliers for $p\,\|\,n$", "thm:ruleR", r"$p\,\|\,n$, $p\,\|\,v$: a multiplier at $p$; a search",
               ("G3RRows",), ("General.ruleR_multiplier",), "ex:ruleR"),
     Criterion("Sylow divisibility", "thm:sylow", r"a quotient of order $p^t$, $p^e\mid n$",
               ("Z25",), ("General.sylow_odd_quot",), "ex:sylow", (Test("Sylow divisibility"),)),
@@ -107,7 +107,7 @@ CRITERIA = (
               ("Z77",), ("General.no_autocorr_inertia",), "ex:inertia", (Test("Inertia rule"),)),
     Criterion("Confinement", "thm:confinement", r"$p^2\mid u$; a translate fixed modulo $P$, checked by levels",
               ("ConfinementRows",), ("Confinement.mul_le_of_confined",), None, (Test("Confinement"),)),
-    Criterion("Box bound", "prop:box", r"Turyn's congruence modulo $p^j$ in the box $|a|\le c$",
+    Criterion("Interval bound", "prop:box", r"Turyn's congruence modulo $p^j$ with $|a|\le c$",
               ("BoxRows",), ("not_hasSDS_of_box",), None, (Test("Box bound"),)),
     Criterion("Ma with self-conjugate moduli", "cor:macomb", r"Ma's setting and self-conjugate $q_i$ with $q_i^{2j_i}\mid n$",
               ("Z48",), ("maCombRule",), None, (Test("Ma's lemma with a second modulus"),)),
@@ -125,15 +125,15 @@ CRITERIA = (
               ("Z54",), ("IsSDS.exists_fixed_of_defect",)),
     Criterion("Ramified multipliers", "thm:ramified", r"$q\,\|\,v$, $q^E\,\|\,n$, $q^{E-1}>v-2s+\lambda$",
               ("Z53",), ("RM.pow_dvd_cross_ram",)),
-    Criterion("Rule Q", "prop:ruleq", r"multipliers fixing $D$; forced cosets of an element of odd order",
+    Criterion("Forced cosets", "prop:ruleq", r"multipliers fixing $D$; forced cosets of an element of odd order",
               ("Z57",), ("RuleQ.mul_le_unforced",), None, (Test("Rule Q, the bound", "the bound alone"),)),
     Criterion("Line tomography", "thm:ils", r"a quotient $\mathbb{Z}_p^2$: one vector per line; a search",
               ("Z44", "Z90"), ("TomographyFlat.sum_contract_flat",)),
-    Criterion("Tomography at $n = p^2$", "thm:tomosq", r"a quotient $\mathbb{Z}_p^2$, $n = p^2$, $cp<q+p-1$, $p\nmid q+1$",
+    Criterion("Line sums at $n = p^2$", "thm:tomosq", r"a quotient $\mathbb{Z}_p^2$, $n = p^2$, $cp<q+p-1$, $p\nmid q+1$",
               ("TomographySquareRows",), ("Tomography.not_hasSDS_sq",), "ex:tomosq", (Test("Tomography at $n = p^2$"),)),
     Criterion("Tan's channels", "thm:tan", r"a quotient $\mathbb{Z}_{p^{b+1}w}$, $\gcd(n,w) = 1$; lists of channels",
               ("Z91", "Z98"), ("IsSDS.exists_channel_twist",)),
-    Criterion("Signed Arasu--Ma", "thm:signedam", r"$\mathbb{Z}_{pw}$, $n = p^e$, $n/p\equiv3\pmod4$",
+    Criterion("Channel of order $p$", "thm:signedam", r"$\mathbb{Z}_{pw}$, $n = p^e$, $n/p\equiv3\pmod4$",
               ("Z94",), ("ArasuMa.exists_x0_of_a1Base",)),
     Criterion("Centre dichotomy", "thm:dichotomy", r"a quotient $\mathbb{Z}_p\times\mathbb{Z}_r$, $r\nmid n$",
               ("Z93",), ("CentreDichotomy.dichotomy",)),
@@ -303,8 +303,8 @@ def reach_cells(r: dict, notes: list[str]) -> list[str]:
     mark = r"\textsuperscript{$*$}" if r["note"] == TIMEOUTS else ""
     if r["own"] != r["settled"]:
         mark += r"\textsuperscript{$\dagger$}"
-        notes.append(rf"$^\dagger$\,Reproduces {nums.fmt(int(r['own']))} of its {nums.fmt(int(r['settled']))} cases; the others "
-                     "need an orbit search.")
+        notes.append(rf"$^\dagger$\,The test reproduces {nums.fmt(int(r['own']))} of the {nums.fmt(int(r['settled']))} cases "
+                     "settled by the criterion; the others need an orbit search.")
     return [f"{nums.fmt(int(r['reach']))}{mark}", nums.fmt(int(r["unique"]))]
 
 
@@ -450,15 +450,15 @@ FAMILIES = (
            classical=(Item(r"Wallis and Whiteman's support condition for $\lambda = 0$", None, ("wallis-whiteman",)),),
            signed=(Item("support parity", "thm:parity"),),
            new=(Item("complement bounds", "thm:complement"),)),
-    Family(4, "Characters and self-conjugacy",
+    Family(4, "Self-conjugacy and character values",
            main=(
                crit("Turyn's congruence", "thm:turyn", r"$p^{2j}\mid n$, $p$ self-conjugate modulo $\exp H$; moments",
                  ("Z8", "Z9", "TwistSelfConjRows"), ("IsSDS.contract_congr_pow",),
                  tests=(Test("Turyn's congruence; moments"),)),
-               crit("Several self-conjugate primes", "thm:turyn", r"Turyn's congruences joined by CRT, in the box",
+               crit("Several self-conjugate primes", "thm:turyn", r"Turyn's congruences combined, with $|a|\le c$",
                  ("Z22",), ("not_hasSDS_of_compositeModulus",), claims=("C23",),
                  tests=(Test("Several self-conjugate primes"),)),
-               crit("Box bound", "prop:box", r"Turyn's congruence modulo $p^j$ in the box $|a|\le c$",
+               crit("Interval bound", "prop:box", r"Turyn's congruence modulo $p^j$ with $|a|\le c$",
                  ("Z10",), ("not_hasSDS_of_box",), tests=(Test("Box bound"),)),
                crit("Self-conjugate values", "thm:selfconjvalue",
                  r"$n = m^2$, primes of $m$ self-conjugate modulo $d$; a search on images",
@@ -469,7 +469,7 @@ FAMILIES = (
                  ("Z60", "Z105"), ("Rigid.eq_rigid",)),
                crit("Ma's lemma", "thm:ma", r"$\mathbb{Z}_{p^j}\times K$, $p^{2b}\mid n$, $p$ self-conjugate modulo $\exp K$",
                  ("Z24",), ("General.ma_dvd_contract_sub",), tests=(Test("Ma's lemma"),)),
-               crit("Ma at its edge", "prop:maedge", r"Ma's setting, cyclic Sylow $p$-subgroup of order $\ge p^2$, $p^2\mid n$",
+               crit(r"Divisibility $p\mid\lambda c$", "prop:maedge", r"Ma's setting, cyclic Sylow $p$-subgroup of order $\ge p^2$, $p^2\mid n$",
                  ("Z35",), ("General.ma_dvd_lam_mul",),
                  tests=(Test("Ma's lemma at its edge"),)),
                crit("Ma with self-conjugate moduli", "cor:macomb", r"Ma's setting and self-conjugate $q_i$ with $q_i^{2j_i}\mid n$",
@@ -491,19 +491,19 @@ FAMILIES = (
                  ("Z74",), ("General.cube_rule",), example="ex:cube", tests=(Test("Cube rule"),)),
            ),
            appendix=(
-               crit("Marked counts per coset", "prop:marked", r"the box's setting; a linear certificate per residue class",
+               crit("Marked counts", "prop:marked", r"the setting of the interval bound; a linear certificate per residue class",
                  ("Z16", "Z38"), tests=(Test("Marked counts per coset"),)),
-               crit("Coset types on a Ma quotient", "thm:defect", r"Ma's setting; a linear certificate on coset-type weights",
+               crit("Coset-type weights", "thm:defect", r"Ma's setting; a linear certificate on coset-type weights",
                  ("Z46",), tests=(Test("Coset types on a Ma quotient"),)),
                crit("Block structure", "thm:block", r"$n = p^{2a}$, $p$ self-conjugate modulo $\exp(G/U)$; rules B, M, Z",
                  ("Z65",)),
-               crit("Rule E", "thm:rulee", r"a quotient $\mathbb{Z}_4\times\mathbb{Z}_8\times V$, $|V|$ odd, $4\mid n$",
+               crit("Even coset sums", "thm:rulee", r"a quotient $\mathbb{Z}_4\times\mathbb{Z}_8\times V$, $|V|$ odd, $4\mid n$",
                  ("Z68",), tests=(Test("Rule E"),)),
-               crit("Edge splitting", "thm:edge", r"a non-cyclic Sylow $2$-subgroup; surjections with (A1); block bound",
+               crit("Parity from cyclic quotients", "thm:edge", r"a non-cyclic Sylow $2$-subgroup; surjections with (A1); block bound",
                  ("Z66",)),
-               crit("Slice profiles at $n = 4^e$", "prop:sc2", r"$n = 4^e$, a quotient $\mathbb{Z}_{2^l}$: one active slice",
+               crit("One nonzero difference", "prop:sc2", r"$n = 4^e$, a quotient $\mathbb{Z}_{2^l}$: one active slice",
                  ("Z73",), tests=(Test("Slice profiles at $n = 4^e$"),)),
-               crit("The Ma tower", "rem:matower", r"Ma's lemma repeated up $\mathbb{Z}_{p^m}\times K$; value lists", ("Z64",)),
+               crit("Ma's lemma along the tower", "rem:matower", r"Ma's lemma repeated up $\mathbb{Z}_{p^m}\times K$; value lists", ("Z64",)),
            ),
            classical=(Item("Turyn's congruence", "thm:turyn", ("turyn",)),
                       Item("self-conjugate values", "thm:selfconjvalue", ("turyn",)),
@@ -512,28 +512,28 @@ FAMILIES = (
                       Item("Ma with self-conjugate moduli", "cor:macomb", ("turyn",))),
            signed=(Item("rigid images", "thm:rigid", ("agz",)),
                    Item("halving", "thm:halving", ("arasu98", "schmidt-smith"))),
-           new=(Item("box bound", "prop:box"), Item("Ma at its edge", "prop:maedge"),
+           new=(Item("interval bound", "prop:box"), Item(r"the divisibility $p\mid\lambda c$", "prop:maedge"),
                 Item("divided contraction", "prop:divided"), Item("characters of small exponent", "thm:smallexp"),
                 Item("Sylow divisibility", "thm:sylow"), Item("cube rule", "thm:cube"))),
-    Family(5, r"A prime dividing $n$ once",
+    Family(5, r"Primes dividing $n$ exactly once",
            main=(
-               crit("Wilbrink at $2$", "thm:wilbrink", r"$v$ odd, $n\equiv2\pmod4$, $\gcd(v,n) = 1$, $2$ a multiplier",
+               crit("Wilbrink's theorem", "thm:wilbrink", r"$v$ odd, $n\equiv2\pmod4$, $\gcd(v,n) = 1$, $2$ a multiplier",
                  ("Z82",), ("IsSDS.wilbrink_two",), tests=(Test("Wilbrink at $2$"),)),
-               crit("Rule P", "cor:ruleP", r"$v = pw$, $p\nmid w$, $p\,\|\,n$, $3\le w\le p-2$",
+               crit("Large primes", "cor:ruleP", r"$v = pw$, $p\nmid w$, $p\,\|\,n$, $3\le w\le p-2$",
                  ("G3Rows",), ("Slice.not_hasSDS_of_large_prime",), example="ex:ruleP", tests=(Test("Rule P"),)),
-               crit("Rule W", "cor:ruleW", r"$p\,\|\,n$, $p\,\|\,v$: slice weights; a search", ("G3WRows",), ("General.slice_weights",)),
-               crit("Rule R", "thm:ruleR", r"$p\,\|\,n$, $p\,\|\,v$: a multiplier at $p$; a search",
+               crit("Slice weights", "cor:ruleW", r"$p\,\|\,n$, $p\,\|\,v$: slice weights; a search", ("G3WRows",), ("General.slice_weights",)),
+               crit(r"Multipliers for $p\,\|\,n$", "thm:ruleR", r"$p\,\|\,n$, $p\,\|\,v$: a multiplier at $p$; a search",
                  ("G3RRows",), ("General.ruleR_multiplier",), example="ex:ruleR"),
            ),
            appendix=(
-               crit("Mod-$q$ split", "prop:modqsplit", r"$q\mid n$: mod-$q$ vanishing as exact relations; a lattice search",
+               crit("Alternatives modulo $p$", "prop:modqsplit", r"$q\mid n$: mod-$q$ vanishing as exact relations; a lattice search",
                  ("Z79", "Z80", "Z81", "Z106")),
            ),
            classical=(Item("mod-$q$ vanishing", "thm:modq", ("pott",)),
                       Item("Wilbrink's theorem", "thm:wilbrink", ("wilbrink", "arasu-wilbrink"))),
            signed=(),
-           new=(Item("the slice lemma", "thm:slice"), Item("rule P", "cor:ruleP"), Item("rule W", "cor:ruleW"),
-                Item("rule R", "thm:ruleR"))),
+           new=(Item("slice congruences", "thm:slice"), Item("large primes", "cor:ruleP"), Item("slice weights", "cor:ruleW"),
+                Item(r"a multiplier theorem for $p\,\|\,n$", "thm:ruleR"))),
     Family(6, "Field descent and multipliers",
            main=(
                crit("Schmidt's bound", "thm:fbound", r"a quotient $\mathbb{Z}_u$; field descent along a chain to $F$",
@@ -557,7 +557,7 @@ FAMILIES = (
                  ("Z54",), ("IsSDS.exists_fixed_of_defect",)),
                crit("Ramified multipliers", "thm:ramified", r"$q\,\|\,v$, $q^E\,\|\,n$, $q^{E-1}>v-2s+\lambda$",
                  ("Z53",), ("RM.pow_dvd_cross_ram",)),
-               crit("Rule Q", "prop:ruleq", r"multipliers fixing $D$; forced cosets of an element of odd order",
+               crit("Forced cosets", "prop:ruleq", r"multipliers fixing $D$; forced cosets of an element of odd order",
                  ("Z57",), ("RuleQ.mul_le_unforced",), tests=(Test("Rule Q, the bound", "the bound alone"),)),
                crit("Forced zeros", "prop:forced", r"a multiplier-fixed translate: free points at one shift",
                  ("Z102", "Z103"), ("IndexQ.not_hasSDS_of_forcedRow", "IndexQ.not_hasSDS_of_forcedSignRow"),
@@ -587,23 +587,23 @@ FAMILIES = (
            signed=(Item("point-mass lemma", "lem:pointmass"),
                    Item("second multiplier theorem on $G-D$", "thm:defectmult"),
                    Item("ramified multipliers", "thm:ramified", ("miller",))),
-           new=(Item("unramified descent", "thm:unram"), Item("inertia", "thm:inertia"), Item("rule Q", "prop:ruleq"),
+           new=(Item("unramified descent", "thm:unram"), Item("inertia", "thm:inertia"), Item("forced cosets", "prop:ruleq"),
                 Item("forced zeros", "prop:forced")),
            fails=(Item("Hall's First Multiplier Theorem", "ex:fmt", ("hall-ryser51",)),
                   Item("Hall's Second Multiplier Theorem", "ex:smt"), Item("the multiplier conjecture", "ex:multconj"),
                   Item("Johnsen's theorem on $-1$", "ex:johnsen", ("johnsen64",)))),
-    Family(7, "Lines and channels",
+    Family(7, "Combining several quotients",
            main=(
                crit("Line tomography", "thm:ils", r"a quotient $\mathbb{Z}_p^2$: one vector per line; a search",
                  ("Z44", "Z90", "Z109"), ("TomographyFlat.sum_contract_flat",)),
-               crit("Tomography at $n = p^2$", "thm:tomosq", r"a quotient $\mathbb{Z}_p^2$, $n = p^2$, $cp<q+p-1$, $p\nmid q+1$",
+               crit("Line sums at $n = p^2$", "thm:tomosq", r"a quotient $\mathbb{Z}_p^2$, $n = p^2$, $cp<q+p-1$, $p\nmid q+1$",
                  ("TomographySquareRows",), ("Tomography.not_hasSDS_sq",), example="ex:tomosq",
                  tests=(Test("Tomography at $n = p^2$"),)),
                crit("Line blocks", "thm:lineblocks", r"$\mathbb{Z}_q^2\times V$, $n = q^2$, $q$ self-conjugate modulo $\exp V$",
                  ("Z83",), ("LineBlocks.IsSDS.fibreTypes",), tests=(Test("Line blocks"),)),
                crit("Tan's channels", "thm:tan", r"a quotient $\mathbb{Z}_{p^{b+1}w}$, $\gcd(n,w) = 1$; lists of channels",
                  ("Z91", "Z98"), ("IsSDS.exists_channel_twist",)),
-               crit("Signed Arasu--Ma", "thm:signedam", r"$\mathbb{Z}_{pw}$, $n = p^e$, $n/p\equiv3\pmod4$",
+               crit("Channel of order $p$", "thm:signedam", r"$\mathbb{Z}_{pw}$, $n = p^e$, $n/p\equiv3\pmod4$",
                  ("Z94",), ("ArasuMa.exists_x0_of_a1Base",)),
            ),
            appendix=(
@@ -611,9 +611,9 @@ FAMILIES = (
                  ("Z84",), tests=(Test("$\\mathbb{Z}_3^2$ coset counts"),)),
                crit("Ownership", "prop:ownership", r"$\mathbb{Z}_p^2\times V$, $p^2\mid n$; a pigeonhole on the owners of lines",
                  ("Z85",)),
-               crit("Rule D", "prop:ruleD", r"$\mathbb{Z}_p^2\times V$, $n = p^2m^2$; line signs; a search", ("Z86",)),
+               crit("Line signs", "prop:ruleD", r"$\mathbb{Z}_p^2\times V$, $n = p^2m^2$; line signs; a search", ("Z86",)),
                crit("Centre dichotomy", "thm:dichotomy", r"a quotient $\mathbb{Z}_p\times\mathbb{Z}_r$, $r\nmid n$", ("Z93",)),
-               crit("Rule T", "prop:ruleT", r"a quotient $\mathbb{Z}_p\times\mathbb{Z}_r$, $r\nmid n$: no channel; a search",
+               crit(r"No channel on $\mathbb{Z}_p\times\mathbb{Z}_r$", "prop:ruleT", r"a quotient $\mathbb{Z}_p\times\mathbb{Z}_r$, $r\nmid n$: no channel; a search",
                  ("Z87",)),
                crit("Join, kernel of order $2$", "prop:join2", r"complete lists of contractions and channels", ("Z99",)),
                crit("Join, kernel $\\mathbb{Z}_2^2$", "prop:join4", r"complete lists; four channels joined", ("Z88", "Z107")),
@@ -621,7 +621,7 @@ FAMILIES = (
                  ("Z95",)),
                crit("Halved join", "prop:halvedjoin", r"Ma's setting at $p = 2$, $n = 4m^2$, $m^2 = q^e$", ("Z70",)),
                crit("Odd-fibre split", "prop:oddfibre", r"a kernel $\{0,u\}$, $\gcd(|V|,n) = 1$; complete lists", ("Z71",)),
-               crit("Channels over a $2$-group", "prop:twoadic", r"$U\times\mathbb{Z}_r$, $U$ a $2$-group, $n = q^2$", ("Z89",)),
+               crit("Normal form over a $2$-group", "prop:twoadic", r"$U\times\mathbb{Z}_r$, $U$ a $2$-group, $n = q^2$", ("Z89",)),
                crit("Spike rule", "prop:spike", r"$\mathbb{Z}_2\times V$, $n = R^2$, $R$ even, $\gcd(|V|,n) = 1$", ("Z72",)),
            ),
            classical=(Item("Iiams--Liebler--Smith", "thm:ils", ("ils",)), Item("Tan's channels", "thm:tan", ("tan",))),
@@ -654,18 +654,19 @@ def paper_labels() -> set[str]:
 SIEVE_TSV = HERE / "data" / "sieve.tsv"  # sieve.py's output: per case its credited family and criterion
 SIEVE_BASIS_SCAN = "scan"  # sieve.py's Basis.SCAN: credited to a scan of an earlier family than its Lean proof's
 SEARCH_SECTION = "C"  # sieve.py's FAMILY_SECTION of the direct searches
-REACH_COLS = "pprrrrpp"  # the combined table's column kinds
+FAMILY_REF = {6: r"\S\S\ref{sec:family6}, \ref{sec:multipliers}"}  # the family of two sections
+REACH_COLS = "pprrrrp"  # the combined table's column kinds
 NO_TEST = "---"
 PER_CASE = "per case"
 # Sieve criteria whose cases the sieve counts in another family than the row that holds their Lean certificate: the
 # Z2-twist (C45, ex:twist; 2 cases, Lean module TwistSelfConjRows, in the Turyn row) is counted with thm:tomosq in Section 7.
-SIEVE_ROW = {"twist": "Tomography at $n = p^2$"}
+SIEVE_ROW = {"twist": "Line sums at $n = p^2$"}
 SETS_FOUND = ("Z3", "Z4", "Z5", "Z6", "Z7", "Z12", "Z13", "Z20", "Z34", "Z49", "Z50", "Z96", "Z101", "Z110")
 
 # Rows of the combined table beyond the families' own: Baumert's search (the sieve counts it in Section 6), the direct
 # searches of Appendix C and the constructions of Section 8. None has a reach test.
 EXTRA_MAIN = {
-    6: (crit("Baumert's spectral search", "app:searches",
+    6: (crit("Baumert's method", "app:searches",
              r"$G$ cyclic: existence decided level by level over the divisors of $v$; a search",
              ("Z76",), ("not_hasSDS_of_cycSearch",), claims=("C52",)),),
 }
@@ -729,9 +730,9 @@ def reach_table_all(ours: list[dict], rows: list[dict], reach: dict[str, dict], 
     blocks: list[tuple[str, str, tuple[Criterion, ...], tuple[Criterion, ...]]] = []  # sieve family, heading, main, appendix
     for f in FAMILIES:
         if f.main or f.appendix:
-            blocks.append((str(f.section), rf"\S\ref{{sec:family{f.section}}} {f.title}",
+            blocks.append((str(f.section), FAMILY_REF.get(f.section, rf"\S\ref{{sec:family{f.section}}}") + f" {f.title}",
                            f.main + EXTRA_MAIN.get(f.section, ()), f.appendix))
-    blocks.append((SEARCH_SECTION, r"Appendix~\ref{app:data}: direct search", SEARCH_ROWS, ()))
+    blocks.append((SEARCH_SECTION, r"Appendix~\ref{app:searches}: direct search", SEARCH_ROWS, ()))
     blocks.append(("8", r"\S\ref{sec:family8} Constructions", CONSTRUCTION_ROWS, ()))
     crits = [c for _, _, main, app in blocks for c in (*main, *app)]
     assert len({c.name for c in crits}) == len(crits)
@@ -769,23 +770,19 @@ def reach_table_all(ours: list[dict], rows: list[dict], reach: dict[str, dict], 
                         example = tex_case(*min(parse_key(r["key"]) for r in mine))
                 else:
                     assert not c.lean and not c.example, (c.name, "Example and Lean name only for main rows")
+                del lean  # checked above; Lean names stand in the index only (structure review Mt13, Ap4)
                 body.append(tex_row([f"{c.name}, {ref(c.label)}", c.hypothesis, nums.fmt(len(mine)),
-                                     nums.fmt(credit[c.name]), *cells, example, lean], REACH_COLS))
-                body += [tex_row([r"\quad " + t.sub, "", "", "", *reach_cells(reach[t.name], notes), "", ""], REACH_COLS)
+                                     nums.fmt(credit[c.name]), *cells, example], REACH_COLS))
+                body += [tex_row([r"\quad " + t.sub, "", "", "", *reach_cells(reach[t.name], notes), ""], REACH_COLS)
                          for t in c.tests if t.sub]
-    head = r"Criterion & Hypothesis & Settled & Credited & Reach & Only it & Example & Lean name\\"
-    cols = r"@{}p{0.15\textwidth}p{0.21\textwidth}rrrrp{0.15\textwidth}p{0.17\textwidth}@{}"
-    legend = (r"""Settled: the cases whose Lean certificate is this criterion's. Credited: the cases the sieve of
-Section~\ref{sec:settling} gives it, each case we settle counted once, for the first family in section order that settles it
-and there for the criterion of its certificate or, if the family is an earlier one, for the first criterion whose test
-rules it out; in bold, the family's total. Reach: the cases without a set that its test alone rules out; Only it: those
-that no other test of the table rules out; both computed, not checked in Lean; """ + NO_TEST + r""": no test that runs on
-the whole table (a search, or a set). Example: the case of its Example, else the smallest case it settles. Lean name: the
-general form first; all in Appendix~\ref{app:lean}; """ + PER_CASE + r""": one theorem for each case.""")
+    head = r"Criterion & Hypothesis & Settled & Credited & Reach & Only it & Example\\"
+    cols = r"@{}p{0.24\textwidth}p{0.30\textwidth}rrrrp{0.17\textwidth}@{}"
+    legend = (r"""In bold: the total of the family. """ + NO_TEST + r""": no test that runs on the whole table (a search, or a
+set). Example: the case of the Example of the criterion, else the smallest case it settles.""")
     marks = (r" $^*$\,Lower bound: the scan ran out of time on a few cases." if any("$*$" in b for b in body) else "")
     return (r"""\begingroup\scriptsize\setlength{\tabcolsep}{3pt}
 \begin{longtable}{""" + cols + r"""}
-\caption{The criteria by family: the cases each settles, the cases the sieve credits to it, and its reach.}\label{tab:reach}\\
+\caption{The criteria by family.}\label{tab:reach}\\
 \toprule
 """ + head + r"""
 \midrule

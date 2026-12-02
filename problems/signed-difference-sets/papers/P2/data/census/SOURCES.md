@@ -25,6 +25,8 @@ Files here:
   `scratch/johnson/raw/data/sds-2026-11-v1.1/` and `scratch/johnson-v10/raw/sds-2026-11/` (Johnson v1.1, v1.0)).
 - `johnson_certified.tsv` (id, lean): Johnson's sets for cases open here, certified in Lean as his. numbers.py, sieve.py,
   figures.py and census.py move them from the open count to the cases decided elsewhere.
+- `literature.tsv` (id, year, source): sets in print before every repository: Feng, Momihara and Xiang 2016 (Table 1
+  and Section 4.3; `drafts/source-check.md` X1 to X4). census.py takes the year as the first public record.
 - `open.tsv` (id, key): the cases open after the sieve's flow, written by sieve.py; the open-case scripts
   (data/open/, opencases.py) read it.
 

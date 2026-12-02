@@ -49,6 +49,7 @@ SEARCHES_TSV = HERE / "data" / "open" / "searches.tsv"
 LISTS_TSV = CENSUS / "lists.tsv"  # list, id, source: the open cases Section 9 names (C112, Theorem A, the twins)
 CONSTANTS_TSV = CENSUS / "constants.tsv"  # name, value, source: counts from a review or a claim, not recomputed here
 CASES_TSV = HERE / "data" / "cases.tsv"
+LITERATURE_TSV = HERE / "data" / "census" / "literature.tsv"  # sets in print before every repository (id, year, source)
 SMALLEST_TEX = nb.BUILD / "tab-smallest-open.tex"
 CENSUS_TEX = nb.BUILD / "census.tex"
 
@@ -108,7 +109,7 @@ JOHNSON_DATE = {"v1.0": "2026-11-25", "v1.1": "2026-11-29"}
 TIE_ORDER = [Src.LITERATURE, Src.GORDON_V1, Src.MASSELOT, Src.HE_WU, Src.GOKANAKONDA, Src.OURS, Src.GORDON_V2,
              Src.PROOFXIV_A, Src.PROOFXIV_B, Src.JOHNSON, Src.FOURNDRXXS, Src.PAPER]
 LITERATURE_YEAR = {"Gordon's paper": "2023", "He–Chen–Ge": "2024", CORRECTION_RULE: "1994"}  # gordon, hcg, dgs71 + ajmp94
-FIRST_PUBLIC_SRC = {"ours": {Src.OURS, Src.PAPER}, "masselot": {Src.MASSELOT}, "gokanakonda": {Src.GOKANAKONDA},
+FIRST_PUBLIC_SRC = {"fmx": {Src.LITERATURE}, "ours": {Src.OURS, Src.PAPER}, "masselot": {Src.MASSELOT}, "gokanakonda": {Src.GOKANAKONDA},
                     "proofxiv-a": {Src.PROOFXIV_A}, "johnson": {Src.JOHNSON}}  # data/existence/first_public.tsv's words
 # The sources of the state table, in its order, with their macro stems
 STATE = {Src.OURS: "ours", Src.HE_WU: "heWu", Src.GORDON_V2: "gordonVtwo", Src.MASSELOT: "masselot",
@@ -381,9 +382,10 @@ def main() -> None:
     pushes = {r["id"]: r["first_push_date"][:10] for r in read_tsv(OUR_PUSHES_TSV) if r["first_push_date"]}
     johnson_version = {r["key"]: r["first_version"] for r in read_tsv(JOHNSON_TSV)}
     set_first = {r["id"]: FIRST_PUBLIC_SRC[r["first_public"]] for r in read_tsv(FIRST_PUBLIC)}
-    first = {r["id"]: first_public(r, claims, pushes, corr, johnson_version, set_first) for r in rows}
+    in_print = corr | {r["id"]: r["year"] for r in read_tsv(LITERATURE_TSV)}
+    first = {r["id"]: first_public(r, claims, pushes, in_print, johnson_version, set_first) for r in rows}
     first_ours = Counter(first[r["id"]].src for r in ours)
-    assert all(first[r["id"]].src == Src.GORDON_V2 for r in gordon_first + gordon_own)
+    assert all(first[r["id"]].src == Src.GORDON_V2 or r["id"] in in_print for r in gordon_first + gordon_own)  # or in print before
 
     # --- the state of the table, per source
     for s, stem in STATE.items():

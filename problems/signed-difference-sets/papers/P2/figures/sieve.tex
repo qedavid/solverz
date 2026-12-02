@@ -27,12 +27,12 @@
     \edef\figTmp{\noexpand\coordinate (sieveLeft\row) at (axis cs:\lx,\row);}\figTmp
     \edef\figTmp{\noexpand\node[count,anchor=west] at (axis cs:\ex,\row) {$\st$};}\figTmp
   }
-  \legend{left open, open after this paper, settled here, decided elsewhere}
+  \legend{left open, not settled here, settled here, decided elsewhere}
 \end{axis}
 \foreach \row/\lx/\lt/\ls/\ex/\st in \figSieveLabels \node[count\ls,anchor=east] at (sieveLeft\row) {$\lt$};
 \end{tikzpicture}
-\caption{The \openAfterHeWu{} cases left open after He and Wu~\cite{he-wu}, family by family, down to the \stillOpen{} open
-after this paper. Each case we settle counts for the first family, in section order, that settles it, with the direct
+\caption{The \openAfterHeWu{} cases left open after He and Wu~\cite{he-wu}, family by family, down to the \stillOpen{} not
+settled here. Each case we settle counts for the first family, in section order, that settles it, with the direct
 searches before the constructions; \sieveElsewhere{} were decided elsewhere.}
 \label{fig:sieve}
 \end{figure}
