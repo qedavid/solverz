@@ -67,6 +67,15 @@ appendices on top (the further-criteria appendix alone has 10,700 words today). 
 structure; it does not shrink the paper. Shrinking needs a decision on content: what moves to the appendix, to an
 online supplement or out.
 
+**Decided (the user, 2026-12-02):** a long paper is accepted, about 80 pages with everything in it (it carries a
+whole body of theory into a new setting); no supplement and no second version for now. What goes is what no
+reader misses: proofs of known theorems, hypotheses written out repeatedly, a fact printed twice, sentences on how
+a criterion is run as a search, retellings of cited papers, second examples (now in `drafts/writing-guide.md`,
+"Nothing twice"). First trim pass on §3-§8 (2026-12-02): 18,131 -> 17,413 words, 120 -> 118 pages; the cut text is
+kept in `drafts/fix/trim-cuts.md`. Still to do: the credit and "compare" paragraphs of §4, §7, §8 tightened one by
+one; the appendix of further criteria brought to the new style (wave 3); strict budgets for §9-§12; side material
+only with the user's word (the paragraph on McFarland's general form, joining channels, the figures).
+
 ### Open questions for the user (collected from the waves)
 
 - The length, above. §4: three blocks could move to the appendix (quotients of exponent 2, 3, 4; McFarland's

@@ -54,6 +54,20 @@ and does not know Lean. They read the paper as mathematics. The formalization ha
   fibres of size c, μ' = v ∓ 2s + λ, the set M(n, e) of (2.5), "multiplier up to sign", W of (2.6).
 - "Order" means n or the order of a group or element, never v [Cv29].
 
+## Nothing twice, nothing the reader has elsewhere (the user, 2026-12-02; the paper may be long, about 80 pages, but carries no dead weight)
+
+- **No proof of a known theorem.** State it, cite it, and say in one or two sentences that the published proof
+  applies and what the signed case changes (for instance that it uses the coefficients only through
+  D(x)² ≡ D(x) mod 2). Full proofs are for the paper's own results and for steps where the signed case differs.
+- **A hypothesis is written once.** Where several statements share a setting, name it ("the setting (M)") and let
+  each statement begin "In the setting (M) with b ≥ 1, …"; see Section 4.2.
+- **One statement per fact.** A Result as published followed by "the form we use" only where the two differ in
+  substance; where they say the same, or where the published form could not be read, print our form once with the
+  source in its heading ("see …").
+- **No description of how a criterion is run as a search** in the theory sections; the searches appendix has it.
+- **No retelling of a cited paper** where the citation and half a sentence are enough.
+- **One example per theorem.**
+
 ## Proofs
 
 - Paced like the field's: complete, in readable steps, the equation the argument turns on displayed. A proof may be

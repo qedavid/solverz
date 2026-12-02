@@ -51,29 +51,15 @@ Let $D$ be a signed difference set with parameters $(v,k,\lambda)$ in $G$ such t
 $\gcd(v,n) = 1$ and $2\in M(n,\exp G)$. Then $k = (v-1)/2$ or $k = (v+1)/2$.
 \end{theorem}
 
-\begin{proof}
-By Corollary~\ref{thm:mcfarland} we may replace $D$ by a translate with $D^{(2)} = D$. Let $\mathbb{F}$ and
-$\mathfrak p$ be as above for $p = 2$ and $H = G$, let $\psi\colon G\to\mathbb{F}^\times$ be a nontrivial character,
-and put $A = \psi(D)$ and $B = \psi(D^{(-1)})$. Squaring is additive on $\mathbb{F}$, and $D(x)^2\equiv D(x)\pmod2$, so
-\[
-  A^2 = \sum_xD(x)\,\psi(2x) = \psi(D^{(2)}) = A ,
-\]
-and likewise $B^2 = B$. So $A$ and $B$ lie in $\{0,1\}$, and $AB = 0$ by Corollary~\ref{thm:modq}.
-
-Let $\chi$ be the complex character with reduction $\psi$. If $A = B = 0$, then by~\eqref{eq:lift} both $\chi(D)$
-and $\overline{\chi(D)}$ lie in $\mathfrak p$, so $n = \chi(D)\overline{\chi(D)}$ lies in $\mathfrak p^2$ and
-$4\mid n$, which is excluded. Hence $A+B = 1$ for every
-$\psi\neq1$, while $A+B = 2s = 0$ for $\psi = 1$. Since $v$ is odd, $G-1$ has the same values under all $\psi$, and
-therefore
+The proof of~\cite[Prop.~6.3.6]{pott} for difference sets applies, with a translate $D^{(2)} = D$ from
+Corollary~\ref{thm:mcfarland}; for $n\equiv2\pmod 4$ the theorem is Arasu's~\cite{arasu-wilbrink}, and
+Wilbrink~\cite{wilbrink} treated planar difference sets. The proof uses the coefficients of $D$ only through
+$D(x)^2\equiv D(x)\pmod 2$, which holds for coefficients in $\{0,\pm1\}$, and it gives
 \[
   D+D^{(-1)}\equiv G-1\pmod 2 .
 \]
-So for every $g\neq0$ exactly one of $D(g)$ and $D(-g)$ is nonzero. Counting the nonzero coefficients gives
-$k = (v-1)/2$ if $D(0) = 0$ and $k = (v+1)/2$ otherwise.
-\end{proof}
-
-The proof follows that of~\cite[Prop.~6.3.6]{pott} for difference sets, which for $n\equiv2\pmod 4$ is
-Arasu's~\cite{arasu-wilbrink}; Wilbrink~\cite{wilbrink} treated planar difference sets.
+So for every $g\neq0$ exactly one of $D(g)$ and $D(-g)$ is nonzero, and $k = (v-1)/2$ if $D(0) = 0$ and
+$k = (v+1)/2$ otherwise.
 
 \begin{remark}\label{rem:wilbrinkquot} % C95
 The same proof applies to the contraction $a$ of $D$ to a quotient $H$ of odd order prime to $n$, with

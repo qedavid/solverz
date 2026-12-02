@@ -71,21 +71,11 @@ Then $\phi(u)\,n\le u\,F\,c^2$.
 \end{corollary}
 
 \begin{proof}
-The argument is that of~\cite[Thm.~2.2.8]{schmidt-lnm}, one step for each $i$. Let $X = \chi(a)$ for the
-character $\chi$ with $\chi(1) = \zeta_u$, and suppose that $\zeta_u^jX\in\mathbb{Q}(\zeta_{d_i})$ for some $j$, as
-holds for $i = 0$. For every prime $q\mid n$ the automorphism $\sigma_t$ of~(c) fixes the prime ideals above $q$
-and acts on $\mathbb{Q}(\zeta_{d_i})$ as $\sigma\colon\zeta_{d_i}\mapsto\zeta_{d_i}^{1+d_{i+1}}$. So
-\[
-  \sigma(\zeta_u^jX) = \eta\,\zeta_u^jX
-\]
-for a root of unity $\eta$, by Result~\ref{res:selfconjvalue}. Condition~(a) gives $\eta^{p_i} = 1$, so
-$\eta = \zeta/\sigma(\zeta)$ for a $d_i$-th root of unity $\zeta$, and $\zeta\zeta_u^jX$ is fixed by $\sigma$, that
-is, it lies in $\mathbb{Q}(\zeta_{d_{i+1}})$.
-
-After $r$ steps the translate $Y = [j]\,a$ has $\chi(Y) = \zeta_u^jX\in\mathbb{Q}(\zeta_F)$ for some $j$, and then
-every character of order $u$ has its value on $Y$ in $\mathbb{Q}(\zeta_F)$. By~(b) every $t = 1+Fj'$ is prime to
-$u$, and $\sigma_t$ fixes $\mathbb{Q}(\zeta_F)$. So Lemma~\ref{lem:descentbound} applies to $Y$, with
-$\mu = \lambda c$.
+The argument is that of~\cite[Thm.~2.2.8]{schmidt-lnm}, one step for each $i$. If
+$\zeta_u^j\chi(a)\in\mathbb{Q}(\zeta_{d_i})$ for a character $\chi$ of order $u$ and some $j$, then (a), (c) and
+Result~\ref{res:selfconjvalue} give a $j'$ with $\zeta_u^{j'}\chi(a)\in\mathbb{Q}(\zeta_{d_{i+1}})$. After $r$ steps a
+translate $Y$ of $a$ has its values at the characters of order $u$ in $\mathbb{Q}(\zeta_F)$, and by~(b)
+Lemma~\ref{lem:descentbound} applies to $Y$, with $\mu = \lambda c$.
 \end{proof}
 
 When $\gcd(u,n) = 1$, the descent can be replaced by multipliers of the coset sums.
@@ -123,9 +113,7 @@ $t\not\equiv1\pmod p$ be an integer of odd order modulo $p$ such that every prim
 satisfies $t\equiv q^f\pmod p$ for some $f\ge0$. Then some translate of $a$ is fixed by $t$.
 \end{result}
 
-As a test, Result~\ref{thm:kronecker} is applied with a search over the coset sums that $t$ fixes
-(Appendix~\ref{app:searches}). On a quotient $\mathbb{Z}_{pe}$ the same descent decides the case $n = p$ without a
-search.
+On a quotient $\mathbb{Z}_{pe}$ the same descent decides the case $n = p$.
 
 \begin{theorem}[the inertia theorem]\label{thm:inertia} % C56
 Let $p\neq e$ be odd primes. Then no element $f$ of $\mathbb{Z}[\mathbb{Z}_{pe}]$ satisfies
@@ -209,15 +197,11 @@ Theorem~\ref{thm:inertia} applies with $p = 11$ and $e = 5$.
 \end{example}
 
 For a difference set, nonexistence at $n = p$ is Lander's conjecture at prime order, which the decomposition
-theorems of Leung and Schmidt reach; see~\cite[Thms.~A, B]{leung-schmidt}. They concern an element $D$ of
-$\mathbb{Z}[G]$ with $|\chi(D)|^2 = n$ at the characters of full order on a cyclic direct factor
-$\langle x_0\rangle$ of $G$; a signed difference set and each of its contractions are of this kind. Up to a
-translation and multiples of the subgroups of prime order of $\langle x_0\rangle$, such a $D$ is an element of the
-group ring of a subgroup given by the field descent, with a sharper shape at an odd prime under further conditions
-(Remark~\ref{rem:leungschmidtAB}). Theorem~\ref{thm:inertia} is the nonexistence that this shape gives for $n = p$
-on $\mathbb{Z}_{pe}$, proved here for every element of $\mathbb{Z}[\mathbb{Z}_{pe}]$.
+theorems of Leung and Schmidt reach; see~\cite[Thms.~A, B]{leung-schmidt} and Remark~\ref{rem:leungschmidtAB}.
+Their theorems apply to every element of $\mathbb{Z}[G]$ with $|\chi(D)|^2 = n$ at the characters of full order on a
+cyclic direct factor, so to signed difference sets and their contractions. Theorem~\ref{thm:inertia} is the
+nonexistence that their decomposition gives for $n = p$ on $\mathbb{Z}_{pe}$, proved here for every element of
+$\mathbb{Z}[\mathbb{Z}_{pe}]$.
 
-Further criteria of this kind are in Appendix~\ref{app:technical} (a bound on $n$ from a translate that $t$ fixes
-modulo a subgroup of order $p$, checked level by level, and its variant with a sign and a primitive root modulo
-$p$), and on cyclic groups Baumert's method (Appendix~\ref{app:searches}) applies the descent of
-Result~\ref{thm:kronecker} on every quotient.
+Further criteria of this kind are in Appendix~\ref{app:technical}, and Baumert's method
+(Appendix~\ref{app:searches}) applies the descent of Result~\ref{thm:kronecker} on every quotient of a cyclic group.

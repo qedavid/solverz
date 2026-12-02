@@ -716,7 +716,7 @@ over $a$ have $\sigma(y)^2\equiv1\pmod p$ on $S_j$, vanish off $S_j$ and have $\
 $g\neq0$. So the hypothesis on the sets $S$ leaves $|S_j|\le1$, and if $S_j = \{y\}$ the line sums of direction $j$ on the
 fibre $y$ are admissible. In the first case each of the $p+1$ directions has such a fibre; as $|V|<p+1$, two directions
 share one, where a line with sum $p$ meets a line with sum $-p$, which is impossible. In the second case $D = \pm1$ on a fibre
-that lies in some $S_j$, and $D$ is constant on a fibre that lies in none (Corollary~\ref{thm:ils}); so each fibre adds a
+that lies in some $S_j$, and $D$ is constant on a fibre that lies in none (Lemma~\ref{thm:ils}); so each fibre adds a
 multiple of $p^2$ to $k = \sum_x|D(x)|$, and $p^2\mid k$.
 \end{proof}
 
@@ -744,14 +744,14 @@ with $\sum_{i,y}(F_j(i,y)-\Delta(y))^2 = C$ (Corollary~\ref{thm:ma} and Result~\
 and on $V$); (3) the contraction of $F_j$ to $\mathbb{Z}_p$ is $b_j+\varepsilon_jpm[i = i_j]$ (Theorem~\ref{thm:rigid} on
 $\mathbb{Z}_p$), so the positions $i_y = i_j$ give $\sum_y(F_j(i_j,y)-\Delta(y)) = \varepsilon_j(p-1)m$; (4)
 $s\equiv pm\sum_{j=0}^p\varepsilon_j\pmod{p^2}$: every point off $0$ of $\mathbb{Z}_p^2$ lies on one line through $0$, so
-$\sum_j$ of the contractions of $F_j$ at $0$ is $\equiv s\pmod p$ by Corollary~\ref{thm:ils}, and (3) gives the congruence. So
+$\sum_j$ of the contractions of $F_j$ at $0$ is $\equiv s\pmod p$ by Lemma~\ref{thm:ils}, and (3) gives the congruence. So
 each $\varepsilon_j$ is a feasible sign; if only one sign is feasible, all $\varepsilon_j$ equal it and (4) reads
 $s\equiv\varepsilon pm(p+1)\pmod{p^2}$.
 \end{proof}
 
 The columns have finitely many types, and a knapsack over the fibres decides which signs are feasible. In a second form,
 \lean{RuleD.not\_hasSDS\_joint}, the columns of all directions at the special fibre $y_0$ are joined with
-Corollary~\ref{thm:ils} on that fibre. A third, \lean{RuleD.not\_hasSDS\_vec}, for cyclic $V$ drops the self-conjugacy of the
+Lemma~\ref{thm:ils} on that fibre. A third, \lean{RuleD.not\_hasSDS\_vec}, for cyclic $V$ drops the self-conjugacy of the
 primes of $m$ modulo $\exp V$, $\gcd(|V|,pm) = 1$ and $|V|\ge2$, and enumerates the vectors $\Delta$ with $|\Delta|\le p$,
 sum $\pm s/p$, square sum $(k+\lambda(p^2-1))/p^2$ and autocorrelation $\lambda$ off $0$ instead of using their rigid form. The ingredients
 are Turyn's, Ma's and Iiams--Liebler--Smith's; the rule is ours, and it settles

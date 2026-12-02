@@ -192,10 +192,16 @@ $\chi(z)\equiv0\pmod{p^b}$ for all nontrivial characters $\chi$ of $H$, then
 for some $X_1,X_2\in\mathbb{Z}[H]$, where $P$ is the unique subgroup of order $p$ of $H$.
 \end{result}
 
+Several statements of this subsection share one setting.
+\begin{itemize}
+\item[\textup{(M)}] $D$ is a signed difference set in $G$ with parameters $(v,k,\lambda)$, $p$ is a prime with
+  $p^{2b}\mid n$ for an integer $b\ge0$, and $H = \mathbb{Z}_{p^j}\times K$ is a quotient of $G$ with fibres of size $c$,
+  where $j\ge1$, $p\nmid|K|$ and $p$ is self-conjugate modulo $\exp K$ ($K$ may be trivial). Further $a$ is the
+  contraction of $D$ to $H$, $P$ is the subgroup of order $p$ of $H$, and $u$ is a generator of $P$.
+\end{itemize}
+
 \begin{corollary}[Ma's lemma for coset sums]\label{thm:ma} % C21
-Let $D$ be a signed difference set in $G$, $p$ a prime with $p^{2b}\mid n$, and $H = \mathbb{Z}_{p^j}\times K$ a
-quotient of $G$ with fibres of size $c$, where $j\ge1$, $p\nmid|K|$ and $p$ is self-conjugate modulo $\exp K$ ($K$ may
-be trivial). Let $u$ generate the subgroup $P$ of order $p$ of $H$. Then the coset sums on $H$ satisfy
+In the setting~(M), the coset sums on $H$ satisfy
 \[
   a(h+u)\equiv a(h)\pmod{p^b}\qquad\text{for all } h\in H ,
 \]
@@ -216,9 +222,7 @@ For a difference set the coset sums lie in $[0,c]$, and the bound is $p^b\le c$.
 Corollaries~\ref{thm:turyn} and~\ref{thm:ma} combine over coprime moduli.
 
 \begin{proposition}[several self-conjugate primes; see Turyn~{\cite[Thm.~6, Lemma~5]{turyn}}]\label{cor:macomb} % C29
-Let $D$ be a signed difference set in $G$ with $n\neq0$, $p$ a prime with $p^{2b}\mid n$, and
-$H = \mathbb{Z}_{p^j}\times K$ a quotient of $G$ with fibres of size $c$, where $j\ge1$, $p\nmid|K|$ and $p$ is
-self-conjugate modulo $\exp K$. Let $q_1,\dots,q_\ell$ be distinct primes not dividing $|H|$, each self-conjugate
+In the setting~(M) with $n\neq0$, let $q_1,\dots,q_\ell$ be distinct primes not dividing $|H|$, each self-conjugate
 modulo $\exp H$, with $q_i^{2j_i}\mid n$. Then
 \[
   p^b\prod_iq_i^{j_i}\le2c .
@@ -226,7 +230,7 @@ modulo $\exp H$, with $q_i^{2j_i}\mid n$. Then
 \end{proposition}
 
 \begin{proof}
-Let $u$ generate the subgroup $P$ of order $p$ of $H$. By Corollary~\ref{thm:ma}, $p^b$ divides $a(h+u)-a(h)$, and by
+By Corollary~\ref{thm:ma}, $p^b$ divides $a(h+u)-a(h)$, and by
 Corollary~\ref{thm:turyn} so does every $q_i^{j_i}$. As $|a(h+u)-a(h)|\le2c$, a product larger than $2c$ makes $a$
 constant on the cosets of $P$. Then $\chi(a) = 0$ for every character $\chi$ that is nontrivial on $P$, against
 $|\chi(a)|^2 = n\neq0$.
@@ -252,9 +256,7 @@ When Corollary~\ref{thm:ma} applies with $b\ge1$, the contraction to $H/P$ is di
 $p$ has known moments.
 
 \begin{proposition}[the divided contraction]\label{prop:divided} % C28, C34, C36, C38, C39
-Let $D$ be a signed difference set in $G$ with parameters $(v,k,\lambda)$, $p$ a prime with $p^{2b}\mid n$, $b\ge1$,
-and $H = \mathbb{Z}_{p^j}\times K$ a quotient of $G$ with fibres of size $c$, where $j\ge1$, $p\nmid|K|$ and $p$ is
-self-conjugate modulo $\exp K$. Let $P$ be the subgroup of order $p$ of $H$, and let $\bar a$ be the contraction of
+In the setting~(M) with $b\ge1$, let $\bar a$ be the contraction of
 $D$ to $\bar H = H/P\cong\mathbb{Z}_{p^{j-1}}\times K$, with fibres of size $pc$.
 \begin{enumerate}
 \item[(a)] For $h\in H$ with image $\bar h\in\bar H$ we have $\bar a(\bar h)\equiv p\,a(h)\pmod{p^b}$. So
@@ -289,9 +291,7 @@ relations, which a search decides (Appendix~\ref{app:searches}), or already when
 has the required sum, square sum and absolute sum. Two consequences need no search.
 
 \begin{proposition}[the divisibility $p\mid\lambda c$]\label{prop:maedge} % C33
-Let $D$ be a signed difference set in $G$ with parameters $(v,k,\lambda)$, $p$ a prime with $p^{2b}\mid n$, $b\ge1$,
-and $H = \mathbb{Z}_{p^j}\times K$ a quotient of $G$ with fibres of size $c$, where $j\ge1$, $p\nmid|K|$ and $p$ is
-self-conjugate modulo $\exp K$. If $H\neq\mathbb{Z}_p$, then $p\mid\lambda c$.
+In the setting~(M) with $b\ge1$, if $H\neq\mathbb{Z}_p$, then $p\mid\lambda c$.
 \end{proposition}
 
 \begin{proof}
@@ -306,9 +306,8 @@ abelian Hadamard difference set of even order has no cyclic Sylow $2$-subgroup (
 see~\cite[Thm.~2.4.11]{pott}); see also~\cite[proof of Thm.~5.1, Rem.~5.2]{flss}.
 
 \begin{corollary}[the condition modulo $8$]\label{cor:mod8} % C26
-Let $D$ be a signed difference set in $G$ with parameters $(v,k,\lambda)$ and $4\mid n$, and let
-$H = \mathbb{Z}_{2^j}\times K$ be a quotient of $G$ with fibres of size $c$, where $j\ge1$, $|K|$ is odd and $2$ is
-self-conjugate modulo $\exp K$. Then $8$ divides $2s-(k+\lambda(2c-1))$.
+In the setting~(M) with $p = 2$ and $b\ge1$, that is, with $4\mid n$, the integer $2s-(k+\lambda(2c-1))$ is divisible
+by $8$.
 \end{corollary}
 
 \begin{proof}

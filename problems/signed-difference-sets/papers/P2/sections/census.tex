@@ -409,7 +409,7 @@ $n\equiv2\pmod4$, and the quotients of exponent $2$ and $4$ of Theorem~\ref{thm:
 \emph{Quotients.} Integer vectors with the properties of Result~\ref{lem:contraction} exist on every quotient we
 enumerated: \wkImgThree{} on $\wkQuotThree$ (fibres of size \wkFibThree; for instance $\wkExThree$), \wkImgFive{} on
 $\wkQuotFive$ (fibres of size \wkFibFive) and \wkImgNine{} on $\wkQuotNine$ (fibres of size \wkFibNine). The line
-identity of Corollary~\ref{thm:ils} on $\wkQuotNine$ holds for the line images of any of them, so it cannot exclude the
+identity of Lemma~\ref{thm:ils} on $\wkQuotNine$ holds for the line images of any of them, so it cannot exclude the
 case either. Our implementations of the tests of Table~\ref{tab:reach}, run on this case, find no contradiction.
 
 \emph{Searches on $G$.} What is left is a search on $G$ itself. The exhaustive search that settles the smallest cases,
@@ -445,7 +445,7 @@ cases by (a), and in the other \localGlobalByWitness{} by an explicit pair of ve
 (computed, not checked in Lean; in \localGlobalUnreviewed{} of these cases the computation rests on a program that was
 not reviewed).
 
-By contrast, the contractions to all $p+1$ lines of $\mathbb{Z}_p^2$ together (Corollary~\ref{thm:ils}) exclude each of the
+By contrast, the contractions to all $p+1$ lines of $\mathbb{Z}_p^2$ together (Lemma~\ref{thm:ils}) exclude each of the
 \localGlobalPlanes{} cases on a group $\mathbb{Z}_p^2$ among them, \localGlobalPlanesLean{} of them in Lean, $(49,33,4)$
 in $\mathbb{Z}_7^2$ and $(361,145,8)$ in $\mathbb{Z}_{19}^2$; for the others our line search found no solution, but we
 have no proof that none exists. The condition is one on all quotients at once.
