@@ -65,7 +65,10 @@ note is `drafts/handoff-2026-12-01.md` (history).
    Leung-Schmidt remark's Theorems A and B (item 5). The rest of §10 (10.5, 10.6) and §11 (11.2-11.6) read as well: the worked
    certificate (45,37,21), the two generator errors, the (4606,1536,512) paragraph and its nine orbits recomputed;
    nothing wrong. Note for item 4 or the polish: §11.5 names only `rem:c7c49` among the daggers.
-3. **FOUR OF FIVE DONE 2026-12-02 night (the user decided each): written: the split of He and Wu's count in §10.1
+3. **DONE 2026-12-02 night, all five (the doubling paragraph is in Appendix B.3 with a pointer in §9.3; macros
+   `\doublingCases` = 26, `\doublingHalvedExists` = 18, `\doublingHalvedOpen` = 6, the two twin-prime-power cases
+   named in the text; the old record's 37 and 8 were counts of an earlier state and of the sets found, and are not
+   printed; no claim on the T-searches is made). Earlier note: four of five (the user decided each): written: the split of He and Wu's count in §10.1
    (45,361 by criteria + 3 by constructions; their abstract says the same, so the count is theirs and the hedge
    'our count' is gone; the agent's result: `scratch/hewu3/report.md`, also `reviews/R33.md`); the fold of relative
    difference sets in §10.6 (the four entries RDS(469,n,208,92/n), n even, verified as Open in the local clone of

@@ -75,6 +75,7 @@ class Lst:
     TWINS = "twins"  # the open (243,177,96) cases (frame.md D12)
 
 
+DOUBLING_TWIN_CASES = 2  # halved parameters of the twin prime power difference set and its complement: not in the table
 LIST_MACRO = {Lst.C112: "sevenFortyNine", Lst.THEOREM_A: "theoremA", Lst.TWINS: "twins"}
 C112_GROUP, C112_ORDER = [7, 49], 196
 TWINS_PARAMS = (243, 177, 96)
@@ -456,6 +457,24 @@ def main() -> None:
         while n % q == 0:
             n //= q
         return n == 1 and k - lam > 1
+    # --- Theorem thm:doubling (c) on the cases not settled here: G = Z_2 x K with |K| odd, 4 | n, 2 self-conjugate
+    # modulo exp K; by the status of the halved case (|K|, (k + lambda)/4, lambda/2) in K
+    status_of = {r["key"]: EXISTS if r["id"] in johnson_certified else r["status"] for r in rows}  # as in data/cases.tsv
+    def halved(key: str) -> str | None:
+        v, k, lam, ms = parse(key)
+        if v % 4 != 2 or (k - lam) % 4 or (k + lam) % 4 or lam % 2 or any(x % 2 == 0 for x in ms[:-1]):
+            return None
+        e = ms[-1] // 2
+        if e > 1 and not any(pow(2, j, e) == e - 1 for j in range(1, e)):
+            return None
+        group = ",".join(str(x) for x in [*ms[:-1], e] if x > 1) or "1"
+        return f"SDS({v // 2},{(k + lam) // 4},{lam // 2},[{group}])"
+    doubling = [halved(k) for _, k in open_now if halved(k)]
+    doubling_status = Counter(status_of.get(h, "absent") for h in doubling)
+    assert set(doubling_status) <= {EXISTS, OPEN, "absent"}, doubling_status
+    assert doubling_status["absent"] == DOUBLING_TWIN_CASES, doubling_status  # the text names them: (99,49,24), (99,50,25)
+    out += [m("doublingCases", f(len(doubling))), m("doublingHalvedExists", f(doubling_status[EXISTS])),
+            m("doublingHalvedOpen", f(doubling_status[OPEN]))]
     out += [m("oneMinusNotSettled", f(sum(one_minus(k) for _, k in open_now))),
             m("oneMinusOpen", f(sum(one_minus(k) for _, k in union))),
             m("openSamePrime", f(sum(same_prime(k) for _, k in open_now))),
