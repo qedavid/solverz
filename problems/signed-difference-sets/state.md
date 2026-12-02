@@ -18,7 +18,7 @@
 
 **4ndrxxs' 21 rows:** R130 SURVIVES (statement check); to do: move them into the census sub-class 'formal proof elsewhere, compiled here' (census.py; `papers/P2/drafts/open-items.md`).
 
-**Done (2026-12-02 night):** item 1 of the open list (the evening's six decisions are in the text; the user has the changed pages, `papers/P2/build/item1/P2-item1-changed-pages.pdf`); item 2: Appendix A checked line by line by the main session, no mathematical error found (details in the handoff); left of item 2: the rest of §10 and §11.
+**Done (2026-12-02 night):** item 1 of the open list (the evening's six decisions are in the text; the user has the changed pages, `papers/P2/build/item1/P2-item1-changed-pages.pdf`); item 2: Appendix A checked line by line by the main session, no mathematical error found (details in the handoff); the rest of §10 and §11 read too, nothing wrong: item 2 is done. Next: item 3 (the decided sentences that were never written), with the user.
 
 **Needs the user (2026-12-02 19:30):** going through the open list of `papers/P2/drafts/handoff.md` one by one (ten items; the first: apply the six decisions of the evening); the call on sources never read (fetch, or 'see' citations for classics); the review of the section PDFs (`papers/P2/build/sections-pdf/`); whether the two jobs waiting for memory keep waiting. No slimming of the paper yet (the user).
 

@@ -45,7 +45,7 @@ note is `drafts/handoff-2026-12-01.md` (history).
    re-checked by direct correlation at 73, 89, 601, 1289, 4201, 87641, 26041); bib entries `li-momihara`,
    `huczynska-kalayci`. Not credited at statements, by the decision's rule (cases, not theorems): Masselot's and
    Johnson's sets, Johnson's claims. Still to do for it at item 4: `prop:lehmer` and `rem:johnsonA` in the index.
-2. **The main session's check of what it has not read:** Appendix A (part 2's rewritten hypotheses first:
+2. **DONE 2026-12-02 night, no error found: the main session's check of what it had not read:** Appendix A (part 2's rewritten hypotheses first:
    `prop:ruleT`, `prop:spike`, `prop:splitsearch`, `thm:dichotomy`, the joins, `prop:halvedjoin`, `prop:twoadic`),
    the rest of §10 and §11.
    IN PROGRESS (2026-12-02 night). Checked line by line against the frozen statements, each equivalent and each
@@ -62,7 +62,9 @@ note is `drafts/handoff-2026-12-01.md` (history).
    recomputed), `prop:marked`, `ex:n464`, `thm:defect`, `eq:blockinv` with `prop:blockB`, `prop:blockM`,
    `prop:blockZ`, `prop:blockquot`, `thm:edge`, `cor:edgeblocks`, `thm:rulee`, `prop:sc2`, `prop:modqsplit`
    (`thm:epattern` earlier). APPENDIX A IS DONE: no mathematical error found. Not checkable from disk: the
-   Leung-Schmidt remark's Theorems A and B (item 5). LEFT of item 2: the rest of §10 and §11.
+   Leung-Schmidt remark's Theorems A and B (item 5). The rest of §10 (10.5, 10.6) and §11 (11.2-11.6) read as well: the worked
+   certificate (45,37,21), the two generator errors, the (4606,1536,512) paragraph and its nine orbits recomputed;
+   nothing wrong. Note for item 4 or the polish: §11.5 names only `rem:c7c49` among the daggers.
 3. **Sentences decided earlier but not written** (no macro or no fixed wording): what doubling does not reach
    (WP1.13); the 258 open cases with one coefficient −1 (macro `\oneMinusOpen`); the existence frontier (WP1.12);
    the note on the 3-case difference to He and Wu's own count; RDS(469, n, 208, λ) (wording, and whether the RDS
