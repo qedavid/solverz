@@ -82,19 +82,18 @@ and constructions, formally verified in Lean}
 \input{sections/multipliers}    % Section 7: what carries over, the counterexamples, the multiplier -1, theorems via G - D, orbit counting
 \input{sections/lines}          % Section 7 (frame.md): the Iiams-Liebler-Smith identity, line tomography, line blocks; Tan's channels, signed Arasu-Ma, the join
 \input{sections/constructions}  % Section 8 (frame.md): the transfer theorem, PDS and RDS constructions, doubling, skew Hadamard minus a PDS; the sets found
-\input{sections/moved-from-s2}  % holding file: Table known (to the introduction, C11), Figure open (C11)
-\input{sections/census}         % Section 9 (frame.md): the status of Gordon's table (the table, settling the cases, other sources and corrections, the open cases, difference sets and weighing matrices)
-\input{sections/method}         % Section 10 (frame.md): Formalization (what is checked, the labels, a worked case, size, what the check caught, the key check, reproduction)
-\input{sections/problems}       % Section 11 (frame.md): the ten open problems, pointing back to Section 9.4
-\input{sections/ai}             % how the work was done (AI tools, verification)
+\input{sections/census}         % Section 10: Application to Gordon's table
+\input{sections/method}         % Section 11: The Lean formalization
+\input{sections/problems}       % Section 12: Open problems
+\input{sections/ai}             % end matter, written with the Introduction (C11): use of AI tools, acknowledgements, availability
+
+\appendix % before the references, as the field does (St10)
+\input{sections/technical}      % Appendix A: Further criteria
+\input{sections/searches}       % Appendix B: Computer searches
+\input{sections/tables}         % Appendix C: Tables (the criteria by family, the new sets, sources)
+\input{sections/appendix}       % Appendix D: Index of Lean names (written by appendix.py)
 
 \bibliographystyle{amsplain}
 \bibliography{refs}
-
-\appendix
-\input{sections/appendix}       % statement -> Lean name; the data
-\input{sections/technical}      % certificate templates, per-case hypotheses, single-case results
-\input{sections/data}           % Appendix C: the searches; the parameters of our sets
-\input{sections/reach}          % Appendix D: the criteria by family and their reach (Table tab:reach, overview.py)
 
 \end{document}

@@ -1,143 +1,152 @@
-\section{Technical criteria}\label{app:technical}
+\section{Further criteria}\label{app:technical}
 
-This appendix collects the criteria of Sections~\ref{sec:family3}--\ref{sec:family7} that are certificate templates, that
-carry a hypothesis checked case by case, that hold for a narrow family of groups, or that concern a single parameter set.
-Its subsections follow these sections, and the notation is theirs. A statement of the form \emph{if no \dots\ exists,
-then $G$ has no signed difference set} is a test: the case file supplies the finite data, and Lean evaluates the test
-(Section~\ref{sec:method-case}); the searches are described in Appendix~\ref{app:searches}. Where the structure behind a
-test is proved on paper only, the text says so.
+This appendix states the nonexistence criteria that settle cases of Gordon's table beyond those of
+Sections~\ref{sec:family3}--\ref{sec:lines}: criteria with a finite hypothesis that is checked case by case, criteria
+for narrow families of groups, and results for single parameter sets. The main text does not depend on it. Its
+subsections follow those sections and use their notation; Appendix~\ref{app:searches} describes the computations
+behind the finite checks.
 
 \subsection{Counting conditions}\label{app:tech-counting}
 
+The notation $Z$, $d = v-k$, $k_-$ and \emph{minus points} is that of Section~\ref{sec:family3}.
+
 \begin{theorem}[planar zero sets]\label{thm:planar} % C60
-Let $D$ be a signed difference set on $G$ with $v$ odd, $\lambda$ even and $d(d-1) = v-1$, where $d\ge 2$ and $3\nmid d$,
-and suppose $2\equiv p^{f_p}\pmod{\exp G}$ for every prime $p\mid d-1$. If for some $j$ the map $\sigma\colon x\mapsto 2^jx$
-satisfies $\sigma^3 = 1$ on $G$ and has no nonzero fixed point, then $D$ does not exist.
+Let $v$ be odd, $\lambda$ even and $d = v-k\ge2$ with $d(d-1) = v-1$ and $3\nmid d$, and let $2\in M(d-1,\exp G)$.
+If for some $j$ the map $\sigma\colon x\mapsto2^jx$ on $G$ satisfies $\sigma^3 = 1$ and fixes no $g\neq0$, then $G$
+has no signed difference set with parameters $(v,k,\lambda)$.
 \end{theorem}
 
 \begin{proof}
-By Corollary~\ref{rem:parity}, $Z$ is a planar difference set with $v = d^2-d+1$. Since $\gcd(v,d-1) = \gcd(d^2-d+1,d-1) = 1$,
-Result~\ref{res:mcfarland} gives a translate $Z'$ of $Z$ fixed by
-$x\mapsto 2x$, hence by $\sigma$. The orbits of $\sigma$ have sizes $1$ and $3$, and $0$ is the only
-fixed point; as $3\nmid d$, the set $Z'$ contains a fixed point, so $0\in Z'$. For $x\in Z'\setminus\{0\}$ also
-$2x\in Z'$, and the pairs $(0,x)$ and $(x,2x)$ both have difference $x$, while a planar set has each nonzero
-difference once; the two pairs differ because $x\neq0$.
+Let $D$ be such a set. By Corollary~\ref{rem:parity}, $ZZ^{(-1)} = (d-1)+G$, and
+$\gcd(v,d-1) = \gcd(d^2-d+1,d-1) = 1$. So Result~\ref{res:mcfarland} gives a translate $Z'$ of $Z$ with
+$Z'^{(2)} = Z'$, which $\sigma$ maps onto itself. The orbits of $\sigma$ have sizes $1$ and $3$, and $0$ is its only
+fixed point; as $3\nmid d$, this gives $0\in Z'$. Take $x\neq0$ in $Z'$. Then $2x\in Z'$, and the distinct pairs
+$(0,x)$ and $(x,2x)$ have the same difference $x$, while every $g\neq0$ is a difference of two elements of $Z'$
+exactly once.
 \end{proof}
-% Lean (IsSDS.false_of_planarZeros) takes gcd(v, d - 1) = 1 as a hypothesis; it follows from d(d - 1) = v - 1.
 
-\begin{remark}[proved on paper]\label{rem:planar}
-The proof uses $D$ only through $Z$: no planar difference set $Z\subseteq G$ with $|Z| = d\ge2$, $3\nmid d$, has $2$ as a
-multiplier in this sense together with such a $\sigma$. This is the counting of Hall~\cite{hall47} and
-Mann~\cite[Thm.~4.3]{baumert}; the published results for planar sets with multipliers $2$ and $3$
-(\cite[Cor.~4.4]{baumert}) and for $2\| n$ or $3\| n$ (Wilbrink~\cite{wilbrink}; see~\cite[\S5.2]{pott}) are different
-statements.
-\end{remark}
+The proof uses $D$ only through the planar difference set $Z$; it is the counting argument of Hall and Mann,
+see~\cite[Thm.~4.3]{baumert}.
 
-Theorem~\ref{thm:planar} settles \lrows{PlanarZerosRows} cases. All have $v = 343$ and $d = 19$, and they were excluded
-first, by another route, in~\cite[Cor.~2]{proofxiv-b}: by Corollary~\ref{rem:parity} the zero set would be a planar
-difference set of order~$18$ in an abelian group of order~$343$, and there is none. Theorem~\ref{thm:planar} is the general
-criterion.
+\paragraph{One zero.}
+For $k = v-1$ a translate of $D$ has its zero at $0$.
 
-For $k = v-1$ the zero set is a single point, and the minus set $E$ determines $D$; expanding $DD^{(-1)}$ gives a converse
-of Result~\ref{thm:pds} and Result~\ref{rem:pds}. For $v$ odd and $\lambda\equiv v-2\pmod 4$, so that $\lambda$ is odd and
-Theorem~\ref{thm:parity} does not apply, a parity count on $E$ restricts $|E|$ (Corollary~\ref{cor:fullweight}).
-
-\begin{theorem}\label{thm:pdsconverse} % C68 (D)
-Let $D$ be a signed difference set with parameters $(v,v-1,\lambda)$ and $D(0)=0$, and $E$ the set where $D=-1$. If
-$\lambda\equiv v-2\pmod 4$, then $E=E^{(-1)}$, and $E$ is a partial difference set with parameters
-$(v,|E|,\mu_P-1,\mu_P)$, $\mu_P = |E|+(\lambda-v+2)/4$.
+\begin{theorem}[the minus points for $k = v-1$]\label{thm:pdsconverse} % C68 (D)
+Let $D$ be a signed difference set with parameters $(v,v-1,\lambda)$ and $D(0) = 0$, and let $E$ be the set of its
+minus points. If $\lambda\equiv v-2\pmod4$, then $E = E^{(-1)}$, and $E$ is a partial difference set with parameters
+$(v,|E|,\mu_P-1,\mu_P)$, where $\mu_P = |E|+(\lambda-v+2)/4$.
 \end{theorem}
 
 \begin{proof}
-Write $D = G-[0]-2E$. For $g\neq0$ let $e(g) = 1_E(g)$ and $N(g)$ the number of $x\in E$ with $x+g\in E$.
-Expanding $DD^{(-1)}$ at $g$ gives $2(e(g)+e(-g)) + 4N(g) = \beta$ with $\beta = \lambda-v+2+4|E|$. If $4\mid\lambda-v+2$, then
-$e(g)+e(-g)$ is even, so $e(g)=e(-g)$ and $E = E^{(-1)}$; then $e(g)+N(g) = \beta/4 = \mu_P$ for every $g\neq0$, which says
-that $E$ is a partial difference set with $\lambda_P-\mu_P = -1$.
+Expanding $DD^{(-1)} = n+\lambda G$ for $D = G-[0]-2E$ gives
+\[
+  4EE^{(-1)}+2\bigl(E+E^{(-1)}\bigr) = (v-2-\lambda)+\beta G,\qquad \beta = \lambda-v+2+4|E| .
+\]
+For $g\neq0$ let $N(g)$ and $e(g)$ be the coefficients of $[g]$ in $EE^{(-1)}$ and in $E$, so that
+$4N(g)+2(e(g)+e(-g)) = \beta$. As $4\mid\beta$, the sum $e(g)+e(-g)$ is even, so $e(g) = e(-g)$ and $E = E^{(-1)}$.
+Then $N(g)+e(g) = \beta/4 = \mu_P$ for every $g\neq0$, which says that $E$ is a partial difference set with the
+stated parameters.
 \end{proof}
 
-\begin{remark}[proved on paper]\label{rem:pdsconverse}
-Under the hypotheses of Theorem~\ref{thm:pdsconverse} also $P = G-[0]-E$ is a partial difference set with
-$\lambda_P-\mu_P = -1$, and $D = P-(G-P-[0])$ is the set of Result~\ref{rem:pds} built from it: using $E = E^{(-1)}$,
-$GE = |E|G$ and $E^2 = |E|[0]+(\mu_P-1)E+\mu_P(G-[0]-E)$, a direct computation gives
-$PP^{(-1)} = \alpha G + \beta'[0] - P$ for integers $\alpha,\beta'$, and writing $G = [0]+P+(G-[0]-P)$ shows that $P$ has
-the parameters $\lambda_P = \alpha-1$, $\mu_P = \alpha$. Without $\lambda\equiv v-2\pmod 4$ the converse fails: for the
-Paley set $(7,6,-1)$ the set $E$ is skew.
-\end{remark}
+So $-D = 2E-G+[0]$ is the signed difference set that Result~\ref{rem:pds} builds from $E$, and $E = E^{(-1)}$ is the
+symmetry used in Proposition~\ref{res:onezero}. The congruence is needed: the quadratic character of $\mathbb{Z}_7$,
+with parameters $(7,6,-1)$, has $E^{(-1)} = G-[0]-E$.
 
 \begin{corollary}\label{cor:fullweight} % C68 (D2)
-Let $G$ have odd order $v$ and $\lambda\equiv v-2\pmod 4$. If every integer $0\le t\le v$ with
-$(v-1-2t)^2 = (v-1)(1+\lambda)$ has $(\lambda-v+2+4t)/4$ odd and $2t\neq v-1$, then $G$ has no signed difference set with
-parameters $(v,v-1,\lambda)$.
+Let $v$ be odd and $\lambda\equiv v-2\pmod4$. If every integer $t$ with $0\le t\le v$ and
+$(v-1-2t)^2 = (v-1)(1+\lambda)$ has $(\lambda-v+2+4t)/4$ odd and $2t\neq v-1$, then $G$ has no signed difference set
+with parameters $(v,v-1,\lambda)$.
 \end{corollary}
 
 \begin{proof}
-A translate has $D(0) = 0$; let $t = |E|$, so that $s = v-1-2t$ and $s^2 = (v-1)(1+\lambda)$. In
-Theorem~\ref{thm:pdsconverse}, $e(g)+N(g) = \beta/4$. Pairing $x\mapsto 2y-x$ in $E$ gives $N(2y)\equiv e(y)\pmod 2$, so
-$e(y)+e(2y)\equiv\beta/4\pmod 2$. If $\beta/4$ is odd, $x\mapsto 2x$ (a bijection, as $v$ is odd) maps $E$ onto the complement
-of $E$ in $G\setminus\{0\}$, so $2t = v-1$.
+Let $D$ be such a set with $D(0) = 0$, and let $t = |E|$. Then $s = v-1-2t$ and $s^2 = (v-1)(1+\lambda)$ by
+Result~\ref{lem:square}, so $\beta/4$ is odd and $2t\neq v-1$. Let $y\neq0$. As $E = E^{(-1)}$, $N(2y)$ is the number
+of $x\in E$ with $2y-x\in E$, and $x\mapsto2y-x$ pairs them up except for $x = y$; so $N(2y)\equiv e(y)\pmod2$, and
+$e(y)+e(2y)\equiv\beta/4\pmod2$ is odd. Hence the bijection $x\mapsto2x$ of $G$ maps $E$ onto $G-[0]-E$, and
+$2t = v-1$, a contradiction.
 \end{proof}
-
-The corollary also follows from Theorem~\ref{thm:pdsconverse} and the theorem of Arasu, Jungnickel, Ma and
-Pott~\cite[Thm.~1.1]{ajmp}: an abelian partial difference set with $\lambda_P-\mu_P=-1$ is, up to complementation, of Paley
-type or has parameters $(243,22,1,2)$. For that sporadic case see Proposition~\ref{prop:exp27}. Together they settle
-\lrows{FullWeightRows} cases.
-
-\begin{theorem}\label{thm:twotorsion} % C49
-If $G$ has order $256$ and contains a subgroup isomorphic to $\mathbb{Z}_2^4$, then $G$ has no signed difference set
-with parameters $(256,246,182)$.
-\end{theorem}
-
-\begin{proof}
-Let $E\cong\mathbb{Z}_2^4$ be the subgroup. By Result~\ref{lem:square}, $s^2 = 246+182\cdot 255 = 216^2$; take $s=216$. Then $D$
-has $d = 10$ zeros and $k_- = 15$ minus points, and $\mu' = v-2s+\lambda = 6$. In the notation of the proof of
-Theorem~\ref{thm:complement}, write $c_Z(g)$, $c_{Z-}(g)$, $c_{-Z}(g)$, $c_-(g)$ for the numbers of pairs $(x,x+g)$ of the
-indicated kinds; then $c_Z + 2c_{Z-} + 2c_{-Z} + 4c_- = 6$ at every $g\neq0$.
-
-At $g\in E\setminus\{0\}$ we have $c_{Z-}(g) = c_{-Z}(g)$ and $c_-(g)$ even, so $c_-(g) = 0$ and $c_Z(g)+4c_{Z-}(g) = 6$. Hence
-each of the $16$ cosets of $E$ contains at most one minus point: $15$ cosets contain one, and one coset $R$ contains none.
-Summing $c_Z+4c_{Z-} = 6$ over $g\in E\setminus\{0\}$, and writing $w$ for the number of zeros outside $R$ and $z_C$ for the
-number of zeros in a coset $C\neq R$, gives $\sum_{C\neq R} z_C^2 = 16w-w^2$. With $M = \max_{C\neq R} z_C$ and
-$\sum_{C\neq R} z_C = w$ this forces $M^2\le 16w-w^2\le\min\bigl(wM,\ M^2+(w-M)^2\bigr)$, hence $w = 0$ or $w = M = 8$.
-
-If $w = 0$, all zeros lie in $R$. The $15\cdot 14 = 210$ differences of two minus points lie outside $E$ and, as
-$4c_-\le 6$, are pairwise distinct; since $|G\setminus E| = 240$, some $g\notin E$ is not such a difference. There
-$c_Z(g) = 0$ and $c_-(g)=0$, so $6 = 2c_{Z-}(g)+2c_{-Z}(g)$; but $R+g$ contains one minus point, so
-$c_{Z-}(g), c_{-Z}(g)\le 1$, a contradiction.
-
-If $w = M = 8$, one coset $C$ holds its minus point, $8$ zeros and $7$ plus points, and $R$ holds the remaining $2$ zeros.
-Identify $C$ with $E$ by the minus point, and let $S\subseteq E\setminus\{0\}$ be the set of zeros ($|S| = 8$) and $0, y_0$ the
-zeros of $R$ after a translation. The equation at $g\in E\setminus\{0\}$ reads
-$\sum_x 1_S(x)1_S(x+g) + 2[g=y_0] + 4\cdot 1_S(g) = 6$. Applying a character $\chi$ of $E$ with $\chi(y_0) = -1$ and writing
-$B = 1+\chi(S)$ gives $B^2+2B = 7$, that is $(B+1)^2 = 8$, which has no integer solution.
-\end{proof}
-
-Theorem~\ref{thm:twotorsion} settles \lrows{TwoTorsionRows} cases.
 
 \begin{proposition}\label{prop:exp27} % C68 (D3)
-If $G$ has order $243$, $27x = 0$ for all $x\in G$ and $G$ has an element of order at least $9$, then $G$ has no signed
-difference set with parameters $(243,242,161)$.
+An abelian group of order $243$ and exponent $9$ or $27$ has no signed difference set with parameters
+$(243,242,161)$.
 \end{proposition}
 
 \begin{proof}
-$s^2 = 242\cdot 162 = 198^2$ gives $|E| = 22$ in Theorem~\ref{thm:pdsconverse} after the normalization of
-Result~\ref{lem:translate}, so $\beta/4 = 2$: $e(g)+N(g) = 2$ for $g\neq0$, hence $N\le 2$, and $e(2y) = e(y)$ by the proof of
-Corollary~\ref{cor:fullweight}, so $E$ is closed under doubling. Let $y\in G$ have order at least $9$. As $e(y)\le 1$,
-$N(y)\ge 1$: there is $x\in E$ with $x+y\in E$, and one of $x$, $x+y$, call it $z$, has $3z\neq0$. The order of $z$ is $9$ or
-$27$, and $2$ is a primitive root modulo $9$ and $27$, so $jz\in E$ for every $j$ prime to $3$. Then $z,2z,4z$ and
-$4z,5z,7z$ lie in $E$, and the three pairs $(z,4z)$, $(2z,5z)$, $(4z,7z)$ have the difference $g = 3z\neq 0$; they are
-distinct, so $N(3z)\ge 3$, a contradiction.
+Here $s^2 = 198^2$. Let $D$ be such a set with $D(0) = 0$ and $s = 198$ (Result~\ref{lem:translate}). Then
+$|E| = 22$ and $\beta/4 = 2$, so $N(g)+e(g) = 2$ for $g\neq0$, and $e(2y) = e(y)$ by the proof of
+Corollary~\ref{cor:fullweight}: $E$ is closed under doubling. Let $y$ have order at least $9$. As $N(y)\ge1$, there
+is an $x\in E$ with $x+y\in E$, and one of $x$ and $x+y$, say $z$, has $3z\neq0$. The order of $z$ is $9$ or $27$, and
+$2$ is a primitive root modulo both, so $jz\in E$ for every $j$ prime to $3$. Then the distinct pairs $(z,4z)$,
+$(2z,5z)$ and $(4z,7z)$ in $E$ have the difference $3z\neq0$, so $N(3z)\ge3$.
 \end{proof}
 
-This is the sporadic case of~\cite[Thm.~1.1]{ajmp}: a partial difference set with parameters $(243,22,1,2)$ exists in
-$\mathbb{Z}_3^5$~\cite{bvls73}; the proposition, which excludes this case in the groups of exponent $9$ and $27$, is ours.
+An abelian partial difference set with $\lambda_P-\mu_P = -1$ is, up to complementation, of Paley type or has
+parameters $(243,22,1,2)$; see~\cite[Thm.~1.1]{ajmp}. With Theorem~\ref{thm:pdsconverse} this also gives
+Corollary~\ref{cor:fullweight}, and Proposition~\ref{prop:exp27} treats the latter parameters, which occur in
+$\mathbb{Z}_3^5$~\cite{bvls73}.
 
-\subsection{Characters and self-conjugacy}\label{app:tech-characters}
+\paragraph{The parameters $(256,246,182)$.}
+
+\begin{theorem}\label{thm:twotorsion} % C49
+An abelian group of order $256$ with a subgroup isomorphic to $\mathbb{Z}_2^4$ has no signed difference set with
+parameters $(256,246,182)$.
+\end{theorem}
+
+\begin{proof}
+Let $D$ be such a set and $E\cong\mathbb{Z}_2^4$ the subgroup. Here $s^2 = 216^2$, and we take $s = 216$. Then
+$d = 10$, $k_- = 15$ and $\mu' = 6$. For $g\neq0$ let $c_Z(g)$, $c_{Z-}(g)$, $c_{-Z}(g)$ and $c_-(g)$ be the numbers
+of $x$ for which $x$ and $x+g$ are two zeros, a zero and a minus point, a minus point and a zero, and two minus
+points. As in the proof of Theorem~\ref{thm:complement}, the coefficient of $[g]$ in $(G-D)(G-D)^{(-1)}$ gives
+\[
+  c_Z(g)+2c_{Z-}(g)+2c_{-Z}(g)+4c_-(g) = 6 .
+\]
+
+Let $g\in E\setminus\{0\}$. Then $c_{Z-}(g) = c_{-Z}(g)$ and $c_-(g)$ is even, so $c_-(g) = 0$ and
+\begin{equation}\label{eq:twotorsion}
+  c_Z(g)+4c_{Z-}(g) = 6 .
+\end{equation}
+Hence each of the $16$ cosets of $E$ contains at most one minus point: $15$ cosets contain one, and one coset $R$
+contains none. Let $z_C$ be the number of zeros in a coset $C$ and $w$ the number of zeros outside $R$.
+Summing~\eqref{eq:twotorsion} over $g\in E\setminus\{0\}$ gives $\sum_{C\neq R}z_C^2 = 16w-w^2$. With
+$M = \max_{C\neq R}z_C$ and $\sum_{C\neq R}z_C = w$ this forces
+\[
+  M^2\le16w-w^2\le\min\bigl(wM,\ M^2+(w-M)^2\bigr),
+\]
+hence $w = 0$ or $w = M = 8$.
+
+If $w = 0$, all zeros lie in $R$. The $15\cdot14 = 210$ differences of two minus points lie outside $E$ and are
+pairwise distinct, as $4c_-\le6$. Since $|G\setminus E| = 240$, some $g\notin E$ is not such a difference. Then
+$c_Z(g) = c_-(g) = 0$, so $c_{Z-}(g)+c_{-Z}(g) = 3$; but $c_{Z-}(g),c_{-Z}(g)\le1$, because $R+g$ and $R-g$ contain
+one minus point each.
+
+If $w = M = 8$, one coset contains its minus point $x_0$, $8$ zeros and $7$ plus points, and $R$ contains the other
+two zeros, $r$ and $r+y_0$. Let $S$ be the set of the $y\in E$ with $D(x_0+y) = 0$. Then~\eqref{eq:twotorsion}, for
+all $g\in E\setminus\{0\}$, reads
+\[
+  S^2+4S+2[y_0] = 2+6E\qquad\text{in } \mathbb{Z}[E] ,
+\]
+and a character $\chi$ of $E$ with $\chi(y_0) = -1$ gives $(\chi(S)+2)^2 = 8$, which no integer $\chi(S)$ satisfies.
+\end{proof}
+
+\subsection{Self-conjugacy and character values}\label{app:tech-characters}
+
+As in Section~\ref{sec:family4}, $a$ is the contraction of $D$ to a quotient $H$ of order $N$ with fibres of size
+$c$.
+
+\paragraph{Marked counts.}
+Let $\bar m(x)$ be the one of $c$ and $c-1$ that has the parity of $x$. The coset of $G$ over $h\in H$ contains $m_h$
+nonzero coefficients of $D$, where $|a(h)|\le m_h\le c$, $m_h\equiv a(h)\pmod2$ and
+$\sum_hm_h = k$~\cite[Lemma~4.1]{he-wu}. So
+\begin{equation}\label{eq:marked}
+  \sum_h|a(h)|\le k\le\sum_h\bar m(a(h)) .
+\end{equation}
 
 \begin{proposition}[marked counts]\label{prop:marked} % C7
-In the setting of Lemma~\ref{prop:box} let $Q = k+\lambda(c-1)$, and for $0\le t_0<q$ let $V_{t_0}$ be the set of
-integers $x$ with $|x|\le c$ and $x\equiv t_0\pmod q$, and $\bar m(x)$ the one of $c$, $c-1$ with the parity of $x$. Suppose
-that for each $s'\in\{s,-s\}$ and each $t_0$ either the conclusion of Lemma~\ref{prop:box} fails, or there are
-integers $\alpha,\beta,\gamma$ and $d\ge0$ with
+Let $p$, $j$ and $H$ be as in Corollary~\ref{thm:turyn}, with $n\neq0$, and let $q = p^j$ and $Q = k+\lambda(c-1)$.
+For $0\le t_0<q$ let $V_{t_0}$ be the set of integers $x$ with $|x|\le c$ and $x\equiv t_0\pmod q$. Suppose that for
+each integer $s'$ with $s'^2 = k+\lambda(v-1)$ and each $t_0$, either the numbers $S_1$ and $S_2$ of
+Lemma~\ref{prop:box}, formed with $s'$ in place of $s$, are not integers that satisfy the inequality of that lemma,
+or there are integers $\alpha,\beta,\gamma$ and $d\ge0$ with
 \[
   \gamma+\beta x+\alpha x^2\le d\,|x|\ \ (x\in V_{t_0})\quad\text{and}\quad \gamma N+\beta s'+\alpha Q>dk,
 \]
@@ -149,50 +158,41 @@ Then $G$ has no signed difference set with parameters $(v,k,\lambda)$.
 \end{proposition}
 
 \begin{proof}
-The coset of $h$ holds $m_h$ nonzero values of $D$ with $|a(h)|\le m_h\le c$, $m_h\equiv a(h)\pmod 2$ and $\sum_hm_h = k$; so
-$\sum_h|a(h)|\le k\le\sum_h\bar m(a(h))$. Summing the first pair of inequalities over the values $a(h)\in V_{t_0}$ gives
-$\gamma N+\beta s'+\alpha Q\le d\sum_h|a(h)|\le dk$, and the second gives the reverse bound.
+Let $D$ be such a set, $s' = s$, and $t_0$ the common residue of its coset sums modulo $q$
+(Corollary~\ref{thm:turyn}). By Lemma~\ref{prop:box} the first alternative does not hold. Since $\sum_ha(h) = s$ and
+$\sum_ha(h)^2 = Q$, summing the first inequality over the values $x = a(h)$ gives
+$\gamma N+\beta s+\alpha Q\le d\sum_h|a(h)|\le dk$ by~\eqref{eq:marked}, and the second gives the reverse bound.
 \end{proof}
 
-By linear programming duality such weights exist whenever no real counts of the values in $V_{t_0}$ with the moments $N$,
-$s'$, $Q$ meet both bounds. The test contains Turyn's congruence, the moments and the box bound; it settles
-\zrows{Z16} cases. A further case needs the counts as integers: for $(320,306,162)$ in
-$\mathbb{Z}_2\times\mathbb{Z}_4\times\mathbb{Z}_{40}$, on the quotient $\mathbb{Z}_2\times\mathbb{Z}_4^2$ with $q = 3$,
-real counts reach $\sum_h\bar m(a(h)) = 306.4\ge k$, so no weights exist, while the integer count vectors with the
-moments $N$, $s'$, $Q$ reach at most $304<306$. Lean searches the integer count vectors
-(\lean{MarkedCountsInt.not\_hasSDS\_of\_counts}), which settles it (\zrows{Z38} case). The bounds on $m_h$
-are~\cite[Lemma~4.1]{he-wu}; the test, with real and with integer counts, is ours.
+By linear programming duality such weights exist whenever no real counts of the values in $V_{t_0}$ with the moments
+$N$, $s'$ and $Q$ satisfy~\eqref{eq:marked}. Integer counts can exclude more: for $(320,306,162)$ in
+$\mathbb{Z}_2\times\mathbb{Z}_4\times\mathbb{Z}_{40}$ and the quotient $\mathbb{Z}_2\times\mathbb{Z}_4^2$ with
+$q = 3$, real counts reach $\sum_h\bar m(a(h)) = 306.4\ge k$, integer counts at most $304$.
 
 \begin{example}\label{ex:n464} % C37 (b)
-There is no signed difference set with parameters $(54,46,10)$ in
-$\mathbb{Z}_3\times\mathbb{Z}_{18}\cong\mathbb{Z}_2\oplus(\mathbb{Z}_3\times\mathbb{Z}_9)$: by Theorem~\ref{thm:halving} it would
-give signed difference sets $(27,14,5)$ and $(27,9,0)$ on $\mathbb{Z}_3\times\mathbb{Z}_9$ with disjoint supports, and an
-exhaustive search over the first, normalized, finds no such pair; Lean checks the search (\lrows{PairRows} case). A set
-with parameters $(27,14,5)$ on $\mathbb{Z}_3\times\mathbb{Z}_9$ was first posted in Masselot's census~\cite{masselot}.
+There is no signed difference set with parameters $(54,46,10)$ in $\mathbb{Z}_3\times\mathbb{Z}_{18}$. Here $n = 36$
+and $2^3\equiv-1\pmod9$, so by Theorem~\ref{thm:halving}(b) such a set gives signed difference sets with parameters
+$(27,14,5)$ and $(27,9,0)$ in $\mathbb{Z}_3\times\mathbb{Z}_9$ with disjoint supports, and a search over the first
+set, normalized, finds no such pair (Appendix~\ref{app:searches}).
 \end{example}
 
-\subsubsection*{Coset types and blocks}
-
-The next criteria ask on how many cosets of $P$ the coset sums can vary. Each such coset costs a fixed
-share of a total of $(p-1)\,n$, which bounds their number; at $n = p^{2a}$ a single coset varies, and it carries a fixed
-shape.
-
-For a coset $C$ of $P$ let $\delta(C) = \sum_{\{x,y\}\subseteq C}(a(x)-a(y))^2$, as after Lemma~\ref{rem:defect}:
-then $\sum_C\delta(C) = (p-1)\,n$, each $\delta(C)$ is $0$ or at least $(p-1)p^{2b}$, and at most $n/p^{2b}$ cosets of $P$
-carry non-constant coset sums.
-
-With the bounds of Result~\ref{lem:contraction} on $H$ and $H/P$ the cosets fall into finitely many types, and a case dies
-when the type counts admit no solution; Lean checks this in the form of Theorem~\ref{thm:defect}, which settles
-\lrows{MaCosetCountRows} cases.
+\paragraph{Cosets of $P$ counted by type.}
+In the setting~(M) of Section~\ref{sec:ma}, the coset sums on a coset $C$ of $P$ are congruent modulo $p^b$, and
+\[
+  \delta(C) = p\sum_{h\in C}a(h)^2-\Bigl(\sum_{h\in C}a(h)\Bigr)^2\le\sum_{C'}\delta(C') = (p-1)\,n
+\]
+by Corollary~\ref{thm:ma} and Lemma~\ref{rem:defect}. The next theorem excludes the parameters by weights on these
+types of cosets.
 
 \begin{theorem}[coset-type weights]\label{thm:defect} % C46
-Under the hypotheses of Corollary~\ref{thm:ma} (so $p\nmid|K|$) let $Q_0 = k+\lambda(c-1)$ and $Q_1 = k+\lambda(pc-1)$, and
-let $\bar m(x)$ be as in Proposition~\ref{prop:marked}. Suppose there are integers $w_0,w_1,w_2,w_3$ and $w_A,w_M\ge0$ such that
+Let $p$, $b$ and the quotient $H$ of $G$ be as in the setting~(M), let $Q_0 = k+\lambda(c-1)$ and
+$Q_1 = k+\lambda(pc-1)$, and let $s$ be an integer with $s^2 = k+\lambda(v-1)$. Suppose that there are integers
+$w_0,w_1,w_2,w_3$ and $w_A,w_M\ge0$ such that
 \[
   w_0+w_1S+w_2S^2+\sum_{i=1}^p\bigl(w_3y_i^2+w_A|y_i|-w_M\bar m(y_i)\bigr)\ \ge\ 0,\qquad S = \textstyle\sum_iy_i,
 \]
 for all integers $y_1,\dots,y_p\in[-c,c]$ that are congruent modulo $p^b$ and have
-$p\sum_iy_i^2-S^2\le pQ_0-Q_1$, and such that for an integer $s$ with $s^2 = k+\lambda(v-1)$
+$p\sum_iy_i^2-S^2\le(p-1)n$, and such that
 \[
   w_0\,|H/P|+w_1s+w_2Q_1+w_3Q_0+(w_A-w_M)\,k<0 .
 \]
@@ -200,221 +200,251 @@ Then $G$ has no signed difference set with parameters $(v,k,\lambda)$.
 \end{theorem}
 
 \begin{proof}
-For a signed difference set with sum $s$ (else take $-D$ and the negated values), sum the first inequality over the cosets
-of $P$, with $y_1,\dots,y_p$ the coset sums on the coset: they are congruent modulo $p^b$ by Corollary~\ref{thm:ma}, and the
-defect of each coset is at most the total $pQ_0-Q_1 = (p-1)n$ (Lemma~\ref{rem:defect}). The sum is
-$w_0|H/P|+w_1s+w_2Q_1+w_3Q_0+w_A\sum_h|a(h)|-w_M\sum_h\bar m(a(h))$, which is at most the left side of the second inequality
-by $\sum_h|a(h)|\le k\le\sum_h\bar m(a(h))$ (proof of Proposition~\ref{prop:marked}).
+Let $D$ be such a set; replacing it by $-D$, we may assume that its coefficient sum is $s$. Sum the first inequality
+over the cosets $C$ of $P$, with $y_1,\dots,y_p$ the coset sums on $C$. By Result~\ref{lem:contraction} on $H$ and on
+$H/P$ the sum is
+\[
+  w_0\,|H/P|+w_1s+w_2Q_1+w_3Q_0+w_A\sum_h|a(h)|-w_M\sum_h\bar m(a(h)) ,
+\]
+which is at most the left side of the second inequality by~\eqref{eq:marked}.
 \end{proof}
 
-At $n = p^{2a}$ the defect sits on a single coset.
+\begin{remark}[Ma's lemma along the tower]\label{rem:matower} % C63
+In the setting~(M), Corollary~\ref{thm:ma} applies to every quotient $\mathbb{Z}_{p^m}\times K$, $1\le m\le j$: each
+coset sum for $m-1$ is the sum of $p$ coset sums for $m$ that are congruent modulo $p^b$ and have
+$\delta\le(p-1)n$. With a list of the possible coset sums for each $m$, the parameters are excluded if every such
+splitting for $m = j$ has $\delta = 0$, or if the list for $m = j$ is incompatible with~\eqref{eq:marked}.
+\end{remark}
 
-This is Theorem~\ref{thm:block}: for a quotient $H = \mathbb{Z}_{p^j}\times K$ as there, with $Y$ the contraction
-of $D$ to $H$ and $S(h) = \sum_{x\in h+P}Y(x)$, the element $Z = (pY-S)/p^{a}$ is integral, and
-$Z = \eta\,(1_{h_0+P}-p[h_0])$ for some $h_0$ and $\eta\in\{\pm1\}$.
+\paragraph{A normal form along $P$.}
+The coset sums on each coset of $P$, reduced by their minimum, satisfy a relation of their own.
 
-The divisibility is Ma's~\cite{ma-thesis,ma-schmidt}; the block structure is ours. Fourier inversion, written as an identity
-over a subgroup and checked case by case, reassembles the fibres of $V$ from the maps $\psi$; on that structure four short
-arguments (Propositions~\ref{prop:blockB}--\ref{prop:blockquot}) settle \lrows{FibreRows}${}+{}$\lrows{FibreQuotRows} cases.
-For difference sets these parameters are excluded by Turyn's exponent bound~\cite[Thm.~4.33]{lander}. Two further criteria
-of this subsection carry hypotheses checked case by case: the splitting at Ma's edge for a non-cyclic Sylow $2$-subgroup
-(Theorem~\ref{thm:edge}) and even coset sums over $\mathbb{Z}_4\times\mathbb{Z}_8$ (Theorem~\ref{thm:rulee}).
-
-\subsubsection*{Arguments on the block structure}
-
-Let $n = p^{2a}$ and $\rho\colon G\to V = G/U$ as in Theorem~\ref{thm:block}, and let $\psi_1,\dots,\psi_J$ be maps
-$\psi_i\colon G\to\mathbb{Z}_{r_ip}\times V$ as there, with $Y_i$, $S_i$ and $Z_i = \eta_i(1_{h_i+P}-p[h_i])$. The fibre of
-$V$ that contains $h_i$ \emph{owns} $\psi_i$. Let $t_y$ be the sum of $D$ over the fibre of $y\in V$, and for
-$x\in\ker\rho$
+\begin{theorem}[normal form along $P$]\label{thm:epattern} % C113
+In the setting~(M) with $b\ge1$, let $n' = n/p^{2b}$, let $\pi\colon H\to\bar H = H/P$ be the quotient map, and let
+$Z = \bar a/p$ be as in Proposition~\ref{prop:divided}(a). Then there is an $E\in\mathbb{Z}[H]$ with $E\ge0$ and
+$p^bE(h)\le2c$ for all $h$, which vanishes somewhere on every coset of $P$, such that
 \[
-  B(x) = 1+\sum_ir_i\bigl(p\,[\psi_i(x) = 0]-[p\,\psi_i(x) = 0]\bigr).
+  a = \bigl(Z-p^{b-1}\sigma\bigr)\circ\pi+p^bE\qquad\text{and}\qquad (1-[u])\,EE^{(-1)} = n'\,(1-[u]) ,
 \]
-Fourier inversion on $\ker\rho$ takes the integer form
-$\sum_{x\in\ker\rho}D(g+x)B(x) = t_{\rho(g)}+\sum_ir_i\,(pY_i-S_i)(\psi_i(g))$ for $g\in G$, which Lean proves; a case file
-checks the value of $B$ on its group.
+where $\sigma(\bar h) = \sum_{\pi(h) = \bar h}E(h)$.
+\end{theorem}
+
+\begin{proof}
+By Corollary~\ref{thm:ma} the coset sums on a coset of $P$ are congruent modulo $p^b$. Let $\alpha(\bar h)$ be the
+smallest coset sum on $\pi^{-1}(\bar h)$, $A = \alpha\circ\pi$ and $E = (a-A)/p^b$. Then $E\ge0$ vanishes somewhere
+on every coset of $P$, and $p^bE\le2c$ because $|a(h)|\le c$. Summing $a = A+p^bE$ over a coset gives
+$\bar a = p\alpha+p^b\sigma$, so $\alpha = Z-p^{b-1}\sigma$. Since $[u]A = A$, the element $1-[u]$ annihilates $A$,
+$A^{(-1)}$ and $H$, so
+\[
+  n\,(1-[u]) = (1-[u])\,aa^{(-1)} = p^{2b}\,(1-[u])\,EE^{(-1)} . \qedhere
+\]
+\end{proof}
+
+The parameters are excluded if no pair $(Z,E)$ satisfies these relations and those of
+Proposition~\ref{prop:divided}(a), with $|a(h)|\le c$ and~\eqref{eq:marked} for the resulting $a$ (a finite check).
+For circulant weighing matrices of weight $p^{2b}$ the comparison of coefficients behind the second relation is in
+the proof of~\cite[Thm.~3.1]{arasu-ma01}.
+
+\paragraph{Arguments on the block structure.}
+Let $n = p^{2a}$ for a prime $p$, let $U$ be the Sylow $p$-subgroup of $G$ and $\rho\colon G\to V = G/U$ the quotient
+map, with $p$ self-conjugate modulo $\exp V$, and let $t_y$ be the coset sum of $D$ at $y\in V$. For $i = 1,\dots,J$
+let $\psi_i\colon G\to H_i = \mathbb{Z}_{r_ip}\times V$ be a surjective homomorphism that induces $\rho$ on $V$, with
+$r_i$ a power of $p$, let $a_i$ be the contraction of $D$ to $H_i$, $P_i$ the subgroup of order $p$ of $H_i$, and
+$S_i(h) = \sum_{e\in P_i}a_i(h+e)$. By Theorem~\ref{thm:block} with $K = V$,
+\[
+  p\,a_i-S_i = p^aZ_i,\qquad Z_i = \eta_i\,(P_i-p)\,[h_i] ,
+\]
+for some $h_i\in H_i$ and $\eta_i\in\{\pm1\}$. We say that $y\in V$ \emph{owns} $\psi_i$ if $h_i$ lies over $y$; then
+$Z_i\circ\psi_i$ vanishes outside $\rho^{-1}(y)$. For $x\in U$ let
+\[
+  B(x) = 1+\sum_ir_i\bigl(p\,\delta_{\psi_i(x),0}-\delta_{p\psi_i(x),0}\bigr) .
+\]
+The sums of $D(g+x)$ over $x\in U$, $x\in\ker\psi_i$ and $x\in\psi_i^{-1}(P_i)$ are $t_{\rho(g)}$, $a_i(\psi_i(g))$
+and $S_i(\psi_i(g))$, so
+\begin{equation}\label{eq:blockinv}
+  \sum_{x\in U}D(g+x)\,B(x) = t_{\rho(g)}+p^a\sum_ir_i\,Z_i(\psi_i(g))\qquad\text{for all } g\in G ,
+\end{equation}
+The following four propositions assume a property of $B$, which is checked for each group.
 
 \begin{proposition}[pigeonhole on the owners]\label{prop:blockB} % C57 (B)
-In this setting let each $r_i$ be $1$ or divisible by $p$, and suppose $p^{a+1}$ divides $B(x)$ for every $x\in\ker\rho$ and
-$p^{a+1}\nmid t_y$ for every $y\in V$. Then at least $|V|$ of the maps $\psi_i$ have $r_i = 1$.
+In this setting suppose that $p^{a+1}$ divides $B(x)$ for every $x\in U$ and $p^{a+1}\nmid t_y$ for every $y\in V$.
+Then at least $|V|$ of the maps $\psi_i$ have $r_i = 1$.
 \end{proposition}
 
 \begin{proof}
-Modulo $p^{a+1}$ the inversion formula reads $0\equiv t_{\rho(g)}+\sum_ir_ip^aZ_i(\psi_i(g))$; a term with $p\mid r_i$
-vanishes, and a term with $r_i = 1$ is nonzero only on the fibre that owns $\psi_i$. So every fibre $y$, as
-$p^{a+1}\nmid t_y$, owns some $\psi_i$ with $r_i = 1$, and distinct fibres own distinct maps.
+Modulo $p^{a+1}$ the left side of~\eqref{eq:blockinv} vanishes, and so do the terms with $p\mid r_i$. A term with
+$r_i = 1$ is nonzero only on $\rho^{-1}(y)$ for the $y$ that owns $\psi_i$. As $p^{a+1}\nmid t_y$, every $y\in V$ owns
+some $\psi_i$ with $r_i = 1$, and each map has one owner.
 \end{proof}
 
 \begin{proposition}[mass of a fibre]\label{prop:blockM} % C57 (M1)
-In this setting let $p = 2$, $a\ge2$ and $B(x) = |\ker\rho|\,[x=0]$. If some fibre of $V$ has $\sum(1-D) = 2^a$ over the
-fibre, then $v-2s+\lambda\ge2^a$.
+In this setting let $p = 2$, $a\ge2$ and $B(x) = |U|\,\delta_{x,0}$ for $x\in U$. If
+$\sum_{x\in F}(1-D(x)) = 2^a$ for a fibre $F$ of $\rho$, then $v-2s+\lambda\ge2^a$.
 \end{proposition}
 
 \begin{proof}
-Let $X = 1-D$ and $S$ its support in the fibre $y_0$. For a map $\psi_i$ the fibre owns, the coset sums of $X$ along $\psi_i$
-jump by $2^a$ between $h_i$ and $h_i+u$, so one of them carries the whole mass: $\psi_i$ is constant on $S$. For a map it
-does not own, $pY_i-S_i$ vanishes on the fibre. Exact inversion then makes $D$ constant on $S$, equal to $1-\kappa$, and
-$S+(x_2-x_1)\subseteq S$ for $x_1,x_2\in S$; so a difference $x_2-x_1\neq0$ occurs with weight $\kappa^2|S| = \kappa 2^a\ge 2^a$
-in the autocorrelation of $X$, which is $v-2s+\lambda$; such a difference exists, as $|S| = 2^a/\kappa\ge2$.
+Let $F = \rho^{-1}(y_0)$, $X = G-D$ and $T = \{x\in F:X(x)\neq0\}$. If $y_0$ owns $\psi_i$, the coset sums of $X$
+along $\psi_i$ at the two points of $h_i+P_i$ differ by $2^a$, are nonnegative and add up to at most $2^a$; so one of
+them is $2^a$, and $\psi_i$ is constant on $T$. Otherwise $Z_i\circ\psi_i$ vanishes on $F$. So the right side
+of~\eqref{eq:blockinv}, which is $|U|\,D(g)$, has the same value at $x$ and at $x+g$ for $x\in T$ and $g = x_2-x_1$
+with $x_1,x_2\in T$. Hence $X$ is constant on $T$, say $X = \kappa$ there, with $\kappa|T| = 2^a$, and
+$T+g\subseteq T$. As $a\ge2$, there is such a $g\neq0$, and the coefficient of $[g]$ in $XX^{(-1)}$, which is
+$v-2s+\lambda$ by~\eqref{eq:complement}, is at least $\kappa^2|T|\ge2^a$.
 \end{proof}
 
-\begin{proposition}[class count on $\mathbb{Z}_3^3$]\label{prop:blockZ} % C57 (Z2)
-In this setting let $p = 3$, $a = 2$ and $U = \ker\rho\cong\mathbb{Z}_3^3$, let the $\psi_i$ be the $13$ maps with $r_i = 1$,
-one for each subgroup of index $3$ of $U$, and suppose the fibre sums $t_y$ are $18$ except for one fibre with sum $9$. Then
-$13\le|V|+2$.
+\begin{proposition}[a count on $\mathbb{Z}_3^3$]\label{prop:blockZ} % C57 (Z2)
+In this setting let $p = 3$, $a = 2$ and $U\cong\mathbb{Z}_3^3$, let $\psi_1,\dots,\psi_{13}$ have $r_i = 1$ and the
+$13$ subgroups of index $3$ of $U$ as their kernels, and suppose that $t_y = 18$ for all $y\in V$ except one, where
+$t_y = 9$. Then $13\le|V|+2$.
 \end{proposition}
 
 \begin{proof}
-Multiplying the inversion formula by $D$ and summing over a fibre $y$ gives Parseval,
-$27\,k_y = t_y^2+162\,N_y$, with $k_y$ the number of nonzero values and $N_y$ the number of maps the fibre owns. A fibre with
-sum $18$ owns only maps with $\eta_i = 1$ (else a coset sum would be $12>9$), so $27\mid18+9N_y$ by inversion modulo $27$,
-and $27k_y = 324+162N_y\le27^2$ leaves $N_y = 1$. The special fibre owns at most $4$ by Parseval, and not $4$: then it has no
-zeros, so its coset sums are odd, but an owned map puts $(9+9\eta_i)/3\in\{0,6\}$ on a coset. Every map has one owner, so
+Here $B(x) = 27\,\delta_{x,0}$, because every $x\neq0$ lies in $4$ of the kernels. Multiplying~\eqref{eq:blockinv} by
+$D(g)$ and summing over $g\in\rho^{-1}(y)$ gives
+\[
+  27\,k_y = t_y^2+162\,N_y ,
+\]
+where $k_y$ is the number of nonzero coefficients of $D$ on $\rho^{-1}(y)$ and $N_y$ the number of maps that $y$
+owns: for each of them, $\sum_ha_i(h)Z_i(h) = 18$. Let $t_y = 18$. If $y$ owns $\psi_i$, then $\eta_i = 1$, since
+otherwise $a_i(h_i) = 12>9$. So~\eqref{eq:blockinv} gives $27\mid18+9N_y$, and $27k_y = 324+162N_y\le27^2$ leaves
+$N_y = 1$. Let $t_y = 9$. Then $N_y\le4$, and $N_y = 4$ gives $k_y = 27$, so that the coset sums $a_i(h)$ over $y$
+are odd, whereas $a_i(h_i+e) = (9+9\eta_i)/3\in\{0,6\}$ for $e\in P_i$, $e\neq0$. Every map has one owner, so
 $13\le(|V|-1)+3$.
 \end{proof}
 
 \begin{proposition}[blocks on a quotient]\label{prop:blockquot} % C61
-In this setting let $K_0 = \ker\rho\cap\bigcap_i\ker\psi_i$, and suppose $B(x) = N'[x\in K_0]$ for $x\in\ker\rho$, with an
-integer $N'\ge0$ (a case file checks it). Then for every $g\in G$,
-\[
-  N'\sum_{x\in K_0}D(g+x) = t_{\rho(g)}+\sum_ir_i\,p^aZ_i(\psi_i(g)),
-\]
-and the left side is $N'$ times an integer of absolute value at most $|K_0|$. Let $\gcd(|V|,p) = 1$ and $|V|\ge2$. If for
-each $s\ge0$ with $s^2 = k+\lambda(v-1)$ and each rigid form $t_y = b+\varepsilon p^a[y = y_0]$ of the fibre sums with
-$|V|b+\varepsilon p^a = s$ (Theorem~\ref{thm:rigid}) no assignment of owners and signs $(h_i,\eta_i)$ to the maps, with
-each map owned once, satisfies these congruences and bounds at the chosen points of every fibre, then $G$ has no signed
-difference set.
+In this setting let $|V|\ge2$ and $K_0 = U\cap\bigcap_i\ker\psi_i$, and suppose that $B = N'K_0$ in $\mathbb{Z}[U]$ for an
+integer $N'\ge0$. Then the right side of~\eqref{eq:blockinv} is $N'\sum_{x\in K_0}D(g+x)$, that is, $N'$ times an
+integer of absolute value at most $|K_0|$. Hence $G$ has no signed difference set with parameters $(v,k,\lambda)$
+if, for each $s\ge0$ with $s^2 = k+\lambda(v-1)$ and each form $t = bV+\varepsilon p^a[y_0]$ of the contraction to
+$V$ with $|V|b+\varepsilon p^a = s$ (Theorem~\ref{thm:rigid}), no choice of $h_i\in H_i$ and $\eta_i\in\{\pm1\}$
+makes the right side, formed with $Z_i = \eta_i(P_i-p)[h_i]$, such a multiple of $N'$ for every $g$ in a given
+subset of $G$ (a finite check).
 \end{proposition}
 
-Lean runs the last test as a search per fibre with an exact cover of the maps (Appendix~\ref{app:searches}); for $p = 2$ the
-congruences are those modulo $2^{a+2}$. The four propositions are ours.
+The counting over several quotients in Proposition~\ref{prop:blockB} is that of Arasu, Davis and
+Jedwab~\cite{adj95}; see~\cite[Thm.~2.4.12]{pott}. For difference sets the parameters that these propositions
+exclude are excluded by Turyn's exponent bound; see~\cite[Thm.~4.33]{lander}.
 
-\begin{remark}[the Ma tower]\label{rem:matower} % C63
-Corollary~\ref{thm:ma} can be repeated up the tower of quotients $\mathbb{Z}_{p^m}\times K$, $m\le j$, with a list of
-admissible coset sums at each level: every coset sum of a level splits into $p$ coset sums of the next, congruent modulo
-$p^b$ and with defect at most $(p-1)\,n$ (Lemma~\ref{rem:defect}). A case dies when every splitting at the top level
-has defect $0$, or when the top lists miss the count of Proposition~\ref{prop:marked}
-(\lean{MaTowerCert.not\_hasSDS}); this settles \zrows{Z64} cases. The divisibility is Ma's~\cite{ma-thesis}; the test is
-ours.
-\end{remark}
+\paragraph{Non-cyclic Sylow $2$-subgroups.}
+Let $D$ be a signed difference set in $G$, let the Sylow $2$-subgroup $U$ of $G$ have order $2^{\mathrm u}$ and
+exponent $2^j$, and let $V = G/U$, with $2$ self-conjugate modulo $\exp V$. Let $4^\alpha\mid n$ with $\alpha\ge1$ and
+$j = \mathrm u-\alpha+1$, the case of equality $2^\alpha = 2c$ in Corollary~\ref{thm:ma} for a quotient
+$\mathbb{Z}_{2^j}\times V$, and let $h\in2^{j-1}U$ have order $2$.
 
-\subsubsection*{Edge splitting}
-
-Let the Sylow $2$-subgroup $U$ of $G$ have order $2^{\mathrm u}$ and exponent $2^j$, $V$ its complement, and
-$4^{\alpha}\mid n$ with $j = \mathrm u-\alpha+1$ (the edge of Corollary~\ref{thm:ma}), $2$ self-conjugate modulo $\exp V$. Let
-$h\in 2^{j-1}U$ have order $2$.
-
-\begin{theorem}[edge splitting]\label{thm:edge} % C68 (A)
-In this setting suppose there are $2^{\alpha-1}$ surjections $\pi_i\colon G\to\mathbb{Z}_{2^j}\times V$ with
-$\pi_i(h) = (2^{j-1},0)$ such that, for every $x\in U$,
-\[
-  \sum_i\bigl([\pi_i(x) = 0]-[\pi_i(x-h) = 0]\bigr) = 2^{\alpha-1}\bigl([x=0]-[x=h]\bigr). \tag{A1}
-\]
-Then $D(x+h)\equiv D(x)\pmod 2$ for all $x$. Consequently, for integers $k'\ge0$ and $\lambda'$ with $4k' = k+\lambda$ and
-$2\lambda' = \lambda$ (they exist, Theorem~\ref{thm:halving}), $G/\langle h\rangle$ has a signed difference set with
-parameters $(v/2,k',\lambda')$, and in particular $2|s|\le k+\lambda$.
+\begin{theorem}[parity from several cyclic quotients]\label{thm:edge} % C68 (A)
+In this setting suppose that there are $2^{\alpha-1}$ surjective homomorphisms
+$\pi_i\colon G\to\mathbb{Z}_{2^j}\times V$ with $\pi_i(h) = (2^{j-1},0)$ whose kernels $K_i$ satisfy
+\begin{equation}\label{eq:edge}
+  (1-[h])\sum_iK_i = 2^{\alpha-1}\,(1-[h]) .
+\end{equation}
+Then $D(x+h)\equiv D(x)\pmod2$ for all $x\in G$. Hence, by Theorem~\ref{thm:halving}(a), $G/\langle h\rangle$ has a
+signed difference set with parameters $(v/2,(k+\lambda)/4,\lambda/2)$, and $2|s|\le k+\lambda$.
 \end{theorem}
 
 \begin{proof}
-Corollary~\ref{thm:ma} with $b = \alpha$ applied to each $\pi_i$ gives
-$2^{\alpha}\mid a_i(\pi_i(x)+\pi_i(h))-a_i(\pi_i(x))$ for the coset sums $a_i$. Writing each coset sum as a sum of values of
-$D$ and summing over $i$, (A1) turns the sum of these differences into exactly $2^{\alpha-1}(D(x+h)-D(x))$; as it is
-divisible by $2^{\alpha}$, we get $2\mid D(x+h)-D(x)$. Then Theorem~\ref{thm:halving} gives the halved set, and
-$|s/2|\le(k+\lambda)/4$ gives $2|s|\le k+\lambda$.
+The coefficient of $[x]$ in $K_iD$ is the coset sum $a_i(\pi_i(x))$ of $D$ along $\pi_i$. So $2^\alpha$ divides
+$(1-[h])K_iD$ by Corollary~\ref{thm:ma} with $b = \alpha$ and $u = \pi_i(h)$, and summing over $i$,
+\eqref{eq:edge} shows that $2^\alpha$ divides $2^{\alpha-1}(1-[h])D$. The set of Theorem~\ref{thm:halving}(a) has
+the coefficient sum $s/2$ and $(k+\lambda)/4$ nonzero coefficients.
 \end{proof}
 
-Condition (A1) is checked for each case by a permutation of kernel lists; whether it holds for every non-cyclic $U$ at the
-edge we have not decided. At the extreme $n = 4^{\alpha}$ the same maps give more.
+We do not know whether such homomorphisms exist for every non-cyclic $U$. For $n = 4^\alpha$ they give more.
 
 \begin{corollary}\label{cor:edgeblocks} % C68 (A, E4c)
-In Theorem~\ref{thm:edge} let $n = 4^{\alpha}$, and suppose that all the sets $\ker\pi_i\cup(\ker\pi_i+h)$ equal the kernel
-of one surjection $G\to H'$. Then $k+\lambda(v-1)\le(|H'|-2^{\alpha-1})\bigl(k+\lambda(2^{\alpha}-1)\bigr)$.
+In Theorem~\ref{thm:edge} let $n = 4^\alpha$, and suppose that all the sets $K_i\cup(K_i+h)$ are equal to the kernel
+$S$ of one surjective homomorphism $G\to H'$. Then
+\[
+  k+\lambda(v-1)\le\bigl(|H'|-2^{\alpha-1}\bigr)\bigl(k+\lambda(2^\alpha-1)\bigr) .
+\]
 \end{corollary}
 
 \begin{proof}
-Write $m = 2^{\alpha-1}$ and $S$ for the common kernel. At $n = 4^{\alpha}$, Theorem~\ref{thm:block} with $p = 2$ on each
-$\pi_i$ gives $a_i(z)-a_i(z+u) = 2^{\alpha}g_i(z)$ with $g_i = \pm1$ on exactly one pair $\{h_i,h_i+u\}$ and $0$ elsewhere.
-With (A1), $D(x)-D(x+h) = 2T(x)$ where $T = \sum_i g_i\circ\pi_i$. Then
-$\sum_xT(x)^2 = n/2 = 2m^2 = \sum_x\sum_i|g_i(\pi_i(x))|$, while $T(x)^2\le|T(x)|\le\sum_i|g_i(\pi_i(x))|$ for every $x$; so the
-$m$ sets $\pi_i^{-1}\{h_i,h_i+u\}$ are disjoint and $D(x)+D(x+h) = 0$ on them. These sets are $m$ distinct cosets of $S$, on
-which the coset sums of $D$ on $H'$ vanish, and Cauchy--Schwarz on the remaining $|H'|-m$ coset sums, with
-Result~\ref{lem:contraction}, gives the inequality, since $s^2 = k+\lambda(v-1)$.
+Let $m = 2^{\alpha-1} = |K_i|$. By Theorem~\ref{thm:block} with $p = 2$, $a_i(z)-a_i(z+u) = 2^\alpha g_i(z)$, where
+$g_i$ is $\pm1$ at two points $h_i$ and $h_i+u$ and $0$ elsewhere. As in the proof of Theorem~\ref{thm:edge},
+\eqref{eq:edge} gives $D(x)-D(x+h) = 2T(x)$ with $T = \sum_ig_i\circ\pi_i$. Then
+\[
+  \sum_xT(x)^2 = \frac14\sum_x\bigl(D(x)-D(x+h)\bigr)^2 = \frac n2 = 2m^2 = \sum_x\sum_i|g_i(\pi_i(x))| ,
+\]
+while $T(x)^2\le|T(x)|\le\sum_i|g_i(\pi_i(x))|$ for every $x$. So the $m$ sets $\pi_i^{-1}\{h_i,h_i+u\}$ are
+disjoint, and $D(x)+D(x+h) = 0$ on them. They are $m$ cosets of $S$, on which the coset sums of $D$ along $G\to H'$
+vanish. The Cauchy--Schwarz inequality for the other $|H'|-m$ coset sums, with Result~\ref{lem:contraction} for $H'$,
+gives the inequality, since $s^2 = k+\lambda(v-1)$.
 \end{proof}
 
-Theorem~\ref{thm:edge} and Corollary~\ref{cor:edgeblocks} settle \lrows{EdgeSplitRows} cases; we found nothing like them in
-print.
-
-\subsubsection*{Even coset sums over $\mathbb{Z}_4\times\mathbb{Z}_8$ (rule E)}
-
-\begin{theorem}\label{thm:rulee} % C89
-Let $G$ map onto $\mathbb{Z}_4\times\mathbb{Z}_8\times V$ with $|V|$ odd and $2$ self-conjugate modulo $\exp V$, and $4\mid n$.
-Then the contraction $a$ of $D$ to $H = (\mathbb{Z}_2\times\mathbb{Z}_2)\times V$ is even.
+\begin{theorem}[even coset sums]\label{thm:rulee} % C89
+Let $D$ be a signed difference set in $G$ with $4\mid n$, and let $\Gamma = \mathbb{Z}_4\times\mathbb{Z}_8\times V$ be
+a quotient of $G$ with $|V|$ odd and $2$ self-conjugate modulo $\exp V$. Then the coset sums of $D$ on the quotient
+$H = \mathbb{Z}_2\times\mathbb{Z}_2\times V$ of $\Gamma$ are even.
 \end{theorem}
 
 \begin{proof}
-Corollary~\ref{thm:ma} with $p = 2$, $b = 1$ on the two cyclic quotients $(x,y,w)\mapsto(y,w)$ and $(x,y,w)\mapsto(2x+y,w)$ of
-$\mathbb{Z}_4\times\mathbb{Z}_8\times V$ gives two parity relations between coset sums; their sum, an identity over
-$\mathbb{F}_2$, makes every coset sum on $H$ even.
+Let $A$ be the contraction of $D$ to $\Gamma$. Corollary~\ref{thm:ma} with $p = 2$ and $b = 1$, for the
+homomorphisms $(x,y,w)\mapsto(y,w)$ and $(x,y,w)\mapsto(2x+y,w)$ of $\Gamma$ onto $\mathbb{Z}_8\times V$, gives
+\[
+  \sum_x\bigl(A(x,y,w)+A(x,y+4,w)\bigr)\equiv\sum_x\bigl(A(x,y-2x,w)+A(x,y+4-2x,w)\bigr)\equiv0\pmod2
+\]
+for all $y$ and $w$. In the sum of the two congruences the terms with $x$ even cancel, and those with $x$ odd add up
+to the coset sum on $H$ at $(1,y,w)$. The first congruence for $y$ and for $y+2$ shows that the coset sums at
+$(0,y,w)$ and at $(1,y,w)$ have the same parity.
 \end{proof}
 
-If moreover $n = 4m^2$, every prime of $m$ is self-conjugate modulo $\exp H$ and $\gcd(|H|,m) = 1$, then by
-Result~\ref{lem:contraction} the halved vector $a/2$ has autocorrelation $m^2[g=0]+\lambda c/4$ with $c = v/|H|$; it is
-constant modulo $m$ by Corollary~\ref{thm:turyn}, so Theorem~\ref{thm:rigid} gives $a/2 = b+\varepsilon m[h_0]$, and
-$|H|b+\varepsilon m = s/2$ with $|b|,|b+\varepsilon m|\le c/2$. A case dies when no $b$ meets the box; this settles
-\lrows{RuleERows} cases. We found the rule nowhere in print; it uses the method of Ma and Schmidt~\cite{ma-schmidt}.
+If moreover $n = 4m^2$ with $\gcd(|H|,m) = 1$ and every prime divisor of $m$ is self-conjugate modulo $\exp H$, then
+$a/2$ satisfies $(a/2)(a/2)^{(-1)} = m^2+(\lambda c/4)H$, and its coefficients are congruent modulo $m$ by
+Corollary~\ref{thm:turyn}. So $a/2 = bH+\varepsilon m[h_0]$ by Theorem~\ref{thm:rigid}, with
+$|H|b+\varepsilon m = s/2$ and $|b|,|b+\varepsilon m|\le c/2$, and the parameters are excluded if no integer $b$ and
+sign $\varepsilon$ satisfy this. The use of two cyclic quotients follows Ma and Schmidt~\cite{ma-schmidt}.
 
-\subsubsection*{Slice profiles at $n = 4^e$}
+\paragraph{Cyclic quotients at $n = 4^e$.}
 
-\begin{proposition}[one active slice per direction]\label{prop:sc2} % C93
-Let $l\ge1$, and let $f\colon\mathbb{Z}_{2^l}\to\mathbb{Z}$ have autocorrelation $4^e[g=0]+\mu$ with integers $e\ge0$ and
-$\mu$. Then $f(j)-f(j+2^{l-1})$ equals $\pm2^e$ for exactly one $j$ modulo $2^{l-1}$ and vanishes for the others.
+\begin{proposition}[one nonzero difference]\label{prop:sc2} % C93
+Let $l\ge1$ and $w = 2^{l-1}$, and let $f\in\mathbb{Z}[\mathbb{Z}_{2^l}]$ satisfy
+$ff^{(-1)} = 4^e+\mu\,\mathbb{Z}_{2^l}$ for integers $e\ge0$ and $\mu$. Then $f(j)-f(j+w)$ is $\pm2^e$ for exactly one
+$j$ with $0\le j<w$, and $0$ for the others.
 \end{proposition}
 
 \begin{proof}
-The differences $x(j) = f(j)-f(j+2^{l-1})$ satisfy $x(j+2^{l-1}) = -x(j)$ and
-$\sum_{j<2^{l-1}}x(j)\,x(j+i) = 4^e[i=0]$ for $0\le i<2^{l-1}$: they are the coordinates of $\chi(f)$ in the basis
-$1,\zeta,\dots,\zeta^{2^{l-1}-1}$ for a character $\chi$ of order $2^l$, and $|\chi(f)|^2 = 4^e$. As $2$ is totally
-ramified in $\mathbb{Z}[\zeta]$, the ideal $(\chi(f))$ is $(2^e)$, so $2^e$ divides every $x(j)$
-(Turyn~\cite[Lemma~6, Thm.~8]{turyn}); and $\sum_{j<2^{l-1}}x(j)^2 = 4^e$ leaves exactly one of them nonzero, equal to
-$\pm2^e$.
+Let $x = (1-[w])f$, so that $x(j) = f(j)-f(j+w)$ and $x(j+w) = -x(j)$. Then $xx^{(-1)} = 2\cdot4^e(1-[w])$, and the
+coefficient of $[0]$ gives $\sum_{j<w}x(j)^2 = 4^e$. For the character $\chi$ with $\chi(1) = \zeta$, a primitive
+$2^l$-th root of unity, we have $\chi(f) = \sum_{j<w}x(j)\zeta^j$ and $|\chi(f)|^2 = 4^e$. The prime $2$ is
+self-conjugate modulo $2^l$, so $2^e$ divides $\chi(f)$ by Result~\ref{res:turyn}, and hence every $x(j)$, because
+$1,\zeta,\dots,\zeta^{w-1}$ is an integral basis of $\mathbb{Z}[\zeta]$. So exactly one $x(j)$ with $j<w$ is nonzero,
+and it is $\pm2^e$.
 \end{proof}
 
-By Result~\ref{lem:contraction} the contraction of a signed difference set with $n = 4^e$ to a quotient
-$\mathbb{Z}_{2^l}$ is such an $f$. Lean proves the proposition as \lean{TwoPowerSlices.level\_of\_ac}, from the
-divisibility \lean{TwoPowerRing.two\_pow\_dvd\_of\_negacyclic} and the count \lean{TwoPowerSlices.one\_active}. On a
-$2$-group the profiles of active slices over all cyclic quotients must be consistent under the Galois group and fit the
-number $k_-$ of minus points; Lean checks a search over them with a Lagrangian bound (Appendix~\ref{app:searches};
-\lean{not\_hasSDS\_of\_sc2Row}), which settles \zrows{Z73} cases. The first step is Turyn's; the slice profiles and the
-budget are ours.
+By Result~\ref{lem:contraction} this applies to the contraction of a signed difference set with $n = 4^e$ to every
+quotient $\mathbb{Z}_{2^l}$. For a $2$-group these conditions, with the number $k_-$ of minus points, are decided by
+a search (Appendix~\ref{app:searches}).
 
-\subsection{A prime dividing \texorpdfstring{$n$}{n} once}\label{app:tech-primeonce}
+\subsection{Primes dividing \texorpdfstring{$n$}{n} exactly once}\label{app:tech-primeonce}
 
-\begin{proposition}[the mod-$q$ split]\label{prop:modqsplit} % C47, C55, C62
-Let $q$ be a prime dividing $n$, $H$ a quotient of $G$ with coset sums $a$, and
-$\psi_1,\dots,\psi_\ell$ homomorphisms from $H$ to the roots of unity of a field of characteristic $q$, one from each class
-under $\psi\mapsto\psi^q$ and $\psi\mapsto\psi^{-1}$, all nontrivial. Then for each $i$, $\psi_i(a) = 0$ or
-$\psi_i^{-1}(a) = 0$. Written in a basis over $\mathbb{F}_q$, each alternative is a system of congruences
-$\sum_hc_{i,j}(h)\,a(h)\equiv0\pmod q$ with integer coefficients. If for every choice of alternatives (the alternative of
-$\psi_1$ may be fixed) no integer vector $a$ on $H$ with $\sum_ha(h) = s$ satisfies the chosen congruences together with
-the conditions of Result~\ref{lem:contraction}, then $G$ has no signed difference set with parameters $(v,k,\lambda)$; when
-$H = G$ is cyclic and $\gcd(v,n) = 1$, $a$ may in addition be taken fixed by an integer $t$ as in
-Corollary~\ref{thm:mcfarland}.
+For a prime $p\mid n$ the following criterion goes through the alternatives of Corollary~\ref{thm:modq} on a
+quotient.
+
+\begin{proposition}[the alternatives modulo $p$]\label{prop:modqsplit} % C47, C55, C62
+Let $p$ be a prime dividing $n$, $H$ a quotient of $G$, $\mathbb{F}$ a finite field of characteristic $p$, and
+$\psi_1,\dots,\psi_\ell\colon H\to\mathbb{F}^\times$ nontrivial homomorphisms, one from each class under
+$\psi\mapsto\psi^p$ and $\psi\mapsto\psi^{-1}$. Let $s$ be an integer with $s^2 = k+\lambda(v-1)$. Suppose that for
+every choice of $\epsilon_1,\dots,\epsilon_\ell\in\{\pm1\}$ with $\epsilon_1 = 1$ no $a\in\mathbb{Z}[H]$ with
+coefficient sum $s$ satisfies the conditions of Result~\ref{lem:contraction} and
+\[
+  \psi_i^{\epsilon_i}(a) = 0\qquad\text{for } i = 1,\dots,\ell
+\]
+(a finite check: over $\mathbb{F}_p$ each equation is a system of congruences $\sum_hc(h)\,a(h)\equiv0\pmod p$ with
+integer coefficients). Then $G$ has no signed difference set with parameters
+$(v,k,\lambda)$. If $H = G$ is cyclic and $\gcd(v,n) = 1$, it suffices to consider the $a$ with $a^{(t)} = a$ for a
+given $t\in M(n,v)$ prime to $v$.
 \end{proposition}
 
 \begin{proof}
-Corollary~\ref{thm:modq} for the coset sums on $H$, which satisfy $aa^{(-1)} = n+\lambda cH$; in a field one of the two
-factors vanishes, and $\psi(a) = 0$ implies $\psi^q(a) = \psi(a)^q = 0$. Replacing $D$ by $-D$, by $x\mapsto D(-x)$ (which
-exchanges $\psi_1(a)$ and $\psi_1^{-1}(a)$) and, in the cyclic case, first by a translate fixed by $t$
-(Corollary~\ref{thm:mcfarland}) gives a signed difference set with the same parameters and $\sum_ha(h) = s$, the chosen
-alternative for $\psi_1$ and $a$ fixed by $t$.
+Let $D$ be such a set and $a$ its contraction to $H$. As in Corollary~\ref{thm:modq}, applying $\psi_i$ to
+$aa^{(-1)} = n+\lambda cH$ gives $\psi_i(a)\,\psi_i^{-1}(a) = 0$, so $\psi_i(a) = 0$ or $\psi_i^{-1}(a) = 0$, and
+$\psi(a) = 0$ implies $\psi^p(a) = \psi(a)^p = 0$. Replacing $D$ by $-D$ and by $D^{(-1)}$, which exchanges
+$\psi_1(a)$ and $\psi_1^{-1}(a)$, we may assume that $a$ has the coefficient sum $s$ and $\psi_1(a) = 0$; in the
+cyclic case we first replace $D$ by the translate of Corollary~\ref{thm:mcfarland}.
 \end{proof}
 
-Lean closes a choice of alternatives in three ways. On a cyclic group with a multiplier, the vector lives on the orbits,
-and integer combinations of the congruences with coefficient sums below $q$ hold exactly over $\mathbb{Z}$ and force the
-vector to be constant (\zrows{Z79} case). On a quotient, and on the orbits of a multiplier, the congruences define a
-lattice, and a verified Fincke--Pohst enumeration lists its vectors of the right square sum and sum, none of which meets
-the conditions (\zrows{Z80} and \zrows{Z81} cases). The vanishing is Corollary~\ref{thm:modq}; the split and its closing are
-ours.
-
+% ---- below: the old second half, until sections/new/technical-2.tex arrives ----
 \subsection{Field descent and multipliers}\label{app:tech-descent}
 
 \subsubsection*{Field descent}

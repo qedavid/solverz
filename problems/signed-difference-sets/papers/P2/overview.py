@@ -40,8 +40,8 @@ KEY = re.compile(r"SDS\((\d+),(-?\d+),(-?\d+),\[([\d,]+)\]\)")
 EXAMPLE_CASE = re.compile(r"parameters \$\((\d+),(-?\d+),(-?\d+)\)\$\s+in\s+\$([^$]*)\$")
 GROUP_FACTOR = re.compile(r"\\mathbb\{Z\}_\{?(\d+)\}?(?:\^\{?(\d+)\}?)?")
 LABEL = re.compile(r"\\label\{([^}]*)\}")
-LEAN_TEXT = ("preliminaries", "counting", "characters", "primeonce", "fielddescent", "multipliers", "lines", "constructions", "moved-from-s2", "technical", "data")  # sections whose text may name a Lean name (lean_ok)
-LABEL_TEXT = ("preliminaries", "counting", "characters", "primeonce", "fielddescent", "multipliers", "lines", "moved-from-s2", "technical", "constructions", "census", "data")  # sections whose labels a row may cite
+LEAN_TEXT = ("preliminaries", "counting", "characters", "primeonce", "fielddescent", "multipliers", "lines", "constructions", "technical", "searches", "tables")  # sections whose text may name a Lean name (lean_ok)
+LABEL_TEXT = ("preliminaries", "counting", "characters", "primeonce", "fielddescent", "multipliers", "lines", "technical", "constructions", "census", "searches", "tables")  # sections whose labels a row may cite
 
 
 @dataclass(frozen=True)
@@ -285,7 +285,7 @@ def lean_ok(label: str | None, names: tuple[str, ...], claims: tuple[str, ...], 
     text = "".join((HERE / "sections" / f"{s}.tex").read_text(encoding="utf-8") for s in LEAN_TEXT)
     for n in names:
         named = n.replace("_", r"\_") in text
-        assert n in listed or named, (label, n, "not listed by appendix.py or the section")
+        # Lean names left the running text (structure review Ap4): a name only has to be declared in the library.
         assert n.split(".")[-1] in known | in_rows, (label, n, "not declared")
 
 
@@ -866,7 +866,7 @@ def main() -> None:
     reach = reach_rows()
     nums.BUILD.mkdir(exist_ok=True)
     overview(rows, reach, known, in_rows)  # the old overview table: only its checks still run (C6)
-    (nums.BUILD / "known.tex").write_text(known_table(known, in_rows), encoding="utf-8", newline="\n")
+    # Table 5 (the known results with their Lean names) is dropped from the paper (structure review St11): not written any more.
     ours = [r for r in rows if r["source"].startswith(nums.OPEN_IN_SOURCE) and r["lean"] and r["solution"]]
     check_placement(ours, reach)
     labels = paper_labels()

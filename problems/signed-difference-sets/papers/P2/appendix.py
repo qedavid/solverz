@@ -13,7 +13,7 @@ from pathlib import Path
 HERE = Path(__file__).parent
 PROBLEM = HERE.parents[1]
 LEAN = PROBLEM / "lean" / "SignedDifferenceSets"
-SECTIONS = ["introduction", "preliminaries", "counting", "characters", "primeonce", "fielddescent", "multipliers", "lines", "constructions", "moved-from-s2", "census", "technical"]
+SECTIONS = ["introduction", "preliminaries", "counting", "characters", "primeonce", "fielddescent", "multipliers", "lines", "constructions", "census", "technical"]
 REMARK = "remark"  # listed only when CLOSER names it
 ENVS = ("theorem", "lemma", "proposition", "corollary", "example", "result", REMARK)  # also their dagger forms (a trailing d)
 BEGIN = re.compile(r"\\begin\{(" + "|".join(ENVS) + r")d?\}(?:\[[^\n]*?\])?(?:\\label\{([^}]*)\})?\s*(?:%\s*(.*))?$")
@@ -81,6 +81,7 @@ CLOSER = {
     "cor:mod8": ["not_hasSDS_of_maDescent", "DescentCert.not_hasSDS"],  # C26's HalfCert.not_hasSDS is thm:halving's
     "thm:block": ["FibreBlock.IsSDS.block_cls", "FibreBlock.block"],
     "rem:defect": ["FibreBlock.sum_prim_sq"],  # Lemma (variation along P)
+    "thm:epattern": ["IsSDS.exists_epattern_root", "IsSDS.exists_epattern", "EOnlyCert.not_hasSDS"],  # C113, normal form along P
     "lem:pointmass": ["General.pointmass", "General.exists_multiplier_of_dvd_W"],
     "thm:defectmult": ["IsSDS.exists_fixed_of_defect"],
     "thm:ramified": ["RM.pow_dvd_cross_ram", "General.pointmass", "General.pow_mul_pow_dvd_cross_ram",
