@@ -6,7 +6,19 @@ in `drafts/completeness.md`. Tick an item when it is committed; add the commit.
 
 Status: `[ ]` open · `[~]` running · `[x]` done.
 
-## 0. Where we are (2026-12-02 19:30)
+## 0. Where we are (2026-12-02 22:45)
+
+- **Now:** items 1 to 4 of the open list (`drafts/handoff.md`) are done: the evening's decisions and the five
+  decided sentences are in the text, Appendix A and Sections 10-11 are checked by the main session (no error), the
+  generated tables, the figure, the bibliography and the Lean index are assembled. `build/main.pdf`: 112 pages,
+  no undefined citation, no overfull box. Everything is paused by the user (no agent, no build, no experiment).
+- **Waiting for the user:** item 5, the sources never read (`drafts/item5-sources.md`: 17 to fetch first, with
+  DOIs; `tan26` has no source in our records); the go for item 6 (new baseline: needs Lean builds).
+- **Then, back on this roadmap:** item 6 = §2 (results folded in, new baseline tag); item 7 = C11 (Introduction,
+  abstract, title, end matter); item 8 = the refuter check per section; item 9 = the final night; item 10 = §3
+  Approval and §4 Release.
+
+Earlier entry (19:30):
 
 - **Now:** everything except the Introduction is rewritten and in `build/main.pdf` (111 pp.). Six decisions of this
   evening (`drafts/review-decisions.md`, end) wait to be applied. The open list, ten items in order, is in
