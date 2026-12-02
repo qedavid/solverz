@@ -10,6 +10,7 @@ the open twins) and data/census/constants.tsv (counts taken from a review or a c
 import csv
 import importlib.util
 import io
+import math
 import re
 from collections import Counter
 from dataclasses import dataclass
@@ -440,6 +441,25 @@ def main() -> None:
             m("unionOpenSmallest", case_tex(union[0][1])), m("unionOpenMinV", str(parse(union[0][1])[0])),
             m("openBelowUnionMin", f(sum(parse(k)[0] < parse(union[0][1])[0] for _, k in open_now)))]
     out += [m(f"unionOpenBand{name}", f(sum(lo <= parse(k)[0] < hi for _, k in union))) for name, lo, hi in BANDS]
+    # --- two blocks of the cases not settled here: one coefficient -1 up to sign (|s| = k - 2), among those open in
+    # every source; and a p-group with n a power of the same prime p
+    def one_minus(key: str) -> bool:
+        v, k, lam, _ = parse(key)
+        s2 = k + lam * (v - 1)
+        return s2 >= 0 and math.isqrt(s2) ** 2 == s2 and math.isqrt(s2) == k - 2
+    def same_prime(key: str) -> bool:
+        v, k, lam, _ = parse(key)
+        ps = {q for q in range(2, v + 1) if v % q == 0 and all(q % d for d in range(2, math.isqrt(q) + 1))}
+        if len(ps) != 1:
+            return False
+        q, n = ps.pop(), k - lam
+        while n % q == 0:
+            n //= q
+        return n == 1 and k - lam > 1
+    out += [m("oneMinusNotSettled", f(sum(one_minus(k) for _, k in open_now))),
+            m("oneMinusOpen", f(sum(one_minus(k) for _, k in union))),
+            m("openSamePrime", f(sum(same_prime(k) for _, k in open_now))),
+            m("unionOpenSamePrime", f(sum(same_prime(k) for _, k in union)))]
     assert all(best(k) is not None for _, k in open_now if parse(k)[0] < parse(union[0][1])[0])
     out.append(m("fourndrxxsOnlyOurOpen", f(sum(
         k in claims[Src.FOURNDRXXS] and claims[Src.JOHNSON].get(k, Claim(OPEN, "")).verdict not in DECIDED

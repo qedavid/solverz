@@ -65,7 +65,16 @@ note is `drafts/handoff-2026-12-01.md` (history).
    Leung-Schmidt remark's Theorems A and B (item 5). The rest of §10 (10.5, 10.6) and §11 (11.2-11.6) read as well: the worked
    certificate (45,37,21), the two generator errors, the (4606,1536,512) paragraph and its nine orbits recomputed;
    nothing wrong. Note for item 4 or the polish: §11.5 names only `rem:c7c49` among the daggers.
-3. **Sentences decided earlier but not written** (no macro or no fixed wording): what doubling does not reach
+3. **FOUR OF FIVE DONE 2026-12-02 night (the user decided each): written: the split of He and Wu's count in §10.1
+   (45,361 by criteria + 3 by constructions; their abstract says the same, so the count is theirs and the hedge
+   'our count' is gone; the agent's result: `scratch/hewu3/report.md`, also `reviews/R33.md`); the fold of relative
+   difference sets in §10.6 (the four entries RDS(469,n,208,92/n), n even, verified as Open in the local clone of
+   Gordon's RDS table, commit ed71b70; marked not formalized; bib `gordon-rds-db`); the sentence on p-groups with
+   n a power of p in §10.5 (macro `\openSamePrime` = 50); a sixth open problem `prob:oneminus` in §12 (macros
+   `\oneMinusNotSettled` = 97, `\oneMinusOpen` = 25: the recorded 258 was a count of an earlier state).
+   STILL TO WRITE: 'what doubling does not reach', a short paragraph in Appendix B.3 with a one-clause pointer in
+   §9.3 (the user's decision); its counts (37 cases with a halved set, T found for 8) are from old records and
+   must be re-derived from the data first. Original entry: sentences decided earlier but not written** (no macro or no fixed wording): what doubling does not reach
    (WP1.13); the 258 open cases with one coefficient −1 (macro `\oneMinusOpen`); the existence frontier (WP1.12);
    the note on the 3-case difference to He and Wu's own count; RDS(469, n, 208, λ) (wording, and whether the RDS
    fold is formalized).
