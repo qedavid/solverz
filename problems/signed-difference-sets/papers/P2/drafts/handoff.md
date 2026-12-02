@@ -118,7 +118,7 @@ Optional, open with the user: the two model papers for the guide; the user's own
 - Lean list with priorities (`drafts/open-items.md`, top of "Compute / Lean list"): Johnson's Theorem A (key lemma,
   four cases; HIGH); C112 (Z7 x Z49); `thm:lineblocks` in the generality printed; C115; the remaining C113 rows; the
   small batch of three paper-only claims (low).
-- Waiting for memory since the morning of 2026-12-02 (about 11 GB free, they need 14): the heavy lane
+- STOPPED by the user on 2026-12-02 about 21:00 (restart only on the user's word; commands in `state.md`). Before that: waiting for memory since the morning of 2026-12-02 (about 11 GB free, they need 14): the heavy lane
   (`scratch/night1/heavy.sh`: N36257 was killed by the RAM watchdog and has to be rerun; then
   QuotSplitRows.Part30, MFGRows 10/09/03; then `ax_batch2.out`) and E26's pool (two Q2 cases left; its
   `experiments/E26/complete/runs.tsv` is uncommitted until it ends). The 17 line-tomography rows (E38) wait too.
