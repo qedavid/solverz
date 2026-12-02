@@ -78,6 +78,20 @@ kept in `drafts/fix/trim-cuts.md`. Still to do: the credit and "compare" paragra
 one; the appendix of further criteria brought to the new style (wave 3); strict budgets for §9-§12; side material
 only with the user's word (the paragraph on McFarland's general form, joining channels, the figures).
 
+### The baseline (2026-12-02, the guide applied to everything except the Introduction)
+
+111 pages. Main text §2-§12: 26,063 words on pp. 4-64 (61 pages). Appendix A Further criteria: 10,022 words on about
+20 pages (part 1 3,736 words; part 2 6,286 words, which did NOT shrink: the frozen part had 6,341; one statement
+with a dagger was added for C115 and several proofs were completed). Appendix B 1,663 words (4 pages), Appendix C
+800 words and the tables (11 pages), Appendix D the index (about 3 pages), references. Against the target of about
+80 pages the paper is about 30 pages over; the appendices are 38 of the 111 pages.
+
+Not yet checked line by line by the main session: Appendix A (only its statement list and the new Theorem
+`thm:epattern` were checked). Part 2 rewrote the hypotheses of several statements into forms its writer calls
+equivalent (`drafts/fix/appA2-report.md`, "Hypotheses rewritten"; `prop:ruleT`, `prop:spike`, `prop:splitsearch`,
+`thm:dichotomy`, the joins, `prop:halvedjoin`, `prop:twoadic`): these need the check first, before the user relies
+on the appendix.
+
 ### Open questions for the user (collected from the waves)
 
 - The length, above. §4: three blocks could move to the appendix (quotients of exponent 2, 3, 4; McFarland's
