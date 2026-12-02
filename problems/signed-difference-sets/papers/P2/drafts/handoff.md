@@ -30,13 +30,21 @@ note is `drafts/handoff-2026-12-01.md` (history).
 
 ## The open list, in order (the user: write it down, then we go through it one by one)
 
-1. **Apply the six decisions of 2026-12-02** (`drafts/review-decisions.md`, end): the sentence on the cyclotomic
+1. **DONE 2026-12-02 evening (the user reads the changed pages: `build/item1/P2-item1-changed-pages.pdf`): apply the six
+   decisions of 2026-12-02** (`drafts/review-decisions.md`, end): the sentence on the cyclotomic
    version after the proof of Theorem `thm:slice` (§5); the remark on Johnson's Theorem A in §7 after Remark
    `rem:ramified` (text: `drafts/fix/s07-report.md`, part 5, point 10); one neutral credit clause at the statements
    that have a precursor in a preprint or repository (list: the reports' part 3; Gokanakonda at `thm:rdscomb`(a),
    `rem:nl`, Turyn's congruence for H = G, j = 1; 4ndrxxs at `thm:slice`, `cor:ruleP`, `thm:ruleR`; the ProofXiv
    notes at `thm:parity` and others); the signed-Lehmer classification as a Proposition† in §9.4 (C114, R126's
-   wording).
+   wording). Written: the sentence after the proof of `thm:slice`; Remark `rem:johnsonA` (§7, with the macro
+   `	heoremAExcluded` from `data/census/constants.tsv`); clauses at `thm:parity` (proofxiv-b Thm 1, proofxiv-a
+   Prop 5.1), at the case j = 1 of `thm:turyn` (Gokanakonda Thm 3.1), at `thm:slice`, `cor:ruleP`, `thm:ruleR`
+   (4ndrxxs; their statements read in their repository, `F:\WIN_DATA\leannb`), at `rem:nl` and `thm:rdscomb`(a)
+   (Gokanakonda Thms 2.2, 2.4), at `thm:planar` (proofxiv-b Cor 2); Proposition† `prop:lehmer` (§9.4; its sets
+   re-checked by direct correlation at 73, 89, 601, 1289, 4201, 87641, 26041); bib entries `li-momihara`,
+   `huczynska-kalayci`. Not credited at statements, by the decision's rule (cases, not theorems): Masselot's and
+   Johnson's sets, Johnson's claims. Still to do for it at item 4: `prop:lehmer` and `rem:johnsonA` in the index.
 2. **The main session's check of what it has not read:** Appendix A (part 2's rewritten hypotheses first:
    `prop:ruleT`, `prop:spike`, `prop:splitsearch`, `thm:dichotomy`, the joins, `prop:halvedjoin`, `prop:twoadic`),
    the rest of §10 and §11.

@@ -136,6 +136,8 @@ Polhill~\cite[Thm.~5.2, Cor.~6.1 and the unions on p.~276]{polhill09}, who also 
 $\mathbb{Z}_4^2\times\mathbb{Z}_2^{2m-4}$. Apply Result~\ref{thm:pds}.
 \end{proof}
 
+For $m = 3$ a set with these parameters, $(64,46,30)$, is in~\cite[Thm.~2.4]{gokanakonda}.
+
 A \emph{relative difference set} in $G$ relative to a subgroup $N$, with parameter $\lambda$, is a subset $R$ of $G$
 with
 \[
@@ -206,7 +208,9 @@ $G$ becomes $q(n-4)$ and $n(q+1)-2q$.
 \end{proof}
 
 At $n = 5$ the set $R-N$ of~(a) has the parameters $(125,28,3)$ of the set of He and Wu~\cite[Thm.~5.6]{he-wu}, and
-$G-R-2N$ at $n = 3$ has those of Gordon's sporadic set $(78,53,28)$~\cite[Table~1]{gordon}.
+$G-R-2N$ at $n = 3$ has those of Gordon's sporadic set $(78,53,28)$~\cite[Table~1]{gordon}. For $n = 2^m$ and the
+relative difference set in $\mathrm{GF}(n)^3$ that belongs to a hyperoval of $\mathrm{PG}(2,n)$, the two sets
+of~(a) are in~\cite[Thms.~2.2 and~2.4]{gokanakonda}.
 
 \subsection{Doubling}\label{sec:doubling}
 
@@ -312,19 +316,53 @@ coefficients in $\{0,\pm1\}$, which by their equation~(2.3) is a signed differen
 For $q = 19$ and $q = 25$ these are the parameters $(127,109,90)$ and $(217,193,168)$ of two sets of
 Section~\ref{sec:setsfound}.
 
-Let $p\equiv1\pmod 8$ be a prime and $C_0,\dots,C_7$ the cyclotomic classes of order $8$ in $\mathbb{Z}_p$. With the
-cyclotomic numbers of order $8$ (see~\cite{lehmer53,li-momihara,huczynska-kalayci}), a computation
-(Appendix~\ref{app:searches}) determines the elements $\varepsilon[0]+\sum_i\varepsilon_iC_i$ with
-$\varepsilon,\varepsilon_i\in\{0,\pm1\}$ that are signed difference sets. Up to negation, shifts of the classes and
-change of the primitive root they are the trivial ones, the sets of Paley type with parameters $(p,p-1,-1)$, Lehmer's
-difference sets $E$~\cite{lehmer53} with $G-E$ and $G-2E$, four sets with parameters $(73,36,4)$, $(73,64,0)$, $(89,33,1)$ and
-$(4201,2625,65)$, and, for a suitable primitive root, the two families
-\begin{align*}
-  &C_0-C_1-C_3 , &&\bigl(p,\ 3(p-1)/8,\ (p-25)/64\bigr), && p = 25+64w^2 = 18b^2+8b+1,\\
-  &C_0-C_1-C_3-[0] , &&\bigl(p,\ (3p+5)/8,\ (p-9)/64\bigr), && p = 1225+64w^2 = 18b^2-56b+49,
-\end{align*}
-with integers $w$ and $b$. The first family contains $p = 89$, $601$ and $87641$, the second $p = 1289$; so there are
-signed difference sets with parameters $(601,225,9)$, $(1289,484,20)$, $(4201,2625,65)$ and $(87641,32865,1369)$,
-beyond the range of Gordon's table. For the prime powers $q\equiv1\pmod 8$ with $q\le10^5$ that are not prime, an
-exhaustive search over the same elements for $\mathrm{GF}(q)$ finds further sets only at $q = 25$ and $q = 361$, with
-parameters $(25,12,1)$ and $(361,316,141)$.
+Let $p\equiv1\pmod 8$ be a prime, $g$ a primitive root modulo $p$, and $C_i = g^i\langle g^8\rangle$,
+$i\in\mathbb{Z}_8$, the cyclotomic classes of order $8$ in $G = \mathbb{Z}_p$. Lehmer~\cite{lehmer53} determined when
+$C_0$ or $C_0+[0]$ is a difference set. With signs there are two more families and four more sets.
+
+\begin{propositiond}[signed unions of cyclotomic classes of order $8$]\label{prop:lehmer} % C114
+Let $D = \varepsilon[0]+\sum_{i\in\mathbb{Z}_8}\varepsilon_iC_i$ with $\varepsilon,\varepsilon_i\in\{0,\pm1\}$, and
+suppose that $D$ is none of $0$, $\pm[0]$, $\pm G$, $\pm(G-[0])$, $\pm(G-2[0])$ and $\pm\sum_i(-1)^iC_i$. Then $D$
+is a signed difference set in $\mathbb{Z}_p$ if and only if, after replacing $D$ by $-D$, every $C_i$ by $C_{i+j}$
+for some $j$, and $g$ by another primitive root, one of the following holds, with integers $w$, $t$ and $b$.
+\begin{enumerate}
+\item[(a)] $p = 9+64w^2 = 1+8t^2$, and $D$ is $C_0$, $G-C_0$ or $G-2C_0$.
+\item[(b)] $p = 441+64w^2 = 49+8t^2$, and $D$ is $C_0+[0]$, $G-C_0-[0]$ or $G-2C_0-2[0]$.
+\item[(c)] $p = 25+64w^2 = 18b^2+8b+1$, and $D = C_0-C_1-C_3$, with parameters
+  $\bigl(p,\ 3(p-1)/8,\ (p-25)/64\bigr)$.
+\item[(d)] $p = 1225+64w^2 = 18b^2-56b+49$, and $D = C_0-C_1-C_3-[0]$, with parameters
+  $\bigl(p,\ (3p+5)/8,\ (p-9)/64\bigr)$.
+\item[(e)] $p = 73$ and $D = C_0+C_1-C_2+C_4$ or $D = C_0+C_1+C_2-C_3-C_4+C_5-C_7-[0]$, with parameters
+  $(73,36,4)$ and $(73,64,0)$; or $p = 89$ and $D = C_0+C_1-C_3$, with parameters $(89,33,1)$; or $p = 4201$ and
+  $D = C_0+C_1+C_2-C_3-C_5$, with parameters $(4201,2625,65)$.
+\end{enumerate}
+\end{propositiond}
+
+\begin{proof}
+Let $p = 8f+1$, and let $(i,j)$ be the cyclotomic number of order $8$, the number of $z\in C_i$ with $z+1\in C_j$.
+Since $-1\in C_{4f}$,
+\[
+  DD^{(-1)} = k+\sum_{m\in\mathbb{Z}_8}\lambda_mC_m,\qquad
+  \lambda_m = \sum_{i,j}\varepsilon_i\varepsilon_j\,(i-m,\,j-m)+\varepsilon\,(\varepsilon_m+\varepsilon_{m+4f}) ,
+\]
+where $k$ is the number of nonzero coefficients of $D$, and $D$ is a signed difference set if and only if
+$\lambda_0 = \dots = \lambda_7$. By Lehmer's formulas each $64\,(i,j)$ is an integer linear form in $p$, $x$, $y$,
+$a$, $b$ and $1$, where $p = x^2+4y^2 = a^2+2b^2$ and $x\equiv a\equiv1\pmod 4$, in each of four cases, according to
+the parity of $f$ and to whether $2$ is a fourth power modulo $p$; see~\cite[Table~1]{li-momihara} for $f$ even and
+the appendix of~\cite{huczynska-kalayci} for $f$ odd. So for each choice of the signs and each case the condition
+is a system of seven linear equations in $(p,x,y,a,b)$, and it suffices to treat one choice of the signs from each
+orbit of the three operations of the statement. An exact computation (Appendix~\ref{app:searches}) shows that each
+system is inconsistent; or has, with the two quadratic equations, finitely many integer solutions, among which $p$
+is prime only in~(e); or leaves a curve. The systems that leave a curve belong to the excluded elements, force $p$
+to be composite, have no integer solution, by a congruence modulo $64$ or a definite quadratic form, or are those
+of~(a)--(d), where the curve is given by the two stated representations of $p$.
+\end{proof}
+
+Cases (a) and~(b) are Lehmer's~\cite{lehmer53}, with the sets $G-2E$ of a difference set
+$E$~\cite[Prop.~2.1]{gordon}; in all cases $p\equiv9\pmod{16}$ and $2$ is a fourth power modulo $p$. Family~(c)
+contains $p = 89$, $601$ and $87641$, and family~(d) contains $p = 1289$; so there are signed difference sets with
+parameters $(601,225,9)$, $(1289,484,20)$, $(4201,2625,65)$ and $(87641,32865,1369)$, beyond the range of Gordon's
+table. At $p = 89$ the sets of~(c) and~(e) have the same parameters. The primes of each family lie on finitely many
+orbits of solutions of a Pell equation, and we do not know whether any family is infinite. For the prime powers
+$q\equiv1\pmod 8$ with $q\le10^5$ that are not prime, an exhaustive search over the same elements for
+$\mathrm{GF}(q)$ finds further sets only at $q = 25$ and $q = 361$, with parameters $(25,12,1)$ and $(361,316,141)$.

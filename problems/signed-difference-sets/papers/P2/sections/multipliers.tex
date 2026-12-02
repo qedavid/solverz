@@ -392,6 +392,24 @@ satisfies these hypotheses and $q^{E-1}r^e>v-2|s|+\lambda$, then $t$ is a multip
 $D$ is fixed by $t$, by Lemma~\ref{lem:pointmass} for $D$ or for $-D$.
 \end{remark}
 
+\begin{remark}[a sharper size condition]\label{rem:johnsonA}
+The lower bound for the coefficients of $W$ in Lemma~\ref{lem:pointmass} can be sharpened by counting in $D$ itself.
+The coefficient of $[x]$ in $D^{(t)}D^{(-1)}$ is $\sum_yD^{(t)}(x+y)\,D(y)$, and a product in this sum is $-1$ only if
+one factor is $1$ and the other is $-1$. As $D$ and $D^{(t)}$ have the same numbers of coefficients $1$ and $-1$,
+at most $k-|s|$ products are $-1$, so every coefficient of $W$ is at least $-(\lambda+k-|s|)$. With the bound from
+$G-D$, applied to $D$ or to $-D$, the lemma therefore holds for $n_1>0$ with the condition
+\[
+  n_1>\beta,\qquad \beta = \lambda+\min(k,\,v-|s|)-|s| ,
+\]
+in place of $n_1>v-2s+\lambda$, and $\beta<v-2|s|+\lambda$ exactly when $k<v-|s|$. Johnson~\cite{johnson-sds} states the theorem that this bound
+gives with the divisibility step of Result~\ref{res:partial}: an integer $t$ prime to $v$ is a multiplier of $D$ if
+$M_t>\beta$, where $M_t$ is the product of the prime powers $q^{\max(0,\,v_q(n)-v_q(v))}$ over the primes $q\mid n$
+such that $t$ or $-1$ is a power of $q$ modulo the part of $\exp G$ prime to $q$. This theorem is not formalized.
+Together with an exhaustive search over the sets fixed by the multipliers it gives
+(Appendix~\ref{app:searches}), it would exclude \theoremAExcluded{} further cases of the table, which we do not
+count.
+\end{remark}
+
 For difference sets, Miller's multiplier theorem~\cite[Thm.~7]{miller} allows primes that divide both $v$ and $n$,
 with the size condition $n_1/\gcd(n_1,v)>\lambda$; this is the same argument with $D\ge0$ in place of $G-D\ge0$.
 When $q\,\|\,n$, Theorem~\ref{thm:ruleR} gives a multiplier without a size condition.

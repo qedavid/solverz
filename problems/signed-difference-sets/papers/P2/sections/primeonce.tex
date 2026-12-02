@@ -136,9 +136,15 @@ over $\mathbb{F}$ gives, for every $g\in V$,
 Both sides are classes of integers, so this is~\eqref{eq:slice} for $a_i^{(p^f)}$.
 \end{proof}
 
+The same proof gives the congruences for coefficients in $\mathbb{Z}[\zeta_h]$ with $p\nmid h$: if
+$a\,\overline{a}^{(-1)} = n+\mu G$, where the bar is complex conjugation of the coefficients, then
+$|V|\,a_i\,\overline{a_j}^{(-1)}\equiv z_i\overline{z_j}\,V$ modulo every prime ideal of $\mathbb{Z}[\zeta_{h|V|}]$
+above $p$.
+
 For difference sets the decomposition of the characters at a prime dividing $n$ exactly once is in Leung, Ma and
 Schmidt~\cite{leung-ma-schmidt14} and in Leung and Schmidt~\cite[Thm.~4.1]{leung-schmidt}; see
-also~\cite[Prop.~6.3.6]{pott}.
+also~\cite[Prop.~6.3.6]{pott}. For signed difference sets the case $i = j$, $f = 0$ of Theorem~\ref{thm:slice} is
+also in~\cite{4ndrxxs}.
 
 \begin{corollary}[large primes]\label{cor:ruleP} % C69 (P)
 Let $p$ be a prime and $G$ an abelian group of order $pw$ with $p\nmid w$, $w\ge3$ and $w+2\le p$. Then $G$ has no
@@ -168,6 +174,9 @@ $D_jD_j^{(-1)} = p+(\kappa_j-p)\,V$. Comparing the coefficient sums gives
 \]
 a contradiction.
 \end{proof}
+
+The bound $p<w$ for every $w>1$, which contains Corollary~\ref{cor:ruleP} and the cases $w = 2$ and $w = p-1$, is
+in~\cite{4ndrxxs}, together with $p<2n/p$.
 
 \begin{example}\label{ex:ruleP}
 There is no signed difference set with parameters $(77,45,1)$ in $\mathbb{Z}_{77}$: here $n = 44 = 4\cdot11$, so
@@ -234,7 +243,8 @@ The proof uses no nonnegativity, so Theorem~\ref{thm:ruleR} applies to signed di
 contractions alike. Miller's multiplier theorem for difference sets~\cite[Thm.~7]{miller} also allows primes
 dividing $\gcd(v,n)$, for a divisor $n_1$ of $n$ with $n_1/\gcd(n_1,v)>\lambda$ or under a coprimality condition of
 McFarland's type; Theorem~\ref{thm:ruleR} needs neither, but it needs $t\equiv1\pmod p$. Compare also
-Theorem~\ref{thm:ramified}.
+Theorem~\ref{thm:ramified}. A multiplier theorem for signed difference sets with $p\,\|\,n$ under conditions of the
+form~\eqref{eq:ramhyp} is also in~\cite{4ndrxxs}.
 
 \begin{example}\label{ex:ruleR}
 There is no signed difference set with parameters $(69,64,25)$ in $\mathbb{Z}_{69}$, which we write as
