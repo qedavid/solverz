@@ -46,9 +46,11 @@ every section in the field's style: the fix pass. Inputs, tools and records are 
 - [x] Wave 2 (2026-12-02): §6 Field descent, §7 Multipliers, §8 Combining several quotients. Read line by line; in
   the paper. [ ] The user's review.
 - [ ] **The length** (see below): decide before wave 3 what leaves the paper or moves.
-- [ ] Wave 3: §9 Constructions, §10 Application to Gordon's table, Appendix A Further criteria (work orders to
-  write; `drafts/fix/appA-carry.md` holds what they inherit). Needs the user's go.
-- [ ] Wave 4: §11 The Lean formalization, §12 Open problems, Appendices B (searches), C (tables), D (index).
+- [x] §9 Constructions, §10 Application to Gordon's table, §11 The Lean formalization, §12 Open problems
+  (2026-12-02, all inside strict budgets; in the paper, 111 pp.). [ ] The user's review.
+- [ ] Appendix A Further criteria in two parts (Fable, one after the other) and Appendices B (searches), C (tables)
+  (Opus): being written. Appendix D (index) is generated; its title and place change at assembly.
+- [ ] Then measure the whole paper (the user's baseline; target about 80 pages).
 - [ ] Assembly: numbering, cross-references, the scripts that write tables and macros, bibliography (Cv7, Cv10),
   captions, the map's check that nothing is lost, the drop of Table 5 and the holding file.
 - [ ] §1 Introduction, abstract, title (C11): planned with the user (main results, family table, method, related
