@@ -27,6 +27,8 @@ Status: `[ ]` open · `[~]` running · `[x]` done.
 
 - **2026-12-01 22:45:** the structure review is fully decided; the fix pass has started (`drafts/fix-plan.md`): the draft is frozen (tag `signed-difference-sets/P2-pre-fix`), §2 is rewritten and waits for the user's feedback (`build/main.pdf` pp. 4-8); after §2, agents write the other sections in waves with the user's go. Line tomography recorded as E38 (lists certified for the 29 rows, no row built).
 
+- **2026-12-02 01:15:** §2 accepted by the user as the working standard; the writing guide (`drafts/writing-guide.md`), the statement map and the per-section item lists exist; wave 1 (§3, §4, §5) is rewritten and in the paper, under the user's review; wave 2 (§6 Field descent, §7 Multipliers, §8 Combining several quotients) is being written. 4ndrxxs' repository compiled; our 21 rows follow from their theorem (R130 SURVIVES); the census change is open.
+
 ## 1. Running now (started 2026-12-01)
 
 - [x] A: §10 Formalization (C9), Fable (d6888b63). Output `sections/method.tex` or `formalization.tex`, log `drafts/c9-log.md`.
