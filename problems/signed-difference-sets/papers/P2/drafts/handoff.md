@@ -48,6 +48,15 @@ note is `drafts/handoff-2026-12-01.md` (history).
 2. **The main session's check of what it has not read:** Appendix A (part 2's rewritten hypotheses first:
    `prop:ruleT`, `prop:spike`, `prop:splitsearch`, `thm:dichotomy`, the joins, `prop:halvedjoin`, `prop:twoadic`),
    the rest of §10 and §11.
+   IN PROGRESS (2026-12-02 night). Checked line by line against the frozen statements, each equivalent and each
+   proof re-derived, no error found: `eq:pcount`, `thm:confinement`, `prop:levels`, `thm:intchannel`,
+   `prop:splitsearch` (with the Z_140 sentence), `thm:z3z3`, `prop:ownership`, `prop:ruleD` (C = p(p-1)m^2),
+   `thm:dichotomy`, `prop:ruleT`, `prop:join2`, `prop:join4`, `prop:join8` (a), (b) (identity re-derived),
+   `prop:halvedjoin`, `prop:oddfibre`, `prop:twoadic`, `prop:spike`. One remark for the polish: in `prop:spike`'s
+   proof the period is t^{-1}d, which generates the same subgroup (the period group is t-invariant). STILL TO
+   CHECK in part 2: the Leung-Schmidt remark, `prop:fibreres`, `prop:crosslink`, `prop:orbitfibres`,
+   `thm:periodpair`, `prop:amnoncyclic` (dagger, new proof), `prop:klein`, `ex:twist`; all of part 1 (A.1-A.3)
+   except `thm:epattern`; then the rest of §10 and §11.
 3. **Sentences decided earlier but not written** (no macro or no fixed wording): what doubling does not reach
    (WP1.13); the 258 open cases with one coefficient −1 (macro `\oneMinusOpen`); the existence frontier (WP1.12);
    the note on the 3-case difference to He and Wu's own count; RDS(469, n, 208, λ) (wording, and whether the RDS
