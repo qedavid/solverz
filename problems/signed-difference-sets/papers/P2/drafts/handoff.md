@@ -56,9 +56,13 @@ note is `drafts/handoff-2026-12-01.md` (history).
    proof the period is t^{-1}d, which generates the same subgroup (the period group is t-invariant). Also checked, no error: `prop:amnoncyclic` (a)
    (the proof of `thm:signedam` with gamma^2 = +-p; the three consequences re-derived) and (b) (Arasu-Ma's
    Proposition 2.3 read on disk: it needs no lambda = 0), `prop:klein`, `ex:twist` (both cases recomputed),
-   `prop:fibreres` and `prop:crosslink` (statements equal to the frozen ones). STILL TO CHECK in part 2: the
-   Leung-Schmidt remark, `prop:orbitfibres`, `thm:periodpair`; all of part 1 (A.1-A.3) except `thm:epattern`;
-   then the rest of §10 and §11.
+   `prop:fibreres` and `prop:crosslink` (statements equal to the frozen ones). `prop:orbitfibres` and `thm:periodpair`: equal to the frozen statements.
+   PART 1 (A.1-A.3) checked line by line as well, every proof re-derived, no error: `thm:planar`,
+   `thm:pdsconverse`, `cor:fullweight`, `prop:exp27`, `thm:twotorsion` (the case analysis w = 0 or w = M = 8
+   recomputed), `prop:marked`, `ex:n464`, `thm:defect`, `eq:blockinv` with `prop:blockB`, `prop:blockM`,
+   `prop:blockZ`, `prop:blockquot`, `thm:edge`, `cor:edgeblocks`, `thm:rulee`, `prop:sc2`, `prop:modqsplit`
+   (`thm:epattern` earlier). APPENDIX A IS DONE: no mathematical error found. Not checkable from disk: the
+   Leung-Schmidt remark's Theorems A and B (item 5). LEFT of item 2: the rest of §10 and §11.
 3. **Sentences decided earlier but not written** (no macro or no fixed wording): what doubling does not reach
    (WP1.13); the 258 open cases with one coefficient −1 (macro `\oneMinusOpen`); the existence frontier (WP1.12);
    the note on the 3-case difference to He and Wu's own count; RDS(469, n, 208, λ) (wording, and whether the RDS
