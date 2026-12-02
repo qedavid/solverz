@@ -1,63 +1,105 @@
-# Handoff (2026-12-01, ~21:40): where we are, what must not be lost
+# Handoff (2026-12-02 evening): where P2 stands and what is open
 
-Read first after a context reset: this file, then `papers/P2/roadmap.md` §0, `drafts/review-decisions.md`,
-`drafts/open-items.md`, `drafts/completeness-decisions.md` (end), `state.md` (top).
+Read first after a context reset: this file, then `papers/P2/roadmap.md` §1, `drafts/review-decisions.md` (the end:
+"Decisions after the rewrite"), `drafts/fix/appA-carry.md`, `drafts/open-items.md`, `state.md` (top). The earlier
+note is `drafts/handoff-2026-12-01.md` (history).
 
 ## Working mode (the user)
-- One by one, decisions in AskUserQuestion dialogs; explain in prose when asked "why/what"; do not rush.
-- Agents: only with the user's go (currently: NO new agents except those the user starts explicitly). Fable for hard
-  writing/maths, Opus otherwise. Keep 4 GB RAM free; one heavy Lean build at a time.
-- "The field's way" is the standard for presentation decisions (Gordon, Leung–Schmidt, Tan, He–Wu as models).
-- Commit after every step; pushes and Solutions need the user.
 
-## Current activity: going through the structure review (`drafts/structure-review.md`, 108 findings)
-- MUSTs: all decided (see review-decisions.md). SHOULDs: accepted as one batch except six choices:
-  St5 split §6 (DONE: §6 Field descent, §7 Multipliers), St14 (DONE: notation paragraph, no glossary),
-  St10 (DONE: appendices before references), Cv15 (DONE: classes 91/94/3/1,976/934), Vo8 (DONE: cite AI
-  sources by account/platform), Cv30 (DONE: the group-ring equation aa^(−1) = n + μH in statements, δ for formulas on values, [g] only for
-  group elements, no Iverson brackets).
-- TASTE findings: DONE (16 as a batch; Cv1 title and Hd8 Introduction headings decided at C11; Cv21 Figure 1 dropped;
-  En15 'Theorem 5.3 (slice congruences)'). The FIX PASS runs by `drafts/fix-plan.md` (its choices decided: §2 first,
-  written in the main session and iterated with the user; then Fable agents in waves of at most three, each with
-  the user's go; the user reviews each rewritten section when it is done).
-- **Now (2026-12-02 morning):** §2 is accepted; waves 1 and 2 are done (§3-§8 rewritten, read line by line by the
-  main session, in `build/main.pdf`, 120 pp.) and wait for the user's review. Before wave 3: the length (the
-  rewrite does not shrink the paper; `roadmap.md` §1 'The length') is discussed with the user. The step list with
-  its status is `roadmap.md` §1; the open questions for the user are listed there too; `state.md` says what runs.
+- One by one, decisions in AskUserQuestion dialogs; a question is answered in prose first; do not rush.
+- Agents only with the user's go, at most three at a time; Fable for mathematics, Opus (xhigh) for prose and tables;
+  spread Fable's usage (one Fable writer at a time). A writer stopped by the usage limit is resumed with SendMessage.
+- Keep 4 GB RAM free; one heavy Lean build at a time. Commit after every step; pushes and Solutions need the user.
+- The field's way (Gordon, Schmidt, Tan) is the standard for presentation.
 
-## Decided shape of P2 (St1)
-- ONE research paper (not a survey), Leung–Schmidt 2016 / Nelson–Swartz 2025 shape, EJC first; about 45–60 EJC
-  pages (~20,000–30,000 words, about half of today's ~60,000). Now in EJC layout: 112 pages (main 1–72,
-  appendices 77–112). Classical transfer compact (Results quoted as published + "Corollary (the form we use)";
-  † for not formalized), new results in full, application to Gordon's table short, verification ~2–3 pp,
-  ledger and per-case data in the archive. Writing guide = field best practice (model papers), no rigid rules.
-- Order of work agreed: content/structure fix pass written in the new style from the start (no separate style pass),
-  then a final polish; introduction + abstract (C11) planned together at the end and written by a Fable agent.
+## Where the paper stands
 
-## Inputs the fix pass must apply
-- `drafts/review-decisions.md` (all structure decisions), `drafts/source-check.md` (exact citation corrections and
-  new credits: FMX 2016 first for O34, O35/O36, (399,313,192); Arasu–Davis–Jedwab for rem:defect; Turyn for
-  prop:maedge's method; ALMNR Thm 2.3 = doubling, Type II in almnr06; "covering extended building sets"; Pott
-  citations), `drafts/completeness-decisions.md` (WP1 items, night decisions: Theorem A full remark with the 4
-  conditional cases; McFarland sentence R122; DDG sentence R125; signed-Lehmer remark C114/R126 wording; He–Wu
-  credit for thm:pds (R129)), `drafts/evidence-log.md` (15 wording items, four false "only this criterion"
-  examples), `drafts/support-audit.md` (U items), B1's pointer list (`drafts/b1-log.md`), the appendix order
-  (A further criteria, B searches, C tables, D Lean index), St3/St7/Mt10 moves, En5 counterexamples printed.
-- Fold: state as a standard lemma with proof, no first-source claim (Arasu–Dillon 1999 unobtainable).
-  thm:rigid: claim only the signed form (Lander §4.4 unobtainable).
+- The fix pass (`drafts/fix-plan.md`) has rewritten everything except the Introduction: §2-§12 and Appendices A-C
+  are in the new style and in `build/main.pdf` (111 pages: core pp. 1-64, Appendices A-D pp. 65-106, references
+  pp. 106-111). The frozen old draft is the tag `signed-difference-sets/P2-pre-fix` (`build/main-pre-fix.pdf`).
+- §2 was iterated with the user and is the accepted standard; the guide is `drafts/writing-guide.md`.
+- Checked line by line by the main session: §2-§9. Read in part: §10 (first two thirds), §11 (opening), §12 (all).
+  NOT checked line by line: Appendix A (only its statement list and the new Theorem `thm:epattern`). Part 2 of
+  Appendix A rewrote the hypotheses of about eight statements into forms its writer calls equivalent
+  (`drafts/fix/appA2-report.md`, "Hypotheses rewritten").
+- One PDF per section is in `build/sections-pdf/` (sent to the user 2026-12-02); the user has not given feedback on
+  §3-§12 yet.
+- Length: the user's target is about 100 pages, a core of about 60 and appendices of about 40, everything in one
+  paper. **The user does NOT want to slim the paper yet** (2026-12-02 evening). The trim proposal is kept below for
+  later; do not apply it without the user's word.
 
-## Results waiting to be recorded
-- Ten new settled cases approved as four Solutions (N28227; N16674, N16721, N41357, N61286; N51446, N60368;
-  N23549, N23579, N3985), R129 SURVIVES. Before solutions.md: run `lake env lean
-  problems/signed-difference-sets/scratch/r-batch11/Batch11.lean` from the worktree root (needs ≥ 8 GB free) and
-  a root `lake build --wfail`. Then new baseline tag.
-- New claims: C113 (E-pattern, 4 rows in Lean, 23 to go; N341 rerun: `FREE_MB=9216 sh scratch/epattern-lean/b.sh
-  SignedDifferenceSets.MaEPatternFullRows.Part01 5`), C114 (signed-Lehmer), C115 (Arasu–Ma non-cyclic, Lean 4–5 d).
+## The open list, in order (the user: write it down, then we go through it one by one)
 
-## Running (detached) at handoff
-- 4ndrxxs compile (scratch/night1/4n/, ~350/498 modules) → cases4n.out (21 cases) → heavy lane chained
-  (N36257, Part30, MFG ×3) → ax_batch2.out.
-- Line tomography agent (lists; 17 heavy rows queued for a quiet night; E38).
+1. **Apply the six decisions of 2026-12-02** (`drafts/review-decisions.md`, end): the sentence on the cyclotomic
+   version after the proof of Theorem `thm:slice` (§5); the remark on Johnson's Theorem A in §7 after Remark
+   `rem:ramified` (text: `drafts/fix/s07-report.md`, part 5, point 10); one neutral credit clause at the statements
+   that have a precursor in a preprint or repository (list: the reports' part 3; Gokanakonda at `thm:rdscomb`(a),
+   `rem:nl`, Turyn's congruence for H = G, j = 1; 4ndrxxs at `thm:slice`, `cor:ruleP`, `thm:ruleR`; the ProofXiv
+   notes at `thm:parity` and others); the signed-Lehmer classification as a Proposition† in §9.4 (C114, R126's
+   wording).
+2. **The main session's check of what it has not read:** Appendix A (part 2's rewritten hypotheses first:
+   `prop:ruleT`, `prop:spike`, `prop:splitsearch`, `thm:dichotomy`, the joins, `prop:halvedjoin`, `prop:twoadic`),
+   the rest of §10 and §11.
+3. **Sentences decided earlier but not written** (no macro or no fixed wording): what doubling does not reach
+   (WP1.13); the 258 open cases with one coefficient −1 (macro `\oneMinusOpen`); the existence frontier (WP1.12);
+   the note on the 3-case difference to He and Wu's own count; RDS(469, n, 208, λ) (wording, and whether the RDS
+   fold is formalized).
+4. **Mechanical assembly:** the scripts of the generated tables and of the family figure (`overview.py`: no "Lean
+   name" column, row names without rule letters, caption; `existence.py`: captions, "version 2.0" for the date,
+   `credits.tsv` part letters and the FMX first-public data; `figures.py`/`sieve.py`: section numbers, "not settled
+   here"; `census.py`: `tab:smallest`); the bibliography (entries `li-momihara` arXiv:2507.18045 and
+   `huczynska-kalayci` arXiv:2605.19596 missing; full names; the ProofXiv entries by platform, Vo8; duplicates;
+   Cv7, Cv10); the Lean index (kinds, new rows, notes at the daggers; `appendix.py`); the statement map's check
+   (`drafts/fix-map.tsv` needs its destinations updated first); `fig:open` is undefined until the Introduction.
+   Everything collected for this step: `drafts/fix/appA-carry.md` and each report's part 4.
+5. **Sources never read by us** (the writers kept the frozen wording with "see"; each report lists them under
+   "published form not checked"): Turyn 1965, McFarland 1990, Ma's thesis, Iiams-Liebler-Smith and Iiams, Arasu-Ma
+   1998, Leung-Schmidt 2005, Johnsen 1964, Wallis-Whiteman, Arasu-Seberry, Arasu-Bayes-Nabavi,
+   Delsarte-Goethals-Seidel, Arasu-Jungnickel-Ma-Pott, Calderbank-Kantor, Schmidt's lecture notes, and others. The
+   rule was "read or removed" (Cv7). **The user decides:** fetch them, or accept "see" citations for classics.
+6. **A new baseline:** the ten approved cases into `solutions.md` after `lake env lean
+   problems/signed-difference-sets/scratch/r-batch11/Batch11.lean` (from the worktree root, needs 8 GB free) and a
+   root `lake build --wfail`; 4ndrxxs' 21 rows into the census sub-class "formal proof elsewhere, compiled here"
+   (R130 SURVIVES; `census.py`, `cases.tsv`); then a new baseline tag, and every number regenerates.
+7. **Introduction, abstract, title and the end matter (C11):** planned with the user, written by a Fable agent.
+   It takes back what has no home now: the transfer overview with its table (`drafts/fix/intro-material.tex`), the
+   related-work paragraph with the credits collected in the reports, the before-and-after figure (`figures/open`),
+   the family table; one sentence pointing to the conventions in §11.1; the use-of-AI statement, acknowledgements,
+   availability (St9). Title and the Introduction's headings are decided here (Cv1, Hd8).
+8. **Refuter check per section:** each statement against its Lean theorem (the restated ones first: halving,
+   doubling, the interval bound, the block structure's generality, `thm:epattern` without a dagger), each number
+   against its data, each credit against its source; the printed sets; the proof for Z7 x Z49. Recorded as Reviews;
+   then status `checked`.
+9. **Proofreading against the guide; the final night** (clean timed full build, axioms scan, `size.py`,
+   `keycheck.py`; macros `\buildFullHours`, `\buildMachine`).
+10. **The user's approval, then release** (version PDF and tag, archive, arXiv, venue, contacts, push, merge, README).
 
-## Everything else open
-- `drafts/open-items.md` (compute/Lean list, paper steps, user decisions, release, maintenance).
+Optional, open with the user: the two model papers for the guide; the user's own review of the section PDFs.
+
+## Beside the paper
+
+- Lean list with priorities (`drafts/open-items.md`, top of "Compute / Lean list"): Johnson's Theorem A (key lemma,
+  four cases; HIGH); C112 (Z7 x Z49); `thm:lineblocks` in the generality printed; C115; the remaining C113 rows; the
+  small batch of three paper-only claims (low).
+- Waiting for memory since the morning of 2026-12-02 (about 11 GB free, they need 14): the heavy lane
+  (`scratch/night1/heavy.sh`: N36257 was killed by the RAM watchdog and has to be rerun; then
+  QuotSplitRows.Part30, MFGRows 10/09/03; then `ax_batch2.out`) and E26's pool (two Q2 cases left; its
+  `experiments/E26/complete/runs.tsv` is uncommitted until it ends). The 17 line-tomography rows (E38) wait too.
+
+## The trim proposal (NOT to apply yet; from about 114 pages with the Introduction to about 100)
+
+Core, about 5 pages: the contents page; the "compare" and credit paragraphs of §4, §7, §8 tightened; two figures
+(halving, the (9,8,−1) example); in §7 the paragraph on McFarland's general form and the hand check of the second
+Johnsen example; in §10 the paragraph on divisible design graphs. Appendices, about 9 pages: the criteria table
+without the "Lean name" and "Hypothesis" columns; the parameters table in three columns or only the new parameter
+sets; shorter notes in the sources table; the index in two columns; the writers' own cut lists for Appendix A.
+Not to touch: statements and proofs of §2-§9, the printed counterexamples, the Z7 x Z49 proof, every criterion of
+Appendix A that settles cases.
+
+## What left the paper in the rewrite (so that nothing is forgotten)
+
+Recorded word for word in `drafts/fix/sNN-report.md` (part 3), `appA1-report.md`, `appA2-report.md`,
+`appBC-report.md` and `drafts/fix/trim-cuts.md`: counts after results, Lean names, priority and date sentences,
+search logs, written-out proofs of known theorems, Table 5, Figure 1 and the slice figure, five of the ten open
+problems (tasks), citations nobody read, the remark on Z[ζ_h] (one sentence returns), three small paper-only
+claims (on the Lean list).

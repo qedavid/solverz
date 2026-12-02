@@ -6,7 +6,14 @@ in `drafts/completeness.md`. Tick an item when it is committed; add the commit.
 
 Status: `[ ]` open · `[~]` running · `[x]` done.
 
-## 0. Where we are (end of 2026-12-01) and where tomorrow starts
+## 0. Where we are (2026-12-02 19:30)
+
+- **Now:** everything except the Introduction is rewritten and in `build/main.pdf` (111 pp.). Six decisions of this
+  evening (`drafts/review-decisions.md`, end) wait to be applied. The open list, ten items in order, is in
+  `drafts/handoff.md`; the user goes through it one by one. Length: about 100 pages (core 60, appendices 40), one
+  paper; no slimming yet (the trim proposal is in the handoff).
+- The entries below are the history of 2026-12-01 and the night.
+
 
 - Done today: §9 restructured; §10 written; §11 open problems; appendices A-D (B1); credit and bibliography checks; support audit and its evidence records (E26-E33); records cleanup (WP3); Johnson v1.0 credits; Gordon's stored sets (real v1.2 errors, fixed in v2.0); lit checks (FMX 2016 for the O35/O36 series; E6's four signed sets unknown in print); PDS lookup (N28227 reachable); McFarland's M-form proved on paper (not new); root README on main has a Papers table.
 - `build/main.pdf` (85 pp.) is current up to B1.
@@ -59,7 +66,7 @@ every section in the field's style: the fix pass. Inputs, tools and records are 
   Reviews; then status `checked`.
 - [ ] Final polish against the guide; final night (clean timed build, axioms scan, `size.py`, `keycheck.py`).
 
-### The length (found 2026-12-02; not yet decided)
+### The length (found 2026-12-02; decided that evening: about 100 pages, core 60, appendices 40, one paper; no slimming yet)
 
 Decided target (St1): one paper of about 45-60 EJC pages, 20,000-30,000 words in all. Measured after waves 1 and 2:
 §2-§8 are 19,785 words on 46 pages (§2 1,660; §3 1,005; §4 4,975; §5 2,136; §6 1,894; §7 4,358; §8 3,757); every
@@ -93,6 +100,11 @@ equivalent (`drafts/fix/appA2-report.md`, "Hypotheses rewritten"; `prop:ruleT`, 
 on the appendix.
 
 ### Open questions for the user (collected from the waves)
+
+Decided 2026-12-02 evening (`drafts/review-decisions.md`, end): the length; Johnson's Theorem A (remark in §7, Lean with
+high priority); credits (one neutral clause at the statement); the signed-Lehmer classification (Proposition†); the
+cyclotomic sentence; the small paper-only claims (Lean list). Still open of the list below: §4's three blocks, the
+model papers.
 
 - The length, above. §4: three blocks could move to the appendix (quotients of exponent 2, 3, 4; McFarland's
   descent; the character-value corollary).

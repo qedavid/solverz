@@ -2,6 +2,8 @@
 
 **Focus (2026-12-01).** P2 from draft to release. Every remaining step, its order, dependencies and status: `papers/P2/roadmap.md`; the decisions behind each item: `papers/P2/drafts/completeness-decisions.md`.
 
+**Now (2026-12-02 19:30): read `papers/P2/drafts/handoff.md` first** (rewritten this evening): the whole paper except the Introduction is in the new style (111 pp.); six decisions were made this evening (`papers/P2/drafts/review-decisions.md`, end) and are NOT yet applied to the text; the open list has ten items in order; the user goes through it one by one. Target: about 100 pages (core 60, appendices 40), one paper; the trim proposal is recorded but not to be applied yet. No agent is running.
+
 **Now (2026-12-02 00:30): read `papers/P2/drafts/handoff.md` first.** The fix pass runs by `papers/P2/drafts/fix-plan.md`. §2 is rewritten and accepted by the user as the working standard (second version). The writing guide (`papers/P2/drafts/writing-guide.md`), the statement map (`papers/P2/drafts/fix-map.tsv`) and the writers' brief (`papers/P2/drafts/fix/README.md`) exist.
 
 **Done (2026-12-02 01:00):** wave 1 of the fix pass: §3, §4, §5 rewritten, read line by line by the main session, in the paper (`build/main.pdf`, 113 pp.) and sent to the user for review; reports `papers/P2/drafts/fix/s03-report.md`, `s04-report.md`, `s05-report.md`; what the appendix still needs: `papers/P2/drafts/fix/appA-carry.md`.
@@ -16,7 +18,7 @@
 
 **4ndrxxs' 21 rows:** R130 SURVIVES (statement check); to do: move them into the census sub-class 'formal proof elsewhere, compiled here' (census.py; `papers/P2/drafts/open-items.md`).
 
-**Needs the user:** review of the rewritten sections 3 to 8; the go for wave 3; whether the remark on Johnson's Theorem A enters §7 (`papers/P2/drafts/fix/appA-carry.md`); §4's length (three blocks could move to the appendix); the two model papers (optional now); the ten approved cases enter solutions.md after `scratch/r-batch11/Batch11.lean` and a root build; pushes.
+**Needs the user (2026-12-02 19:30):** going through the open list of `papers/P2/drafts/handoff.md` one by one (ten items; the first: apply the six decisions of the evening); the call on sources never read (fetch, or 'see' citations for classics); the review of the section PDFs (`papers/P2/build/sections-pdf/`); whether the two jobs waiting for memory keep waiting. No slimming of the paper yet (the user).
 
 **Older notes below** (2026-11-19 to 11-30) are history; the roadmap supersedes their plans.
 
