@@ -1,504 +1,611 @@
-\section{Characters and self-conjugacy}\label{sec:family4}
+\section{Self-conjugacy and character values}\label{sec:family4}
 
-The criteria of this section read the equation $|\chi(a)|^2 = n$ in a ring of cyclotomic integers, for the coset sums $a$ on
-a quotient $H$ and a prime $p$ with $p^2\mid n$. Under a self-conjugacy condition on $p$, a power of $p$ divides
-$\chi(a)$ itself, and Fourier inversion turns the divisibility into congruences between the coset sums: for all of them when
-$p\nmid|H|$ (Turyn's congruence, Section~\ref{sec:turyn}), and along the subgroup of order $p$ when the Sylow $p$-subgroup
-of $H$ is cyclic (Ma's lemma, Section~\ref{sec:ma}). On a quotient of prime-power order the character values lie in a small
-ring, whose arithmetic restricts them directly (Section~\ref{sec:pgroup}). All of these are character arguments, so they
-hold for signed difference sets (Section~\ref{sec:carryover}); only the box changes, from $[0,c]$ to $[-c,c]$. The
-published results are stated as Results. Ours are the box bound (Proposition~\ref{prop:box}), Ma's lemma at its edge
-(Proposition~\ref{prop:maedge}), the divided contraction (Proposition~\ref{prop:divided}), rigidity for every $\lambda$ and the signed form
-of halving (Theorems~\ref{thm:rigid} and~\ref{thm:halving}), and the three theorems of Section~\ref{sec:pgroup}.
-Table~\ref{tab:reach}, in Appendix~\ref{app:reach}, gives the cases each criterion settles and its reach.
+For a contraction $a$ of a signed difference set and a prime $p$ with $p^2\mid n$, the criteria of this section read
+the equation $|\chi(a)|^2 = n$ in a ring of cyclotomic integers. If $p$ is self-conjugate, a power of $p$ divides
+$\chi(a)$, and Fourier inversion gives congruences between the coset sums: between all of them when $p$ does not
+divide the order of the quotient (Section~\ref{sec:turyn}), and along the subgroup of order $p$ when the Sylow
+$p$-subgroup of the quotient is cyclic (Section~\ref{sec:ma}). These are character arguments and hold for signed
+difference sets as for difference sets, with coset sums in $[-c,c]$ instead of $[0,c]$. On a quotient of prime-power
+order the character values are restricted without self-conjugacy (Section~\ref{sec:pgroup}).
 
-Throughout this section $a$ is the contraction of a signed difference set $D$ with parameters $(v,k,\lambda)$ to a
-quotient $H$ of order $N$ with fibres of size $c = v/N$, so that Result~\ref{lem:contraction} applies.
+Throughout this section $D$ is a signed difference set in $G$ with parameters $(v,k,\lambda)$, and $a$ is its
+contraction to a quotient $H$ of order $N$ with fibres of size $c = v/N$.
 
 \subsection{Turyn's congruence}\label{sec:turyn}
 
-When $p^2\mid n$ for a prime $p$ that is self-conjugate modulo the exponent of a quotient of order prime to $p$, the
-coset sums on that quotient are all congruent modulo a power of $p$. A signed difference set fails to exist when no coset
-sums meet this congruence together with their moments (Result~\ref{lem:contraction}) and the box $|a|\le c$. This
-subsection states the congruence and three results that rest on it, for the values of the characters, for a descent to a
-smaller set and for the shape of the coset sums at $n = q^2$; the box bound decides the test without a search.
-
-\begin{result}[Turyn~\cite{turyn}; see {\cite[Thms.~4.17, 4.33]{lander}}]\label{thm:turyn} % C5, C13
-Let $D$ be a signed difference set on $G$, $p$ a prime with $p^{2j}\mid n$, and $H\neq0$ a quotient of $G$
-with $p\nmid |H|$ such that $p$ is self-conjugate modulo $\exp H$. Then the coset sums $a$ on $H$
-satisfy $a(h)\equiv a(h')\pmod{p^j}$ for all $h,h'\in H$.
+\begin{result}[Turyn~\cite{turyn}; {\cite[Lemma~1.2.15]{pott}}]\label{res:turyn}
+Let $A\in\mathbb{Z}[G]$, and let $\chi$ be a character of $G$ of order $w$. If
+$\chi(A)\overline{\chi(A)}\equiv0\pmod{p^{2i}}$ for a prime $p$ that is self-conjugate modulo $w$, then
+$\chi(A)\equiv0\pmod{p^i}$.
 \end{result}
 
-Summing over $h'$ gives $|H|\,a(h)\equiv s\pmod{p^j}$ (Result~\ref{lem:contraction}).
-For $j = 1$ the congruence needs only $p\mid n$ and has an elementary proof: let $p^i\equiv-1\pmod{\exp H}$, $t = s/|H|$
-in $\mathbb{F}_p$, and $y = \sum_h(a(h)-t)[h]$ in $\mathbb{F}_p[H]$; then $y^{p^i} = y^{(-1)}$ by Frobenius and
-$yy^{(-1)} = 0$, so $y = y^{p^{2i}} = 0$. Lean checks this argument (\lean{congr\_of\_autocorr}) and repeats it on the
-quotients by $p$ for $j>1$. For $H = G$, the case $j = 1$ with only $p\mid n$ was first stated by
-Gokanakonda~\cite[Thm.~3.1]{gokanakonda}, with this proof: if $p\nmid v$, $p\mid n$ and $p$ is self-conjugate modulo
-$\exp G$, all coefficients of $D$ are congruent modulo $p$, so the support of $D$ is empty or all of $G$. If $v_p(n)$ is odd,
-no signed difference set meets these hypotheses~\cite[Thm.~3.2]{he-wu}; if it is even, the conclusion is the case $H = G$
-of Result~\ref{thm:turyn}, as $0$ and $\pm1$ are incongruent modulo every prime.
-For distinct primes $p_1,\dots,p_\ell$ that each satisfy the hypotheses, with $p_i^{2j_i}\mid n$, the congruences combine by
-the Chinese remainder theorem to one modulo $q = \prod_ip_i^{j_i}$, as in Turyn's work~\cite[Lemma~3, Thm.~6]{turyn}. Lean
-proves the test of Proposition~\ref{prop:box} below with this $q$ in place of a prime power
-(\lean{not\_hasSDS\_of\_compositeModulus}); the combination with the box is ours, and it settles \zrows{Z22} cases. % C23
-
-\subsubsection*{The box bound}
-
-The first test asks whether coset sums that are congruent modulo $q$ can have the moments of
-Result~\ref{lem:contraction} and still lie in the box $|a|\le c$. Under the hypotheses of Result~\ref{thm:turyn} with
-$q = p^j$ the coset sums are $a(h) = t_0 + q\,y(h)$ with one residue $0\le t_0<q$ and integers $y(h)$. For $s'\in\{s,-s\}$ put
+\begin{corollary}[Turyn's congruence]\label{thm:turyn} % C5, C13
+Let $D$ be a signed difference set in $G$, $p$ a prime with $p^{2j}\mid n$, and $H\neq0$ a quotient of $G$ with
+$p\nmid|H|$ such that $p$ is self-conjugate modulo $\exp H$. Then the coset sums $a$ on $H$ satisfy
 \[
-  S_1 = \frac{s'-Nt_0}{q},\qquad S_2 = \frac{k+\lambda(c-1) - 2t_0s' + Nt_0^2}{q^2},
+  a(h)\equiv a(h')\pmod{p^j}\qquad\text{for all } h,h'\in H .
 \]
-so that $S_1 = \sum_hy(h)$ and $S_2 = \sum_hy(h)^2$ for $s' = s$ (Result~\ref{lem:contraction}).
-
-\begin{proposition}[box bound]\label{prop:box} % C14
-In this setting let $n\neq0$. Then for $s' = s$ or $s' = -s$ and some residue $0\le t_0<q$ the numbers $S_1$ and $S_2$ are
-integers, and with $\ell_- = -\lfloor (c+t_0)/q\rfloor$ and $\ell_+ = \lfloor (c-t_0)/q\rfloor$,
-$S_2\le (\ell_-+\ell_+)\,S_1 - N\ell_-\ell_+$.
-\end{proposition}
-
-\begin{proof}
-Take $s' = s$ and the residue $t_0$ of the coset sums. Since $|a(h)|\le c$, every $y(h)$ lies in $[\ell_-,\ell_+]$, so
-$(y(h)-\ell_-)(\ell_+-y(h))\ge0$; summing over $h$ gives the claim.
-\end{proof}
-
-This is the variance bound of Bhatia and Davis~\cite{bhatia-davis} applied to the divided coset sums. With the
-integrality and parity of $S_1, S_2$ it decides Turyn's test without a search; it settles \lrows{BoxRows} cases. A
-refinement that also counts the nonzero values of $D$ in each coset is Proposition~\ref{prop:marked} in Appendix~\ref{app:technical}.
-
-\subsubsection*{Character values and descent}
-
-When $n = m^2$ is a square and every prime divisor of $m$ is self-conjugate, the character values themselves are known up
-to a sign and a root of unity.
-
-\begin{result}[Turyn~\cite{turyn}; {\cite[Result~2.3]{tan}}]\label{thm:selfconjvalue} % C58
-Let $D$ be a signed difference set on $G$ with $n=m^2$, $m\ge1$, $a$ its contraction to a quotient $Q$, and
-$\psi\colon Q\to\mathbb{Z}_d$ surjective with $d>1$ such that every prime divisor of $m$ is self-conjugate modulo $d$.
-Then there are $\varepsilon\in\{\pm1\}$ and $i\in\mathbb{Z}_d$ such that, for every primitive $d$-th root of unity $\zeta$,
-the character $\chi = \zeta^{\psi(\cdot)}$ has $\chi(a) = \varepsilon m\,\zeta^i$.
-\end{result}
-
-Lean states the conclusion as the equivalent identity, on $\mathbb{Z}_d$, between the projections of $a$ and of
-$\varepsilon m[i]$ onto the characters of order $d$.
-
-\begin{remark}[proved in~{\cite{turyn}}, {\cite[Result~2.3]{tan}}]\label{rem:selfconjvalue}
-The published form takes all nontrivial characters $\chi$ of $Q$ at once: if $-1$ lies in the decomposition group of every
-prime divisor of $m$ modulo $\exp Q$, then $\chi(a) = \pm m\,\zeta$ with $\zeta$ a root of unity. Result~\ref{thm:selfconjvalue}
-asks the condition only modulo the order $d$ of the characters, and gives one sign and one $i$ for all of them.
-\end{remark}
-
-The next result turns Turyn's congruence into a reduction: when the coset sums, shifted by a constant $b$, are divisible by
-$m$ and stay within $m$ of $b$, their quotient by $m$ is a signed difference set on $H$ with smaller parameters.
-
-\begin{result}[McFarland~\cite{mcfarland90}; see {\cite[\S3]{miller}}]\label{thm:descent} % C94
-Let $a$ be the contraction of a signed difference set to a quotient $H\neq0$ with fibres of size $c$, $q$ a prime with
-$q\nmid|H|$ that is self-conjugate modulo $\exp H$, and $m = q^j$ with $n = m^2n_1$. Let $b$ be an integer with
-$m\mid s-|H|b$ such that every integer $y$ with $|y|\le c$ and $y\equiv b\pmod m$ has $|y-b|\le m$, and let $\lambda'$ and
-$k'\ge0$ be integers with $m^2\lambda' = \lambda c+|H|b^2-2bs$ and $k' = n_1+\lambda'$. Then there is a signed difference
-set on $H$ with parameters $(|H|,k',\lambda')$.
-\end{result}
-
-\begin{remark}[proved in~\cite{mcfarland90}; see {\cite[\S3]{miller}}]\label{rem:descent}
-McFarland's descent holds for every $m$ with $n = m^2n_1$: if $a(h)\equiv b\pmod m$ for all $h$ and every value of $a$ lies
-within $m$ of $b$, then $(a-b)/m$ is a signed difference set on $H$ with $n_1$ in place of $n$. In
-Result~\ref{thm:descent} the congruence comes from Result~\ref{thm:turyn}, which is why $m$ is a power of a self-conjugate
-prime; the set the proof builds is $(a-b)/m$.
-\end{remark}
-
-\subsubsection*{Rigid images}
-
-When $n = q^2$ and every prime of $q$ is self-conjugate, Turyn's theorem makes the coset sums constant modulo $q$. Their
-moments then leave a single shape, constant except at one point, and the searches start from it.
-
-\begin{theorem}[rigidity; for $\lambda = 0$ cf.\ the remark after {\cite[Lemma~2.5]{agz}} and {\cite[Thms.~4.6, 4.10]{tan}}]\label{thm:rigid} % C54
-Let $a\colon H\to\mathbb{Z}$, $|H| = N\ge2$, have autocorrelation $q^2[g=0]+\mu$ with $q\neq0$ and be constant modulo $q$.
-Then $a = b + \varepsilon q[h_0]$ for some $b\in\mathbb{Z}$, $h_0\in H$ and $\varepsilon = \pm1$. In particular, if $D$ is a
-signed difference set with $n = q^2$, $q\ge1$, and $H$ a quotient with $|H|\ge2$ and $\gcd(|H|,q)=1$ such that every prime
-divisor of $q$ is self-conjugate modulo $\exp H$, then its coset sums on $H$ have this form, with $Nb+\varepsilon q = s$.
-\end{theorem}
-
-\begin{proof}
-Write $a = a_0 + qT$ with $T\colon H\to\mathbb{Z}$. Then $T$ has autocorrelation $[g=0]+\nu$, so with $\tau = \sum_h T(h)$
-and $S = \sum_h T(h)^2$ we get $\tau^2 = S + (N-1)\nu$ and $S = 1+\nu$, hence $NS = \tau^2+N-1$. Equivalently,
-\[
-  \sum_{\{h,h'\}}\bigl(T(h)-T(h')\bigr)^2 = NS - \tau^2 = N-1,
-\]
-the sum over unordered pairs. If $T$ takes at least two values, the pairs with $T(h)\neq T(h')$ number at least $N-1$, with
-equality only if one value is taken exactly once; each contributes at least~$1$. So $T$ is constant except at one point,
-where it differs by $\pm1$: $a = b+\varepsilon q[h_0]$. For a signed difference set, Result~\ref{thm:turyn} for each prime of
-$q$ and the Chinese remainder theorem make $a$ constant modulo $q$, and Result~\ref{lem:contraction} gives the
-autocorrelation.
-\end{proof}
-
-For $\lambda = 0$ this is the remark after~\cite[Lemma~2.5]{agz} and~\cite[Thms.~4.6, 4.10]{tan}; the form for every
-$\lambda$ is ours, and the proof above uses no characters. With a multiplier fixing a translate of the coset sums on a larger quotient $\tilde H\to H$
-(Corollary~\ref{thm:mcfarland}), the point $h_0$ is fixed by the multiplier, and a search over the vectors on $\tilde H$ whose
-fibre sums are $b+\varepsilon q[h_0]$ (Section~\ref{sec:method}) settles \lrows{RigidRows} cases.
-
-\subsection{Ma's lemma}\label{sec:ma}
-
-Turyn's congruence needs $p\nmid|H|$. Ma's lemma allows a cyclic factor $\mathbb{Z}_{p^j}$ in the quotient: when $p$ is
-self-conjugate modulo the exponent of the part prime to $p$, the coset sums are congruent modulo a power of $p$ along the
-subgroup $P$ of order $p$. So they vary little on each coset of $P$, and their sums over these cosets, the coset sums one
-level down, are divisible by $p$. The criteria of this subsection use this in turn: the bound $p^b\le 2c$; a divisibility of
-$\lambda c$ at the edge of the lemma, which is ours; further self-conjugate moduli; at $p = 2$ the halving of $D$ into two
-signed difference sets; and the divided contraction. An example shows that the cyclic factor is needed for the lemma in this
-form.
-
-\begin{result}[Ma's lemma~\cite{ma-thesis}; see {\cite[Result~2.7]{tan}}, {\cite[Thm.~4.2]{arasu-hollon}}]\label{thm:ma} % C21
-Let $D$ be a signed difference set on $G$, $p$ a prime with $p^{2b}\mid n$, and $H = \mathbb{Z}_{p^j}\times K$ a
-quotient of $G$ with fibres of size $c$, $j\ge1$, $p\nmid|K|$ and $p$ self-conjugate modulo $\exp K$ ($K$ may be
-trivial). Let $u$ generate the subgroup $P$ of order $p$ of $\mathbb{Z}_{p^j}$. Then the coset sums satisfy
-$a(h+u)\equiv a(h)\pmod{p^b}$ for all $h\in H$. Hence $p^b\le 2c$ if $n\neq0$.
-\end{result}
-
-The proof needs that in every commutative ring an element $x$ with $\Phi_{p^j}(x) = 0$ has $(x-1)^{\phi(p^j)}$ and $p$
-dividing each other, as $p$ and $(\zeta-1)^{\phi(p^j)}$ are associates in $\mathbb{Z}[\zeta_{p^j}]$; Lean proves this for all
-$p$ and $j$ (\lean{General.cyclo\_cert}), and with it the congruence (\lean{General.ma\_dvd\_contract\_sub}) and the bound
-(\lean{General.ma\_le}).
-
-\begin{remark}[proved in~{\cite[Lemma~5.2]{ma-thesis}}]\label{rem:ma-general}
-Ma's lemma states more: if the Sylow $p$-subgroup of $H$ is cyclic and $z\in\mathbb{Z}[H]$ has $\chi(z)\equiv0\pmod{p^b}$ for
-every $\chi\neq\chi_0$, then $z = p^bX_1+PX_2$ with $X_1,X_2\in\mathbb{Z}[H]$. Under the hypotheses of Result~\ref{thm:ma}
-the coset sums satisfy this by Turyn's result~\cite{turyn} (see~\cite[Result~2.3]{gordon-schmidt}), and the congruence is the part of this form that we use.
-\end{remark}
-
-For a difference set the coset sums lie in $[0,c]$ and the bound is $p^b\le c$; the box $[-c,c]$ gives $2c$
-(Section~\ref{sec:carryover}). The bound settles \zrows{Z24} cases.
-
-\subsubsection*{Ma at its edge}
-
-For $b\ge1$ the lemma has one more consequence.
-
-\begin{proposition}[Ma at its edge]\label{prop:maedge} % C33
-% Lean: General.ma_dvd_lam_mul (General/), IsSDS.dvd_lam_mul_of_ma
-Under the hypotheses of Result~\ref{thm:ma} let $b\ge1$ and $H\neq\mathbb{Z}_p$. Then $p\mid\lambda c$.
-\end{proposition}
-
-\begin{proof}
-Let $\bar a$ be the contraction of $D$ to $\bar H = H/P = \mathbb{Z}_{p^{j-1}}\times K$, with fibres of size $pc$. The fibre
-of $\bar h$ in $H$ is $h+P$, so $\bar a(\bar h) = \sum_{e\in P}a(h+e)\equiv p\,a(h)\equiv 0\pmod p$ by Result~\ref{thm:ma},
-as $b\ge1$. Since $H\neq\mathbb{Z}_p$, there is $g\neq0$ in $\bar H$, and $\sum_y\bar a(y)\bar a(y+g) = \lambda pc$
-by Result~\ref{lem:contraction}. The left side is divisible by $p^2$, so $p\mid\lambda c$.
-\end{proof}
-
-In particular, if the Sylow $p$-subgroup of $G$ is cyclic of order $p^j\ge p^2$ and $p^2\mid n$, then $p\mid\lambda$: take
-$H = \mathbb{Z}_{p^j}$ with $K$ trivial, so that $c = v/p^j$ is prime to $p$. The proposition is ours. Its argument is Ma's
-lemma followed by the passage to $G/P$ that Feng, Leung, Schmidt and Smith use for difference sets (the $G/P$ step
-of~\cite{flss}); there the coefficients $0$ and $1$ force $D = PZ$, which is impossible, and for signed difference sets we
-use the autocorrelation of the contraction instead. For weighing matrices ($\lambda = 0$) the conclusion is empty. The
-proposition settles \zrows{Z35} cases.
-
-\subsubsection*{A non-cyclic example}
-
-\begin{example}\label{ex:ma-noncyclic} % C110
-Let $D$ be the signed difference set with parameters $(9,8,-1)$ in $\mathbb{Z}_3^2$ with rows $(-1,-1,1)$,
-$(-1,-1,1)$, $(1,1,0)$ (\lean{Tests.sds981\_isSDS}). Here $n = 9$, and $\chi(D) = \pm3\omega^i$ for every $\chi\neq\chi_0$,
-with $\omega$ a primitive cube root of unity (\lean{Tests.MaNonCyclic.sds981\_chi}); so $3\mid\chi(D)$. Yet for every
-$u\neq0$ in $\mathbb{Z}_3^2$ some $h$ has $D(h+u)\not\equiv D(h)\pmod 3$
-(\lean{Tests.MaNonCyclic.sds981\_ma\_noncyclic\_fails}): the conclusion of Result~\ref{thm:ma} with $p = 3$, $b = 1$ and
-$H = G = \mathbb{Z}_3^2$ in place of $\mathbb{Z}_{p^j}\times K$ fails for each of the four subgroups $P$ of order $3$. In
-fact every coset of each $P$ carries two values of $D$ that are not congruent modulo $3$
-(\lean{Tests.MaNonCyclic.sds981\_not\_modEq\_on\_coset}); Figure~\ref{fig:ma-noncyclic}(a) shows this for
-$P = \langle(1,1)\rangle$.
-\end{example}
-
-\begin{remark}[the cyclic factor]\label{rem:ma-noncyclic}
-By Example~\ref{ex:ma-noncyclic}, the conclusion of Result~\ref{thm:ma}, with a single subgroup $P$ of order $p$, does not
-extend to a non-cyclic $p$-group in place of $\mathbb{Z}_{p^j}$; Ma's lemma is stated for a cyclic Sylow
-$p$-subgroup~\cite[Lemma~5.2]{ma-thesis}, \cite[Result~2.7]{tan}. Nor does the form of Remark~\ref{rem:ma-general} extend:
-$D = 3X_1+PX_2$ would make $D$ constant on the cosets of $P$, since $|D(x)-D(y)|\le 2$, and then $\chi(D) = 0$ for the
-characters nontrivial on $P$. In general, applying Result~\ref{thm:ma} with the whole Sylow $p$-subgroup $S$ in place of
-$\mathbb{Z}_{p^j}$ would rule out every case with $p^b > 2v/(|S|\,|K|)$, among them \noLossExists{} cases that have a set (a
-count over the table; computed, not checked in Lean).
-
-The example contradicts no published theorem. For non-cyclic $S$, Ma and Schmidt~\cite[Lemma~3.2]{ma-schmidt}
-(see~\cite[Lemma~4.2]{schmidt-jaco}) prove the following: if a set $D\ge0$ has $\chi(D)\equiv0$ modulo $|S|/\exp S$ for every
-$\chi\neq\chi_0$, then $D$ is a sum $\sum_{U\in R}UX_U+KY$ over a family $R$ of subgroups. Our example, although signed, has
-such a form (\lean{Tests.MaNonCyclic.sds981\_eq\_subgroup\_sum}):
-\[
-  D = \langle(0,1)\rangle\,[(2,0)] + \langle(1,0)\rangle\,[(0,2)] - \langle(1,1)\rangle\,[(2,2)] - \langle(1,2)\rangle\,[(2,2)] .
-\]
-So it rules out only the single-subgroup form. Whether the form of Ma and Schmidt, or the exponent bounds built on it, hold
-for signed difference sets is open: their proofs use $D\ge0$ (Section~\ref{sec:carryover}).
-\end{remark}
-
-\input{figures/ma-noncyclic}
-
-\subsubsection*{Further self-conjugate moduli}
-
-Results~\ref{thm:turyn} and~\ref{thm:ma} combine over coprime moduli.
-
-\begin{result}[Ma's lemma with self-conjugate moduli; Turyn~{\cite[Thm.~6, Lemma~5]{turyn}}]\label{cor:macomb} % C29
-Under the hypotheses of Result~\ref{thm:ma} (so $p\nmid|K|$) let $n\neq0$, and let $q_1,\dots,q_\ell$ be distinct
-primes not dividing $|H|$, each self-conjugate modulo $\exp H$, with $q_i^{2j_i}\mid n$. Then $p^b\prod_iq_i^{j_i}\le 2c$.
-\end{result}
-
-Indeed, by Result~\ref{thm:ma}, $p^b$ divides $a(h+u)-a(h)$, and by Result~\ref{thm:turyn} so does every $q_i^{j_i}$. As
-$|a(h+u)-a(h)|\le 2c$, a product larger than $2c$ makes $a$ constant on the cosets of $P$; then $\chi(a) = 0$ for every
-character $\chi$ nontrivial on $P$, against $|\chi(a)|^2 = n\neq0$.
-This is the argument that excludes $\mathrm{CW}(195,100)$ (Theorem~\ref{thm:cw195}); it settles \zrows{Z48} cases.
-
-\subsubsection*{Halving}
-
-When Ma's lemma applies to $G$ itself with $p = 2$ and $b = 1$, it gives $D(x+h)\equiv D(x)\pmod 2$ for the element $h$ of
-order $2$. The contraction along $h$ then takes only the values $0$ and $\pm2$, and half of it is a signed difference set on
-$G/\langle h\rangle$, with smaller parameters.
-
-\begin{theorem}[halving; signed form of the splitting of a circulant weighing matrix, cf.\ Arasu~{\cite[Thm.~4]{arasu98}}, Schmidt and Smith~{\cite[proof of Lemma~6.2]{schmidt-smith}}, {\cite[proof of Thm.~4.22]{tan}}]\label{thm:halving} % C26, C37, C74
-Let $D$ be a signed difference set on $G$ with parameters $(v,k,\lambda)$, and $h\in G$ of order $2$ with
-$D(x+h)\equiv D(x)\pmod 2$ for all $x$. Let $k'\ge0$ and $\lambda'$ be integers with $4k' = k+\lambda$ and
-$2\lambda' = \lambda$. Then $G/\langle h\rangle$ has a signed difference set with parameters $(v/2,k',\lambda')$.
-
-If $G = \mathbb{Z}_2\times K$ with $|K|$ odd, $4\mid n$ and $2$ self-conjugate modulo $\exp K$, and $k''\ge0$ is an integer with
-$4k'' = k-\lambda$, then there are signed difference sets $Z$ with parameters $(v/2,k',\lambda')$ and $T$ with parameters
-$(v/2,k'',0)$ on $K$, with disjoint supports, such that $D(0,y) = Z(y)+T(y)$ and $D(1,y) = Z(y)-T(y)$ for all $y\in K$.
-\end{theorem}
-
-\begin{proof}
-Let $\bar a$ be the contraction of $D$ to $G/\langle h\rangle$. The fibre of $y$ is $\{x,x+h\}$, and $D(x)+D(x+h)$ is even,
-so $Z = \bar a/2$ is integral with $|Z|\le1$. Result~\ref{lem:contraction} for $\bar a$ (fibres of size $2$) gives
-$\sum\bar a^2 = k+\lambda$ and autocorrelation $2\lambda$; dividing by $4$, $Z$ has $k'$ nonzero values and autocorrelation
-$\lambda'$ off $0$. If $G = \mathbb{Z}_2\times K$, Result~\ref{thm:ma} with $p = 2$, $b = 1$ and $H = G$ gives the parity
-condition for $h = (1,0)$. Put $T(y) = (D(0,y)-D(1,y))/2$; then $Z\pm T\in\{0,\pm1\}$ forces one of $Z(y)$, $T(y)$ to vanish.
-Finally $2T$ is the contraction of $D$ to $K$ twisted by the character $\chi$ of order $2$ of $\mathbb{Z}_2$; expanding its
-autocorrelation, the terms with $\lambda$ carry the factor $\sum_{e\in\mathbb{Z}_2}\chi(e) = 0$, so $2T$ has autocorrelation
-$n[g=0]$ and $T$ has autocorrelation $(n/4)[g=0]$.
-\end{proof}
-
-\begin{remark}\label{rem:halving}
-Theorem~\ref{thm:halving} takes the integers $k'$, $\lambda'$ and $k''$ as hypotheses; they always exist. For every $h$ of
-order $2$, $\lambda = \sum_xD(x)D(x+h)$ is even, since the terms at $x$ and at $x+h$ are equal; this needs no parity
-hypothesis. Under the parity hypothesis $(D(x)+D(x+h))^2$ is $0$ or $4$, takes the same value at $x$ and at $x+h$, and sums
-to $2(k+\lambda)$; so $4\mid k+\lambda$ and $k+\lambda\ge0$ (\lean{IsSDS.exists\_halving\_params}). In the second part
-$4\mid k-\lambda$ is the hypothesis $4\mid n$ and not a conclusion, and $k''\ge0$ because $\lambda\le k$:
-$\sum_x(D(x)-D(x+g))^2 = 2k-2\lambda$ for $g\neq0$ (\lean{exists\_halves\_params}).
-\end{remark}
-
-The sources split a circulant weighing matrix as $(1+[h])Z+(1-[h])T$; the signed form with $\lambda\neq0$ is ours.
-Figure~\ref{fig:halving} shows the split for a set with $\lambda\neq0$. A case
-dies when the halved case has no signed difference set, or when no pair $(Z,T)$ exists (Example~\ref{ex:n464} in Appendix~\ref{app:technical}). On a quotient
-with fibres of size $c>1$ halving is the case $p = 2$ of the divided contraction below. The converse construction, doubling,
-is Theorem~\ref{thm:doubling}. Together with the condition modulo $8$ (Corollary~\ref{cor:mod8}) the
-halving criteria settle
-$\zrows{Z29}+\zrows{Z37}+\zrows{Z40}+\zrows{Z69}+\zrows{Z32}$ cases.
-
-\input{figures/halving}
-
-\begin{example}\label{ex:halving}
-There is no signed difference set with parameters $(72,48,12)$ in $\mathbb{Z}_{72} = \mathbb{Z}_8\times\mathbb{Z}_9$. Here
-$n = 36$ and $2^3\equiv-1\pmod 9$, so Result~\ref{thm:ma} gives the parity condition for the element of order $2$, and
-Theorem~\ref{thm:halving} gives a signed difference set with parameters $(36,15,6)$ in $\mathbb{Z}_{36}$. For that set
-$n = 9$, and $3\equiv-1\pmod 4$, so Result~\ref{thm:ma} with $p = 3$, $b = 1$ and $c = 1$ would need $3\le2$. The case
-$(36,15,6)$ is not in the table, and no criterion of Table~\ref{tab:reach} excludes $(72,48,12)$ without the halving step.
-\end{example}
-
-\begin{corollary}[the condition modulo $8$]\label{cor:mod8} % C26
-Under the hypotheses of Result~\ref{thm:ma} with $p = 2$ (so $|K|$ odd) and $b\ge1$, $8$ divides $2s-(k+\lambda(2c-1))$.
 \end{corollary}
 
 \begin{proof}
-Let $\bar a$ be the contraction of $D$ to $H/P$, with fibres of size $2c$. By Result~\ref{thm:ma},
-$\bar a(\bar h) = a(h)+a(h+u)\equiv 2a(h)\equiv0\pmod 2$, so $Z = \bar a/2$ is integral, with $2\sum_yZ(y) = s$ and
-$4\sum_yZ(y)^2 = k+\lambda(2c-1)$ (Result~\ref{lem:contraction}). As $4Z(y)-4Z(y)^2 = -4Z(y)(Z(y)-1)\equiv0\pmod 8$,
-summing over $y$ gives $8\mid 2s-(k+\lambda(2c-1))$.
+Let $\chi\neq\chi_0$ be a character of $H$. Its order divides $\exp H$, so $p$ is self-conjugate modulo it, and
+$\chi(a)\overline{\chi(a)} = n\equiv0\pmod{p^{2j}}$ by Result~\ref{lem:contraction}. Hence $\chi(a)\equiv0\pmod{p^j}$
+by Result~\ref{res:turyn}, and Fourier inversion gives
+\[
+  N\,a(h) = s+\sum_{\chi\neq\chi_0}\chi(a)\,\overline{\chi(h)}\equiv s\pmod{p^j}\qquad\text{for all } h\in H .
+\]
+Since $p\nmid N$, the coset sums lie in one residue class modulo $p^j$.
 \end{proof}
 
-\subsubsection*{The divided contraction}
+For $j = 1$ the hypothesis $p^2\mid n$ can be weakened to $p\mid n$. Indeed, let $p^i\equiv-1\pmod{\exp H}$ with
+$i\ge1$, let $t = s/N$ in $\mathbb{F}_p$, and let $y = a-tH$ in $\mathbb{F}_p[H]$. Then $y^{p^i} = y^{(-1)}$ by the
+Frobenius map, and $yy^{(-1)} = 0$ because $p\mid n$ and $s^2 = n+\lambda cN$. So
+$y = y^{p^{2i}}$ is a multiple of $y^{p^i+1} = yy^{(-1)} = 0$.
 
-When Ma's lemma applies with $b\ge1$, the contraction one level down, to $H/P$, is divisible by $p$. Its quotient by $p$ is
-again a vector with known moments, and the tests ask whether such a vector exists.
+For distinct primes $p_1,\dots,p_\ell$ that satisfy the hypotheses of Corollary~\ref{thm:turyn} with
+$p_i^{2j_i}\mid n$, the congruences combine to one modulo $\prod_ip_i^{j_i}$, as in Turyn's
+work~\cite[Lemma~3, Thm.~6]{turyn}.
+
+\paragraph{The interval bound.}
+Coset sums that are congruent modulo $q$ and lie in $[-c,c]$ have a bounded second moment.
+
+\begin{lemma}[interval bound]\label{prop:box} % C14
+Let $D$ be a signed difference set with parameters $(v,k,\lambda)$ and $n\neq0$, and let $a$ be its contraction to a
+quotient $H$ of order $N$ with fibres of size $c$. Suppose that the coset sums are congruent modulo an integer
+$q\ge1$, and let $t_0$ be their common residue, $0\le t_0<q$. Then
+\[
+  S_1 = \frac{s-Nt_0}{q}\qquad\text{and}\qquad S_2 = \frac{k+\lambda(c-1)-2t_0s+Nt_0^2}{q^2}
+\]
+are integers, and
+\[
+  S_2\le(\ell_-+\ell_+)\,S_1-N\ell_-\ell_+ ,\qquad
+  \ell_- = -\lfloor(c+t_0)/q\rfloor,\quad \ell_+ = \lfloor(c-t_0)/q\rfloor .
+\]
+\end{lemma}
+
+\begin{proof}
+Write $a(h) = t_0+q\,y(h)$. By Result~\ref{lem:contraction}, $\sum_ha(h) = s$ and
+$\sum_ha(h)^2 = n+\lambda c = k+\lambda(c-1)$, so $S_1 = \sum_hy(h)$ and $S_2 = \sum_hy(h)^2$. Since $|a(h)|\le c$,
+every $y(h)$ lies in $[\ell_-,\ell_+]$, so
+\[
+  \bigl(y(h)-\ell_-\bigr)\bigl(\ell_+-y(h)\bigr)\ge0 ,
+\]
+and summing over $h$ gives the inequality.
+\end{proof}
+
+By Corollary~\ref{thm:turyn} the lemma applies with $q = p^j$, and with $q = \prod_ip_i^{j_i}$ for several primes. The
+inequality is the variance bound of Bhatia and Davis~\cite{bhatia-davis} for the numbers $y(h)$. It is a test without
+a search: if no sign of $s$ and no residue $t_0$ make $S_1$ and $S_2$ integers that satisfy it, then no signed
+difference set exists.
+
+\paragraph{Character values.}
+If $n = m^2$ and every prime divisor of $m$ is self-conjugate, the character values are known up to a sign and a
+root of unity.
+
+\begin{result}[Kronecker; see {\cite[Result~2.3]{tan}}]\label{res:selfconjvalue}
+An algebraic integer all of whose conjugates have absolute value $1$ is a root of unity.
+\end{result}
+
+\begin{corollary}[character values]\label{thm:selfconjvalue} % C58
+Let $D$ be a signed difference set in $G$ with $n = m^2$, $m\ge1$, let $a$ be its contraction to a quotient $Q$, and
+let $\psi\colon Q\to\mathbb{Z}_d$ be a surjective homomorphism with $d>1$ such that every prime divisor of $m$ is
+self-conjugate modulo $d$. Then there are $\varepsilon\in\{\pm1\}$ and $i\in\mathbb{Z}_d$ such that
+\[
+  \chi(a) = \varepsilon\,m\,\zeta^i
+\]
+for every primitive $d$-th root of unity $\zeta$ and the character $\chi = \zeta^{\psi(\cdot)}$ of $Q$.
+\end{corollary}
+
+\begin{proof}
+Fix $\zeta$. The character $\chi$ has order $d$ and $\chi(a)\overline{\chi(a)} = m^2$, so Result~\ref{res:turyn},
+applied to the prime powers that divide $m$ exactly, shows that $m$ divides $\chi(a)$ in $\mathbb{Z}[\zeta]$. The
+conjugates of $\chi(a)/m$ are its values for the other primitive $d$-th roots of unity, and all have absolute value
+$1$. By Result~\ref{res:selfconjvalue}, $\chi(a)/m$ is a root of unity in $\mathbb{Q}(\zeta)$, that is,
+$\varepsilon\zeta^i$, and the automorphism $\zeta\mapsto\zeta^t$ gives the same $\varepsilon$ and $i$ for $\zeta^t$.
+\end{proof}
+
+\paragraph{Descent.}
+If the coset sums are congruent to $b$ modulo $m$ and stay within $m$ of $b$, then $a-bH$ can be divided by $m$.
+
+\begin{result}[McFarland~\cite{mcfarland90}; see {\cite[\S3]{miller}}]\label{res:descent}
+Let $H$ and $K$ be abelian groups of relatively prime orders such that $|H|$ is even and every prime divisor of $|K|$
+is self-conjugate modulo $\exp H$. If there is a Hadamard difference set in $H\times K$, then there is one in $H$.
+More generally, if $D$ is a difference set in $H\times K$ whose image under the projection
+$\mathbb{Z}[H\times K]\to\mathbb{Z}[H]$ is $\alpha E+\beta(H-E)$ for a subset $E$ of $H$ and integers $\alpha,\beta$,
+then $E$ is a difference set in $H$.
+\end{result}
+
+For signed difference sets we use the second statement in the following form, in which $E$ has coefficients in
+$\{0,\pm1\}$ and the congruence comes from Corollary~\ref{thm:turyn}.
+
+\begin{corollary}[descent]\label{thm:descent} % C94
+Let $a$ be the contraction of a signed difference set with parameters $(v,k,\lambda)$ to a quotient $H\neq0$ with fibres
+of size $c$, let $q$ be a prime with $q\nmid|H|$ that is self-conjugate modulo $\exp H$, and let $m = q^j$ with
+$n = m^2n_1$. Let $b$ be an integer with $m\mid s-|H|b$ such that every integer $y$ with $|y|\le c$ and
+$y\equiv b\pmod m$ satisfies $|y-b|\le m$, and let $\lambda'$ and $k'\ge0$ be integers with
+\[
+  m^2\lambda' = \lambda c+|H|b^2-2bs,\qquad k' = n_1+\lambda' .
+\]
+Then there is a signed difference set in $H$ with parameters $(|H|,k',\lambda')$.
+\end{corollary}
+
+\begin{proof}
+By the proof of Corollary~\ref{thm:turyn}, $|H|\,a(h)\equiv s\equiv|H|b\pmod m$, so $a(h)\equiv b\pmod m$ for all $h$,
+and $E = (a-bH)/m$ has coefficients in $\{0,\pm1\}$ by the condition on $b$. Since $aH = sH$,
+\[
+  m^2EE^{(-1)} = (a-bH)(a-bH)^{(-1)} = n+\bigl(\lambda c-2bs+|H|b^2\bigr)H = m^2\bigl(n_1+\lambda'H\bigr),
+\]
+so $E$ is a signed difference set with parameters $(|H|,k',\lambda')$.
+\end{proof}
+
+\paragraph{Rigidity at $n = q^2$.}
+When $n = q^2$ and the coset sums are congruent modulo $q$, their moments leave a single shape.
+
+\begin{theorem}[rigidity]\label{thm:rigid} % C54
+Let $H$ be a finite abelian group of order $N\ge2$, and let $a\in\mathbb{Z}[H]$ satisfy $aa^{(-1)} = q^2+\mu H$ with
+integers $q\neq0$ and $\mu$. If all coefficients of $a$ are congruent modulo $q$, then
+\[
+  a = bH+\varepsilon q\,[h_0]
+\]
+for some $b\in\mathbb{Z}$, $h_0\in H$ and $\varepsilon\in\{\pm1\}$. In particular, if $D$ is a signed difference set
+with $n = q^2$, $q\ge1$, and $H$ is a quotient of $G$ with $|H|\ge2$ and $\gcd(|H|,q) = 1$ such that every prime
+divisor of $q$ is self-conjugate modulo $\exp H$, then the contraction of $D$ to $H$ has this form, with
+$Nb+\varepsilon q = s$.
+\end{theorem}
+
+\begin{proof}
+Write $a = a_0H+qT$ with $a_0\in\mathbb{Z}$ and $T\in\mathbb{Z}[H]$. Since $aH$ is a multiple of $H$,
+\[
+  q^2\,TT^{(-1)} = (a-a_0H)(a-a_0H)^{(-1)} = q^2+\mu'H
+\]
+for an integer $\mu'$, so $TT^{(-1)} = 1+\nu H$ with $\nu = \mu'/q^2$. Let $\tau = \sum_hT(h)$ and
+$S = \sum_hT(h)^2$. The coefficient of $[0]$ gives $S = 1+\nu$ and the trivial character gives $\tau^2 = 1+\nu N$, so
+\[
+  \sum_{\{h,h'\}}\bigl(T(h)-T(h')\bigr)^2 = NS-\tau^2 = N-1 ,
+\]
+the sum over the unordered pairs. Hence $T$ is not constant. The pairs with $T(h)\neq T(h')$ number at least $N-1$,
+with equality only if one value is taken exactly once, and each contributes at least $1$. So $T$ is constant except
+at one point $h_0$, where it differs by $\pm1$, and $a = bH+\varepsilon q[h_0]$.
+
+For a signed difference set, Corollary~\ref{thm:turyn} for each prime divisor of $q$ and the Chinese remainder theorem
+make the coset sums congruent modulo $q$, and Result~\ref{lem:contraction} gives $aa^{(-1)} = q^2+\lambda cH$ and the
+coefficient sum $s$.
+\end{proof}
+
+For $\lambda = 0$ compare the remark after~\cite[Lemma~2.5]{agz} and~\cite[Thms.~4.6, 4.10]{tan}. If multipliers fix a
+translate of the contraction to a larger quotient $\tilde H\to H$ (Corollaries~\ref{thm:mcfarland}
+and~\ref{thm:contracted}), they fix the point
+$h_0$ of its image, and the contraction to $\tilde H$ is searched for among the elements with fibre sums
+$bH+\varepsilon q[h_0]$ (Appendix~\ref{app:searches}).
+
+\subsection{Ma's lemma}\label{sec:ma}
+
+Turyn's congruence needs $p\nmid|H|$. Ma's lemma allows a cyclic Sylow $p$-subgroup, and gives a congruence along the
+subgroup of order $p$.
+
+\begin{result}[Ma~\cite{ma-thesis}; see {\cite[Result~2.7]{tan}}, {\cite[Cor.~1.2.14]{pott}}]\label{res:ma}
+Let $p$ be a prime and $H$ a finite abelian group with a cyclic Sylow $p$-subgroup. If $z\in\mathbb{Z}[H]$ satisfies
+$\chi(z)\equiv0\pmod{p^b}$ for all nontrivial characters $\chi$ of $H$, then
+\[
+  z = p^bX_1+PX_2
+\]
+for some $X_1,X_2\in\mathbb{Z}[H]$, where $P$ is the unique subgroup of order $p$ of $H$.
+\end{result}
+
+\begin{corollary}[Ma's lemma for coset sums]\label{thm:ma} % C21
+Let $D$ be a signed difference set in $G$, $p$ a prime with $p^{2b}\mid n$, and $H = \mathbb{Z}_{p^j}\times K$ a
+quotient of $G$ with fibres of size $c$, where $j\ge1$, $p\nmid|K|$ and $p$ is self-conjugate modulo $\exp K$ ($K$ may
+be trivial). Let $u$ generate the subgroup $P$ of order $p$ of $H$. Then the coset sums on $H$ satisfy
+\[
+  a(h+u)\equiv a(h)\pmod{p^b}\qquad\text{for all } h\in H ,
+\]
+and $p^b\le2c$ if $n\neq0$.
+\end{corollary}
+
+\begin{proof}
+Every character $\chi\neq\chi_0$ of $H$ has order $p^ew'$ with $w'\mid\exp K$, so $p$ is self-conjugate modulo it,
+and $\chi(a)\overline{\chi(a)} = n\equiv0\pmod{p^{2b}}$. Hence $\chi(a)\equiv0\pmod{p^b}$ by Result~\ref{res:turyn}, and
+$a = p^bX_1+PX_2$ by Result~\ref{res:ma}. The coefficients of $PX_2$ are constant on the cosets of $P$, which gives
+the congruence. If $p^b>2c$, then $|a(h+u)-a(h)|\le2c$ makes $a$ constant on the cosets of $P$, so $\chi(a) = 0$ for
+every character $\chi$ that is nontrivial on $P$, against $|\chi(a)|^2 = n\neq0$.
+\end{proof}
+
+For a difference set the coset sums lie in $[0,c]$, and the bound is $p^b\le c$.
+
+\paragraph{Several self-conjugate primes.}
+Corollaries~\ref{thm:turyn} and~\ref{thm:ma} combine over coprime moduli.
+
+\begin{proposition}[several self-conjugate primes; see Turyn~{\cite[Thm.~6, Lemma~5]{turyn}}]\label{cor:macomb} % C29
+Let $D$ be a signed difference set in $G$ with $n\neq0$, $p$ a prime with $p^{2b}\mid n$, and
+$H = \mathbb{Z}_{p^j}\times K$ a quotient of $G$ with fibres of size $c$, where $j\ge1$, $p\nmid|K|$ and $p$ is
+self-conjugate modulo $\exp K$. Let $q_1,\dots,q_\ell$ be distinct primes not dividing $|H|$, each self-conjugate
+modulo $\exp H$, with $q_i^{2j_i}\mid n$. Then
+\[
+  p^b\prod_iq_i^{j_i}\le2c .
+\]
+\end{proposition}
+
+\begin{proof}
+Let $u$ generate the subgroup $P$ of order $p$ of $H$. By Corollary~\ref{thm:ma}, $p^b$ divides $a(h+u)-a(h)$, and by
+Corollary~\ref{thm:turyn} so does every $q_i^{j_i}$. As $|a(h+u)-a(h)|\le2c$, a product larger than $2c$ makes $a$
+constant on the cosets of $P$. Then $\chi(a) = 0$ for every character $\chi$ that is nontrivial on $P$, against
+$|\chi(a)|^2 = n\neq0$.
+\end{proof}
+
+\begin{theorem}[a circulant weighing matrix]\label{thm:cw195} % C31
+There is no circulant weighing matrix $\mathrm{CW}(195,100)$, that is, no signed difference set with parameters
+$(195,100,0)$ in $\mathbb{Z}_{195}$.
+\end{theorem}
+
+\begin{proof}
+Here $n = 100$, and $H = \mathbb{Z}_5\times\mathbb{Z}_{13}$ is a quotient of $\mathbb{Z}_{195}$ with fibres of size
+$3$. As $5^2\equiv-1\pmod{13}$ and $2^6\equiv-1\pmod{65}$, Proposition~\ref{cor:macomb} applies with $p = 5$, $b = 1$
+and $q_1 = 2$, $j_1 = 1$, and gives $10\le6$.
+\end{proof}
+
+Arasu, Gordon and Zhang list $\mathrm{CW}(195,100)$ as open~\cite[Table~10]{agz}. The theorem also follows from the
+nonexistence of a $\mathrm{CW}(65,25)$~\cite[Thm.~4]{arasu98}: by Corollary~\ref{thm:descent} with $m = 2$ and $b = 0$,
+half of the contraction of a $\mathrm{CW}(195,100)$ to $\mathbb{Z}_{65}$ would be one.
+
+\paragraph{The divided contraction.}
+When Corollary~\ref{thm:ma} applies with $b\ge1$, the contraction to $H/P$ is divisible by $p$, and its quotient by
+$p$ has known moments.
 
 \begin{proposition}[the divided contraction]\label{prop:divided} % C28, C34, C36, C38, C39
-Under the hypotheses of Result~\ref{thm:ma} (so $p\nmid|K|$) with $b\ge1$, let $\bar a$ be the contraction of $D$ to
-$\bar H = H/P = \mathbb{Z}_{p^{j-1}}\times K$, with fibres of size $pc$.
+Let $D$ be a signed difference set in $G$ with parameters $(v,k,\lambda)$, $p$ a prime with $p^{2b}\mid n$, $b\ge1$,
+and $H = \mathbb{Z}_{p^j}\times K$ a quotient of $G$ with fibres of size $c$, where $j\ge1$, $p\nmid|K|$ and $p$ is
+self-conjugate modulo $\exp K$. Let $P$ be the subgroup of order $p$ of $H$, and let $\bar a$ be the contraction of
+$D$ to $\bar H = H/P\cong\mathbb{Z}_{p^{j-1}}\times K$, with fibres of size $pc$.
 \begin{enumerate}
-\item For $h\in H$ with image $\bar h$, $\bar a(\bar h)\equiv p\,a(h)\pmod{p^b}$. So $p$ divides $\bar a$, and
-  $Z = \bar a/p$ satisfies
+\item[(a)] For $h\in H$ with image $\bar h\in\bar H$ we have $\bar a(\bar h)\equiv p\,a(h)\pmod{p^b}$. So
+  $Z = \bar a/p$ lies in $\mathbb{Z}[\bar H]$, and
   \[
-    |Z|\le c,\quad p\sum_yZ(y) = s,\quad p^2\sum_yZ(y)^2 = k+\lambda(pc-1),\quad
-    p^2\sum_yZ(y)Z(y+g) = \lambda pc\ (g\neq0),
+    p^2ZZ^{(-1)} = n+\lambda pc\,\bar H,\qquad p\sum_yZ(y) = s,\qquad |Z(y)|\le c\ \text{ for all } y\in\bar H,
   \]
-  $p\sum_y|Z(y)|\le k$ and $k-p\sum_y|Z(y)|$ even.
-\item If $b\ge2$ and $j\ge2$, then there is a function $Z_2$ on
-  $\mathbb{Z}_{p^{j-2}}\times K$ that satisfies the relations of part~1 with $p^2$ in place of $p$.
-\item If $q_1,\dots,q_\ell\neq p$ are distinct primes not dividing $|\bar H|$, each self-conjugate modulo $\exp\bar H$, with
-  $q_i^{2j_i}\mid n$, then $Z$ is constant modulo $\prod_iq_i^{j_i}$.
+  while $p\sum_y|Z(y)|\le k$ and $k-p\sum_y|Z(y)|$ is even.
+\item[(b)] If $b\ge2$ and $j\ge2$, then there is an element $Z_2$ of $\mathbb{Z}[\mathbb{Z}_{p^{j-2}}\times K]$ that
+  satisfies the relations of~(a) with $p^2$ in place of $p$.
+\item[(c)] If $q_1,\dots,q_\ell\neq p$ are distinct primes not dividing $|\bar H|$, each self-conjugate modulo
+  $\exp\bar H$, with $q_i^{2j_i}\mid n$, then all coefficients of $Z$ are congruent modulo $\prod_iq_i^{j_i}$.
 \end{enumerate}
 \end{proposition}
 
 \begin{proof}
-The fibre of $\bar h$ in $H$ is $h+P$, so $\bar a(\bar h) = \sum_{e\in P}a(h+e)\equiv p\,a(h)\pmod{p^b}$ by
-Result~\ref{thm:ma}. The relations are those of Result~\ref{lem:contraction} for $\bar a$, divided by $p$ and $p^2$. For
-part~2, $\bar H$ is again a quotient as in Result~\ref{thm:ma}; applying part~1 twice, the contraction two levels down is
-$\equiv p^2a(h)\pmod{p^b}$, hence divisible by $p^2$; $Z_2$ is its quotient by $p^2$. Part~3 is Result~\ref{thm:turyn} on $\bar H$ for $\bar a = pZ$, as $q_i\neq p$.
+The fibre of $\bar h$ in $H$ is $h+P$, so by Corollary~\ref{thm:ma}
+\[
+  \bar a(\bar h) = \sum_{e\in P}a(h+e)\equiv p\,a(h)\pmod{p^b} .
+\]
+As $b\ge1$, $p$ divides $\bar a$, and the relations are those of Result~\ref{lem:contraction} for $\bar a$, divided
+by $p$ and $p^2$. For~(b), $\bar H$ is again a quotient as in Corollary~\ref{thm:ma}. Applying~(a) twice, the
+contraction two levels down is congruent to $p^2a(h)$ modulo $p^b$, hence divisible by $p^2$, and $Z_2$ is its quotient
+by $p^2$. Part~(c) is Corollary~\ref{thm:turyn} on $\bar H$ for $\bar a = pZ$, as $q_i\neq p$.
 \end{proof}
-% Lean: p sum Z = s is stated as p^2 (sum Z)^2 = k + lam (v - 1) (DividedDemands.sum); part 2 states the existence of Z_2.
 
-The division is the layered form of Ma's lemma by Ma and Schmidt~\cite[Lemma~2.3]{ma-schmidt-jcta} and the repeated descent
-of Arasu and Ma~\cite[Prop.~2.3, Thm.~3.11]{arasu-ma01}; for $p = 2$ and $c = 1$ it is Arasu's reduction
-theorem~\cite[Thm.~4]{arasu98}. The signed form with general $c$ and $\lambda$, the congruence between the two levels and
-the tests are ours. A case dies when no integer vector on $\bar H$ meets part~1 (or parts~2,~3), which a search decides, or
-already when no multiset of values has the right size, sum, square sum and absolute sum
-(Section~\ref{sec:method}); these tests settle $\zrows{Z39}+\zrows{Z42}+\zrows{Z43}+\zrows{Z63}$ cases.
+For difference sets and weighing matrices the division is the layered form of Ma's lemma by Ma and
+Schmidt~\cite[Lemma~2.3]{ma-schmidt-jcta} and the repeated descent of Arasu and
+Ma~\cite[Prop.~2.3, Thm.~3.11]{arasu-ma01}; for $p = 2$ and $c = 1$ it is Arasu's reduction
+theorem~\cite[Thm.~4]{arasu98}. The parameters are excluded when no element $Z$ of $\mathbb{Z}[\bar H]$ satisfies the
+relations, which a search decides (Appendix~\ref{app:searches}), or already when no multiset of $|\bar H|$ integers
+has the required sum, square sum and absolute sum. Two consequences need no search.
+
+\begin{proposition}[the divisibility $p\mid\lambda c$]\label{prop:maedge} % C33
+Let $D$ be a signed difference set in $G$ with parameters $(v,k,\lambda)$, $p$ a prime with $p^{2b}\mid n$, $b\ge1$,
+and $H = \mathbb{Z}_{p^j}\times K$ a quotient of $G$ with fibres of size $c$, where $j\ge1$, $p\nmid|K|$ and $p$ is
+self-conjugate modulo $\exp K$. If $H\neq\mathbb{Z}_p$, then $p\mid\lambda c$.
+\end{proposition}
+
+\begin{proof}
+In Proposition~\ref{prop:divided}(a) the group $\bar H$ has an element $g\neq0$, and the coefficient of $[g]$ in
+$p^2ZZ^{(-1)} = n+\lambda pc\,\bar H$ is $\lambda pc$. So $p^2\mid\lambda pc$.
+\end{proof}
+
+In particular, if the Sylow $p$-subgroup of $G$ is cyclic of order $p^j\ge p^2$ and $p^2\mid n$, then $p\mid\lambda$:
+take $H = \mathbb{Z}_{p^j}$, for which $c$ is prime to $p$. For $\lambda = 0$ the proposition says nothing. Its
+argument, Ma's lemma followed by the passage to $H/P$ and the autocorrelation there, is that of Turyn's proof that an
+abelian Hadamard difference set of even order has no cyclic Sylow $2$-subgroup (\cite{turyn};
+see~\cite[Thm.~2.4.11]{pott}); see also~\cite[proof of Thm.~5.1, Rem.~5.2]{flss}.
+
+\begin{corollary}[the condition modulo $8$]\label{cor:mod8} % C26
+Let $D$ be a signed difference set in $G$ with parameters $(v,k,\lambda)$ and $4\mid n$, and let
+$H = \mathbb{Z}_{2^j}\times K$ be a quotient of $G$ with fibres of size $c$, where $j\ge1$, $|K|$ is odd and $2$ is
+self-conjugate modulo $\exp K$. Then $8$ divides $2s-(k+\lambda(2c-1))$.
+\end{corollary}
+
+\begin{proof}
+By Proposition~\ref{prop:divided}(a) with $p = 2$, the element $Z = \bar a/2$ is integral, with $2\sum_yZ(y) = s$ and
+$4\sum_yZ(y)^2 = n+2\lambda c = k+\lambda(2c-1)$. As
+\[
+  4Z(y)-4Z(y)^2 = -4Z(y)\bigl(Z(y)-1\bigr)\equiv0\pmod 8 ,
+\]
+summing over $y$ gives the claim.
+\end{proof}
+
+\paragraph{Halving.}
+For $p = 2$ and $H = G$ the divided contraction is itself a signed difference set, and so is the difference of the
+two halves of $D$.
+
+\begin{theorem}[halving]\label{thm:halving} % C26, C37, C74
+Let $D$ be a signed difference set in $G$ with parameters $(v,k,\lambda)$.
+\begin{enumerate}
+\item[(a)] Let $h\in G$ be an element of order $2$ with $D(x+h)\equiv D(x)\pmod 2$ for all $x\in G$. Then $\lambda$ is
+  even, $4$ divides $k+\lambda$, and $G/\langle h\rangle$ has a signed difference set with parameters
+  $(v/2,(k+\lambda)/4,\lambda/2)$.
+\item[(b)] Let $G = \mathbb{Z}_2\times K$ with $|K|$ odd, $4\mid n$ and $2$ self-conjugate modulo $\exp K$. Then~(a)
+  applies to $h = (1,0)$, and there are signed difference sets $Z$ with parameters $(v/2,(k+\lambda)/4,\lambda/2)$ and
+  $T$ with parameters $(v/2,n/4,0)$ in $K$, with disjoint supports, such that
+  \[
+    D(0,y) = Z(y)+T(y),\qquad D(1,y) = Z(y)-T(y)\qquad\text{for all } y\in K .
+  \]
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(a) Let $\bar a$ be the contraction of $D$ to $\bar G = G/\langle h\rangle$, whose fibres $\{x,x+h\}$ have size $2$.
+Its coefficients $D(x)+D(x+h)$ are even and at most $2$ in absolute value, so $Z = \bar a/2$ has coefficients in
+$\{0,\pm1\}$. By Result~\ref{lem:contraction},
+\[
+  4ZZ^{(-1)} = n+2\lambda\,\bar G ,
+\]
+so $Z$ has $(n+2\lambda)/4 = (k+\lambda)/4$ nonzero coefficients. Further $\lambda = \sum_xD(x)D(x+h)$ is even, since
+the terms at $x$ and at $x+h$ are equal. Hence $ZZ^{(-1)} = n/4+(\lambda/2)\bar G$, and $Z$ is a signed difference
+set with the stated parameters.
+
+(b) Corollary~\ref{thm:ma} with $p = 2$, $b = 1$ and $H = G$ gives the parity condition for $h = (1,0)$. Let
+$T(y) = (D(0,y)-D(1,y))/2$. Then $Z+T$ and $Z-T$ have coefficients in $\{0,\pm1\}$, so $Z(y) = 0$ or $T(y) = 0$ for
+every $y$. Let $\rho\colon\mathbb{Z}[G]\to\mathbb{Z}[K]$ be the ring homomorphism with $\rho([h]) = -1$ and
+$\rho([y]) = [y]$ for $y\in K$, as in the proof of Lemma~\ref{rem:fold}. Then $\rho(D) = 2T$ and $\rho(G) = 0$, so
+applying $\rho$ to $DD^{(-1)} = n+\lambda G$ gives $4TT^{(-1)} = n$.
+\end{proof}
+
+In the group ring, (b) reads $D = (1+[h])Z+(1-[h])T$. For circulant weighing matrices this splitting is due to
+Arasu~\cite[Thm.~4]{arasu98}; see also Schmidt and Smith~\cite[proof of Lemma~6.2]{schmidt-smith}
+and~\cite[proof of Thm.~4.22]{tan}. Figure~\ref{fig:halving} shows it for a set with $\lambda\neq0$. The converse
+construction is Theorem~\ref{thm:doubling}.
+
+\input{figures/halving}
+
+\begin{example}\label{ex:halving}
+There is no signed difference set with parameters $(72,48,12)$ in $\mathbb{Z}_{72} = \mathbb{Z}_8\times\mathbb{Z}_9$.
+Here $n = 36$ and $2^3\equiv-1\pmod 9$, so Corollary~\ref{thm:ma} gives the parity condition for the element of order
+$2$, and Theorem~\ref{thm:halving} gives a signed difference set with parameters $(36,15,6)$ in $\mathbb{Z}_{36}$. For
+that set $n = 9$ and $3\equiv-1\pmod 4$, so Corollary~\ref{thm:ma} with $p = 3$, $b = 1$ and $c = 1$ would give
+$3\le2$.
+\end{example}
+
+\paragraph{Non-constant cosets and the block structure at $n = p^{2a}$.}
+The cosets of $P$ on which the coset sums are not constant share a fixed total.
+
+\begin{lemma}[variation along $P$]\label{rem:defect}
+Let $p$ be a prime, $H = \mathbb{Z}_{p^j}\times K$ with $j\ge1$ and a finite abelian group $K$, and $P$ the subgroup
+of order $p$ of $\mathbb{Z}_{p^j}$. Let $a\in\mathbb{Z}[H]$ satisfy $aa^{(-1)} = n+\mu H$, and let
+$S(h) = \sum_{e\in P}a(h+e)$. Then
+\[
+  \sum_{h\in H}\bigl(p\,a(h)-S(h)\bigr)^2 = p(p-1)\,n .
+\]
+\end{lemma}
+
+\begin{proof}
+In $\mathbb{Z}[H]$ we have $pa-S = (p-P)a$, and $(p-P)(p-P)^{(-1)} = p(p-P)$ because $P^{(-1)} = P$ and
+$P^2 = pP$. Hence
+\[
+  (pa-S)(pa-S)^{(-1)} = p(p-P)(n+\mu H) = pn(p-P) ,
+\]
+as $PH = pH$. The coefficient of $[0]$ is $p(p-1)n$.
+\end{proof}
+
+Let $a$ be the contraction of a signed difference set as in Corollary~\ref{thm:ma}. On a coset $C$ of $P$ the terms
+of the lemma add up to $p\,\delta(C)$, where
+\[
+  \delta(C) = \sum_{\{x,y\}\subseteq C}\bigl(a(x)-a(y)\bigr)^2 ,\qquad\text{so that}\qquad \sum_C\delta(C) = (p-1)\,n .
+\]
+Every difference is a multiple of $p^b$, and if $a$ is not constant on $C$, then at least $p-1$ of the pairs differ.
+So $\delta(C)$ is $0$ or at least $(p-1)p^{2b}$, and $a$ is not constant on at most $n/p^{2b}$ cosets of $P$. For
+Hadamard difference sets the identity is due to Arasu, Davis and Jedwab~\cite{adj95}, who bound the number of these
+cosets from below with it; see~\cite[(2.21)--(2.23)]{pott}. For $\lambda = 0$, $c = 1$ and $n = p^{2r}$
+see~\cite[Thm.~3.1]{arasu-ma01}, and for the identity in another form~\cite[(4.2)--(4.3)]{he-wu}
+and~\cite[Lemma~5.2]{gordon}.
+
+\begin{theorem}[block structure at $n = p^{2a}$]\label{thm:block} % C57, C61
+Let $D$ be a signed difference set in $G$ with $n = p^{2a}$ for a prime $p$, and let $H = \mathbb{Z}_{p^j}\times K$
+be a quotient of $G$, where $j\ge1$, $p\nmid|K|$ and $p$ is self-conjugate modulo $\exp K$. Let $P$ be the subgroup of
+order $p$ of $H$, let $a$ be the contraction of $D$ to $H$, and let $S(h) = \sum_{e\in P}a(h+e)$. Then
+\[
+  p\,a-S = \eta\,p^a\,(P-p)\,[h_0]
+\]
+for some $h_0\in H$ and $\eta\in\{\pm1\}$.
+\end{theorem}
+
+So $pa-S$ is supported on the coset $h_0+P$, which lies in one fibre of $H\to K$, and there it is $\eta p^a$ except
+at $h_0$. We use this in Section~\ref{sec:lines}.
+
+\begin{proof}
+By Corollary~\ref{thm:ma} with $b = a$, the coset sums on a coset $h+P$ are congruent modulo $p^a$. Hence
+$p\,a(h)-S(h) = \sum_{e\in P}(a(h)-a(h+e))$ is divisible by $p^a$. Let $Z = (pa-S)/p^a$. Then $Z$ sums to $0$ on each
+coset of $P$, its coefficients on a coset are congruent modulo $p$, and
+\[
+  \sum_hZ(h)^2 = p(p-1)
+\]
+by Lemma~\ref{rem:defect}. Consider a coset on which $Z\neq0$. If its coefficients are not divisible by $p$, then all
+of them are nonzero, and their squares add up to at least $(p-1)+(p-1)^2 = p(p-1)$, with equality only for
+$\eta(1,\dots,1,-(p-1))$. If they are divisible by $p$, at least two of them are nonzero, and their squares add up to
+at least $2p^2$. So exactly one coset carries $Z$, in the stated form.
+\end{proof}
+
+\paragraph{Non-cyclic Sylow subgroups.}
+The cyclic factor in Corollary~\ref{thm:ma} cannot be replaced by a non-cyclic $p$-group.
+
+\begin{example}\label{ex:ma-noncyclic} % C110
+Let $D$ be the signed difference set with parameters $(9,8,-1)$ in $\mathbb{Z}_3^2$ whose coefficients $D(x_1,x_2)$
+form the rows $(-1,-1,1)$, $(-1,-1,1)$, $(1,1,0)$ for $x_1 = 0,1,2$. Here $n = 9$, and $\chi(D) = \pm3\omega^i$ for
+every $\chi\neq\chi_0$, with $\omega$ a primitive cube root of unity, so $3$ divides $\chi(D)$. But for each of the four
+subgroups $P$ of order $3$, every coset of $P$ contains two coefficients of $D$ that are not congruent modulo $3$
+(Figure~\ref{fig:ma-noncyclic}). So neither the congruence of Corollary~\ref{thm:ma} nor the decomposition of
+Result~\ref{res:ma} holds for any subgroup of order $3$. Instead,
+\[
+  D = \langle(0,1)\rangle[(2,0)]+\langle(1,0)\rangle[(0,2)]-\langle(1,1)\rangle[(2,2)]-\langle(1,2)\rangle[(2,2)] ,
+\]
+a sum over all four subgroups of order $3$. This is the form that the lemma of Ma and
+Schmidt~\cite[Lemma~3.2]{ma-schmidt} (see~\cite[Lemma~4.2]{schmidt-jaco}) gives for a non-cyclic Sylow $p$-subgroup.
+\end{example}
+
+The lemma of Ma and Schmidt is proved for elements with nonnegative coefficients, and we do not know whether its
+conclusion holds for signed difference sets (Section~\ref{sec:problems}).
+
+\input{figures/ma-noncyclic}
 
 \subsection{Characters of \texorpdfstring{$p$}{p}-group quotients}\label{sec:pgroup}
 
-On a quotient of order $p^t$ and exponent $p^J$ the character values of the contraction lie in $\mathbb{Z}[\zeta_{p^J}]$ and
-have absolute value squared $n$, so the factorization of $n$ in that ring restricts them. Fourier inversion,
-\eqref{eq:inversion} below, turns the restriction into a condition on $s$ or on the quotient: on quotients of exponent $2$,
-$4$ or $3$ a finite list of choices (Theorem~\ref{thm:smallexp}); at the ramified prime $p$ a congruence for $s$
-(Theorem~\ref{thm:sylow}); and on $\mathbb{Z}_3^r$, when $n$ is a prime $\equiv1\pmod 3$ times the square of a product of
-primes $\equiv2\pmod 3$, a bound on $r$ (Theorem~\ref{thm:cube}). No self-conjugacy is assumed. The tests use only the
-parameters and the quotient, with no search over coset sums. The three theorems are ours in the form stated; the classical
-results they extend are named after each.
-
-Let $a$ be the contraction of a signed difference set $D$ to a quotient $H$ of order $N$. For
-every character $\psi\neq1$ of $H$ we have $\psi(a)\overline{\psi(a)} = n$ (Result~\ref{lem:contraction}), and orthogonality
-gives
+On a quotient $H$ of order $p^t$ and exponent $p^J$ the character values of the contraction lie in
+$\mathbb{Z}[\zeta_{p^J}]$, and the factorization of $n$ in that ring restricts them. No self-conjugacy is assumed. For
+the contraction $a$ of $D$ to a quotient $H$ of order $N$, Result~\ref{lem:contraction} gives $|\chi(a)|^2 = n$ for
+every character $\chi\neq\chi_0$ of $H$, and Fourier inversion at $0$ gives
 \begin{equation}\label{eq:inversion}
-  N\,a(0) = \sum_\psi \psi(a) = s + \sum_{\psi\neq1}\psi(a).
+  N\,a(0) = s+\sum_{\chi\neq\chi_0}\chi(a) .
 \end{equation}
 
-\subsubsection*{Quotients of exponent $2$, $3$ and $4$}
-
-On quotients of exponent $2$, $3$ or $4$ the values $\psi(a)$ lie in $\mathbb{Z}$, $\mathbb{Z}[\omega]$ or $\mathbb{Z}[i]$,
-and \eqref{eq:inversion} becomes a congruence on finitely many choices.
+\paragraph{Quotients of exponent $2$, $3$ and $4$.}
+Here the values $\chi(a)$ lie in $\mathbb{Z}$, $\mathbb{Z}[\omega]$ or $\mathbb{Z}[i]$, with $\omega$ a primitive cube
+root of unity, and~\eqref{eq:inversion} leaves finitely many choices.
 
 \begin{theorem}[quotients of exponent $2$, $4$ and $3$]\label{thm:smallexp} % C17, C19, C20
-Let $D$ be a signed difference set and $H$ a quotient of $G$ of order $N$. Then $N$ divides one of the following numbers.
+Let $D$ be a signed difference set in $G$ and $H$ a quotient of $G$ of order $N$.
 \begin{enumerate}
-\item If $H\cong\mathbb{Z}_2^r$ with $r\ge1$ and $n = m^2$: a number $s+mT$ with $T$ odd and $|T|\le 2^r-1$.
-\item If $4H = 0$ and $n = m^2$ with $m\ge0$: a number $s + m\sum_{j=1}^{R-1}\varepsilon_j + 2\sum_{j=1}^{(N-R)/2}x_j$ with
-  $1\le R\le N$, $N-R$ even, $\varepsilon_j = \pm1$ and each $x_j$ an integer with $n-x_j^2$ a square.
-\item If $3H = 0$: a number $s + \sum_{j=1}^{(N-1)/2}(2A_j-B_j)$ with integers $A_j,B_j$ such that
+\item[(a)] If $H\cong\mathbb{Z}_2^r$ with $r\ge1$ and $n = m^2$, then $N$ divides $s+mT$ for some odd integer $T$
+  with $|T|\le2^r-1$.
+\item[(b)] If $4H = 0$ and $n = m^2$ with $m\ge0$, then $N$ divides
+  \[
+    s+m\sum_{j=1}^{R-1}\varepsilon_j+2\sum_{j=1}^{(N-R)/2}x_j
+  \]
+  for some $R$ with $1\le R\le N$ and $N-R$ even, some $\varepsilon_j\in\{\pm1\}$ and some integers $x_j$ such that
+  each $n-x_j^2$ is a square.
+\item[(c)] If $3H = 0$, then $N$ divides $s+\sum_{j=1}^{(N-1)/2}(2A_j-B_j)$ for some integers $A_j,B_j$ with
   $A_j^2-A_jB_j+B_j^2 = n$.
 \end{enumerate}
 \end{theorem}
 
 \begin{proof}
-In part~1 every $\psi(a)$ is an integer with $\psi(a)^2 = n$, so $\psi(a) = \pm m$; the $2^r-1$ signs sum to an odd $T$.
-In part~2, $\psi(a) = A+Bi$ with $A^2+B^2 = n$; a character with values $\pm1$ gives $\pm m$, and the others pair with their
-conjugates, $\psi(a)+\overline\psi(a) = 2A$; $R$ is the number of characters of $H$ with values in $\{\pm1\}$. In part~3,
-$\psi(a) = A+B\omega$ with norm $n$, no nontrivial character is real, and $\psi(a)+\overline\psi(a) = 2A-B$. Substitute
-into~\eqref{eq:inversion}.
+In each part the number is $N\,a(0)$, written by~\eqref{eq:inversion}. In~(a) every $\chi(a)$ is an integer with
+$\chi(a)^2 = n$, so $\chi(a) = \pm m$, and the $2^r-1$ signs add up to an odd $T$. In~(b) let $R$ be the number of
+characters of $H$ with values in $\{\pm1\}$. Such a character $\chi\neq\chi_0$ has $\chi(a) = \pm m$. The other
+characters pair off with their conjugates, and $\chi(a) = A+Bi$ with $A^2+B^2 = n$ gives
+$\chi(a)+\overline\chi(a) = 2A$. In~(c) no character $\chi\neq\chi_0$ is real, and $\chi(a) = A+B\omega$ with norm
+$A^2-AB+B^2 = n$ gives $\chi(a)+\overline\chi(a) = 2A-B$.
 \end{proof}
-% Lean: the three tests (not_hasSDS_of_realChars, GaussKills, EisKills) run over s' = s and -s and, in part 2, over every R.
 
-\begin{remark}[proved on paper]\label{rem:smallexp}
-The proof gives the number as $N\,a(0)$, and in part~1 it shows that $n$ is a square, which Lean takes as a hypothesis;
-in part~2, $R$ is the number of characters of $H$ with values in $\{\pm1\}$.
-\end{remark}
+Part~(a) with $r = 1$ is~\cite[Thm.~4.2]{he-wu}, for difference sets~\cite[Thm.~2]{turyn}. Part~(b) extends Turyn's
+inversion over the Gaussian integers~\cite[Lemma~8]{turyn} to every quotient with $4H = 0$, and for~(c)
+compare~\cite[Lemma~3]{turyn} and~\cite[Lemmas~4.35, 4.36]{lander}.
 
-A case dies when no choice gives a multiple of $N$. Part~1 with $r = 1$ is He and Wu's $\mathbb{Z}_2$-quotient
-obstruction~\cite[Thm.~4.2]{he-wu}, for difference sets Turyn~\cite[Thm.~2]{turyn}, and as far as divisibility is
-concerned it is contained in part~2 of Theorem~\ref{thm:sylow} below; part~2 extends Turyn's Gaussian
-inversion~\cite[Lemma~8]{turyn} to every quotient of exponent $4$; for part~3 the divisibility is
-Turyn~\cite[Lemma~3]{turyn} and~\cite[Lemmas~4.35, 4.36]{lander}. The three parts settle \zrows{Z17}, \zrows{Z18} and
-\zrows{Z19} cases. On $2$-groups with $n = 4^e$ the ramification at $2$ gives the slice profiles of
-Proposition~\ref{prop:sc2} in Appendix~\ref{app:technical}.
-
-\subsubsection*{Sylow divisibility}
+\paragraph{Sylow divisibility.}
+At the prime $p$, which is totally ramified in $\mathbb{Z}[\zeta_{p^J}]$, the equation $|\chi(a)|^2 = n$ bounds the
+valuation of every $\chi(a)$, and~\eqref{eq:inversion} carries the bound to $s$.
 
 \begin{theorem}[Sylow divisibility]\label{thm:sylow} % C22
-% Lean: General.sylow_odd_quot, General.exists_sq_of_two_quot, General.sylow_two_dvd_quot, General.sylow_two_not_dvd_quot (General/)
-Let $D$ be a signed difference set, $p$ a prime and $H$ a quotient of $G$ of order $p^t$.
+Let $D$ be a signed difference set in $G$, $p$ a prime and $H$ a quotient of $G$ of order $p^t$.
 \begin{enumerate}
-\item If $p$ is odd and $p^e\mid n$, then $p^{\min(t,\lceil e/2\rceil)}\mid s$.
-\item If $p = 2$ and $t\ge1$, then $n = m^2$ for an integer $m$. If $2^w\mid m$, then $2^{\min(t,w)}\mid s$; and if
-  $2^w\,\|\,m$ and $w<t$, then $2^{w+1}\nmid s$.
+\item[(a)] If $p$ is odd and $p^e\mid n$, then $p^{\min(t,\lceil e/2\rceil)}\mid s$.
+\item[(b)] If $p = 2$ and $t\ge1$, then $n = m^2$ for an integer $m$. If $2^w\mid m$, then $2^{\min(t,w)}\mid s$, and
+  if $2^w\,\|\,m$ and $w<t$, then $2^{w+1}\nmid s$.
 \end{enumerate}
 \end{theorem}
 
 \begin{proof}
-Let $p^J = \exp H$, $\zeta$ a primitive $p^J$-th root of unity, $A = \mathbb{Z}[\zeta]$, $\pi = 1-\zeta$ and
-$\varphi = \phi(p^J)$, so that $(p) = (\pi)^\varphi$ in $A$ and every character of $H$ takes values in $A$. Complex
-conjugation $\sigma$ maps $\pi$ to $1-\zeta^{-1} = -\zeta^{-1}\pi$, so it preserves the $\pi$-adic valuation $v_\pi$. For
-$\psi\neq1$, $\psi(a)\,\sigma(\psi(a)) = n$ gives $2v_\pi(\psi(a)) = v_\pi(n)\ge e\varphi$.
+Let $p^J = \exp H$, let $\zeta$ be a primitive $p^J$-th root of unity, $\mathcal{O} = \mathbb{Z}[\zeta]$, $\pi = 1-\zeta$ and
+$\varphi = \phi(p^J)$, so that $(p) = (\pi)^\varphi$ in $\mathcal{O}$ and every character of $H$ takes values in $\mathcal{O}$. Complex
+conjugation $\sigma$ maps $\pi$ to $1-\zeta^{-1} = -\zeta^{-1}\pi$, so it preserves the $\pi$-adic valuation $v_\pi$.
+For $\chi\neq\chi_0$, the equation $\chi(a)\,\sigma(\chi(a)) = n$ gives
+\[
+  2v_\pi(\chi(a)) = v_\pi(n)\ge e\varphi .
+\]
 
-For $p$ odd, $\varphi$ is even and $v_\pi(\psi(a))\ge e\varphi/2\ge q\varphi+1$ with $q = \lceil e/2\rceil-1$.
-By~\eqref{eq:inversion} the integer $p^ta(0)-s$ lies in $\pi^{q\varphi+1}A$, so its $p$-adic valuation is at least
-$q+1/\varphi$, hence at least $q+1 = \lceil e/2\rceil$. So $p^{\min(t,\lceil e/2\rceil)}$ divides $s$.
+(a) For $p$ odd, $\varphi$ is even, so $v_\pi(\chi(a))\ge e\varphi/2\ge\ell\varphi+1$ with
+$\ell = \lceil e/2\rceil-1$. By~\eqref{eq:inversion} the integer $p^ta(0)-s$ lies in $\pi^{\ell\varphi+1}\mathcal{O}$, so its
+$p$-adic valuation is at least $\ell+1/\varphi$, hence at least $\ell+1 = \lceil e/2\rceil$. So
+$p^{\min(t,\lceil e/2\rceil)}$ divides $s$.
 
-For $p = 2$ and $t\ge1$ there is a character of order $2$, whose value is an integer with square $n$; so $n = m^2$. The
-argument above with $e = 2w$ and $q = w-1$ gives $2^{\min(t,w)}\mid s$. Let $2^w\,\|\,m$ and $w<t$. The characters with
-values $\pm1$ other than the trivial one are odd in number, $2^{t'}-1$ where $2^{t'}$ is the number of elements of order at
-most $2$ in $H$, and give $\pm m$; let $mT$ be their sum, with $T$ odd. The others pair off with their conjugates; writing
-$\psi(a) = \pi^{w\varphi}\beta$ with $\beta\in A$, we have $\sigma(\pi)^{w\varphi} = (-\zeta^{-1})^{w\varphi}\pi^{w\varphi}$ with
-$-\zeta^{-1}\equiv1\pmod\pi$, and $\sigma(\beta)\equiv\beta\pmod\pi$ since $\sigma$ acts trivially on
-$A/\pi A = \mathbb{F}_2$; so $\psi(a)+\sigma(\psi(a))\equiv 2\pi^{w\varphi}\beta\equiv0\pmod{\pi^{w\varphi+1}}$, and the
-integer $2^ta(0)-s-mT$ has $2$-adic valuation at least $w+1$. Hence $2^ta(0)\equiv s+mT\pmod{2^{w+1}}$. As $t\ge w+1$ and
-$mT\equiv 2^w\pmod{2^{w+1}}$, we get $s\equiv 2^w\pmod{2^{w+1}}$.
+(b) For $p = 2$ and $t\ge1$ there is a character of order $2$, whose value is an integer with square $n$, so
+$n = m^2$. The argument of~(a) with $e = 2w$ and $\ell = w-1$, where again $e\varphi/2\ge\ell\varphi+1$, gives $2^{\min(t,w)}\mid s$. Now let $2^w\,\|\,m$ and
+$w<t$. The characters with values in $\{\pm1\}$ other than $\chi_0$ are odd in number, namely $2^{t'}-1$ if $H$ has
+$2^{t'}$ elements of order at most $2$, and each has the value $\pm m$; let $mT$ be the sum of these values, with $T$
+odd. The other characters pair off with their conjugates. Write $\chi(a) = \pi^{w\varphi}\beta$ with $\beta\in\mathcal{O}$. Then
+$\sigma(\pi)^{w\varphi} = (-\zeta^{-1})^{w\varphi}\pi^{w\varphi}$ with $-\zeta^{-1}\equiv1\pmod\pi$, and
+$\sigma(\beta)\equiv\beta\pmod\pi$ because $\sigma$ acts trivially on $\mathcal{O}/\pi\mathcal{O} = \mathbb{F}_2$. So
+\[
+  \chi(a)+\sigma(\chi(a))\equiv2\pi^{w\varphi}\beta\equiv0\pmod{\pi^{w\varphi+1}} ,
+\]
+and the integer $2^ta(0)-s-mT$ has $2$-adic valuation at least $w+1$. As $t\ge w+1$ and
+$mT\equiv2^w\pmod{2^{w+1}}$, we get $s\equiv2^w\pmod{2^{w+1}}$.
 \end{proof}
 
-The argument is Turyn's~\cite[Lemma~3]{turyn} at the ramified prime, with the half step for odd $e$ and the case $p = 2$;
-for difference sets the conclusion follows from Turyn's work~\cite[p.~334]{turyn}, and we found it stated for signed
-difference sets nowhere. It settles \zrows{Z25} cases.
+The argument is Turyn's~\cite[Lemma~3]{turyn} at the ramified prime, with the half step for odd $e$ and the case
+$p = 2$ added; for difference sets the conclusion follows from~\cite[p.~334]{turyn}.
 
 \begin{example}\label{ex:sylow}
-There is no signed difference set with parameters $(112,84,20)$ in $\mathbb{Z}_2\times\mathbb{Z}_{56}$: $n = 64$, so $m = 8$
-and $w = 3$; the Sylow $2$-subgroup $\mathbb{Z}_2\times\mathbb{Z}_8$ is a quotient with $t = 4>w$, so $16\nmid s$; but
-$s^2 = 84+20\cdot111 = 48^2$. For an odd prime the smallest such case is $(275,126,1)$ in $\mathbb{Z}_5\times\mathbb{Z}_{55}$:
-$n = 5^3$ and the quotient $\mathbb{Z}_5^2$ give $25\mid s$, but $s = \pm20$.
+There is no signed difference set with parameters $(112,84,20)$ in $\mathbb{Z}_2\times\mathbb{Z}_{56}$. Here $n = 64$,
+so $m = 8$ and $w = 3$, and the Sylow $2$-subgroup $\mathbb{Z}_2\times\mathbb{Z}_8$ is a quotient with $t = 4>w$. So
+$16\nmid s$ by Theorem~\ref{thm:sylow}(b), but $s^2 = 84+20\cdot111 = 48^2$.
 \end{example}
 
-\subsubsection*{The cube rule}
+\paragraph{The cube rule.}
+On an elementary abelian $3$-group the cubes of the character values are determined up to conjugation, and this
+bounds the rank. We call the bound the cube rule.
 
-\begin{theorem}[the cube rule]\label{thm:cube} % C96
-% Lean: General.cube_rule (General/)
-Let $D$ be a signed difference set with $n = pm^2$, where $p\equiv1\pmod 3$ is a prime and every prime divisor of $m$ is
-$\equiv 2\pmod 3$, and write $p = a^2-ab+b^2$ with integers $a,b$. If $G$ has a quotient isomorphic to $\mathbb{Z}_3^r$, then
+\begin{theorem}[cube rule]\label{thm:cube} % C96
+Let $D$ be a signed difference set in $G$ with $n = pm^2$, where $p\equiv1\pmod 3$ is a prime and every prime divisor
+of $m$ is $\equiv2\pmod 3$, and write $p = x^2-xy+y^2$ with integers $x,y$. If $G$ has a quotient isomorphic to
+$\mathbb{Z}_3^r$, then
 \[
-  r\le 2w+1,\qquad w = v_3\bigl(ab(a-b)\bigr).
+  r\le2w+1,\qquad w = v_3\bigl(xy(x-y)\bigr) .
 \]
 \end{theorem}
 
 \begin{proof}
-Let $H\cong\mathbb{Z}_3^r$ be the quotient, $Y$ the contraction, $\omega = e^{2\pi i/3}$ and $\pi = a+b\omega$, so
-$p = \pi\bar\pi$. For $\psi\neq1$, $\psi(Y)\in\mathbb{Z}[\omega]$ has norm $pm^2$. The primes of $m$ are inert in
-$\mathbb{Z}[\omega]$, so $\psi(Y) = u\,m\,\pi$ or $u\,m\,\bar\pi$ with a unit $u$; as $u^3 = \pm1$, $\psi(Y)^3 = \pm c$ or
-$\pm\bar c$ with $c = m^3\pi^3$. Now $\pi^3 = (a^3+b^3-3ab^2) + 3ab(a-b)\,\omega$, so $c = x+y\omega$ with
-$x\equiv m^3(a+b)\not\equiv0\pmod 3$ (since $p\equiv(a+b)^2\pmod 3$ and $3\nmid m$) and $v_3(y) = j := w+1$.
+Let $H\cong\mathbb{Z}_3^r$ be the quotient, $a$ the contraction of $D$ to $H$, $\omega = e^{2\pi i/3}$ and
+$\pi = x+y\omega$, so that $p = \pi\bar\pi$. For $\chi\neq\chi_0$ the value $\chi(a)\in\mathbb{Z}[\omega]$ has norm
+$pm^2$. The prime divisors of $m$ are inert in $\mathbb{Z}[\omega]$, so $\chi(a) = u\,m\,\pi$ or $u\,m\,\bar\pi$ with
+a unit $u$. As $u^3 = \pm1$, we get $\chi(a)^3 = \pm\gamma$ or $\pm\bar\gamma$ with $\gamma = m^3\pi^3$. Now
+\[
+  \pi^3 = (x^3+y^3-3xy^2)+3xy(x-y)\,\omega ,
+\]
+so $\gamma = \gamma_0+\gamma_1\omega$ with $v_3(\gamma_1) = w+1$ and $\gamma_0\equiv m^3(x+y)\not\equiv0\pmod 3$,
+since $p\equiv(x+y)^2\pmod 3$ and $3\nmid m$.
 
-\emph{One sign.} Modulo $3$, $(A+B\omega)^3\equiv A^3+B^3\equiv A+B$, and $A+B\equiv\psi(Y)\equiv s\pmod{1-\omega}$; also
-$c\equiv\bar c\equiv x\pmod 3$. So $\psi(Y)^3 = \varepsilon c$ or $\varepsilon\bar c$ with one sign $\varepsilon$ for all
-$\psi$, where $\varepsilon x\equiv s\pmod 3$. Let $\tau(\psi) = 1$ in the first case and $-1$ in the second; then
-$\tau(\psi^{-1}) = -\tau(\psi)$.
+\emph{One sign.} Modulo $3$ we have $(A+B\omega)^3\equiv A^3+B^3\equiv A+B$, and $A+B\equiv s\pmod 3$ for
+$A+B\omega = \chi(a)$, because $\chi(a)\equiv s\pmod{1-\omega}$. Also $\gamma\equiv\bar\gamma\equiv\gamma_0\pmod 3$. So
+$\chi(a)^3 = \varepsilon\gamma$ or $\varepsilon\bar\gamma$ with one sign $\varepsilon$ for all $\chi\neq\chi_0$,
+namely the one with $\varepsilon\gamma_0\equiv s\pmod 3$. Let $\tau(\chi) = 1$ in the first case and $-1$ in the
+second; then $\tau(\overline\chi) = -\tau(\chi)$.
 
-\emph{Frobenius.} In $\mathbb{F}_3[H]$, $Y^3 = \sum_hY(h)^3[3h]$ is supported on $0$, since $3H = 0$; so the group-ring cube
-satisfies $Y^3(g)\equiv0\pmod 3$ for $g\neq0$.
+\emph{Frobenius.} Let $\kappa_g$ be the coefficient of $[g]$ in the cube $a^3$ of $a$ in $\mathbb{Z}[H]$. Modulo $3$,
+$a^3\equiv\sum_ha(h)^3[3h]$, which is a multiple of $[0]$ since $3H = 0$. So $\kappa_g\equiv0\pmod 3$ for $g\neq0$.
 
-\emph{Inversion.} $3^rY^3(g) = \sum_\psi\psi(Y)^3\overline{\psi(g)}$. In $3^r(Y^3(g)-Y^3(-g))$ the trivial character and the
-terms with $x$ cancel, and pairing $\psi$ with $\psi^{-1}$ gives $3^r(Y^3(g)-Y^3(-g)) = 3\varepsilon y\,\beta_g$ with an
-integer $\beta_g$ that is a sum of $\pm1$ over the $3^{r-1}$ pairs with $\psi(g)\neq1$; so $\beta_g$ is odd for $g\neq 0$,
-and $\beta_0 = 0$. With Frobenius, $3^{r+1}$ divides the left side, so $3^{r-j}\mid\beta_g$.
+\emph{Inversion.} We have $3^r\kappa_g = \sum_\chi\chi(a)^3\,\overline{\chi(g)}$. In $3^r(\kappa_g-\kappa_{-g})$ the
+trivial character and the terms with $\gamma_0$ cancel, and pairing $\chi$ with $\overline\chi$ gives
+\[
+  3^r(\kappa_g-\kappa_{-g}) = 3\,\varepsilon\,\gamma_1\,\beta_g
+\]
+with an integer $\beta_g$ that is a sum of $\pm1$ over the $3^{r-1}$ pairs with $\chi(g)\neq1$. So $\beta_g$ is odd
+for $g\neq0$, and $\beta_0 = 0$. By the Frobenius step $3^{r+1}$ divides the left side, so $3^{r-w-1}\mid\beta_g$.
 
 \emph{Parseval.} The function $g\mapsto\beta_g$ is $(\omega-\omega^2)^{-1}$ times a sum of the $(3^r-1)/2$ orthogonal
-functions $\overline\psi-\psi$, one per pair; hence $3\sum_g\beta_g^2 = 3^r(3^r-1)$. As $\beta_g^2\ge 9^{r-j}$ for the
-$3^r-1$ elements $g\neq0$, $3\cdot 9^{r-j}\le 3^r$, that is $r\le 2j-1 = 2w+1$.
+functions $\overline\chi-\chi$, one for each pair. Hence
+\[
+  3\sum_g\beta_g^2 = 3^r(3^r-1) .
+\]
+As $\beta_g^2\ge9^{r-w-1}$ for the $3^r-1$ elements $g\neq0$, we get $3\cdot9^{r-w-1}\le3^r$, that is,
+$r\le2w+1$.
 \end{proof}
 
-The bound uses neither $k$ nor $\lambda$, and it is sharp: the Paley sets of $\mathrm{GF}(27)$ and $\mathrm{GF}(243)$ attain
-it. We found it nowhere in print; for $(81,16,3)$ on $\mathbb{Z}_3^4$ Lander's table~\cite[Table~6-1]{lander} uses
-intersection numbers instead. It settles \zrows{Z74} cases.
+The bound uses neither $k$ nor $\lambda$. It is attained by the Paley difference sets in the additive groups of
+$\mathrm{GF}(27)$, where $n = 7 = 3^2-3\cdot1+1^2$, $w = 1$ and $r = 3$, and of $\mathrm{GF}(243)$, where
+$n = 61 = 9^2-9\cdot4+4^2$, $w = 2$ and $r = 5$.
 
 \begin{example}\label{ex:cube}
-There is no signed difference set with parameters $(243,45,2)$ in $\mathbb{Z}_3^5$: $n = 43 = 7^2-7\cdot1+1^2$ and
-$ab(a-b) = 42$, so $w = 1$ and $r\le3$. Smaller, and excluded by no other criterion of Table~\ref{tab:reach}, is
-$(81,20,1)$ in $\mathbb{Z}_3^4$ ($n = 19 = 5^2-5\cdot2+2^2$, $w = 1$); Lean first settled that case with
-Result~\ref{thm:ils}.
+There is no signed difference set with parameters $(243,45,2)$ in $\mathbb{Z}_3^5$: here
+$n = 43 = 7^2-7\cdot1+1^2$ and $xy(x-y) = 42$, so $w = 1$ and $r\le3$. Likewise there is none with parameters
+$(81,20,1)$ in $\mathbb{Z}_3^4$, where $n = 19 = 5^2-5\cdot2+2^2$ and $w = 1$.
 \end{example}
 
-\subsection*{The reach of the character criteria}
-
-Table~\ref{tab:reach} lists the criteria of this section and, below them, the special criteria of this family,
-which are in Appendix~\ref{app:technical}. On Turyn's congruence: a count of the nonzero values in each coset
-(Proposition~\ref{prop:marked}). On Ma's lemma: the cosets of $P$ on which the coset sums vary, counted by type
-(Remark~\ref{rem:defect} and Theorem~\ref{thm:defect}), and their block structure at $n = p^{2a}$
-(Theorem~\ref{thm:block} with Propositions~\ref{prop:blockB}--\ref{prop:blockquot}); two criteria for a non-cyclic Sylow
-$2$-subgroup, even coset sums over $\mathbb{Z}_4\times\mathbb{Z}_8$ (Theorem~\ref{thm:rulee}) and the splitting at Ma's edge
-(Theorem~\ref{thm:edge} and Corollary~\ref{cor:edgeblocks}); Ma's lemma repeated up the tower of quotients
-$\mathbb{Z}_{p^m}\times K$; and one case of halving settled by a search (Example~\ref{ex:n464}). On the characters of
-$2$-groups: the slice profiles at $n = 4^e$ (Proposition~\ref{prop:sc2}).
+Further criteria of this family are in Appendix~\ref{app:technical}: a count of the nonzero coefficients in each
+coset under Turyn's congruence, the cosets of $P$ counted by type and arguments on the block structure under Ma's
+lemma, two criteria for a non-cyclic Sylow $2$-subgroup, and the slice profiles of $2$-groups at $n = 4^e$.

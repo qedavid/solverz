@@ -58,7 +58,7 @@ certificate, with a theorem that a row passing the test has no signed difference
 their certificates, and Lean's kernel evaluates the test on each. We follow the case $(45,37,21)$ in
 $G = \mathbb{Z}_3\times\mathbb{Z}_{15}$, with $n = 16$ and $s = 31$.
 
-\emph{The theorem.} Proposition~\ref{prop:box} is \lean{not\_hasSDS\_of\_box}: for $n\neq0$, a quotient $H\neq0$ of $G$ with
+\emph{The theorem.} Lemma~\ref{prop:box} is \lean{not\_hasSDS\_of\_box}: for $n\neq0$, a quotient $H\neq0$ of $G$ with
 $N = |H|$ and $c = v/N$, and a prime $p$ with $p^{2j}\mid n$, $p\nmid N$ and $p^i\equiv-1$ modulo $\exp H$, there is no
 signed difference set if for both signs $s'=\pm s$ and every residue $0\le t_0<q=p^j$ the test \lean{BoxOk} fails,
 that is, $S_1$ or $S_2$ is not an integer, or $S_1\not\equiv S_2\pmod 2$, or a variance inequality or the box bound of

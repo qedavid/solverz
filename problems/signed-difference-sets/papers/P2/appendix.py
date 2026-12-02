@@ -79,7 +79,8 @@ CLOSER = {
     "prop:divided": ["General.ma_exists_divided", "General.ma_exists_divided2", "General.ma_dvd_contract_quot_sub",
                      "IsSDS.exists_divided", "IsSDS.exists_divided2", "Ma.dvd_contract_quot_sub", "IsSDS.prod_dvd_divided_sub"],
     "cor:mod8": ["not_hasSDS_of_maDescent", "DescentCert.not_hasSDS"],  # C26's HalfCert.not_hasSDS is thm:halving's
-    "thm:block": ["FibreBlock.IsSDS.block_cls"],
+    "thm:block": ["FibreBlock.IsSDS.block_cls", "FibreBlock.block"],
+    "rem:defect": ["FibreBlock.sum_prim_sq"],  # Lemma (variation along P)
     "lem:pointmass": ["General.pointmass", "General.exists_multiplier_of_dvd_W"],
     "thm:defectmult": ["IsSDS.exists_fixed_of_defect"],
     "thm:ramified": ["RM.pow_dvd_cross_ram", "General.pointmass", "General.pow_mul_pow_dvd_cross_ram",

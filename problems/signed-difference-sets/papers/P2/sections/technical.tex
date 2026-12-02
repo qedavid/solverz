@@ -134,9 +134,9 @@ $\mathbb{Z}_3^5$~\cite{bvls73}; the proposition, which excludes this case in the
 \subsection{Characters and self-conjugacy}\label{app:tech-characters}
 
 \begin{proposition}[marked counts]\label{prop:marked} % C7
-In the setting of Proposition~\ref{prop:box} let $Q = k+\lambda(c-1)$, and for $0\le t_0<q$ let $V_{t_0}$ be the set of
+In the setting of Lemma~\ref{prop:box} let $Q = k+\lambda(c-1)$, and for $0\le t_0<q$ let $V_{t_0}$ be the set of
 integers $x$ with $|x|\le c$ and $x\equiv t_0\pmod q$, and $\bar m(x)$ the one of $c$, $c-1$ with the parity of $x$. Suppose
-that for each $s'\in\{s,-s\}$ and each $t_0$ either the conclusion of Proposition~\ref{prop:box} fails, or there are
+that for each $s'\in\{s,-s\}$ and each $t_0$ either the conclusion of Lemma~\ref{prop:box} fails, or there are
 integers $\alpha,\beta,\gamma$ and $d\ge0$ with
 \[
   \gamma+\beta x+\alpha x^2\le d\,|x|\ \ (x\in V_{t_0})\quad\text{and}\quad \gamma N+\beta s'+\alpha Q>dk,
@@ -177,23 +177,16 @@ The next criteria ask on how many cosets of $P$ the coset sums can vary. Each su
 share of a total of $(p-1)\,n$, which bounds their number; at $n = p^{2a}$ a single coset varies, and it carries a fixed
 shape.
 
-\begin{remark}[coset defects; proved on paper; for $\lambda = 0$, $c = 1$, $n = p^{2r}$: Arasu and Ma~{\cite[Thm.~3.1]{arasu-ma01}}]\label{rem:defect}
-Under the hypotheses of Result~\ref{thm:ma}, for a coset $C = h+P$ let
-$\delta(C) = p\sum_{x\in C}a(x)^2-\bigl(\sum_{x\in C}a(x)\bigr)^2$. Then $\sum_C\delta(C) = (p-1)\,n$, and each $\delta(C)$ is
-$0$ or at least $(p-1)p^{2b}$; in particular at most $n/p^{2b}$ cosets of $P$ carry non-constant coset sums. Indeed, by
-Result~\ref{lem:contraction} on $H$ and on $H/P$, $\sum_C p\sum_{x\in C}a(x)^2 = p(k+\lambda(c-1))$ and
-$\sum_C(\sum_{x\in C}a(x))^2 = k+\lambda(pc-1)$; their difference is $(p-1)(k-\lambda)$. Further
-$\delta(C) = \sum_{\{x,y\}\subseteq C}(a(x)-a(y))^2$, and by Result~\ref{thm:ma} every difference is a multiple of $p^b$; if
-one is nonzero, at least $p-1$ of the pairs differ, each by at least $p^b$. The identity is in~\cite[(4.2)--(4.3)]{he-wu}
-and~\cite[Lemma~5.2]{gordon} in another form; general $c$ and $\lambda$ are ours.
-\end{remark}
+For a coset $C$ of $P$ let $\delta(C) = \sum_{\{x,y\}\subseteq C}(a(x)-a(y))^2$, as after Lemma~\ref{rem:defect}:
+then $\sum_C\delta(C) = (p-1)\,n$, each $\delta(C)$ is $0$ or at least $(p-1)p^{2b}$, and at most $n/p^{2b}$ cosets of $P$
+carry non-constant coset sums.
 
 With the bounds of Result~\ref{lem:contraction} on $H$ and $H/P$ the cosets fall into finitely many types, and a case dies
 when the type counts admit no solution; Lean checks this in the form of Theorem~\ref{thm:defect}, which settles
 \lrows{MaCosetCountRows} cases.
 
 \begin{theorem}[coset-type weights]\label{thm:defect} % C46
-Under the hypotheses of Result~\ref{thm:ma} (so $p\nmid|K|$) let $Q_0 = k+\lambda(c-1)$ and $Q_1 = k+\lambda(pc-1)$, and
+Under the hypotheses of Corollary~\ref{thm:ma} (so $p\nmid|K|$) let $Q_0 = k+\lambda(c-1)$ and $Q_1 = k+\lambda(pc-1)$, and
 let $\bar m(x)$ be as in Proposition~\ref{prop:marked}. Suppose there are integers $w_0,w_1,w_2,w_3$ and $w_A,w_M\ge0$ such that
 \[
   w_0+w_1S+w_2S^2+\sum_{i=1}^p\bigl(w_3y_i^2+w_A|y_i|-w_M\bar m(y_i)\bigr)\ \ge\ 0,\qquad S = \textstyle\sum_iy_i,
@@ -208,32 +201,17 @@ Then $G$ has no signed difference set with parameters $(v,k,\lambda)$.
 
 \begin{proof}
 For a signed difference set with sum $s$ (else take $-D$ and the negated values), sum the first inequality over the cosets
-of $P$, with $y_1,\dots,y_p$ the coset sums on the coset: they are congruent modulo $p^b$ by Result~\ref{thm:ma}, and the
-defect of each coset is at most the total $pQ_0-Q_1 = (p-1)n$ (Remark~\ref{rem:defect}). The sum is
+of $P$, with $y_1,\dots,y_p$ the coset sums on the coset: they are congruent modulo $p^b$ by Corollary~\ref{thm:ma}, and the
+defect of each coset is at most the total $pQ_0-Q_1 = (p-1)n$ (Lemma~\ref{rem:defect}). The sum is
 $w_0|H/P|+w_1s+w_2Q_1+w_3Q_0+w_A\sum_h|a(h)|-w_M\sum_h\bar m(a(h))$, which is at most the left side of the second inequality
 by $\sum_h|a(h)|\le k\le\sum_h\bar m(a(h))$ (proof of Proposition~\ref{prop:marked}).
 \end{proof}
 
 At $n = p^{2a}$ the defect sits on a single coset.
 
-\begin{theorem}[the block structure at $n = p^{2a}$]\label{thm:block} % C57, C61
-Let $n = p^{2a}$, $p$ prime, $U$ the Sylow $p$-subgroup of $G$ and $V = G/U$, with $p$ self-conjugate modulo $\exp V$; let
-$\psi\colon G\to\mathbb{Z}_{rp}\times V$ be a surjection inducing the quotient map on $V$, with $r$ a power of $p$, $Y$ the
-contraction of $D$ along $\psi$, $P$ the subgroup of order $p$ of $\mathbb{Z}_{rp}$, and $S(h) = \sum_{x\in h+P}Y(x)$. Then
-$Z = (pY-S)/p^{a}$ is integral, and $Z = \eta\,(1_{h_0+P}-p[h_0])$ for some $h_0$ and $\eta\in\{\pm1\}$: the map $\psi$
-contributes on one fibre of $V$, in one coset of $P$, with one sign.
-\end{theorem}
-
-\begin{proof}
-By Result~\ref{thm:ma} with $b = a$, the values of $Y$ on a coset $h+P$ agree modulo $p^a$; hence
-$pY(h)-S(h) = \sum_{e\in P}(Y(h)-Y(h+e))$ is divisible by $p^a$, $Z$ sums to $0$ on each coset, and
-$Z(h+e)-Z(h) = p\,(Y(h+e)-Y(h))/p^a\equiv 0\pmod p$. By the identity of Remark~\ref{rem:defect},
-$\sum_h(pY(h)-S(h))^2 = p\sum_C\delta(C) = p(p-1)n$, so $\sum_h Z(h)^2 = p(p-1)$. On a coset where $Z$ is not $0$, its values
-are congruent modulo $p$ and sum to $0$: if they are $\not\equiv0\pmod p$, all are nonzero and the sum of squares is at
-least $(p-1)+(p-1)^2 = p(p-1)$, with equality only for $\eta(1,\dots,1,-(p-1))$; if they are $\equiv 0$, at least two are
-nonzero multiples of $p$ and the sum of squares is at least $2p^2$. So exactly one coset carries $Z$, in the stated form.
-\end{proof}
-% Lean (FibreBlock.IsSDS.block_cls) takes CycloFacts p r as a hypothesis, for any r > 0; for r a power of p it is General.cycloFacts_pow.
+This is Theorem~\ref{thm:block}: for a quotient $H = \mathbb{Z}_{p^j}\times K$ as there, with $Y$ the contraction
+of $D$ to $H$ and $S(h) = \sum_{x\in h+P}Y(x)$, the element $Z = (pY-S)/p^{a}$ is integral, and
+$Z = \eta\,(1_{h_0+P}-p[h_0])$ for some $h_0$ and $\eta\in\{\pm1\}$.
 
 The divisibility is Ma's~\cite{ma-thesis,ma-schmidt}; the block structure is ours. Fourier inversion, written as an identity
 over a subgroup and checked case by case, reassembles the fibres of $V$ from the maps $\psi$; on that structure four short
@@ -311,9 +289,9 @@ Lean runs the last test as a search per fibre with an exact cover of the maps (A
 congruences are those modulo $2^{a+2}$. The four propositions are ours.
 
 \begin{remark}[the Ma tower]\label{rem:matower} % C63
-Result~\ref{thm:ma} can be repeated up the tower of quotients $\mathbb{Z}_{p^m}\times K$, $m\le j$, with a list of
+Corollary~\ref{thm:ma} can be repeated up the tower of quotients $\mathbb{Z}_{p^m}\times K$, $m\le j$, with a list of
 admissible coset sums at each level: every coset sum of a level splits into $p$ coset sums of the next, congruent modulo
-$p^b$ and with defect at most $(p-1)\,n$ (Remark~\ref{rem:defect}). A case dies when every splitting at the top level
+$p^b$ and with defect at most $(p-1)\,n$ (Lemma~\ref{rem:defect}). A case dies when every splitting at the top level
 has defect $0$, or when the top lists miss the count of Proposition~\ref{prop:marked}
 (\lean{MaTowerCert.not\_hasSDS}); this settles \zrows{Z64} cases. The divisibility is Ma's~\cite{ma-thesis}; the test is
 ours.
@@ -322,7 +300,7 @@ ours.
 \subsubsection*{Edge splitting}
 
 Let the Sylow $2$-subgroup $U$ of $G$ have order $2^{\mathrm u}$ and exponent $2^j$, $V$ its complement, and
-$4^{\alpha}\mid n$ with $j = \mathrm u-\alpha+1$ (the edge of Result~\ref{thm:ma}), $2$ self-conjugate modulo $\exp V$. Let
+$4^{\alpha}\mid n$ with $j = \mathrm u-\alpha+1$ (the edge of Corollary~\ref{thm:ma}), $2$ self-conjugate modulo $\exp V$. Let
 $h\in 2^{j-1}U$ have order $2$.
 
 \begin{theorem}[edge splitting]\label{thm:edge} % C68 (A)
@@ -332,12 +310,12 @@ $\pi_i(h) = (2^{j-1},0)$ such that, for every $x\in U$,
   \sum_i\bigl([\pi_i(x) = 0]-[\pi_i(x-h) = 0]\bigr) = 2^{\alpha-1}\bigl([x=0]-[x=h]\bigr). \tag{A1}
 \]
 Then $D(x+h)\equiv D(x)\pmod 2$ for all $x$. Consequently, for integers $k'\ge0$ and $\lambda'$ with $4k' = k+\lambda$ and
-$2\lambda' = \lambda$ (they exist, Remark~\ref{rem:halving}), $G/\langle h\rangle$ has a signed difference set with
+$2\lambda' = \lambda$ (they exist, Theorem~\ref{thm:halving}), $G/\langle h\rangle$ has a signed difference set with
 parameters $(v/2,k',\lambda')$, and in particular $2|s|\le k+\lambda$.
 \end{theorem}
 
 \begin{proof}
-Result~\ref{thm:ma} with $b = \alpha$ applied to each $\pi_i$ gives
+Corollary~\ref{thm:ma} with $b = \alpha$ applied to each $\pi_i$ gives
 $2^{\alpha}\mid a_i(\pi_i(x)+\pi_i(h))-a_i(\pi_i(x))$ for the coset sums $a_i$. Writing each coset sum as a sum of values of
 $D$ and summing over $i$, (A1) turns the sum of these differences into exactly $2^{\alpha-1}(D(x+h)-D(x))$; as it is
 divisible by $2^{\alpha}$, we get $2\mid D(x+h)-D(x)$. Then Theorem~\ref{thm:halving} gives the halved set, and
@@ -373,14 +351,14 @@ Then the contraction $a$ of $D$ to $H = (\mathbb{Z}_2\times\mathbb{Z}_2)\times V
 \end{theorem}
 
 \begin{proof}
-Result~\ref{thm:ma} with $p = 2$, $b = 1$ on the two cyclic quotients $(x,y,w)\mapsto(y,w)$ and $(x,y,w)\mapsto(2x+y,w)$ of
+Corollary~\ref{thm:ma} with $p = 2$, $b = 1$ on the two cyclic quotients $(x,y,w)\mapsto(y,w)$ and $(x,y,w)\mapsto(2x+y,w)$ of
 $\mathbb{Z}_4\times\mathbb{Z}_8\times V$ gives two parity relations between coset sums; their sum, an identity over
 $\mathbb{F}_2$, makes every coset sum on $H$ even.
 \end{proof}
 
 If moreover $n = 4m^2$, every prime of $m$ is self-conjugate modulo $\exp H$ and $\gcd(|H|,m) = 1$, then by
 Result~\ref{lem:contraction} the halved vector $a/2$ has autocorrelation $m^2[g=0]+\lambda c/4$ with $c = v/|H|$; it is
-constant modulo $m$ by Result~\ref{thm:turyn}, so Theorem~\ref{thm:rigid} gives $a/2 = b+\varepsilon m[h_0]$, and
+constant modulo $m$ by Corollary~\ref{thm:turyn}, so Theorem~\ref{thm:rigid} gives $a/2 = b+\varepsilon m[h_0]$, and
 $|H|b+\varepsilon m = s/2$ with $|b|,|b+\varepsilon m|\le c/2$. A case dies when no $b$ meets the box; this settles
 \lrows{RuleERows} cases. We found the rule nowhere in print; it uses the method of Ma and Schmidt~\cite{ma-schmidt}.
 
@@ -704,7 +682,7 @@ then $G$ has no signed difference set with parameters $(v,k,\lambda)$.
 
 \begin{proof}
 For a signed difference set let $u_j$ be the number of $y\in V$ whose fibre $\mathbb{Z}_3^2\times\{y\}$ has sum $\pm3j$. By
-Result~\ref{thm:ma} with $p = 3$, $b = 1$, applied to the quotients along two line classes, the three parallel line sums of
+Corollary~\ref{thm:ma} with $p = 3$, $b = 1$, applied to the quotients along two line classes, the three parallel line sums of
 a class within a fibre are congruent modulo $3$; hence the fibre sum is $3\Delta$ with $|\Delta|\le3$. The contraction to $V$
 has square sum $k+8\lambda$, which is the first equation. A fibre has $\kappa\le9$ nonzero values with
 $\kappa\equiv\Delta\pmod 2$; if $|\Delta| = 2$, say $\Delta = 2$, the three line sums of one class are $(2,2,2)$ or a
@@ -729,7 +707,7 @@ signed difference set with parameters $(v,k,\lambda)$.
 
 \begin{proof}
 Let $D$ be one. The line sums of a direction $j$ form a function $\ell$ on $\mathbb{Z}_p\times V$ with autocorrelation
-$p^2n'[g=0]+\lambda p$, congruent modulo $p$ within each fibre (Result~\ref{thm:ma}); let $S_j\subseteq V$ be the set of
+$p^2n'[g=0]+\lambda p$, congruent modulo $p$ within each fibre (Corollary~\ref{thm:ma}); let $S_j\subseteq V$ be the set of
 fibres on which they are not constant. For $t\neq0$ the differences between the autocorrelations at $0$ and at $t$ of the
 fibres in $S_j$ sum to $p^2n'$, and each is at least $p^2$; so $|S_j|\le n'$, and $S_j\neq\emptyset$ if $n'\ge1$. A nonzero
 difference met exactly once in $S_j$ would make the cross-correlation of two non-constant vectors on $\mathbb{Z}_p$
@@ -762,7 +740,7 @@ with parameters $(v,k,\lambda)$.
 \begin{proof}
 For a signed difference set $D$: (1) its contraction to $V$ is $p\Delta$ with $\Delta = d_0+\varepsilon_0m[y = y_0]$
 (Theorem~\ref{thm:rigid} on $V$); (2) for each direction $j$ the line sums $F_j(\cdot,y)$ are columns of mean $\Delta(y)$
-with $\sum_{i,y}(F_j(i,y)-\Delta(y))^2 = C$ (Result~\ref{thm:ma} and Result~\ref{lem:contraction} on $\mathbb{Z}_p\times V$
+with $\sum_{i,y}(F_j(i,y)-\Delta(y))^2 = C$ (Corollary~\ref{thm:ma} and Result~\ref{lem:contraction} on $\mathbb{Z}_p\times V$
 and on $V$); (3) the contraction of $F_j$ to $\mathbb{Z}_p$ is $b_j+\varepsilon_jpm[i = i_j]$ (Theorem~\ref{thm:rigid} on
 $\mathbb{Z}_p$), so the positions $i_y = i_j$ give $\sum_y(F_j(i_j,y)-\Delta(y)) = \varepsilon_j(p-1)m$; (4)
 $s\equiv pm\sum_{j=0}^p\varepsilon_j\pmod{p^2}$: every point off $0$ of $\mathbb{Z}_p^2$ lies on one line through $0$, so
@@ -805,7 +783,7 @@ dichotomy is ours, built on~\cite[Thm.~3.4]{tan} and Corollary~\ref{thm:mcfarlan
 Let $\psi\colon G\to\mathbb{Z}_p\times\mathbb{Z}_r$ be surjective with fibres of size $c$, $p\neq r$ primes, $n>0$, $r\nmid n$,
 and $t$ prime to $pr$ with $t\equiv1\pmod p$, $t\not\equiv1\pmod r$, in the decomposition group of every prime divisor of $n$
 modulo $pr$. Let $q\ge1$ be such that the contraction $a$ of every signed difference set satisfies
-$q\mid a(i,w)-a(0,w)$ for all $i$, $w$ (by Result~\ref{thm:ma}, $q = p$ if $p^2\mid n$ and $p$ is self-conjugate modulo
+$q\mid a(i,w)-a(0,w)$ for all $i$, $w$ (by Corollary~\ref{thm:ma}, $q = p$ if $p^2\mid n$ and $p$ is self-conjugate modulo
 $r$; always $q = 1$), and let $B$ and $M$ be integers with $2c<q(B+1)$ and $q^2M = n$. Suppose there is no function
 $y\colon\mathbb{Z}_p\times\mathbb{Z}_r\to\mathbb{Z}$ with $y(0,w) = 0$ and
 \begin{enumerate}
@@ -880,7 +858,7 @@ A group $G$ of order $90$ with a quotient $\mathbb{Z}_2\times\mathbb{Z}_3^2$ has
 $(90,18,2)$ or $(90,72,8)$ (\lean{not\_hasSDS\_90\_18\_2}, \lean{not\_hasSDS\_90\_72\_8}). Let $z$ be the contraction to
 $K = \mathbb{Z}_3^2$ and $d$ its twist by the character of $\mathbb{Z}_2$. As in Proposition~\ref{prop:klein}, $d$ has
 autocorrelation $n[g=0]$, and $(z\pm d)/2$ are the sums of $D$ over the two halves of a fibre, of size $c = 5$ each. Since
-$2\equiv-1\pmod 3$, the proof of Result~\ref{thm:turyn}, which uses only the autocorrelation, makes $z$ and $d$ constant
+$2\equiv-1\pmod 3$, the proof of Corollary~\ref{thm:turyn}, which uses only the autocorrelation, makes $z$ and $d$ constant
 modulo $2^j$ when $4^j\mid n$. For $(90,18,2)$: $n = 16$, $\sum z = \pm14$ and $\sum d = \pm4$, so $z\equiv2$ and
 $d\equiv0\pmod 4$, and $|d(h_0)|\ge4$ for some $h_0$. Then $|z+d|+|z-d| = 2\max(|z|,|d|)$ is at least $4$ at every point
 and at least $8$ at $h_0$, so its sum over the nine points is at least $40$; but it is at most $2k = 36$. For
@@ -942,7 +920,7 @@ $|a|\le c$; the channels lie in the lists by Corollary~\ref{thm:mcfarland} and R
 see Tan~\cite[Thm.~4.3]{tan26}.
 
 \begin{proposition}[the halved join]\label{prop:halvedjoin} % C98
-Let $\psi\colon G\to\mathbb{Z}_{2r}\times K$ be surjective with fibres of size $c$ as in Result~\ref{thm:ma} with
+Let $\psi\colon G\to\mathbb{Z}_{2r}\times K$ be surjective with fibres of size $c$ as in Corollary~\ref{thm:ma} with
 $p = 2$ (so $|K|$ odd), $n = 4m^2$ with $m^2 = q^e$ for a prime $q\nmid r|K|$, and $\epsilon\colon G\to\mathbb{Z}_2$
 nontrivial on $\ker\psi$. Then there are integer functions $Z^1$, $Z^\epsilon$ on $\bar H = \mathbb{Z}_r\times K$ (by the
 proof half the contraction and half the channel of $\epsilon$) with sums $\pm s/2$ and $\pm m$, autocorrelations
@@ -954,7 +932,7 @@ set.
 \end{proposition}
 
 \begin{proof}
-Result~\ref{thm:ma} holds for the coset sums and for the twisted coset sums, which makes both contractions to $\bar H$
+Corollary~\ref{thm:ma} holds for the coset sums and for the twisted coset sums, which makes both contractions to $\bar H$
 even. $Z^1\pm Z^\epsilon$ are the sums of $D$ over the two halves $\epsilon = 0$, $\epsilon = 1$ of a fibre of size $2c$. The
 integer form of Corollary~\ref{thm:mcfarland} fixes a translate of each by $q$.
 \end{proof}
@@ -1008,7 +986,7 @@ $\beta' = (\sigma'R-e'R)/p$ and $c = |Q|$, then every fibre $\{(0,x),(1,x)\}$ ha
 By Theorem~\ref{thm:rigid} both images on $P$ are rigid, $X^P = \beta+eR[h]$ and $W^P = \beta'+e'R[g]$.
 Corollary~\ref{thm:mcfarland} fixes translates of $X$ and $W$; on $P$ this pins $h$ and $g$, and the parity of $W$ is periodic
 along $d = (1-t)(b_X-b_W)$. If $h\neq g$, the image of $d$ in $P$ generates $P$, so the parity of $W$ is constant on the
-cosets of $Q$; $W^Q$ is even by Result~\ref{thm:turyn}, and $|P|$ is odd, so every fibre is even. If $h = g$, the two values
+cosets of $Q$; $W^Q$ is even by Corollary~\ref{thm:turyn}, and $|P|$ is odd, so every fibre is even. If $h = g$, the two values
 at the spike, $(X^P\pm W^P)/2$, are the sums of $D$ over the two halves of a fibre of $P$, of size $|Q|$ each, so
 $|X^P\pm W^P|\le2c$ there, which the hypothesis excludes.
 \end{proof}

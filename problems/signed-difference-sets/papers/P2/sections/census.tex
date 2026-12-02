@@ -224,8 +224,8 @@ Masselot~\cite{masselot} decides all \masselotDecides{} cases of order at most $
 \masselotExists{} with a set and \masselotNone{} by exhaustive search, SAT proofs and character tests; He and Wu's
 preprint settles \masselotHeWu{} of them as well. Gokanakonda~\cite{gokanakonda} proves a coefficient
 congruence~\cite[Thm.~3.1]{gokanakonda} (see Section~\ref{sec:family4}) and gives certificates for it;
-\gokanakondaCertOurs{} of them are cases we settle, which the sieve credits to Result~\ref{thm:turyn}
-(\gokanakondaTuryn), Proposition~\ref{prop:box} (\gokanakondaBox), Theorem~\ref{thm:parity} (\gokanakondaParity) and
+\gokanakondaCertOurs{} of them are cases we settle, which the sieve credits to Corollary~\ref{thm:turyn}
+(\gokanakondaTuryn), Lemma~\ref{prop:box} (\gokanakondaBox), Theorem~\ref{thm:parity} (\gokanakondaParity) and
 Theorem~\ref{thm:complement} (\gokanakondaComplement). The two preprints~\cite{proofxiv-a,proofxiv-b} are AI-generated,
 as they state. Johnson's dataset~\cite{johnson-sds} (version~1.0 of 25 November, version~1.1 of 29 November), produced by
 AI systems, as the deposit states, treats the \johnsonRows{} cases open in version~2.0 and decides \johnsonDecides{} of
@@ -309,7 +309,7 @@ Type & Cases & Cyclic & Open in every source & Smallest case\\
 \emph{Coprime cases.} If $\gcd(v,n) = 1$, Corollary~\ref{thm:mcfarland} makes every $t$ in
 $M = \bigcap_{q\mid n}\langle q\rangle\le(\mathbb{Z}/e\mathbb{Z})^\times$, $e = \exp G$, a multiplier, and one translate of
 $D$ is fixed by all of $M$; a search may then run over functions constant on the $M$-orbits. The other tools for these
-cases need a self-conjugate prime (Result~\ref{thm:turyn}, Proposition~\ref{prop:box}, Theorem~\ref{thm:rigid}).
+cases need a self-conjugate prime (Corollary~\ref{thm:turyn}, Lemma~\ref{prop:box}, Theorem~\ref{thm:rigid}).
 \begin{itemize}
 \item \emph{Trivial multiplier group.} $M = \{1\}$: in \openTrivialMultFixed{} cases some prime $q\mid n$ has
   $q\equiv 1\pmod e$, in the other \openTrivialMultMeet{} the groups $\langle q\rangle$ meet only in $1$. Every orbit
@@ -318,7 +318,7 @@ cases need a self-conjugate prime (Result~\ref{thm:turyn}, Proposition~\ref{prop
   $w>2$ of $e$, so the self-conjugacy results give no condition. What is left is a search over the $M$-orbits (median
   number of orbits \opentype{NoSelfConj}{orbits}).
 \item \emph{Self-conjugate primes with even exponents.} Some prime divisor of $n$ is self-conjugate modulo a divisor
-  $w>2$ of $e$, but each such prime divides $n$ to an even power, so the congruences of Result~\ref{thm:turyn} can be
+  $w>2$ of $e$, but each such prime divides $n$ to an even power, so the congruences of Corollary~\ref{thm:turyn} can be
   met and the image on the self-conjugate quotient exists; lifting it to $G$ is a search (median
   \opentype{SelfConjEven}{orbits} orbits). An odd power is excluded by He and Wu's Theorem~3.2~\cite{he-wu}, and
   no open case has one.
@@ -328,7 +328,7 @@ cases need a self-conjugate prime (Result~\ref{thm:turyn}, Proposition~\ref{prop
 Corollary~\ref{thm:mcfarland} still applies to the contraction to $G/U$, where $U$ is the product of the Sylow subgroups of
 $G$ at the primes dividing $\gcd(v,n)$; it gives a nontrivial multiplier there in \openGcdQuotientMult{} of these
 cases, but the open part is the lift from $G/U$ to $G$. The $p$-local tools of Section~\ref{sec:family4} (Ma's lemma,
-Result~\ref{thm:ma}, and what is built on it; the $p$-group quotients) and the lines of Section~\ref{sec:family7} need
+Corollary~\ref{thm:ma}, and what is built on it; the $p$-group quotients) and the lines of Section~\ref{sec:family7} need
 the $p$-part of $n$ to be large against the Sylow $p$-subgroup.
 \begin{itemize}
 \item \emph{Two primes divide $\gcd(v,n)$.} Each prime leaves $G$ without a multiplier theorem, and the $p$-local
@@ -399,8 +399,8 @@ orbit search runs on all \wkOrbits{} elements of $G$.
 
 \emph{Self-conjugacy.} For the same reason $\langle\wkN\rangle$ is trivial modulo \wkDivisors: $\wkN$ is self-conjugate
 modulo no divisor $w>2$ of $e$, and it splits completely in $\mathbb{Q}(\zeta_{\wkExp})$, into \wkSplit{} prime ideals.
-Result~\ref{thm:turyn}, Proposition~\ref{prop:box} and Theorem~\ref{thm:rigid} need a self-conjugate prime, and
-Result~\ref{thm:selfconjvalue} needs $n$ to be a square; none applies.
+Corollary~\ref{thm:turyn}, Lemma~\ref{prop:box} and Theorem~\ref{thm:rigid} need a self-conjugate prime, and
+Corollary~\ref{thm:selfconjvalue} needs $n$ to be a square; none applies.
 
 \emph{$p$-local tools.} Ma's lemma and the results of Sections~\ref{sec:family4} and~\ref{sec:family5} built on a prime
 dividing both $v$ and $n$ need such a prime; there is none. Wilbrink's theorem (Theorem~\ref{thm:wilbrink}) needs
@@ -440,7 +440,7 @@ order $p$, $p^2$ or $pq$ and on $\mathbb{Z}_p^2$, with $p$, $q$ primes, there is
 the open cases are on such groups.
 
 (b) We ran the pair test on \localGlobalCases{} cases in which every proper quotient has a valid vector, also with the
-congruences of Result~\ref{thm:ma} and Proposition~\ref{prop:divided} added. Every pair passes: in \localGlobalByLemma{}
+congruences of Corollary~\ref{thm:ma} and Proposition~\ref{prop:divided} added. Every pair passes: in \localGlobalByLemma{}
 cases by (a), and in the other \localGlobalByWitness{} by an explicit pair of vectors for every pair of subgroups
 (computed, not checked in Lean; in \localGlobalUnreviewed{} of these cases the computation rests on a program that was
 not reviewed).
@@ -483,23 +483,8 @@ set with $\lambda = 0$ in $H$ (Lemma~\ref{rem:fold}; \lean{HasDS.hasSDS\_fold}).
 Sections~\ref{sec:family3}--\ref{sec:family7} that excludes the signed difference set excludes the object. We apply
 them to open entries of four other tables.
 
-\begin{theorem}\label{thm:cw195} % C31
-There is no circulant weighing matrix $\mathrm{CW}(195,100)$, that is, no signed difference set with parameters
-$(195,100,0)$ in $\mathbb{Z}_{195}$.
-\end{theorem}
-
-\begin{proof}
-Contract a $\mathrm{CW}(195,100)$ to $Y$ on $H = \mathbb{Z}_{65}$: fibres of size $3$, $|Y|\le3$ and $YY^{(-1)} = 100$.
-As $2^6\equiv-1\pmod{65}$, the prime $2$ is self-conjugate and Result~\ref{thm:turyn} makes all values of $Y$ even; as
-$5^2\equiv-1\pmod{13}$, Result~\ref{thm:ma} gives $5\mid Y(h+13)-Y(h)$. The difference is even, divisible by $5$ and at
-most $6$ in absolute value, so it is $0$: $Y$ is constant on the cosets of the subgroup of order $5$, so $\chi(Y) = 0$
-for every character nontrivial on that subgroup, against $|\chi(Y)|^2 = 100$.
-\end{proof}
-
-Arasu, Gordon and Zhang list $\mathrm{CW}(195,100)$ as open~\cite[Table~10]{agz}, and so does Gordon's table of circulant
-weighing matrices~\cite{gordon-cw-db}. The argument is Turyn's~\cite[Thm.~6]{turyn} and Ma's; the statement also follows
-from the nonexistence of a $\mathrm{CW}(65,25)$~\cite[Thm.~4]{arasu98} by halving. The method is not new; the statement,
-with its Lean proof (\lean{cw195\_100\_not\_hasSDS}), is.
+For circulant weighing matrices, Theorem~\ref{thm:cw195} excludes $\mathrm{CW}(195,100)$, which is listed as
+open in~\cite[Table~10]{agz} and in Gordon's table of circulant weighing matrices~\cite{gordon-cw-db}.
 
 \subsubsection*{Other tables: computational proofs}
 The following exclusions are \emph{computational proofs} in this sense: the criterion is a Lean theorem, and that its

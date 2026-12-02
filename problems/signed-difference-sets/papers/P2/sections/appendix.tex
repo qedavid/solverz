@@ -30,19 +30,22 @@ Ex.~\ref{ex:parity} & \lean{ParityRows.parityRows\_not\_hasSDS}\\
 Thm.~\ref{thm:complement} & \lean{General.complement\_bounds}, \lean{IsSDS.compBounds}; \lean{CompRow.not\_hasSDS}\\
 Ex.~\ref{ex:complement} & \lean{Answer.N3.not\_hasSDS}\\
 Prop.~\ref{res:onezero} & \lean{IsSDS.sum\_eq\_zero\_or}, \lean{OneZero.not\_hasSDS\_of\_oneZeroRow}\\
-Result~\ref{thm:turyn} & \lean{IsSDS.contract\_congr\_pow}; \lean{not\_hasSDS\_of\_selfConj}; \lean{not\_hasSDS\_of\_moments}\\
-Prop.~\ref{prop:box} & \lean{not\_hasSDS\_of\_box}\\
-Result~\ref{thm:selfconjvalue} & \lean{ImageSearch.exists\_tv\_eq}; \lean{not\_hasSDS\_of\_imageSearch}\\
-Result~\ref{thm:descent} & \lean{IsSDS.hasSDS\_divided}\\
+Cor.~\ref{thm:turyn} & \lean{IsSDS.contract\_congr\_pow}; \lean{not\_hasSDS\_of\_selfConj}; \lean{not\_hasSDS\_of\_moments}\\
+Lemma~\ref{prop:box} & \lean{not\_hasSDS\_of\_box}\\
+Cor.~\ref{thm:selfconjvalue} & \lean{ImageSearch.exists\_tv\_eq}; \lean{not\_hasSDS\_of\_imageSearch}\\
+Cor.~\ref{thm:descent} & \lean{IsSDS.hasSDS\_divided}\\
 Thm.~\ref{thm:rigid} & \lean{Rigid.eq\_rigid}, \lean{FibreBlock.IsSDS.rigid\_fibres}; \lean{not\_hasSDS\_of\_rigidRow}\\
-Result~\ref{thm:ma} & \lean{General.ma\_dvd\_contract\_sub}, \lean{General.ma\_le}, \lean{Ma.dvd\_contract\_sub}, \lean{maRule}\\
+Cor.~\ref{thm:ma} & \lean{General.ma\_dvd\_contract\_sub}, \lean{General.ma\_le}, \lean{Ma.dvd\_contract\_sub}, \lean{maRule}\\
+Prop.~\ref{cor:macomb} & \lean{maCombRule}\\
+Thm.~\ref{thm:cw195} & \lean{cw195\_100\_not\_hasSDS}\\
+Prop.~\ref{prop:divided} & \lean{General.ma\_exists\_divided}, \lean{General.ma\_exists\_divided2}, \lean{General.ma\_dvd\_contract\_quot\_sub}, \lean{IsSDS.exists\_divided}, \lean{IsSDS.exists\_divided2}, \lean{Ma.dvd\_contract\_quot\_sub}, \lean{IsSDS.prod\_dvd\_divided\_sub}; \lean{not\_hasSDS\_of\_evenContraction}; \lean{IsSDS.false\_of\_maDivided}; \lean{IsSDS.false\_of\_maDivided2}; \lean{IsSDS.false\_of\_maDividedRes}; \lean{DividedDemands.false\_of\_anyCountsMag}\\
 Prop.~\ref{prop:maedge} & \lean{General.ma\_dvd\_lam\_mul}, \lean{IsSDS.dvd\_lam\_mul\_of\_ma}\\
-Ex.~\ref{ex:ma-noncyclic} & \lean{Tests.sds981\_isSDS}, \lean{Tests.MaNonCyclic.sds981\_ma\_noncyclic\_fails}, \lean{Tests.MaNonCyclic.sds981\_not\_modEq\_on\_coset}, \lean{Tests.MaNonCyclic.sds981\_chi}\\
-Result~\ref{cor:macomb} & \lean{maCombRule}\\
+Cor.~\ref{cor:mod8} & \lean{not\_hasSDS\_of\_maDescent}, \lean{DescentCert.not\_hasSDS}\\
 Thm.~\ref{thm:halving} & \lean{hasSDS\_half\_of\_parity}, \lean{halves\_of\_isSDS}; \lean{DescentCert.not\_hasSDS}, \lean{HalfCert.not\_hasSDS}; \lean{n464\_not\_hasSDS}; \lean{HalvingCert.not\_hasSDS}, \lean{not\_hasSDS\_of\_kleinJoinRow}\\
 Ex.~\ref{ex:halving} & \lean{HalfRows.n941\_not\_hasSDS}\\
-Cor.~\ref{cor:mod8} & \lean{not\_hasSDS\_of\_maDescent}, \lean{DescentCert.not\_hasSDS}\\
-Prop.~\ref{prop:divided} & \lean{General.ma\_exists\_divided}, \lean{General.ma\_exists\_divided2}, \lean{General.ma\_dvd\_contract\_quot\_sub}, \lean{IsSDS.exists\_divided}, \lean{IsSDS.exists\_divided2}, \lean{Ma.dvd\_contract\_quot\_sub}, \lean{IsSDS.prod\_dvd\_divided\_sub}; \lean{not\_hasSDS\_of\_evenContraction}; \lean{IsSDS.false\_of\_maDivided}; \lean{IsSDS.false\_of\_maDivided2}; \lean{IsSDS.false\_of\_maDividedRes}; \lean{DividedDemands.false\_of\_anyCountsMag}\\
+Lemma~\ref{rem:defect} & \lean{FibreBlock.sum\_prim\_sq}\\
+Thm.~\ref{thm:block} & \lean{FibreBlock.IsSDS.block\_cls}, \lean{FibreBlock.block}\\
+Ex.~\ref{ex:ma-noncyclic} & \lean{Tests.sds981\_isSDS}, \lean{Tests.MaNonCyclic.sds981\_ma\_noncyclic\_fails}, \lean{Tests.MaNonCyclic.sds981\_not\_modEq\_on\_coset}, \lean{Tests.MaNonCyclic.sds981\_chi}\\
 Thm.~\ref{thm:smallexp} & \lean{not\_hasSDS\_of\_realChars}; \lean{not\_hasSDS\_of\_gaussChars}; \lean{not\_hasSDS\_of\_eisensteinChars}\\
 Thm.~\ref{thm:sylow} & \lean{General.sylow\_odd\_quot}, \lean{General.exists\_sq\_of\_two\_quot}, \lean{General.sylow\_two\_dvd\_quot}, \lean{General.sylow\_two\_not\_dvd\_quot}; \lean{not\_hasSDS\_of\_sylow}, \lean{not\_hasSDS\_of\_sylow\_two}\\
 Ex.~\ref{ex:sylow} & \lean{sylowTwoRows1\_not\_hasSDS}, \lean{sylowRows2\_not\_hasSDS}\\
@@ -90,7 +93,6 @@ Thm.~\ref{thm:doubling} & \lean{isSDS\_double}, \lean{isSDS\_double\_quot}, \lea
 Prop.~\ref{prop:skewpds} & \lean{isSDS\_skewMinus}, \lean{skewMinus\_params}, \lean{hasSDS\_skewMinus}\\
 Ex.~\ref{ex:skewpds} & \lean{Tests.SkewPdsO64.isSkewHadamard\_q}, \lean{Tests.SkewPdsO64.isPDS\_b}, \lean{Tests.SkewPdsO64.skewMinus\_eq}, \lean{Tests.SkewPdsO64.isSDS\_sds}, \lean{Tests.SkewPdsO64.params}\\
 Ex.~\ref{ex:n49} & \lean{Answer.N49.isSDS}, \lean{Answer.N49.hasSDS}\\
-Thm.~\ref{thm:cw195} & \lean{cw195\_100\_not\_hasSDS}\\
 Thm.~\ref{thm:planar} & \lean{IsSDS.false\_of\_planarZeros}\\
 Thm.~\ref{thm:pdsconverse} & \lean{FullWeight.e\_neg}, \lean{FullWeight.e\_add\_N}\\
 Cor.~\ref{cor:fullweight} & \lean{not\_hasSDS\_of\_d2}\\
@@ -99,7 +101,6 @@ Prop.~\ref{prop:exp27} & \lean{not\_hasSDS\_of\_d3}\\
 Prop.~\ref{prop:marked} & \lean{not\_hasSDS\_of\_marked}, \lean{MarkedCountsInt.not\_hasSDS\_of\_counts}\\
 Ex.~\ref{ex:n464} & \lean{n464\_not\_hasSDS}\\
 Thm.~\ref{thm:defect} & \lean{IsSDS.false\_of\_cosetWeights}, \lean{MaCosetCert.not\_hasSDS}\\
-Thm.~\ref{thm:block} & \lean{FibreBlock.IsSDS.block\_cls}\\
 Prop.~\ref{prop:blockB} & \lean{false\_of\_blocking}\\
 Prop.~\ref{prop:blockM} & \lean{false\_of\_mass}\\
 Prop.~\ref{prop:blockZ} & \lean{false\_of\_count3}\\

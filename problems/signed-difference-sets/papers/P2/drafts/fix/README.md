@@ -57,6 +57,27 @@ find. References to other sections and citations stay undefined there; that is e
 (`pdftoppm -r 70 -png …` and look at them) before you finish: no overfull lines, displays that fit, no dense
 blocks.
 
+## From wave 1 (Sections 3, 4 and 5 are done: read one of them besides Section 2)
+
+- The finished sections are `sections/counting.tex`, `sections/characters.tex` and `sections/primeonce.tex`; their
+  reports `drafts/fix/s03-report.md`, `s04-report.md` and `s05-report.md` show the form of a good report.
+- The budgets were exceeded by 10 to 25 per cent, mostly by restating hypotheses in every named statement and by
+  Result + Corollary pairs. That is accepted where the mathematics needs it. Do not add explanation beyond the
+  frozen text; where you are over budget, list in the report what could be cut or moved, in the order you would
+  take it.
+- Do not make a statement more general than the frozen one, even when the proof gives more, unless the formalized
+  statement has that generality and the report says where you read it.
+- An Example names its case in the form "with parameters $(v,k,\lambda)$ in $<group>$" (one group, on the same line
+  as "in"): a script reads it.
+- Labels of statements that turn into running text (a remark that becomes a sentence) are listed in the report
+  with every place that refers to them.
+- Notation of Sections 2 to 5 that you may need: Result `res:turyn` (Turyn's lemma as published) and Corollary
+  `thm:turyn`; `res:ma` and `thm:ma`; `prop:divided`; `thm:halving` (a), (b); Lemma `rem:defect`; Theorem
+  `thm:block`; Definition `def:slice`; Theorem `thm:slice`; Corollary `cor:ruleP` (large primes); Theorem
+  `thm:ruleR` (the multiplier theorem for p ∥ n); the paragraph "Lifting characters" with `eq:lift` in Section 5.1.
+- Section 4 is being put into the paper while you work: other files may still say "Result" where the statement is
+  now a Corollary. Ignore that; refer to statements by label with the right kind word.
+
 ## Done means
 
 The section compiles alone; every item of your list is marked in the report; every statement of your rows in the
