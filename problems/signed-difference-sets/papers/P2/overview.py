@@ -776,7 +776,7 @@ def reach_table_all(ours: list[dict], rows: list[dict], reach: dict[str, dict], 
                 body += [tex_row([r"\quad " + t.sub, "", "", "", *reach_cells(reach[t.name], notes), ""], REACH_COLS)
                          for t in c.tests if t.sub]
     head = r"Criterion & Hypothesis & Settled & Credited & Reach & Only it & Example\\"
-    cols = r"@{}p{0.24\textwidth}p{0.30\textwidth}rrrrp{0.17\textwidth}@{}"
+    cols = r"@{}p{0.23\textwidth}p{0.29\textwidth}rrrrp{0.16\textwidth}@{}"
     legend = (r"""In bold: the total of the family. """ + NO_TEST + r""": no test that runs on the whole table (a search, or a
 set). Example: the case of the Example of the criterion, else the smallest case it settles.""")
     marks = (r" $^*$\,Lower bound: the scan ran out of time on a few cases." if any("$*$" in b for b in body) else "")

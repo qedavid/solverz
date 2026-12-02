@@ -16,7 +16,7 @@ LEAN = PROBLEM / "lean" / "SignedDifferenceSets"
 SECTIONS = ["introduction", "preliminaries", "counting", "characters", "primeonce", "fielddescent", "multipliers", "lines", "constructions", "census", "technical"]
 REMARK = "remark"  # listed only when CLOSER names it
 ENVS = ("theorem", "lemma", "proposition", "corollary", "example", "result", REMARK)  # also their dagger forms (a trailing d)
-BEGIN = re.compile(r"\\begin\{(" + "|".join(ENVS) + r")d?\}(?:\[[^\n]*?\])?(?:\\label\{([^}]*)\})?\s*(?:%\s*(.*))?$")
+BEGIN = re.compile(r"\\begin\{(" + "|".join(ENVS) + r")d?\}(?:\[[^\n]*?\])?(?:\\label\{([^}]*)\})?(?:\\label\{[^}]*\})*\s*(?:%\s*(.*))?$")
 GENERAL = "General."  # names of lean/SignedDifferenceSets/General/
 DECL = re.compile(r"^(?:@\[[^\]]*\]\s*)*(?:(?:private|protected|noncomputable|nonrec)\s+)*(?:theorem|lemma|def|abbrev)\s+(\S+)", re.M)
 
@@ -75,7 +75,7 @@ CLOSER = {
     "thm:inertia": ["General.no_autocorr_inertia", "General.IsSDS.no_contraction_inertia", "InertiaDescent.false_of_inertia"],
     "thm:confinement": ["Confinement.mul_le_of_confined"],
     "thm:rigid": ["Rigid.eq_rigid", "FibreBlock.IsSDS.rigid_fibres"],
-    "thm:halving": ["hasSDS_half_of_parity", "halves_of_isSDS"],
+    "thm:halving": ["hasSDS_half_of_parity", "halves_of_isSDS", "IsSDS.exists_halving_params", "exists_halves_params"],
     "prop:divided": ["General.ma_exists_divided", "General.ma_exists_divided2", "General.ma_dvd_contract_quot_sub",
                      "IsSDS.exists_divided", "IsSDS.exists_divided2", "Ma.dvd_contract_quot_sub", "IsSDS.prod_dvd_divided_sub"],
     "cor:mod8": ["not_hasSDS_of_maDescent", "DescentCert.not_hasSDS"],  # C26's HalfCert.not_hasSDS is thm:halving's
@@ -145,7 +145,7 @@ CLOSER = {
     "ex:parity": ["ParityRows.parityRows_not_hasSDS"],
     "ex:complement": ["Answer.N3.not_hasSDS"],
     "ex:halving": ["HalfRows.n941_not_hasSDS"],
-    "ex:sylow": ["sylowTwoRows1_not_hasSDS", "sylowRows2_not_hasSDS"],
+    "ex:sylow": ["sylowTwoRows1_not_hasSDS"],  # the case of the example, (112,84,20) in Z_2 x Z_56 (N2640)
     "ex:cube": ["CubeRuleRows.n14422_not_hasSDS", "TomographyFlatRows.N1227.not_hasSDS"],
     "ex:ruleP": ["G3Rows.n1110_not_hasSDS"],
     "ex:ruleR": ["G3RRows.n884_not_hasSDS"],
@@ -156,11 +156,34 @@ CLOSER = {
     "rem:matower": ["MaTowerCert.not_hasSDS"],
     "prop:sc2": ["TwoPowerSlices.level_of_ac", "TwoPowerRing.two_pow_dvd_of_negacyclic", "TwoPowerSlices.one_active"],
     "prop:klein": ["KleinTomography.klein_demands", "not_hasSDS_of_kleinKills", "KleinCert.not_hasSDS"],
+    "lem:descentbound": ["FieldDescent.totient_mul_le_of_chi"],
+    "ex:unram": ["unramifiedRows1_not_hasSDS"],
+    "ex:forced": ["IndexQSignRows.n63314_not_hasSDS"],
 }
 # label -> the text of a row that has no single Lean name
 NOTE = {
     "thm:main": r"one theorem for each case: the column \texttt{lean} of \texttt{instances.csv} and of "
                 r"\texttt{papers/P2/data/cases.tsv}",
+    # a Result as published: formalized in the form of the Corollary after it (Section 11.1)
+    "res:turyn": r"in the form of Corollary~\ref{thm:turyn}",
+    "res:selfconjvalue": r"in the form of Corollary~\ref{thm:selfconjvalue}",
+    "res:descent": r"in the form of Corollary~\ref{thm:descent}",
+    "res:ma": r"in the form of Corollary~\ref{thm:ma}",
+    "res:modq": r"in the form of Corollary~\ref{thm:modq}",
+    "res:fbound": r"in the form of Corollary~\ref{thm:fbound}",
+    "res:partial": r"in the form of Corollaries~\ref{thm:exempt} and~\ref{thm:partial}",
+    "res:tan": r"in the form of Corollary~\ref{thm:tan}",
+    # statements with a dagger: not formalized; what the library has of them
+    "rem:pds": r"not formalized; a converse for $k = v-1$ is Theorem~\ref{thm:pdsconverse}",
+    "thm:lineblocks": r"not formalized in this generality; with the maps and the inversion identity as hypotheses: "
+                      r"\lean{LineBlocks.IsSDS.fibreTypes}, \lean{FibreBlock.IsSDS.rigid\_fibres}; "
+                      r"\lean{LineBlocks.not\_hasSDS\_data}",
+    "rem:c7c49": r"not formalized",
+    "rem:nl": r"not formalized; the sets for $m = 3$ and $m = 4$: \lean{Answer.N735.hasSDS}, \lean{Answer.N17201.hasSDS}",
+    "prop:lehmer": r"not formalized; the sets at $p = 601$, $1289$ and $4201$: \lean{BeyondSets.O530.hasSDS}, "
+                   r"\lean{BeyondSets.O531.hasSDS}, \lean{BeyondSets.O532.hasSDS}",
+    "prop:amnoncyclic": r"not formalized; the cyclic forms are Theorems~\ref{thm:signedam}, \ref{thm:intchannel} "
+                        r"and~\ref{thm:confinement}",
 }
 # the searches of Appendix C (paragraphs, not numbered statements): row heading, claim
 EXTRA = [
@@ -215,7 +238,8 @@ def statements() -> list[tuple[str, str, list[str]]]:
 
 
 def tex_lean(names: list[str]) -> str:
-    return ", ".join(r"\lean{" + n.replace("_", r"\_") + "}" for n in names) or "---"
+    return ", ".join(r"\lean{" + n.replace("_", r"\_\allowbreak ").replace(".", r".\allowbreak ") + "}"
+                     for n in names) or "---"  # breakable after dots and underscores
 
 
 def main() -> None:
@@ -254,7 +278,8 @@ def main() -> None:
 Every statement of this paper that a case or a set rests on is a theorem of the library in~\repo{} at the tag
 \texttt{\baselineTag}, namespace \lean{SignedDifferenceSets}. The table lists the Lean names of each numbered
 statement: first the theorems that state it as printed, then, after a semicolon, the tests and certificates that apply it to the
-cases. For a statement headed \emph{proved on paper} only the tests are in Lean. Names beginning with \lean{General.} are the general
+cases. A Result quoted as published is formalized in the form of the Corollary that follows it. A statement with a dagger is
+not formalized; its row says what the library has of it. Names beginning with \lean{General.} are the general
 forms of the main theorems, in the library's folder \texttt{General}. For an Example the table gives the theorem of its case. The
 last rows are the two searches of Appendix~\ref{app:searches} that are not numbered statements. Every settled case is a theorem \lean{¬ HasSDS G k λ} or
 \lean{HasSDS G k λ} in a case file, listed with the case in the repository's table \texttt{instances.csv}; every set is in

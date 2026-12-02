@@ -81,7 +81,18 @@ note is `drafts/handoff-2026-12-01.md` (history).
    (WP1.13); the 258 open cases with one coefficient −1 (macro `\oneMinusOpen`); the existence frontier (WP1.12);
    the note on the 3-case difference to He and Wu's own count; RDS(469, n, 208, λ) (wording, and whether the RDS
    fold is formalized).
-4. **Mechanical assembly:** the scripts of the generated tables and of the family figure (`overview.py`: no "Lean
+4. **DONE 2026-12-02 night (the user's go).** The criteria table: no Lean-name column, the statements' titles as row
+   names, current family titles; the sets' tables: neutral captions and wording, 'New here', version 2.0 for the
+   date, source check D4, X1, X2; FMX 2016 as the first public record of eleven sets in both scripts' data
+   (`data/census/literature.tsv`, `first_public.tsv`: `\oursFirst` -3, `\johnsonFirst` -7); the family figure
+   without section numbers, 'not settled here'; the bibliography (no undefined key; the ProofXiv notes by platform
+   with the neutral note; ten uncited entries left in the file for the Introduction: almnr, dissett, gordon-26,
+   hall47, jedwab-li, kohnert, mcfarland-ma90, mcfarland-rice, mcfarland89, polhill08); the Lean index (137 rows:
+   every numbered statement; Results as published point to their Corollary; a note at each dagger); §11.5 lists
+   all daggers; the nothing-lost check (all 147 statements and tables of the frozen draft are in the paper or
+   dropped by a recorded decision; `tab:carryover` waits for the Introduction); no overfull box. NOT done here:
+   the 4ndrxxs sub-class (item 6), `uildFullHours` (item 9), `fig:open` (the Introduction). Original entry:
+   **Mechanical assembly:** the scripts of the generated tables and of the family figure (`overview.py`: no "Lean
    name" column, row names without rule letters, caption; `existence.py`: captions, "version 2.0" for the date,
    `credits.tsv` part letters and the FMX first-public data; `figures.py`/`sieve.py`: section numbers, "not settled
    here"; `census.py`: `tab:smallest`); the bibliography (entries `li-momihara` arXiv:2507.18045 and

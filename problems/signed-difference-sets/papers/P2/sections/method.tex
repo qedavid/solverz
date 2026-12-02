@@ -118,9 +118,13 @@ transcription and is not a proof.
 
 \subsection{Limitations}
 
-Proposition~\ref{rem:c7c49} carries a dagger, so the cases with $n = 196$ in $\mathbb{Z}_7\times\mathbb{Z}_{49}$
-that it excludes stay open until it is formalized. The cases labelled E have no Lean
-certificate, and Baumert's spectral method (Appendix~\ref{app:searches}) is a Lean theorem only for cyclic groups.
+The statements with a dagger are not formalized: Result~\ref{rem:pds}, Theorem~\ref{thm:lineblocks} in the
+generality printed, Proposition~\ref{rem:c7c49}, Corollary~\ref{rem:nl}, and Propositions~\ref{prop:lehmer}
+and~\ref{prop:amnoncyclic}; neither is the theorem of Johnson quoted in Remark~\ref{rem:johnsonA}. None of them
+settles a case: the cases with $n = 196$ in $\mathbb{Z}_7\times\mathbb{Z}_{49}$ that
+Proposition~\ref{rem:c7c49} excludes, and those that Proposition~\ref{prop:amnoncyclic} and Johnson's theorem
+would exclude, are not settled here. The cases labelled E have no Lean certificate, and Baumert's method
+(Appendix~\ref{app:searches}) is a Lean theorem only for cyclic groups.
 For \openLeanOutside{} cases of Section~\ref{sec:open} a Lean file exists that the library root does not import.
 We have not compiled the formal proofs or run the scripts of other sources for cases of
 Section~\ref{sec:open}.
