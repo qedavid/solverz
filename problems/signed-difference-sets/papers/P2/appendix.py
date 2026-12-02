@@ -13,10 +13,10 @@ from pathlib import Path
 HERE = Path(__file__).parent
 PROBLEM = HERE.parents[1]
 LEAN = PROBLEM / "lean" / "SignedDifferenceSets"
-SECTIONS = ["introduction", "preliminaries", "counting", "characters", "primeonce", "descent", "lines", "constructions", "moved-from-s2", "census", "technical"]
+SECTIONS = ["introduction", "preliminaries", "counting", "characters", "primeonce", "fielddescent", "multipliers", "lines", "constructions", "moved-from-s2", "census", "technical"]
 REMARK = "remark"  # listed only when CLOSER names it
-ENVS = ("theorem", "lemma", "proposition", "corollary", "example", "result", REMARK)
-BEGIN = re.compile(r"\\begin\{(" + "|".join(ENVS) + r")\}(?:\[[^\n]*?\])?(?:\\label\{([^}]*)\})?\s*(?:%\s*(.*))?$")
+ENVS = ("theorem", "lemma", "proposition", "corollary", "example", "result", REMARK)  # also their dagger forms (a trailing d)
+BEGIN = re.compile(r"\\begin\{(" + "|".join(ENVS) + r")d?\}(?:\[[^\n]*?\])?(?:\\label\{([^}]*)\})?\s*(?:%\s*(.*))?$")
 GENERAL = "General."  # names of lean/SignedDifferenceSets/General/
 DECL = re.compile(r"^(?:@\[[^\]]*\]\s*)*(?:(?:private|protected|noncomputable|nonrec)\s+)*(?:theorem|lemma|def|abbrev)\s+(\S+)", re.M)
 

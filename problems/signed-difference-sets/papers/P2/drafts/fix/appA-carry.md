@@ -18,3 +18,34 @@ of its text still speaks the old language and is rewritten with the appendix. Fr
   Lemma `rem:defect`.
 - Section 3's writer: Theorem `thm:pdsconverse` proves the symmetry that Proposition `res:onezero` cites from
   Delsarte-Goethals-Seidel; moving it into 3.3 would make that proposition self-contained (the user's call).
+
+## From wave 2's integration (Section 8)
+
+- `technical.tex` l. 919: the join uses Corollary `thm:mcfarland` for the contraction to V where only gcd(|V|, n) = 1
+  is assumed; it should be Corollary `thm:contracted` (the Section 8 writer's point 4).
+- Index: `thm:lineblocks` is a Theorem with a dagger now (formalized: `LineBlocks.IsSDS.fibreTypes` with the maps and
+  the inversion identity as hypotheses; `FibreBlock.IsSDS.rigid_fibres`); no row for `rem:c7c49`; optional row for
+  `eq:linesum` (`Tomography.sum_contract_linesQ`).
+- For Section 10 and the Introduction: a result with a dagger settles no case of the table (the sentence "the 7 cases
+  stay open here until Lean has the proof" left Section 8); Johnson's claim on these cases (the sentence with
+  `\sevenFortyNineJohnsonClaim`) left the text and is in `drafts/fix/s08-report.md`.
+- `problems.tex` l. 40 ("Remark rem:c7c49 in Lean") is a task, not a problem (St12).
+
+## From wave 2's integration (Sections 6 and 7)
+
+- OPEN, the user's call: the remark on Johnson's "Theorem A" (decided earlier as a full remark in the old Section 6;
+  it is a multiplier theorem with a size condition, so its place is Section 7, after Remark `rem:ramified`). It is
+  not in the text because its source is non-archival (Cv8). A ready Remark in the new notation is in
+  `drafts/fix/s07-report.md`, part 5, point 10. `problems.tex` l. 31 points to Section 7 for it.
+- `sections/constructions.tex` l. 366-370 defines "numerical multiplier" a second time: with Section 9 (wave 3) it
+  becomes "multiplier up to sign" (Definition `def:multiplier`).
+- `sections/data.tex` l. 30-32: the row name "Rule Q"; `sections/technical.tex` l. 422-446 (`rem:leungschmidtAB`) is
+  referred to from Section 6 as a Remark.
+- Index: new rows `ex:unram` (`unramifiedRows1_not_hasSDS`), `lem:descentbound` (`FieldDescent.totient_mul_le_of_chi`),
+  `ex:forced` (`IndexQSignRows.n63314_not_hasSDS`); Proposition `ex:smt` prints a translate ([190]D_0) of the set of
+  the Lean row.
+- `census.tex` and `problems.tex` use `sec:family6` for "Field descent and multipliers": with Section 10 and 12 they
+  refer to Sections 6 and 7 (`sec:family6`, `sec:multipliers`).
+- Citations dropped by the Section 7 writer because no record shows them read: Arasu-Xiang, McFarland-Ma 1990, BJL
+  Lemma VI.5.4, Lander Thm 5.3, McFarland's thesis at the partial multiplier theorem (list in `s07-report.md`, part 3).
+

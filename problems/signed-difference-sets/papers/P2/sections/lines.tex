@@ -1,215 +1,436 @@
-\section{Lines and channels}\label{sec:family7}
+\section{Combining several quotients}\label{sec:family7}
 
-Every criterion so far looks at one quotient, one prime and one modulus at a time. The criteria of this section combine
-several quotients of the same group. Section~\ref{sec:lines} takes the $p+1$ quotients of $\mathbb{Z}_p^2$ by its lines:
-the identity of Iiams, Liebler and Smith (Result~\ref{thm:ils}) recovers the contraction to $\mathbb{Z}_p^2$ from the
-contractions along the lines, so the conditions on the cyclic quotients, each of which may hold on its own, have to hold
-together. Section~\ref{sec:channels} twists a contraction by a character of a subgroup; the twisted contraction is a
-\emph{channel}. Tan's theorem (Result~\ref{thm:tan}) gives multipliers for channels, and several channels together determine
-a contraction. Both results are published, the identity for difference sets and the channel theorem for weighing matrices;
-the identity is linear in $D$ and the channel theorem is a character argument, so both hold for signed difference sets
-(Section~\ref{sec:carryover}). Ours are the use of the identity as a search over all lines, which we call line tomography,
-its closed form at $n = p^2$ (Theorem~\ref{thm:tomosq}), the line blocks (Theorem~\ref{thm:lineblocks}), the signed form of
-Arasu and Ma's theorem on the channel of order $p$ (Theorem~\ref{thm:signedam}), and the joins of several channels as
-complete tests. Table~\ref{tab:reach}, in Appendix~\ref{app:reach}, gives the cases each criterion settles and its reach.
+The criteria so far use one quotient of $G$ at a time. Here several quotients are used together. For a quotient
+$\mathbb{Z}_p^2$, the identity of Iiams, Liebler and Smith expresses the contraction to $\mathbb{Z}_p^2$ by the
+contractions to its $p+1$ cyclic quotients, so the conditions on these have to hold together
+(Section~\ref{sec:lines}). At $n = p^2$ this gives a criterion without a search (Theorem~\ref{thm:tomosq}) and, in
+the groups $\mathbb{Z}_q^2\times V$, a formula for $k$ (Theorem~\ref{thm:lineblocks}). A count of the same kind
+shows that $\mathbb{Z}_7\times\mathbb{Z}_{49}$ has no signed difference set with $n = 196$
+(Proposition~\ref{rem:c7c49}). Section~\ref{sec:channels} treats contractions twisted by a character, to which
+Tan's multiplier theorem applies, and derives a signed form of a theorem of Arasu and Ma on circulant weighing
+matrices of prime-power weight (Theorem~\ref{thm:signedam}).
 
-\subsection{Lines on a non-cyclic Sylow subgroup}\label{sec:lines}
+\subsection{Line sums on \texorpdfstring{$\mathbb{Z}_p^2$}{Zp x Zp}}\label{sec:lines}
 
-When the Sylow $p$-subgroup is not cyclic, Ma's lemma (Corollary~\ref{thm:ma}) applies only to its cyclic quotients, and each
-of them alone may admit coset sums although $G$ has no signed difference set. The criteria of this subsection use all of
-them together. The first is the following identity, which recovers a function on $\mathbb{Z}_p^r$ from its sums along
-hyperplanes.
+When a Sylow $p$-subgroup is not cyclic, Ma's lemma (Corollary~\ref{thm:ma}) applies only to its cyclic quotients, and
+each of them alone may admit coset sums although $G$ has no signed difference set. The following identity recovers
+an element of $\mathbb{Z}[\mathbb{Z}_p^r]$ from its sums over the cosets of the subgroups of index $p$.
 
-\begin{result}[Iiams, Liebler and Smith~{\cite[\S2]{ils}}; Iiams~{\cite[\S2]{iiams}}]\label{thm:ils} % C40, C41, C43
-Let $\pi\colon G\to Q$ be a homomorphism, $D\colon G\to\{0,\pm1\}$, and $f_1,\dots,f_N\colon Q\to\mathbb{Z}_p$ homomorphisms such
-that every $z\in Q$ lies in the kernel of all of them or of exactly $\alpha$ of them. Let $Q_0 = \bigcap_i\ker f_i$ and, for
-$q\in Q$, $y_i(q) = \sum D(x)$ over the $x$ with $f_i(\pi(x)) = f_i(q)$ and $Z(q) = \sum D(x)$ over the $x$ with
-$\pi(x)-q\in Q_0$. Then
+\begin{result}[the inversion formula; see Iiams, Liebler and Smith~{\cite[\S2]{ils}}, Iiams~{\cite[\S2]{iiams}}]\label{res:ils}
+Let $p$ be a prime, $r\ge1$, and let $a\in\mathbb{Z}[\mathbb{Z}_p^r]$ have coefficient sum $s$. Then
 \[
-  \sum_{i=1}^N y_i(q) = \alpha\,s + (N-\alpha)\,Z(q) \qquad (q\in Q).
+  p^{r-1}\,a(g) = \sum_U\,\sum_{x\in g+U}a(x)-\frac{p^{r-1}-1}{p-1}\,s\qquad\text{for all } g\in\mathbb{Z}_p^r ,
 \]
+where $U$ runs over the $(p^r-1)/(p-1)$ subgroups of index $p$ of $\mathbb{Z}_p^r$.
 \end{result}
 
-\begin{remark}[proved in~{\cite[\S2]{ils}}]\label{rem:ils}
-For $\pi$ onto $Q = \mathbb{Z}_p^r$ and one nonzero linear form $f$ for each line of the dual, $N = (p^r-1)/(p-1)$, every
-$z\neq0$ lies in the kernel of $\alpha = (p^{r-1}-1)/(p-1)$ forms, $Q_0 = 0$, and $Z = W$ is the contraction to
-$\mathbb{Z}_p^r$. The identity becomes Iiams, Liebler and Smith's inversion formula
-\[
-  p^{r-1}\,W(q) = \sum_f y_f(f(q)) - \frac{p^{r-1}-1}{p-1}\,s ,
-\]
-with $y_f$ the contraction along $f\circ\pi$. Lean has the counts of forms only as the hypothesis of
-Result~\ref{thm:ils}, and the case $r=2$, $G = \mathbb{Z}_p^2$ also on its own.
-\end{remark}
+The formula is published for the contraction of a difference set to $\mathbb{Z}_p^r$. It is linear in $a$, and we
+use it in the following form.
 
-For $r = 2$ the forms are the $p+1$ \emph{lines} through $0$ of $\mathbb{Z}_p^2$: the line contractions $Y_0,\dots,Y_p$ of $D$
-satisfy $\sum_jY_j = s+p\,W$. Each $Y_j$ is restricted by the criteria for the cyclic quotient $\mathbb{Z}_p$, and a case dies
-when no choice of one admissible vector per line makes $\sum_jY_j-s$ divisible by $p$ with quotient in the box; we call this
-\emph{line tomography} (Figure~\ref{fig:lines}). As a search over the line contractions it settles $\zrows{Z44}+\zrows{Z90}$ cases
-(Section~\ref{sec:method}). At $n = p^2$ no search is needed.
+\begin{corollary}[the form we use]\label{thm:ils} % C40, C41, C43
+Let $\pi\colon G\to Q$ be a homomorphism to an abelian group $Q$, let $p$ be a prime, and let
+$f_1,\dots,f_N\colon Q\to\mathbb{Z}_p$ be homomorphisms such that every $z\in Q$ lies in the kernel of all of them
+or of exactly $\alpha$ of them. Let $Q_0 = \bigcap_i\ker f_i$, and let $D\in\mathbb{Z}[G]$ have coefficients in
+$\{0,\pm1\}$ and coefficient sum $s$. Then, for every $g\in Q$,
+\[
+  \sum_{i=1}^N\ \sum_{f_i(\pi(x)) = f_i(g)}D(x) = \alpha\,s+(N-\alpha)\sum_{\pi(x)-g\in Q_0}D(x) ,
+\]
+the inner sums over $x\in G$.
+\end{corollary}
+
+\begin{proof}
+For $x\in G$, the number of indices $i$ with $f_i(\pi(x)-g) = 0$ is $N$ if $\pi(x)-g\in Q_0$, and $\alpha$ otherwise.
+Multiplying by $D(x)$ and summing over $x$ gives the identity.
+\end{proof}
+
+For $Q = \mathbb{Z}_p^r$ and one homomorphism onto $\mathbb{Z}_p$ with kernel $U$ for each subgroup $U$ of index $p$,
+we have $N = (p^r-1)/(p-1)$, $\alpha = (p^{r-1}-1)/(p-1)$ and $Q_0 = 0$, and the identity is that of
+Result~\ref{res:ils} for $a = \pi(D)$.
+
+Now let $\pi\colon G\to\mathbb{Z}_p^2$ be surjective with fibres of size $c$. The $p+1$ subgroups $L$ of order $p$ of
+$\mathbb{Z}_p^2$ are its \emph{lines}. Let $a = \pi(D)$, and let $Y_L$ be the contraction of $D$ to
+$\mathbb{Z}_p^2/L\cong\mathbb{Z}_p$, which has fibres of size $cp$. Then
+\begin{equation}\label{eq:linesum}
+  \sum_LY_L(g+L) = s+p\,a(g)\qquad\text{for all } g\in\mathbb{Z}_p^2 .
+\end{equation}
+Each $Y_L$ satisfies the conditions for the cyclic quotient $\mathbb{Z}_p$, and~\eqref{eq:linesum} couples them: the
+parameters are excluded if no choice of one admissible $Y_L$ for each line makes $\sum_LY_L(g+L)-s$ divisible by $p$
+with quotient in $[-c,c]$ for every $g$. We call this test \emph{line tomography} (Figure~\ref{fig:lines}); it is
+decided by a search (Appendix~\ref{app:searches}). At $n = p^2$ no search is needed. In this case
+$s^2 = n+\lambda v = p^2(1+\lambda c)$ by Result~\ref{lem:square}, so a signed difference set has $s = \pm pq$ with
+$q^2 = 1+\lambda c$.
 
 \input{figures/lines}
 
-\begin{theorem}[tomography at $n = p^2$]\label{thm:tomosq} % C44
-Let $p$ be a prime, $\pi\colon G\to\mathbb{Z}_p^2$ surjective with fibres of size $c$, $n = p^2$, and $s = pq$ an integer
-with $s^2 = k+\lambda(v-1)$. If $cp<q+p-1$ and $p\nmid q+1$, then $G$ has no signed difference set with parameters
-$(v,k,\lambda)$.
+\begin{theorem}[line sums at $n = p^2$]\label{thm:tomosq} % C44
+Let $p$ be a prime, let $G$ have a quotient $\mathbb{Z}_p^2$ with fibres of size $c$, and let $(v,k,\lambda)$ be
+parameters with $n = p^2$ and $1+\lambda c = q^2$ for an integer $q\ge0$. If
+\[
+  cp<q+p-1\qquad\text{and}\qquad p\nmid q+1 ,
+\]
+then $G$ has no signed difference set with parameters $(v,k,\lambda)$.
 \end{theorem}
 
 \begin{proof}
-Let $D$ be such a set; replacing $D$ by $-D$ if necessary, $\sum_xD(x) = s$.
-Let $Y$ be the contraction along a line, a function on $\mathbb{Z}_p$ with fibres of size $cp$ and autocorrelation
-$p^2[g=0]+\lambda cp$. For $\chi\neq1$, $|\chi(Y)|^2 = p^2$ in $\mathbb{Z}[\zeta_p]$, where $p$ is totally ramified, so
-$p\mid\chi(Y)$. Hence $p(Y(x)-Y(y)) = \sum_{\chi\neq1}\chi(Y)(\overline{\chi(x)}-\overline{\chi(y)})$ lies in
-$p(1-\zeta_p)\mathbb{Z}[\zeta_p]\cap\mathbb{Z} = p^2\mathbb{Z}$: $Y$ is constant modulo $p$. By Parseval
-$\sum_xY(x)^2 = pq^2+p(p-1)$, so $d = Y-q$ has $\sum d = 0$ and $\sum d^2 = p(p-1)$, and $d\equiv\delta\pmod p$ for one
-$\delta$. Writing $d = \delta+pe$, $\sum e = -\delta$ and $\sum d^2 = p^2\sum e^2-p\delta^2$, so
-$p\sum e^2-\delta^2 = p-1$ and $\delta\equiv\pm1\pmod p$, with $\sum e^2 = 1$ for $\delta = \pm1$. For $\delta = -1$ some
-entry is $q+p-1>cp$, outside the box; so $Y\equiv q+1\pmod p$ on every line. Then Result~\ref{thm:ils} at $0$,
-$pW(0) = \sum_{j=0}^{p}Y_j(0)-s$, gives $0\equiv(p+1)(q+1)-pq\equiv q+1\pmod p$.
+Let $D$ be such a set. Replacing $D$ by $-D$ if necessary, $s = pq$. Let $L$ be a line and $Y = Y_L$. By
+Result~\ref{lem:contraction}, $YY^{(-1)} = p^2+\lambda cp\,\mathbb{Z}_p$ and $|Y(x)|\le cp$. For a character
+$\chi\neq\chi_0$ of $\mathbb{Z}_p$ we have $|\chi(Y)|^2 = p^2$ in $\mathbb{Z}[\zeta_p]$, where $p$ is totally
+ramified, so $p$ divides $\chi(Y)$. By Fourier inversion,
+\[
+  p\,\bigl(Y(x)-Y(y)\bigr) = \sum_{\chi\neq\chi_0}\chi(Y)\bigl(\overline{\chi(x)}-\overline{\chi(y)}\bigr)
+\]
+lies in $p(1-\zeta_p)\mathbb{Z}[\zeta_p]\cap\mathbb{Z} = p^2\mathbb{Z}$. So the coefficients of $Y$ are congruent
+modulo $p$.
+
+Let $d = Y-q\,\mathbb{Z}_p$. Since $\sum_xY(x) = pq$ and $\sum_xY(x)^2 = p^2+\lambda cp = pq^2+p(p-1)$, we have
+\[
+  \sum_xd(x) = 0\qquad\text{and}\qquad \sum_xd(x)^2 = p(p-1) .
+\]
+Write $d(x) = \delta+p\,e(x)$ with one integer $\delta$. Then $\sum_xe(x) = -\delta$, and the second relation
+becomes $p\sum_xe(x)^2-\delta^2 = p-1$. So $\delta\equiv\pm1\pmod p$, and we may take $\delta = \pm1$; then
+$\sum_xe(x)^2 = 1$, and $e$ is $-\delta$ at one point and $0$ elsewhere. For $\delta = -1$ one coefficient of $Y$ is
+$q+p-1>cp$, which is excluded. Hence $\delta = 1$, and $Y_L(x)\equiv q+1\pmod p$ for every line $L$ and every $x$.
+Now~\eqref{eq:linesum} at $g = 0$ gives
+\[
+  0\equiv\sum_LY_L(L)-s\equiv(p+1)(q+1)-pq\equiv q+1\pmod p . \qedhere
+\]
 \end{proof}
 
-Here $p\mid s$ always holds, since $s^2 = p^2(1+\lambda c)$. For difference sets constancy modulo $p$ is
-Turyn's~\cite[Lemma~3]{turyn}; the bound and the signed form are ours. It settles \lrows{TomographySquareRows} cases.
+For difference sets the congruence of the coefficients of $Y_L$ modulo $p$ is Turyn's~\cite[Lemma~3]{turyn}.
 
 \begin{example}\label{ex:tomosq}
-There is no signed difference set with parameters $(147,134,85)$ in $\mathbb{Z}_7\times\mathbb{Z}_{21}$: $n = 49$, $p = 7$,
-$c = 3$ and $s = 112 = 7\cdot16$, so $cp = 21<q+p-1 = 22$ and $7\nmid 17$. For a single line the proof leaves the vector
-$(17,\dots,17,10)$ up to translation, which meets every condition on $\mathbb{Z}_7$; the contradiction comes only from the
-identity over all eight lines.
+There is no signed difference set with parameters $(147,134,85)$ in $\mathbb{Z}_7\times\mathbb{Z}_{21}$. Here
+$n = 49$, $p = 7$, $c = 3$ and $1+\lambda c = 16^2$, so $q = 16$, $cp = 21<q+p-1 = 22$ and $7\nmid17$. For a single line the
+proof leaves the coset sums $(17,\dots,17,10)$ up to translation, which satisfy all conditions of
+Result~\ref{lem:contraction} on $\mathbb{Z}_7$. The contradiction comes only from~\eqref{eq:linesum} over all eight
+lines.
 \end{example}
 
-On $\mathbb{Z}_p^2\times V$ with the Sylow subgroup $\mathbb{Z}_p^2$ as a factor, the block structure at $n = p^{2a}$
-(Theorem~\ref{thm:block} in Appendix~\ref{app:technical}) for the $p+1$ line maps and Theorem~\ref{thm:rigid} for the
-contraction to $V$ give finer structure: each line is owned by one fibre of $V$. At $n = q^2$ the owners determine $k$.
+\paragraph{The groups $\mathbb{Z}_q^2\times V$ at $n = q^2$.}
+Let $G = \mathbb{Z}_q^2\times V$ with $q\nmid|V|$. For a line $L$ of $\mathbb{Z}_q^2$ the group
+$H_L = (\mathbb{Z}_q^2/L)\times V$ is a quotient of $G$ of the form $\mathbb{Z}_q\times V$, so the block structure
+of Theorem~\ref{thm:block} holds for each of the $q+1$ lines. Together with Theorem~\ref{thm:rigid} for the
+contraction to $V$ it determines $k$.
 
-\begin{theorem}[line blocks]\label{thm:lineblocks} % C64
-Let $D$ be a signed difference set with $n = q^2$, $q$ an odd prime, and $G = \mathbb{Z}_q^2\times V$ with $\gcd(|V|,q) = 1$,
-$|V|\ge2$ and $q$ self-conjugate modulo $\exp V$. Then there are integers $\Delta_y$ and $\alpha_y,\beta_y\ge0$ ($y\in V$)
-with $q\Delta_y$ the sum of $D$ over $\mathbb{Z}_q^2\times\{y\}$,
+\begin{theoremd}[line blocks]\label{thm:lineblocks} % C64
+Let $D$ be a signed difference set with parameters $(v,k,\lambda)$ in $G = \mathbb{Z}_q^2\times V$, where $q$ is an
+odd prime, $n = q^2$, $\gcd(|V|,q) = 1$, $|V|\ge2$ and $q$ is self-conjugate modulo $\exp V$. Then for every $y\in V$
+the sum of $D$ over $\mathbb{Z}_q^2\times\{y\}$ is $q\Delta_y$ for an integer $\Delta_y$, and there are integers
+$\alpha_y,\beta_y\ge0$ with
 \[
-  q\mid\Delta_y+\alpha_y-\beta_y,\qquad \alpha_y+\beta_y\le q+1,\qquad \Delta_y^2+(q-1)(\alpha_y+\beta_y)\le q^2,
+  q\mid\Delta_y+\alpha_y-\beta_y,\qquad \alpha_y+\beta_y\le q+1,\qquad \Delta_y^2+(q-1)(\alpha_y+\beta_y)\le q^2
 \]
-$\sum_y(\alpha_y+\beta_y) = q+1$ and $k = \sum_y\bigl(\Delta_y^2+(q-1)(\alpha_y+\beta_y)\bigr)$. Moreover
-$\Delta_y = b+\varepsilon[y = y_0]$ for integers $b$, $\varepsilon = \pm1$ and some $y_0$, so $k = q^2+|V|b^2+2\varepsilon b$.
-\end{theorem}
+for all $y\in V$, and
+\[
+  \sum_{y\in V}(\alpha_y+\beta_y) = q+1,\qquad k = \sum_{y\in V}\bigl(\Delta_y^2+(q-1)(\alpha_y+\beta_y)\bigr) .
+\]
+Moreover, $\Delta_y = b+\varepsilon\,\delta_{y,y_0}$ for some $b\in\mathbb{Z}$, $\varepsilon\in\{\pm1\}$ and
+$y_0\in V$, so that
+\[
+  k = q^2+|V|\,b^2+2\varepsilon b .
+\]
+\end{theoremd}
 
 \begin{proof}
-For a line $L$ through $0$, the map $\psi_L\colon G\to(\mathbb{Z}_q^2/L)\times V\cong\mathbb{Z}_q\times V$ is as in
-Theorem~\ref{thm:block} with $r = 1$, so $Z_L = (qY_L-S_L)/q$ is $\eta_L(1_{h+P}-q[h])$ on one fibre $y$: the line is
-\emph{owned} by $y$ with sign $\eta_L$. Let $\alpha_y$, $\beta_y$ be the numbers of lines owned by $y$ with sign $+1$ and
-$-1$, and $k_y$ the number of nonzero values of $D$ on the fibre $y$; every line has one owner, so
-$\sum_y(\alpha_y+\beta_y) = q+1$. On the fibre $y$, the characters of $\mathbb{Z}_q^2$ are the trivial one, with value $q\Delta_y$, and
-$q-1$ per line, with absolute value $q$ on the owned lines and $0$ on the others; Parseval on the fibre gives
-$q^2k_y = q^2\Delta_y^2+(q-1)q^2(\alpha_y+\beta_y)$, and $k_y\le q^2$. Fourier inversion at the point $0$ of the fibre gives the congruence. The
-contraction to $V$ is $q\Delta$ with autocorrelation $q^2[g=0]+\lambda q^2$; it is constant modulo $q$ by
-Corollary~\ref{thm:turyn}, so Theorem~\ref{thm:rigid} gives $\Delta = b+\varepsilon[y=y_0]$, and summing $k_y$ gives $k$.
+Let $a_V$ be the contraction of $D$ to $V$, and for $y\in V$ let $D_y\in\mathbb{Z}[\mathbb{Z}_q^2]$ be the
+restriction of $D$ to $\mathbb{Z}_q^2\times\{y\}$, with $D_y(x) = D(x,y)$ and $k_y$ nonzero coefficients. Fix a line
+$L$, let $a_L$ be the contraction of $D$ to $H_L$, and let $P = (\mathbb{Z}_q^2/L)\times0$ be the subgroup of order
+$q$ of $H_L$. The cosets of $P$ are the fibres of $H_L\to V$, so the sum $S(h)$ of Theorem~\ref{thm:block} is
+$a_V(y)$ for $h$ in the fibre of $y$. That theorem, with $j = 1$, $K = V$ and $n = q^2$, gives $h_L\in H_L$ and
+$\eta_L\in\{\pm1\}$ with
+\[
+  q\,a_L-S = \eta_L\,q\,(P-q)\,[h_L] .
+\]
+Let $y_L$ be the image of $h_L$ in $V$; we say that $y_L$ \emph{owns} the line $L$. It follows that $q$ divides
+every $a_V(y)$, so $a_V(y) = q\Delta_y$. The coefficients of $a_L$ in the fibre of $y$ are the sums of $D_y$ over
+the $q$ cosets of $L$. They all equal $\Delta_y$ if $y\neq y_L$. If $y = y_L$, they are
+$\Delta_y+\eta_L(1-q)$ on one coset $x_L+L$ and $\Delta_y+\eta_L$ on the others.
+
+Let $\alpha_y$ and $\beta_y$ be the numbers of lines $L$ owned by $y$ with $\eta_L = 1$ and with $\eta_L = -1$. Every
+line has one owner, so $\sum_y(\alpha_y+\beta_y) = q+1$. A nontrivial character $\xi$ of $\mathbb{Z}_q^2$ with kernel
+$L$ has $\xi(D_y) = -\eta_Lq\,\xi(x_L)$ if $y$ owns $L$ and $\xi(D_y) = 0$ otherwise, and each line is the kernel of
+$q-1$ characters. Hence Parseval's identity and Fourier inversion on $\mathbb{Z}_q^2$ give
+\[
+  k_y = \Delta_y^2+(q-1)(\alpha_y+\beta_y)\qquad\text{and}\qquad
+  q\,D(x,y) = \Delta_y+\alpha_y-\beta_y-q\sum_L\eta_L ,
+\]
+the last sum over the lines $L$ owned by $y$ with $x\in x_L+L$. This gives the congruence, $k_y\le q^2$ gives the
+last inequality, and $k = \sum_yk_y$.
+
+By Theorem~\ref{thm:rigid}, $a_V = b'V+\varepsilon q[y_0]$. As $q$ divides $a_V$ and $|V|\ge2$, we get $b' = qb$ and
+$\Delta_y = b+\varepsilon\delta_{y,y_0}$. Then $\sum_y\Delta_y^2 = |V|b^2+2\varepsilon b+1$, and
+$k = |V|b^2+2\varepsilon b+1+(q-1)(q+1)$.
 \end{proof}
 
-The values $\pm1$ of $D$ restrict each fibre's line sums further; with these type conditions the admissible values of $k$
-form a short list, and a case whose $k$ is not on it dies. This is the Turyn--Ma method of Ma and
-Schmidt~\cite[Thm.~3.2]{ma-schmidt} in signed form; the classification and the list are ours. It settles
-\lrows{LineBlockRows} cases. Lean proves the fibre relations with the maps $\psi_L$ and the inversion identity of the case as
-hypotheses, and the form of $\Delta$ by Theorem~\ref{thm:rigid}.
+Since $D$ has coefficients in $\{0,\pm1\}$, the sums of $D_y$ over the cosets of a line, which the proof determines,
+are at most $q$ in absolute value, their absolute values add up to at most $k_y$, and a coset with an even sum
+contains a zero of $D$, as $q$ is odd. With these conditions the theorem leaves a short list of values of $k$ for
+given $q$ and $|V|$, and no signed difference set exists if $k$ is not among them. This is the method of Turyn and Ma
+in the form of Ma and Schmidt~\cite[Thm.~3.2]{ma-schmidt}, for signed coefficients. For difference sets the
+congruence between the sums over parallel lines is in~\cite{ils}.
 
-For difference sets the congruence of parallel line sums is McFarland's~\cite{mcfarland89} and Iiams, Liebler and
-Smith's~\cite{ils}.
+\paragraph{The group $\mathbb{Z}_7\times\mathbb{Z}_{49}$.}
+In $G = \mathbb{Z}_7\times\mathbb{Z}_{49}$ the quotient $G/7G$ is $\mathbb{Z}_7^2$, and the cosets of
+$\mathbb{Z}_7\times7\mathbb{Z}_{49}$ are the preimages of the cosets of one of its lines. On them the contraction to
+$G/7G$ can be compared with the characters of order $49$.
 
-\subsection{Channels and joins}\label{sec:channels}
+\begin{propositiond}[$\mathbb{Z}_7\times\mathbb{Z}_{49}$]\label{rem:c7c49} % C112; R116
+There is no signed difference set with $n = 196$ in $\mathbb{Z}_7\times\mathbb{Z}_{49}$.
+\end{propositiond}
 
-A contraction to a quotient sees only the characters of $G$ that are trivial on the kernel. A character of a subgroup,
-extended to $G$, twists the contraction to the quotient by that subgroup; the twisted contraction is a \emph{channel}, and
-it sees characters that the contraction misses; its autocorrelation is $n[g=0]$ (Remark~\ref{rem:tan}). Tan's theorem gives
-multipliers for channels. The criteria of this subsection use them to fix the shape of a contraction
-(Theorem~\ref{thm:signedam}) or to reassemble a contraction from several channels, the joins; a case dies when no shape they
-leave fits.
+\begin{proof}
+Suppose that $D$ is a signed difference set with $n = 196$ in $G = \mathbb{Z}_7\times\mathbb{Z}_{49}$. Let
+$\zeta = e^{2\pi i/49}$ and $\omega = \zeta^7$, and let $\sigma$ be the contraction of $D$ to
+$G/7G\cong\mathbb{Z}_7^2$, so that $\sigma(x,c)$ is the sum of the seven coefficients $D(x,y)$ with $y\equiv c\pmod 7$.
+The element
+\[
+  \beta = -(\omega+\omega^2+\omega^4)\qquad\text{satisfies}\qquad \beta+\bar\beta = 1,\quad \beta\bar\beta = 2 .
+\]
 
-\begin{result}[Tan's channel multiplier theorem~{\cite[Thm.~3.4, Lemma~3.3]{tan}}]\label{thm:tan} % C53, C77, C79, C82, C83
-Let $a$ be the contraction of a signed difference set to $\mathbb{Z}_u$, $u = p^{b+1}w$ with $p$ a prime and $b\ge0$,
-$n>0$, $\gcd(n,w)=1$, and $T$ a unit modulo $u$ in the decomposition group of every prime divisor of $n$ modulo $u$.
-Then there are $\varepsilon\in\{\pm1\}$, $x_0\in\mathbb{Z}_u$ and $C\colon\mathbb{Z}_u\to\mathbb{Z}$ with period $u/p$ such that
-$a(Tx) = \varepsilon\,a(x-x_0)+C(x)$ for all $x$. If $u = pr$ with $r\neq p$ a prime, $r\nmid n$ and $T\equiv1\pmod p$, one
-may take $\varepsilon = 1$ and $rx_0 = 0$.
+\emph{Step 1: the character values.} Let $\chi$ be a character of $G$ of order $49$. We show that
+\begin{equation}\label{eq:c7c49value}
+  \chi(D) = 7\,\varepsilon\,u\,\zeta^j\qquad\text{with } \varepsilon\in\{\pm1\},\quad
+  u\in\{2,\beta^2,\bar\beta^2\},\quad j\in\mathbb{Z}_{49} .
+\end{equation}
+In $\mathbb{Z}[\zeta]$ we have $(7) = (1-\zeta)^{42}$, and $(2)$ is the product of two distinct prime ideals, because
+$2$ has order $21$ modulo $49$~\cite[Result~1.2.7]{pott}. As $\beta\bar\beta = 2$ and neither factor is a unit, these
+prime ideals are $(\beta)$ and $(\bar\beta)$. Complex conjugation fixes $(1-\zeta)$ and exchanges $(\beta)$ and
+$(\bar\beta)$, so $\chi(D)\overline{\chi(D)} = 196$ gives
+\[
+  \bigl(\chi(D)\bigr) = (7)\,(\beta)^i\,(\bar\beta)^{2-i}\qquad\text{for some } i\in\{0,1,2\} .
+\]
+Hence $\chi(D) = 7u\eta$ with $u\in\{\bar\beta^2,2,\beta^2\}$ and a unit $\eta$ of $\mathbb{Z}[\zeta]$. The conjugates
+of $\chi(D)$ are the values $\chi^t(D)$, of absolute value $14$, and those of $u$ are $u$ and $\bar u$, of absolute
+value $2$. So every conjugate of $\eta$ has absolute value $1$, and $\eta = \pm\zeta^j$ by
+Result~\ref{res:selfconjvalue}.
+
+\emph{Step 2: Fourier inversion.} The characters of $G$ of order $49$ are the powers $\chi_a^t$, $7\nmid t$, of the
+seven characters $\chi_a(x,y) = \omega^{ax}\zeta^y$, $a\in\mathbb{Z}_7$, and $\chi_a^t(D)$ is the image of $\chi_a(D)$
+under $\zeta\mapsto\zeta^t$. The other characters of $G$ are those of $G/7G$. So Fourier inversion on $G$ reads
+\[
+  343\,D(x,y) = 49\,\sigma(x,c)+\sum_{a\in\mathbb{Z}_7}\operatorname{Tr}\bigl(\chi_a(D)\,\omega^{-ax}\zeta^{-y}\bigr)
+  \qquad\text{for } y\equiv c\pmod 7 ,
+\]
+with the trace from $\mathbb{Q}(\zeta)$ to $\mathbb{Q}$. Write $\chi_a(D) = 7\varepsilon_au_a\zeta^{j_a}$ as
+in~\eqref{eq:c7c49value}. Here $u_a$ lies in $\mathbb{Q}(\omega)$, and the trace of $\zeta^i$ from $\mathbb{Q}(\zeta)$
+to $\mathbb{Q}(\omega)$ is $7\zeta^i$ if $7\mid i$ and $0$ otherwise. So the term of $a$ vanishes unless
+$y\equiv j_a\pmod 7$. For $c\in\mathbb{Z}_7$ let $A_c$ be the set of all $a$ with $j_a\equiv c\pmod 7$, and for
+$i\in\mathbb{Z}_7$ let $T_a(i) = \varepsilon_a\operatorname{Tr}_{\mathbb{Q}(\omega)/\mathbb{Q}}(u_a\omega^i)$. Then
+\begin{equation}\label{eq:c7c49inv}
+  7\,D(x,y) = \sigma(x,c)+\sum_{a\in A_c}T_a\Bigl(\frac{j_a-y}{7}-ax\Bigr)\qquad\text{for } y\equiv c\pmod 7 ,
+\end{equation}
+where $(j_a-y)/7$ is read in $7\mathbb{Z}_{49}\cong\mathbb{Z}_7$. The trace of $\omega^i$ is $6$ for $i = 0$ and $-1$
+otherwise, and $\beta^2 = \beta-2$. So the values $\varepsilon_aT_a(0),\dots,\varepsilon_aT_a(6)$ are
+\[
+  (12,-2,-2,-2,-2,-2,-2),\qquad(-9,5,5,-2,5,-2,-2),\qquad(-9,-2,-2,5,-2,5,5)
+\]
+for $u_a = 2$, $\beta^2$ and $\bar\beta^2$, and in each case
+\begin{equation}\label{eq:c7c49T}
+  \sum_iT_a(i) = 0,\qquad \sum_iT_a(i)^2 = 168,\qquad T_a(i)\equiv-2\varepsilon_a\pmod 7 .
+\end{equation}
+
+\emph{Step 3: at most two.} Fix $c$, let $m = |A_c|$, and let $w\le49$ be the number of nonzero coefficients
+$D(x,y)$ with $y\equiv c\pmod 7$. For fixed $x$ the argument of $T_a$ in~\eqref{eq:c7c49inv} runs over
+$\mathbb{Z}_7$ as $y$ does, and for $a\neq a'$ in $A_c$ the pair of the arguments of $T_a$ and $T_{a'}$ runs over
+$\mathbb{Z}_7^2$ as $(x,y)$ does. By the first two relations of~\eqref{eq:c7c49T}, the sum $F(x,y)$ on the right
+of~\eqref{eq:c7c49inv} therefore satisfies $\sum_yF(x,y) = 0$ for every $x$ and $\sum_{x,y}F(x,y)^2 = 7\cdot168\,m$.
+Squaring~\eqref{eq:c7c49inv} and summing over $x$ and $y$ gives $49w = 7\sum_x\sigma(x,c)^2+1176\,m$, that is,
+\begin{equation}\label{eq:c7c49count}
+  \sum_{x\in\mathbb{Z}_7}\sigma(x,c)^2 = 7\,(w-24m) .
+\end{equation}
+Hence $m\le2$.
+
+\emph{Step 4: not two.} Let $A_c = \{a,a'\}$. By~\eqref{eq:c7c49inv} and~\eqref{eq:c7c49T},
+$\sigma(x,c)\equiv2(\varepsilon_a+\varepsilon_{a'})\pmod 7$ for every $x$, and
+$\sum_x\sigma(x,c)^2 = 7(w-48)\le7$ by~\eqref{eq:c7c49count}. If $\varepsilon_a = \varepsilon_{a'}$, then
+$|\sigma(x,c)|\ge3$ for all seven $x$, which is too much. If $\varepsilon_a = -\varepsilon_{a'}$, then $7$ divides
+every $\sigma(x,c)$, so $\sigma(x,c) = 0$ for all $x$ and $w = 48$. But a vanishing sum of seven numbers in
+$\{0,\pm1\}$ has an even number of nonzero terms, at most six, so $w\le42$.
+
+\emph{Step 5: exactly one.} The seven sets $A_c$ partition $\mathbb{Z}_7$ and have at most one element each, so
+$A_c = \{a\}$ for every $c$. Then~\eqref{eq:c7c49inv} shows that $\sigma(x,c)+T_a(i)\in\{0,\pm7\}$ for all
+$i\in\mathbb{Z}_7$. By the values of $T_a$ this forces
+\[
+  \sigma(x,c) = -5\varepsilon_a\ \text{ if } u_a = 2,\qquad \sigma(x,c) = 2\varepsilon_a\ \text{ otherwise.}
+\]
+So $\sigma(x,c)$ does not depend on $x$, and $\psi(\sigma) = 0$ for the character $\psi(x,c) = \omega^x$ of $G/7G$.
+But $\psi(\sigma) = \chi(D)$ for the character $\chi(x,y) = \omega^x$ of $G$, and $|\chi(D)|^2 = 196$.
+\end{proof}
+
+The proof uses neither $\lambda$ nor $s$. Its first two steps are Turyn's ideal argument with Kronecker's theorem, as
+in Schmidt's field descent~\cite{schmidt-lnm}. In $\mathbb{Z}_7^3$ there are signed difference sets with $n = 196$,
+with parameters $(343,199,3)$ and $(343,247,51)$ (Section~\ref{sec:setsfound}), so no condition on the quotient
+$\mathbb{Z}_7^2$ alone gives the proposition.
+
+\subsection{Twisted contractions and Tan's multiplier theorem}\label{sec:channels}
+
+A contraction to a quotient $H$ carries only the characters of $G$ that are trivial on the kernel. Twisting the
+contraction by a character of $G$ brings in others.
+
+\begin{definition}\label{def:channel}
+Let $\psi\colon G\to H$ be a surjective homomorphism, $\rho\colon G\to\mathbb{Z}_d$ a homomorphism that is nontrivial
+on $\ker\psi$, and $\zeta_d$ a primitive $d$-th root of unity. The \emph{contraction of $D\in\mathbb{Z}[G]$ to $H$
+twisted by $\rho$} is
+\[
+  X = \sum_{x\in G}D(x)\,\zeta_d^{\rho(x)}\,[\psi(x)]\in\mathbb{Z}[\zeta_d][H] .
+\]
+We call the twisted contractions of $D$ its \emph{channels}.
+\end{definition}
+
+For $X = \sum_hX_h[h]$ in $\mathbb{Z}[\zeta_d][H]$ and an integer $t$ prime to $d\,|H|$ let
+$X^{(t)} = \sum_h\sigma_t(X_h)[th]$, where $\sigma_t$ is the automorphism $\zeta_d\mapsto\zeta_d^t$; in particular
+$X^{(-1)} = \sum_h\overline{X_h}\,[-h]$. A character $\theta$ of $H$ maps $X$ to $\theta(X) = \sum_hX_h\theta(h)$. If
+$X$ is a channel of a signed difference set $D$, then $\theta(X) = \chi(D)$ for the character
+$\chi = \zeta_d^{\rho}\cdot(\theta\circ\psi)$ of $G$, which is nontrivial on $\ker\psi$. So
+$\theta(XX^{(-1)}) = |\theta(X)|^2 = n$ for every $\theta$, and by Fourier inversion
+\begin{equation}\label{eq:channel}
+  XX^{(-1)} = n .
+\end{equation}
+
+\begin{result}[Tan~{\cite[Lemma~3.3, Thm.~3.4]{tan}}]\label{res:tan}
+Let $H$ be a finite abelian group, $d$ a positive integer and $X\in\mathbb{Z}[\zeta_d][H]$.
+\begin{enumerate}
+\item[(a)] If $XX^{(-1)} = 1$, then $X = \pm\zeta_d^j[g]$ for some $g\in H$ and $j\in\mathbb{Z}$.
+\item[(b)] Let $XX^{(-1)} = n$ for a positive integer $n$ with $\gcd(n,|H|) = 1$, let
+  $m = \operatorname{lcm}(d,\exp H)$, and let $t$ be an integer prime to $d\,|H|$ such that
+  $\zeta_m\mapsto\zeta_m^t$ fixes every prime ideal of $\mathbb{Z}[\zeta_m]$ above $n$. Then
+  \[
+    X^{(t)} = \pm\zeta_d^j\,[g]\,X\qquad\text{for some } g\in H \text{ and } j\in\mathbb{Z} .
+  \]
+\end{enumerate}
 \end{result}
 
-\begin{remark}[proved in~{\cite[Thm.~3.4]{tan}}]\label{rem:tan}
-Tan's theorem is stated on $G$: for $\psi\colon G\to H$ surjective with $\gcd(|H|,n)=1$, $\varepsilon\colon G\to\mathbb{Z}_{u'}$ a
-homomorphism nontrivial on $\ker\psi$, $\zeta$ a primitive $u'$-th root of unity, and the channel
-$X = \sum_x D(x)\,\zeta^{\varepsilon(x)}[\psi(x)]\in\mathbb{Z}[\zeta][H]$, one has $XX^{(-1)} = n$, and every $t$ satisfying
-Tan's condition on the primes of $n$ has $X^{(t)} = \pm\zeta^{e}[g]\,X$ for some $e$ and $g\in H$. A function on
-$\mathbb{Z}_u$ has period $u/p$ exactly when it vanishes under the characters whose order is divisible by $p^{b+1}$; so
-Result~\ref{thm:tan} says that $x\mapsto a(Tx)$ has the values $\varepsilon\chi(x_0)\chi(a)$ under those characters $\chi$,
-which for $p\nmid w$ are the characters of the channels with $u' = p^{b+1}$, $H = \mathbb{Z}_w$ and $\psi$, $\varepsilon$ the
-projections.
-\end{remark}
+Tan proves this for group invariant weighing matrices. The statement is about elements of $\mathbb{Z}[\zeta_d][H]$,
+and by~\eqref{eq:channel} it applies to the channels of a signed difference set. The automorphism
+$\zeta_m\mapsto\zeta_m^t$ fixes the prime ideals above a prime $q$ if $t$ lies in the decomposition group of $q$
+modulo $m$~\cite[Result~1.2.7]{pott}. For a cyclic quotient the theorem takes the following form.
 
-With the channels of order $2$ and of prime-power order listed by a search, Result~\ref{thm:tan} settles
-$\zrows{Z91}+\zrows{Z98}$ cases (Section~\ref{sec:method}); a channel test on $\mathbb{Z}_p\times\mathbb{Z}_r$ that needs no
-list is Proposition~\ref{prop:ruleT}. On cyclic groups with $n$ a power of $p$ the channel of order $p$ has a rigid shape.
-
-\begin{theorem}[signed Arasu--Ma; signed form of the theorem of Arasu and Ma for $\lambda = 0$, cf.~{\cite[Lemma~3.2, Thm.~3.1]{arasu-ma01}}]\label{thm:signedam} % C88
-Let $D$ be a signed difference set on $\mathbb{Z}_{pw}$, $p$ a prime with $p\nmid w$, $n = p^e$ with $n/p\equiv3\pmod4$, and
-$t\equiv1\pmod w$ a primitive root modulo $p$. Suppose every $\delta\neq0$ in the ring $\mathbb{Z}_w$ with $(p-1)\delta = 0$
-has some $x\in\mathbb{Z}_w$ with $4x = 0$ such that $x\delta$ has order $2$. Then there are
-$X_0,A\colon\mathbb{Z}_w\to\mathbb{Z}$ with $A$ and $A+X_0$ taking values in $\{0,\pm1\}$, $|X_0|\le2$, $X_0$ of
-autocorrelation $n[g=0]$, and
+\begin{corollary}[the form we use]\label{thm:tan} % C53, C77, C79, C82, C83
+Let $a$ be the contraction of a signed difference set with $n>0$ to $\mathbb{Z}_u$, where $u = p^{b+1}w$ with a
+prime $p$, $b\ge0$ and $\gcd(n,w) = 1$, and let $T$ be an integer prime to $u$ that lies in the decomposition group
+of every prime divisor of $n$ modulo $u$. Then there are $\varepsilon\in\{\pm1\}$, $x_0\in\mathbb{Z}_u$ and
+$C\in\mathbb{Z}[\mathbb{Z}_u]$ such that
 \[
-  \sum_yA(y)\bigl(pA(y)+2X_0(y)\bigr) = \lambda .
+  a(Tx) = \varepsilon\,a(x-x_0)+C(x)\quad\text{and}\quad C(x+u/p) = C(x)\qquad\text{for all } x\in\mathbb{Z}_u .
 \]
-In particular, if $p\ge10$, then $\lambda\ge 2n-2w$.
+If $u = pr$ with a prime $r\neq p$ not dividing $n$, and $T\equiv1\pmod p$, then one may take $\varepsilon = 1$ and
+$rx_0 = 0$.
+\end{corollary}
+
+\begin{proof}
+Moving the $p$-part of $w$ into $p^{b+1}$ changes neither the hypotheses nor $u/p$, so we may assume $p\nmid w$. Let
+$d = p^{b+1}$ and $\mathbb{Z}_u = \mathbb{Z}_d\times\mathbb{Z}_w$, and let
+\[
+  \kappa\colon\mathbb{Z}[\mathbb{Z}_u]\to\mathbb{Z}[\zeta_d][\mathbb{Z}_w],\qquad [(i,y)]\mapsto\zeta_d^i\,[y] .
+\]
+Then $X = \kappa(a)$ is the contraction of the signed difference set to $\mathbb{Z}_w$ twisted by the projection to
+$\mathbb{Z}_d$, and $XX^{(-1)} = n$ by~\eqref{eq:channel}. Let $T'$ be an inverse of $T$ modulo $u$. It lies in the
+same decomposition groups, so Result~\ref{res:tan}(b) with $H = \mathbb{Z}_w$ and $m = u$ gives
+\[
+  X^{(T')} = \varepsilon\,\zeta_d^j\,[g]\,X ,\qquad\text{that is,}\qquad
+  \kappa\bigl(a^{(T')}-\varepsilon\,[x_0]\,a\bigr) = 0\quad\text{with } x_0 = (j,g) .
+\]
+The kernel of $\mathbb{Z}[\mathbb{Z}_d]\to\mathbb{Z}[\zeta_d]$ is generated by the subgroup of order $p$, so the
+kernel of $\kappa$ consists of the elements that are constant on the cosets of the subgroup of order $p$ of
+$\mathbb{Z}_u$, which is generated by $u/p$. As $a^{(T')}(x) = a(Tx)$, this is the first statement.
+
+Now let $u = pr$ and $T\equiv1\pmod p$. Then $\sigma_{T'}$ is the identity on $\mathbb{Z}[\zeta_p]$, so $X^{(T')}$
+and $X$ have the same value under the trivial character $\theta_0$ of $\mathbb{Z}_r$. Since
+$|\theta_0(X)|^2 = n\neq0$, we get $\varepsilon\zeta_p^j = 1$, and $X^{(T')} = [g]X$ with $x_0 = (0,g)$.
+\end{proof}
+
+In applications a search lists the channels of order $2$ and of prime-power order that satisfy~\eqref{eq:channel},
+and Corollary~\ref{thm:tan} restricts the search to those with the stated multipliers
+(Appendix~\ref{app:searches}). On a cyclic group with $n$ a power of $p$ the channel of order $p$ has integer
+coefficients.
+
+\begin{theorem}[the channel of order $p$ on a cyclic group]\label{thm:signedam} % C88
+Let $D$ be a signed difference set with parameters $(v,k,\lambda)$ in $\mathbb{Z}_{pw}$, where $p$ is a prime with
+$p\nmid w$ and $n = p^e$ with $n/p\equiv3\pmod 4$. Suppose that for every $\delta\neq0$ in $\mathbb{Z}_w$ with
+$(p-1)\delta = 0$ there is an $x\in\mathbb{Z}_w$ with $4x = 0$ such that the product $x\delta$ in the ring
+$\mathbb{Z}_w$ has order $2$. Then there are $X_0,A\in\mathbb{Z}[\mathbb{Z}_w]$ such that $A$ and $A+X_0$ have
+coefficients in $\{0,\pm1\}$,
+\[
+  X_0X_0^{(-1)} = n\qquad\text{and}\qquad \sum_{y\in\mathbb{Z}_w}A(y)\bigl(p\,A(y)+2X_0(y)\bigr) = \lambda .
+\]
+In particular $|X_0(y)|\le2$ for all $y$, and if $p\ge10$, then $\lambda\ge2n-2w$.
 \end{theorem}
 
 \begin{proof}
-Identify $\mathbb{Z}_{pw} = \mathbb{Z}_p\times\mathbb{Z}_w$. Result~\ref{thm:tan} with $u = pw$ and $T = t$ gives
-$\chi_{zt}(D) = \varepsilon\zeta^{zy}\chi_z(D)$ for the characters $\chi_z$ nontrivial on $\mathbb{Z}_p$; a translate removes
-the part of $y$ in $\{x: px = 0\}$, and a sign $-1$, or a remaining twist seen as $-1$ on a class of elements of order
-dividing $4$, would give $n = p(A^2+B^2)$ with integers $A$, $B$, which $n/p\equiv3\pmod4$ excludes; the condition on
-$\mathbb{Z}_w$ says that every remaining twist is seen in this way. So a translate $f$ of $D$ satisfies $f(tx) = f(x)$, and
-$t$ acts as a primitive root on $\mathbb{Z}_p$ and trivially on $\mathbb{Z}_w$: $f(i,y) = A(y)$ for $i\neq0$ and
-$f(0,y) = A(y)+X_0(y)$. Then $f = \mathbb{Z}_p\otimes A + [0]\otimes X_0$, so every character nontrivial on $\mathbb{Z}_p$
-takes the value of $X_0$, and $X_0$ has autocorrelation $n[g=0]$; $|X_0|\le2$ as $A$ and $A+X_0$ lie in $\{0,\pm1\}$. The
-autocorrelation of $f$ at $(1,0)$ is $\sum_y\bigl((p-2)A^2+2A(A+X_0)\bigr) = \lambda$. Each point contributes
-$(p-2)A^2+2A(A+X_0)\ge 2X_0^2-2$ when $p\ge10$ (if $A = 0$, then $X_0^2\le1$; if $A = \pm1$, the left side is at least
-$p-4\ge6$), and $\sum X_0^2 = n$.
+As $n/p = p^{e-1}\equiv3\pmod 4$, we have $p\equiv3\pmod 4$. Identify
+$\mathbb{Z}_{pw} = \mathbb{Z}_p\times\mathbb{Z}_w$, let $t\equiv1\pmod w$ be a primitive root modulo $p$, let
+$\zeta = \zeta_p$, and let
+$X = \sum_{(l,y)}D(l,y)\,\zeta^l[y]\in\mathbb{Z}[\zeta][\mathbb{Z}_w]$ be the channel of the proof of
+Corollary~\ref{thm:tan} for $u = pw$. As $t$ lies in the decomposition group of $p$ modulo $pw$ and
+$\gcd(n,w) = 1$, that proof gives
+\begin{equation}\label{eq:amtwist}
+  X^{(t)} = \varepsilon\,\zeta^j\,[g]\,X\qquad\text{with } \varepsilon\in\{\pm1\},\quad j\in\mathbb{Z}_p,\quad
+  g\in\mathbb{Z}_w ,
+\end{equation}
+where $X^{(t)} = \sum_y\sigma_t(X_y)[y]$ because $t\equiv1\pmod w$. The translate $[(f,0)]D$ has the channel
+$\zeta^fX$, for which $j$ becomes $j+(t-1)f$. As $t\not\equiv1\pmod p$, we may assume $j = 0$.
+
+\emph{The sign and the shift.} Let $\theta$ be a character of $\mathbb{Z}_w$ of order dividing $4$, and extend
+$\sigma_t$ to $\mathbb{Q}(\zeta,i)$ by $\sigma_t(i) = i$. By~\eqref{eq:amtwist},
+$\sigma_t(\theta(X)) = \varepsilon\,\theta(g)\,\theta(X)$. We show that $\varepsilon\theta(g)\neq-1$. The Gauss sum
+$\gamma = \sum_{l\in\mathbb{Z}_p}\bigl(\tfrac lp\bigr)\zeta^l$ has $\gamma^2 = -p$ and $\sigma_t(\gamma) = -\gamma$,
+because $t$ is not a square modulo $p$. If $\sigma_t(\theta(X)) = -\theta(X)$, then $z = \theta(X)/\gamma$ is fixed
+by $\sigma_t$, which generates the Galois group of $\mathbb{Q}(\zeta,i)$ over $\mathbb{Q}(i)$, so $z\in\mathbb{Q}(i)$.
+Moreover $pz^2 = -\theta(X)^2$ is an algebraic integer and $p$ is squarefree in $\mathbb{Z}[i]$, so $z = A_0+B_0i$
+with integers $A_0$ and $B_0$, and by~\eqref{eq:channel}
+\[
+  n = |\theta(X)|^2 = p\,(A_0^2+B_0^2) ,
+\]
+which is impossible for $n/p\equiv3\pmod 4$. The trivial character now gives $\varepsilon = 1$.
+Applying~\eqref{eq:amtwist} $p-1$ times gives $X = [(p-1)g]X$, and $X$ is invertible in
+$\mathbb{Q}(\zeta)[\mathbb{Z}_w]$ by~\eqref{eq:channel}, so $(p-1)g = 0$. If $g\neq0$, the hypothesis gives an $x$
+with $4x = 0$ and $xg$ of order $2$, and the character $\theta(y) = e^{2\pi ixy/w}$ has order dividing $4$ and
+$\theta(g) = -1$. Hence $g = 0$, and $X^{(t)} = X$.
+
+\emph{The shape.} Every coefficient $X_y = \sum_lD(l,y)\zeta^l$ is fixed by $\sigma_t$ and so is an integer, since
+$t$ is a primitive root modulo $p$. The only linear relation between the powers of $\zeta$ is
+$1+\zeta+\dots+\zeta^{p-1} = 0$. So $D(l,y)$ has the same value $A(y)$ for all $l\neq0$, and
+$D(0,y) = A(y)+X_y$, that is,
+\[
+  D = PA+X_0\qquad\text{with } P = \mathbb{Z}_p\times0 \text{ and } X_0 = X\in\mathbb{Z}[\mathbb{Z}_w] .
+\]
+Then $X_0X_0^{(-1)} = n$ by~\eqref{eq:channel}, and $A$ and $A+X_0$ have coefficients in $\{0,\pm1\}$.
+
+\emph{The count.} The coefficient of $[(1,0)]$ in $DD^{(-1)}$ is
+\[
+  \lambda = \sum_y\Bigl((p-2)A(y)^2+2A(y)\bigl(A(y)+X_0(y)\bigr)\Bigr) = \sum_yA(y)\bigl(p\,A(y)+2X_0(y)\bigr) .
+\]
+Let $p\ge10$. If $A(y) = 0$, then $|X_0(y)|\le1$, and the term of $y$ is $0\ge2X_0(y)^2-2$. If $A(y) = \pm1$, the
+term is at least $p-4\ge6\ge2X_0(y)^2-2$. Summing over $y$ gives $\lambda\ge2\sum_yX_0(y)^2-2w = 2n-2w$.
 \end{proof}
 
-\begin{remark}[proved in~{\cite[Lemma~3.2, Thm.~3.1]{arasu-ma01}}]\label{rem:arasuma}
-For $\lambda = 0$ Arasu and Ma prove, without the conditions on $n/p$ and on $\mathbb{Z}_w$, that a translate of $D$ is
-fixed by $t$ and $D = X_0+PA_1$, where $P$ is the subgroup of order $p$ and $X_0$ has coefficients bounded by $2$ and
-autocorrelation $n[g=0]$. Theorem~\ref{thm:signedam} holds for every $\lambda$; its sign step uses the two extra conditions,
-and the count and the bound on $\lambda$ are ours. Lean states the existence of $X_0$ and $A$, not the shape of the
-translate that the proof gives.
-\end{remark}
+For $\lambda = 0$ Arasu and Ma prove, without the conditions on $n/p$ and on $\mathbb{Z}_w$, that a translate of $D$
+is fixed by $t$ and has the form $X_0+PA$, where $X_0$ has coefficients of absolute value at most $2$ and
+$X_0X_0^{(-1)} = n$; see~\cite[Lemma~3.2, Thm.~3.1]{arasu-ma01}. For $\lambda\neq0$ our determination of the sign and
+of the shift uses the two conditions. By Result~\ref{res:mcfarland} a translate of $X_0$ is fixed by $p$, so the
+elements $X_0$ are found by a search over the orbits of $y\mapsto py$ on $\mathbb{Z}_w$
+(Appendix~\ref{app:searches}).
 
-A translate of $X_0$ is fixed by $p$ (Result~\ref{res:mcfarland}), and a search over such $X_0$ finds
-none in \zrows{Z94} cases.
-
-\subsubsection*{Joins}
-
-Several channels together determine a contraction: over an elementary abelian $2$-group, Fourier inversion recovers the
-contraction from its channels, and each channel is restricted on its own.
-
-For a surjection $G\to E\times V$ with $E$ an elementary abelian $2$-group and a character $\tau$ of $E$, let $X_\tau$ be the
-contraction to $V$ twisted by $\tau$ (so $X_1$ is the contraction). Fourier inversion on $E$ gives
+\paragraph{Joining channels.}
+Several channels together determine a contraction. Let $G\to E\times V$ be surjective with fibres of size $c$, where
+$E$ is an elementary abelian $2$-group, let $a$ be the contraction of $D$ to $E\times V$, and for a character $\tau$
+of $E$ let
+\[
+  X_\tau = \sum_{e\in E,\,h\in V}\tau(e)\,a(e,h)\,[h]\in\mathbb{Z}[V] ,
+\]
+the contraction to $V$ twisted by $\tau$; for $\tau = \chi_0$ it is the contraction to $V$. Fourier inversion on $E$
+gives
 \begin{equation}\label{eq:join}
-  \sum_\tau\tau(e)\,X_\tau(h) = |E|\,a(e,h)\qquad(e\in E,\ h\in V),
+  \sum_\tau\tau(e)\,X_\tau(h) = |E|\,a(e,h)\qquad\text{for all } e\in E,\ h\in V ,
 \end{equation}
-where $a$ is the contraction to $E\times V$, and each $X_\tau$ with $\tau\neq1$ has autocorrelation $n[g=0]$; when
-$\gcd(|V|,n) = 1$, Tan's theorem fixes a translate of each $X_\tau$ by the multipliers, and Corollary~\ref{thm:mcfarland} fixes
-one of $X_1$. Each $X_\tau$ then lies in a finite list, and a case dies when no choice from the lists, with independent
-translates, satisfies~\eqref{eq:join} with $|a|\le c$. This \emph{join} is Iiams, Liebler and Smith's inversion
-(Result~\ref{thm:ils}) with Tan's channels; we use it in five forms, stated in
-Propositions~\ref{prop:join2}--\ref{prop:oddfibre} of Appendix~\ref{app:technical}, all ours as complete tests.
+and $X_\tau X_\tau^{(-1)} = n$ for $\tau\neq\chi_0$ by~\eqref{eq:channel}. If $\gcd(|V|,n) = 1$, then
+Result~\ref{res:tan} gives multipliers that fix a translate of each $X_\tau$ with $\tau\neq\chi_0$, and
+Corollary~\ref{thm:contracted} does so for $X_{\chi_0}$. Each $X_\tau$ then lies in a finite list, and the parameters
+are excluded if no choice from the lists, with independent translates, satisfies~\eqref{eq:join} with $|a(e,h)|\le c$.
+We call this test a \emph{join} of the channels. It combines the inversion of Result~\ref{res:ils} with
+Result~\ref{res:tan}.
 
-\subsection*{The reach of the line and channel criteria}
-
-Table~\ref{tab:reach} lists the criteria of this section and, below them, the special criteria of this family,
-which are in Appendix~\ref{app:technical}. On the lines of $\mathbb{Z}_p^2\times V$: a count of the fibres of
-$\mathbb{Z}_3^2\times V$ by their sums (Theorem~\ref{thm:z3z3}), a pigeonhole on the fibres that own the lines (ownership,
-Proposition~\ref{prop:ownership}), and the signs of the lines (rule D, Proposition~\ref{prop:ruleD}). On the channels of a
-quotient $\mathbb{Z}_p\times\mathbb{Z}_r$: the centre dichotomy (Theorem~\ref{thm:dichotomy}), by which a translate of the
-contraction is fixed by a multiplier of its channels or its contraction to $\mathbb{Z}_r$ is constant modulo $p$, and rule T
-(Proposition~\ref{prop:ruleT}), a test that needs no list of channels. The five joins are those for a kernel of order $2$
-(Proposition~\ref{prop:join2}), for a kernel $\mathbb{Z}_2^2$ (Proposition~\ref{prop:join4}) and for kernels of order $8$
-(Proposition~\ref{prop:join8}), the halved join (Proposition~\ref{prop:halvedjoin}) and the odd-fibre split
-(Proposition~\ref{prop:oddfibre}). Two further criteria concern the channels over a $2$-group
-(Proposition~\ref{prop:twoadic}) and the groups $\mathbb{Z}_2\times V$ (the spike rule, Proposition~\ref{prop:spike}).
+Further criteria of this family are in Appendix~\ref{app:technical}: counts on the lines of
+$\mathbb{Z}_p^2\times V$ and on the signs $\eta_L$, two criteria for the channels of a quotient
+$\mathbb{Z}_p\times\mathbb{Z}_r$, five joins (Propositions~\ref{prop:join2}--\ref{prop:oddfibre}), and two criteria
+for channels over a $2$-group.

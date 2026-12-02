@@ -409,7 +409,7 @@ $n\equiv2\pmod4$, and the quotients of exponent $2$ and $4$ of Theorem~\ref{thm:
 \emph{Quotients.} Integer vectors with the properties of Result~\ref{lem:contraction} exist on every quotient we
 enumerated: \wkImgThree{} on $\wkQuotThree$ (fibres of size \wkFibThree; for instance $\wkExThree$), \wkImgFive{} on
 $\wkQuotFive$ (fibres of size \wkFibFive) and \wkImgNine{} on $\wkQuotNine$ (fibres of size \wkFibNine). The line
-identity of Result~\ref{thm:ils} on $\wkQuotNine$ holds for the line images of any of them, so it cannot exclude the
+identity of Corollary~\ref{thm:ils} on $\wkQuotNine$ holds for the line images of any of them, so it cannot exclude the
 case either. Our implementations of the tests of Table~\ref{tab:reach}, run on this case, find no contradiction.
 
 \emph{Searches on $G$.} What is left is a search on $G$ itself. The exhaustive search that settles the smallest cases,
@@ -445,33 +445,15 @@ cases by (a), and in the other \localGlobalByWitness{} by an explicit pair of ve
 (computed, not checked in Lean; in \localGlobalUnreviewed{} of these cases the computation rests on a program that was
 not reviewed).
 
-By contrast, the contractions to all $p+1$ lines of $\mathbb{Z}_p^2$ together (Result~\ref{thm:ils}) exclude each of the
+By contrast, the contractions to all $p+1$ lines of $\mathbb{Z}_p^2$ together (Corollary~\ref{thm:ils}) exclude each of the
 \localGlobalPlanes{} cases on a group $\mathbb{Z}_p^2$ among them, \localGlobalPlanesLean{} of them in Lean, $(49,33,4)$
 in $\mathbb{Z}_7^2$ and $(361,145,8)$ in $\mathbb{Z}_{19}^2$; for the others our line search found no solution, but we
 have no proof that none exists. The condition is one on all quotients at once.
 \end{remark}
 
-One argument of this global kind settles cases on paper that we do not count.
-
-\begin{remark}[$\mathbb{Z}_7\times\mathbb{Z}_{49}$; proved on paper]\label{rem:c7c49} % C112; R116
-There is no signed difference set with $n = 196$ in $G = \mathbb{Z}_7\times\mathbb{Z}_{49}$. This covers the
-\sevenFortyNineCases{} open cases with $n = 196$ on this group. The proof has five steps. (1) For a nontrivial
-character $\chi$, the ideal $(\chi(D))$ is $(7)$ times a product of two primes over $2$, since $7$ is totally ramified
-and $2$ splits into two conjugate primes $(\beta)$, $(\bar\beta)$ of $\mathbb{Q}(\zeta_{49})$, $\beta = (1+\sqrt{-7})/2$;
-by Kronecker's theorem $\chi(D) = \pm7u\zeta$ with $u\in\{2,\beta^2,\bar\beta^2\}$ and $\zeta$ a root of unity. (2) By
-Fourier inversion, $7D$ is the sum of the contraction $\sigma$ of $D$ to $G/7G\cong\mathbb{Z}_7^2$ and of seven
-functions, one for each class of characters of order $49$ under the Galois group, each supported on one coset of
-$U = \mathbb{Z}_7\times7\mathbb{Z}_{49}$. (3) Comparing sums of squares on a coset of $U$, with $|D(x)|\le1$, shows that at
-most two classes are supported on it. (4) Two are impossible: modulo $7$ every value of such a function is $\pm2$, and
-this forces values of $\sigma$ that the count of step~(3) excludes. (5) So each coset of $U$ carries exactly one
-class, which forces $\sigma$ to be constant on the cosets of $U/7G$; then the characters of $G/7G$ that are nontrivial
-on $U/7G$ vanish on $\sigma$, but they are characters of $G$ of order $7$, against step~(1). The argument uses neither
-$\lambda$ nor $s$. We found the
-argument in no source (searched 30 November 2026); its ingredients are classical, Turyn's ideal argument with
-Kronecker's theorem and Schmidt's field descent~\cite{schmidt-lnm}, and the counting on the lines and the statement
-for signed difference sets are ours. The \sevenFortyNineCases{} cases stay open here until Lean has the proof;
-\cite{johnson-sds} claims all \sevenFortyNineJohnsonClaim{} as excluded, with no public evidence.
-\end{remark}
+One argument of this global kind excludes cases that we do not count: Proposition~\ref{rem:c7c49} covers the
+\sevenFortyNineCases{} open cases with $n = 196$ in $\mathbb{Z}_7\times\mathbb{Z}_{49}$. It is not formalized, so
+these cases stay among those not settled here.
 
 Section~\ref{sec:problems} lists open problems that these cases raise.
 

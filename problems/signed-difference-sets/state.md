@@ -6,11 +6,15 @@
 
 **Done (2026-12-02 01:00):** wave 1 of the fix pass: §3, §4, §5 rewritten, read line by line by the main session, in the paper (`build/main.pdf`, 113 pp.) and sent to the user for review; reports `papers/P2/drafts/fix/s03-report.md`, `s04-report.md`, `s05-report.md`; what the appendix still needs: `papers/P2/drafts/fix/appA-carry.md`.
 
-**Running:** wave 2, three Fable agents started 00:58 on the user's word (stopped by the usage limit at 01:20 with their section files saved, resumed 04:45 via SendMessage): §6 Field descent (`sections/new/fielddescent.tex`), §7 Multipliers (`sections/new/multipliers.tex`), §8 Combining several quotients (`sections/new/lines.tex`), each with a report `papers/P2/drafts/fix/s0N-report.md`. When one reports: `python drafts/fix/compare.py`, read it against the frozen statements, cut the moved statements from their old files (§6 and §7 replace `sections/descent.tex`; `rem:c7c49` leaves `census.tex`), input it in `main.tex`, build, send the pages. The heavy Lean lane waits for 12.6 GB free (N36257 first; `scratch/night1/heavy.sh`, 10.3 GB free at 01:12), then `ax_batch2.out`. E26's pool (appends to `experiments/E26/complete/runs.tsv`).
+**Done (2026-12-02 05:40):** wave 2: §6 Field descent, §7 Multipliers, §8 Combining several quotients rewritten, read line by line by the main session, in the paper (`build/main.pdf`, 120 pp.: §6 pp. 27-30, §7 pp. 31-40, §8 pp. 41-49) and sent to the user; reports `papers/P2/drafts/fix/s06-report.md`, `s07-report.md`, `s08-report.md`. `sections/descent.tex` is replaced by `fielddescent.tex` and `multipliers.tex`.
+
+**Next:** wave 3 (§9 Constructions, §10 Application to Gordon's table, Appendix A Further criteria) needs its work orders (`papers/P2/drafts/fix/appA-carry.md` holds what the appendix inherits) and the user's go.
+
+**Running:** the heavy Lean lane waits for 12.6 GB free (`scratch/night1/heavy.sh`), then `ax_batch2.out`. E26's pool (appends to `experiments/E26/complete/runs.tsv`). No agent is running.
 
 **4ndrxxs' 21 rows:** R130 SURVIVES (statement check); to do: move them into the census sub-class 'formal proof elsewhere, compiled here' (census.py; `papers/P2/drafts/open-items.md`).
 
-**Needs the user:** review of each rewritten section as it arrives; the go for wave 2 (§6, §7, §8); the two model papers (optional now); the ten approved cases enter solutions.md after `scratch/r-batch11/Batch11.lean` and a root build; pushes.
+**Needs the user:** review of the rewritten sections 3 to 8; the go for wave 3; whether the remark on Johnson's Theorem A enters §7 (`papers/P2/drafts/fix/appA-carry.md`); §4's length (three blocks could move to the appendix); the two model papers (optional now); the ten approved cases enter solutions.md after `scratch/r-batch11/Batch11.lean` and a root build; pushes.
 
 **Older notes below** (2026-11-19 to 11-30) are history; the roadmap supersedes their plans.
 

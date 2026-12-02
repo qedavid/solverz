@@ -26,7 +26,7 @@ nums = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(nums)
 
 REACH = "papers/P2/data/reach.tsv"  # relative to the problem folder, as at the baseline
-REF = {"thm": "Thm.", "prop": "Prop.", "cor": "Cor.", "lem": "Lemma", "rem": "Rem.", "ex": "Ex.", "sec": r"\S", "app": "App."}
+REF = {"thm": "Thm.", "prop": "Prop.", "cor": "Cor.", "lem": "Lemma", "rem": "Rem.", "ex": "Ex.", "res": "Result", "sec": r"\S", "app": "App."}
 RESULTS = {"lem:square", "lem:translate", "lem:contraction", "thm:pds",  # printed in the Result environment (Section 2)
            "thm:turyn", "thm:selfconjvalue", "thm:descent", "thm:ma", "cor:macomb",  # Section 4
            "thm:modq", "thm:wilbrink",  # Section 5
@@ -40,8 +40,8 @@ KEY = re.compile(r"SDS\((\d+),(-?\d+),(-?\d+),\[([\d,]+)\]\)")
 EXAMPLE_CASE = re.compile(r"parameters \$\((\d+),(-?\d+),(-?\d+)\)\$\s+in\s+\$([^$]*)\$")
 GROUP_FACTOR = re.compile(r"\\mathbb\{Z\}_\{?(\d+)\}?(?:\^\{?(\d+)\}?)?")
 LABEL = re.compile(r"\\label\{([^}]*)\}")
-LEAN_TEXT = ("preliminaries", "counting", "characters", "primeonce", "descent", "lines", "constructions", "moved-from-s2", "technical", "data")  # sections whose text may name a Lean name (lean_ok)
-LABEL_TEXT = ("preliminaries", "counting", "characters", "primeonce", "descent", "lines", "moved-from-s2", "technical", "constructions", "census", "data")  # sections whose labels a row may cite
+LEAN_TEXT = ("preliminaries", "counting", "characters", "primeonce", "fielddescent", "multipliers", "lines", "constructions", "moved-from-s2", "technical", "data")  # sections whose text may name a Lean name (lean_ok)
+LABEL_TEXT = ("preliminaries", "counting", "characters", "primeonce", "fielddescent", "multipliers", "lines", "moved-from-s2", "technical", "constructions", "census", "data")  # sections whose labels a row may cite
 
 
 @dataclass(frozen=True)
@@ -171,12 +171,12 @@ KNOWN = (
     Known("Self-conjugate exemption", "thm:exempt",
           r"No condition at a self-conjugate $p$ dividing $n$ to an even power.",
           ("gordon-schmidt", "arasu-xiang"), ("IsSDS.exists_translate_fixed_contract_selfConj",)),
-    Known("published form", "rem:exempt", r"Without the parity hypothesis.", ("gordon-schmidt", "arasu-xiang"), (),
+    Known("published form", "res:exempt", r"Without the parity hypothesis.", ("gordon-schmidt", "arasu-xiang"), (),
           indent=True),
     Known("Partial multipliers", "thm:partial",
           r"$n = n_1n_2$, $t\equiv p^{f_p}$ for $p\mid n_1$, a size bound and a point-mass test: $a$ fixed by $t$.",
           ("mcfarland-thesis", "leung-ma-schmidt14", "gordon-schmidt"), ("MF.exists_multiplier_of_partial",)),
-    Known("published form", "rem:partial", r"$S = (a^{(t)}a^{(-1)}-\mu H)/n_1$ has $SS^{(-1)} = n_2^2$.",
+    Known("published form", "res:partial", r"$S = (a^{(t)}a^{(-1)}-\mu H)/n_1$ has $SS^{(-1)} = n_2^2$.",
           ("mcfarland-thesis", "leung-ma-schmidt14", "gordon-schmidt"), (), indent=True),
     Known("Schmidt's bound", "thm:fbound", r"Field descent on $\mathbb{Z}_u$ along a chain to $F$: $\phi(u)\,n\le uFc^2$.",
           ("schmidt-lnm", "tan"), ("IsSDS.totient_mul_le_of_chain",)),

@@ -716,7 +716,7 @@ over $a$ have $\sigma(y)^2\equiv1\pmod p$ on $S_j$, vanish off $S_j$ and have $\
 $g\neq0$. So the hypothesis on the sets $S$ leaves $|S_j|\le1$, and if $S_j = \{y\}$ the line sums of direction $j$ on the
 fibre $y$ are admissible. In the first case each of the $p+1$ directions has such a fibre; as $|V|<p+1$, two directions
 share one, where a line with sum $p$ meets a line with sum $-p$, which is impossible. In the second case $D = \pm1$ on a fibre
-that lies in some $S_j$, and $D$ is constant on a fibre that lies in none (Result~\ref{thm:ils}); so each fibre adds a
+that lies in some $S_j$, and $D$ is constant on a fibre that lies in none (Corollary~\ref{thm:ils}); so each fibre adds a
 multiple of $p^2$ to $k = \sum_x|D(x)|$, and $p^2\mid k$.
 \end{proof}
 
@@ -744,14 +744,14 @@ with $\sum_{i,y}(F_j(i,y)-\Delta(y))^2 = C$ (Corollary~\ref{thm:ma} and Result~\
 and on $V$); (3) the contraction of $F_j$ to $\mathbb{Z}_p$ is $b_j+\varepsilon_jpm[i = i_j]$ (Theorem~\ref{thm:rigid} on
 $\mathbb{Z}_p$), so the positions $i_y = i_j$ give $\sum_y(F_j(i_j,y)-\Delta(y)) = \varepsilon_j(p-1)m$; (4)
 $s\equiv pm\sum_{j=0}^p\varepsilon_j\pmod{p^2}$: every point off $0$ of $\mathbb{Z}_p^2$ lies on one line through $0$, so
-$\sum_j$ of the contractions of $F_j$ at $0$ is $\equiv s\pmod p$ by Result~\ref{thm:ils}, and (3) gives the congruence. So
+$\sum_j$ of the contractions of $F_j$ at $0$ is $\equiv s\pmod p$ by Corollary~\ref{thm:ils}, and (3) gives the congruence. So
 each $\varepsilon_j$ is a feasible sign; if only one sign is feasible, all $\varepsilon_j$ equal it and (4) reads
 $s\equiv\varepsilon pm(p+1)\pmod{p^2}$.
 \end{proof}
 
 The columns have finitely many types, and a knapsack over the fibres decides which signs are feasible. In a second form,
 \lean{RuleD.not\_hasSDS\_joint}, the columns of all directions at the special fibre $y_0$ are joined with
-Result~\ref{thm:ils} on that fibre. A third, \lean{RuleD.not\_hasSDS\_vec}, for cyclic $V$ drops the self-conjugacy of the
+Corollary~\ref{thm:ils} on that fibre. A third, \lean{RuleD.not\_hasSDS\_vec}, for cyclic $V$ drops the self-conjugacy of the
 primes of $m$ modulo $\exp V$, $\gcd(|V|,pm) = 1$ and $|V|\ge2$, and enumerates the vectors $\Delta$ with $|\Delta|\le p$,
 sum $\pm s/p$, square sum $(k+\lambda(p^2-1))/p^2$ and autocorrelation $\lambda$ off $0$ instead of using their rigid form. The ingredients
 are Turyn's, Ma's and Iiams--Liebler--Smith's; the rule is ours, and it settles
@@ -768,7 +768,7 @@ $a(i,tw+z) = a(i,w+z)$ for all $i$ and $w$, or $a_V$ is constant modulo $p$; in 
 \end{theorem}
 
 \begin{proof}
-Result~\ref{thm:tan} for $u = pr$ gives $a(i,tw) = a(i,w-g')+C(w)$ with $C$ independent of $i$; summing over $i$,
+Corollary~\ref{thm:tan} for $u = pr$ gives $a(i,tw) = a(i,w-g')+C(w)$ with $C$ independent of $i$; summing over $i$,
 $a_V(tw) = a_V(w-g')+pC(w)$. Corollary~\ref{thm:contracted} gives $a_V(tw) = a_V(w-g'')$. If $g' = g''$,
 then $C = 0$, and as at the end of the proof of Lemma~\ref{lem:pointmass} a translate of $a$ along $\mathbb{Z}_r$ is fixed by
 $t$, since $t-1$ is invertible modulo $r$. Otherwise $a_V(w-g')\equiv a_V(w-g'')\pmod p$ for all $w$, and $g'-g''$ generates
@@ -795,7 +795,7 @@ Then $G$ has no signed difference set with parameters $(v,k,\lambda)$.
 \end{proposition}
 
 \begin{proof}
-By Result~\ref{thm:tan}, $a(i,tw) = a(i,w-g')+C(w)$ for a signed difference set, so the deviations $a(i,w)-a(0,w)$ satisfy
+By Corollary~\ref{thm:tan}, $a(i,tw) = a(i,w-g')+C(w)$ for a signed difference set, so the deviations $a(i,w)-a(0,w)$ satisfy
 $a(i,tw)-a(0,tw) = a(i,w-g')-a(0,w-g')$. As $t\not\equiv1\pmod r$, the map $w\mapsto t(w+g')$ has a fixed point, and after a
 translation along $\mathbb{Z}_r$ the deviations are invariant under $w\mapsto tw$. Put $y = (a-a(0,\cdot))/q$; the bounds are
 $|a|\le c$, and conditions~2 and~3 are the differences of the autocorrelation of $a$ at $(0,g)$ and at $(h,g)$, in which
@@ -806,7 +806,7 @@ $\lambda c$ cancels.
 Lean runs through the assignments of values to the orbits of $t$ with the weight of condition~2 and checks that each
 misses a condition~3. The multiplier is Tan's~\cite[Thm.~3.4]{tan}; the test is ours and settles \zrows{Z87} cases.
 A prime $\ell\mid n$ that is self-conjugate modulo $pr/\ell^a$ for some $\ell^a\mid pr$ is exempt from the condition on
-$t$: complex conjugation fixes every prime ideal above $\ell$, so the Kronecker step behind Result~\ref{thm:tan} holds at
+$t$: complex conjugation fixes every prime ideal above $\ell$, so the Kronecker step behind Corollary~\ref{thm:tan} holds at
 these ideals for every $t$ (\cite[proof of Thm.~3.1, (9)(ii)]{gordon-schmidt}; \cite[Thm.~3.4]{tan}). Lean proves the rule
 with this exemption on $\mathbb{Z}_p^2\times\mathbb{Z}_r$ with $q = p$ (\lean{KroneckerExempt.not\_hasSDS\_sc\_exempt});
 \lrows{ExemptRows} of the cases need it.
@@ -889,7 +889,7 @@ with parameters $(v,k,\lambda)$.
 \begin{proof}
 The fibre of $h$ is $\{x,x+u\}$, the contraction is $P(h) = D(x)+D(x+u)$ and the channel is $X(h) = \pm(D(x)-D(x+u))$; so
 $\{D(x),D(x+u)\} = \{(P\pm X)/2\}$, and the fibre holds $\max(|P|,|X|)$ nonzero values. Corollary~\ref{thm:mcfarland} and
-Result~\ref{thm:tan} put translates of $P$ and $X$ in the lists.
+Corollary~\ref{thm:tan} put translates of $P$ and $X$ in the lists.
 \end{proof}
 
 \begin{proposition}[join for a kernel $\mathbb{Z}_2^2$]\label{prop:join4} % C74 (K)
@@ -909,14 +909,14 @@ in the following form. Let $X_0\in L_0$ and $X_1,X_2,X_3$ be signed translates o
 the contraction and its twists by $(-1)^{\phi}$, $(-1)^{\epsilon}$ and their product. Let $\Delta_1,\Delta_2$ be translates
 of entries of a list containing a translate of every $\Delta\colon\mathbb{Z}_{4w}\to\mathbb{Z}$ with $|\Delta|\le4c$,
 $\sum\Delta = 0$, $\Delta(y+2w) = -\Delta(y)$, autocorrelation $2n([g=0]-[g=2w])$ and the relations of
-Result~\ref{thm:tan} (for the differences $F(y+2w)-F(y)$ of the contractions $F$ along $\phi$ and $\phi+2w\epsilon$). If no
+Corollary~\ref{thm:tan} (for the differences $F(y+2w)-F(y)$ of the contractions $F$ along $\phi$ and $\phi+2w\epsilon$). If no
 such choice meets the condition of Proposition~\ref{prop:join4} for $2c$ on $H$ and, for every $y\in\mathbb{Z}_{4w}$ with
 $\sigma = (-1)^y$ and the $X_\tau$ read at $y\bmod w$, has both numbers $X_0+\sigma X_1\pm(X_2+\sigma X_3)-2\Delta_1(y)\mp
 2\Delta_2(y)$ divisible by $8$ and at most $8c$ in absolute value, then $G$ has no signed difference set.
 \end{proposition}
 
 Both are~\eqref{eq:join} with $E = \mathbb{Z}_2^2$ and $\mathbb{Z}_2^3$, where $|E|\,a(e,h)$ is a multiple of $|E|$ with
-$|a|\le c$; the channels lie in the lists by Corollary~\ref{thm:mcfarland} and Result~\ref{thm:tan}. For the kernel $\mathbb{Z}_4$
+$|a|\le c$; the channels lie in the lists by Corollary~\ref{thm:mcfarland} and Corollary~\ref{thm:tan}. For the kernel $\mathbb{Z}_4$
 see Tan~\cite[Thm.~4.3]{tan26}.
 
 \begin{proposition}[the halved join]\label{prop:halvedjoin} % C98
