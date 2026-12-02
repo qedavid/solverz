@@ -8,9 +8,7 @@
 
 **Done (2026-12-02 05:40):** wave 2: §6 Field descent, §7 Multipliers, §8 Combining several quotients rewritten, read line by line by the main session, in the paper (`build/main.pdf`, 120 pp.: §6 pp. 27-30, §7 pp. 31-40, §8 pp. 41-49) and sent to the user; reports `papers/P2/drafts/fix/s06-report.md`, `s07-report.md`, `s08-report.md`. `sections/descent.tex` is replaced by `fielddescent.tex` and `multipliers.tex`.
 
-**Next:** wave 3 (§9 Constructions, §10 Application to Gordon's table, Appendix A Further criteria) needs its work orders (`papers/P2/drafts/fix/appA-carry.md` holds what the appendix inherits) and the user's go.
-
-**Running:** the heavy Lean lane (`scratch/night1/heavy.sh`): N36257 was killed by the RAM watchdog at 06:12 beside a 6.5 GB Q2 run of E26's pool (to rerun, `papers/P2/drafts/open-items.md`); it now waits for 14 GB free for QuotSplitRows.Part30; then `ax_batch2.out`. E26's pool (appends to `experiments/E26/complete/runs.tsv`). No agent is running.
+**Running (2026-12-02, the user's go: apply the guide to everything still in the old style, then measure):** three writers: §9 Constructions (Fable; `sections/new/constructions.tex`, `s09-report.md`), §10 Application to Gordon's table (Opus, xhigh; `sections/new/census.tex`, `s10-report.md`), §11 + §12 (Opus, xhigh; `sections/new/method.tex`, `sections/new/problems.tex`, `s11-report.md`). **Queued, work orders written:** Appendices B + C (Opus, xhigh; `drafts/fix/appBC-order.md`) when an Opus writer finishes; Appendix A part 1 (Fable; `drafts/fix/appA-order.md`) when §9 finishes; Appendix A part 2 (Fable) after part 1: only one Fable writer at a time (the user: spread its usage). Each result: `python drafts/fix/compare.py`, read against the frozen text, integrate, build, send the pages. Then measure the length (target about 80 pages with everything in; `papers/P2/roadmap.md` §1). The heavy Lean lane and E26's pool run as before.
 
 **4ndrxxs' 21 rows:** R130 SURVIVES (statement check); to do: move them into the census sub-class 'formal proof elsewhere, compiled here' (census.py; `papers/P2/drafts/open-items.md`).
 

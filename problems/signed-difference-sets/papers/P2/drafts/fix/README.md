@@ -78,6 +78,18 @@ blocks.
 - Section 4 is being put into the paper while you work: other files may still say "Result" where the statement is
   now a Corollary. Ignore that; refer to statements by label with the right kind word.
 
+## From wave 2 and the trim pass (Sections 2 to 8 are done)
+
+- The finished sections are now also `sections/fielddescent.tex`, `sections/multipliers.tex`, `sections/lines.tex`.
+- The user accepts a long paper but no dead weight. The guide has a new part, "Nothing twice, nothing the reader has
+  elsewhere": no proof of a known theorem, a shared hypothesis named once ("the setting (M)", Section 4.2), one
+  statement per fact, no description of searches in theory sections, no retelling of cited papers, one example per
+  theorem. Apply it from the start. `drafts/fix/trim-cuts.md` shows what it removed from Sections 3 to 8.
+- **The budget in your work order is strict now.** The earlier writers were 20 per cent over and the text had to be
+  cut afterwards. If you cannot meet it without losing a result or a proof of ours, stop adding, finish, and list in
+  the report what you would cut next.
+- Numbers in the text are macros generated from the data; never type a count.
+
 ## Done means
 
 The section compiles alone; every item of your list is marked in the report; every statement of your rows in the
