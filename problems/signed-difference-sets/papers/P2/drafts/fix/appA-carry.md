@@ -49,3 +49,28 @@ of its text still speaks the old language and is rewritten with the appendix. Fr
 - Citations dropped by the Section 7 writer because no record shows them read: Arasu-Xiang, McFarland-Ma 1990, BJL
   Lemma VI.5.4, Lander Thm 5.3, McFarland's thesis at the partial multiplier theorem (list in `s07-report.md`, part 3).
 
+## From the integration of Sections 9 to 12 (2026-12-02): for the assembly and the Introduction
+
+- Tables that left Sections 9 and 10 (`tab:state`, `tab:searches`, `tab:crosstables`, `build/existence-credits`) are
+  held at the end of `sections/data.tex` until Appendices B and C replace that file; `app:tables` is undefined until
+  then; `sec:open-search` stands in Section 10.5 as an anchor and moves to Appendix B.3.
+- Bibliography: `li-momihara` (arXiv:2507.18045) and `huczynska-kalayci` (arXiv:2605.19596) have no entry yet
+  (titles from the arXiv records); `lehmer53`, `goryainov-shalaginov`, `panasenko-shalaginov`, `christian-shader`
+  were added.
+- Scripts: `existence.py` (the methods table: caption without "stored set", "version 2.0" for the date, no Lean
+  remarks in the group rows; `credits.tsv` part letters (a), (b) of `thm:rdscomb`, (d) of `thm:transfer`);
+  `figures.py`/`sieve.py` (the sieve figure's section numbers and "not settled here"); `census.py` (`tab:smallest`
+  a narrower last column; the sub-class for 4ndrxxs' 21 cases, review R130); `method.py` (macros `uildFullHours`,
+  `uildMachine` for the final night).
+- Index: `rem:nl` is Corollary† 9.4 (`Answer.N735`, `Answer.N17201`, `O33`); `thm:doubling`(c) is `hasSDS_prod_iff`
+  with `exists_halves_params`; `Tests.n63320_not_hasSDS`.
+- For the user: Gokanakonda's hyperoval families are special cases of Theorem `thm:rdscomb`(a) and he had a member of
+  Corollary† `rem:nl` first (credit collected for the Introduction; not at the statement); the signed-Lehmer
+  classification is three sentences of text in 9.4 (alternatives: a Proposition† or out); "what doubling does not
+  reach" (WP1.13) and RDS(469, n, 208, λ) are not written (no macros, no decided wording); Johnson's Theorem A (old
+  open problem 4) left Section 12 and waits for the decision (Section 7 or the Introduction); the sentence on the
+  258 open cases with one coefficient −1 needs a macro; the key-check sentence in 11.4 now says "every case in a
+  non-cyclic group" (the writer's reading of `keycheck.json`).
+- Introduction: the conventions are in 11.1 (`sec:conventions`); the Introduction points there in one sentence; the
+  He–Wu count carries its note at first mention; "remain open" becomes "not settled here".
+

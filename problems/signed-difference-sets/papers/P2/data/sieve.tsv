@@ -184,13 +184,13 @@ N667	SDS(64,18,2,[8,8])	exists	8	sets	sec:family8	set	8	sets			8	yes	Z96	SignedD
 N668	SDS(64,18,2,[64])	none	4	ma	thm:ma	both	4	ma	4,6	ma,halving,mod8,dividedcounts,defect,fboundchain	4,6	yes	Z24	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01
 N670	SDS(64,22,6,[2,2,2,2,4])	exists	8	sets	sec:family8	set	8	sets			8	yes	Z101	SignedDifferenceSets.SetRows.N670.hasSDS
 N671	SDS(64,22,6,[2,2,2,8])	exists	8	sets	sec:family8	set	8	sets			8	yes	Z101	SignedDifferenceSets.SetRows.N671.hasSDS
-N672	SDS(64,22,6,[2,2,4,4])	exists	8	pds	ex:pds	set	8	pds			8	yes	Z14	SignedDifferenceSets.Answer.N672.hasSDS
+N672	SDS(64,22,6,[2,2,4,4])	exists	8	pds	thm:pds	set	8	pds			8	yes	Z14	SignedDifferenceSets.Answer.N672.hasSDS
 N673	SDS(64,22,6,[2,2,16])	exists	8	sets	sec:family8	set	8	sets			8	yes	Z101	SignedDifferenceSets.SetRows.N673.hasSDS
 N674	SDS(64,22,6,[2,4,8])	exists	8	sets	sec:family8	set	8	sets			8	yes	Z101	SignedDifferenceSets.SetRows.N674.hasSDS
 N675	SDS(64,22,6,[2,32])	none	4	even	prop:divided	both	4	even	4	dividedcounts,defect,sc2	4	yes	Z32	SignedDifferenceSets.EvenRows.n675_not_hasSDS
 N676	SDS(64,22,6,[4,4,4])	exists	8	sets	sec:family8	set	8	sets			8	yes	Z101	SignedDifferenceSets.SetRows.N676.hasSDS
 N677	SDS(64,22,6,[4,16])	exists	8	sets	sec:family8	set	8	sets			8	yes	Z101	SignedDifferenceSets.SetRows.N677.hasSDS
-N678	SDS(64,22,6,[8,8])	exists	8	pds	ex:pds	set	8	pds			8	yes	Z14	SignedDifferenceSets.Answer.N678.hasSDS
+N678	SDS(64,22,6,[8,8])	exists	8	pds	thm:pds	set	8	pds			8	yes	Z14	SignedDifferenceSets.Answer.N678.hasSDS
 N679	SDS(64,22,6,[64])	none	4	ma	thm:ma	both	4	ma	4,6	ma,halving,mod8,dividedcounts,defect,fboundchain	4,6	yes	Z24	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01
 N724	SDS(64,46,10,[2,2,2,2,2,2])	none	4	turyn	thm:turyn	both	4	turyn	4	turyn,box,marked	4	yes	Z8	SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS
 N725	SDS(64,46,10,[2,2,2,2,4])	none	4	turyn	thm:turyn	both	4	turyn	4	turyn,box,marked	4	yes	Z8	SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS
@@ -201,16 +201,16 @@ N730	SDS(64,46,10,[2,32])	none	7	halvedjoin	prop:halvedjoin	lean	7	halvedjoin			
 N731	SDS(64,46,10,[4,4,4])	none	4	turyn	thm:turyn	both	4	turyn	4	turyn,box,marked	4	yes	Z8	SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS
 N733	SDS(64,46,10,[8,8])	exists	8	sets	sec:family8	set	8	sets			8	yes	Z96	SignedDifferenceSets.SetRows.N733.hasSDS
 N734	SDS(64,46,10,[64])	none	4	mod8	cor:mod8	both	4	mod8	4,6	mod8,dividedcounts,fboundchain	4,6	yes	Z29	SignedDifferenceSets.descentRows1_not_hasSDS
-N735	SDS(64,46,30,[2,2,2,2,2,2])	exists	8	pds	ex:pds	set	8	pds			8	yes	Z14	SignedDifferenceSets.Answer.N735.hasSDS
+N735	SDS(64,46,30,[2,2,2,2,2,2])	exists	8	pds	thm:pds	set	8	pds			8	yes	Z14	SignedDifferenceSets.Answer.N735.hasSDS
 N736	SDS(64,46,30,[2,2,2,2,4])	exists	8	rdscomb	thm:rdscomb	set	8	rdscomb			8	yes	Z23	SignedDifferenceSets.Answer.N736.hasSDS
 N737	SDS(64,46,30,[2,2,2,8])	exists	8	rdscomb	thm:rdscomb	set	8	rdscomb			8	yes	Z23	SignedDifferenceSets.Answer.N737.hasSDS
-N738	SDS(64,46,30,[2,2,4,4])	exists	8	pds	ex:pds	set	8	pds			8	yes	Z14	SignedDifferenceSets.Answer.N738.hasSDS
+N738	SDS(64,46,30,[2,2,4,4])	exists	8	pds	thm:pds	set	8	pds			8	yes	Z14	SignedDifferenceSets.Answer.N738.hasSDS
 N739	SDS(64,46,30,[2,2,16])	none	4	sc2	prop:sc2	both	4	sc2	4	sc2	4	yes	Z73	SignedDifferenceSets.TwoPowerSlicesRows.n739_not_hasSDS
 N740	SDS(64,46,30,[2,4,8])	exists	8	rdscomb	thm:rdscomb	set	8	rdscomb			8	yes	Z23	SignedDifferenceSets.Answer.N740.hasSDS
 N741	SDS(64,46,30,[2,32])	none	4	even	prop:divided	both	4	even	4	dividedcounts,defect,sc2	4	yes	Z32	SignedDifferenceSets.EvenRows.n741_not_hasSDS
 N742	SDS(64,46,30,[4,4,4])	exists	8	rdscomb	thm:rdscomb	set	8	rdscomb			8	yes	Z23	SignedDifferenceSets.Answer.N742.hasSDS
 N743	SDS(64,46,30,[4,16])	exists	8	sets	sec:family8	set	8	sets			8	yes	Z96	SignedDifferenceSets.SetRows.N743.hasSDS
-N744	SDS(64,46,30,[8,8])	exists	8	pds	ex:pds	set	8	pds			8	yes	Z14	SignedDifferenceSets.Answer.N744.hasSDS
+N744	SDS(64,46,30,[8,8])	exists	8	pds	thm:pds	set	8	pds			8	yes	Z14	SignedDifferenceSets.Answer.N744.hasSDS
 N745	SDS(64,46,30,[64])	none	4	ma	thm:ma	both	4	ma	4,6	ma,halving,mod8,dividedcounts,defect,fboundchain	4,6	yes	Z24	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01
 N746	SDS(64,58,22,[2,2,2,2,2,2])	none	4	turyn	thm:turyn	both	4	turyn	4	turyn,box,marked	4	yes	Z8	SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS
 N747	SDS(64,58,22,[2,2,2,2,4])	none	4	turyn	thm:turyn	both	4	turyn	4	turyn,box,marked	4	yes	Z8	SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS
@@ -4790,7 +4790,7 @@ N16953	SDS(256,106,42,[4,4,16])	exists	8	sets	sec:family8	set	8	sets			8	yes	Z96
 N16954	SDS(256,106,42,[4,8,8])	exists	8	sets	sec:family8	set	8	sets			8	yes	Z96	SignedDifferenceSets.SetRows.N16954.hasSDS
 N16955	SDS(256,106,42,[4,64])	none	4	divided	prop:divided	both	4	divided	4	defect,sc2	4	yes	Z42	SignedDifferenceSets.MaDivided2Rows.N16955.not_hasSDS
 N16956	SDS(256,106,42,[8,32])	exists	8	sets	sec:family8	set	8	sets			8	yes	Z96	SignedDifferenceSets.SetRows.N16956.hasSDS
-N16957	SDS(256,106,42,[16,16])	exists	8	pds	ex:pds	set	8	pds			8	yes	Z14	SignedDifferenceSets.Answer.N16957.hasSDS
+N16957	SDS(256,106,42,[16,16])	exists	8	pds	thm:pds	set	8	pds			8	yes	Z14	SignedDifferenceSets.Answer.N16957.hasSDS
 N16958	SDS(256,106,42,[256])	none	4	ma	thm:ma	both	4	ma	4,6	ma,halving,mod8,dividedcounts,defect,fboundchain	4,6	yes	Z24	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part02
 N17157	SDS(256,154,10,[2,2,2,2,2,2,2,2])	none	4	turyn	thm:turyn	both	4	turyn	4	turyn,box,marked	4	yes	Z8	SignedDifferenceSets.SelfConjugacyRows.part03_not_hasSDS
 N17158	SDS(256,154,10,[2,2,2,2,2,2,4])	none	4	turyn	thm:turyn	both	4	turyn	4	turyn,box,marked	4	yes	Z8	SignedDifferenceSets.SelfConjugacyRows.part03_not_hasSDS
@@ -4810,7 +4810,7 @@ N17188	SDS(256,154,54,[2,2,8,8])	exists	8	sets	sec:family8	set	8	sets			8	yes	Z9
 N17193	SDS(256,154,54,[2,128])	none	6	fboundchain	thm:fbound	both	6	fboundchain	6	fboundchain	6	yes	Z36	SignedDifferenceSets.fieldDescentChainRows_not_hasSDS
 N17196	SDS(256,154,54,[4,8,8])	exists	8	sets	sec:family8	set	8	sets			8	yes	Z96	SignedDifferenceSets.SetRows.N17196.hasSDS
 N17200	SDS(256,154,54,[256])	none	4	mod8	cor:mod8	both	4	mod8	4,6	halving,mod8,dividedcounts,defect,fboundchain	4,6	yes	Z29	SignedDifferenceSets.descentRows2_not_hasSDS
-N17201	SDS(256,154,90,[2,2,2,2,2,2,2,2])	exists	8	pds	ex:pds	set	8	pds			8	yes	Z14	SignedDifferenceSets.Answer.N17201.hasSDS
+N17201	SDS(256,154,90,[2,2,2,2,2,2,2,2])	exists	8	pds	thm:pds	set	8	pds			8	yes	Z14	SignedDifferenceSets.Answer.N17201.hasSDS
 N17202	SDS(256,154,90,[2,2,2,2,2,2,4])	exists	8	sets	sec:family8	set	8	sets			8	yes	Z96	SignedDifferenceSets.SetRows.N17202.hasSDS
 N17203	SDS(256,154,90,[2,2,2,2,2,8])	exists	8	sets	sec:family8	set	8	sets			8	yes	Z96	SignedDifferenceSets.SetRows.N17203.hasSDS
 N17204	SDS(256,154,90,[2,2,2,2,4,4])	exists	8	sets	sec:family8	set	8	sets			8	yes	Z96	SignedDifferenceSets.SetRows.N17204.hasSDS

@@ -115,3 +115,71 @@ Table~\ref{tab:triples} lists the \exTriples{} parameter triples of our \exSets{
 (Section~\ref{sec:setsfound}). Each set is in the repository, with the Lean theorem that checks it.
 
 \input{build/existence-triples}
+
+% HOLDING (fix pass): tables that left Sections 9 and 10; Appendices B and C (sections/new/searches.tex, tables.tex) replace this file.
+\subsection*{Tables moved from Sections 9 and 10}
+
+\begin{table}[ht]\footnotesize
+\caption{The public sources that decide cases of Gordon's table. Decides: of the \sourceOpen{} cases open in
+version~1.2. First: the cases we settle for which the source is the first public record of the answer.
+Evidence, with the number of cases: \emph{checked here} means checked by a program of ours; the Lean proofs of other
+sources were not compiled by us.}\label{tab:state}
+\begin{tabular}{@{}p{0.2\textwidth}p{0.075\textwidth}rrrp{0.34\textwidth}r@{}}
+\toprule
+Source & Public & Decides & Ours & Open here & Evidence & First\\
+\midrule
+Masselot~\cite{masselot} & 12 Aug & \masselotDecides & \masselotOverlap & \masselotOurOpen & \raggedright sets, checked
+  here (\masselotSetVerified); searches and SAT proofs (\masselotComputed) & \masselotFirst\tabularnewline
+He and Wu~\cite{he-wu} & 24 Aug & \heWuSettled & \heWuOverlap & \heWuOurOpen & theorems & \heWuFirst\tabularnewline
+Gokanakonda~\cite{gokanakonda} & 13 Sep & \gokanakondaDecides & \gokanakondaOverlap & \gokanakondaOurOpen & \raggedright
+  a theorem with proof (\gokanakondaPaper); sets, checked here (\gokanakondaSetVerified) & \gokanakondaFirst\tabularnewline
+This paper (our repository) & 5--19 Nov & \ourRows & \ourRows & -- & Lean, every case & \oursFirst\tabularnewline
+Gordon, v.~2.0~\cite{gordon-db-0363d5b} & 12 Nov & \gordonVtwoDecides & \gordonDecided & \gordonVtwoOurOpen &
+  \raggedright He and Wu's results (\gordonVtwoPaper); searches (\gordonVtwoComputed); sets (\gordonVtwoSet) &
+  \gordonVtwoFirst\tabularnewline
+\cite{proofxiv-a} & 16 Nov & \proofxivADecides & \proofxivAOverlap & \proofxivAOurOpen & \raggedright Lean
+  (\proofxivALean); searches (\proofxivAComputed) & \proofxivAFirst\tabularnewline
+\cite{proofxiv-b} & 19 Nov & \proofxivBDecides & \proofxivBOverlap & \proofxivBOurOpen & \raggedright Lean
+  (\proofxivBLean); published results (\proofxivBPaper) & \proofxivBFirst\tabularnewline
+Johnson~\cite{johnson-sds} & 25 Nov & \johnsonDecides & \johnsonOverlap & \johnsonOurOpen & \raggedright sets,
+  checked here (\johnsonSetVerified); Lean (\johnsonLean); scripts that recompute the case, not run here
+  (\johnsonReplay); a sketched criterion (\johnsonSketch); claimed, no public evidence (\johnsonClaim) &
+  \johnsonFirst\tabularnewline
+4ndrxxs~\cite{4ndrxxs} & 28 Nov & \fourndrxxsDecides & \fourndrxxsOverlap & \fourndrxxsOurOpen & Lean
+  (\fourndrxxsLean) & \fourndrxxsFirst\tabularnewline
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[ht]\small
+\caption{Our searches on the open cases, by outcome.}\label{tab:searches}
+\begin{tabular}{@{}lp{0.52\textwidth}rr@{}}
+\toprule
+Label & Outcome & Cases & $\gcd(v,n)=1$\\
+\midrule
+E & an exhaustive search finds none & \openSearchExh & \openSearchExhCoprime\\
+N & a complete search finds none, but in floating point only or with a reduction not checked & \openSearchNoProof & \openSearchNoProofCoprime\\
+N & searches stopped at a time or node limit, or searches for a set that found none & \openSearchCut & \openSearchCutCoprime\\
+-- & not searched & \openSearchNever & \openSearchNeverCoprime\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[ht]\small
+\caption{Open entries of other tables that our criteria exclude: computational proofs (both programs), and the
+entries that only one program excludes, which we give as counts only.}\label{tab:crosstables}
+\begin{tabular}{@{}p{0.44\textwidth}rrrr@{}}
+\toprule
+Table & Open entries & Both programs & First only & Second only\\
+\midrule
+Weighing matrices, abelian groups~\cite{arasu-hollon,tan} & \xt{t1.rows.open} & \xt{t1.both} & \xt{t1.pyOnly} & \xt{t1.rsOnly}\\
+Circulant weighing matrices~\cite{gordon-cw-db} & \xt{t2.rows.open} & \xt{t2.both} & \xt{t2.pyOnly} & \xt{t2.rsOnly}\\
+Difference sets~\cite{gordon-ds-db}, $v\le\xt{t4.vmax}$ & \xt{t4.rows.open} & \xt{t4.both} & \xt{t4.pyOnly} & \xt{t4.rsOnly}\\
+Difference sets in $\mathbb{Z}_2\times H$, folded & \xt{t5.rows.open} & \xt{t5.both} & \xt{t5.pyOnly} & \xt{t5.rsOnly}\\
+\midrule
+Total & & \xt{all.both} & \xt{all.pyOnly} & \xt{all.rsOnly}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\input{build/existence-credits}

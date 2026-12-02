@@ -676,7 +676,7 @@ SEARCH_ROWS = (
          ("not_hasSDS_of_lift",), claims=("C103",)),
 )
 CONSTRUCTION_ROWS = (
-    crit("Partial difference sets", "ex:pds", r"$P = P^{(-1)}$, $0\notin P$, $\lambda_P-\mu_P = 2$: the set $P-[0]$",
+    crit("Partial difference sets", "thm:pds", r"$P = P^{(-1)}$, $0\notin P$, $\lambda_P-\mu_P = 2$: the set $P-[0]$",
          ("Z14",), ("IsPDS.isSDS_minusZero",)),
     crit("Affine $R-N$", "thm:rdsminus", r"an affine relative difference set $R$, $q = (n+1)^2$", ("Z21",),
          ("IsRDS.isSDS_rMinusN_affine_sq",)),

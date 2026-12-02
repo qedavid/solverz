@@ -158,7 +158,7 @@ CRITERIA = [Criterion(*c) for c in [
     ("exhaustive", "C2", Family.SEARCH),  # the whole group
     ("contraction", "C3", Family.SEARCH),  # contraction to a quotient, then a search
     ("lift", "app:searches", Family.SEARCH),  # contraction, then a lift coset by coset (C103)
-    ("pds", "ex:pds", Family.CONSTRUCTIONS),
+    ("pds", "thm:pds", Family.CONSTRUCTIONS),
     ("rdsminus", "thm:rdsminus", Family.CONSTRUCTIONS),
     ("rdscomb", "thm:rdscomb", Family.CONSTRUCTIONS),
     ("sets", "sec:family8", Family.CONSTRUCTIONS),  # the sets found: searches, cyclotomy, transfers, rounds

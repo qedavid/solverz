@@ -128,7 +128,7 @@ CLOSER = {
     # section 9
     "res:onezero": ["IsSDS.sum_eq_zero_or", "OneZero.not_hasSDS_of_oneZeroRow"],
     # constructions
-    "ex:pds": ["IsPDS.isSDS_minusZero"],
+    "ex:doubling": ["Doubling.N448.hasSDS"],
     "thm:rdsminus": ["IsRDS.isSDS_rMinusN_affine_sq"],
     # section 8, new in step C7 (statements without a claim: the Lean names are listed here)
     "thm:transfer": ["Transfer.card_sq_mul_sum", "Transfer.isSDS_comp_symm", "Transfer.hasSDS_of_quotientEquiv",

@@ -43,7 +43,7 @@ GROUP_TITLE = {
 }
 CLASSES = [
     (LEAN, "P - {0} of a partial difference set", "pds",
-     r"$P-[0]$ of a partial difference set (Result~\ref{thm:pds}, Example~\ref{ex:pds})"),
+     r"$P-[0]$ of a partial difference set (Result~\ref{thm:pds})"),
     (LEAN, "signed combination of a relative difference set", "rds",
      r"Signed combinations of a relative difference set (Theorems~\ref{thm:rdsminus}, \ref{thm:rdscomb})"),
     (LEAN, "doubling with a weighing matrix (ALMNR 2006 Thm 2.3, extended)", "doubling",
