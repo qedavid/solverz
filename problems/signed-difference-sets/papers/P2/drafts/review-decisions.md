@@ -39,3 +39,44 @@ Findings: drafts/structure-review.md. Applied in one fix pass before polishing (
 - Credits to preprints and repositories: where another written source states the same result or a special case as a theorem, the statement's credit line says so in one neutral clause (Gokanakonda at `thm:rdscomb`(a), at `rem:nl` and at Turyn's congruence for H = G, j = 1; 4ndrxxs at `thm:slice` (case i = j), `cor:ruleP` (their bound p < |V|) and `thm:ruleR`; the ProofXiv notes at `thm:parity` and where the reports list them; Masselot where a statement, not a case, is concerned). No dates, no 'first', no 'independently': that narrative is for the Introduction's related-work paragraph and the sources table. The reports' part 3 list every such credit.
 - The signed-Lehmer classification (C114): a Proposition with a dagger in Section 9.4 (the conditions on the prime, the parameters, the proof as the finite case analysis on the cyclotomic numbers of order 8 with its references; R126's wording), replacing the three sentences of text.
 
+## Decisions on the audit list (the user, 2026-12-03 afternoon; list: `drafts/audit/README.md`)
+
+Order: these decisions, then the clean pass (the main session), then sources, baseline, Introduction, trim, polish
+with the user's read, refuter, release.
+
+1. Problem `prob:oneminus` stays, with the true counts (97 not settled here, 25 open in every source).
+2. The paragraph "How to attack a case" is restored at the end of 10.2, marked as a heuristic (about 120 words).
+3. Unformalized results in running text: the three cheap ones are formalized (p | lambda for a cyclic Sylow
+   subgroup after `prop:maedge`; the rule on pairs of quotients in 10.5; McFarland's general form in 7), carrying
+   "(not formalized)" until done; the cyclotomic sentence (5) and the Bose family sentence (9) get "(not
+   formalized)" with their source for good; plus one sentence in 11.1 that only numbered statements are covered.
+4. `thm:lineblocks`: the formalized form is printed (with the two hypotheses Lean uses), the dagger goes; one
+   sentence says the general form follows the same argument.
+5. Example `ex:doubling`: its two pieces are printed.
+6. Problem `prob:lander` asks R94's question ("Does every signed difference set with lambda > 0 in Z_2 x V, |V| odd,
+   n even and prime to |V|, have fibres of even weight?"), with one sentence that a yes empties both families.
+7. Corollary `thm:descent` in McFarland's standard form; the small Lean lemma it needs goes on the Lean list.
+8. Count columns of `tab:overlap` (10.2) and `tab:reach` (C.1): the same plain names, defined once: "Cases settled",
+   "Excluded by its test(s)", "Excluded by no other"; "Credited" leaves the criteria table (the family table's
+   "Cases settled" is the section-order credit). The user: the old names were draft names, the field's way is plain.
+9. Appendix B.2: one reference per search method (Kirkpatrick, Gelatt, Vecchi 1983; Elser, Rankenburg, Thibault
+   2007; Huangfu, Hall 2018), fetched and read first.
+10. Item 5: ALL unread sources are fetched (the 17, the about 25 credit-only ones, the 3 method references); the
+    user fetches into `scratch/lit-p2/`.
+11. The trim comes after the Introduction and before the refuter check.
+12. The user has read the paper ("good for now"); after the Introduction and the trim, a polish and the user's read of
+    the whole paper.
+13. Lean work restarts now (the RigidRows parts, the Lean work decided today), during the day.
+14. E26 is closed as stopped (N839, N851 under Q2 left); the table note marks the count as a lower bound.
+15. The untracked generated files: the main session sorts them in the clean pass (commit what a counted case, an
+    experiment or the root needs; list the rest per folder; delete only after the user has seen the list).
+16. Johnson's 70 Lean proofs are compiled and statement-checked before the new baseline (like 4ndrxxs'); the 94
+    replay scripts after that, only if cheap.
+17. The main folder's uncommitted setup of circulant-weighing-matrices: the main session looks at it and reports.
+18. The conversation before 2026-11-29 is not audited; the decision files are trusted.
+19. Release: Johnson is contacted after the preprint, with the others (Gordon, Masselot, Gokanakonda, 4ndrxxs); the
+    draft goes into the release notes. arXiv: planned now (does the user's account post in math.CO; endorser
+    candidates, Gordon first; a literature sweep the day before posting; a target date after the Introduction);
+    the endorser is decided at release. The cross-table follow-ups (Lean certificates, a short note) go on the list
+    "Outside P2". The per-case time limit of experiments stays a P2 decision (no project rule).
+
