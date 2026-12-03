@@ -116,27 +116,32 @@ $\mathbb{Z}[H\times K]\to\mathbb{Z}[H]$ is $\alpha E+\beta(H-E)$ for a subset $E
 then $E$ is a difference set in $H$.
 \end{result}
 
-For signed difference sets we use the second statement in the following form, in which $E$ has coefficients in
-$\{0,\pm1\}$ and the congruence comes from Corollary~\ref{thm:turyn}.
+For signed difference sets the second statement reads as follows; part~(b) obtains its hypothesis from the
+congruence of Corollary~\ref{thm:turyn}.
 
-\begin{corollary}[descent]\label{thm:descent} % C94
+\begin{corollary}[descent]\label{thm:descent} % C94, C117
 Let $a$ be the contraction of a signed difference set with parameters $(v,k,\lambda)$ to a quotient $H\neq0$ with fibres
-of size $c$, let $q$ be a prime with $q\nmid|H|$ that is self-conjugate modulo $\exp H$, and let $m = q^j$ with
-$n = m^2n_1$. Let $b$ be an integer with $m\mid s-|H|b$ such that every integer $y$ with $|y|\le c$ and
-$y\equiv b\pmod m$ satisfies $|y-b|\le m$, and let $\lambda'$ and $k'\ge0$ be integers with
-\[
-  m^2\lambda' = \lambda c+|H|b^2-2bs,\qquad k' = n_1+\lambda' .
-\]
-Then there is a signed difference set in $H$ with parameters $(|H|,k',\lambda')$.
+of size $c$.
+\begin{enumerate}
+\item[(a)] If $a = bH+mE$ with integers $b$ and $m\neq0$ and an element $E\in\mathbb{Z}[H]$ with coefficients in
+  $\{0,\pm1\}$, then $m^2$ divides $n$ and $\lambda c+|H|b^2-2bs$, and $E$ is a signed difference set in $H$ with
+  parameters $(|H|,\,n/m^2+\lambda',\,\lambda')$, where $\lambda' = (\lambda c+|H|b^2-2bs)/m^2$.
+\item[(b)] Let $q$ be a prime with $q\nmid|H|$ that is self-conjugate modulo $\exp H$, and let $m = q^j$ with
+  $m^2\mid n$. If $b$ is an integer with $m\mid s-|H|b$ such that every integer $y$ with $|y|\le c$ and
+  $y\equiv b\pmod m$ satisfies $|y-b|\le m$, then $a = bH+mE$ as in~(a).
+\end{enumerate}
 \end{corollary}
 
 \begin{proof}
-By the proof of Corollary~\ref{thm:turyn}, $|H|\,a(h)\equiv s\equiv|H|b\pmod m$, so $a(h)\equiv b\pmod m$ for all $h$,
-and $E = (a-bH)/m$ has coefficients in $\{0,\pm1\}$ by the condition on $b$. Since $aH = sH$,
+(a) Since $aa^{(-1)} = n+\lambda c\,H$ and $aH = sH$,
 \[
-  m^2EE^{(-1)} = (a-bH)(a-bH)^{(-1)} = n+\bigl(\lambda c-2bs+|H|b^2\bigr)H = m^2\bigl(n_1+\lambda'H\bigr),
+  m^2EE^{(-1)} = (a-bH)(a-bH)^{(-1)} = n+\bigl(\lambda c-2bs+|H|b^2\bigr)H .
 \]
-so $E$ is a signed difference set with parameters $(|H|,k',\lambda')$.
+Comparing the coefficients at some $h\neq0$ and at $0$ shows that $m^2$ divides $\lambda c-2bs+|H|b^2$ and $n$, and
+then $EE^{(-1)} = n/m^2+\lambda'H$.
+
+(b) By the proof of Corollary~\ref{thm:turyn}, $|H|\,a(h)\equiv s\equiv|H|b\pmod m$, so $a(h)\equiv b\pmod m$ for
+all $h$, and $E = (a-bH)/m$ has coefficients in $\{0,\pm1\}$ by the condition on $b$.
 \end{proof}
 
 \paragraph{Rigidity at $n = q^2$.}

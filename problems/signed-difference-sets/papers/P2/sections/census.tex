@@ -25,25 +25,28 @@ Gordon's own searches and constructions, and lists \gordonVtwoOpen{} cases as op
 
 We credit each case that we settle to the first family of results, in the order of the sections, that settles it: by
 the criterion of its formal proof, or by a test of one of its criteria run on every case. The direct searches of
-Appendix~\ref{app:searches} come after Section~\ref{sec:family7}, and a case with a set goes to the constructions. Figure~\ref{fig:sieve} shows the credits. Table~\ref{tab:overlap} adds,
-for each family, the cases it settles wherever it stands, those of them credited earlier, and those that no other
-family settles; Appendix~\ref{app:reach} gives these counts for each criterion.
+Appendix~\ref{app:searches} come after Section~\ref{sec:family7}, and a case with a set goes to the constructions. Figure~\ref{fig:sieve} shows the credits.
+In Table~\ref{tab:overlap}, \emph{cases settled} are these credits, \emph{settled by its tests} are the cases that the
+family settles wherever it stands, and \emph{settled by no other} are those that no other family settles;
+Appendix~\ref{app:reach} gives these counts for each criterion.
 
 \input{figures/sieve}
 
 \begin{table}[ht]\small
 \caption{The families of results in the order of Figure~\ref{fig:sieve}.}\label{tab:overlap}
-\begin{tabular}{@{}lrrrr@{}}
+\begin{tabular}{@{}lrrr@{}}
 \toprule
-Family & Credited & Settles & Earlier & Alone\\
+Family & \begin{tabular}[b]{@{}r@{}}Cases\\settled\end{tabular}
+  & \begin{tabular}[b]{@{}r@{}}Settled by\\its tests\end{tabular}
+  & \begin{tabular}[b]{@{}r@{}}Settled by\\no other\end{tabular}\\
 \midrule
-Counting (\S\ref{sec:family3}) & \sieveCounting & \sieveReachCounting & \sieveEarlierCounting & \sieveOnlyCounting\\
-Self-conjugacy and character values (\S\ref{sec:family4}) & \sieveCharacters & \sieveReachCharacters & \sieveEarlierCharacters & \sieveOnlyCharacters\\
-Primes dividing $n$ exactly once (\S\ref{sec:family5}) & \sievePrimeOnce & \sieveReachPrimeOnce & \sieveEarlierPrimeOnce & \sieveOnlyPrimeOnce\\
-Field descent and multipliers (\S\S\ref{sec:family6}, \ref{sec:multipliers}) & \sieveDescent & \sieveReachDescent & \sieveEarlierDescent & \sieveOnlyDescent\\
-Combining several quotients (\S\ref{sec:family7}) & \sieveLines & \sieveReachLines & \sieveEarlierLines & \sieveOnlyLines\\
-Direct search (App.~\ref{app:searches}) & \sieveSearch & \sieveReachSearch & \sieveEarlierSearch & \sieveOnlySearch\\
-Constructions (\S\ref{sec:family8}) & \sieveConstructions & \sieveReachConstructions & \sieveEarlierConstructions & \sieveOnlyConstructions\\
+Counting (\S\ref{sec:family3}) & \sieveCounting & \sieveReachCounting & \sieveOnlyCounting\\
+Self-conjugacy and character values (\S\ref{sec:family4}) & \sieveCharacters & \sieveReachCharacters & \sieveOnlyCharacters\\
+Primes dividing $n$ exactly once (\S\ref{sec:family5}) & \sievePrimeOnce & \sieveReachPrimeOnce & \sieveOnlyPrimeOnce\\
+Field descent and multipliers (\S\S\ref{sec:family6}, \ref{sec:multipliers}) & \sieveDescent & \sieveReachDescent & \sieveOnlyDescent\\
+Combining several quotients (\S\ref{sec:family7}) & \sieveLines & \sieveReachLines & \sieveOnlyLines\\
+Direct search (App.~\ref{app:searches}) & \sieveSearch & \sieveReachSearch & \sieveOnlySearch\\
+Constructions (\S\ref{sec:family8}) & \sieveConstructions & \sieveReachConstructions & \sieveOnlyConstructions\\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -61,6 +64,18 @@ elsewhere and not counted among ours: \correctionsOpen{} by published results (S
 \ifJohnsonCertified{\gordonOwn{} there by Gordon's character searches only, and \johnsonCertified{} by sets of
 Johnson's dataset~\cite{johnson-sds}, which we verify formally}{and \gordonOwn{} there by Gordon's character searches
 only}. The remaining \stillOpen{} cases are not settled here (Section~\ref{sec:open}).
+
+\paragraph{How to attack a case.}
+The order of the families is also an order of work for a new case. What follows is experience from the table, not a
+theorem. The counting and character tests come first: they are arithmetic on the parameters and on quotients, and
+they settle \sieveCheapShare\% of the cases settled here. The orbit searches of Sections~\ref{sec:family6}
+and~\ref{sec:multipliers} settle many cases but cost the most, and \sieveEarlierDescent{} of the cases they settle
+fall to cheaper tests, so they should run on what the cheaper tests leave. The small families should not be skipped
+where their hypotheses hold, a prime dividing $n$ once or a quotient $\mathbb{Z}_p^2$ or
+$\mathbb{Z}_p\times\mathbb{Z}_r$: of the \sieveReachPrimeOnce{} and \sieveReachLines{} cases they settle, no other
+family settles \sieveOnlyPrimeOnce{} and \sieveOnlyLines. Several criteria gain most at the edge of their hypotheses,
+as Ma's lemma does at equality (Proposition~\ref{prop:maedge}); a case that just misses a hypothesis is a candidate
+for a sharper criterion.
 
 \subsection{The new signed difference sets}\label{sec:setsfound}
 

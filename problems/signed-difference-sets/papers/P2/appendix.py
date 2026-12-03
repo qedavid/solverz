@@ -49,7 +49,8 @@ CLOSER = {
                         "Tests.MaNonCyclic.sds981_not_modEq_on_coset", "Tests.MaNonCyclic.sds981_chi"],
     "thm:modq": ["IsSDS.charSum_mul_charSum_neg"],
     "thm:selfconjvalue": ["ImageSearch.exists_tv_eq"],
-    "thm:descent": ["IsSDS.hasSDS_divided"],
+    "thm:descent": ["DividedDescent.IsSDS.isSDS_of_contract_eq", "DividedDescent.IsSDS.isSDS_divided", "IsSDS.hasSDS_divided"],
+    "thm:johnsonA": ["JohnsonA.IsSDS.exists_fixed_of_johnsonM", "JohnsonA.neg_beta_le", "JohnsonA.johnsonM_dvd_W"],
     "thm:mcfarland": ["IsSDS.exists_translate_fixed'"],
     "thm:contracted": ["IsSDS.exists_translate_fixed_contract'"],  # numbered in step C5
     "thm:exempt": ["IsSDS.exists_translate_fixed_contract_selfConj"],
@@ -175,9 +176,6 @@ NOTE = {
     "res:tan": r"in the form of Corollary~\ref{thm:tan}",
     # statements with a dagger: not formalized; what the library has of them
     "rem:pds": r"not formalized; a converse for $k = v-1$ is Theorem~\ref{thm:pdsconverse}",
-    "thm:lineblocks": r"not formalized in this generality; with the maps and the inversion identity as hypotheses: "
-                      r"\lean{LineBlocks.IsSDS.fibreTypes}, \lean{FibreBlock.IsSDS.rigid\_fibres}; "
-                      r"\lean{LineBlocks.not\_hasSDS\_data}",
     "rem:c7c49": r"not formalized",
     "rem:nl": r"not formalized; the sets for $m = 3$ and $m = 4$: \lean{Answer.N735.hasSDS}, \lean{Answer.N17201.hasSDS}",
     "prop:lehmer": r"not formalized; the sets at $p = 601$, $1289$ and $4201$: \lean{BeyondSets.O530.hasSDS}, "

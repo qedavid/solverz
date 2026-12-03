@@ -102,11 +102,13 @@ $H_L = (\mathbb{Z}_q^2/L)\times V$ is a quotient of $G$ of the form $\mathbb{Z}_
 of Theorem~\ref{thm:block} holds for each of the $q+1$ lines. Together with Theorem~\ref{thm:rigid} for the
 contraction to $V$ it determines $k$.
 
-\begin{theoremd}[line blocks]\label{thm:lineblocks} % C64
-Let $D$ be a signed difference set with parameters $(v,k,\lambda)$ in $G = \mathbb{Z}_q^2\times V$, where $q$ is an
-odd prime, $n = q^2$, $\gcd(|V|,q) = 1$, $|V|\ge2$ and $q$ is self-conjugate modulo $\exp V$. Then for every $y\in V$
-the sum of $D$ over $\mathbb{Z}_q^2\times\{y\}$ is $q\Delta_y$ for an integer $\Delta_y$, and there are integers
-$\alpha_y,\beta_y\ge0$ with
+\begin{theorem}[line blocks]\label{thm:lineblocks} % C64
+Let $q$ be an odd prime and $V$ a finite abelian group with $|V|\ge2$ such that $q$ is self-conjugate modulo
+$\exp V$. Let $D$ be a signed difference set with parameters $(v,k,\lambda)$ and $n = q^2$ in a group $G$ with a
+surjective homomorphism $\rho\colon G\to V$ whose kernel $K$ has order $q^2$, and let
+$\psi_0,\dots,\psi_q\colon G\to\mathbb{Z}_q\times V$ be surjective homomorphisms with second coordinate $\rho$ such that
+every nonzero element of $K$ lies in the kernel of exactly one $\psi_j$. Then for every $y\in V$ the sum of $D$ over
+$\rho^{-1}(y)$ is $q\Delta_y$ for an integer $\Delta_y$, and there are integers $\alpha_y,\beta_y\ge0$ with
 \[
   q\mid\Delta_y+\alpha_y-\beta_y,\qquad \alpha_y+\beta_y\le q+1,\qquad \Delta_y^2+(q-1)(\alpha_y+\beta_y)\le q^2
 \]
@@ -119,9 +121,16 @@ $y_0\in V$, so that
 \[
   k = q^2+|V|\,b^2+2\varepsilon b .
 \]
-\end{theoremd}
+\end{theorem}
+
+For $G = \mathbb{Z}_q^2\times V$, $\rho$ the projection and $\psi_L$ the projections along the $q+1$ lines $L$ of
+$\mathbb{Z}_q^2$, the hypothesis holds, as every nonzero vector of $\mathbb{Z}_q^2$ lies on exactly one line.
 
 \begin{proof}
+The kernels of the $\psi_j$ are $q+1$ subgroups of $K$ of order $q$ that cover $K$, so $K\cong\mathbb{Z}_q^2$ and they
+are its lines. We write the proof for $G = \mathbb{Z}_q^2\times V$ as above; in general the same argument runs on each
+coset $\rho^{-1}(y)$ of $K$.
+
 Let $a_V$ be the contraction of $D$ to $V$, and for $y\in V$ let $D_y\in\mathbb{Z}[\mathbb{Z}_q^2]$ be the
 restriction of $D$ to $\mathbb{Z}_q^2\times\{y\}$, with $D_y(x) = D(x,y)$ and $k_y$ nonzero coefficients. Fix a line
 $L$, let $a_L$ be the contraction of $D$ to $H_L$, and let $P = (\mathbb{Z}_q^2/L)\times0$ be the subgroup of order

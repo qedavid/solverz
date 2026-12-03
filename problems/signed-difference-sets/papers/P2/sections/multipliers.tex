@@ -93,7 +93,9 @@ $\gcd(v,M'(n_2)) = 1$ for McFarland's function $M'$~\cite[\S5]{leung-ma-schmidt1
 every prime divisor of $n_2$ divides $M'(n_2)$, and every $X\in\mathbb{Z}[G]$ with $XX^{(-1)} = n_2^2$ is $\pm n_2[g]$ for some $g\in G$
 (McFarland~\cite{mcfarland-thesis}; see~\cite[Thm.~6]{miller}). So hypothesis~(b) of Corollary~\ref{thm:partial}
 holds for every $L$ and hypothesis~(a) for large $L$. Hence every $t\in M(n_1,\exp G)$ prime to $v$ is a multiplier
-of $D$, and one translate of $D$ is fixed by all of them, as in the proof of Corollary~\ref{thm:mcfarland}.
+of $D$, and one translate of $D$ is fixed by all of them, as in the proof of Corollary~\ref{thm:mcfarland}. This last
+step is formalized from the property of the $X$ with $XX^{(-1)} = n_2^2$; McFarland's theorem that $M'$ gives this
+property is not.
 
 \subsection{Counterexamples to the First and Second Multiplier Theorems}\label{sec:fmtsmt}
 
@@ -392,23 +394,33 @@ satisfies these hypotheses and $q^{E-1}r^e>v-2|s|+\lambda$, then $t$ is a multip
 $D$ is fixed by $t$, by Lemma~\ref{lem:pointmass} for $D$ or for $-D$.
 \end{remark}
 
-\begin{remark}[a sharper size condition]\label{rem:johnsonA}
-The lower bound for the coefficients of $W$ in Lemma~\ref{lem:pointmass} can be sharpened by counting in $D$ itself.
-The coefficient of $[x]$ in $D^{(t)}D^{(-1)}$ is $\sum_yD^{(t)}(x+y)\,D(y)$, and a product in this sum is $-1$ only if
-one factor is $1$ and the other is $-1$. As $D$ and $D^{(t)}$ have the same numbers of coefficients $1$ and $-1$,
-at most $k-|s|$ products are $-1$, so every coefficient of $W$ is at least $-(\lambda+k-|s|)$. With the bound from
-$G-D$, applied to $D$ or to $-D$, the lemma therefore holds for $n_1>0$ with the condition
+The lower bound for the coefficients of $W$ in Lemma~\ref{lem:pointmass} can be sharpened by counting in $D$ itself,
+which gives a signed form of the theorem of Gordon and Schmidt (Result~\ref{res:partial}).
+
+\begin{theorem}[Johnson~\cite{johnson-sds}]\label{thm:johnsonA} % C116
+Let $D$ be a signed difference set with parameters $(v,k,\lambda)$ in $G$, let $s$ be its coefficient sum, and let
 \[
-  n_1>\beta,\qquad \beta = \lambda+\min(k,\,v-|s|)-|s| ,
+  \beta = \lambda+\min(k,\,v-|s|)-|s| .
 \]
-in place of $n_1>v-2s+\lambda$, and $\beta<v-2|s|+\lambda$ exactly when $k<v-|s|$. Johnson~\cite{johnson-sds} states the theorem that this bound
-gives with the divisibility step of Result~\ref{res:partial}: an integer $t$ prime to $v$ is a multiplier of $D$ if
-$M_t>\beta$, where $M_t$ is the product of the prime powers $q^{\max(0,\,v_q(n)-v_q(v))}$ over the primes $q\mid n$
-such that $t$ or $-1$ is a power of $q$ modulo the part of $\exp G$ prime to $q$. This theorem is not formalized.
-Together with an exhaustive search over the sets fixed by the multipliers it gives
-(Appendix~\ref{app:searches}), it would exclude \theoremAExcluded{} further cases of the table, which we do not
-count.
-\end{remark}
+For an integer $t$ prime to $v$ let $M_t$ be the product of the prime powers $q^{\max(0,\,v_q(n)-v_q(v))}$ over the
+primes $q\mid n$ such that $t$ or $-1$ is a power of $q$ modulo the part of $\exp G$ prime to $q$. If $M_t>\beta$, then
+$t$ is a multiplier of $D$, and some translate of $D$ is fixed by $t$.
+\end{theorem}
+
+\begin{proof}
+The coefficient of $[x]$ in $D^{(t)}D^{(-1)}$ is $\sum_yD^{(t)}(x+y)\,D(y)$, and a product in this sum is $-1$ only if
+one factor is $1$ and the other is $-1$. As $D$ and $D^{(t)}$ have the same numbers of coefficients $1$ and $-1$, at
+most $k-|s|$ products are $-1$, so every coefficient of $W = D^{(t)}D^{(-1)}-\lambda G$ is at least
+$-(\lambda+k-|s|)$; with the bound $-(v-2|s|+\lambda)$ from $G-D$ or $G+D$, it is at least $-\beta$. For each prime
+$q$ in the product, $q^{\max(0,\,v_q(n)-v_q(v))}$ divides every coefficient of $W$, by the divisibility step in the
+proof of~\cite[Thm.~3.1]{gordon-schmidt}, which uses only $DD^{(-1)} = n+\lambda G$. So $M_t$ divides $W$, and $M_t$
+divides $n$. The proof of Lemma~\ref{lem:pointmass} with $n_1 = M_t$ and the lower bound $-\beta$ in place of
+$-(v-2s+\lambda)$ gives the conclusion.
+\end{proof}
+
+Here $\beta<v-2|s|+\lambda$ exactly when $k<v-|s|$, so the theorem is sharper than Lemma~\ref{lem:pointmass} for sets
+with many zeros. With an exhaustive search over the sets fixed by the multipliers it gives, it excludes further cases
+of the table (Appendix~\ref{app:searches}); only those whose search is formalized count as settled here.
 
 For difference sets, Miller's multiplier theorem~\cite[Thm.~7]{miller} allows primes that divide both $v$ and $n$,
 with the size condition $n_1/\gcd(n_1,v)>\lambda$; this is the same argument with $D\ge0$ in place of $G-D\ge0$.

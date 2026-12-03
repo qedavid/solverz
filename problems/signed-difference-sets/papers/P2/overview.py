@@ -655,7 +655,7 @@ SIEVE_TSV = HERE / "data" / "sieve.tsv"  # sieve.py's output: per case its credi
 SIEVE_BASIS_SCAN = "scan"  # sieve.py's Basis.SCAN: credited to a scan of an earlier family than its Lean proof's
 SEARCH_SECTION = "C"  # sieve.py's FAMILY_SECTION of the direct searches
 FAMILY_REF = {6: r"\S\S\ref{sec:family6}, \ref{sec:multipliers}"}  # the family of two sections
-REACH_COLS = "pprrrrp"  # the combined table's column kinds
+REACH_COLS = "pprrrp"  # the combined table's column kinds
 NO_TEST = "---"
 PER_CASE = "per case"
 # Sieve criteria whose cases the sieve counts in another family than the row that holds their Lean certificate: the
@@ -744,8 +744,8 @@ def reach_table_all(ours: list[dict], rows: list[dict], reach: dict[str, dict], 
     for n, (family, heading, main, app) in enumerate(blocks):
         total = sum(credit[c.name] for c in (*main, *app))
         assert total == per_family[family], (heading, total, per_family[family])
-        body.append((r"\midrule" + "\n" if n else "") + r"\multicolumn{3}{@{}l}{\textbf{" + heading + r"}} & \textbf{"
-                    + nums.fmt(total) + r"} & \multicolumn{" + str(width - 4) + r"}{l@{}}{}\\")
+        body.append((r"\midrule" + "\n" if n else "") + r"\multicolumn{" + str(width) + r"}{@{}l}{\textbf{" + heading
+                    + r"}}\\")
         for block, cs in (("main", main), ("appendix", app)):
             if block == "appendix" and cs:
                 body.append(rf"\multicolumn{{{width}}}{{@{{}}l}}{{\quad\emph{{In Appendix~\ref{{app:technical}}}}}}\\")
@@ -772,12 +772,14 @@ def reach_table_all(ours: list[dict], rows: list[dict], reach: dict[str, dict], 
                     assert not c.lean and not c.example, (c.name, "Example and Lean name only for main rows")
                 del lean  # checked above; Lean names stand in the index only (structure review Mt13, Ap4)
                 body.append(tex_row([f"{c.name}, {ref(c.label)}", c.hypothesis, nums.fmt(len(mine)),
-                                     nums.fmt(credit[c.name]), *cells, example], REACH_COLS))
-                body += [tex_row([r"\quad " + t.sub, "", "", "", *reach_cells(reach[t.name], notes), ""], REACH_COLS)
+                                     *cells, example], REACH_COLS))
+                body += [tex_row([r"\quad " + t.sub, "", "", *reach_cells(reach[t.name], notes), ""], REACH_COLS)
                          for t in c.tests if t.sub]
-    head = r"Criterion & Hypothesis & Settled & Credited & Reach & Only it & Example\\"
-    cols = r"@{}p{0.23\textwidth}p{0.29\textwidth}rrrrp{0.16\textwidth}@{}"
-    legend = (r"""In bold: the total of the family. """ + NO_TEST + r""": no test that runs on the whole table (a search, or a
+    head = (r"Criterion & Hypothesis & \begin{tabular}[b]{@{}r@{}}Cases\\settled\end{tabular} & "
+            r"\begin{tabular}[b]{@{}r@{}}Excluded by\\its test\end{tabular} & "
+            r"\begin{tabular}[b]{@{}r@{}}Excluded by\\no other\end{tabular} & Example\\")
+    cols = r"@{}p{0.23\textwidth}p{0.29\textwidth}rrrp{0.15\textwidth}@{}"
+    legend = (NO_TEST + r""": no test that runs on the whole table (a search, or a
 set). Example: the case of the Example of the criterion, else the smallest case it settles.""")
     marks = (r" $^*$\,Lower bound: the scan ran out of time on a few cases." if any("$*$" in b for b in body) else "")
     return (r"""\begingroup\scriptsize\setlength{\tabcolsep}{3pt}

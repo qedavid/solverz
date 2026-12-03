@@ -172,7 +172,8 @@ with $Q$ elements, forbidden subgroup of order $Q-1$ and $\lambda = 1$, due to B
 image in a quotient by a subgroup of the forbidden subgroup is again a relative difference
 set~\cite[Lemma~1.1.12]{pott}. For $Q = (n+1)^2$ with $n\ge2$ a translate of such an image satisfies the hypotheses
 of Theorem~\ref{thm:rdsminus}, so the cyclic group of order $n((n+1)^2+1)$ has a signed difference set with the
-parameters of the theorem whenever $n+1$ is a prime power. For $n = 6$ these are the parameters $(300,55,6)$
+parameters of the theorem whenever $n+1$ is a prime power (not formalized; the sets of the cases below are checked
+formally). For $n = 6$ these are the parameters $(300,55,6)$
 (Section~\ref{sec:setsfound}), and for $n = 2,3,4$ those of three of Gordon's sporadic sets, $(20,11,2)$, $(51,19,3)$
 and $(104,29,4)$~\cite[Table~1]{gordon}.
 
@@ -266,12 +267,15 @@ it was mentioned by Arasu and Dillon~\cite{arasu-dillon}; see also~\cite[Thm.~4]
 $T$ matters when $\langle u\rangle$ is not a direct factor of $G$.
 
 \begin{example}\label{ex:doubling}
-There is a signed difference set with parameters $(54,38,2)$ in $\mathbb{Z}_3^2\times\mathbb{Z}_6$: the group
-$\mathbb{Z}_3^3$ has signed difference sets with parameters $(27,10,1)$ and $(27,9,0)$ with disjoint supports, and
+There is a signed difference set with parameters $(54,38,2)$ in
+$\mathbb{Z}_3^2\times\mathbb{Z}_6\cong\mathbb{Z}_2\times\mathbb{Z}_3^3$. Write $abc$ for the element $(a,b,c)$ of
+$K = \mathbb{Z}_3^3$. Let $Z$ be $1$ on $000$, $120$, $121$, $210$, $212$, $220$, $221$, $222$ and $-1$ on $122$, $211$,
+and let $T$ be $1$ on $001$, $002$, $010$, $012$, $100$, $110$ and $-1$ on $011$, $020$, $201$. Then $Z$ and $T$ are
+signed difference sets in $K$ with parameters $(27,10,1)$ and $(27,9,0)$ and disjoint supports, and
 Theorem~\ref{thm:doubling}(b) applies.
 \end{example}
 
-Appendix~\ref{app:opensearch} lists the cases not settled here to which part~(c) applies.
+Appendix~\ref{app:opensearch} counts the cases not settled here to which part~(c) applies.
 
 \subsection{A skew Hadamard difference set minus a partial difference set}\label{sec:skewpds}
 

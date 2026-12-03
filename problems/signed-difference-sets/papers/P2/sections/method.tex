@@ -34,6 +34,7 @@ files are not trusted.
 \paragraph{Three kinds of claim.}\label{sec:conventions}
 Every numbered Theorem, Proposition, Lemma and Corollary is formalized, and every Result in the form of the
 Corollary after it where the published form differs; a statement with a dagger is not formalized and settles no case.
+This covers numbered statements only; where the running text states a result that is not formalized, it says so.
 Other claims rest on programs that Lean does not check: exhaustive computer searches (label \textbf{E},
 Section~\ref{sec:open}), \emph{computational proofs} of entries of other tables, where two independent programs
 checked the hypotheses of a formalized criterion (Section~\ref{sec:dscw}), and counts over the table. A search that
@@ -118,12 +119,11 @@ transcription and is not a proof.
 
 \subsection{Limitations}
 
-The statements with a dagger are not formalized: Result~\ref{rem:pds}, Theorem~\ref{thm:lineblocks} in the
-generality printed, Proposition~\ref{rem:c7c49}, Corollary~\ref{rem:nl}, and Propositions~\ref{prop:lehmer}
-and~\ref{prop:amnoncyclic}; neither is the theorem of Johnson quoted in Remark~\ref{rem:johnsonA}. None of them
-settles a case: the cases with $n = 196$ in $\mathbb{Z}_7\times\mathbb{Z}_{49}$ that
-Proposition~\ref{rem:c7c49} excludes, and those that Proposition~\ref{prop:amnoncyclic} and Johnson's theorem
-would exclude, are not settled here. The cases labelled E have no Lean certificate, and Baumert's method
+The statements with a dagger are not formalized: Result~\ref{rem:pds}, Proposition~\ref{rem:c7c49},
+Corollary~\ref{rem:nl}, and Propositions~\ref{prop:lehmer} and~\ref{prop:amnoncyclic}. None of them settles a case:
+the cases with $n = 196$ in $\mathbb{Z}_7\times\mathbb{Z}_{49}$ that Proposition~\ref{rem:c7c49} excludes, and those
+that Proposition~\ref{prop:amnoncyclic} would exclude, are not settled here; nor are the cases that
+Theorem~\ref{thm:johnsonA} decides only together with an orbit search that is not formalized. The cases labelled E have no Lean certificate, and Baumert's method
 (Appendix~\ref{app:searches}) is a Lean theorem only for cyclic groups.
 For \openLeanOutside{} cases of Section~\ref{sec:open} a Lean file exists that the library root does not import.
 We have not compiled the formal proofs or run the scripts of other sources for cases of
