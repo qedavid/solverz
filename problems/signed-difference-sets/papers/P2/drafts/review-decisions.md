@@ -80,3 +80,19 @@ with the user's read, refuter, release.
     the endorser is decided at release. The cross-table follow-ups (Lean certificates, a short note) go on the list
     "Outside P2". The per-case time limit of experiments stays a P2 decision (no project rule).
 
+## Decisions of 2026-12-03 evening (the user, after the background work)
+
+- N31416 (C116): a Solution after a short refuter check of its Lean statement and of C116 against Remark
+  `rem:johnsonA`; then into `solutions.md` with the new baseline.
+- Johnson's 15 cases that do not compile on v4.36: download his toolchain (v4.33.0-rc1) and the prebuilt Mathlib for
+  his revision (`lake exe cache get`) into a separate folder; fallback a night build if the cache is missing.
+- The untracked files: commit the files the inventory marks COMMIT (the TomographyLatRows only after regenerating:
+  on the later list); keep the leftovers untracked for now (nothing deleted).
+- RULE (the user): long-running Lean and compute work goes on a list for the coming weeks ("Later, after the paper
+  is with Gordon", `drafts/open-items.md`); the paper says "not formalized" where it applies, and the results are
+  filled in as they come. Tokens now go to finishing the paper and the refuter runs. On that list now: the pruning
+  orbit search for Theorem A's three cases (N9542, N33768, N33766); the Klein3Rows generator fault (Parts 11 to 14);
+  the E38 line-tomography rows (regenerate, build); C112 (Z7 x Z49); C115; the C113 step 2 cases; the cyclotomic
+  slice congruences; the Bose family; McFarland's M' theorem; the MFGRows modules that do not fit this PC.
+- The main folder's setup of circulant-weighing-matrices: committed on main.
+
