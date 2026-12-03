@@ -1,0 +1,76 @@
+ℹ [2861/2951] Replayed FibreProof
+info: formal-round6/FibreProof.lean:444:0: 'RoundSix.Fibre.prime_power_collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: formal-round6/FibreProof.lean:445:0: 'RoundSix.Fibre.kernel_frobenius' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: formal-round6/FibreProof.lean:446:0: 'RoundSix.Fibre.annihilates' depends on axioms: [propext]
+info: formal-round6/FibreProof.lean:447:0: 'RoundSix.Fibre.each_fibre' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: formal-round6/FibreProof.lean:448:0: 'RoundSix.Fibre.odd_pair' depends on axioms: [propext, Quot.sound]
+info: formal-round6/FibreProof.lean:449:0: 'RoundSix.Fibre.moment_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: formal-round6/FibreProof.lean:451:0: 'RoundSix.Fibre.contraction_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: formal-round6/FibreProof.lean:452:0: 'RoundSix.Fibre.large_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: formal-round6/FibreProof.lean:453:0: 'RoundSix.Fibre.pq_moment_contradiction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: formal-round6/FibreProof.lean:455:0: 'RoundSix.Fibre.pq_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+✖ [3206/3207] Building PQ (14s)
+trace: .> LEAN_PATH=F:\WIN_DATA\lean\4nb\.lake\packages\Cli\.lake\build\lib\lean;F:\WIN_DATA\lean\4nb\.lake\packages\batteries\.lake\build\lib\lean;F:\WIN_DATA\lean\4nb\.lake\packages\Qq\.lake\build\lib\lean;F:\WIN_DATA\lean\4nb\.lake\packages\aesop\.lake\build\lib\lean;F:\WIN_DATA\lean\4nb\.lake\packages\proofwidgets\.lake\build\lib\lean;F:\WIN_DATA\lean\4nb\.lake\packages\importGraph\.lake\build\lib\lean;F:\WIN_DATA\lean\4nb\.lake\packages\LeanSearchClient\.lake\build\lib\lean;F:\WIN_DATA\lean\4nb\.lake\packages\plausible\.lake\build\lib\lean;F:\WIN_DATA\lean\4nb\.lake\packages\mathlib\.lake\build\lib\lean;F:\WIN_DATA\Documents\Coding\solverz\.worktrees\signed-difference-sets\problems\signed-difference-sets\scratch\johnson-check\proj\.lake\build\lib\lean f:\WIN_DATA\lean\elan\toolchains\leanprover--lean4---v4.36.0\bin\lean.exe -DElab.async=false -DwarningAsError=true -j1 F:\WIN_DATA\Documents\Coding\solverz\.worktrees\signed-difference-sets\problems\signed-difference-sets\scratch\johnson-check\proj\formal-round6\PQ.lean -o F:\WIN_DATA\Documents\Coding\solverz\.worktrees\signed-difference-sets\problems\signed-difference-sets\scratch\johnson-check\proj\.lake\build\lib\lean\PQ.olean -i F:\WIN_DATA\Documents\Coding\solverz\.worktrees\signed-difference-sets\problems\signed-difference-sets\scratch\johnson-check\proj\.lake\build\lib\lean\PQ.ilean -c F:\WIN_DATA\Documents\Coding\solverz\.worktrees\signed-difference-sets\problems\signed-difference-sets\scratch\johnson-check\proj\.lake\build\ir\PQ.c --setup F:\WIN_DATA\Documents\Coding\solverz\.worktrees\signed-difference-sets\problems\signed-difference-sets\scratch\johnson-check\proj\.lake\build\ir\PQ.setup.json --json
+error: formal-round6/PQ.lean:105:43: `Subgroup.IsComplement'.card_mul` has been deprecated: Use `Subgroup.IsComplement'.card_mul_card` instead
+error: formal-round6/PQ.lean:116:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+error: formal-round6/PQ.lean:138:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+error: formal-round6/PQ.lean:139:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+error: formal-round6/PQ.lean:140:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+error: formal-round6/PQ.lean:152:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+error: formal-round6/PQ.lean:156:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+error: formal-round6/PQ.lean:160:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+info: formal-round6/PQ.lean:164:0: 'RoundSix.PQ.theorem_PQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: formal-round6/PQ.lean:166:0: 'RoundSix.PQ.row_203' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: formal-round6/PQ.lean:167:0: 'RoundSix.PQ.row_333_cyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: formal-round6/PQ.lean:168:0: 'RoundSix.PQ.row_333_rank_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+Some required targets logged failures:
+- PQ
