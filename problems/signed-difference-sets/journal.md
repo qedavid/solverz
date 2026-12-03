@@ -2,6 +2,7 @@
 
 ## 2026-12-03
 
+- 19:00 C117, C118, C119 verified and C111 (a) verified for the contraction test: the four small results of the 2026-12-03 decisions are in Lean (not yet in the root).
 - 18:35 C116 verified: Johnson's Theorem A (a) in Lean (`JohnsonA.IsSDS.exists_fixed_of_johnsonM`); with it N31416 SDS(341,21,1,[341]) has no signed difference set (`JohnsonARows.n31416_not_hasSDS`), a Solution waiting for the user. N9542, N33768, N33766 need a pruning orbit search in Lean.
 - 09:28 The library root builds with `--wfail` (12,160 jobs); the ten approved cases' axioms check passes (`scratch/r-batch11/Batch11.lean`).
 
