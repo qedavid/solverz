@@ -8,13 +8,15 @@ without trusting the AI or the search code behind it.
 
 | Problem | Paper | Summary |
 |---|---|---|
-| [Signed difference sets](problems/signed-difference-sets/README.md) | [Signed difference sets in abelian groups: classical methods, new nonexistence criteria and constructions, formally verified in Lean](problems/signed-difference-sets/papers/P2/) (draft) | The classical nonexistence methods for difference sets carried over to signed difference sets in abelian groups, with where they fail (Hall's multiplier theorems in their classical form) and new criteria and constructions. Applied to Gordon's table, they settle 19,086 of its 22,459 open cases (481 sets found, 18,605 cases impossible), each with a Lean proof; earlier public answers by others exist for part of them and are credited. The same methods show that no circulant weighing matrix CW(195,100) exists. |
+| [Signed difference sets](problems/signed-difference-sets/README.md) | [Signed difference sets in abelian groups: classical methods, new nonexistence criteria and constructions, formally verified in Lean](problems/signed-difference-sets/papers/P2/) (draft, in final revision) | The classical nonexistence methods for difference sets carried over to signed difference sets in abelian groups, with where they fail (Hall's multiplier theorems in their classical form) and new criteria and constructions. Applied to Gordon's table, they settle 19,086 of its 22,459 open cases (481 sets found, 18,605 cases impossible), each with a Lean proof; earlier public answers by others exist for part of them and are credited. The same methods show that no circulant weighing matrix CW(195,100) exists. |
 
 ## Problems
 
 | Problem | The question | Status |
 |---|---|---|
 | [Signed difference sets](problems/signed-difference-sets/README.md) | Which ±1 patterns with perfectly flat autocorrelation exist? Settling open entries of Gordon's table. | 19,086 of 22,459 open cases settled (481 sets found, 18,605 impossible); 95% of Gordon's table settled |
+| [Circulant weighing matrices](problems/circulant-weighing-matrices/README.md) | Which circulant matrices with entries 0, ±1 have orthogonal rows of equal weight? Settling open entries of Gordon's database. | set up; 2,622 open entries; CW(195,100) shown impossible in the signed-difference-sets work |
+| [Lander's conjecture, the open case p = 2](problems/lander-lms/README.md) | Is there an abelian difference set of order 4^t whose Sylow 2-subgroup is ℤ₂, the case Leung, Ma and Schmidt left open? | open; computed and reviewed, not yet in Lean: none with λ = 2 for t ≤ 149, none in their family (ii) for t ≤ 84 |
 | [Catch-Up](problems/catch-up/README.md) | Is the number game Catch-Up on 1..N always a draw when the total is even? | open; partial results |
 | [R(K₃, K₄−e, K₄−e)](problems/ramsey-k3-k4e-k4e/README.md) | Is this three-colour Ramsey number 21 or 22? | open; search engine being built |
 
