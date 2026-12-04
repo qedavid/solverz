@@ -49,12 +49,13 @@ A file in `sets/` is named by the case's key. Its first line gives the group's c
 ## Methods
 
 Each case is credited to the first method, in the order of the paper below, that settles it. The names follow the
-paper's headings where it has one. Methods that settle no case here are not listed. The column Credit:
+paper's headings where it has one. Methods that settle no case here are not listed. The column Credit names the
+source of each method:
 
-- an author and year: a published result, which the paper proves for signed difference sets where needed;
-- `new`: the method is the paper's, and our literature searches found no earlier source; what follows names related
-  work the paper cites;
-- `search`: a computer search whose certificate Lean checks.
+- an author and year: the published source; the paper proves the method for signed difference sets where needed;
+- Schneider, in preparation: the paper below, where our literature searches found no earlier source;
+- after a semicolon: related work the paper cites (cf., extends, uses); "independently" where another source
+  published the method first.
 
 ${method_key}
 

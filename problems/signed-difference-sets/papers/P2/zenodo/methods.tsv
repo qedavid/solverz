@@ -1,88 +1,88 @@
 code	family	name	credit	paper_label
-parity	Counting conditions	Support parity	new; signed form of the λ = 0 condition of Wallis and Whiteman 1975	thm:parity
-complement	Counting conditions	Complement bounds	new	thm:complement
-planar	Counting conditions	Planar zero sets	new	thm:planar
-fullweight	Counting conditions	Full weight k = v − 1	new; with Arasu, Jungnickel, Ma and Pott 1994	cor:fullweight
-twotorsion	Counting conditions	The parameters (256, 246, 182)	new	thm:twotorsion
+parity	Counting conditions	Support parity	Schneider, in preparation; extends the λ = 0 condition of Wallis and Whiteman 1975	thm:parity
+complement	Counting conditions	Complement bounds	Schneider, in preparation	thm:complement
+planar	Counting conditions	Planar zero sets	Schneider, in preparation	thm:planar
+fullweight	Counting conditions	Full weight k = v − 1	Schneider, in preparation; uses Arasu, Jungnickel, Ma and Pott 1994	cor:fullweight
+twotorsion	Counting conditions	The parameters (256, 246, 182)	Schneider, in preparation	thm:twotorsion
 turyn	Self-conjugacy and character values	Turyn's congruence	Turyn 1965	thm:turyn
-composite	Self-conjugacy and character values	Turyn's congruence for a composite modulus	new	C23
-box	Self-conjugacy and character values	Interval bound	new; the case H = G is in Gokanakonda 2026	prop:box
+composite	Self-conjugacy and character values	Turyn's congruence for a composite modulus	Schneider, in preparation	C23
+box	Self-conjugacy and character values	Interval bound	Schneider, in preparation; the case H = G is in Gokanakonda 2026	prop:box
 selfconjvalue	Self-conjugacy and character values	Character values	Kronecker; see Tan 2018	thm:selfconjvalue
 descent	Self-conjugacy and character values	Descent	McFarland 1990	thm:descent
-rigid	Self-conjugacy and character values	Rigidity at n = q²	new	thm:rigid
+rigid	Self-conjugacy and character values	Rigidity at n = q²	Schneider, in preparation	thm:rigid
 ma	Self-conjugacy and character values	Ma's lemma for coset sums	Ma 1985	thm:ma
-maedge	Self-conjugacy and character values	The divisibility of λc by p	new; cf. Turyn 1965, Ma and Schmidt 1995a, Arasu and Ma 2001	prop:maedge
+maedge	Self-conjugacy and character values	The divisibility of λc by p	Schneider, in preparation; cf. Turyn 1965, Ma and Schmidt 1995a, Arasu and Ma 2001	prop:maedge
 macomb	Self-conjugacy and character values	Several self-conjugate primes	Turyn 1965	cor:macomb
-halving	Self-conjugacy and character values	Halving	new	thm:halving
-halvingother	Self-conjugacy and character values	Halving, with a pair or orbit search	new	thm:halving
-mod8	Self-conjugacy and character values	The condition modulo 8	new	cor:mod8
-divided	Self-conjugacy and character values	The divided contraction	new	prop:divided
-dividedcounts	Self-conjugacy and character values	The divided contraction: value counts	new	prop:divided
-even	Self-conjugacy and character values	The divided contraction: the even case	new	prop:divided
-smallexp2	Self-conjugacy and character values	Quotients of exponent 2	new; extends He and Wu 2026	thm:smallexp
-smallexp4	Self-conjugacy and character values	Quotients of exponent 4	new	thm:smallexp
-smallexp3	Self-conjugacy and character values	Quotients of exponent 3	new	thm:smallexp
-sylow	Self-conjugacy and character values	Sylow divisibility	new; part (a) for r = 1 is He and Wu 2026, for difference sets Turyn 1965	thm:sylow
-cube	Self-conjugacy and character values	Cube rule	new	thm:cube
-marked	Self-conjugacy and character values	Marked counts	new	prop:marked
-defect	Self-conjugacy and character values	Coset-type weights	new	thm:defect
-block	Self-conjugacy and character values	Block structure at n = p^(2a)	new; for Hadamard difference sets the identity is Arasu, Davis and Jedwab 1995	thm:block
-rulee	Self-conjugacy and character values	Even coset sums	new	thm:rulee
-edge	Self-conjugacy and character values	Parity from several cyclic quotients	new; the counting of Arasu, Davis and Jedwab 1995	thm:edge
-sc2	Self-conjugacy and character values	One nonzero difference	new; two cyclic quotients as in Ma and Schmidt 1995b	prop:sc2
-matower	Self-conjugacy and character values	Ma's lemma along the tower	new; applies Ma 1985	rem:matower
-epattern	Self-conjugacy and character values	Normal form along a cyclic quotient	new	thm:epattern
-modqsplit	A prime dividing n exactly once	The alternatives modulo p	new	prop:modqsplit
+halving	Self-conjugacy and character values	Halving	Schneider, in preparation	thm:halving
+halvingother	Self-conjugacy and character values	Halving, with a pair or orbit search	Schneider, in preparation	thm:halving
+mod8	Self-conjugacy and character values	The condition modulo 8	Schneider, in preparation	cor:mod8
+divided	Self-conjugacy and character values	The divided contraction	Schneider, in preparation	prop:divided
+dividedcounts	Self-conjugacy and character values	The divided contraction: value counts	Schneider, in preparation	prop:divided
+even	Self-conjugacy and character values	The divided contraction: the even case	Schneider, in preparation	prop:divided
+smallexp2	Self-conjugacy and character values	Quotients of exponent 2	Schneider, in preparation; extends He and Wu 2026	thm:smallexp
+smallexp4	Self-conjugacy and character values	Quotients of exponent 4	Schneider, in preparation	thm:smallexp
+smallexp3	Self-conjugacy and character values	Quotients of exponent 3	Schneider, in preparation	thm:smallexp
+sylow	Self-conjugacy and character values	Sylow divisibility	Schneider, in preparation; part (a) for r = 1 is He and Wu 2026, for difference sets Turyn 1965	thm:sylow
+cube	Self-conjugacy and character values	Cube rule	Schneider, in preparation	thm:cube
+marked	Self-conjugacy and character values	Marked counts	Schneider, in preparation	prop:marked
+defect	Self-conjugacy and character values	Coset-type weights	Schneider, in preparation	thm:defect
+block	Self-conjugacy and character values	Block structure at n = p^(2a)	Schneider, in preparation; the identity for Hadamard difference sets is Arasu, Davis and Jedwab 1995	thm:block
+rulee	Self-conjugacy and character values	Even coset sums	Schneider, in preparation	thm:rulee
+edge	Self-conjugacy and character values	Parity from several cyclic quotients	Schneider, in preparation; cf. Arasu, Davis and Jedwab 1995	thm:edge
+sc2	Self-conjugacy and character values	One nonzero difference	Schneider, in preparation; cf. Ma and Schmidt 1995b	prop:sc2
+matower	Self-conjugacy and character values	Ma's lemma along the tower	Schneider, in preparation; applies Ma 1985	rem:matower
+epattern	Self-conjugacy and character values	Normal form along a cyclic quotient	Schneider, in preparation	thm:epattern
+modqsplit	A prime dividing n exactly once	The alternatives modulo p	Schneider, in preparation	prop:modqsplit
 wilbrink	A prime dividing n exactly once	Wilbrink's theorem	Wilbrink 1985; Arasu 1987	thm:wilbrink
-ruleP	A prime dividing n exactly once	Large primes	new; also in 4ndrxxs 2026, whose bound p < w contains it	cor:ruleP
-ruleW	A prime dividing n exactly once	Slice weights	new	cor:ruleW
-ruleR	A prime dividing n exactly once	A multiplier theorem for p ∥ n	new	thm:ruleR
+ruleP	A prime dividing n exactly once	Large primes	4ndrxxs 2026 (in their bound p < w); independently Schneider, in preparation	cor:ruleP
+ruleW	A prime dividing n exactly once	Slice weights	Schneider, in preparation	cor:ruleW
+ruleR	A prime dividing n exactly once	A multiplier theorem for p ∥ n	Schneider, in preparation	thm:ruleR
 fboundstep	Field descent and multipliers	Schmidt's F-bound, one step	Schmidt 2002	thm:fbound
 fboundchain	Field descent and multipliers	Schmidt's F-bound, chains	Schmidt 2002	thm:fbound
-unram	Field descent and multipliers	Unramified descent	new	thm:unram
+unram	Field descent and multipliers	Unramified descent	Schneider, in preparation	thm:unram
 kronecker	Field descent and multipliers	A translate of the contraction fixed by t	Arasu and Ma 1998; Leung and Schmidt 2005	thm:kronecker
-inertia	Field descent and multipliers	The inertia theorem	new	thm:inertia
+inertia	Field descent and multipliers	The inertia theorem	Schneider, in preparation	thm:inertia
 baumert	Field descent and multipliers	Baumert's method	Baumert 1971	app:searches
 mcfarland	Field descent and multipliers	McFarland's multiplier theorem	McFarland 1970	thm:mcfarland
-contracted	Field descent and multipliers	Multipliers of contractions	signed form; cf. Lander 1983, Arasu, Gordon and Zhang 2021	thm:contracted
+contracted	Field descent and multipliers	Multipliers of contractions	Schneider, in preparation; cf. Lander 1983, Arasu, Gordon and Zhang 2021	thm:contracted
 exempt	Field descent and multipliers	Self-conjugate primes as multipliers	Gordon and Schmidt 2016	thm:exempt
 partial	Field descent and multipliers	A partial multiplier theorem	Gordon and Schmidt 2016	thm:partial
-defectmult	Field descent and multipliers	A second multiplier theorem	new; the Second Multiplier Theorem of Hall and Menon (see Leung, Ma and Schmidt 2014) applied to G − D	thm:defectmult
-ramified	Field descent and multipliers	Multipliers at a prime dividing v and n	new	thm:ramified
-johnsonA	Field descent and multipliers	Johnson's multiplier theorem	Johnson 2026; signed form of Gordon and Schmidt 2016	thm:johnsonA
-ruleqplain	Field descent and multipliers	Forced cosets, plain bound	new; cf. Gordon 2022, Arasu, Gordon and Zhang 2021, Gordon 2023	prop:ruleq
-ruleq	Field descent and multipliers	Forced cosets	new; cf. Gordon 2022, Arasu, Gordon and Zhang 2021, Gordon 2023	prop:ruleq
-forcedzeros	Field descent and multipliers	Forced zeros	new; the counts of Arasu 1989 and Gordon 2022, 2023	prop:forced
-splitsearch	Field descent and multipliers	The split search	new	prop:splitsearch
-confinement	Field descent and multipliers	Confinement	new	thm:confinement
-intchannel	Field descent and multipliers	Integer channels	new	thm:intchannel
-fibreres	Field descent and multipliers	Fibre residues	new	prop:fibreres
-crosslink	Field descent and multipliers	Cross-link	new	prop:crosslink
-orbitfibres	Field descent and multipliers	Orbit fibres	new	prop:orbitfibres
-periodpair	Field descent and multipliers	The quadratic period pair	new	thm:periodpair
+defectmult	Field descent and multipliers	A second multiplier theorem	Schneider, in preparation; the Second Multiplier Theorem of Hall and Menon (see Leung, Ma and Schmidt 2014) applied to G − D	thm:defectmult
+ramified	Field descent and multipliers	Multipliers at a prime dividing v and n	Schneider, in preparation	thm:ramified
+johnsonA	Field descent and multipliers	Johnson's multiplier theorem	Johnson 2026; extends Gordon and Schmidt 2016	thm:johnsonA
+ruleqplain	Field descent and multipliers	Forced cosets, plain bound	Schneider, in preparation; cf. Gordon 2022, Arasu, Gordon and Zhang 2021, Gordon 2023	prop:ruleq
+ruleq	Field descent and multipliers	Forced cosets	Schneider, in preparation; cf. Gordon 2022, Arasu, Gordon and Zhang 2021, Gordon 2023	prop:ruleq
+forcedzeros	Field descent and multipliers	Forced zeros	Schneider, in preparation; uses the counts of Arasu 1989 and Gordon 2022, 2023	prop:forced
+splitsearch	Field descent and multipliers	The split search	Schneider, in preparation	prop:splitsearch
+confinement	Field descent and multipliers	Confinement	Schneider, in preparation	thm:confinement
+intchannel	Field descent and multipliers	Integer channels	Schneider, in preparation	thm:intchannel
+fibreres	Field descent and multipliers	Fibre residues	Schneider, in preparation	prop:fibreres
+crosslink	Field descent and multipliers	Cross-link	Schneider, in preparation	prop:crosslink
+orbitfibres	Field descent and multipliers	Orbit fibres	Schneider, in preparation	prop:orbitfibres
+periodpair	Field descent and multipliers	The quadratic period pair	Schneider, in preparation	thm:periodpair
 ils	Combining several quotients	Line tomography	Iiams, Liebler and Smith 1996; Iiams 1999	thm:ils
-klein	Combining several quotients	Tomography modulo 4	new	prop:klein
-tomosq	Combining several quotients	Line sums at n = p²	new	thm:tomosq
-twist	Combining several quotients	The ℤ₂-twist	new	ex:twist
-lineblocks	Combining several quotients	Line blocks	new	thm:lineblocks
-z3z3	Combining several quotients	Coset counts on ℤ₃ × ℤ₃	new	thm:z3z3
-ownership	Combining several quotients	Ownership	new	prop:ownership
-ruleD	Combining several quotients	Line signs	new	prop:ruleD
+klein	Combining several quotients	Tomography modulo 4	Schneider, in preparation	prop:klein
+tomosq	Combining several quotients	Line sums at n = p²	Schneider, in preparation	thm:tomosq
+twist	Combining several quotients	The ℤ₂-twist	Schneider, in preparation	ex:twist
+lineblocks	Combining several quotients	Line blocks	Schneider, in preparation	thm:lineblocks
+z3z3	Combining several quotients	Coset counts on ℤ₃ × ℤ₃	Schneider, in preparation	thm:z3z3
+ownership	Combining several quotients	Ownership	Schneider, in preparation	prop:ownership
+ruleD	Combining several quotients	Line signs	Schneider, in preparation	prop:ruleD
 tan	Combining several quotients	Tan's multiplier theorem for twisted contractions	Tan 2018	thm:tan
-signedam	Combining several quotients	The channel of order p on a cyclic group	new; signed form of Arasu and Ma 2001	thm:signedam
-dichotomy	Combining several quotients	The centre dichotomy	new	thm:dichotomy
-ruleT	Combining several quotients	No channel on ℤₚ × ℤᵣ	new	prop:ruleT
-join2	Combining several quotients	Join for a kernel of order 2	new	prop:join2
-join4	Combining several quotients	Join for a kernel ℤ₂ × ℤ₂	new	prop:join4
-join8	Combining several quotients	Joins for kernels of order 8	new	prop:join8
-halvedjoin	Combining several quotients	The halved join	new; for a kernel ℤ₄ see Tan 2026	prop:halvedjoin
-oddfibre	Combining several quotients	The odd-fibre split	new	prop:oddfibre
-twoadic	Combining several quotients	A normal form over a 2-group	new	prop:twoadic
-spike	Combining several quotients	The spike rule	new	prop:spike
-exhaustive	Direct search	Search over the whole group	search; the normal form of Gordon 2023	lem:translate
-contraction	Direct search	Search on a contraction	search; the contraction lemma of He and Wu 2026 and Gordon 2023	lem:contraction
-lift	Direct search	Contraction, then a lift	search; the contraction lemma of He and Wu 2026 and Gordon 2023	app:searches
+signedam	Combining several quotients	The channel of order p on a cyclic group	Schneider, in preparation; extends Arasu and Ma 2001	thm:signedam
+dichotomy	Combining several quotients	The centre dichotomy	Schneider, in preparation	thm:dichotomy
+ruleT	Combining several quotients	No channel on ℤₚ × ℤᵣ	Schneider, in preparation	prop:ruleT
+join2	Combining several quotients	Join for a kernel of order 2	Schneider, in preparation	prop:join2
+join4	Combining several quotients	Join for a kernel ℤ₂ × ℤ₂	Schneider, in preparation	prop:join4
+join8	Combining several quotients	Joins for kernels of order 8	Schneider, in preparation	prop:join8
+halvedjoin	Combining several quotients	The halved join	Schneider, in preparation; for a kernel ℤ₄ see Tan 2026	prop:halvedjoin
+oddfibre	Combining several quotients	The odd-fibre split	Schneider, in preparation	prop:oddfibre
+twoadic	Combining several quotients	A normal form over a 2-group	Schneider, in preparation	prop:twoadic
+spike	Combining several quotients	The spike rule	Schneider, in preparation	prop:spike
+exhaustive	Direct search	Search over the whole group	Schneider, in preparation, computer search; uses the normal form of Gordon 2023	lem:translate
+contraction	Direct search	Search on a contraction	Schneider, in preparation, computer search; uses the contraction lemma of He and Wu 2026 and Gordon 2023	lem:contraction
+lift	Direct search	Contraction, then a lift	Schneider, in preparation, computer search; uses the contraction lemma of He and Wu 2026 and Gordon 2023	app:searches
 pds	Constructions	From a partial difference set	He and Wu 2026	thm:pds
-rdsminus	Constructions	R − N for an affine relative difference set	new	thm:rdsminus
-rdscomb	Constructions	Further combinations of a relative difference set	new	thm:rdscomb
-sets	Constructions	Explicit set	per case: first_public	sec:family8
+rdsminus	Constructions	R − N for an affine relative difference set	Schneider, in preparation	thm:rdsminus
+rdscomb	Constructions	Further combinations of a relative difference set	Schneider, in preparation	thm:rdscomb
+sets	Constructions	Explicit set	per case: column first_public	sec:family8
