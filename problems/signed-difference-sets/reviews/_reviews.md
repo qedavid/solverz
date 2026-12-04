@@ -134,3 +134,4 @@ The refuter's reports that statuses here rest on, oldest first.
 | [R128](R128.md) | E34, exact re-run of the float cases | SURVIVES; 30 of 62 decisive lists rest on one engine (spectral path); prime-power u only | 2026-12-01 |
 | [R129](R129.md) | Lean statements of the ten new settled cases | SURVIVES; axioms batch and root build still to run; thm:pds credit He-Wu (proof of Thm 5.3) | 2026-12-01 |
 | [R130](R130.md) | the 21 rows from 4ndrxxs' theorem (Cases4n.lean): the statements | SURVIVES; their IsSDS equivalent to ours, all 21 rows match, nothing hidden behind the compile; the step to our HasSDS is by hand (F5) | 2026-12-02 |
+| [R134](R134.md) | Lander case round 2 (exploration): ADIC's Theorem R, its 14 closures at t = 14, 15, 18, Lemmas D, T, G, K1' | SURVIVES with the criterion ord[P] > t (the wording "> 2t" REFUTED, p = 47, t = 3); the (141438,4222,126) reduction FLAWED in two minor steps, conclusion holds | 2026-12-04 |
