@@ -11,7 +11,7 @@ selfconjvalue	Self-conjugacy and character values	Character values	Kronecker; se
 descent	Self-conjugacy and character values	Descent	McFarland 1990	thm:descent
 rigid	Self-conjugacy and character values	Rigidity at n = q²	new	thm:rigid
 ma	Self-conjugacy and character values	Ma's lemma for coset sums	Ma 1985	thm:ma
-maedge	Self-conjugacy and character values	The divisibility of λc by p	new; cf. Turyn 1965, Ma and Schmidt 1995, Arasu and Ma 2001	prop:maedge
+maedge	Self-conjugacy and character values	The divisibility of λc by p	new; cf. Turyn 1965, Ma and Schmidt 1995a, Arasu and Ma 2001	prop:maedge
 macomb	Self-conjugacy and character values	Several self-conjugate primes	Turyn 1965	cor:macomb
 halving	Self-conjugacy and character values	Halving	new	thm:halving
 halvingother	Self-conjugacy and character values	Halving, with a pair or orbit search	new	thm:halving
@@ -29,7 +29,7 @@ defect	Self-conjugacy and character values	Coset-type weights	new	thm:defect
 block	Self-conjugacy and character values	Block structure at n = p^(2a)	new; for Hadamard difference sets the identity is Arasu, Davis and Jedwab 1995	thm:block
 rulee	Self-conjugacy and character values	Even coset sums	new	thm:rulee
 edge	Self-conjugacy and character values	Parity from several cyclic quotients	new; the counting of Arasu, Davis and Jedwab 1995	thm:edge
-sc2	Self-conjugacy and character values	One nonzero difference	new; two cyclic quotients as in Ma and Schmidt 1995	prop:sc2
+sc2	Self-conjugacy and character values	One nonzero difference	new; two cyclic quotients as in Ma and Schmidt 1995b	prop:sc2
 matower	Self-conjugacy and character values	Ma's lemma along the tower	new; applies Ma 1985	rem:matower
 epattern	Self-conjugacy and character values	Normal form along a cyclic quotient	new	thm:epattern
 modqsplit	A prime dividing n exactly once	The alternatives modulo p	new	prop:modqsplit
@@ -47,7 +47,7 @@ mcfarland	Field descent and multipliers	McFarland's multiplier theorem	McFarland
 contracted	Field descent and multipliers	Multipliers of contractions	signed form; cf. Lander 1983, Arasu, Gordon and Zhang 2021	thm:contracted
 exempt	Field descent and multipliers	Self-conjugate primes as multipliers	Gordon and Schmidt 2016	thm:exempt
 partial	Field descent and multipliers	A partial multiplier theorem	Gordon and Schmidt 2016	thm:partial
-defectmult	Field descent and multipliers	A second multiplier theorem	new; the Second Multiplier Theorem of Hall and Menon applied to G − D	thm:defectmult
+defectmult	Field descent and multipliers	A second multiplier theorem	new; the Second Multiplier Theorem of Hall and Menon (see Leung, Ma and Schmidt 2014) applied to G − D	thm:defectmult
 ramified	Field descent and multipliers	Multipliers at a prime dividing v and n	new	thm:ramified
 johnsonA	Field descent and multipliers	Johnson's multiplier theorem	Johnson 2026; signed form of Gordon and Schmidt 2016	thm:johnsonA
 ruleqplain	Field descent and multipliers	Forced cosets, plain bound	new; cf. Gordon 2022, Arasu, Gordon and Zhang 2021, Gordon 2023	prop:ruleq
