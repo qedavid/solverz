@@ -82,11 +82,11 @@ CLOSER = {
     "cor:mod8": ["not_hasSDS_of_maDescent", "DescentCert.not_hasSDS"],  # C26's HalfCert.not_hasSDS is thm:halving's
     "thm:block": ["FibreBlock.IsSDS.block_cls", "FibreBlock.block"],
     "rem:defect": ["FibreBlock.sum_prim_sq"],  # Lemma (variation along P)
-    "thm:epattern": ["IsSDS.exists_epattern_root", "IsSDS.exists_epattern", "EOnlyCert.not_hasSDS"],  # C113, normal form along P
+    "thm:epattern": ["General.ma_exists_epattern", "IsSDS.exists_epattern_root", "IsSDS.exists_epattern", "EOnlyCert.not_hasSDS"],  # C113, normal form along P
     "lem:pointmass": ["General.pointmass", "General.exists_multiplier_of_dvd_W"],
     "thm:defectmult": ["IsSDS.exists_fixed_of_defect"],
-    "thm:ramified": ["RM.pow_dvd_cross_ram", "General.pointmass", "General.pow_mul_pow_dvd_cross_ram",
-                     "General.exists_fixed_of_ramified"],  # the last two: Remark ramified
+    "thm:ramified": ["RM.pow_dvd_cross_ram", "General.pointmass"],
+    "rem:ramified": ["General.pow_mul_pow_dvd_cross_ram", "General.exists_fixed_of_ramified"],
     "prop:ruleq": ["RuleQ.mul_le_unforced"],
     # section 6, new in step C5
     "ex:fmt": ["Multipliers.N31752.not_isMultiplier_two", "Multipliers.N31752.not_exists_neg_two", "Multipliers.CW91.isSDS",
