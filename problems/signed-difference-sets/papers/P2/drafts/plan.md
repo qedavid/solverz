@@ -22,7 +22,8 @@ Status: `[ ]` open · `[~]` running · `[x]` done (with the commit).
    `thm:epattern`: the user chose to close the gap in Lean (agent since 18:22, `General/EPattern.lean`). Was: the remark after Theorem 7.12 (`rem:ramified`: in Lean, then its index row; else a mark);
    Theorem A.x (`thm:epattern`) against Lean (a dagger or a narrower statement if Lean has less).
 3. [x] Round 3: the 24 stale record entries (`drafts/audit/README.md` §8): f44f4f36, 4cdbc76b, 762624fb, 5087cb34.
-4. [~] The baseline: **you** approved 23 of the 24 candidates (N36257 after review R137, running); the agent sets
+4. [x] The baseline: `p2-baseline-5` (9f78a88d, 118 Solutions) and `p2-baseline-6` (c4440e23, Z119 and row 2.1;
+   19,121 settled). Was: **you** approved 23 of the 24 candidates (N36257 after review R137, running); the agent sets
    the tag `p2-baseline-5` and applies the sentences (since 19:46). Was: **you** approve the candidate Solutions; then the tag, the numbers regenerate, the researcher
    applies the sentences that change with it.
 5. [ ] The v1.0 data release: **you** check the package, publish it and send Gordon the link.
