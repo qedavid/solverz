@@ -7,7 +7,9 @@ Until 2026-12-04 this file also held the history since 2026-11-09; it is in git:
 **Next step.** Phase A: round 2 of the clean pass, the two checks, round 3 (the stale records), the new baseline,
 the v1.0 data release; then the audit's wave 1 (`papers/P2/drafts/audit-plan.md`).
 **Running** (2026-12-04 night): the audit-fix agent (R138-R142 clear fixes, log `papers/P2/drafts/audit1-fixes-log.md`),
-the Lean agent for four statement gaps, (R144 and R143 finished).
+the Lean agent for four statement gaps, (R144 and R143 finished); since 2026-12-05 (the second session) the refuter on
+the data release v1.0 (snapshot af57786f, package `F:\WIN_DATA\Documents\Coding\sds-data-v1.0\`; report
+`scratch/release-v1.0/report.md`).
 **No new agents until the usage window resets (2026-12-05 01:50; the user, 21:22).** Then: F6, F7 (App A); the
 N29069 Lean row (the step m | v; Johnson credited). Done tonight: audits R138-R143, refuter R144.
 Finished this evening: the baseline agent (Z111-Z115, the census class
@@ -24,7 +26,8 @@ pushed 2026-11-30 (3a39ca8c).
 **Data release** (a second session, 2026-12-04). P2's v1.0 on Zenodo: `papers/P2/zenodo/release.py` (de65d93a) builds
 it from a history-free snapshot (p2-baseline-6's files with `objects/` and `papers/P2/zenodo/`; planned tag
 `signed-difference-sets/data-v1.0`); checks clean: 19,393 rows, each theorem states its row, 506 sets equal to the sets
-their theorems check. Next: `methods.tsv` (names, credits), `metadata.md`, then the refuter after the usage reset.
+their theorems check; `methods.tsv` (names, credits as sources: "Schneider, in preparation" for ours) and
+`metadata.md` done. Next: the refuter's report (running), the user's approval, the snapshot tag, publishing.
 Found: census.py reads our pushes only to 2026-11-19, so 12 of the 13 cases it calls first public in this paper were
 public with the push of 2026-11-30 (`papers/P2/zenodo/late-pushes.tsv`); P2's census needs the same fix.
 
