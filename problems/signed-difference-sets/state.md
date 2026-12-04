@@ -6,9 +6,9 @@ Until 2026-12-04 this file also held the history since 2026-11-09; it is in git:
 `git show 017c771c:problems/signed-difference-sets/state.md`.
 **Next step.** Phase A: round 2 of the clean pass, the two checks, round 3 (the stale records), the new baseline,
 the v1.0 data release; then the audit's wave 1 (`papers/P2/drafts/audit-plan.md`).
-**Running** (since about 19:45): the baseline agent, resumed (the 23 approved Solutions, C116 with only N9542 left,
-the tag `signed-difference-sets/p2-baseline-5`, the baseline's sentences, N28227's credit, the v1.0 package at the tag);
-refuter R137 on N36257's row (`reviews/R137.md`); the row-2.1 agent (experiments first, edits after the tag).
+**Running** (2026-12-04): the row-2.1 agent (experiments, then clauses in Sections 4, 5, 6, 8); since 20:41 the audit's
+wave 1 on the parts it does not touch: F2 Sec 7 (Fable, `reviews/R138.md`), F5 Sec 9 (Fable, R139), O1 Sec 2+3
+(Opus xhigh, R140). Next: the follow-up tag p2-baseline-6 (Z119 and row 2.1), then F1, F3, F4, F6, F7.
 Finished this evening: the baseline agent (Z111-Z115, the census class
 "compiled here", the root with 107 more modules, three root builds `--wfail`, axioms clean, 24 candidates in
 `papers/P2/drafts/baseline-candidates.md`, the previewed numbers, the tag patch `scratch/baseline5/tagtime/`, the

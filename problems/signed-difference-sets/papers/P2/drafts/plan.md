@@ -30,7 +30,8 @@ Status: `[ ]` open · `[~]` running · `[x]` done (with the commit).
    sets in Section 10.6), which remove a dagger and a "not formalized".
 
 ## Phase B: audit, wave 1 (`drafts/audit-plan.md`)
-6. [ ] F1 Sec 4, F2 Sec 7, F3 Sec 8, F4 Sec 5+6, F5 Sec 9, F6 and F7 App A (Fable, in this order, two at once);
+6. [~] Started 20:41 (the user's go): F2 Sec 7 (R138), F5 Sec 9 (R139), O1 Sec 2+3 (R140). Waiting for row 2.1:
+   F1 Sec 4, F3 Sec 8, F4 Sec 5+6, F6 and F7 App A. Was: F1 Sec 4, F2 Sec 7, F3 Sec 8, F4 Sec 5+6, F5 Sec 9, F6 and F7 App A (Fable, in this order, two at once);
    O1 Sec 2+3 (Opus xhigh). Each a Review from R137, ranked findings, edits nothing.
 7. [ ] The findings with **you**, part by part; the researcher applies what is agreed.
 
