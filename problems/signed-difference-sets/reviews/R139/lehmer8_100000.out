@@ -1,0 +1,23 @@
+   p=73 g=5: listed form (0, 1, 0, 0, 0, 0, 0, 0, 0) params None: a signed difference set with classes of g^r for r in [1, 3, 5, 7]
+   p=73 g=5: listed form (1, 0, 1, 1, 1, 1, 1, 1, 1) params None: a signed difference set with classes of g^r for r in [1, 3, 5, 7]
+   p=73 g=5: listed form (1, -1, 1, 1, 1, 1, 1, 1, 1) params None: a signed difference set with classes of g^r for r in [1, 3, 5, 7]
+   p=73 g=5: listed form (0, 1, 1, -1, 0, 1, 0, 0, 0) params (36, 4): a signed difference set with classes of g^r for r in [3]
+   p=73 g=5: listed form (-1, 1, 1, 1, -1, -1, 1, 0, -1) params (64, 0): a signed difference set with classes of g^r for r in [3, 7]
+p=73 (p mod 16 = 9, 2 a 4th power: True): 5 set(s) up to sign and shift: (-1, -1, -1, -1, -1, -1, -1, -1, 0) k,lam=(64, 56); (-1, -1, -1, -1, -1, -1, -1, -1, 1) k,lam=(73, 41); (-1, -1, -1, 1, 1, 1, -1, 0, 1) k,lam=(64, 0); (0, -1, -1, 0, 1, 0, -1, 0, 0) k,lam=(36, 4); (0, -1, 0, 0, 0, 0, 0, 0, 0) k,lam=(9, 1)
+   p=89 g=3: listed form (0, 1, -1, 0, -1, 0, 0, 0, 0) params (33, 1): a signed difference set with classes of g^r for r in [1, 3]
+   p=89 g=3: listed form (0, 1, 1, 0, -1, 0, 0, 0, 0) params (33, 1): a signed difference set with classes of g^r for r in [3]
+p=89 (p mod 16 = 9, 2 a 4th power: True): 2 set(s) up to sign and shift: (0, -1, 0, -1, 0, 0, 0, 0, 1) k,lam=(33, 1); (0, -1, 0, 0, 0, 0, -1, 1, 0) k,lam=(33, 1)
+   p=601 g=7: listed form (0, 1, -1, 0, -1, 0, 0, 0, 0) params (225, 9): a signed difference set with classes of g^r for r in [5, 7]
+p=601 (p mod 16 = 9, 2 a 4th power: True): 1 set(s) up to sign and shift: (0, -1, 0, -1, 1, 0, 0, 0, 0) k,lam=(225, 9)
+   p=1289 g=6: listed form (-1, 1, -1, 0, -1, 0, 0, 0, 0) params (484, 20): a signed difference set with classes of g^r for r in [1, 3]
+p=1289 (p mod 16 = 9, 2 a 4th power: True): 1 set(s) up to sign and shift: (-1, -1, 0, -1, 0, 0, 0, 0, 1) k,lam=(484, 20)
+   p=4201 g=11: listed form (0, 1, 1, 1, -1, 0, -1, 0, 0) params (2625, 65): a signed difference set with classes of g^r for r in [3]
+p=4201 (p mod 16 = 9, 2 a 4th power: True): 1 set(s) up to sign and shift: (0, -1, 0, 0, -1, 1, -1, 1, 0) k,lam=(2625, 65)
+   p=26041 g=13: listed form (1, 1, 0, 0, 0, 0, 0, 0, 0) params None: a signed difference set with classes of g^r for r in [1, 3, 5, 7]
+   p=26041 g=13: listed form (0, 0, 1, 1, 1, 1, 1, 1, 1) params None: a signed difference set with classes of g^r for r in [1, 3, 5, 7]
+   p=26041 g=13: listed form (-1, -1, 1, 1, 1, 1, 1, 1, 1) params None: a signed difference set with classes of g^r for r in [1, 3, 5, 7]
+p=26041 (p mod 16 = 9, 2 a 4th power: True): 3 set(s) up to sign and shift: (-1, -1, 0, 0, 0, 0, 0, 0, 0) k,lam=(3256, 407); (-1, -1, 1, 1, 1, 1, 1, 1, 1) k,lam=(26041, 14645); (0, -1, -1, -1, -1, -1, -1, -1, 0) k,lam=(22785, 19936)
+   p=87641 g=3: listed form (0, 1, -1, 0, -1, 0, 0, 0, 0) params (32865, 1369): a signed difference set with classes of g^r for r in [1, 3]
+p=87641 (p mod 16 = 9, 2 a 4th power: True): 1 set(s) up to sign and shift: (0, -1, 0, -1, 0, 0, 0, 0, 1) k,lam=(32865, 1369)
+primes p = 1 mod 8 up to 100000 with a set outside the excluded list: [73, 89, 601, 1289, 4201, 26041, 87641]
+mismatches with Proposition 9.12: 0

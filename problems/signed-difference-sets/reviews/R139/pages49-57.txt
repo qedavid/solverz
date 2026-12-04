@@ -1,0 +1,512 @@
+  The shape.     Every coefficient Xy         =         D(l,  y)  l  is  fixed  by  t  and   so  is  an  integer,
+
+                                                     l
+
+since t is a primitive root modulo p. The only linear relation between the powers of
+
+ is 1 +  + · · · + p-1 = 0. So D(l, y) has the same value A(y) for all l = 0, and
+
+D(0, y) = A(y) + Xy, that is,
+
+                 D = P A + X0 with P = Zp × 0 and X0 = X  Z[Zw].
+
+Then X0X0(-1) = n by (8.6), and A and A + X0 have coefficients in {0, ±1}.
+    The count. The coefficient of [(1, 0)] in DD(-1) is
+
+              (            2)A(y)2     2A(y)(A(y)               )           A(y)(p               2X0(y)).
+                    (p                                  X0(y))
+       =                -           +              +                 =                 A(y)  +
+
+              y                                                          y
+
+Let p  10. If A(y) = 0, then |X0(y)|  1, and the term of y is 0  2X0(y)2 - 2.
+
+If A(y) = ±1, the term is at least p - 4  6  2X0(y)2 - 2. Summing over y gives
+
+    2         X0(y)2    -  2w  =  2n  -  2w.
+
+           y
+
+    For  = 0 Arasu and Ma prove, without the conditions on n/p and on Zw, that a trans-
+
+late of D is fixed by t and has the form X0 + P A, where X0 has coefficients of absolute
+value at most 2 and X0X0(-1) = n; see [16, Lemma 3.2, Thm. 3.1]. For  = 0 our deter-
+mination of the sign and of the shift uses the two conditions. By Result 2.10 a translate
+
+of X0 is fixed by p, and so is constant on the orbits of y  py on Zw (Appendix B).
+
+Twisted contractions over an elementary abelian 2-group. Several channels to-
+
+gether determine a contraction. Let G  E × V be surjective with fibres of size c, where
+
+E is an elementary abelian 2-group, let a be the contraction of D to E × V , and for a
+
+character  of E let                           
+
+                                  X =             (e) a(e, h) [h]  Z[V ],
+
+                                         eE, hV
+
+the contraction to V twisted by  ; for  = 0 it is the contraction to V . Fourier inversion
+
+on E gives
+
+                                                                                                           (8.8)
+                             (e) X (h) = |E| a(e, h) for all e  E, h  V,
+
+                           
+
+and X X(-1) = n for  = 0 by (8.6). If gcd(|V |, n) = 1, then Result 8.7 gives multipliers
+that fix a translate of each X with  = 0, and Corollary 2.12 does so for X0. Each X
+then lies in a finite list, and the parameters are excluded if no choice from the lists, with
+independent translates, satisfies (8.8) with |a(e, h)|  c. We call this test a join of the
+channels. It combines the inversion of Lemma 8.1 with Result 8.7.
+
+    Further criteria of this family are in Appendix A: counts on the lines of Zp2 × V and
+on the signs L, two criteria for the channels of a quotient Zp × Zr, five joins (Proposi-
+tions A.37­A.41), and two criteria for channels over a 2-group.
+
+                                                   49
+9 Constructions
+
+This section constructs signed difference sets. The transfer theorem (Theorem 9.2), a
+signed form of Davis and Jedwab's covering extended building sets [23], carries a signed
+difference set from one group to others with the same subgroup and quotient. Relative
+difference sets give signed difference sets (Theorems 9.6 and 9.7), doubling is the converse
+of halving (Theorem 9.8), and a skew Hadamard difference set minus a partial difference
+set is a signed difference set (Proposition 9.10). The sets obtained in the cases of Gordon's
+table are listed in Section 10.3.
+
+9.1 Transfer
+
+Definition 9.1. Let N be a subgroup of G and D  Z[G] with coefficients in {0, ±1}.
+Then D is cross-constant over N if for all x, y  G with y - x / N the sum
+
+                                  
+                                      D(x + a) D(y + a + m)
+
+                                  aN
+
+does not depend on m  N .
+
+We   write   (x)   =           D(x + a)   for  the  coset  sums  of D  over N .  If  D  is cross-constant
+
+                          aN
+
+over N , the autocorrelation of D outside N depends only on , and the pieces of D on
+
+the cosets of N can be moved to the cosets of a copy of N in another group.
+
+Theorem 9.2 (transfer). Let G and H be finite abelian groups, N a subgroup of G, and
+D  Z[G] an element with coefficients in {0, ±1} that is cross-constant over N , with coset
+sums .
+
+(a) If  : G  G satisfies  (x + a) =  (x) + a and  (x) - x / N for all x  G and
+
+     a  N , then
+                                  |N |2  D(x) D( x) =  (x) ( x).
+
+                                  xG                         xG
+
+(b)  Let  D  have  k  nonzero  coefficients    and         D(x)D(x + m)   =    for   every  m    N   \ {0}.
+
+                                                        x
+
+     Let  : G  H be a bijection and  : N  H a map with (x + m) = (x) + (m)
+
+     for all x  G and m  N . If
+
+                   (-1u) (-1(u + h)) = |N |2                        for every h  H \ (N ),
+
+                  uH
+
+     then         D(x)[x]  is  a  signed  difference    set  in  H  with  parameters    (|H|, k, ).
+
+               x
+
+(c) If D is a signed difference set with parameters (v, k, ) and H has a subgroup N  = N
+     with H/N  = G/N , then H has a signed difference set with parameters (v, k, ).
+
+(d) If D is a signed difference set with parameters (v, k, ), |H| = v, H has a subgroup
+     N  = N , and  takes one value on all cosets of N but one, then H has a signed
+     difference set with parameters (v, k, ).
+
+                                                    50
+Proof.      (a)  Replacing   x   by    x+a       and    summing    over    a    N    gives   |N   |         D(x)D(  x)    =
+
+                                                                                                         x
+
+    x      aN    D(x    +  a)D(  x  +   a).  As   x - x /  N,      the  inner   sum   does   not     change     when    x
+
+is replaced by  x + m with m  N . Taking the mean over m,
+
+                                                                       
+
+       |N | D(x + a) D( x + a) = D(x + a) D( x + a + m) = (x) ( x).
+
+            aN                                       aN                mN
+
+       (b)  The  element            D(x)[    x]  has    k  nonzero     coefficients,  and    its     autocorrelation      at
+
+                                 x                      -1(x + h).
+
+h  =   0    is       x  D(x)D(   x)  with    x       =                     If h = (m) with m  N , then
+
+ x = x + m, and m = 0 because (0) = 0; so the sum is . Otherwise  (x + a) =  (x) + a
+
+for a  N , and  x - x / N , since  x = x + m would give h = (m). Then the sum is 
+
+by (a) and the hypothesis.
+
+       (c), (d) Choose a representative in every coset of N and of N , an isomorphism  : N 
+
+N  and a bijection e : G/N  H/N , in (c) the given isomorphism. Let  send r + a,
+
+for a representative r and a  N , to the representative of e(r + N ) plus (a). This is a
+
+bijection as in (b), and   -1 is , as a function on G/N , carried to H/N  by e. In (c)
+
+its autocorrelation at h / N  is that of  at some g / N , which is |N |2 by (a) with
+
+ x = x + g. For (d), a function on a group K that is b off one coset of a subgroup M and
+
+b + d on it has the autocorrelation
+
+                                                     b2|K| + 2bd |M |
+
+at every shift outside M . This value is the same for  on G and for the carried function
+on H, and on G it is |N |2 by (a).
+
+Corollary 9.3 (size of the subgroup). Let D be a signed difference set in G that is
+cross-constant over a subgroup N = {0}. Then n  |N |2.
+
+Proof.      Choose      representatives      xt  of  the   cosets  of  N,  and  let   At  =          D(xt       +  a)[a]  
+
+                                                                                                 aN
+
+Z[N ] be the piece of D on xt + N , moved to N . Cross-constancy says that AuAt(-1) is a
+
+multiple of N for t = u, so
+
+                (Au) (At) = 0 for t = u and every nontrivial character  of N ; (9.1)
+
+that is,  is nonzero on at most one piece (cf. [41, Lemma 4.2]). Let  be a character of
+
+G  whose        restriction    to    N  is   nontrivial.   Then    (D)     =         (xt)  (At)      has    at  most  one
+
+nonzero term, and n = |(D)|2  |N |2.                                              t
+
+    By Fourier inversion on N , condition (9.1) is equivalent to cross-constancy. Davis and
+Jedwab's covering extended building sets [23, pp. 22­23] are families of subsets of N with
+sizes a, . . . , a, a ± m such that every nontrivial character of N is nonzero on exactly one of
+them, with absolute value m. They give a difference set with n = m2 in every group that
+contains N with the number of subsets as index [23, Thm. 2.4]; part (d) is the signed form
+of this theorem. There m divides |N | [23, p. 24], which contains Corollary 9.3 for these
+difference sets. For index 2, Dillon [26, §4] carries a difference set from the generalized
+dihedral extension of an abelian group to every abelian group that contains it with index
+
+                                                           51
+2. Hagita and Schmidt [41, Thms. 4.5, 4.6] carry difference sets, relative difference sets
+and group invariant weighing matrices along explicit bijections Zpm × T  P × T under
+a condition on the field of the character values; in (b) the bijection is arbitrary and the
+condition is cross-constancy.
+
+Example 9.4. There are signed difference sets with parameters (243, 121, 40) in Z9 × Z27
+and in Z3 × Z92. Let N = Z29. A computer search (Appendix B) finds A0, A1, A2  Z[N ]
+with coefficients in {0, ±1} and coefficient sums 36, 36 and 27 such that every nontrivial
+character of N is nonzero on exactly one of them, with absolute value 9. The elements
+given by D(a, 3b + t) = At(a, b) in Z9 × Z27 and by D(t, a, b) = At(a, b) in Z3 × Z29, for
+t  {0, 1, 2}, are signed difference sets. Each is cross-constant over a copy of N with coset
+sums 36, 36, 27, so each is the transfer of the other by Theorem 9.2(d); these are the two
+groups of order 243 with a subgroup Z92. In the same way three pieces on Z32 × Z9 give a
+set in Z32 × Z27, and three pieces on Z43 give one in Z33 × Z9; for the last the characters of
+Z34 are divided among the pieces along a partition of PG(3, 3) into four ovoids [28, Thm. 3
+and §5]. With Example 9.11 these parameters are decided in all seven groups of order
+243: Z3 × Z81 and Z243 have no such set (Corollary 4.10).
+
+9.2 Partial and relative difference sets
+
+Besides the sets from spreads of [44, Thm. 5.3], Result 2.7 applies to partial difference
+sets of [21, 60, 63] (Section 10.3) and to an infinite family. A partial difference set of
+negative Latin square type has parameters (u2, r(u + 1), -u + r2 + 3r, r2 + r) [70], so
+P - µP = 2r - u, which is 2 for r = u/2 + 1.
+
+Corollary 9.5 (an infinite family). For every m  3 the group Z22m has a signed difference
+set with parameters
+
+             (22m, (2m + 1) r + 1, r(r + 1)), r = 2m-1 + 1.
+
+Proof. A partial difference set of negative Latin square type with u = 2m and r = u/2 + 1
+exists in Z22m: for m = 3 and m = 4 by Calderbank and Kantor [21], and for m  5 by
+Polhill [70, Thm. 5.2, Cor. 6.1 and the unions on p. 276], who also obtains it in Z42 ×Z22m-4.
+Apply Result 2.7.
+
+For m = 3 a set with these parameters, (64, 46, 30), is in [31, Thm. 2.4].
+
+A relative difference set in G relative to a subgroup N , with parameter , is a subset
+
+R of G with
+
+             RR(-1) = |R| + (G - N ),
+
+see [71, §1.1]. In the rest of this subsection n denotes the order of N . We call R affine
+if |R| = q and |G| = n(q + 1), so that q = n + 1 if q > 0, and semiregular if |R| = n2,
+|G| = n3 and  = n. No two elements of R lie in the same coset of N . So an affine R with
+R  N =  meets each of the q other cosets once, and RN = G - N . Since N 2 = nN ,
+
+this gives for all integers b and c
+
+             (bR + cN )(bR + cN )(-1) = b2q + (b2 + 2bc)(G - N ) + c2n N.   (9.2)
+
+             52
+Theorem 9.6 (R - N for an affine relative difference set). Let R be an affine relative
+difference set in G relative to N , with n  2, q > 0 and R  N = . Then R - N is a
+signed difference set if and only if q = (n + 1)2, and then its parameters are (n((n + 1)2 +
+1), (n + 1)2 + n, n).
+
+Proof. The coefficients of R - N lie in {0, ±1} because R  N = . By (9.2) with b = 1
+and c = -1,
+
+                        (R - N )(R - N )(-1) = q + ( - 2)(G - N ) + n N.
+
+As N = {0} and N = G, the right side has the form (2.1) exactly if  - 2 = n, that is, if
+q = n(n + 2) + 1 = (n + 1)2. Then it is q + nG.
+
+    For a prime power Q, the elements of trace 1 in GF(Q2)× form a cyclic relative
+difference set with Q elements, forbidden subgroup of order Q - 1 and  = 1, due to
+Bose [71, Thm. 2.2.12], and its image in a quotient by a subgroup of the forbidden
+subgroup is again a relative difference set [71, Lemma 1.1.12]. For Q = (n + 1)2 with
+n  2 a translate of such an image satisfies the hypotheses of Theorem 9.6, so the cyclic
+group of order n((n + 1)2 + 1) has a signed difference set with the parameters of the
+theorem whenever n + 1 is a prime power (not formalized; the sets of the cases below
+are checked formally). For n = 6 these are the parameters (300, 55, 6) (Section 10.3),
+and for n = 2, 3, 4 those of three of Gordon's sporadic sets, (20, 11, 2), (51, 19, 3) and
+(104, 29, 4) [38, Table 1].
+
+Theorem 9.7 (further combinations of R, N and G). Let R be a relative difference set
+in G relative to N .
+
+  (a) If R is semiregular with R  N = {0}, then R - N is a signed difference set
+       with parameters (n3, n2 + n - 2, n - 2), and G - R - N is one with parameters
+       (n3, n3 - n2 - n + 2, n3 - 2n2 - n + 2).
+
+  (b) If R is affine with R  N =  and q > 0, then G - 2R - N is a signed difference set
+       with parameters (n(q + 1), nq, q(n - 4)) when 4q = (n - 2)2, and G - R - 2N is
+       one with parameters (n(q + 1), n(q + 1) - q, n(q + 1) - 2q) when q = (2n - 1)2.
+
+Proof. The conditions on R  N put the coefficients of the four elements in {0, ±1}. We
+show that each satisfies an equation of the form (2.1), which gives its parameters, using
+that GX = |X| G for every subset X of G.
+
+    (a) A semiregular R meets each of the n2 cosets of N once, so RN = G and
+
+            (R ± N )(R ± N )(-1) = n2 + n(G - N ) ± 2G + n N = n2 + (n ± 2) G.
+
+The lower sign is the claim for R-N , and the upper sign gives (G-R-N )(G-R-N )(-1) =
+n2 + (n3 - 2(n2 + n) + n + 2) G.
+
+    (b) By (9.2),
+
+(G-bR-cN )(G-bR-cN )(-1) = b2q +(|G|-2bq -2cn+b2+2bc)G+(c2n-b2-2bc)N.
+
+                                                       53
+The coefficient of N vanishes for (b, c) = (2, 1) if n = 4 + 4, and for (b, c) = (1, 2) if
+4n =  + 4. With q = n + 1 these conditions are 4q = (n - 2)2 and q = (2n - 1)2, and
+the coefficient of G becomes q(n - 4) and n(q + 1) - 2q.
+
+    At n = 5 the set R-N of (a) has the parameters (125, 28, 3) of the set of He and Wu [44,
+Thm. 5.6], and G - R - 2N at n = 3 has those of Gordon's sporadic set (78, 53, 28) [38,
+Table 1]. For n = 2m and the relative difference set in GF(n)3 that belongs to a hyperoval
+of PG(2, n), the two sets of (a) are in [31, Thms. 2.2 and 2.4].
+
+9.3 Doubling
+
+Theorem 4.16(b) splits a signed difference set in Z2 × K as (1 + [u])Z + (1 - [u])T with
+u = (1, 0). Doubling builds a signed difference set from Z and T . It does not need  = 0,
+because the two summands annihilate each other: (1 + [u])(1 - [u]) = 0.
+
+Theorem 9.8 (doubling). Let k and  be integers and n = k - .
+
+(a) Let u  G be an element of order 2 and  : G  H a surjective homomorphism
+     with kernel {0, u}. Let Z, T  Z[G] have coefficients in {0, ±1} such that for every
+     g  G at most one of Z(g), Z(g + u), T (g), T (g + u) is nonzero. If the contraction
+     (Z) is a signed difference set in H with parameters (v/2, (k + )/4, /2) and
+
+                            (1 - [u]) T T (-1)  =  n   (1 - [u]),
+                                                   4
+
+then D = (1 + [u])Z + (1 - [u])T is a signed difference set in G with parameters
+(v, k, ).
+
+(b) Let Z and T be signed difference sets in a finite abelian group K with parameters
+     (|K|, (k + )/4, /2) and (|K|, n/4, 0) and with disjoint supports. Then
+
+D(0, y) = Z(y) + T (y), D(1, y) = Z(y) - T (y) (y  K)
+
+defines a signed difference set in Z2 × K with parameters (2|K|, k, ).
+
+(c) Let |K| be odd, 4 | n, and 2 self-conjugate modulo exp K. Then Z2 × K has a signed
+     difference set with parameters (2|K|, k, ) if and only if K has signed difference sets
+     Z and T as in (b).
+
+Proof. (a) The condition on Z and T puts the coefficients of D in {0, ±1}. Since -u = u,
+and (1 ± [u])2 = 2(1 ± [u]) and (1 + [u])(1 - [u]) = 0,
+
+              DD(-1) = 2(1 + [u]) ZZ(-1) + 2(1 - [u]) T T (-1).
+
+For X  Z[G] the coefficient of (1 + [u])X at g is that of (X) at (g). So (Z)(Z)(-1) =
+n/4 + (/2)H gives (1 + [u])ZZ(-1) = (n/4)(1 + [u]) + (/2)G, and
+
+              DD(-1)  =  n  (1  +  [u])  + G +  n  (1  -  [u])  =  n  + G.
+                         2                      2
+
+    (b) This is (a) for G = Z2 × K, u = (1, 0), the projection  to K, and Z and T as
+elements of Z[{0} × K]: there (Z) = Z and T T (-1) = n/4.
+
+    (c) One direction is (b), the other is Theorem 4.16(b).
+
+                                         54
+    For  = 0, and with T T (-1) = n/4 in place of the condition on (1-[u])T T (-1), part (a)
+is the doubling of weighing matrices of Arasu, Leung, Ma, Nabavi and Ray-Chaudhuri [13,
+Thm. 2.3], who note that it was mentioned by Arasu and Dillon [8]; see also [12, Thm. 4].
+The weaker condition on T matters when u is not a direct factor of G.
+Example 9.9. There is a signed difference set with parameters (54, 38, 2) in Z32 × Z6 =
+Z2 × Z33. Write abc for the element (a, b, c) of K = Z33. Let Z be 1 on 000, 120, 121, 210,
+212, 220, 221, 222 and -1 on 122, 211, and let T be 1 on 001, 002, 010, 012, 100, 110
+and -1 on 011, 020, 201. Then Z and T are signed difference sets in K with parameters
+(27, 10, 1) and (27, 9, 0) and disjoint supports, and Theorem 9.8(b) applies.
+
+    Appendix B.3 counts the cases not settled here to which part (c) applies.
+
+9.4 A skew Hadamard difference set minus a partial difference set
+A skew Hadamard difference set is a difference set Q in G with Q  Q(-1) =  and
+Q  Q(-1) = G \ {0}; we write Q for its parameter .
+
+Proposition 9.10 (skew Hadamard minus partial). Let Q be a skew Hadamard difference
+set in G, and B a partial difference set in G with B = B(-1), 0 / B and B - µB = -1.
+Then Q - B is a signed difference set with parameters
+
+                                         (v, |Q|, Q + µB - |B|).
+
+Here |Q| = (v - 1)/2, and if v > 1 and r, s are integers with r + s = -1 and rs = µB - |B|,
+then 4n = v + (r - s)2.
+
+Proof. The coefficients of Q - B are 1 on Q \ B, -1 on B \ Q and 0 elsewhere. We have
+QQ(-1) = (|Q| - Q) + QG and Q + Q(-1) = G - 1, and B2 = (|B| - µB) - B + µBG
+because B - µB = -1. Hence
+
+(Q-B)(Q-B)(-1) = QQ(-1)-B(Q+Q(-1))+B2 = (|Q|-Q+|B|-µB)+(Q-|B|+µB) G,
+
+and the two coefficients add up to k = |Q|. Finally v = 2|Q| + 1 = 4Q + 3 for v > 1, so
+4n = 4|Q| - 4Q + 4|B| - 4µB = v + 1 - 4rs = v + (r - s)2.
+
+    Such r and s are the eigenvalues of B other than |B|.
+
+Example 9.11. There is a signed difference set with parameters (243, 121, 40) in Z35. Let
+Q be Paley's skew Hadamard difference set of GF(35) [68], with |Q| = 121 and Q = 60,
+and B the partial difference set with parameters (243, 22, 1, 2) of Berlekamp, van Lint and
+Seidel [19], with r, s = 4, -5. Then Q-B has parameters (243, 121, 40), and 4n = 243+81.
+
+                                                       55
+Sets from cyclotomy. For a prime power q  1 (mod 3), Feng, Momihara and Xi-
+ang [30, §4.3 with Lemma 2.5] obtain from three-valued Gauss periods of GF(q3) an
+element of Z[ZN ], N = (q2 + q + 1)/3, with coefficients in {0, ±1}, which by their equa-
+tion (2.3) is a signed difference set with parameters
+
+                        ((q2 + q + 1)/3, (q - 1)2/3 + 1, (q - 1)(q - 4)/3).
+
+For q = 19 and q = 25 these are the parameters (127, 109, 90) and (217, 193, 168) of two
+sets of Section 10.3.
+
+    Let p  1 (mod 8) be a prime, g a primitive root modulo p, and Ci = gig8, i  Z8,
+the cyclotomic classes of order 8 in G = Zp. Lehmer [54] determined when C0 or C0 + [0]
+is a difference set. With signs there are two more families and four more sets.
+
+Proposition 9.12 (signed unions of cyclotomic classes of order 8). Let D = [0] +
+
+         iCi  with  , i        {0, ±1},    and  suppose  that  D  is  none  of  0,  ±[0],  ±G,  ±(G - [0]),
+
+    iZ8                        (-1)iCi
+
+±(G  -   2[0])  and  ±      i           .  Then D is a signed difference set in Zp if and only if,
+
+after replacing D by -D, every Ci by Ci+j for some j, and g by another primitive root,
+
+one of the following holds, with integers w, t and b.
+
+(a) p = 9 + 64w2 = 1 + 8t2, and D is C0, G - C0 or G - 2C0.
+
+(b) p = 441 + 64w2 = 49 + 8t2, and D is C0 + [0], G - C0 - [0] or G - 2C0 - 2[0].
+
+(c) p = 25 + 64w2 = 18b2 + 8b + 1, and D = C0 - C1 - C3, with parameters (p, 3(p -
+     1)/8, (p - 25)/64).
+
+(d) p = 1225 + 64w2 = 18b2 - 56b + 49, and D = C0 - C1 - C3 - [0], with parameters
+     (p, (3p + 5)/8, (p - 9)/64).
+
+(e) p = 73 and D = C0 + C1 - C2 + C4 or D = C0 + C1 + C2 - C3 - C4 + C5 - C7 - [0],
+     with parameters (73, 36, 4) and (73, 64, 0); or p = 89 and D = C0 + C1 - C3, with
+     parameters (89, 33, 1); or p = 4201 and D = C0 +C1 +C2 -C3 -C5, with parameters
+     (4201, 2625, 65).
+
+Proof. Let p = 8f + 1, and let (i, j) be the cyclotomic number of order 8, the number of
+z  Ci with z + 1  Cj. Since -1  C4f ,
+
+     DD(-1) = k +  mCm,                                
+                                                m = ij (i - m, j - m) +  (m + m+4f ),
+                                 mZ8
+                                                             i,j
+
+where k is the number of nonzero coefficients of D, and D is a signed difference set if
+and only if 0 = · · · = 7. By Lehmer's formulas each 64 (i, j) is an integer linear form
+in p, x, y, a, b and 1, where p = x2 + 4y2 = a2 + 2b2 and x  a  1 (mod 4), in each
+of four cases, according to the parity of f and to whether 2 is a fourth power modulo p;
+see [58, Table 1] for f even and the appendix of [46] for f odd. So for each choice of the
+signs and each case the condition is a system of seven linear equations in (p, x, y, a, b), and
+it suffices to treat one choice of the signs from each orbit of the three operations of the
+
+                                                56
+statement. An exact computation (Appendix B) shows that each system is inconsistent;
+or has, with the two quadratic equations, finitely many integer solutions, among which
+p is prime only in (e); or leaves a curve. The systems that leave a curve belong to the
+excluded elements, force p to be composite, have no integer solution, by a congruence
+modulo 64 or a definite quadratic form, or are those of (a)­(d), where the curve is given
+by the two stated representations of p.
+
+    Cases (a) and (b) are Lehmer's [54], with the sets G - 2E of a difference set E [38,
+Prop. 2.1]; in all cases p  9 (mod 16) and 2 is a fourth power modulo p. Fam-
+ily (c) contains p = 89, 601 and 87641, and family (d) contains p = 1289; so there
+are signed difference sets with parameters (601, 225, 9), (1289, 484, 20), (4201, 2625, 65)
+and (87641, 32865, 1369), beyond the range of Gordon's table. At p = 89 the sets of (c)
+and (e) have the same parameters. The primes of each family lie on finitely many orbits
+of solutions of a Pell equation, and we do not know whether any family is infinite. For
+the prime powers q  1 (mod 8) with q  105 that are not prime, an exhaustive search
+over the same elements for GF(q) finds further sets only at q = 25 and q = 361, with
+parameters (25, 12, 1) and (361, 316, 141).
+
+10 Application to Gordon's table
+
+We apply the nonexistence criteria of Sections 3­8 and the constructions of Section 9 to
+the cases of Gordon's table left open by He and Wu. They settle most of these cases, each
+by a formalized theorem, and the literature corrects the table in a few places. We classify
+the cases not settled here by the first hypothesis of our criteria that fails, and apply the
+criteria to tables of difference sets and weighing matrices.
+
+10.1 The table and conventions
+
+Gordon's La Jolla Signed Difference Set Repository [35], which we call Gordon's table,
+records for each parameter set (v, k, ) in its range and each abelian group of order v that
+a signed difference set exists, that none exists, or that the question is open. A case is a
+parameter set together with one group, given by its invariant factors; all counts here are
+counts of cases. From here on, a set means a signed difference set.
+
+    We start from version 1.2 (24 April 2026). It has 70,543 cases with 5  v  883
+and  between -1 and 454; 67,823 of them are listed as open, 2,574 as having no signed
+difference set, and the others as having one. He and Wu [44] settled 45,364 of the open
+cases, 45,361 by four nonexistence criteria and 3 by constructions. The other 22,459 cases,
+open after He and Wu, are those this paper starts from; we settle a case when a formalized
+theorem decides it (Section 11). Version 2.0 (12 November 2026) [36] adds He and Wu's
+results and Gordon's own searches and constructions, and lists 22,325 cases as open.
+
+                                                       57
+
