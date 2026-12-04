@@ -1,0 +1,54 @@
+Z2           v= 2:     2 sets  lam=0 n%4=1 sym: 2
+Z3           v= 3:     4 sets  lam=-1 n%4=3 skew: 2, lam=1 n%4=1 sym: 2
+Z4           v= 4:     2 sets  lam=2 n%4=1 sym: 2
+Z2xZ2        v= 4:     2 sets  lam=2 n%4=1 sym: 2
+Z5           v= 5:     4 sets  lam=-1 n%4=1 sym: 2, lam=3 n%4=1 sym: 2
+Z2xZ3        v= 6:     2 sets  lam=4 n%4=1 sym: 2
+Z7           v= 7:     4 sets  lam=-1 n%4=3 skew: 2, lam=5 n%4=1 sym: 2
+Z8           v= 8:     2 sets  lam=6 n%4=1 sym: 2
+Z2xZ4        v= 8:     2 sets  lam=6 n%4=1 sym: 2
+Z2xZ2xZ2     v= 8:     2 sets  lam=6 n%4=1 sym: 2
+Z9           v= 9:     2 sets  lam=7 n%4=1 sym: 2
+Z3xZ3        v= 9:     8 sets  lam=-1 n%4=1 sym: 6, lam=7 n%4=1 sym: 2
+Z2xZ5        v=10:     2 sets  lam=8 n%4=1 sym: 2
+Z11          v=11:     4 sets  lam=-1 n%4=3 skew: 2, lam=9 n%4=1 sym: 2
+Z3xZ4        v=12:     2 sets  lam=10 n%4=1 sym: 2
+Z2xZ2xZ3     v=12:     2 sets  lam=10 n%4=1 sym: 2
+Z13          v=13:     4 sets  lam=-1 n%4=1 sym: 2, lam=11 n%4=1 sym: 2
+Z2xZ7        v=14:     2 sets  lam=12 n%4=1 sym: 2
+Z3xZ5        v=15:     2 sets  lam=13 n%4=1 sym: 2
+Z16          v=16:     2 sets  lam=14 n%4=1 sym: 2
+Z2xZ8        v=16:     2 sets  lam=14 n%4=1 sym: 2
+Z4xZ4        v=16:     2 sets  lam=14 n%4=1 sym: 2
+Z2xZ2xZ4     v=16:     2 sets  lam=14 n%4=1 sym: 2
+Z2xZ2xZ2xZ2  v=16:     2 sets  lam=14 n%4=1 sym: 2
+Z17          v=17:     4 sets  lam=-1 n%4=1 sym: 2, lam=15 n%4=1 sym: 2
+Z2xZ9        v=18:     2 sets  lam=16 n%4=1 sym: 2
+Z2xZ3xZ3     v=18:     2 sets  lam=16 n%4=1 sym: 2
+Z19          v=19:     4 sets  lam=-1 n%4=3 skew: 2, lam=17 n%4=1 sym: 2
+Z4xZ5        v=20:     2 sets  lam=18 n%4=1 sym: 2
+Z2xZ2xZ5     v=20:     2 sets  lam=18 n%4=1 sym: 2
+Z3xZ7        v=21:     2 sets  lam=19 n%4=1 sym: 2
+Z2xZ11       v=22:     2 sets  lam=20 n%4=1 sym: 2
+Z23          v=23:     4 sets  lam=-1 n%4=3 skew: 2, lam=21 n%4=1 sym: 2
+S3           v= 6:     2 sets  lam=4 n%4=1 sym: 2
+D4           v= 8:     2 sets  lam=6 n%4=1 sym: 2
+Q8           v= 8:     2 sets  lam=6 n%4=1 sym: 2
+D5           v=10:     2 sets  lam=8 n%4=1 sym: 2
+A4           v=12:     2 sets  lam=10 n%4=1 sym: 2
+Dic3         v=12:     2 sets  lam=10 n%4=1 sym: 2
+D6           v=12:     2 sets  lam=10 n%4=1 sym: 2
+D7           v=14:     2 sets  lam=12 n%4=1 sym: 2
+D8           v=16:     2 sets  lam=14 n%4=1 sym: 2
+Q16          v=16:     2 sets  lam=14 n%4=1 sym: 2
+Z2xD4        v=16:     2 sets  lam=14 n%4=1 sym: 2
+Z2xQ8        v=16:     2 sets  lam=14 n%4=1 sym: 2
+D9           v=18:     2 sets  lam=16 n%4=1 sym: 2
+Z3xS3        v=18:     2 sets  lam=16 n%4=1 sym: 2
+Dih(Z3^2)    v=18:     2 sets  lam=16 n%4=1 sym: 2
+summary:
+   ('abelian', 'n=1 mod 4', 'lam=-1') 12
+   ('abelian', 'n=1 mod 4', 'n=1') 66
+   ('abelian', 'n=3 mod 4', 'lam=-1') 10
+   ('nonabelian', 'n=1 mod 4', 'n=1') 30
+violations: none
