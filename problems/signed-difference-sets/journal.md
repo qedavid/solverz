@@ -1,5 +1,9 @@
 # Journal
 
+## 2026-12-04
+
+- 05:10 R131 addendum: all 70 of Johnson's Lean nonexistence proofs compile in his own environment (v4.33.0-rc1, his flags) and give our `HasSDS` statement with the standard axioms: SURVIVES for all 70.
+
 ## 2026-12-03
 
 - 22:15 R132 SURVIVES: C116 (Johnson's Theorem A in Lean) matches Remark rem:johnsonA and R120; N31416 SDS(341,21,1,[341]) is stated and proved correctly (independent check, standard axioms). N31416 is approved as a Solution by the user's rule of 2026-12-03 (after this check); it enters solutions.md with the new baseline.
