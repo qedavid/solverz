@@ -623,8 +623,9 @@ def build(ref: str, out: Path, date: str, local: bool) -> int:
         fp_counts = Counter(r["first_public"] for r in in_repo)
 
         # the package
-        if out.exists():
-            shutil.rmtree(out)
+        if out.exists():  # empty it in place: the folder itself may be open elsewhere (Windows)
+            for child in out.iterdir():
+                shutil.rmtree(child) if child.is_dir() else child.unlink()
         up, unp = out / "upload", out / "unpacked"
         up.mkdir(parents=True)
         for rel, text in files.items():
