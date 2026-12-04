@@ -1,0 +1,88 @@
+code	family	name	credit	paper_label
+parity	Counting conditions	support parity		thm:parity
+complement	Counting conditions	complement bounds		thm:complement
+planar	Counting conditions	planar zero sets		thm:planar
+fullweight	Counting conditions			cor:fullweight
+twotorsion	Counting conditions			thm:twotorsion
+turyn	Self-conjugacy and character values	Turyn's congruence		thm:turyn
+composite	Self-conjugacy and character values			C23
+box	Self-conjugacy and character values	interval bound		prop:box
+selfconjvalue	Self-conjugacy and character values	character values		thm:selfconjvalue
+descent	Self-conjugacy and character values	descent		thm:descent
+rigid	Self-conjugacy and character values	rigidity		thm:rigid
+ma	Self-conjugacy and character values			thm:ma
+maedge	Self-conjugacy and character values			C33
+macomb	Self-conjugacy and character values	several self-conjugate primes; see Turyn~{\cite[Thm.~6, Lemma~5		cor:macomb
+halving	Self-conjugacy and character values			thm:halving
+halvingother	Self-conjugacy and character values			thm:halving
+mod8	Self-conjugacy and character values	the condition modulo $8$		cor:mod8
+divided	Self-conjugacy and character values	the divided contraction		prop:divided
+dividedcounts	Self-conjugacy and character values	the divided contraction		prop:divided
+even	Self-conjugacy and character values	the divided contraction		prop:divided
+smallexp2	Self-conjugacy and character values	quotients of exponent $2$, $4$ and $3$		thm:smallexp
+smallexp4	Self-conjugacy and character values	quotients of exponent $2$, $4$ and $3$		thm:smallexp
+smallexp3	Self-conjugacy and character values	quotients of exponent $2$, $4$ and $3$		thm:smallexp
+sylow	Self-conjugacy and character values	Sylow divisibility		thm:sylow
+cube	Self-conjugacy and character values	cube rule		thm:cube
+marked	Self-conjugacy and character values	marked counts		prop:marked
+defect	Self-conjugacy and character values	coset-type weights		thm:defect
+block	Self-conjugacy and character values	block structure at $n = p^{2a}$		thm:block
+rulee	Self-conjugacy and character values	even coset sums		thm:rulee
+edge	Self-conjugacy and character values	parity from several cyclic quotients		thm:edge
+sc2	Self-conjugacy and character values	one nonzero difference		prop:sc2
+matower	Self-conjugacy and character values			rem:matower
+epattern	Self-conjugacy and character values	normal form along $P$		thm:epattern
+modqsplit	Primes dividing $n$ exactly once	the alternatives modulo $p$		prop:modqsplit
+wilbrink	Primes dividing $n$ exactly once	Wilbrink~\cite{wilbrink}, Arasu~\cite{arasu-wilbrink}; for difference sets		thm:wilbrink
+ruleP	Primes dividing $n$ exactly once	large primes		cor:ruleP
+ruleW	Primes dividing $n$ exactly once	slice weights		cor:ruleW
+ruleR	Primes dividing $n$ exactly once			thm:ruleR
+fboundstep	Field descent and multipliers	the form we use		thm:fbound
+fboundchain	Field descent and multipliers	the form we use		thm:fbound
+unram	Field descent and multipliers	unramified descent		thm:unram
+kronecker	Field descent and multipliers	see Arasu and Ma~{\cite[Lemma~1		thm:kronecker
+inertia	Field descent and multipliers	the inertia theorem		thm:inertia
+baumert	Field descent and multipliers			app:searches
+mcfarland	Field descent and multipliers			thm:mcfarland
+contracted	Field descent and multipliers			C10
+exempt	Field descent and multipliers	self-conjugate primes		thm:exempt
+partial	Field descent and multipliers	a partial multiplier theorem		thm:partial
+defectmult	Field descent and multipliers	a second multiplier theorem		thm:defectmult
+ramified	Field descent and multipliers	multipliers at a prime dividing $v$ and $n$		thm:ramified
+johnsonA	Field descent and multipliers	Johnson~\cite{johnson-sds}		thm:johnsonA
+ruleqplain	Field descent and multipliers	forced cosets		prop:ruleq
+ruleq	Field descent and multipliers	forced cosets		prop:ruleq
+forcedzeros	Field descent and multipliers			C104
+splitsearch	Field descent and multipliers			C106
+confinement	Field descent and multipliers	confinement		thm:confinement
+intchannel	Field descent and multipliers			thm:intchannel
+fibreres	Field descent and multipliers	fibre residues		prop:fibreres
+crosslink	Field descent and multipliers	cross-link		prop:crosslink
+orbitfibres	Field descent and multipliers	orbit fibres		prop:orbitfibres
+periodpair	Field descent and multipliers	the quadratic period pair		thm:periodpair
+ils	Combining several quotients	the inversion formula; see Iiams, Liebler and Smith~{\cite[\S2		thm:ils
+klein	Combining several quotients	tomography modulo $4$		prop:klein
+tomosq	Combining several quotients	line sums at $n = p^2$		thm:tomosq
+twist	Combining several quotients			ex:twist
+lineblocks	Combining several quotients	line blocks		thm:lineblocks
+z3z3	Combining several quotients	coset counts on $\mathbb{Z}_3^2$		thm:z3z3
+ownership	Combining several quotients	ownership		prop:ownership
+ruleD	Combining several quotients	line signs		prop:ruleD
+tan	Combining several quotients	the form we use		thm:tan
+signedam	Combining several quotients	the channel of order $p$ on a cyclic group		thm:signedam
+dichotomy	Combining several quotients	the centre dichotomy		thm:dichotomy
+ruleT	Combining several quotients	no channel on $\mathbb{Z}_p\times\mathbb{Z}_r$		prop:ruleT
+join2	Combining several quotients	join for a kernel of order $2$		prop:join2
+join4	Combining several quotients			prop:join4
+join8	Combining several quotients	joins for kernels of order $8$		prop:join8
+halvedjoin	Combining several quotients	the halved join		prop:halvedjoin
+oddfibre	Combining several quotients	the odd-fibre split		prop:oddfibre
+twoadic	Combining several quotients	a normal form over a $2$-group		prop:twoadic
+spike	Combining several quotients	the spike rule		prop:spike
+exhaustive	Direct search			C2
+contraction	Direct search			C3
+lift	Direct search			app:searches
+pds	Constructions	{\cite[proof of Thm.~5.3		thm:pds
+rdsminus	Constructions	$R-N$ for an affine relative difference set		thm:rdsminus
+rdscomb	Constructions	further combinations of $R$, $N$ and $G$		thm:rdscomb
+sets	Constructions			sec:family8
