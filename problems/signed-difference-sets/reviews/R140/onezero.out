@@ -1,0 +1,60 @@
+v= 3 C3         lam= -1 n=  3 (n mod 4 = 3) s=  0 symmetric=False skew=True count=2
+v= 3 C3         lam=  1 n=  1 (n mod 4 = 1) s= -2 symmetric=True skew=False count=1
+v= 3 C3         lam=  1 n=  1 (n mod 4 = 1) s=  2 symmetric=True skew=False count=1
+v= 4 C2xC2      lam=  2 n=  1 (n mod 4 = 1) s= -3 symmetric=True skew=False count=1
+v= 4 C2xC2      lam=  2 n=  1 (n mod 4 = 1) s=  3 symmetric=True skew=False count=1
+v= 4 C4         lam=  2 n=  1 (n mod 4 = 1) s= -3 symmetric=True skew=False count=1
+v= 4 C4         lam=  2 n=  1 (n mod 4 = 1) s=  3 symmetric=True skew=False count=1
+v= 5 C5         lam= -1 n=  5 (n mod 4 = 1) s=  0 symmetric=True skew=False count=2
+v= 5 C5         lam=  3 n=  1 (n mod 4 = 1) s= -4 symmetric=True skew=False count=1
+v= 5 C5         lam=  3 n=  1 (n mod 4 = 1) s=  4 symmetric=True skew=False count=1
+v= 6 C2xC3      lam=  4 n=  1 (n mod 4 = 1) s= -5 symmetric=True skew=False count=1
+v= 6 C2xC3      lam=  4 n=  1 (n mod 4 = 1) s=  5 symmetric=True skew=False count=1
+v= 7 C7         lam= -1 n=  7 (n mod 4 = 3) s=  0 symmetric=False skew=True count=2
+v= 7 C7         lam=  5 n=  1 (n mod 4 = 1) s= -6 symmetric=True skew=False count=1
+v= 7 C7         lam=  5 n=  1 (n mod 4 = 1) s=  6 symmetric=True skew=False count=1
+v= 8 C2xC2xC2   lam=  6 n=  1 (n mod 4 = 1) s= -7 symmetric=True skew=False count=1
+v= 8 C2xC2xC2   lam=  6 n=  1 (n mod 4 = 1) s=  7 symmetric=True skew=False count=1
+v= 8 C4xC2      lam=  6 n=  1 (n mod 4 = 1) s= -7 symmetric=True skew=False count=1
+v= 8 C4xC2      lam=  6 n=  1 (n mod 4 = 1) s=  7 symmetric=True skew=False count=1
+v= 8 C8         lam=  6 n=  1 (n mod 4 = 1) s= -7 symmetric=True skew=False count=1
+v= 8 C8         lam=  6 n=  1 (n mod 4 = 1) s=  7 symmetric=True skew=False count=1
+v= 9 C3xC3      lam= -1 n=  9 (n mod 4 = 1) s=  0 symmetric=True skew=False count=6
+v= 9 C3xC3      lam=  7 n=  1 (n mod 4 = 1) s= -8 symmetric=True skew=False count=1
+v= 9 C3xC3      lam=  7 n=  1 (n mod 4 = 1) s=  8 symmetric=True skew=False count=1
+v= 9 C9         lam=  7 n=  1 (n mod 4 = 1) s= -8 symmetric=True skew=False count=1
+v= 9 C9         lam=  7 n=  1 (n mod 4 = 1) s=  8 symmetric=True skew=False count=1
+v=10 C2xC5      lam=  8 n=  1 (n mod 4 = 1) s= -9 symmetric=True skew=False count=1
+v=10 C2xC5      lam=  8 n=  1 (n mod 4 = 1) s=  9 symmetric=True skew=False count=1
+v=11 C11        lam= -1 n= 11 (n mod 4 = 3) s=  0 symmetric=False skew=True count=2
+v=11 C11        lam=  9 n=  1 (n mod 4 = 1) s=-10 symmetric=True skew=False count=1
+v=11 C11        lam=  9 n=  1 (n mod 4 = 1) s= 10 symmetric=True skew=False count=1
+v=12 C2xC2xC3   lam= 10 n=  1 (n mod 4 = 1) s=-11 symmetric=True skew=False count=1
+v=12 C2xC2xC3   lam= 10 n=  1 (n mod 4 = 1) s= 11 symmetric=True skew=False count=1
+v=12 C4xC3      lam= 10 n=  1 (n mod 4 = 1) s=-11 symmetric=True skew=False count=1
+v=12 C4xC3      lam= 10 n=  1 (n mod 4 = 1) s= 11 symmetric=True skew=False count=1
+v=13 C13        lam= -1 n= 13 (n mod 4 = 1) s=  0 symmetric=True skew=False count=2
+v=13 C13        lam= 11 n=  1 (n mod 4 = 1) s=-12 symmetric=True skew=False count=1
+v=13 C13        lam= 11 n=  1 (n mod 4 = 1) s= 12 symmetric=True skew=False count=1
+v=14 C2xC7      lam= 12 n=  1 (n mod 4 = 1) s=-13 symmetric=True skew=False count=1
+v=14 C2xC7      lam= 12 n=  1 (n mod 4 = 1) s= 13 symmetric=True skew=False count=1
+v=15 C3xC5      lam= 13 n=  1 (n mod 4 = 1) s=-14 symmetric=True skew=False count=1
+v=15 C3xC5      lam= 13 n=  1 (n mod 4 = 1) s= 14 symmetric=True skew=False count=1
+v=16 C16        lam= 14 n=  1 (n mod 4 = 1) s=-15 symmetric=True skew=False count=1
+v=16 C16        lam= 14 n=  1 (n mod 4 = 1) s= 15 symmetric=True skew=False count=1
+v=16 C2xC2xC2xC2 lam= 14 n=  1 (n mod 4 = 1) s=-15 symmetric=True skew=False count=1
+v=16 C2xC2xC2xC2 lam= 14 n=  1 (n mod 4 = 1) s= 15 symmetric=True skew=False count=1
+v=16 C4xC2xC2   lam= 14 n=  1 (n mod 4 = 1) s=-15 symmetric=True skew=False count=1
+v=16 C4xC2xC2   lam= 14 n=  1 (n mod 4 = 1) s= 15 symmetric=True skew=False count=1
+v=16 C4xC4      lam= 14 n=  1 (n mod 4 = 1) s=-15 symmetric=True skew=False count=1
+v=16 C4xC4      lam= 14 n=  1 (n mod 4 = 1) s= 15 symmetric=True skew=False count=1
+v=16 C8xC2      lam= 14 n=  1 (n mod 4 = 1) s=-15 symmetric=True skew=False count=1
+v=16 C8xC2      lam= 14 n=  1 (n mod 4 = 1) s= 15 symmetric=True skew=False count=1
+v=17 C17        lam= -1 n= 17 (n mod 4 = 1) s=  0 symmetric=True skew=False count=2
+v=17 C17        lam= 15 n=  1 (n mod 4 = 1) s=-16 symmetric=True skew=False count=1
+v=17 C17        lam= 15 n=  1 (n mod 4 = 1) s= 16 symmetric=True skew=False count=1
+v=18 C2xC3xC3   lam= 16 n=  1 (n mod 4 = 1) s=-17 symmetric=True skew=False count=1
+v=18 C2xC3xC3   lam= 16 n=  1 (n mod 4 = 1) s= 17 symmetric=True skew=False count=1
+v=18 C2xC9      lam= 16 n=  1 (n mod 4 = 1) s=-17 symmetric=True skew=False count=1
+v=18 C2xC9      lam= 16 n=  1 (n mod 4 = 1) s= 17 symmetric=True skew=False count=1
+violations: none

@@ -1,0 +1,26 @@
+('n even', 'lam!=-1', 'none', '-') 184
+('n even', 'lam!=-1', 'none', 'parity') 17
+('n=1 mod 4', 'lam!=-1', 'exists', '-') 1
+('n=1 mod 4', 'lam!=-1', 'none', '-') 309
+('n=1 mod 4', 'lam!=-1', 'none', 'box') 4
+('n=1 mod 4', 'lam!=-1', 'none', 'contracted') 20
+('n=1 mod 4', 'lam!=-1', 'none', 'cube') 2
+('n=1 mod 4', 'lam!=-1', 'none', 'fullweight') 6
+('n=1 mod 4', 'lam!=-1', 'none', 'ils') 1
+('n=1 mod 4', 'lam!=-1', 'none', 'ma') 4
+('n=1 mod 4', 'lam!=-1', 'none', 'marked') 8
+('n=1 mod 4', 'lam!=-1', 'none', 'mcfarland') 30
+('n=1 mod 4', 'lam!=-1', 'none', 'modqsplit') 1
+('n=1 mod 4', 'lam!=-1', 'none', 'smallexp3') 1
+('n=1 mod 4', 'lam!=-1', 'none', 'sylow') 1
+('n=1 mod 4', 'lam!=-1', 'none', 'turyn') 39
+('n=1 mod 4', 'lam!=-1', 'none', 'unram') 1
+('n=1 mod 4', 'lam!=-1', 'open', '-') 1
+('n=1 mod 4', 'lam=-1', 'exists', '-') 53
+('n=3 mod 4', 'lam!=-1', 'none', '-') 128
+('n=3 mod 4', 'lam!=-1', 'none', 'complement') 66
+open cases decided by the one-zero classification:
+   ('N29069', 'SDS(325,324,99,[5,65])', 'AJMP: n=225, n|v False, Lemma 2.1 False, Thm 1.1 False')
+(325,324,99): n = 225, s^2 = 32400 = 180^2
+  s = 180: E is a (325, 72, 15, 16) PDS, Delta = 225, v mod Delta = 100; eigenvalues 7, -8, multiplicities 168, 156
+  s = -180: E is a (325, 252, 195, 196) PDS, Delta = 225, v mod Delta = 100; eigenvalues 7, -8, multiplicities 156, 168
