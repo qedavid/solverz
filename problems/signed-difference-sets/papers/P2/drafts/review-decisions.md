@@ -96,3 +96,8 @@ with the user's read, refuter, release.
   slice congruences; the Bose family; McFarland's M' theorem; the MFGRows modules that do not fit this PC.
 - The main folder's setup of circulant-weighing-matrices: committed on main.
 
+
+## Decisions of 2026-12-04 evening
+
+- Round 1 of the clean pass (`P2-round1-changed-pages.pdf`): the user read it, "looks good".
+- The 27 sources: the user fetches them later; the comparison (plan step 2) waits.
