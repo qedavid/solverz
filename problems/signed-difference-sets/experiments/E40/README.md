@@ -24,7 +24,7 @@ level; a pair starts only with 6 GB RAM free. A pair that hits a limit is TIMEOU
 **Validated.** Pending (stated before the run): no KILL on the 317 pairs of the cases with a set; the 38 reference pairs
 (settled cases with a quotient Z_p² or Z_(p²) × Z_p, killed by the same binary on 2026-11-10: 17 at l = 1, 21 at l = 2)
 killed again at the same level.
-**Machine, Runtime.** Ryzen 7 3700X, 6 processes at a time, below-normal priority.
+**Machine, Runtime.** Ryzen 7 3700X, 4 processes at a time (beside E39's 8 threads), below-normal priority.
 **Checked.** No Review.
 
 **Outcome.** Pending.

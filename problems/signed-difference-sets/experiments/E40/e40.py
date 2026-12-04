@@ -22,7 +22,7 @@ from pathlib import Path
 
 HERE = Path(__file__).parent
 BELOW_NORMAL = 0x00004000  # Windows process priority class
-WORKERS = 6
+WORKERS = 4  # beside E39's 8 threads: 2 threads stay free
 TIME_CAP_S = 60
 MAX_VEC_NODES = "2e6"  # node cap of each cyclic-quotient list
 MAX_OUT = "max_out=100000"  # cap on the vectors kept per level
