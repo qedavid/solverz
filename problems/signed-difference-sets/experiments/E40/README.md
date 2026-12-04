@@ -38,7 +38,8 @@ every pair of 511 of them without a kill, kills 4, and stops at a limit on the r
 Z_9 × Z_3 exists at all (n = 27); in N8521 (n = 67) the integral ones leave the box [−7, 7].
 **Independent check.** `check_kill.py` (Python, its own lists, all translates; `check_kill.out` collects its runs): on all four, the lists
 on Z_9 and Z_3² have the sizes x_tomo_cyc reports (36 and 16 · 9; 108 and 144 · 9 twice; 72 and 128 · 9) and no D on
-Z_9 × Z_3 is admissible. Controls with a set, (27,10,1) in Z_3 × Z_9 and (54,38,2) in Z_3 × Z_18: 9,234 admissible D each.
+Z_9 × Z_3 is admissible. Controls with a set: (27,10,1) in Z_3 × Z_9 and (54,38,2) in Z_3 × Z_18, 9,234 admissible D each; (162,93,12)
+in Z_3² × Z_18, 2,183,409.
 
 ## Limits
 
