@@ -187,7 +187,7 @@ types of cosets.
 
 \begin{theorem}[coset-type weights]\label{thm:defect} % C46
 Let $p$, $b$ and the quotient $H$ of $G$ be as in the setting~(M), let $Q_0 = k+\lambda(c-1)$ and
-$Q_1 = k+\lambda(pc-1)$, and let $s$ be an integer with $s^2 = k+\lambda(v-1)$. Suppose that there are integers
+$Q_1 = k+\lambda(pc-1)$, and let $s\ge0$ with $s^2 = k+\lambda(v-1)$. Suppose that there are integers
 $w_0,w_1,w_2,w_3$ and $w_A,w_M\ge0$ such that
 \[
   w_0+w_1S+w_2S^2+\sum_{i=1}^p\bigl(w_3y_i^2+w_A|y_i|-w_M\bar m(y_i)\bigr)\ \ge\ 0,\qquad S = \textstyle\sum_iy_i,
@@ -425,7 +425,7 @@ quotient.
 \begin{proposition}[the alternatives modulo $p$]\label{prop:modqsplit} % C47, C55, C62
 Let $p$ be a prime dividing $n$, $H$ a quotient of $G$, $\mathbb{F}$ a finite field of characteristic $p$, and
 $\psi_1,\dots,\psi_\ell\colon H\to\mathbb{F}^\times$ nontrivial homomorphisms, one from each class under
-$\psi\mapsto\psi^p$ and $\psi\mapsto\psi^{-1}$. Let $s$ be an integer with $s^2 = k+\lambda(v-1)$. Suppose that for
+$\psi\mapsto\psi^p$ and $\psi\mapsto\psi^{-1}$. Let $s\ge0$ with $s^2 = k+\lambda(v-1)$. Suppose that for
 every choice of $\epsilon_1,\dots,\epsilon_\ell\in\{\pm1\}$ with $\epsilon_1 = 1$ no $a\in\mathbb{Z}[H]$ with
 coefficient sum $s$ satisfies the conditions of Result~\ref{lem:contraction} and
 \[
@@ -743,8 +743,8 @@ In the setting~(L) let $n = p^2n'$. Call $\ell\in\mathbb{Z}[\mathbb{Z}_p]$ \emph
 in $[-p,p]$ and are congruent modulo $p$, and $\ell\ell^{(-1)} = p^2n'+\mu\,\mathbb{Z}_p$ for some integer $\mu$.
 Suppose that every $S\subseteq V$ with $2\le|S|\le n'$ has one of the following properties (a finite check):
 \begin{enumerate}
-\item[(i)] some $g\neq0$ in $V$ has $y+g\in S$ for exactly one $y\in S$;
-\item[(ii)] $|S| = n'$, and for every $T\subseteq S$ the element $\sigma_T = T-(S\setminus T)$ of $\mathbb{Z}[V]$ has
+\item[(a)] some $g\neq0$ in $V$ has $y+g\in S$ for exactly one $y\in S$;
+\item[(b)] $|S| = n'$, and for every $T\subseteq S$ the element $\sigma_T = T-(S\setminus T)$ of $\mathbb{Z}[V]$ has
   $\sum_y\sigma_T(y)\sigma_T(y+g)\not\equiv0\pmod p$ for some $g\neq0$.
 \end{enumerate}
 If $n'\ge1$ and $|V|\le p$, then some admissible $\ell$ does not have both coefficients $p$ and $-p$. If
@@ -769,7 +769,7 @@ Then $d_y(i) = p^2$ for $y\in S_L$ and all $i\neq0$, so $e_y = (\ell_y-\ell_y(0)
 except at one point, where it differs by $\pm1$, and its coefficient sum $\sigma(y)$ is $\equiv\pm1\pmod p$; for
 $y\notin S_L$ it is $0$. The contraction $a_V$ of $D$ to $V$ is $p\,(\ell_y(0)+\sigma(y))$ at $y$. For $g\neq0$
 the coefficients of $a_Va_V^{(-1)}/p^2$ at $g$ and of $a_La_L^{(-1)}/p$ at $(0,g)$ are both $\lambda$, and they
-differ by $\sum_y\sigma(y)\sigma(y+g)-p\sum_{y,j}e_y(j)e_{y+g}(j)$. So~(ii) fails for
+differ by $\sum_y\sigma(y)\sigma(y+g)-p\sum_{y,j}e_y(j)e_{y+g}(j)$. So~(b) fails for
 $T = \{y:\sigma(y)\equiv1\}$.
 
 Hence $|S_L|\le1$, and $\ell_y$ is admissible if $S_L = \{y\}$. Let $n'\ge1$ and $|V|\le p$. If every admissible
@@ -947,7 +947,7 @@ $40>2k$. For $(90,72,8)$ we have $n = 64$ and $s = \pm28$, so $z(h)\equiv4\pmod 
 $h_0$; then $|z(h_0)|+|d(h_0)|\ge12>10$.
 \end{example}
 
-\paragraph{Joins.}
+\paragraph{Combining the twisted contractions.}
 The next five propositions carry out the join of Section~\ref{sec:channels}. In the setting~(J),
 $G\to E\times V$ is surjective with fibres of size $c$, where $E$ is elementary abelian of order $2^e$, $D$ is a
 signed difference set in $G$ with $n = m^2>0$ and $\gcd(|V|,n) = 1$, $a$ and the $X_\tau$ are as
