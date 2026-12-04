@@ -38,8 +38,7 @@ Files: cases.csv has one row per case: Gordon's key, the answer, the Lean theore
 it and the earliest public record of the answer that we know; where another source published an answer first, that
 column credits it. The zip holds the Lean library, the sets and the licences.
 
-How to check: run lake exe cache get, then lake build --wfail SignedDifferenceSets. README.md describes the machine we
-built it on and the build order for limited memory.
+How to check: run lake exe cache get, then lake build --wfail SignedDifferenceSets.
 
 Use of AI: this work was done with AI tools (Anthropic's Claude models). They searched the literature, found and proved
 the nonexistence criteria, ran the searches and wrote the Lean proofs; the author directed the work and decided which

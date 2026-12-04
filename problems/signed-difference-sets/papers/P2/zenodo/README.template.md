@@ -67,19 +67,7 @@ The first command downloads Mathlib's compiled files; the second compiles every 
 warnings as errors. No module contains `sorry`, an `axiom` of its own or `native_decide`; `#print axioms` on a case
 theorem shows `propext`, `Classical.choice` and `Quot.sound`.
 
-We built the library on an AMD Ryzen 7 3700X (8 cores, 16 threads) with 32 GB of RAM under Windows 11. There the logged
-build times of the modules add up to 108 hours; Lake builds several modules at once. The largest memory peak we
-measured for a single module was 12.3 GB. Lake cannot limit how many modules run at once; to stay within memory, build
-the largest ones first, one at a time:
-
-```
-lake build SignedDifferenceSets.HalfRows.Part10
-lake build SignedDifferenceSets.EvenRows.N664
-lake build SignedDifferenceSets.UnramifiedRows
-lake build SignedDifferenceSets.OrbitRows.Part59
-lake build SignedDifferenceSets.LiftRows.Part04
-lake build --wfail SignedDifferenceSets
-```
+We built it on an AMD Ryzen 7 3700X (8 cores) with 32 GB of RAM, where the modules' build times add up to 108 hours.
 
 ## The paper
 
