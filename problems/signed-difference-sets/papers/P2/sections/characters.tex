@@ -222,7 +222,9 @@ the congruence. If $p^b>2c$, then $|a(h+u)-a(h)|\le2c$ makes $a$ constant on the
 every character $\chi$ that is nontrivial on $P$, against $|\chi(a)|^2 = n\neq0$.
 \end{proof}
 
-For a difference set the coset sums lie in $[0,c]$, and the bound is $p^b\le c$.
+For a difference set the coset sums lie in $[0,c]$, and the bound is $p^b\le c$. The bound $p^b\le2c$ is attained:
+in $G = \mathbb{Z}_{2^j}$ the signed difference set $G-2[0]$, with parameters $(2^j,2^j,2^j-4)$, has $n = 4$, so
+$b = 1$, and $H = G$ has $c = 1$.
 
 \paragraph{Several self-conjugate primes.}
 Corollaries~\ref{thm:turyn} and~\ref{thm:ma} combine over coprime moduli.
@@ -294,7 +296,9 @@ Schmidt~\cite[Lemma~2.3]{ma-schmidt-jcta} and the repeated descent of Arasu and
 Ma~\cite[Prop.~2.3, Thm.~3.11]{arasu-ma01}; for $p = 2$ and $c = 1$ it is Arasu's reduction
 theorem~\cite[Thm.~4]{arasu98}. The parameters are excluded when no element $Z$ of $\mathbb{Z}[\bar H]$ satisfies the
 relations, a finite check (Appendix~\ref{app:searches}), or already when no multiset of $|\bar H|$ integers
-has the required sum, square sum and absolute sum. Two consequences need no search.
+has the required sum, square sum and absolute sum. A computation shows that on the contraction itself such counts,
+with the residue class of Corollary~\ref{thm:turyn}, exclude none of the \plainCountsCases{} cases not settled here
+with $v<\plainCountsBound$, on any proper quotient of $G$. Two consequences need no search.
 
 \begin{proposition}[the divisibility $p\mid\lambda c$]\label{prop:maedge} % C33
 In the setting~(M) with $b\ge1$, if $H\neq\mathbb{Z}_p$, then $p\mid\lambda c$.

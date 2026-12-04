@@ -79,6 +79,7 @@ class Lst:
 
 
 DOUBLING_TWIN_CASES = 2  # halved parameters of the twin prime power difference set and its complement: not in the table
+PLAIN_COUNTS_TSV = nb.PROBLEM / "experiments" / "E39" / "counts.tsv"  # integer counts on the plain contraction, per case
 LIST_MACRO = {Lst.C112: "sevenFortyNine", Lst.THEOREM_A: "theoremA", Lst.TWINS: "twins"}
 C112_GROUP, C112_ORDER = [7, 49], 196
 TWINS_PARAMS = (243, 177, 96)
@@ -491,6 +492,13 @@ def main() -> None:
     assert doubling_status["absent"] == DOUBLING_TWIN_CASES, doubling_status  # the text names them: (99,49,24), (99,50,25)
     out += [m("doublingCases", f(len(doubling))), m("doublingHalvedExists", f(doubling_status[EXISTS])),
             m("doublingHalvedOpen", f(doubling_status[OPEN]))]
+    # --- E39 (audit row 2.1), integer counts on the plain contraction: it ran in table order until it stalled, so it
+    # covers every case not settled here of order below the smallest it did not reach
+    plain = {r["id"]: r["verdict"] for r in read_tsv(PLAIN_COUNTS_TSV)}
+    assert all(verdict == OPEN for verdict in plain.values()), "E39: integer counts on the plain contraction exclude a case"
+    plain_bound = min(parse(k)[0] for i, k in open_now if i not in plain)
+    out += [m("plainCountsCases", f(sum(parse(k)[0] < plain_bound for _, k in open_now))),
+            m("plainCountsBound", str(plain_bound))]
     out += [m("oneMinusNotSettled", f(sum(one_minus(k) for _, k in open_now))),
             m("oneMinusOpen", f(sum(one_minus(k) for _, k in union))),
             m("openSamePrime", f(sum(same_prime(k) for _, k in open_now))),
