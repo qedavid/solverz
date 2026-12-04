@@ -31,7 +31,8 @@ Status: `[ ]` open · `[~]` running · `[x]` done (with the commit).
    sets in Section 10.6), which remove a dagger and a "not formalized".
 
 ## Phase B: audit, wave 1 (`drafts/audit-plan.md`)
-6. [~] Started 20:41 (the user's go): F2 Sec 7 (R138, done), F5 Sec 9 (R139), O1 Sec 2+3 (R140); F1 Sec 4 (R141,
+6. [~] Done 2026-12-04: F1 (R141), F2 (R138), F3 (R142), F4 (R143), F5 (R139), O1 (R140); fixes applied by an agent
+   (R144 on R140's lead). After the reset (01:50): F6, F7. Was: Started 20:41 (the user's go): F2 Sec 7 (R138, done), F5 Sec 9 (R139), O1 Sec 2+3 (R140); F1 Sec 4 (R141,
    since 20:58). Next: F3 Sec 8, F4 Sec 5+6, F6 and F7 App A. The follow-up tag p2-baseline-6 (Z119, row 2.1) since 20:58. Was: F1 Sec 4, F2 Sec 7, F3 Sec 8, F4 Sec 5+6, F5 Sec 9, F6 and F7 App A (Fable, in this order, two at once);
    O1 Sec 2+3 (Opus xhigh). Each a Review from R137, ranked findings, edits nothing.
 7. [ ] The findings with **you**, part by part; the researcher applies what is agreed.

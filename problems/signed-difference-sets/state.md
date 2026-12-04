@@ -7,8 +7,9 @@ Until 2026-12-04 this file also held the history since 2026-11-09; it is in git:
 **Next step.** Phase A: round 2 of the clean pass, the two checks, round 3 (the stale records), the new baseline,
 the v1.0 data release; then the audit's wave 1 (`papers/P2/drafts/audit-plan.md`).
 **Running** (2026-12-04 night): the audit-fix agent (R138-R142 clear fixes, log `papers/P2/drafts/audit1-fixes-log.md`),
-the Lean agent for four statement gaps, refuter R144 (N29069, Prop 3.6(b)), audit F4 (Sections 5+6, R143).
-**No new agents until the usage window resets (2026-12-05 01:50; the user, 21:22).** Then: F6, F7 (App A).
+the Lean agent for four statement gaps, (R144 and R143 finished).
+**No new agents until the usage window resets (2026-12-05 01:50; the user, 21:22).** Then: F6, F7 (App A); the
+N29069 Lean row (the step m | v; Johnson credited). Done tonight: audits R138-R143, refuter R144.
 Finished this evening: the baseline agent (Z111-Z115, the census class
 "compiled here", the root with 107 more modules, three root builds `--wfail`, axioms clean, 24 candidates in
 `papers/P2/drafts/baseline-candidates.md`, the previewed numbers, the tag patch `scratch/baseline5/tagtime/`, the
