@@ -140,3 +140,6 @@ with the user's read, refuter, release.
   if it survives, part (b), an AJMP Result with a dagger, and N29069 to "settled by published work".
 - Arasu-Xiang 1995 credited "as quoted in Arasu-Seberry, Thm. 12" (on the fetch list); Proposition 9.10 stays,
   with a sentence that its only instance is (243,121,40) by AJMP Thm 1.1.
+- R144 SURVIVES: Proposition 3.6 gets v >= 2, part (b) (n = 3 mod 4 gives a skew set, lambda = -1) and the AJMP
+  classification as a Result with a dagger (given to the fix agent). N29069: a small Lean row after the usage reset
+  (the step m | v), then to the user as a Solution credited to Johnson (v1.0, 2026-11-25) as first public record.

@@ -1,0 +1,44 @@
+rows with a prime p || n, p | v, by (status, v = p or not):
+   ('exists', 'v = p') 44
+   ('none', 'v > p') 7186
+   ('open', 'v > p') 34
+rows of these with v > p that are not 'none': 34
+   ('N4034', 'SDS(133,100,23,[133])', 'open', [7])
+   ('N5629', 'SDS(155,99,19,[155])', 'open', [5])
+   ('N8415', 'SDS(189,65,2,[3,3,21])', 'open', [7])
+   ('N8416', 'SDS(189,65,2,[3,63])', 'open', [7])
+   ('N8421', 'SDS(189,72,9,[3,3,21])', 'open', [7])
+   ('N8422', 'SDS(189,72,9,[3,63])', 'open', [7])
+   ('N8481', 'SDS(189,128,16,[3,3,21])', 'open', [7])
+   ('N8482', 'SDS(189,128,16,[3,63])', 'open', [7])
+   ('N10739', 'SDS(209,113,14,[209])', 'open', [11])
+   ('N11615', 'SDS(217,144,32,[217])', 'open', [7])
+   ('N33330', 'SDS(351,121,4,[3,3,39])', 'open', [13])
+   ('N33331', 'SDS(351,121,4,[3,117])', 'open', [13])
+   ('N33405', 'SDS(351,186,69,[3,3,39])', 'open', [13])
+   ('N33406', 'SDS(351,186,69,[3,117])', 'open', [13])
+   ('N33705', 'SDS(351,326,1,[3,3,39])', 'open', [13])
+   ('N36046', 'SDS(363,182,89,[363])', 'open', [3])
+   ('N36068', 'SDS(363,197,86,[363])', 'open', [3])
+   ('N36076', 'SDS(363,206,95,[363])', 'open', [3])
+   ('N36163', 'SDS(363,281,80,[11,33])', 'open', [3])
+   ('N36164', 'SDS(363,281,80,[363])', 'open', [3])
+   ('N36197', 'SDS(363,302,101,[11,33])', 'open', [3])
+   ('N36198', 'SDS(363,302,101,[363])', 'open', [3])
+   ('N36246', 'SDS(363,326,35,[363])', 'open', [3])
+   ('N41317', 'SDS(385,100,1,[385])', 'open', [11])
+   ('N41355', 'SDS(385,201,25,[385])', 'open', [11])
+   ('N41435', 'SDS(385,345,70,[385])', 'open', [11])
+   ('N44082', 'SDS(399,208,96,[399])', 'open', [7])
+   ('N44088', 'SDS(399,215,103,[399])', 'open', [7])
+   ('N44160', 'SDS(399,321,20,[399])', 'open', [7])
+   ('N44202', 'SDS(399,377,76,[399])', 'open', [7])
+rows with n = p an odd prime, p | v, v > p (all are excluded by p < 2n/p of 4ndrxxs):
+   ('none', 'Thm 6.7 applies', 'Cor 5.7 applies') 76
+   ('none', 'Thm 6.7 does not apply', 'Cor 5.7 applies') 30
+   ('none', 'Thm 6.7 does not apply', 'Cor 5.7 does not') 24
+rows whose evidence names the inertia descent:
+   ('n = p', 'Cor 5.7 applies too') 45
+   ('n not prime (used after a division)', 'N44080') 1
+   ('n not prime (used after a division)', 'N44099') 1
+parameter sets with n = p, v = p w <= 2000, an odd prime e | w, outside Corollary 5.7: 0 ; all have w = p - 1: True []

@@ -1,0 +1,434 @@
+===== PAGE 23 =====
+  1 5 Primes dividing n exactly once
+  2 The congruences of Section 4 come from a prime p with p2 | n and give no condition
+  3 at a prime that divides n exactly once, written p  n. Two classical tools remain: the
+  4 vanishing of character values in characteristic p (Corollary 5.2) and, for p = 2, Wilbrink's
+  5 theorem (Theorem 5.3). The new result of this section, Theorem 5.6, treats a prime
+  6 p  n that divides v, where McFarland's theorem does not apply: it gives congruences
+  7 modulo p between the restrictions of D to the cosets of the subgroup of index p. Its
+  8 consequences are the nonexistence of signed difference sets with p  n in groups of order
+  9 pw with 3  w  p - 2 (Corollary 5.7), congruences for the number of nonzero coefficients
+ 10 of D on each coset (Corollary 5.9), and a multiplier theorem at the prime p (Theorem 5.10).
+ 11 5.1 Vanishing modulo p and Wilbrink's theorem
+ 12 For  a  field  F,  a  homomorphism  :  G    F�  and  A    Z[G]  let  (A)  =         A(x)(x).
+ 13                                                                                  x
+ 14 Result 5.1 ([71, �6.3, p. 160]; cf. [53, �4.2]). Let D be a difference set in G, let p be a
+ 15 prime dividing n, and let  be a nontrivial character of G into a field of characteristic p.
+ 16 Then at least one of (D) and (D(-1)) is 0.
+ 17 Corollary 5.2. Let D be a signed difference set in G, p a prime dividing n, F a field of
+ 18 characteristic p, and  : G  F� a homomorphism with (G) = 0. Then
+ 19                       (D) (D(-1)) = 0 in F.
+ 20 Proof. As in [71], apply  to DD(-1) = n + G.
+ 21     Every  = 1 has (G) = 0, so one of (D) and (D(-1)) = -1(D) vanishes, and
+ 22 each alternative is a system of linear congruences modulo p on the coefficients of D. The
+ 23 proofs below decide between the two through complex characters.
+ 24 Lifting characters. Let p be a prime, H a finite abelian group with p  |H| and e =
+ 25 exp H, let p be a prime ideal of Z[e] above p, and let F = Z[e]/p. Every homomorphism
+ 26  : H  F� is the reduction modulo p of exactly one complex character  of H, and for
+ 27 A  Z[H]
+ 28                       (A) = (A) + p, (A(-1)) = (A) + p.                                       (5.1)
+ 29 Fourier inversion holds over F: two elements of F[H] are equal if all  agree on them.
+ 30 Since p is unramified in Q(e), an integer in p2 is divisible by p2.
+ 31 Theorem 5.3 (Wilbrink [84], Arasu [3]; for difference sets). Let D be a signed difference
+ 32 set with parameters (v, k, ) in G such that v is odd, n  2 (mod 4), gcd(v, n) = 1 and
+ 33 2  M (n, exp G). Then k = (v - 1)/2 or k = (v + 1)/2.
+ 34     The proof of [71, Prop. 6.3.6] for difference sets applies, with a translate D(2) = D from
+ 35 Corollary 2.11; for n  2 (mod 4) the theorem is Arasu's [3], and Wilbrink [84] treated
+ 36                                             23
+===== PAGE 24 =====
+  1 planar difference sets. The proof uses the coefficients of D only through D(x)2  D(x)
+  2 (mod 2), which holds for coefficients in {0, �1}, and it gives
+  3                                      D + D(-1)  G - 1 (mod 2).
+  4 So for every g = 0 exactly one of D(g) and D(-g) is nonzero, and k = (v - 1)/2 if
+  5 D(0) = 0 and k = (v + 1)/2 otherwise.
+  6 Remark 5.4. The same proof applies to the contraction a of D to a quotient H of odd
+  7 order prime to n, with n  2 (mod 4), if some translate of a is fixed by 2, as Corollary 2.12
+  8 gives for 2  M (n, exp H). For this translate a(g) + a(-g) is odd for every g = 0, so the
+  9 number  of odd coset sums is (|H| � 1)/2. With c = v/|H| it satisfies
+ 10             k,   k (mod 2),   n + c,   n + c (mod 4).
+ 11 5.2 The slice congruences and their consequences
+ 12 Let D be a signed difference set and p a prime with p  n and p | v. Then p2  v: otherwise
+ 13 p divides s2 = n + v, hence p2 | s2 and p2 | n. So G = Zp � V with p  |V |, and we
+ 14 compare the restrictions of D to the cosets of V .
+ 15 Definition 5.5. Let p be a prime, V a finite abelian group and a  Z[Zp � V ]. For i  Zp
+ 16 the slice ai of a is the element                      
+ 17                                                 ai = a(i, y) [y]
+ 18                                                           yV
+ 19 of  Z[V  ],  and  zi  =         ai(y)  is  its  coefficient   sum.
+ 20                              y
+ 21 Theorem 5.6 (slice congruences). Let p be a prime, V a finite abelian group with p  |V |,
+ 22 and G = Zp � V . Let a  Z[G] satisfy aa(-1) = n + �G for integers n and � with p  n.
+ 23 Then, for all i, j  Zp,
+ 24                                            |V | aia(j-1)  zizj V (mod p),                                            (5.2)
+ 25 that is,
+ 26                                                                                   for all g  V.
+ 27                       |V | ai(y + g) aj(y)  zizj (mod p)
+ 28                             yV
+ 29 More generally, (5.2) holds with ai(pf ) in place of ai, for every integer f  0.
+ 30 Proof. Let F and p be as in Section 5.1 for H = V , let  : V  F� be a nontrivial
+ 31 character, and put Aj = (aj) and Bj = (a(j-1)) for j  Zp. The ring homomorphism
+ 32 Z[G]         F[Zp]    with  [(i, y)]       (y)[i]      maps   a  to  A  =         Aj  [j],  a(-1)  to  B~  =         Bj  [-j  ]
+ 33                                                                                j                                  j
+ 34 and G to (V ) Zp = 0. Since p | n, the equation aa(-1) = n + �G becomes
+ 35                                                 AB~ = 0 in F[Zp].                                                    (5.3)
+ 36     The p-th power map is additive on F[Zp] and takes every [j] to [0], so
+ 37                                                 B~  p     (         )p
+ 38                                                                  Bj
+ 39                                                        =                [0].
+ 40                                                              j
+ 41                                                              24
+===== PAGE 25 =====
+  1 Multiplying (5.3) by B~ p-1 gives (j Bj)pA = 0.                                  Hence       A  =   0  if          Bj  = 0, and by
+  2                                                                                                                 j
+  3 symmetry        B~  =     0  if         Aj    =  0.
+  4                                      j                                    
+  5        The  two     sums     do      not   both    vanish.    Let  b  =       j  aj  be  the  contraction          of  a   to  V,  and  
+  6 the complex character of V with reduction . Then bb(-1) = n + �pV , so (b)(b) = n,
+  7 and    by   (5.1)     the    sums              Aj  =  (b)     and         Bj     =   (b(-1))    are    the    classes      of  (b)  and
+  8                                             j                          j
+  9 (b). If both vanished, n would lie in p2, and p2 | n, which is excluded. So
+ 10                                  AiBj = 0 for all i, j  Zp and every  = 1.                                                         (5.4)
+ 11        Now   fix  i,  j   and    f        0.   In  characteristic     p   we  have   (a(ipf ))  =             ai  (x)  (x)pf   =    Api f ,
+ 12                                                                                                            x
+ 13 so every  = 1 takes the value Aipf Bj = 0 on a(ipf )a(j-1), and the trivial character takes
+ 14 the value zizj. Fourier inversion over F gives, for every g  V ,
+ 15                 |V |  ai(pf )(y + g) aj(y) = zizj +  Aipf Bj (g)-1 = zizj                                          in F.
+ 16                       yV                                              =1
+ 17 Both sides are classes of integers, so this is (5.2) for ai(pf ).
+ 18     The same proof gives the congruences for coefficients in Z[h] with p  h: if a a(-1) =
+ 19 n+�G, where the bar is complex conjugation of the coefficients, then |V | ai aj(-1)  zizj V
+ 20 modulo every prime ideal of Z[h|V |] above p (not formalized).
+ 21     For difference sets the decomposition of the characters at a prime dividing n exactly
+ 22 once is in Leung, Ma and Schmidt [56] and in Leung and Schmidt [57, Thm. 4.1]; see
+ 23 also [71, Prop. 6.3.6]. For signed difference sets the case i = j, f = 0 of Theorem 5.6 is
+ 24 also in [1].
+ 25 Corollary 5.7 (large primes). Let p be a prime and G an abelian group of order pw
+ 26 with p  w, w  3 and w + 2  p. Then G has no signed difference set with parameters
+ 27 (pw, k, ) such that p  n.
+ 28 Proof. Let D be such a set, and write G = Zp � V with |V | = w. For j  Zp let
+ 29                                                                                          g  V,
+ 30                                           cj(g) = Dj(y + g) Dj(y),
+ 31                                                          yV
+ 32 be the coefficients of DjDj(-1), so that j = cj(0) is the number of nonzero coefficients
+ 33 of Dj. Theorem 5.6 with i = j gives w cj(g)  zj2  wj (mod p), hence cj(g)  j
+ 34 (mod p). Since |cj(g)|  j  w < p - 1,
+ 35                                  cj(g)  {j, j - p} for all j  Zp and g  V.                                                         (5.5)
+ 36 The    sum            cj  (g)    is  the    coefficient  of   [(0, g)]    in     DD(-1),      which     is        for  g   =   0,  while
+ 37                  j
+ 38     j  j  =  k  =     .   So     cj (g0 )   =  j     -p  for  some    j  and     some    g0  =  0;  we  fix     this   j.
+ 39        Let P be the group of periods of Dj, which consists of the g  V with cj(g) = j.
+ 40 Since Dj is constant on the cosets of P , the order of P divides j and every cj(g). So
+ 41                                                                    25
+===== PAGE 26 =====
+  1 |P | divides p and w, and P = 0. By (5.5), cj(g) = j - p for every g = 0, that is,
+  2 DjDj(-1) = p + (j - p) V . Comparing the coefficient sums gives
+  3                        zj2 = wj - (w - 1)p  w2 - (w - 1)(w + 2) = 2 - w < 0,
+  4 a contradiction.
+  5     The bound p < w for every w > 1, which contains Corollary 5.7 and the cases w = 2
+  6 and w = p - 1, is in [1], together with p < 2n/p.
+  7 Example 5.8. There is no signed difference set with parameters (77, 45, 1) in Z77: here
+  8 n = 44 = 4 � 11, so Corollary 5.7 applies with p = 11 and w = 7.
+  9 Corollary 5.9 (slice weights). Let p be a prime, V a finite abelian group of order w with
+ 10 p  w, and D a signed difference set in Zp � V with p  n. For j  Zp let j be the weight
+ 11 of  the  slice   Dj ,   the  number     of     its  nonzero   coefficients.      Then  k   =         j   ,  and  for  every        j
+ 12                                                                                                   j
+ 13                      |zj|  j  w, j  zj (mod 2), wj  zj2 (mod p).
+ 14 If p is odd, the two congruences determine j modulo 2p from |zj|.
+ 15 Proof. The coefficient of [0] in DjDj(-1) is j, so Theorem 5.6 with i = j gives the con-
+ 16 gruence modulo p. The other statements hold because D(x)2 = |D(x)|  D(x) (mod 2).
+ 17 If p is odd, then j is determined modulo p by zj2, as p  w, and modulo 2 by |zj|.
+ 18 Theorem 5.10 (a multiplier theorem for p  n). Let p be a prime, V a finite abelian
+ 19 group with p  |V |, and G = Zp � V . Let a  Z[G] satisfy aa(-1) = n + �G for integers n
+ 20 and � with p  n and gcd(n, |V |) = 1. Let t be an integer prime to |G| such that
+ 21     t  1 (mod p),                t  pf (mod exp V ) for some f  0,                                t  M (n/p, exp G).
+ 22                                                                                                                        (5.6)
+ 23 (a) The integer t is a multiplier of a.
+ 24 (b) If the coefficient sum of a is prime to |V |, then there is a c  V such that the
+ 25      translate a = [(0, c)] a is fixed by every t that satisfies (5.6); every slice of a then
+ 26      satisfies aj(t) = aj .
+ 27 Proof. (a) Let W = a(t)a(-1) - �G, as in (2.6). Since t(j, y) = (j, pf y) for all (j, y)  G,
+ 28 the  slices   of  a(t)  are  the      elements      a(jpf ),  and  the  slice  of  a(t)a(-1)  at  i  is         a(jp+fi)aj(-1).  By
+ 29                                                                                                              j
+ 30 Theorem 5.6,
+ 31                      a(jp+fi)a(j-1)     (             )
+ 32                                                zj+izj V
+ 33          |V   |                                               = (n i,0 + �|V |) V       �|V | V             (mod p),
+ 34                   j                         j
+ 35 where    the  equality       is  the  equation      zz(-1)    =  n + �|V  |  Zp  for  the  contraction      z   =         zj [j ]  of
+ 36                                                                                                                        j
+ 37 a to Zp. As p  |V |, every coefficient of a(t)a(-1) is congruent to � modulo p, so p divides
+ 38 W.
+ 39                                                                  26
+===== PAGE 27 =====
+  1 Let q = p be a prime with qm  n, m  1. Then q  |G| and t  qfq (mod exp G), so
+  2 qm divides W as in the proof of Result 2.10; see [38, Thm. 5.1]. Hence n divides W . Since
+  3 W W (-1) = n2, the element W /n of Z[G] satisfies (W /n)(W /n)(-1) = 1, so W /n = �[g]
+  4 for some g  G, and the sign is + because the coefficient sum of W is n. Thus W = n[g],
+  5 and a(t) = [g] a.
+  6 (b) As in the proof of Corollary 2.11, exactly one translate a = [(0, c)] a with c  V
+  7 has a contraction  b to  V  with         b(y)  y  =  0.  Let t satisfy (5.6), so that a(t) = [(g1, g2)] a
+  8                                       y
+  9 by (a). Contracting to V gives b(t) = [g2] b, hence g2 = 0 as in that proof. Contracting
+ 10 to Zp gives z = [g1] z for the contraction z of a, because t  1 (mod p). If g1 = 0,
+ 11 then z is constant and zz(-1) is a multiple of Zp, so n = 0, which is excluded. Hence
+ 12 a(t) = a.
+ 13     The proof uses no nonnegativity, so Theorem 5.10 applies to signed difference sets and
+ 14 to their contractions alike. Miller's multiplier theorem for difference sets [67, Thm. 7] also
+ 15 allows primes dividing gcd(v, n), for a divisor n1 of n with n1/ gcd(n1, v) >  or under
+ 16 a coprimality condition of McFarland's type; Theorem 5.10 needs neither, but it needs
+ 17 t  1 (mod p). Compare also Theorem 7.11. A multiplier theorem for signed difference
+ 18 sets with p  n under conditions of the form (5.6) is also in [1].
+ 19 Example 5.11. There is no signed difference set with parameters (69, 64, 25) in Z69,
+ 20 which we write as Z3 � Z23. Here n = 39 = 3 � 13 and gcd(v, n) = 3, so Corollary 2.11
+ 21 does not apply. For p = 3 and t = 4 we have
+ 22            t  1 (mod 3), t  33 (mod 23), t  135 (mod 69),
+ 23 and s = 42 is prime to 23. By Theorem 5.10 some translate of D has every slice fixed by
+ 24 y  4y on Z23, whose orbits are {0}, the squares and the non-squares. So every slice has
+ 25 a weight   {0, 1, 11, 12, 22, 23}, and the congruence 23  z2 (mod 3) of Corollary 5.9
+ 26 leaves   {0, 11, 12, 23}. Three such weights do not add up to k = 64: the two largest
+ 27 sums are 69 and 58.
+ 28     A further criterion for a prime p | n, which decides between the two alternatives of
+ 29 Corollary 5.2 on a quotient by a search, is in Appendix A.
+ 30 6 Field descent
+ 31 Schmidt's field descent bounds n through the cyclotomic field generated by a character
+ 32 value of a contraction to a cyclic quotient. It uses only character values, so it applies
+ 33 to signed difference sets. New in this section are a form of the bound for a quotient
+ 34 Zu with gcd(u, n) = 1, in which McFarland's multipliers take the place of the descent
+ 35 (Theorem 6.4), and the nonexistence, for odd primes p = e, of an element f of Z[Zpe]
+ 36 with f f (-1) = p + � Zpe (Theorem 6.7).
+ 37                                                      27
+===== PAGE 28 =====
+  1 6.1 The field descent bound
+  2 Let a be the contraction of a signed difference set with n > 0 to a cyclic quotient Zu,
+  3 and  a character of Zu of order u. Write u = e2i/u, and for t prime to u let t be the
+  4 automorphism of Q(u) with u   ut , so that t((a)) = (a(t)). If t fixes every prime
+  5 ideal above n, then (a) and (a(t)) generate the same ideal, and their quotient is a root
+  6 of unity by Result 4.4. Schmidt's field descent derives from this that (a) lies, up to a
+  7 root of unity, in a subfield Q(F ), which bounds n.
+  8 Result 6.1 (the F -bound; Schmidt [75, Thms. 2.2.8, 2.3.2]; see [78, Result 2.12]). Let
+  9 X  Z[u] be of the form
+ 10                                                            u-1
+ 11                                                  X =  ai ui
+ 12                                                        i=0
+ 13 with |ai|  C for some constant C, and assume that n = XX is an integer. Then
+ 14                                                n  C2 F (u, n)2
+ 15                                                                 ,
+ 16                                                   (F (u, n))
+ 17 where, for integers u, n > 1, F (u, n) is the divisor of u defined in [78, Definition 2.10].
+ 18     For a contraction a to Zu with fibres of size c and a character  of order u, the value
+ 19 X = (a) has this form with C = c, by Result 2.5. The descent yields the bound through
+ 20 the following lemma.
+ 21 Lemma 6.2. Let u = F d > 1 with positive integers F and d, and let Y  Z[Zu] satisfy
+ 22 Y Y (-1) = n + � Zu for integers n and �, and |Y (h)|  c for all h. If (Y (t)) = (Y ) for
+ 23 every character  of order u and every t = 1 + F j with 0  j < d, then
+ 24                                                (u) n  u F c2.                                        (6.1)
+ 25 Proof. Let  be a character of order u. For h  Zu the value (F h) is a d-th root of
+ 26 unity, and it is 1 only if F h = 0. For t = 1 + F j the hypothesis says that (Y ) =
+ 27        Y  (h)  (h)  (F h)j,  and      the  mean  over  0    j   <  d  is
+ 28     h
+ 29                                                                    S = {h  Zu : F h = 0},
+ 30                     (Y ) = Y (h) (h) = (YS),
+ 31                                     hS
+ 32 where YS       =          Y  (h) [h]  is  the  restriction  of  Y   to the subgroup S  of order F .  Since
+ 33                       hS
+ 34 u > 1, we have |(Y )|2 = n for the (u) characters of order u. Summing over all characters
+ 35  of Zu gives
+ 36                              (u) n   |(YS)|2 = u  Y (h)2  u F c2.
+ 37                                                                 hS
+ 38     We use the descent in the following form, which lists its steps. There F and u have
+ 39 the same prime divisors, so u/(u) = F /(F ), and (6.1) is the bound of Result 6.1 with
+ 40 C = c and with F in place of F (u, n).
+ 41                                                        28
+===== PAGE 29 =====
+  1 Corollary 6.3 (the form we use). Let a be the contraction of a signed difference set with
+  2 n > 0 to Zu, u > 1, with fibres of size c. Let u = d0, d1, . . . , dr = F be integers with
+  3 di+1 = di/pi for primes pi such that, for 0  i < r,
+  4   (a) pi2 | di, and 8 | di if pi = 2;
+  5   (b) every prime divisor of u divides di+1;
+  6   (c) for every prime q | n some integer t prime to u with t  1 + di+1 (mod di) lies in
+  7        the decomposition group of q modulo u.
+  8 Then (u) n  u F c2.
+  9 Proof. The argument is that of [75, Thm. 2.2.8], one step for each i. If uj(a)  Q(di)
+ 10 for a character  of order u and some j, then (a), (c) and Result 4.4 give a j with
+ 11 uj(a)  Q(di+1). After r steps a translate Y of a has its values at the characters of
+ 12 order u in Q(F ), and by (b) Lemma 6.2 applies to Y , with � = c.
+ 13     For pi = 2 the step needs 8 | di. For u = d0 = 4, d1 = 2 and n = 2, condition (c) holds
+ 14 with t = 3, and 3 fixes the prime ideal (1 + 4) above 2. But 3(1 + 4) = 43(1 + 4), and
+ 15 no root of unity times 1 + 4 lies in Q(2) = Q.
+ 16     When gcd(u, n) = 1, the descent can be replaced by multipliers of the coset sums.
+ 17 Theorem 6.4 (unramified descent). Let D be a signed difference set in G with n = 0,
+ 18 and let Zu be a quotient of G with u > 1, fibres of size c and gcd(u, n) = 1. Let u = F d
+ 19 with positive integers F and d such that every t = 1 + F j with 0  j < d is prime to u
+ 20 and lies in M (n, u). Then (u) n  u F c2.
+ 21 Proof. By Corollary 2.12, some translate Y of the contraction of D to Zu is fixed by every
+ 22 t = 1 + F j with 0  j < d. By Result 2.5, Y Y (-1) = n + c Zu and |Y (h)|  c for all h.
+ 23 So Lemma 6.2 applies to Y .
+ 24     For gcd(u, n) = 1 the theorem applies with every F that Corollary 6.3 admits, because
+ 25 (c) puts every t  1 (mod di) in M (n, u), by induction on i. It needs no condition on
+ 26 the steps: one translate is fixed by all multipliers at once, so no root of unity has to be
+ 27 removed.
+ 28 Example 6.5. There is no signed difference set with parameters (200, 139, 18) in Z2 �
+ 29 Z100. Here n = 121, and the quotient Z100 has c = 2. Since 11j  1 + 10j (mod 100),
+ 30 Theorem 6.4 applies with F = 10, but (100) n = 4840 exceeds uF c2 = 4000. Result 6.1
+ 31 does not exclude the case: F (100, 121) = 20, and it gives n  200.
+ 32 6.2 Quotients of prime order and the case n = p
+ 33 On a quotient of prime order p the descent also applies when p divides n.
+ 34                                                        29
+===== PAGE 30 =====
+  1 Result 6.6 (see Arasu and Ma [14, Lemma 1]; [57, Result 2.5]). Let p be an odd prime
+  2 and a the contraction of a signed difference set with n > 0 to Zp. Let t  1 (mod p) be
+  3 an integer of odd order modulo p such that every prime q | n with q = p satisfies t  qf
+  4 (mod p) for some f  0. Then some translate of a is fixed by t.
+  5     On a quotient Zpe the same descent decides the case n = p.
+  6 Theorem 6.7 (the inertia theorem). Let p = e be odd primes. Then no element f of
+  7 Z[Zpe] satisfies
+  8                   f f (-1) = p + � Zpe
+  9 for an integer �. In particular, a group with a quotient Zpe has no signed difference set
+ 10 with n = p.
+ 11 Proof. Let u = pe, suppose that f  Z[Zu] satisfies f f (-1) = p + � Zu, and let s be the
+ 12 coefficient sum of f . For z  Zu let z be the character x   uzx, so that |z(f )|2 = p for
+ 13 z = 0. Choose an integer t with t  1 (mod e) that is a primitive root modulo p. Then
+ 14 t lies in the inertia group of every prime ideal above p, so it fixes the ideal generated by
+ 15 1(f ), and t(1(f )) = t(f ). By Result 4.4, t(f ) =  uy 1(f ) with  = �1 and y  Zu.
+ 16 Replacing f by [g]f replaces y by y + (t - 1)g, and the elements (t - 1)g are the multiples
+ 17 of e; so we may assume that p | y. Applying z gives
+ 18                   zt(f ) =  uzy z(f ) for all z  Z�u .           (6.2)
+ 19     Let a  Z[Ze] and b  Z[Zp] be the contractions of f , and write a(x) and b(x) for their
+ 20 coefficients at the images of x  Zu. In the Fourier inversion formula for f the z divisible
+ 21 by p contribute e a(x), those divisible by e contribute p b(x), and z = 0 is counted in both.
+ 22 So  u f (x) = U (x) + e a(x) + p b(x) - s, U (x) =  z(f ) u-zx.
+ 23                                                                  (6.3)
+ 24                                             zZ�u
+ 25 Moreover, aa(-1) = p + �p Ze and bb(-1) = p + �e Zp.
+ 26     Case 1: (, y) = (1, 0). Put z = uzy. Since ty = y and tp-1  1 (mod u), iterat-
+ 27 ing (6.2) gives ztm(f ) = zmz(f ) and zp-1 = 1, while z = 1 because e is odd. Let
+ 28 x  Zu with p | x, so that tx = x. The units ztm with 0  m < p - 1 contribute
+ 29                                        p-2
+ 30                   z(f ) u-zx  zm = 0
+ 31                                       m=0
+ 32 to U (x), so U (x) = 0. As b(x) = b(0), equation (6.3) becomes
+ 33                   pe f (x) = e a(x) + ,  = p b(0) - s,
+ 34 for every x with p | x, and every class modulo e contains such an x. Hence e | , and
+ 35 a(h)  -/e (mod p) for all h  Ze. For g = 0 in Ze the coefficient of [g] in aa(-1) is �p,
+ 36                   30
+===== PAGE 31 =====
+  1 and it is congruent to e(/e)2 modulo p; so p divides /e and every coefficient of a. Write
+  2 a = pa. The coefficients of [0] and [1] in aa(-1) differ by p, that is,
+  3                            p2(          a(h)2           a(h)     a(h       )
+  4                                                                          1)
+  5                                                -                      +       =  p,
+  6                                      h              h
+  7 which is impossible.
+  8      Case 2: (, y) = (1, 0). By (6.2), U (tx) = U (x) for all x, and a(tx) = a(x) because
+  9 t  1 (mod e). Subtracting (6.3) at x from (6.3) at tx gives b(tx)-b(x) = e (f (tx)-f (x)),
+ 10 so
+ 11                                   e | b(j) - b(j) for all j  Zp,                              (6.4)
+ 12 where  is the class of t modulo p.
+ 13     We apply the descent once more, to b. Every nontrivial character  of Zp has |(b)|2 =
+ 14 p, and the automorphism p  p fixes the prime ideal above p in Q(p). As for (6.2),
+ 15 there are a translate b = [g] b and a sign  with (b()) = (b) for every nontrivial .
+ 16 Let R = p b - s Zp. Its coefficient sum is 0, so R() = R by Fourier inversion, and
+ 17            R(j) = R(j) for all j,                                         R(j)2 = p2(p - 1),
+ 18                                                    R(j) = 0,
+ 19                                                                            j
+ 20                                                  j
+ 21 the  last  because         b(j)2  =  p  +  �e  and  s2  =  p  +  �pe.
+ 22                         j
+ 23      If  = 1, then R takes one value r on Zp \ {0}, and R(0) = -(p - 1)r; the sum of
+ 24 the squares gives r2 = p, which is impossible. If  = -1, then R(0) = 0 and R(m) =
+ 25 (-1)mR(1), so R(1) = �p. Then b takes the value s/p once and each of the values s/p � 1
+ 26 at (p - 1)/2 points, and so does its translate b. So b is not constant on Zp \ {0}, and
+ 27 b(j) - b(j) is �1 or �2 for some j. By (6.4), e divides 1 or 2, a contradiction.
+ 28 Example 6.8. There is no signed difference set with parameters (55, 13, 2) in Z55: here
+ 29 n = 11, and Theorem 6.7 applies with p = 11 and e = 5.
+ 30     For a difference set, nonexistence at n = p is Lander's conjecture at prime order,
+ 31 which the decomposition theorems of Leung and Schmidt reach; see [57, Thms. A, B]
+ 32 and Remark A.20. Their theorems apply to every element of Z[G] with |(D)|2 = n at
+ 33 the characters of full order on a cyclic direct factor, so to signed difference sets and their
+ 34 contractions. Theorem 6.7 is the nonexistence that their decomposition gives for n = p
+ 35 on Zpe, proved here for every element of Z[Zpe].
+ 36     Further criteria of this kind are in Appendix A, and Baumert's method (Appendix B)
+ 37 applies the descent of Result 6.6 on every quotient of a cyclic group.
+ 38 7 Multipliers
+ 39 McFarland's theorem (Result 2.10) holds for signed difference sets because its proof uses
+ 40 only the character values of the element W of (2.6). The First and Second Multiplier
+ 41 Theorems use in addition that D(t)D(-1)  0, and their analogues for signed difference sets
+ 42                                                        31
+===== PAGE 32 =====
+  1 do not hold, nor do those of the multiplier conjecture and of two of Johnsen's conditions
+  2 on the multiplier -1, as explicit sets show. Multiplier theorems with a size condition hold
+  3 again when the nonnegative element G - D takes the place of D, and counting over the
+  4 orbits of multipliers bounds n.
+  5 7.1 Results that carry over
+  6 The following theorem contains the earlier multiplier theorems for difference sets. It asks
+  7 the congruences of McFarland's theorem only for the primes of a divisor n1 of n, and none
+  8 at a self-conjugate prime.
+  9 Result 7.1 (Gordon and Schmidt [39, Thm. 3.1]). Let D be a difference set with param-
+ 10 eters (v, k, ) in an abelian group G, let n1 be a divisor of n, and let t be an integer prime
+ 11 to v such that every prime divisor p of n1 satisfies t  pf (mod exp G) for some positive
+ 12 integer f , or is self-conjugate modulo exp G. If
+ 13 n1          >  or      (      ( n  gcd(v,  n1) ,   k  gcd(v,  n1) ))  =  1,
+ 14                    gcd v,  M
+ 15 gcd(v, n1)                         n1                 n1
+ 16 then t is a multiplier of D. Here M (m, b) is the function defined in [39, �2.3], and
+ 17 M (1, b) = 1 for all b.
+ 18     For gcd(v, n1) = 1 and without self-conjugate primes, the second alternative is the
+ 19 theorem of Leung, Ma and Schmidt [56, Thm. 1.4]. For n1 = n prime to v it holds
+ 20 trivially.
+ 21     Its proof first shows that N = n1/ gcd(v, n1) divides W , using only the character
+ 22 values of D, and then that W /N is a multiple of a group element, which under both
+ 23 alternatives uses D(t)D(-1)  0. The first step carries over to signed difference sets and
+ 24 to their contractions. If n1 = n is prime to the order of the group, nothing else is needed.
+ 25 Corollary 7.2 (self-conjugate primes). Let a be the contraction of a signed difference set
+ 26 D to a quotient H of G, with n = 0 and gcd(|H|, n) = 1. Then some translate of a is
+ 27 fixed by every integer t prime to |H| such that every prime divisor p of n satisfies t  pf
+ 28 (mod exp H) for some f  0, or is self-conjugate modulo exp H and divides n exactly to
+ 29 an even power.
+ 30 Proof. Let t be such an integer, let c be the size of the fibres, and let W = a(t)a(-1) - cH.
+ 31 Let pi  n with i  1. Then pi divides (W ) for every character  of H: for p of the
+ 32 first kind as in the proof of Result 2.10, and for self-conjugate p by Result 4.1, since
+ 33 |(W )|2 = n2. By Fourier inversion n divides |H| W , hence W . Since W W (-1) = n2 and
+ 34 the coefficient sum of W is n, we get W = n[g] and a(t) = [g] a for some g  H. One
+ 35 translate of a is fixed by all these t, as in the proof of Corollary 2.11.
+ 36     The condition on the exponent, which this proof does not use, is not a restriction.
+ 37 If H = 0 and p  |H| is self-conjugate modulo exp H, then every prime ideal above p is
+ 38 unramified and fixed by complex conjugation, so (a)(a) = n shows that p divides n
+ 39                            32
+===== PAGE 33 =====
+  1 exactly to an even power; see [39, Results 2.2, 2.3]. Corollary 7.2 can take the place of
+  2 Corollary 2.12, for instance in Remark 5.4.
+  3     For n1 < n the lower bound for the coefficients comes from the nonnegative element
+  4 cH - a of (2.4), and we state what remains of the second step as a hypothesis.
+  5 Corollary 7.3 (a partial multiplier theorem). Let H be a finite abelian group, and let
+  6 a  Z[H] satisfy aa(-1) = n + �H for integers n = 0 and � with gcd(|H|, n) = 1. Let
+  7 s be the coefficient sum of a, and let c  0 be an integer with |a(h)|  c for all h  H.
+  8 Let n = n1n2 with n1 > 0, and let t be an integer prime to |H| with t  M (n1, exp H).
+  9 Suppose that for some integer L
+ 10   (a) c2|H| - 2cs + � < n1(L + 1), and
+ 11   (b) every w  Z[H] with ww(-1) = n22, coefficient sum n2 and all coefficients at least
+ 12        -L equals n2[g] for some g  H.
+ 13 Then t is a multiplier of a.
+ 14 Proof. Let W = a(t)a(-1) - �H. As in the first step above, n1 divides W , because
+ 15 gcd(|H|, n1) = 1. Since cH - a  0,
+ 16                      0  (cH - a)(t)(cH - a)(-1) = W + (c2|H| - 2cs + �) H,
+ 17 so by (a) every coefficient of S = W /n1 is greater than -(L + 1). Moreover SS(-1) = n22,
+ 18 because W W (-1) = n2, and the coefficient sum of S is n/n1 = n2. By (b), S = n2[g], that
+ 19 is, a(t)a(-1) = n[g] + �H. Multiplying by a gives n a(t) = n[g] a.
+ 20     In our applications a is a contraction of a signed difference set with fibres of size c, so
+ 21 that � = c and the left side of (a) is c�, and (b) is a finite check (Appendix B).
+ 22     McFarland's multiplier theorem in its general form [56, Result 1.3] also carries over.
+ 23 Let D be a signed difference set in G, let n = n1n2 with n1, n2  1 and gcd(v, n1) = 1, and
+ 24 suppose that gcd(v, M (n2)) = 1 for McFarland's function M  [56, �5]. Then gcd(v, n) = 1,
+ 25 because every prime divisor of n2 divides M (n2), and every X  Z[G] with XX(-1) = n22
+ 26 is �n2[g] for some g  G (McFarland [65, Thm. 6], as quoted in [39]; see also [67, Thm. 6]).
+ 27 So hypothesis (b) of Corollary 7.3 holds for every L and hypothesis (a) for large L. Hence
+ 28 every t  M (n1, exp G) prime to v is a multiplier of D, and one translate of D is fixed
+ 29 by all of them, as in the proof of Corollary 2.11. This last step is formalized from the
+ 30 property of the X with XX(-1) = n22; McFarland's theorem that M  gives this property
+ 31 is not.
+ 32 7.2 Counterexamples to the First and Second Multiplier Theorems
+ 33 The first alternative of Result 7.1 contains the two classical theorems. For gcd(v, n1) =
+ 34 1 and without self-conjugate primes it is the Second Multiplier Theorem of Hall and
+ 35 Menon [39, Result 1.3]: if n1 is a divisor of n with gcd(v, n1) = 1 and n1 > , then every
+ 36 t  M (n1, exp G) prime to v is a multiplier of D. For a prime n1 = t = p it is the First
+ 37                                                        33
