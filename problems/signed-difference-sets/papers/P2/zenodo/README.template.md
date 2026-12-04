@@ -18,13 +18,8 @@ repository's other cases or their status; for those, see the repository.
 
 ## Counts
 
-| | Cases |
-|---|---|
-| settled in Lean 4 | ${n_total} |
-| no signed difference set | ${n_none} |
-| a signed difference set exists | ${n_exists} |
-| of these, sets from Johnson's dataset, checked here | ${n_johnson} |
-| sets for parameters beyond the repository | ${n_beyond} |
+Of the repository's ${repo_cases} cases, this dataset settles ${n_total} in Lean 4: for ${n_none} no signed difference set
+exists, for ${n_exists} one exists. It also gives ${n_beyond} sets for parameters beyond the repository.
 
 ## Files
 

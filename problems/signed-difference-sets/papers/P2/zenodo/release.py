@@ -620,6 +620,8 @@ def build(ref: str, out: Path, date: str, local: bool) -> int:
                  johnson=sum(r["lean_theorem"].startswith(JOHNSON_PREFIX) for r in in_repo),
                  beyond=len(rows) - len(in_repo))
         n["sets"] = n["exists"] + n["beyond"]
+        if n["none"] + n["exists"] != n["total"]:
+            fails.append(f"counts: {n['none']} + {n['exists']} != {n['total']}")
         fp_counts = Counter(r["first_public"] for r in in_repo)
 
         # the package

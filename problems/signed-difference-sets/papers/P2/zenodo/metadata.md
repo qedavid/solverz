@@ -31,9 +31,8 @@ A signed difference set with parameters (v, k, λ) in a finite abelian group G o
 with exactly k nonzero values such that Σ_x D(x) D(x + g) = λ for every g ≠ 0. A case is a group G with parameters
 (v, k, λ); the repository lists 70,543 cases.
 
-This dataset settles 19,390 of them in Lean 4. For 18,656 no signed difference set exists. For 734 one exists, shown by
-an explicit set; 231 of these sets are Johnson's (Zenodo 10.5281/zenodo.24643024), checked here in Lean. Three further
-sets, for parameters outside the repository, are included and marked.
+This dataset settles 19,390 of them in Lean 4: for 18,656 no signed difference set exists, for 734 one exists, shown by
+an explicit set. Three further sets, for parameters outside the repository, are included and marked.
 
 Files: cases.csv has one row per case: Gordon's key, the answer, the Lean theorem, the set file, the method that settles
 it and the earliest public record of the answer that we know; where another source published an answer first, that
