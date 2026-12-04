@@ -271,7 +271,7 @@ def main() -> None:
     assert len(labels) == len(set(labels)), [l for l in labels if labels.count(l) > 1]
     assert set(CLOSER) | set(NOTE) <= set(labels) and REPLACED <= set(CLOSER), (set(CLOSER) - set(labels), REPLACED - set(CLOSER))
     body = "\n".join(rows)
-    (HERE / "sections" / "appendix.tex").write_text(r"""\section{Statements and their Lean names}\label{app:lean}
+    (HERE / "sections" / "appendix.tex").write_text(r"""\section{Index of Lean names}\label{app:lean}
 
 Every statement of this paper that a case or a set rests on is a theorem of the library in~\repo{} at the tag
 \texttt{\baselineTag}, namespace \lean{SignedDifferenceSets}. The table lists the Lean names of each numbered
