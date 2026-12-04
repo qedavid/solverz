@@ -19,25 +19,25 @@ marked element per line: its coordinates, then `+` or `-`. The Lean form is a
 | O11 | [O11.txt](O11.txt) | (27, 17, 8) SDS in C₃ × C₃ × C₃ | N73 | E4 | 0 | `Answer.N73.hasSDS` |
 | O12 | [O12.txt](O12.txt) | (361, 316, 141) SDS in C₁₉ × C₁₉: on GF(361), −(C₀ ∪ … ∪ C₅ ∪ {0}) + C₇ over the octic classes, up to an automorphism and sign | N35840 | E6 | 0 | `Answer.N35840.hasSDS` |
 | O13 | [O13.txt](O13.txt) | (32, 20, 4) SDS in C₂ × C₁₆ | N131 | E7 | 0 | `Answer.N131.hasSDS` |
-| O14 | [O14.txt](O14.txt) | (32, 20, 4) SDS in C₂⁵ | N127 | E4 (worktree `scratch/r4.out`); refuter SURVIVES ([R6](../reviews/R6.md)) | 0 | — |
-| O15 | [O15.txt](O15.txt) | (32, 20, 4) SDS in C₂³ × C₄ | N128 | E4; refuter SURVIVES ([R6](../reviews/R6.md)) | 0 | — |
-| O16 | [O16.txt](O16.txt) | (32, 20, 4) SDS in C₂² × C₈ | N129 | E4; refuter SURVIVES ([R6](../reviews/R6.md)) | 0 | — |
-| O17 | [O17.txt](O17.txt) | (32, 20, 4) SDS in C₂ × C₄ × C₄ | N130 | E4; refuter SURVIVES ([R6](../reviews/R6.md); also from a (4,4,4,1) relative difference set in C₄ × C₄) | 0 | — |
-| O18 | [O18.txt](O18.txt) | (32, 20, 4) SDS in C₄ × C₈ | N132 | E4; refuter SURVIVES ([R6](../reviews/R6.md); same relative-difference-set construction) | 0 | — |
-| O19 | [O19.txt](O19.txt) | (32, 28, 12) SDS in C₂ × C₄ × C₄ | N137 | E4; refuter SURVIVES ([R6](../reviews/R6.md); relative difference set in C₄ × C₄) | 0 | — |
-| O20 | [O20.txt](O20.txt) | (32, 28, 12) SDS in C₄ × C₈ | N139 | E4; refuter SURVIVES ([R6](../reviews/R6.md); same construction) | 0 | — |
-| O21 | [O21.txt](O21.txt) | (36, 11, 2) SDS in C₃ × C₁₂ | N169 | E4; refuter SURVIVES ([R6](../reviews/R6.md)) | 0 | — |
-| O22 | [O22.txt](O22.txt) | (36, 11, 2) SDS in C₆ × C₆ | N170 | E4; refuter SURVIVES ([R6](../reviews/R6.md): P − {0} for the rook-graph PDS, C11) | 0 | — |
-| O23 | [O23.txt](O23.txt) | (45, 37, 1) SDS in C₃ × C₁₅, constant on the orbits of x ↦ 2x | N286 | exploration (`scratch/e8/e9-200.out`) and ideator, the same set; refuter SURVIVES ([R6](../reviews/R6.md)) | 0 | — |
-| O24 | [O24.txt](O24.txt) | (49, 33, 1) SDS in C₇ × C₇, union of order-16 cyclotomic classes of GF(49) | N352 | ideator (`scratch/ideator/`); refuter SURVIVES ([R6](../reviews/R6.md)) | 0 | — |
-| O25 | [O25.txt](O25.txt) | (63, 47, 11) SDS in C₃ × C₂₁, constant on the orbits of x ↦ 2x | N638 | exploration (`scratch/e8/e9-200.out`) and ideator, the same set; refuter SURVIVES ([R6](../reviews/R6.md)) | 0 | — |
-| O26 | [O26.txt](O26.txt) | (64, 22, 6) SDS in C₂² × C₄²: P − {0}, P the 3-subgroup partial congruence partition (C11) | N672 | refuter ([R9](../reviews/R9.md), F11), checked on every shift | 0 | — |
-| O27 | [O27.txt](O27.txt) | (64, 22, 6) SDS in C₈ × C₈: P − {0}, the same partial congruence partition (C11) | N678 | refuter ([R9](../reviews/R9.md), F11) | 0 | — |
-| O28 | [O28.txt](O28.txt) | (64, 46, 30) SDS in C₂⁶: P − {0}, P the complement of the hyperoval PDS T₂*(O), NL₈(5) (C11, C12) | N735 | other session (`scratch/other-session/`); refuter SURVIVES ([R9](../reviews/R9.md)) | 0 | — |
-| O29 | [O29.txt](O29.txt) | (64, 46, 30) SDS in C₂² × C₄²: P − {0}, P an NL₈(5) PDS (C11, C12) | N738 | refuter ([R9](../reviews/R9.md), F9) | 0 | — |
-| O30 | [O30.txt](O30.txt) | (64, 46, 30) SDS in C₈ × C₈: P − {0}, P an NL₈(5) PDS (C11, C12) | N744 | refuter ([R9](../reviews/R9.md)) | 0 | — |
-| O31 | [O31.txt](O31.txt) | (256, 106, 42) SDS in C₁₆ × C₁₆: P − {0}, P an L₁₆(7) PDS (C11) | N16957 | refuter ([R9](../reviews/R9.md)) | 0 | — |
-| O32 | [O32.txt](O32.txt) | (256, 154, 90) SDS in C₂⁸: P − {0}, P three of the five order-5 classes of GF(256), NL₁₆(9) (C11, C12) | N17201 | other session; refuter SURVIVES ([R9](../reviews/R9.md)) | 0 | — |
+| O14 | [O14.txt](O14.txt) | (32, 20, 4) SDS in C₂⁵ | N127 | E4 (worktree `scratch/r4.out`); refuter SURVIVES ([R6](../reviews/R6.md)) | 0 | `Answer.N127.hasSDS` |
+| O15 | [O15.txt](O15.txt) | (32, 20, 4) SDS in C₂³ × C₄ | N128 | E4; refuter SURVIVES ([R6](../reviews/R6.md)) | 0 | `Answer.N128.hasSDS` |
+| O16 | [O16.txt](O16.txt) | (32, 20, 4) SDS in C₂² × C₈ | N129 | E4; refuter SURVIVES ([R6](../reviews/R6.md)) | 0 | `Answer.N129.hasSDS` |
+| O17 | [O17.txt](O17.txt) | (32, 20, 4) SDS in C₂ × C₄ × C₄ | N130 | E4; refuter SURVIVES ([R6](../reviews/R6.md); also from a (4,4,4,1) relative difference set in C₄ × C₄) | 0 | `Answer.N130.hasSDS` |
+| O18 | [O18.txt](O18.txt) | (32, 20, 4) SDS in C₄ × C₈ | N132 | E4; refuter SURVIVES ([R6](../reviews/R6.md); same relative-difference-set construction) | 0 | `Answer.N132.hasSDS` |
+| O19 | [O19.txt](O19.txt) | (32, 28, 12) SDS in C₂ × C₄ × C₄ | N137 | E4; refuter SURVIVES ([R6](../reviews/R6.md); relative difference set in C₄ × C₄) | 0 | `Answer.N137.hasSDS` |
+| O20 | [O20.txt](O20.txt) | (32, 28, 12) SDS in C₄ × C₈ | N139 | E4; refuter SURVIVES ([R6](../reviews/R6.md); same construction) | 0 | `Answer.N139.hasSDS` |
+| O21 | [O21.txt](O21.txt) | (36, 11, 2) SDS in C₃ × C₁₂ | N169 | E4; refuter SURVIVES ([R6](../reviews/R6.md)) | 0 | `Answer.N169.hasSDS` |
+| O22 | [O22.txt](O22.txt) | (36, 11, 2) SDS in C₆ × C₆ | N170 | E4; refuter SURVIVES ([R6](../reviews/R6.md): P − {0} for the rook-graph PDS, C11) | 0 | `Answer.N170.hasSDS` |
+| O23 | [O23.txt](O23.txt) | (45, 37, 1) SDS in C₃ × C₁₅, constant on the orbits of x ↦ 2x | N286 | exploration (`scratch/e8/e9-200.out`) and ideator, the same set; refuter SURVIVES ([R6](../reviews/R6.md)) | 0 | `Answer.N286.hasSDS` |
+| O24 | [O24.txt](O24.txt) | (49, 33, 1) SDS in C₇ × C₇, union of order-16 cyclotomic classes of GF(49) | N352 | ideator (`scratch/ideator/`); refuter SURVIVES ([R6](../reviews/R6.md)) | 0 | `Answer.N352.hasSDS` |
+| O25 | [O25.txt](O25.txt) | (63, 47, 11) SDS in C₃ × C₂₁, constant on the orbits of x ↦ 2x | N638 | exploration (`scratch/e8/e9-200.out`) and ideator, the same set; refuter SURVIVES ([R6](../reviews/R6.md)) | 0 | `Answer.N638.hasSDS` |
+| O26 | [O26.txt](O26.txt) | (64, 22, 6) SDS in C₂² × C₄²: P − {0}, P the 3-subgroup partial congruence partition (C11) | N672 | refuter ([R9](../reviews/R9.md), F11), checked on every shift | 0 | `Answer.N672.hasSDS` |
+| O27 | [O27.txt](O27.txt) | (64, 22, 6) SDS in C₈ × C₈: P − {0}, the same partial congruence partition (C11) | N678 | refuter ([R9](../reviews/R9.md), F11) | 0 | `Answer.N678.hasSDS` |
+| O28 | [O28.txt](O28.txt) | (64, 46, 30) SDS in C₂⁶: P − {0}, P the complement of the hyperoval PDS T₂*(O), NL₈(5) (C11, C12) | N735 | other session (`scratch/other-session/`); refuter SURVIVES ([R9](../reviews/R9.md)) | 0 | `Answer.N735.hasSDS` |
+| O29 | [O29.txt](O29.txt) | (64, 46, 30) SDS in C₂² × C₄²: P − {0}, P an NL₈(5) PDS (C11, C12) | N738 | refuter ([R9](../reviews/R9.md), F9) | 0 | `Answer.N738.hasSDS` |
+| O30 | [O30.txt](O30.txt) | (64, 46, 30) SDS in C₈ × C₈: P − {0}, P an NL₈(5) PDS (C11, C12) | N744 | refuter ([R9](../reviews/R9.md)) | 0 | `Answer.N744.hasSDS` |
+| O31 | [O31.txt](O31.txt) | (256, 106, 42) SDS in C₁₆ × C₁₆: P − {0}, P an L₁₆(7) PDS (C11) | N16957 | refuter ([R9](../reviews/R9.md)) | 0 | `Answer.N16957.hasSDS` |
+| O32 | [O32.txt](O32.txt) | (256, 154, 90) SDS in C₂⁸: P − {0}, P three of the five order-5 classes of GF(256), NL₁₆(9) (C11, C12) | N17201 | other session; refuter SURVIVES ([R9](../reviews/R9.md)) | 0 | `Answer.N17201.hasSDS` |
 | O33 | [O33.txt](O33.txt) | (4096, 2146, 1122) SDS in C₂¹²: P − {0}, P an NL₆₄(33) PDS from 30 norm classes of GF(2¹²) (C11, C12); beyond the table | — | refuter ([R9](../reviews/R9.md), `verify_m6.py`), checked on every shift | 0 | `O33.hasSDS` (Lean 2026-11-27, `O33/Set.lean`; NL_64(33) PDS `O33.isPDS`) |
 | O34 | [O34.txt](O34.txt) | (79, 61, 38) SDS in C₇₉, constant on the orbits of a multiplier group of order 3 (27 orbits) | N1164 | E10 | 0 | `Answer.N1164.hasSDS` |
 | O35 | [O35.txt](O35.txt) | (127, 109, 90) SDS in C₁₂₇, constant on the orbits of a multiplier group of order 3 (43 orbits) | N3486 | E10 | 0 | `Answer.N3486.hasSDS` |
