@@ -17,3 +17,4 @@ The paper marks each as not formalized until it is done.
 - MFGRows Parts 10, 09, 03: above 15 GB, they do not fit this PC.
 - The cross-table exclusions: Lean certificates; a possible short note.
 
+- Four open cases excluded by line tomography on Z9 x Z3, by computation only (E40, 2026-12-04; a second program agrees): N8521 (189,148,81) in Z3 x Z63, N23592 (297,28,1) and N33274 (351,29,2), N33715 (351,326,299) in Z3 x Z99 / Z3 x Z117. Three may fall to integrality mod 3; a direct search for N8521 did not finish at 2e9 nodes. Lean rows, a refuter, then Solutions.

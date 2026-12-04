@@ -125,3 +125,7 @@ with the user's read, refuter, release.
   its row, then to the user again. The tag waits only for the 23.
 - Row 1.21 (the line-by-line read of Appendices B and C) is folded into the audit's O4 (wave 2), which reads them
   with the four checks; the findings go through with the user.
+- Row 2.1 (the agent's report, `drafts/row21-log.md`): clauses (1) (plain contraction, limited to v < 384: kept),
+  (3) (field descent at p = 2 needs 8 | d) and (5) (p^b <= 2c is attained) written; (2) was false (E40 excludes 4
+  open cases on Z9 x Z3: N8521, N23592, N33274, N33715, by computation only) and (4) out of date: both dropped.
+  The 4 cases go on the later list (Lean rows and a refuter, then Solutions in a later version).
