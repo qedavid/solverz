@@ -34,6 +34,8 @@ RENAME = {
     ("C86", "not_hasSDS_sc_exempt"): "KroneckerExempt.not_hasSDS_sc_exempt",
     ("C52", "not_hasSDS_of_cycSearch"): "CyclicSearch.not_hasSDS_of_cycSearch",
     ("C103", "not_hasSDS_of_lift"): "LiftSearch.not_hasSDS_of_lift",
+    ("C95", "not_hasSDS_of_w2qRow"): "WilbrinkQuot.not_hasSDS_of_w2qRow",
+    ("C56", "not_hasSDS_of_inertiaRow"): "InertiaDescent.not_hasSDS_of_inertiaRow",
     ("C18", "exists_isSDS_rMinusN_affine_iff_sq"): "IsRDS.exists_isSDS_rMinusN_affine_iff_sq",
     ("C30", "isSDS_rMinusN_semiregular"): "IsRDS.isSDS_rMinusN_semiregular",
     ("C30", "isSDS_gMinusRMinusN_semiregular"): "IsRDS.isSDS_gMinusRMinusN_semiregular",
@@ -66,7 +68,7 @@ CLOSER = {
     "thm:fbound": ["IsSDS.totient_mul_le_of_chain"],
     "thm:kronecker": ["IsSDS.exists_translate_fixed_of_prime"],
     "thm:wilbrink": ["IsSDS.wilbrink_two"],
-    "rem:wilbrinkquot": ["IsSDS.w2q", "IsSDS.w2q_counts"],  # Remark (Wilbrink on a quotient)
+    "rem:wilbrinkquot": ["WilbrinkQuot.IsSDS.w2q", "WilbrinkQuot.IsSDS.w2q_counts"],  # Remark (Wilbrink on a quotient)
     "thm:pds": ["IsPDS.isSDS_minusZero", "IsPDS.hasSDS"],
     # sections 3 and 4
     "thm:parity": ["IsSDS.exists_zeros_of_parity"],
@@ -145,8 +147,7 @@ CLOSER = {
                      "Transfer.hasSDS_of_flat"],
     "cor:transferbound": ["Transfer.sub_le_card_sq"],
     "ex:twins": ["Answer.N14602.hasSDS", "Answer.N14600.hasSDS", "Answer.N14599.hasSDS", "Answer.N14598.hasSDS"],
-    "thm:doubling": ["Doubling.isSDS_double", "Doubling.isSDS_double_quot", "Doubling.isSDS_double_prod",
-                     "Doubling.hasSDS_prod_iff", "Doubling.N448.hasSDS"],
+    "thm:doubling": ["isSDS_double", "isSDS_double_quot", "isSDS_double_prod", "hasSDS_prod_iff", "Doubling.N448.hasSDS"],
     "prop:skewpds": ["isSDS_skewMinus", "skewMinus_params", "hasSDS_skewMinus"],
     "ex:skewpds": ["Tests.SkewPdsO64.isSkewHadamard_q", "Tests.SkewPdsO64.isPDS_b", "Tests.SkewPdsO64.skewMinus_eq",
                    "Tests.SkewPdsO64.isSDS_sds", "Tests.SkewPdsO64.params"],
@@ -162,7 +163,7 @@ CLOSER = {
     "ex:inertia": ["InertiaRows.n473_not_hasSDS"],
     "ex:tomosq": ["TomographySquareRows.N5091.not_hasSDS"],
     # the technical appendix, new in step C10
-    "prop:marked": ["not_hasSDS_of_marked", "MarkedCountsInt.not_hasSDS_of_counts"],
+    "prop:marked": ["not_hasSDS_of_marked", "not_hasSDS_of_counts"],
     "rem:matower": ["MaTowerCert.not_hasSDS"],
     "prop:sc2": ["TwoPowerSlices.level_of_ac", "TwoPowerRing.two_pow_dvd_of_negacyclic", "TwoPowerSlices.one_active"],
     "prop:klein": ["KleinTomography.klein_demands", "not_hasSDS_of_kleinKills", "KleinCert.not_hasSDS"],
@@ -180,7 +181,7 @@ NOTE = {
     "res:descent": r"in the form of Corollary~\ref{thm:descent}",
     "res:ma": r"in the form of Corollary~\ref{thm:ma}",
     "res:modq": r"in the form of Corollary~\ref{thm:modq}",
-    "res:fbound": r"in the form of Corollary~\ref{thm:fbound}",
+    "res:fbound": r"not formalized as stated; Corollary~\ref{thm:fbound} is the descent with its chain as a hypothesis",
     "res:partial": r"in the form of Corollaries~\ref{thm:exempt} and~\ref{thm:partial}",
     "res:tan": r"in the form of Corollary~\ref{thm:tan}",
     # statements with a dagger: not formalized; what the library has of them
@@ -199,6 +200,7 @@ CLAUSE = {
     "prop:box": (r"the first with Result~\ref{lem:contraction}, for coset sums that are not all equal, as $n\neq0$ "
                  r"gives; the next two for a composite $q$", []),
     "thm:selfconjvalue": (r"in the equivalent form on the primitive part of the coset sums", []),
+    "thm:modq": (r"in the form for every $\psi$ with $\psi(G) = 0$", []),
     "cor:macomb": (CYCLO, ["General.cycloFacts_pow"]),
     "prop:divided": (r"in~(b) the sum relation is squared, which allows either sign of $s$", []),
     "prop:maedge": (r"the sentence after it: {0}", ["General.IsSDS.prime_dvd_lam_of_cyclic_sylow"]),
@@ -211,7 +213,7 @@ CLAUSE = {
     "ex:smt": (r"for a translate of the printed set", []),
     "thm:lineblocks": (CYCLO + r"; the formula for $k$ is a step of {1}",
                        ["General.cycloFacts_pow", "LineBlocks.not_hasSDS"]),
-    "thm:signedam": (r"for a given primitive root $t$, the certificate \lean{A1Base}", []),
+    "thm:signedam": (r"for a given primitive root $t$, the certificate \lean{ArasuMa.A1Base}", []),
     "ex:twins": (r"the four sets; the pieces and the transfer between them are not formalized", []),
     "ex:skewpds": (r"for the given $Q$ and $B$; that they are Paley's set and the set of Berlekamp, van Lint and Seidel "
                    r"is not formalized", []),
@@ -247,6 +249,35 @@ def declared(rows: bool) -> set[str]:
     return out
 
 
+NAMESPACE = re.compile(r"^\s*namespace\s+(\S+)")
+SECTION = re.compile(r"^\s*(?:@\[[^\]]*\]\s*)?(?:(?:public|private|noncomputable)\s+)*section\b")
+END = re.compile(r"^\s*end\b")
+DECL_LINE = re.compile(r"^(?:@\[[^\]]*\]\s*)*(?:(?:private|protected|noncomputable|nonrec|public)\s+)*"
+                       r"(?:theorem|lemma|def|abbrev|structure|class|inductive)\s+([^\s(:{\[]+)")
+LEAN_REF = re.compile(r"\\lean\{([^}]*)\}")
+
+
+def qualified() -> set[str]:
+    """The full names of the library's declarations, from the namespaces they are declared in (comments skipped)."""
+    out = set()
+    for p in LEAN.rglob("*.lean"):
+        text = re.sub(r"/-.*?-/", "", p.read_text(encoding="utf-8", errors="replace"), flags=re.S)
+        stack: list[list[str]] = []  # one entry per open namespace or section
+        for line in text.splitlines():
+            line = line.split("--")[0]
+            if m := NAMESPACE.match(line):
+                stack.append(m.group(1).split("."))
+            elif SECTION.match(line):
+                stack.append([])
+            elif END.match(line):
+                if stack:
+                    stack.pop()
+            elif m := DECL_LINE.match(line):
+                n = m.group(1)
+                out.add(n.removeprefix("_root_.") if n.startswith("_root_.") else ".".join([c for s in stack for c in s] + [n]))
+    return out
+
+
 def statements() -> list[tuple[str, str, list[str]]]:
     out = []
     for sec in SECTIONS:
@@ -274,40 +305,56 @@ def tex_lean(names: list[str]) -> str:
 
 
 def main() -> None:
-    names, known = lean_names(), declared(rows=False)
-    rows, labels, missing = [], [], []
+    names, known, full = lean_names(), declared(rows=False), qualified()
+    rows, labels, missing, printed = [], [], [], []
+
+    def qualify(n: str) -> str:
+        """The name as it resolves in the namespace SignedDifferenceSets: given, or the one declaration it ends."""
+        if "SignedDifferenceSets." + n in full:
+            return n
+        hits = [f for f in full if f.endswith("." + n)]
+        return hits[0].removeprefix("SignedDifferenceSets.") if len(hits) == 1 else n
+
     for env, label, claims in statements():
         ref = {"theorem": "Thm.", "lemma": "Lemma", "proposition": "Prop.", "corollary": "Cor.", "example": "Ex.", "result": "Result",
                REMARK: "Rem."}[env]
         if label in NOTE:
+            printed += LEAN_REF.findall(NOTE[label])
             rows.append(f"{ref}~\\ref{{{label}}} & {NOTE[label]}\\\\")
             labels.append(label)
             continue
         claims = list(dict.fromkeys(claims))
-        groups = [CLOSER[label]] if label in CLOSER else []
+        groups = [[qualify(n) for n in CLOSER[label]]] if label in CLOSER else []
         if label not in REPLACED:
             for c in claims:  # a claim's names, without those CLOSER already cites
-                rest = [n for n in names.get(c, []) if n not in CLOSER.get(label, [])]
+                rest = [qualify(n) for n in names.get(c, []) if n not in CLOSER.get(label, [])]
                 if rest or not names.get(c):
                     groups.append(rest)
         clause = ""
         if label in CLAUSE:
             text, own = CLAUSE[label]
+            own = [qualify(n) for n in own]
+            printed += own + LEAN_REF.findall(text)
             missing += [(label, n) for n in own if n.split(".")[-1] not in known]
             for i, n in enumerate(own):
                 text = text.replace(f"{{{i}}}", tex_lean([n]))
             clause = f" ({text})"
         missing += [(label, n) for g in groups for n in g if n.split(".")[-1] not in known]
+        printed += [n for g in groups for n in g]
         rows.append(f"{ref}~\\ref{{{label}}} & {'; '.join(tex_lean(g) for g in groups)}{clause}\\\\")
         labels.append(label)
     for heading, claim, own in EXTRA:
-        group = own + [n for n in names[claim] if n not in own]
+        group = [qualify(n) for n in own + [n for n in names[claim] if n not in own]]
         missing += [(heading, n) for n in group if n.split(".")[-1] not in known]
+        printed += group
         rows.append(f"{{\\raggedright {heading}\\par}} & {tex_lean(group)}\\\\")
     if missing:  # a name of a single case lives in its case file
         in_rows = declared(rows=True)
         missing = [(label, n) for label, n in missing if n.split(".")[-1] not in in_rows]
     assert not missing, missing
+    # every printed name must resolve in the namespace SignedDifferenceSets
+    unresolved = sorted({n for n in printed if "SignedDifferenceSets." + n not in full})
+    assert not unresolved, unresolved
     assert len(labels) == len(set(labels)), [l for l in labels if labels.count(l) > 1]
     assert set(CLOSER) | set(NOTE) | set(CLAUSE) <= set(labels) and REPLACED <= set(CLOSER), (set(CLOSER) - set(labels), REPLACED - set(CLOSER))
     body = "\n".join(rows)
