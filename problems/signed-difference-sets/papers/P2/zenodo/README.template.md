@@ -62,7 +62,10 @@ A file in `sets/` is named by the case's key. Its first line gives the group's c
 ## Methods
 
 The paper below proves each method and credits the published ones; its census credits each case to the first method,
-in the paper's order, that settles it. The names are the paper's.
+in the paper's order, that settles it. The names are the paper's. Credit: an author and year means a published result,
+which the paper proves for signed difference sets where needed; `new` means the paper proves it first, and what follows
+names the closest published work the paper cites; `search` marks a computer search, whose certificate Lean checks. The
+methods without cases here are not listed.
 
 ${method_key}
 
