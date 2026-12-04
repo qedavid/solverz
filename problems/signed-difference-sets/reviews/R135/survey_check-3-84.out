@@ -1,0 +1,164 @@
+t=3: 11[w0 g1 c1] 13[w1 g1 c2]
+   -> Q: class 2 = w1; MR: 11 x 13 Q/Q/imagquad (0.0s)
+t=4: 23[w0 g2 c0] 5^2[w1 g1 c2]
+   -> Q: class 2 = w1; MR2q: r=5 s=23 c0=3 kmax=2 (0.0s)
+t=5: 47[w0 g2 c0] 7^2[w1 g2 c0]
+   -> NOT CLOSED by Q/MR/MR2q (0.0s)
+t=6: 5[w0 g1 c2] 19[w0 g1 c1] 97[w1 g2 c4]
+   -> Q: class 4 = w1 (0.0s)
+t=7: 191[w0 g2 c0] 193[w1 g2 c5]
+   -> Q: class 5 = w1; MR: 191 x 193 imagquad/real/biquad (0.0s)
+t=8: 383[w0 g2 c0] 5[w1 g1 c2] 7[w1 g2 c0] 11[w1 g1 c1]
+   -> MR: 383 x 5 imagquad/Q/imagquad; MR2q: r=5 s=383 rigid; MR2q: r=11 s=383 rigid (0.0s)
+t=9: 13[w0 g1 c2] 59[w0 g1 c1] 769[w1 g2 c7]
+   -> Q: class 7 = w1 (0.0s)
+t=10: 5[w0 g1 c2] 307[w0 g3 c1] 29[w1 g1 c2] 53[w1 g1 c2]
+   -> Q: class 2 mixes; MR: 5 x 29 Q/Q/real (0.0s)
+t=11: 37[w0 g1 c2] 83[w0 g1 c1] 7[w1 g2 c0] 439[w1 g6 c0]
+   -> MR2q: r=83 s=7 c0=1 kmax=22 (0.0s)
+t=12: 6143[w0 g2 c0] 5[w1 g1 c2] 1229[w1 g1 c2]
+   -> Q: class 2 = w1; MR: 6143 x 5 imagquad/Q/imagquad; MR2q: r=5 s=6143 rigid; MR2q: r=1229 s=6143 rigid (0.0s)
+t=13: 11[w0 g1 c1] 1117[w0 g1 c2] 12289[w1 g2 c11]
+   -> Q: class 11 = w1 (0.0s)
+t=14: 5^2[w0 g1 c2] 983[w0 g2 c0] 7[w1 g2 c0] 3511[w1 g2 c0]
+   -> MR: 5 x 3511 Q/imagquad/imagquad; MR2q: r=5 s=3511 rigid (0.0s)
+t=15: 23[w0 g2 c0] 2137[w0 g2 c2] 13[w1 g1 c2] 19[w1 g1 c1] 199[w1 g2 c0]
+   -> Q: class 2 mixes; MR: 2137 x 13 real/Q/real (0.0s)
+t=16: 197[w0 g1 c2] 499[w0 g3 c1] 5[w1 g1 c2] 19661[w1 g1 c2]
+   -> Q: class 2 mixes; MR: 197 x 5 Q/Q/real (0.0s)
+t=17: 421[w0 g1 c2] 467[w0 g1 c1] 7[w1 g2 c0] 28087[w1 g2 c0]
+   -> MR: 467 x 28087 Q/imagquad/imagquad; MR2q: r=467 s=7 c0=1 kmax=34; MR2q: r=467 s=28087 rigid (0.0s)
+t=18: 5[w0 g1 c2] 78643[w0 g3 c1] 11[w1 g1 c1] 35747[w1 g1 c1]
+   -> Q: class 1 mixes; MR: 5 x 35747 Q/Q/imagquad (0.0s)
+t=19: 786431[w0 g2 c0] 786433[w1 g2 c17]
+   -> Q: class 17 = w1; MR: 786431 x 786433 imagquad/real/biquad (0.0s)
+t=20: 71[w0 g2 c0] 22153[w0 g2 c2] 5[w1 g1 c2] 7[w1 g2 c0] 44939[w1 g1 c1]
+   -> Q: class 2 mixes; MR: 22153 x 5 real/Q/real; MR2q: r=44939 s=71 c0=7 kmax=4 (0.0s)
+t=21: 13[w0 g1 c2] 241979[w0 g1 c1] 727[w1 g6 c0] 4327[w1 g2 c0]
+   -> MR2q: r=241979 s=4327 c0=19 kmax=2 (0.0s)
+t=22: 5[w0 g1 c2] 1258291[w0 g1 c1] 347[w1 g1 c1] 18131[w1 g5 c1]
+   -> Q: class 1 mixes; MR: 1258291 x 347 Q/Q/real (0.0s)
+t=23: 11^2[w0 g1 c1] 103991[w0 g2 c0] 7[w1 g2 c0] 313[w1 g2 c2] 5743[w1 g2 c0]
+   -> MR: 11 x 5743 Q/imagquad/imagquad; MR2q: r=11 s=5743 rigid (0.0s)
+t=24: 19[w0 g1 c1] 29[w0 g1 c2] 45673[w0 g2 c2] 5^2[w1 g1 c2] 1006633[w1 g8 c0]
+   -> Q: class 2 mixes; MR: 29 x 5 Q/Q/real (0.0s)
+t=25: 6563[w0 g17 c1] 7669[w0 g1 c2] 61[w1 g1 c2] 825109[w1 g1 c2]
+   -> Q: class 2 mixes; MR: 7669 x 61 Q/Q/real (0.0s)
+t=26: 5[w0 g1 c2] 23[w0 g2 c0] 875333[w0 g1 c2] 7^3[w1 g2 c0] 269[w1 g1 c2] 1091[w1 g1 c1]
+   -> Q: class 2 mixes; MR: 5 x 269 Q/Q/real; MR2q: r=875333 s=7 c0=1 kmax=52; MR2q: r=269 s=23 c0=3 kmax=16; MR2q: r=1091 s=23 c0=3 kmax=16 (0.0s)
+t=27: 1223[w0 g2 c0] 164617[w0 g12 c1] 13[w1 g1 c2] 1567[w1 g2 c0] 9883[w1 g1 c1]
+   -> Q: class 1 mixes; MR: 1223 x 13 imagquad/Q/imagquad; MR2q: r=13 s=1223 rigid; MR2q: r=9883 s=1223 rigid (0.0s)
+t=28: 47[w0 g2 c0] 67[w0 g1 c1] 127867[w0 g1 c1] 5[w1 g1 c2] 11[w1 g1 c1] 1399[w1 g6 c0] 5233[w1 g4 c2]
+   -> Q: class 1 mixes; MR: 67 x 11 Q/Q/real (0.0s)
+t=29: 15683[w0 g1 c1] 51349[w0 g33 c2] 7[w1 g2 c0] 37[w1 g1 c2] 139[w1 g1 c1] 22369[w1 g2 c4]
+   -> Q: class 1 mixes; MR: 15683 x 37 Q/Q/imagquad; MR2q: r=15683 s=7 c0=1 kmax=58 (0.0s)
+t=30: 5[w0 g1 c2] 97[w0 g2 c4] 1031[w0 g2 c0] 3221[w0 g5 c2] 79[w1 g2 c0] 20387503[w1 g2 c0]
+   -> MR: 5 x 20387503 Q/imagquad/imagquad; MR2q: r=5 s=20387503 rigid (0.0s)
+t=31: 431[w0 g10 c0] 7473841[w0 g2 c3] 3221225473[w1 g4 c28]
+   -> Q: class 28 = w1 (0.0s)
+t=32: 101[w0 g1 c2] 63786643[w0 g3 c1] 5[w1 g1 c2] 7[w1 g2 c0] 184070027[w1 g1 c1]
+   -> Q: class 1 mixes; MR: 101 x 5 Q/Q/real (0.0s)
+t=33: 11[w0 g1 c1] 13^3[w0 g1 c2] 563[w0 g1 c1] 947[w0 g1 c1] 19^2[w1 g1 c1] 35692249[w1 g4 c1]
+   -> Q: class 1 mixes; MR: 11 x 19 Q/Q/real (0.0s)
+t=34: 5^2[w0 g1 c2] 1030792151[w0 g2 c0] 13613[w1 g1 c2] 1893029[w1 g1 c2]
+   -> Q: class 2 mixes; MR: 5 x 13613 Q/Q/real; MR2q: r=13613 s=1030792151 rigid; MR2q: r=1893029 s=1030792151 rigid (0.0s)
+t=35: 51539607551[w0 g2 c0] 7[w1 g2 c0] 181[w1 g1 c2] 40678459[w1 g1 c1]
+   -> MR: 51539607551 x 40678459 imagquad/Q/imagquad; MR2q: r=40678459 s=51539607551 rigid (0.0s)
+t=36: 53[w0 g1 c2] 167[w0 g2 c0] 2083[w0 g1 c1] 5591[w0 g2 c0] 5[w1 g1 c2] 823[w1 g2 c0] 25049627[w1 g1 c1]
+   -> Q: class 1 mixes; MR: 53 x 5 Q/Q/real; MR2q: r=53 s=823 c0=9 kmax=8; MR2q: r=25049627 s=167 c0=11 kmax=6; MR2q: r=25049627 s=5591 c0=11 kmax=6 (0.0s)
+t=37: 23[w0 g2 c0] 107[w0 g1 c1] 7211[w0 g1 c1] 11617[w0 g8 c2] 206158430209[w1 g2 c35]
+   -> Q: class 35 = w1 (0.0s)
+t=38: 5[w0 g1 c2] 82463372083[w0 g7 c1] 7[w1 g2 c0] 11[w1 g1 c1] 29[w1 g1 c2] 59[w1 g1 c1] 3129611[w1 g5 c1]
+   -> Q: class 1 mixes; MR: 5 x 29 Q/Q/real (0.0s)
+t=39: 824633720831[w0 g2 c0] 13[w1 g1 c2] 829[w1 g1 c2] 1063[w1 g2 c0] 71983[w1 g2 c0]
+   -> MR: 824633720831 x 13 imagquad/Q/imagquad; MR2q: r=13 s=824633720831 rigid; MR2q: r=829 s=824633720831 rigid (0.0s)
+t=40: 577[w0 g4 c4] 643[w0 g3 c1] 4445333[w0 g1 c2] 5[w1 g1 c2] 316133[w1 g1 c2] 1043401[w1 g4 c1]
+   -> Q: class 1 mixes; MR: 643 x 1043401 real/real/real (0.0s)
+t=41: 144899[w0 g1 c1] 22764373[w0 g1 c2] 7[w1 g2 c0] 10243[w1 g9 c1] 46004029[w1 g1 c2]
+   -> Q: class 1 mixes; MR: 144899 x 10243 Q/real/real; MR2q: r=144899 s=7 c0=1 kmax=82 (0.0s)
+t=42: 5[w0 g1 c2] 19[w0 g1 c1] 1201[w0 g4 c2] 57820849[w0 g2 c3] 6597069766657[w1 g12 c39]
+   -> Q: class 39 = w1 (0.0s)
+t=43: 11[w0 g1 c1] 2389[w0 g1 c2] 502079209[w0 g2 c2] 103[w1 g2 c0] 128098442071[w1 g6 c0]
+   -> NOT CLOSED by Q/MR/MR2q (0.0s)
+t=44: 26388279066623[w0 g2 c0] 5^3[w1 g1 c2] 7[w1 g2 c0] 30158033219[w1 g1 c1]
+   -> MR: 26388279066623 x 5 imagquad/Q/imagquad; MR2q: r=5 s=26388279066623 rigid; MR2q: r=30158033219 s=26388279066623 rigid (0.0s)
+t=45: 13[w0 g1 c2] 11243[w0 g7 c1] 361090033[w0 g6 c3] 128413[w1 g1 c2] 410990773[w1 g3 c2]
+   -> Q: class 2 mixes; MR: 13 x 128413 Q/Q/real (0.0s)
+t=46: 5[w0 g1 c2] 1209163[w0 g3 c1] 17458873[w0 g6 c2] 859783[w1 g2 c0] 122767159[w1 g2 c0]
+   -> MR: 5 x 859783 Q/imagquad/imagquad; MR2q: r=5 s=859783 rigid; MR2q: r=5 s=122767159 rigid (0.0s)
+t=47: 37[w0 g1 c2] 17519[w0 g2 c0] 325679197[w0 g3 c2] 7^2[w1 g2 c0] 4308290459857[w1 g2 c3]
+   -> MR: 17519 x 4308290459857 imagquad/real/biquad (0.0s)
+t=48: 23[w0 g2 c0] 307823[w0 g2 c0] 59635127[w0 g2 c0] 5[w1 g1 c2] 11[w1 g1 c1] 6869[w1 g1 c2] 12799[w1 g6 c0] 87317[w1 g1 c2]
+   -> MR: 307823 x 5 imagquad/Q/imagquad; MR2q: r=5 s=307823 rigid; MR2q: r=5 s=59635127 rigid; MR2q: r=11 s=307823 rigid; MR2q: r=11 s=59635127 rigid; MR2q: r=6869 s=23 c0=3 kmax=32; MR2q: r=6869 s=307823 rigid; MR2q: r=6869 s=59635127 rigid; MR2q: r=87317 s=23 c0=3 kmax=32; MR2q: r=87317 s=307823 rigid; MR2q: r=87317 s=59635127 rigid (0.0s)
+t=49: 263[w0 g2 c0] 2029[w0 g1 c2] 6803[w0 g1 c1] 232607[w0 g2 c0] 367[w1 g2 c0] 2300885368207[w1 g2 c0]
+   -> MR: 6803 x 2300885368207 Q/imagquad/imagquad; MR2q: r=6803 s=367 c0=9 kmax=10; MR2q: r=6803 s=2300885368207 rigid (0.0s)
+t=50: 5[w0 g1 c2] 337769972052787[w0 g1 c1] 7[w1 g2 c0] 21341[w1 g1 c2] 11305199651[w1 g1 c1]
+   -> Q: class 1 mixes; MR: 5 x 21341 Q/Q/real (0.0s)
+t=51: 47[w0 g2 c0] 915851[w0 g1 c1] 78469043[w0 g1 c1] 13[w1 g1 c2] 19[w1 g1 c1] 51307[w1 g3 c1] 266530837[w1 g1 c2]
+   -> Q: class 1 mixes; MR: 915851 x 13 Q/Q/imagquad; MR2q: r=266530837 s=47 c0=5 kmax=20 (0.0s)
+t=52: 29[w0 g1 c2] 232944808312267[w0 g1 c1] 5[w1 g1 c2] 83[w1 g1 c1] 69821[w1 g5 c2] 233140043[w1 g1 c1]
+   -> Q: class 1 mixes; MR: 29 x 5 Q/Q/real (0.0s)
+t=53: 11[w0 g1 c1] 1439[w0 g2 c0] 8963[w0 g1 c1] 95230081[w0 g2 c6] 7[w1 g2 c0] 379[w1 g1 c1] 997[w1 g3 c2] 5107973329[w1 g2 c3]
+   -> Q: class 1 mixes; MR: 11 x 379 Q/Q/real; MR2q: r=8963 s=7 c0=1 kmax=106; MR2q: r=379 s=1439 c0=13 kmax=8 (0.0s)
+t=54: 5^2[w0 g1 c2] 1080863910568919[w0 g2 c0] 97[w1 g2 c4] 12821[w1 g1 c2] 32887[w1 g2 c0] 660683[w1 g1 c1]
+   -> Q: class 2 mixes; MR: 5 x 12821 Q/Q/real; MR2q: r=12821 s=1080863910568919 rigid; MR2q: r=660683 s=1080863910568919 rigid (0.0s)
+t=55: 61[w0 g1 c2] 71[w0 g2 c0] 193[w0 g2 c5] 64654019197[w0 g1 c2] 3373[w1 g3 c2] 179209[w1 g2 c2] 89405629[w1 g3 c2]
+   -> Q: class 2 mixes; MR: 61 x 3373 Q/real/real (0.0s)
+t=56: 108086391056891903[w0 g2 c0] 5[w1 g1 c2] 7[w1 g2 c0] 1619[w1 g1 c1] 11621[w1 g1 c2] 164139317[w1 g1 c2]
+   -> MR: 108086391056891903 x 5 imagquad/Q/imagquad; MR2q: r=5 s=108086391056891903 rigid; MR2q: r=1619 s=108086391056891903 rigid; MR2q: r=11621 s=108086391056891903 rigid; MR2q: r=164139317 s=108086391056891903 rigid (0.0s)
+t=57: 13[w0 g1 c2] 16628675547214139[w0 g1 c1] 109453[w1 g1 c2] 1975028387653[w1 g1 c2]
+   -> Q: class 2 mixes; MR: 13 x 109453 Q/Q/real (0.0s)
+t=58: 5[w0 g1 c2] 665089[w0 g8 c6] 130011341107[w0 g1 c1] 11[w1 g1 c1] 39304142202506147[w1 g1 c1]
+   -> Q: class 1 mixes; MR: 5 x 39304142202506147 Q/Q/imagquad (0.0s)
+t=59: 23[w0 g2 c0] 131[w0 g1 c1] 286986766828787[w0 g1 c1] 7[w1 g2 c0] 49081[w1 g2 c2] 2516804956399[w1 g2 c0]
+   -> MR: 131 x 2516804956399 Q/imagquad/imagquad; MR2q: r=131 s=2516804956399 rigid; MR2q: r=286986766828787 s=7 c0=1 kmax=118; MR2q: r=286986766828787 s=2516804956399 rigid (0.0s)
+t=60: 19[w0 g1 c1] 9049[w0 g2 c2] 10058583134573[w0 g1 c2] 5[w1 g1 c2] 173[w1 g1 c2] 1999285846139041[w1 g8 c2]
+   -> Q: class 2 mixes; MR: 9049 x 5 real/Q/real (0.0s)
+t=61: 1019[w0 g1 c1] 3394273320726733[w0 g1 c2] 67[w1 g1 c1] 307[w1 g3 c1] 168154237630441[w1 g36 c1]
+   -> Q: class 1 mixes; MR: 1019 x 67 Q/Q/real (0.0s)
+t=62: 5[w0 g1 c2] 149[w0 g1 c2] 163[w0 g1 c1] 56964870322733[w0 g1 c2] 7[w1 g2 c0] 53[w1 g1 c2] 3347[w1 g1 c1] 1084757[w1 g1 c2] 5135573[w1 g107 c2]
+   -> Q: class 1 mixes; MR: 5 x 53 Q/Q/real; MR2q: r=56964870322733 s=7 c0=1 kmax=124 (0.0s)
+t=63: 11[w0 g1 c1] 1257732550480196701[w0 g3 c2] 13[w1 g1 c2] 211[w1 g1 c1] 5295463[w1 g2 c0] 952469857[w1 g4 c3]
+   -> Q: class 1 mixes; MR: 11 x 211 Q/Q/real; MR2q: r=11 s=5295463 rigid (0.0s)
+t=64: 311[w0 g2 c0] 88971434439113593[w0 g4 c1] 5^2[w1 g1 c2] 39679[w1 g2 c0] 27893965181143[w1 g6 c0]
+   -> NOT CLOSED by Q/MR/MR2q (0.0s)
+t=65: 55340232221128654847[w0 g2 c0] 7[w1 g2 c0] 37[w1 g1 c2] 751[w1 g2 c0] 284512450432261[w1 g1 c2]
+   -> MR: 55340232221128654847 x 37 imagquad/Q/imagquad; MR2q: r=37 s=55340232221128654847 rigid; MR2q: r=284512450432261 s=55340232221128654847 rigid (0.0s)
+t=66: 5[w0 g1 c2] 22136092888451461939[w0 g1 c1] 29[w1 g1 c2] 13663399[w1 g2 c0] 279327840707[w1 g1 c1]
+   -> Q: class 1 mixes; MR: 5 x 29 Q/Q/real; MR2q: r=5 s=13663399 rigid (0.0s)
+t=67: 59[w0 g1 c1] 459647[w0 g22 c0] 8162525047667[w0 g1 c1] 221360928884514619393[w1 g2 c65]
+   -> Q: class 65 = w1 (0.0s)
+t=68: 317[w0 g1 c2] 156139[w0 g3 c1] 8944587325441[w0 g468 c12] 5[w1 g1 c2] 7^2[w1 g2 c0] 11[w1 g1 c1] 227[w1 g1 c1] 2311[w1 g2 c0] 313145656379[w1 g1 c1]
+   -> Q: class 1 mixes; MR: 317 x 5 Q/Q/real; MR2q: r=317 s=7 c0=1 kmax=136 (0.0s)
+t=69: 13[w0 g1 c2] 1283[w0 g1 c1] 53087338301940073[w0 g8 c0] 19[w1 g1 c1] 79[w1 g2 c0] 150427[w1 g9 c1] 3921520352047[w1 g86 c0]
+   -> Q: class 1 mixes; MR: 1283 x 19 Q/Q/real; MR2q: r=1283 s=79 c0=5 kmax=26 (0.0s)
+t=70: 5[w0 g1 c2] 23[w0 g2 c0] 3529[w0 g4 c1] 11351[w0 g2 c0] 384421202731[w0 g3 c1] 129355349[w1 g1 c2] 13690098204413[w1 g1 c2]
+   -> Q: class 2 mixes; MR: 5 x 129355349 Q/Q/real; MR2q: r=129355349 s=23 c0=3 kmax=46; MR2q: r=129355349 s=11351 rigid; MR2q: r=13690098204413 s=23 c0=3 kmax=46; MR2q: r=13690098204413 s=11351 rigid (0.0s)
+t=71: 179[w0 g1 c1] 19786451743867228549[w0 g1 c2] 7[w1 g2 c0] 505967837450319130039[w1 g6 c0]
+   -> NOT CLOSED by Q/MR/MR2q (0.0s)
+t=72: 239[w0 g2 c0] 3089377[w0 g12 c3] 9593611710481[w0 g24 c1] 5[w1 g1 c2] 229399[w1 g6 c0] 12341551[w1 g2 c0] 500402741[w1 g5 c2]
+   -> NOT CLOSED by Q/MR/MR2q (0.0s)
+t=73: 11[w0 g1 c1] 1621[w0 g1 c2] 92459[w0 g1 c1] 8593222374203[w0 g1 c1] 271[w1 g2 c0] 247854961[w1 g2 c3] 210918189919[w1 g2 c0]
+   -> MR: 11 x 210918189919 Q/imagquad/imagquad; MR2q: r=11 s=210918189919 rigid; MR2q: r=92459 s=271 c0=11 kmax=12; MR2q: r=92459 s=210918189919 rigid; MR2q: r=8593222374203 s=271 c0=11 kmax=12; MR2q: r=8593222374203 s=210918189919 rigid (0.0s)
+t=74: 5^2[w0 g1 c2] 47[w0 g2 c0] 431[w0 g10 c0] 184007[w0 g2 c0] 304061516113[w0 g8 c1] 7[w1 g2 c0] 937[w1 g8 c0] 212209[w1 g4 c2] 228443[w1 g1 c1] 89111069[w1 g1 c2]
+   -> Q: class 1 mixes; MR: 5 x 212209 Q/real/real; MR2q: r=228443 s=47 c0=5 kmax=28; MR2q: r=228443 s=184007 rigid; MR2q: r=89111069 s=47 c0=5 kmax=28; MR2q: r=89111069 s=184007 rigid (0.0s)
+t=75: 36529[w0 g16 c0] 478069[w0 g1 c2] 3244984056851[w0 g5 c1] 13[w1 g1 c2] 9907[w1 g1 c1] 2489413[w1 g1 c2] 176749610491[w1 g15 c1]
+   -> Q: class 1 mixes; MR: 478069 x 13 Q/Q/real (0.0s)
+t=76: 18461[w0 g1 c2] 6139255489348978123[w0 g1 c1] 5[w1 g1 c2] 22667359117774297025741[w1 g5 c2]
+   -> Q: class 2 mixes; MR: 18461 x 5 Q/Q/real (0.0s)
+t=77: 226673591177742970257407[w0 g2 c0] 7[w1 g2 c0] 4561[w1 g2 c3] 34369[w1 g2 c5] 206574122607943[w1 g358 c0]
+   -> MR: 226673591177742970257407 x 4561 imagquad/real/biquad (0.0s)
+t=78: 5[w0 g1 c2] 19[w0 g1 c1] 97[w0 g2 c4] 16651[w0 g1 c1] 2954576644566691[w0 g3 c1] 11^2[w1 g1 c1] 3746670928557735045577[w1 g4 c1]
+   -> Q: class 1 mixes; MR: 19 x 11 Q/Q/real (0.0s)
+t=79: 86783[w0 g2 c0] 10447833846617101057[w0 g6 c7] 6271[w1 g6 c0] 144585291773396887423[w1 g2 c0]
+   -> NOT CLOSED by Q/MR/MR2q (0.0s)
+t=80: 29[w0 g1 c2] 27143[w0 g2 c0] 2303748511297056029[w0 g1 c2] 5[w1 g1 c2] 7[w1 g2 c0] 76494740857[w1 g2 c2] 677315930147[w1 g1 c1]
+   -> Q: class 2 mixes; MR: 29 x 5 Q/Q/real; MR2q: r=2303748511297056029 s=7 c0=1 kmax=160; MR2q: r=677315930147 s=27143 c0=13 kmax=12 (0.1s)
+t=81: 13[w0 g1 c2] 23[w0 g2 c0] 3673[w0 g4 c1] 739307[w0 g1 c1] 4466876784143[w0 g2 c0] 2521[w1 g2 c2] 1438626520763144595049[w1 g12 c1]
+   -> Q: class 1 mixes; MR: 13 x 2521 Q/real/real (0.0s)
+t=82: 5[w0 g1 c2] 3187[w0 g1 c1] 2715191[w0 g2 c0] 167648028371783[w0 g2 c0] 101[w1 g1 c2] 16787[w1 g1 c1] 4278154251662074111[w1 g2 c0]
+   -> Q: class 1 mixes; MR: 5 x 101 Q/Q/real; MR2q: r=5 s=4278154251662074111 rigid; MR2q: r=101 s=167648028371783 rigid (0.0s)
+t=83: 11[w0 g1 c1] 37[w0 g1 c2] 329711[w0 g2 c0] 108106810235394743[w0 g2 c0] 7[w1 g2 c0] 165804817111[w1 g10 c0] 12499300673569[w1 g2 c4]
+   -> MR: 329711 x 12499300673569 imagquad/real/biquad (0.1s)
+t=84: 283397[w0 g1 c2] 4994362013[w0 g1 c2] 20499139343[w0 g2 c0] 5^2[w1 g1 c2] 439[w1 g6 c0] 33961[w1 g4 c1] 131449[w1 g8 c0] 592200281599[w1 g2 c0]
+   -> Q: class 2 mixes; MR: 283397 x 5 Q/Q/real; MR2q: r=283397 s=592200281599 rigid; MR2q: r=4994362013 s=592200281599 rigid; MR2q: r=5 s=20499139343 rigid (0.0s)
