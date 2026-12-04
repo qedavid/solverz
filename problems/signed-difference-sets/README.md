@@ -6,7 +6,7 @@ Gordon's table of signed difference sets, circulant weighing matrices included.
 Gordon's table settled, counting results from the literature (3,330 open).
 
 ## Solutions
-[solutions.md](solutions.md) (Z1–Z110); entries the table lists as open although published work
+[solutions.md](solutions.md) (Z1–Z115); entries the table lists as open although published work
 settles them: [corrections.md](corrections.md); papers: [papers](papers/_papers.md).
 Check it yourself: `lake exe cache get`, then `lake build --wfail SignedDifferenceSets`.
 A fresh build compiles about 360 modules, about 12 hours of single-process time on an 8-core
