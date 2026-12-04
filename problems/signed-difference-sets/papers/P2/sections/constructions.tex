@@ -10,14 +10,18 @@ Section~\ref{sec:setsfound}.
 
 \subsection{Transfer}\label{sec:transfer}
 
-Let $N$ be a subgroup of $G$ and $D\in\mathbb{Z}[G]$ with coefficients in $\{0,\pm1\}$. We write
-$\sigma(x) = \sum_{a\in N}D(x+a)$ for the coset sums of $D$ over $N$, and we call $D$ \emph{cross-constant} over $N$
-if for all $x,y\in G$ with $y-x\notin N$ the sum
+\begin{definition}\label{def:crossconstant}
+Let $N$ be a subgroup of $G$ and $D\in\mathbb{Z}[G]$ with coefficients in $\{0,\pm1\}$. Then $D$ is
+\emph{cross-constant} over $N$ if for all $x,y\in G$ with $y-x\notin N$ the sum
 \[
   \sum_{a\in N}D(x+a)\,D(y+a+m)
 \]
-does not depend on $m\in N$. Then the autocorrelation of $D$ outside $N$ depends only on $\sigma$, and the pieces
-of $D$ on the cosets of $N$ can be moved to the cosets of a copy of $N$ in another group.
+does not depend on $m\in N$.
+\end{definition}
+
+We write $\sigma(x) = \sum_{a\in N}D(x+a)$ for the coset sums of $D$ over $N$. If $D$ is cross-constant over $N$, the
+autocorrelation of $D$ outside $N$ depends only on $\sigma$, and the pieces of $D$ on the cosets of $N$ can be moved
+to the cosets of a copy of $N$ in another group.
 
 \begin{theorem}[transfer]\label{thm:transfer} % F17
 Let $G$ and $H$ be finite abelian groups, $N$ a subgroup of $G$, and $D\in\mathbb{Z}[G]$ an element with coefficients

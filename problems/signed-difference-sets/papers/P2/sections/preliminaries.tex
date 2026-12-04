@@ -58,12 +58,16 @@ If $D$ is a signed difference set, then so are $[g]D$ for every $g\in G$ and $-D
 The elements $[g]D$ are the \emph{translates} of $D$. By Result~\ref{lem:translate} the sign of $s$ is not
 determined by the parameters, and we may take $s\ge0$.
 
-A surjective homomorphism $\pi\colon G\to H$ extends to a ring homomorphism $\mathbb{Z}[G]\to\mathbb{Z}[H]$. The
-image $\pi(D)$ is the \emph{contraction} of $D$ to $H$. Its coefficients are the \emph{coset sums}
+\begin{definition}\label{def:contraction}
+Let $\pi\colon G\to H$ be a surjective homomorphism, extended to a ring homomorphism $\mathbb{Z}[G]\to\mathbb{Z}[H]$.
+The image $\pi(D)$ of $D\in\mathbb{Z}[G]$ is the \emph{contraction} of $D$ to $H$. Its coefficients are the
+\emph{coset sums}
 \[
-  \pi(D)(h) = \sum_{\pi(x)=h}D(x),\qquad h\in H,
+  \pi(D)(h) = \sum_{\pi(x)=h}D(x),\qquad h\in H.
 \]
-and the fibres of $\pi$ have size $c = v/|H|$.
+\end{definition}
+
+We write $c = v/|H|$ for the size of the fibres of $\pi$.
 
 \begin{result}[the contraction lemma; {\cite[Lemma~4.1]{he-wu}}, {\cite[Lemma~5.2]{gordon}}]\label{lem:contraction} % C3, C4
 Let $D$ be a signed difference set with parameters $(v,k,\lambda)$ in $G$, let $\pi\colon G\to H$ be a surjective
