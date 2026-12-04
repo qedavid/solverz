@@ -14,9 +14,13 @@ cases not settled here. A KILL refutes the clause (and is a lead: integer counts
 the same with `run` · **Commit.** this folder; `solver/src/bin/x_counts.rs` (5fd8ea2e, unchanged) · **Date.** 2026-12-04.
 **Inputs.** `instances.csv` at commit bb022e87 (the baseline's Solutions Z116–Z118 recorded; sha256 d7d9df63…de02f2), copied
 to `scratch/e39/instances.snapshot.csv`. P2's generator checks that every case not settled at the paper's baseline was run.
-**Validated.** Pending (stated before the run): x_counts kills no case with a set (its own first pass over the 651
-`exists` cases), and it kills every case settled by the count criteria (Lean modules `MarkedCountsRows`, `BoxRows`, and
-N27692, the integer-count example after Proposition `prop:marked`), relabelled open in a copy of the input.
+**Validated.** (2026-12-04, before the run; `validate.tsv`) x_counts's own first pass: no KILL on the 651 cases with a
+set. The known kills: 1,624 cases settled by the count criteria (`MarkedCountsRows` 236, `BoxRows` 1,387, N27692)
+relabelled open in a copy of the input; the run was stopped after 969 of them, every one with v < 384 and some with
+v = 384 (20:12; the rest exhaust their counts slowly, about 3 cases a minute). Of the 969: 899 KILL, among them N27692
+and all 145 `MarkedCountsRows` cases reached; the 70 left open (all `BoxRows`) fail the same counts on H = G (`misses`,
+separate code that passes all 651 cases with a set), the one quotient x_counts does not run. So the outcome below
+speaks of the proper quotients of G.
 **Machine, Runtime.** Ryzen 7 3700X, one process, 8 threads, below-normal priority, cap 3 h per run, < 100 MB.
 **Checked.** No Review.
 
