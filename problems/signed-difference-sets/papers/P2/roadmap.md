@@ -9,7 +9,7 @@ Status: `[ ]` open · `[~]` running · `[x]` done.
 ## 0. Where we are (2026-12-04 evening)
 
 **The current plan is `drafts/plan.md`** (agreed with the user 2026-12-04; phases A to E, the user's steps marked). It
-supersedes the steps below, which stay as history.
+supersedes the steps below, which stay as history: a box not ticked there is done or a step of the plan.
 
 ### As of 2026-12-02 22:45
 

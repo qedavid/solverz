@@ -1,5 +1,7 @@
 # Carried into the appendix of further criteria (wave 3), from wave 1's integration
 
+**Status 2026-12-04 (round 3 of the clean pass): history.** Every open item here was merged into `drafts/audit/README.md` (2026-12-03) and is done, decided (`drafts/review-decisions.md`) or a step of `drafts/plan.md`; e.g. Johnson's Theorem A is a theorem in Section 7 with its Lean, the doubling reach and RDS(469) paragraphs are written, the validation sentence of C.1 is audit row 1.15.
+
 `sections/technical.tex` was only cut where statements moved to Section 4.2 (`rem:defect`, `thm:block`); the rest
 of its text still speaks the old language and is rewritten with the appendix. From the reports
 (`drafts/fix/s03-report.md`, `s04-report.md`, `s05-report.md`, part 4), to apply there:
