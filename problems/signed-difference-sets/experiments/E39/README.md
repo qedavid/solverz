@@ -21,7 +21,22 @@ v = 384 (20:12; the rest exhaust their counts slowly, about 3 cases a minute). O
 and all 145 `MarkedCountsRows` cases reached; the 70 left open (all `BoxRows`) fail the same counts on H = G (`misses`,
 separate code that passes all 651 cases with a set), the one quotient x_counts does not run. So the outcome below
 speaks of the proper quotients of G.
-**Machine, Runtime.** Ryzen 7 3700X, one process, 8 threads, below-normal priority, cap 3 h per run, < 100 MB.
+**Machine, Runtime.** Ryzen 7 3700X, one process, 8 threads, below-normal priority, cap 3 h per run, < 100 MB; the run
+20:12-20:44.
 **Checked.** No Review.
 
-**Outcome.** Pending.
+**Outcome.** (2026-12-04; `counts.tsv`) x_counts's first pass again kills none of the 651 cases with a set. It then
+ran on the open cases in the order of the table and was stopped at 20:44, when all 8 threads had been on cases with
+v = 384 for 8 minutes ((384,344,280) and its group variants: the count search enumerates the multisets on a quotient
+value by value, without memory, and does not end in useful time when c is large and the values crowd near s/|H|).
+**1,999 of the 3,296 open cases ran, all 1,887 with v < 384 and 112 of the 136 with v = 384, and none is excluded** (0 KILL); 1,297
+(v ≥ 384) were not reached. Of the 3,065 cases not settled at p2-baseline-5 (`papers/P2/data/census/open.tsv`) this
+covers the 1,764 with v < 384 and 93 with v = 384. The clause of audit row 2.1 (1) therefore holds for the cases not
+settled here with v < 384; I22's "0 of 3,428" of 2026-11-10 was likely the same kind of partial run (same binary).
+
+## Limits
+
+- Proper quotients only: on H = G the counts with the residue class are Corollary `thm:turyn` with Lemma `prop:box` on
+  G itself, already part of the criteria that settle cases.
+- Cases with v ≥ 384 were not decided; a search with memory (counts as a knapsack over value, sum and square sum)
+  would reach them.
