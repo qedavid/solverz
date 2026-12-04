@@ -660,7 +660,8 @@ def build(ref: str, out: Path, date: str, local: bool) -> int:
             c = sum(1 for r in rows if r["method"] == mrow["name"] and r["method_family"] == mrow["family"])
             if c:
                 key_rows.append(f"| {mrow['family']} | {mrow['name']} | {c:,} | {mrow['credit']} |")
-        fp_rows = ["| First published by | Cases |", "|---|---|"] + [f"| {s} | {c:,} |" for s, c in fp_counts.most_common()]
+        fp_rows = ["| First published by | Cases |", "|---|---|"] + [f"| {s} | {c:,} |" for s, c in fp_counts.most_common()
+                                                                 if s not in (OUR_REPO, THIS_DATASET)]  # others only
         year = date[:4]
         values = dict(version=VERSION, date=date, year=year, doi=DOI, repo_cases=REPO_CASES, zip_name=ZIP_NAME,
                       n_total=f"{n['total']:,}", n_none=f"{n['none']:,}", n_exists=f"{n['exists']:,}",

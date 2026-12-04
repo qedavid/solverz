@@ -26,14 +26,6 @@ repository's other cases or their status; for those, see the repository.
 | of these, sets from Johnson's dataset, checked here | ${n_johnson} |
 | sets for parameters beyond the repository | ${n_beyond} |
 
-## Who published each answer first
-
-${first_public_table}
-
-The column `first_public` of `cases.csv` names the source for each case. Where it is not this project, that source
-published the answer first and should be credited for it; this dataset adds the Lean proof. This project's earlier
-records are pushes to github.com/qedavid/solverz.
-
 ## Files
 
 - `README.md`: this text.
@@ -61,11 +53,11 @@ A file in `sets/` is named by the case's key. Its first line gives the group's c
 
 ## Methods
 
-The paper below proves each method and credits the published ones; its census credits each case to the first method,
-in the paper's order, that settles it. The names are the paper's. Credit: an author and year means a published result,
-which the paper proves for signed difference sets where needed; `new` means the paper proves it first, and what follows
-names the closest published work the paper cites; `search` marks a computer search, whose certificate Lean checks. The
-methods without cases here are not listed.
+Each case is credited to the first method, in the order of the paper below, that settles it. The names follow the
+paper's headings where it has one. Credit: an author and year means a published result, which the paper proves for
+signed difference sets where needed; `new` means the method is the paper's and our literature searches found no earlier
+source, and what follows names related work the paper cites; `search` marks a computer search whose certificate Lean
+checks. Methods that settle no case here are not listed.
 
 ${method_key}
 
@@ -76,42 +68,51 @@ lake exe cache get
 lake build --wfail SignedDifferenceSets
 ```
 
-`lake exe cache get` downloads Mathlib's compiled files (about 455 MB, 6.5 GB unpacked). The build compiles every module
-the library root imports, with warnings as errors. No proof uses `sorry`, an `axiom` of its own or `native_decide`, and
-`#print axioms` of each theorem shows only `propext`, `Classical.choice` and `Quot.sound`. A fresh build takes about 108
-hours of single-process module time on an 8-core desktop (the longest module about 3.1 hours), and Lake runs several
-modules at once. Single modules need up to 12.3 GB of RAM; Lake cannot limit how many run at once, so with less than
-32 GB build the heaviest first, one at a time:
+The first command downloads Mathlib's compiled files; the second compiles every module the library root imports, with
+warnings as errors. No module contains `sorry`, an `axiom` of its own or `native_decide`; `#print axioms` on a case
+theorem shows `propext`, `Classical.choice` and `Quot.sound`.
+
+We built the library on an AMD Ryzen 7 3700X (8 cores, 16 threads) with 32 GB of RAM under Windows 11. There the logged
+build times of the modules add up to 108 hours; Lake builds several modules at once. The largest memory peak we
+measured for a single module was 12.3 GB. Lake cannot limit how many modules run at once; to stay within memory, build
+the largest ones first, one at a time:
 
 ```
-lake build SignedDifferenceSets.HalfRows.Part10      # 12.3 GB
-lake build SignedDifferenceSets.EvenRows.N664        #  8.9 GB
-lake build SignedDifferenceSets.UnramifiedRows       #  8.6 GB
-lake build SignedDifferenceSets.OrbitRows.Part59     #  8.5 GB
-lake build SignedDifferenceSets.LiftRows.Part04      #  8.0 GB
+lake build SignedDifferenceSets.HalfRows.Part10
+lake build SignedDifferenceSets.EvenRows.N664
+lake build SignedDifferenceSets.UnramifiedRows
+lake build SignedDifferenceSets.OrbitRows.Part59
+lake build SignedDifferenceSets.LiftRows.Part04
 lake build --wfail SignedDifferenceSets
 ```
 
 ## The paper
 
 The methods are presented in a paper in preparation: D. R. Schneider, "Signed difference sets in abelian groups:
-classical methods, new nonexistence criteria and constructions, formally verified in Lean". It proves the criteria
-behind the column `method`, credits the published ones to their sources, and maps each of its results to its Lean
-theorem. Once the paper is public, a later version of this dataset links it and gives each criterion's theorem number
-in the paper.
+classical methods, new nonexistence criteria and constructions, formally verified in Lean". A later version of this
+dataset is to link it and give each method's place in it.
 
 ## Use of AI
 
 This work was done with AI tools (Anthropic's Claude models). They searched the literature, found and proved the
 nonexistence criteria, ran the searches and wrote the Lean proofs; the author directed the work and decided which
-results to keep. Every answer here is checked by Lean 4, and before a result was accepted, a separate AI agent tried to
-break it.
+results to keep. Every answer here is checked by Lean 4; before we accepted a result of our own, a separate AI agent
+tried to break it.
 
 ## Source
 
 Built by `papers/P2/zenodo/release.py` of the problem `signed-difference-sets` from tag `${snapshot_tag}` of
 github.com/qedavid/solverz (commit `${snapshot_commit}`): the files of the project's commit `${base_commit}` (tag
 `${base_tag}`) with the release files.
+
+## Earlier public records
+
+The column `first_public` names, for each case, the earliest public record of its answer that we know. These sources
+published answers first; this dataset adds the Lean proof:
+
+${first_public_table}
+
+The other cases were first public in this project's repository (github.com/qedavid/solverz) or are first public here.
 
 ## References
 

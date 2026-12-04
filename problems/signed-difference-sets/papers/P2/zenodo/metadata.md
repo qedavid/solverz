@@ -35,29 +35,21 @@ This dataset settles 19,390 of them in Lean 4. For 18,656 no signed difference s
 an explicit set; 231 of these sets are Johnson's (Zenodo 10.5281/zenodo.24643024), checked here in Lean. Three further
 sets, for parameters outside the repository, are included and marked.
 
-13,781 of the 19,390 answers were first published by this project (in github.com/qedavid/solverz since November 2026, or
-here). The others were first published by Gokanakonda (2,967), Johnson (2,499), Masselot (44), 4ndrxxs (36), the earlier
-literature (28), Gordon's 2026 update (22) and two ProofXiv notes (13); the column first_public of cases.csv credits
-each case.
-
 Files: cases.csv has one row per case: Gordon's key, the answer, the Lean theorem, the set file, the method that settles
-it and its first public record. The zip holds the Lean library, the sets and the licences.
+it and the earliest public record of the answer that we know; where another source published an answer first, that
+column credits it. The zip holds the Lean library, the sets and the licences.
 
-How to check: run lake exe cache get, then lake build --wfail SignedDifferenceSets. No proof uses sorry, an axiom of its
-own or native_decide, and #print axioms shows only propext, Classical.choice and Quot.sound. A full build takes about 108
-hours of module time on an 8-core desktop, and single modules need up to 12.3 GB of RAM; README.md gives the build order
-for machines with less than 32 GB.
+How to check: run lake exe cache get, then lake build --wfail SignedDifferenceSets. README.md describes the machine we
+built it on and the build order for limited memory.
 
 Use of AI: this work was done with AI tools (Anthropic's Claude models). They searched the literature, found and proved
 the nonexistence criteria, ran the searches and wrote the Lean proofs; the author directed the work and decided which
-results to keep. Every answer here is checked by Lean 4, and before a result was accepted, a separate AI agent tried to
-break it.
+results to keep. Every answer here is checked by Lean 4; before we accepted a result of our own, a separate AI agent
+tried to break it.
 
 The methods are presented in a paper in preparation: D. R. Schneider, "Signed difference sets in abelian groups:
-classical methods, new nonexistence criteria and constructions, formally verified in Lean". It proves the criteria behind
-the column method, credits the published ones to their sources, and maps each of its results to its Lean theorem. The
-method names in cases.csv are the paper's. Once the paper is public, a later version of this dataset links it and gives
-each criterion's theorem number in the paper.
+classical methods, new nonexistence criteria and constructions, formally verified in Lean". The method names in
+cases.csv follow its headings. A later version of this dataset is to link it and give each method's place in it.
 
 ## Related works
 
