@@ -1,4 +1,6 @@
-# Handoff (2026-12-02 evening): where P2 stands and what is open
+# Handoff (2026-12-02 evening): where P2 stood then (history)
+
+**Superseded by `drafts/plan.md` (2026-12-04).** Items 1 to 4 are done; items 5 to 10 are steps of that plan.
 
 Read first after a context reset: this file, then `papers/P2/roadmap.md` §1, `drafts/review-decisions.md` (the end:
 "Decisions after the rewrite"), `drafts/fix/appA-carry.md`, `drafts/open-items.md`, `state.md` (top). The earlier
@@ -15,7 +17,7 @@ note is `drafts/handoff-2026-12-01.md` (history).
 ## Where the paper stands
 
 - The fix pass (`drafts/fix-plan.md`) has rewritten everything except the Introduction: §2-§12 and Appendices A-C
-  are in the new style and in `build/main.pdf` (111 pages: core pp. 1-64, Appendices A-D pp. 65-106, references
+  are in the new style and in `build/main.pdf` (111 pages then: core pp. 1-64, Appendices A-D pp. 65-106, references
   pp. 106-111). The frozen old draft is the tag `signed-difference-sets/P2-pre-fix` (`build/main-pre-fix.pdf`).
 - §2 was iterated with the user and is the accepted standard; the guide is `drafts/writing-guide.md`.
 - Checked line by line by the main session: §2-§9. Read in part: §10 (first two thirds), §11 (opening), §12 (all).
@@ -48,7 +50,7 @@ note is `drafts/handoff-2026-12-01.md` (history).
 2. **DONE 2026-12-02 night, no error found: the main session's check of what it had not read:** Appendix A (part 2's rewritten hypotheses first:
    `prop:ruleT`, `prop:spike`, `prop:splitsearch`, `thm:dichotomy`, the joins, `prop:halvedjoin`, `prop:twoadic`),
    the rest of §10 and §11.
-   IN PROGRESS (2026-12-02 night). Checked line by line against the frozen statements, each equivalent and each
+   Done (2026-12-02 night). Checked line by line against the frozen statements, each equivalent and each
    proof re-derived, no error found: `eq:pcount`, `thm:confinement`, `prop:levels`, `thm:intchannel`,
    `prop:splitsearch` (with the Z_140 sentence), `thm:z3z3`, `prop:ownership`, `prop:ruleD` (C = p(p-1)m^2),
    `thm:dichotomy`, `prop:ruleT`, `prop:join2`, `prop:join4`, `prop:join8` (a), (b) (identity re-derived),
@@ -75,7 +77,7 @@ note is `drafts/handoff-2026-12-01.md` (history).
    Gordon's RDS table, commit ed71b70; marked not formalized; bib `gordon-rds-db`); the sentence on p-groups with
    n a power of p in §10.5 (macro `\openSamePrime` = 50); a sixth open problem `prob:oneminus` in §12 (macros
    `\oneMinusNotSettled` = 97, `\oneMinusOpen` = 25: the recorded 258 was a count of an earlier state).
-   STILL TO WRITE: 'what doubling does not reach', a short paragraph in Appendix B.3 with a one-clause pointer in
+   Written since (round 1 and item 3): 'what doubling does not reach', a short paragraph in Appendix B.3 with a one-clause pointer in
    §9.3 (the user's decision); its counts (37 cases with a halved set, T found for 8) are from old records and
    must be re-derived from the data first. Original entry: sentences decided earlier but not written** (no macro or no fixed wording): what doubling does not reach
    (WP1.13); the 258 open cases with one coefficient −1 (macro `\oneMinusOpen`); the existence frontier (WP1.12);
