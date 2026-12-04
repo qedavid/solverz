@@ -56,7 +56,7 @@ def write_tsv(name: str, rows: list[dict]) -> None:
 
 
 def main() -> None:
-    mode, instances, exe, work = sys.argv[1], Path(sys.argv[2]), sys.argv[3], Path(sys.argv[4])
+    mode, instances, exe, work = sys.argv[1], Path(sys.argv[2]), str(Path(sys.argv[3]).resolve()), Path(sys.argv[4])
     work.mkdir(parents=True, exist_ok=True)
     with instances.open(encoding="utf-8", newline="") as f:
         reader = csv.DictReader(f)
