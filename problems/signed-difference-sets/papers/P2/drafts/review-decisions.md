@@ -108,3 +108,7 @@ with the user's read, refuter, release.
 - Open problem 2 gets one sentence on the Lander partial results, marked not formalized (done, 4ba31b4b).
 - Section 4's three skippable blocks: decided at the trim.
 - The two model papers (Leung-Schmidt 2016, Nelson-Swartz 2025): used at the polish; added to the user's fetch list.
+- Audit row 2.3: one sentence in Section 9 on the partial-difference-set construction's reach (2 with a set, 43
+  impossible, 13 unknown), numbers as macros from the data; given to the round-2 fix agent.
+- Check 2 (`thm:epattern` vs Lean): close the gap in Lean (a certificate-free corollary and the explicit alpha);
+  check 1 (`rem:ramified`): formalized, gets its own index row.
