@@ -2049,6 +2049,8 @@ public import SignedDifferenceSets.CosetRows.Part83
 public import SignedDifferenceSets.CosetRows.Part89
 public import SignedDifferenceSets.CosetRows.Part90
 public import SignedDifferenceSets.CosetRows.Part92
+public import SignedDifferenceSets.General.EPattern
+public import SignedDifferenceSets.Tests.GeneralEPattern
 
 /-!
 # Signed difference sets
