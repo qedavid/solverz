@@ -141,7 +141,7 @@ $\Delta_y+\eta_L(1-p)$ on one coset $x_L+L$ and $\Delta_y+\eta_L$ on the others.
 
 Let $\alpha_y$ and $\beta_y$ be the numbers of lines $L$ owned by $y$ with $\eta_L = 1$ and with $\eta_L = -1$. Every
 line has one owner, so $\sum_y(\alpha_y+\beta_y) = p+1$. A nontrivial character $\xi$ of $\mathbb{Z}_p^2$ with kernel
-$L$ has $\xi(D_y) = -\eta_Lq\,\xi(x_L)$ if $y$ owns $L$ and $\xi(D_y) = 0$ otherwise, and each line is the kernel of
+$L$ has $\xi(D_y) = -\eta_Lp\,\xi(x_L)$ if $y$ owns $L$ and $\xi(D_y) = 0$ otherwise, and each line is the kernel of
 $p-1$ characters. Hence Parseval's identity and Fourier inversion on $\mathbb{Z}_p^2$ give
 \[
   k_y = \Delta_y^2+(p-1)(\alpha_y+\beta_y)\qquad\text{and}\qquad
@@ -227,9 +227,9 @@ $D(x,y)$ with $y\equiv r\pmod 7$. For fixed $x$ the argument of $T_a$ in~\eqref{
 $\mathbb{Z}_7$ as $y$ does, and for $a\neq a'$ in $A_r$ the pair of the arguments of $T_a$ and $T_{a'}$ runs over
 $\mathbb{Z}_7^2$ as $(x,y)$ does. By the first two relations of~\eqref{eq:c7c49T}, the sum $F(x,y)$ on the right
 of~\eqref{eq:c7c49inv} therefore satisfies $\sum_yF(x,y) = 0$ for every $x$ and $\sum_{x,y}F(x,y)^2 = 7\cdot168\,\mu$.
-Squaring~\eqref{eq:c7c49inv} and summing over $x$ and $y$ gives $49w = 7\sum_x\sigma(x,r)^2+1176\,\mu$, that is,
+Squaring~\eqref{eq:c7c49inv} and summing over $x$ and $y$ gives $49N = 7\sum_x\sigma(x,r)^2+1176\,\mu$, that is,
 \begin{equation}\label{eq:c7c49count}
-  \sum_{x\in\mathbb{Z}_7}\sigma(x,r)^2 = 7\,(N-24m) .
+  \sum_{x\in\mathbb{Z}_7}\sigma(x,r)^2 = 7\,(N-24\mu) .
 \end{equation}
 Hence $\mu\le2$.
 
@@ -250,8 +250,8 @@ So $\sigma(x,r)$ does not depend on $x$, and $\psi(\sigma) = 0$ for the characte
 But $\psi(\sigma) = \chi(D)$ for the character $\chi(x,y) = \omega^x$ of $G$, and $|\chi(D)|^2 = 196$.
 \end{proof}
 
-The proposition concerns the parameters $(343,196+\lambda,\lambda)$ with
-$\lambda\in\{0,3,11,20,36,51,75,96,128\}$, the values for which $196+343\lambda$ is a square. For $\lambda = 0$ it says
+The proposition concerns the parameters $(343,196+\lambda,\lambda)$ with $\lambda = 0$, $3$, $11$, $20$, $36$,
+$51$, $75$, $96$ and $128$, the values for which $196+343\lambda$ is a square. For $\lambda = 0$ it says
 that there is no $\mathbb{Z}_7\times\mathbb{Z}_{49}$-invariant weighing matrix of weight $196$; the cases with
 $\lambda>0$ that it alone excludes stay open in our counts (Section~\ref{sec:open}). The proof uses neither $\lambda$
 nor $s$. Its first two steps are Turyn's ideal argument with Kronecker's theorem, as
