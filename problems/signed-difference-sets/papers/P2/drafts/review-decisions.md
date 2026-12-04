@@ -101,3 +101,10 @@ with the user's read, refuter, release.
 
 - Round 1 of the clean pass (`P2-round1-changed-pages.pdf`): the user read it, "looks good".
 - The 27 sources: the user fetches them later; the comparison (plan step 2) waits.
+- Solutions: the about 22 cases newly checked in Lean are listed with the baseline (`drafts/baseline-candidates.md`)
+  and approved by the user before the tag; the baseline and the v1.0 data package draft are prepared by an agent
+  (running since 2026-12-04 18:05), nothing published.
+- The Lander goal `LanderLms.Goal`: a refuter audits it before approval, when the Lander work resumes.
+- Open problem 2 gets one sentence on the Lander partial results, marked not formalized (done, 4ba31b4b).
+- Section 4's three skippable blocks: decided at the trim.
+- The two model papers (Leung-Schmidt 2016, Nelson-Swartz 2025): used at the polish; added to the user's fetch list.
