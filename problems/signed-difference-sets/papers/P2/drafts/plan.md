@@ -13,15 +13,17 @@ Status: `[ ]` open · `[~]` running · `[x]` done (with the commit).
 - [~] COMPUTE2 (Lander, the whole family to t = 20); its output goes to `problems/lander-lms`, not to P2.
 
 ## Phase A: fix
-1. [~] Round 2 of the clean pass (the fix agent since 18:20): the text fixes of `drafts/audit/README.md` §1 (1.1 to 1.23) and the decided
+1. [x] Round 2 of the clean pass (done 18:45, `drafts/round2-log.md`; pages to the user; row 2.3 waits for the sources; row 2.1
+   by an agent since 19:50 after re-deriving its counts; 1.21 folded into the audit's O4): the text fixes of `drafts/audit/README.md` §1 (1.1 to 1.23) and the decided
    content of §2 not yet written, applied by an agent and checked by the researcher; the researcher's line-by-line
    read of Appendices B and C (1.21). Then the changed pages to **you**.
-2. [~] The two checks (2026-12-04): `rem:ramified` is formalized (`General.pow_mul_pow_dvd_cross_ram`,
+2. [x] The two checks (2026-12-04, d909b2bb, c5944ed6): `rem:ramified` is formalized (`General.pow_mul_pow_dvd_cross_ram`,
    `General.exists_fixed_of_ramified`, listed under `thm:ramified`): it gets its own index row after round 2;
    `thm:epattern`: the user chose to close the gap in Lean (agent since 18:22, `General/EPattern.lean`). Was: the remark after Theorem 7.12 (`rem:ramified`: in Lean, then its index row; else a mark);
    Theorem A.x (`thm:epattern`) against Lean (a dagger or a narrower statement if Lean has less).
 3. [x] Round 3: the 24 stale record entries (`drafts/audit/README.md` §8): f44f4f36, 4cdbc76b, 762624fb, 5087cb34.
-4. [ ] The baseline: **you** approve the candidate Solutions; then the tag, the numbers regenerate, the researcher
+4. [~] The baseline: **you** approved 23 of the 24 candidates (N36257 after review R137, running); the agent sets
+   the tag `p2-baseline-5` and applies the sentences (since 19:46). Was: **you** approve the candidate Solutions; then the tag, the numbers regenerate, the researcher
    applies the sentences that change with it.
 5. [ ] The v1.0 data release: **you** check the package, publish it and send Gordon the link.
    Optional, any time: the two small Lean results (Hollon-Rangaswamy-Setlur `rem:pds`; the fold of relative difference

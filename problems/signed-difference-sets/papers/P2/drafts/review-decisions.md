@@ -123,3 +123,5 @@ with the user's read, refuter, release.
 - The baseline's candidate Solutions (2026-12-04 evening): the user approves 23 of the 24 in
   `drafts/baseline-candidates.md` (14 by C90, 7 by C55, 2 by C54); N36257 (C41) after a short refuter check of
   its row, then to the user again. The tag waits only for the 23.
+- Row 1.21 (the line-by-line read of Appendices B and C) is folded into the audit's O4 (wave 2), which reads them
+  with the four checks; the findings go through with the user.
