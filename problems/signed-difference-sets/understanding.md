@@ -2,10 +2,10 @@
 
 **Holds.**
 - Gordon's table has 70,543 rows (`instances.csv`); He–Wu's four obstructions and three
-  constructions leave 22,459 open (README, reproduced by the importer). On 2026-11-07 the table
-  is 91.03% settled, 6,331 open (journal); our Lean-checked rules and objects settle 16,101 rows
-  Gordon lists Open (`solutions.md`, Z1–Z33).
-- Every `none` rule so far is local: one quotient H, one prime p, a congruence modulus
+  constructions leave 22,459 open (README, reproduced by the importer). On 2026-12-01 the table
+  is 95.28% settled, 3,330 open (P2 `numbers.tex`, p2-baseline-4; 2026-12-01 evening: 3,098 after Johnson's 232 sets certified in Lean, minus the 11 cases settled that night once recorded); our Lean-checked rules and objects settle 19,086 rows
+  Gordon lists Open (`solutions.md`, Z1–Z110).
+- Until I23 every `none` rule was local (tomography, C40–C44, is the global exception): one quotient H, one prime p, a congruence modulus
   (p^(e/2) from self-conjugacy C5/C13/C14/C23, Ma's lemma C21, the Sylow trace C22, the
   character rules C17/C19/C20) or a multiplier orbit structure (C9/C10 for every n, I13; the
   orbit search I5; coset sums A7, widened by self-conjugate primes C25; field descent C27)
@@ -53,8 +53,9 @@ folder `scratch/ideator/2026-11-06-core-{none,exists}.md`):
   No exponent bound helps there (D14x, 2026-11-09, `scratch/d14x/report.md`): the published
   non-cyclic forms (Ma–Schmidt 1995 Lemma 3.2, the Hadamard descents) need D ≥ 0 or a ±1
   array, and apply only at C21 margin ≥ ½, which no open K-arith row reaches (≤ 0.444); a
-  Ma lemma without the |S|/exp loss is false for SDS (it would kill 70 `exists` rows, e.g.
-  N2, N127, N658). Of the 2,070 open K-arith rows, 698 have no non-cyclic Sylow subgroup at
+  Ma lemma without the |S|/exp loss is false for SDS (it would kill 445 `exists` rows, P2's `
+oLossExists`
+  at p2-baseline-4, 441 at p2-baseline-3 (C110); e.g. N2, N127, N658). Of the 2,070 open K-arith rows, 698 have no non-cyclic Sylow subgroup at
   stake (227 with no p | gcd(v, n), b ≥ 1; 471 with cyclic ones).
 - The near-miss classes still give way to sharper local rules: Ma's lemma at its edge (C33, and its divided search
   C34) and Schmidt's field descent (C32 one step, C35 chains) reach 257 open rows together (class C 142, D2 55, D3 36,
@@ -64,16 +65,23 @@ folder `scratch/ideator/2026-11-06-core-{none,exists}.md`):
   without search when no value counts exist (C39), this reaches about 140 more rows, mostly p = 2 and class C/D2. Counting
   the plain coset sums adds nothing (C7's LP already has it; `x_counts`, 0 kills on 3,428 rows).
 - All quotients at once can decide a group no single quotient can: on Z_p × Z_p the p + 1 line contractions determine D
-  (Σᵢ Yᵢ(πᵢx) = pD(x) + s), and integrality mod p kills all 52 open Z_p² rows (I23, exploration; C40 in Lean for nine so
-  far; pairs of quotients are provably too weak, D15x). It is the first global argument that reaches core rows, and it
+  (Σᵢ Yᵢ(πᵢx) = pD(x) + s), and the line search kills all 52 open Z_p² rows (I23, exploration; integrality mod p alone for 49, the {0,±1} values for N3066,
+  N35724, N35796; in Lean via C40/C41). Pairs of quotients do not kill the 107 D15x rows (C111: a hand lemma for 94, an
+  unreviewed exhaustive search for 13; not 'most core rows'). It is the first global argument that reaches core rows, and it
   carries over: on any Z_p² quotient (175 more rows, 160 through Z_7²), through hyperplanes of Z_p^r (48), on Z_p² × Z_m (69,
   unchecked). It is strong where p is large (p(p − 1)/2 conditions mod p) and weak at p = 3, 5 alone; Z_{p^a} × Z_p gave
   nothing. The cost moves to listing the line vectors (multipliers, lattices for p ≥ 11).
-- Open 2026-11-10: 6,044 rows; class C 2,095 (the arithmetic core), B1–B3 2,153 (cut orbit searches), D1–D3 1,340,
-  A 232, unclassified 224.
+- Open 2026-11-19: 5,566 rows (2026-12-01: 3,330; evening: 3,098, see above). The rounds of 2026-11-15/17 (outside this worktree; hand-over `scratch/handover/` in the main
+  folder) decide about 3,087 of them in exploration: 2,615 `none` by rules and engines (the channel join on Tan's Thm 3.4, the
+  ant round's character-value lists and spectral decision, lattice closing of the mod-q branch tree, block classification,
+  complement positivity, Ma towers, I25's quotient split), 416 sets, 56 tomography rows; 2,631 stay undecided. Most of the
+  decided rules are classical in idea (Tan's channels, the Iiams–Liebler–Smith sieve, Turyn, Lander, Arasu–Ma); what is new is
+  their SDS form, the exhaustive searches as certificates and the Lean. None of it counts until Lean checks it row by row.
 
 **So a Solution must.** Per row: a set Lean checks, or a rule's Lean theorem plus its
 Lean check for that row; and, before it is proposed, a check against the known
 constructions of Gordon, He–Chen–Ge and He–Wu. For the core K, a rule that reads the
 {0, ±1} values on G itself (several quotients or primes at once, or the lift from a quotient
 to G as in I16, which today reaches only v ≤ 36), with a certificate the kernel can check.
+
+**New criteria of 2026-12-01 (night 1).** C113 (the E-pattern: coset sums Y = a∘π + p^b E with the difference identity (E1); excludes 27 open rows, 4 already in Lean), C115 (Arasu–Ma for SDS on non-cyclic G; 5 open rows once in Lean), C114 (signed unions of octic classes: two new Pell-type families beyond the table). Johnson's Theorem A excludes 4 more open rows conditionally (E35). The exhaustive-search labels were traced case by case (E: 565 after E34, R128).

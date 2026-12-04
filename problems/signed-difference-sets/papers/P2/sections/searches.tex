@@ -1,0 +1,164 @@
+\section{Computer searches}\label{app:searches}\label{app:data}
+
+This appendix describes the searches by which the criteria decide cases, the searches that found the new sets, and
+the searches on the cases not settled here.
+
+\subsection{Searches that certify a case}
+
+A criterion reduces a case to a finite question: is there an integer vector on a quotient $H$ of $G$ that meets the
+conditions of Result~\ref{lem:contraction} and those of the criterion? One search answers it for all criteria. It
+assigns the coset sums orbit by orbit, keeps running sums of the values, their squares and absolute values and the
+autocorrelation at every shift, cuts a branch when no completion can meet the targets, and tests what remains by the
+condition of the criterion. A search in which nothing remains proves nonexistence; its tree is the certificate, which
+Lean's kernel checks in parts cut at a fixed depth.
+Table~\ref{tab:tests} lists the tests by criterion.
+
+\begingroup\small
+\begin{longtable}{@{}p{0.19\textwidth}p{0.55\textwidth}p{0.2\textwidth}@{}}
+\caption{Finite tests behind the criteria.}\label{tab:tests}\\
+\toprule
+Criterion & Finite test & Statements\\
+\midrule
+\endfirsthead
+\toprule
+Criterion & Finite test & Statements\\
+\midrule
+\endhead
+Self-conjugacy & residue class, moments and interval bound of the divided coset sums; marked counts per coset;
+several moduli by the Chinese remainder theorem; search over the fibre sums $bH+\varepsilon q[h_0]$ &
+\raggedright Cor.~\ref{thm:turyn}, Lemma~\ref{prop:box}, Thm.~\ref{thm:rigid}, Prop.~\ref{prop:marked}\tabularnewline
+Multipliers & orbit search: exhaustion over the orbits of the multipliers; coset search on a quotient;
+fixed-subgroup congruences; orbit fibres on an image & \raggedright Cor.~\ref{thm:mcfarland}, Prop.~\ref{prop:orbitfibres}\tabularnewline
+Partial and ramified multipliers & search for the elements $w$ of condition~(b), which must be point masses;
+exhaustion over the orbits of $t$ & \raggedright Cor.~\ref{thm:partial}, Thm.~\ref{thm:ramified}\tabularnewline
+Second multiplier & Walsh transform over the $2$-part of a fixed fibre, with Parseval & \raggedright Thm.~\ref{thm:defectmult}\tabularnewline
+Forced cosets & exact coset counts per multiplier class; a dynamic programme over $[-c,c]$ and its relaxation; the
+second-order count & \raggedright Prop.~\ref{prop:ruleq}\tabularnewline
+Fibre residues & residue-constrained search; class-value search on $\mathrm{Fix}(t)$ & \raggedright Props.~\ref{prop:fibreres},
+\ref{prop:crosslink}\tabularnewline
+Ma's lemma & divided contraction: search for $Z$; coset-type counts with an integer Farkas certificate; blocks:
+inversion modulo $27$, mass, class count, exact cover & \raggedright Cor.~\ref{thm:ma}, Prop.~\ref{prop:divided},
+Thms.~\ref{thm:defect}, \ref{thm:block}, Props.~\ref{prop:blockB}--\ref{prop:blockquot}\tabularnewline
+Halving & search on the halved parameters; pair search for $(Z,T)$ & \raggedright Thm.~\ref{thm:halving}\tabularnewline
+Mod-$q$ vanishing & split into relations exact over $\mathbb{Z}$; branch search, each branch closed by a verified
+Fincke--Pohst lattice enumeration & \raggedright Cor.~\ref{thm:modq}, Prop.~\ref{prop:modqsplit}\tabularnewline
+Field descent & Baumert's method on cyclic groups (below); Kronecker coset search; agreement of the level shifts and
+signs & \raggedright Cor.~\ref{thm:fbound}, Result~\ref{thm:kronecker}, Thms.~\ref{thm:inertia}, \ref{thm:intchannel},
+Prop.~\ref{prop:levels}\tabularnewline
+Lines & line tomography: one admissible contraction per line, coupled by~\eqref{eq:linesum}; fibre types; ownership
+test; knapsack of the line signs & \raggedright Lemma~\ref{thm:ils}, Thm.~\ref{thm:lineblocks}, Props.~\ref{prop:ownership},
+\ref{prop:ruleD}\tabularnewline
+Channels & complete lists of channels of order $2$ and of prime-power order with Tan's multipliers, and their
+join~\eqref{eq:join}; residues modulo $4$ of twisted contractions; integrality on subgroups; search for $X_0$ over the
+orbits of $y\mapsto py$ & \raggedright Cor.~\ref{thm:tan}, Thm.~\ref{thm:signedam}, Props.~\ref{prop:klein},
+\ref{prop:join2}--\ref{prop:oddfibre}, \ref{prop:twoadic}\tabularnewline
+$p$-groups & residue reachability of character sums; slice profiles with a Lagrangian bound &
+\raggedright Thms.~\ref{thm:smallexp}, \ref{thm:sylow}, Prop.~\ref{prop:sc2}\tabularnewline
+Slices & slice-weight search over $t$-fixed contractions & \raggedright Cor.~\ref{cor:ruleW}, Thm.~\ref{thm:ruleR}\tabularnewline
+Small cases & exhaustion of all sign patterns; contraction, then a lift (below) & \raggedright Result~\ref{lem:contraction}\tabularnewline
+\bottomrule
+\end{longtable}
+\endgroup
+
+\paragraph{Baumert's method.}
+On a cyclic group $\mathbb{Z}_v$, Baumert's spectral method~\cite{baumert} decides existence level by level over the
+divisors $d>1$ of $v$, in increasing order. The coset sums $a_d$ on $\mathbb{Z}_d$ split as
+$d\,a_d = \sum_{e\mid d}P_e$, where $P_e$ carries the characters of order $e$; the lower levels fix $P_e$ for $e<d$, so
+level $d$ chooses $P_d$. For $t$ in the decomposition group of every prime ideal above $n$ at level $d$,
+Result~\ref{thm:kronecker} gives $P_d(te) = \varepsilon P_d(e+j)$ for all $e$, with a sign $\varepsilon$ and a shift
+$j$, so along each cycle of $y\mapsto t(y-j)$ one value of $a_d$ determines the others. A level must meet the
+conditions of Result~\ref{lem:contraction}, contract to the lower levels and satisfy
+$\sum_h|a(h)|\le k\le\sum_h\bar m(a(h))$ (Proposition~\ref{prop:marked}). If no choice survives the level $d = v$, for
+both signs of $s$ and every pair $(\varepsilon,j)$, then $\mathbb{Z}_v$ has no signed difference set with parameters
+$(v,k,\lambda)$. This is formalized for cyclic groups only.
+
+\paragraph{Contraction, then lift.}
+For the smallest cases the search runs on $G$ itself. It lists, up to translation and negation, the integer vectors $b$
+on a quotient $H$ that meet the conditions of Result~\ref{lem:contraction} and have their largest absolute value at
+$0$. For each $b$ it assigns the cosets one by one, each with every sign pattern of the right sum, cuts a branch when
+at some shift the autocorrelation of the assigned part is further from $\lambda$ than the pairs not yet assigned can
+make up, and keeps only the lexicographically least image under the affine maps of $G$ that fix every coset. This is
+the method of Gordon~\cite[\S5]{gordon}, after Algorithm~1 of Arasu, Gordon and Zhang~\cite{agz}.
+
+\subsection{Searches for a set}\label{app:setsearch}
+
+A set needs no certificate: Lean's kernel checks it, however it was found. The methods of Table~\ref{tab:methods} are
+these. A \emph{transfer} carries a set fibre by fibre to another group with the same quotient
+(Section~\ref{sec:transfer}) and keeps it if it is a signed difference set. An \emph{orbit set} is a signed union of the orbits of a prescribed group of
+automorphisms whose nontrivial character values all have absolute value $\sqrt n$, found by meeting in the middle as in Gordon's
+searches~\cite[\S5]{gordon}; the \emph{search on the orbits of a multiplier group} takes a group of multipliers. A
+\emph{channel join} runs the join~\eqref{eq:join} as a search for a set. \emph{Norm-equation lists} solve
+$\alpha\bar\alpha = n$ in the cyclotomic integers for each character value and decide from the spectrum whether a set
+exists. \emph{Block structures} assemble a set from blocks on the cosets of a subgroup with prescribed character
+values, taken from precomputed lists or found by an integer program.
+
+An \emph{exhaustive search} runs to the first set;
+\emph{spectral annealing} is simulated annealing on the spread of the values $|\chi(D)|^2$; \emph{iterated projections}
+alternate between elements with flat spectrum and signed sets with $k$ nonzero values. A few sets come from others: a
+product with a group-developed weighing matrix, the subtraction of a coset of a subgroup, a transfer of fibres to
+another complement, and an ansatz from the inertia theorem (Theorem~\ref{thm:inertia}) on a circulant weighing matrix.
+
+The \emph{signed building sets} of Example~\ref{ex:twins} come from an integer program on a subgroup $N$ of index $3$:
+it looks for $A_0,A_1,A_2\colon N\to\{0,\pm1\}$ with prescribed sums such that every nontrivial character $\psi$ of $N$
+is nonzero on exactly one of them, with $|\psi(A_t)| = 9$ there. As the pieces do not interact, it decides for each
+sum and each set of classes of characters under the automorphisms of $N$, by an integer program solved with HiGHS,
+whether a piece is nonzero on exactly these classes, and then looks for a partition of the classes into three such
+pieces.
+
+Proposition~\ref{prop:lehmer} on the signed unions of cyclotomic classes of order $8$ rests on a case analysis: by the
+cyclotomic numbers of order $8$, each sign pattern, up to negation, shifts of the classes and change of the primitive root, gives
+equations in integers $x,y,a,b$ with $p = x^2+4y^2 = a^2+2b^2$, which a program solves in each of four cases. For prime
+powers that are not prime, an exhaustive search over the same elements decides each field.
+
+\subsection{Searches on the cases not settled here}\label{app:opensearch}\label{sec:open-search}
+
+We call a search that finds no set \emph{exhaustive} only if it is complete, runs in exact arithmetic or its
+floating-point run was repeated in exact arithmetic by an independent program on the same case, and every reduction it
+uses is a formalized theorem, a published result or was examined in an independent review recorded with the data. A
+search whose candidate lists were enumerated in floating point and not recomputed exactly counts as floating point. A
+searched case has the label \textbf{E} if an exhaustive
+computer search shows that it has no signed difference set, and the label \textbf{N} otherwise: our search found none,
+but we have no proof that none exists. Neither label settles a case. For some cases labelled E, part of the exact
+recomputation of floating-point lists rests on one program, controlled by the symmetries of the lists and by known
+sets that it finds in lists of the same kind, but not repeated by a second program.
+
+\begin{table}[ht]\small
+\caption{Searches on the cases not settled here, by outcome.}\label{tab:searches}
+\begin{tabular}{@{}lp{0.52\textwidth}rr@{}}
+\toprule
+Label & Outcome & Cases & $\gcd(v,n)=1$\\
+\midrule
+E & an exhaustive search finds none & \openSearchExh & \openSearchExhCoprime\\
+N & a complete search finds none, but in floating point only or with a reduction not checked & \openSearchNoProof &
+\openSearchNoProofCoprime\\
+N & searches stopped at a time or node limit, or searches for a set that found none & \openSearchCut &
+\openSearchCutCoprime\\
+-- & not searched & \openSearchNever & \openSearchNeverCoprime\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The searches are orbit searches over the multipliers of Corollary~\ref{thm:mcfarland}, stopped at a node limit;
+branch searches on the mod-$q$ split (Proposition~\ref{prop:modqsplit}) closed by lattice enumeration, and Baumert's
+method over the quotients of $G$, both in floating point and on part of the cases repeated in exact arithmetic; joins
+of complete lists of channels (Propositions~\ref{prop:join2}--\ref{prop:oddfibre}) and the searches of
+Appendix~\ref{app:tech-characters}, in exact arithmetic; and searches for a set.
+
+For the \twinsCases{} cases with parameters $(243,177,96)$ (Problem~\ref{prob:twins}) the integer program of
+Section~\ref{app:setsearch}, with sums $54$, $54$ and $45$, finds no partition on $\mathbb{Z}_9^2$ and none on
+$\mathbb{Z}_3^2\times\mathbb{Z}_9$; a piece left undecided at its time limit counts as feasible or is decided by a
+longer run. HiGHS runs in floating point and its verdicts are not certified, so the label is N; the search covers
+building sets on these two subgroups only.
+
+Theorem~\ref{thm:doubling}(c) applies to \doublingCases{} of the cases not settled here: such a case, in
+$\mathbb{Z}_2\times K$, has a signed difference set if and only if $K$ has signed difference sets $Z$ and $T$ with
+disjoint supports and the parameters of the theorem. In \doublingHalvedOpen{} of them the case of $Z$ in $K$ is
+itself not settled. In \doublingHalvedExists{} the group $K$ has a set with the parameters of $Z$, and in the two
+cases $(198,148,48)$ and $(198,150,50)$ in $\mathbb{Z}_3\times\mathbb{Z}_{66}$ these are the parameters of the twin
+prime power difference set and of its complement. What is missing in these cases is an element $T$ with
+$TT^{(-1)} = n/4$ on the zeros of some such $Z$, or a proof that there is none.
+
+In the exhaustive search for the difference sets with parameters $(4606,3070,2046)$ of Section~\ref{sec:dscw}, one
+program lists the vectors on $\mathbb{Z}_7\times\mathbb{Z}_{47}$ that are constant on the orbits of $2$ and have the
+required sum and sum of squares, \landerCandidates{} without a bound on the entries, and finds none with the required
+autocorrelation; the other programs agree.

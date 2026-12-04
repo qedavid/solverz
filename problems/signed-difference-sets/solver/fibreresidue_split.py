@@ -1,0 +1,177 @@
+"""N7451's fibre-residue search (G2 angle 3, R91), split into declarations for Lean.
+
+Mirrors `FibreResidue.resGo` (FibreResidueSearch.lean) on H = Z4 x Z4 (index 4a + b), c = 11,
+Q = 144 + 108 * 10, t = 108 * 11, k = 144, f = 5, the order/ties of `n7451Ord`. A subtree with more
+than LIMIT nodes is split at its next free coordinate (`resGo_free_of`, flagged ones by
+`resGo_tie_of`); every other subtree is one `decide +kernel` declaration.
+
+`fibreresidue_split.py check`: node counts per subtree. `fibreresidue_split.py write`: writes
+`FibreResidueRows/N7451Pos.lean` (s = 138) and `N7451Neg.lean` (s = -138).
+Standard library only; Lean rechecks everything.
+"""
+import sys
+from pathlib import Path
+
+ORD = [1, 3, 4, 12, 5, 15, 6, 14, 7, 13, 9, 11, 0, 2, 8, 10]
+POS = [ORD.index(i) for i in range(16)]
+TIES = [False, True] * 6 + [False] * 4
+C, Q, T, K, F = 11, 144 + 108 * 10, 108 * 11, 144, 5
+LIMIT = 4000
+OUT = Path(__file__).resolve().parent.parent / "lean" / "SignedDifferenceSets" / "FibreResidueRows"
+
+
+def add(i, j):
+    return 4 * ((i // 4 + j // 4) % 4) + (i % 4 + j % 4) % 4
+
+
+def res_ok(x):
+    return (x - 1) % F == 0 or x % F == 0 or (x + 1) % F == 0
+
+
+def cut(rem, s, sm, sq):
+    return Q - sq < 0 or rem * (Q - sq) < (s - sm) ** 2 or rem * C < abs(s - sm)
+
+
+def go(s, ts, pre, sm, sq, ab, cnt):
+    """resGo with pre in search order (Lean holds it reversed); True = no solution below."""
+    cnt[0] += 1
+    if not ts:
+        if sm == s and sq == Q and ab <= K and (K - ab) % 2 == 0:
+            v = [pre[POS[i]] for i in range(16)]
+            if all(sum(v[u] * v[add(u, g)] for u in range(16)) == T for g in range(1, 16)):
+                return False
+        return True
+    if cut(len(ts), s, sm, sq):
+        return True
+    if ts[0]:
+        x = pre[-1]
+        return Q - sq < x * x or go(s, ts[1:], pre + [x], sm + x, sq + x * x, ab + abs(x), cnt)
+    for x in range(-C, C + 1):
+        if res_ok(x) and not Q - sq < x * x:
+            if not go(s, ts[1:], pre + [x], sm + x, sq + x * x, ab + abs(x), cnt):
+                return False
+    return True
+
+
+def lit(x):
+    return f"({x})" if x < 0 else str(x)
+
+
+def wrap(toks, first=4, rest=6, width=93):
+    """Tokens joined by spaces, broken into lines of at most `width` characters."""
+    lines, cur = [], ""
+    for t in toks:
+        ind = first if not lines else rest
+        if cur and ind + len(cur) + 1 + len(t) > width:
+            lines.append(cur)
+            cur = t
+        else:
+            cur = (cur + " " + t) if cur else t
+    lines.append(cur)
+    return ("\n" + " " * rest).join(lines)
+
+
+def name(sign, path):
+    return "n7451_" + sign + "".join("_" + (f"m{-x}" if x < 0 else str(x)) for x in path)
+
+
+class Node:
+    """A node: depth d (coordinates fixed), pre in search order, Lean expressions for sums."""
+
+    def __init__(self, s, d, pre, se, qe, ae, sm, sq, ab):
+        self.s, self.d, self.pre = s, d, pre
+        self.se, self.qe, self.ae = se, qe, ae
+        self.sm, self.sq, self.ab = sm, sq, ab
+
+    def child(self, x):
+        xl = lit(x)
+        return Node(self.s, self.d + 1, self.pre + [x], f"({self.se} + {xl})",
+                    f"({self.qe} + {xl} * {xl})", f"({self.ae} + |{xl}|)",
+                    self.sm + x, self.sq + x * x, self.ab + abs(x))
+
+    def count(self):
+        cnt = [0]
+        ok = go(self.s, TIES[self.d:], self.pre, self.sm, self.sq, self.ab, cnt)
+        assert ok, ("solution", self.s, self.pre)
+        return cnt[0]
+
+    def stmt(self):
+        toks = ["n7451R", lit(self.s)]
+        bools = ["true" if b else "false" for b in TIES[self.d:]]
+        toks += ["[" + ", ".join(bools) + "]"] if len(bools) < 9 else \
+            ["[" + ", ".join(bools[:8]) + ",", ", ".join(bools[8:]) + "]"]
+        toks += ["[" + ", ".join(lit(x) for x in reversed(self.pre)) + "]", self.se, self.qe,
+                 self.ae, "= true"]
+        return wrap(" ".join(toks).split(" "))
+
+
+def emit(node, sign, path, decls, stats):
+    """Declarations proving `node`; returns its theorem name."""
+    nm = name(sign, path)
+    n = node.count()
+    if n <= LIMIT or node.d >= 16:
+        decls.append(f"theorem {nm} :\n    {node.stmt()} := by\n  decide +kernel\n")
+        stats.append((nm, n))
+        return nm
+    if TIES[node.d]:
+        x = node.pre[-1]
+        sub = emit(node.child(x), sign, path + [x], decls, stats)
+        decls.append(f"theorem {nm} :\n    {node.stmt()} :=\n  resGo_tie_of {sub}\n")
+        return nm
+    xs = [x for x in range(-C, C + 1) if res_ok(x)]
+    subs = [emit(node.child(x), sign, path + [x], decls, stats) for x in xs]
+    xsl = "[" + ", ".join(lit(x) for x in xs) + "]"
+    body = ",\n    ".join(subs)
+    decls.append(f"theorem {nm} :\n    {node.stmt()} :=\n  resGo_free_of\n    {xsl} (by decide)\n"
+                 f"    (List.forall_iff_forall_mem.1 ⟨\n    {body}⟩)\n")
+    return nm
+
+
+HEAD = """module
+
+public import SignedDifferenceSets.{imp}
+
+/-!
+# N7451's fibre-residue search, `s = {s}` (G2 angle 3, R91)
+
+Generated by `solver/fibreresidue_split.py write`: `resGo` for N7451 split at free coordinates
+(`resGo_free_of`, flagged ones by `resGo_tie_of`) until each subtree has at most {lim} nodes.
+-/
+
+@[expose] public section
+
+namespace SignedDifferenceSets.FibreResidueRows
+
+open FibreResidue
+
+"""
+
+DEFS = """/-- The positions of `0, …, 15` in the search order (`n7451Ord`, Part02). -/
+def n7451Pos : List ℕ := [12, 0, 13, 1, 2, 4, 6, 8, 14, 10, 15, 11, 3, 9, 7, 5]
+
+/-- N7451's `resGo` (`c = 11`, `Q = 144 + 108 · 10`, `t = 108 · 11`, `k = 144`, `f = 5`). -/
+abbrev n7451R (s : ℤ) (ts : List Bool) (pre : List ℤ) (sum sq abs : ℤ) : Bool :=
+  resGo (Indexed.size (ZMod 4 × ZMod 4)) (Indexed.addIdx (ZMod 4 × ZMod 4)) (11 : ℕ)
+    ((144 : ℕ) + 108 * (((11 : ℕ) : ℤ) - 1)) (108 * (11 : ℕ)) (144 : ℕ) s 5 n7451Pos ts pre sum
+    sq abs
+
+"""
+
+
+def main():
+    mode = sys.argv[1] if len(sys.argv) > 1 else "check"
+    for s, sign, fn, imp in ((138, "p", "N7451Pos", "FibreResidueSearch"),
+                             (-138, "n", "N7451Neg", "FibreResidueRows.N7451Pos")):
+        decls, stats = [], []
+        root = Node(s, 0, [], "0", "0", "0", 0, 0, 0)
+        top = emit(root, sign, [], decls, stats)
+        print(s, top, len(decls), "decls; max leaf nodes", max(n for _, n in stats),
+              "total", sum(n for _, n in stats))
+        if mode == "write":
+            text = HEAD.format(imp=imp, s=s, lim=LIMIT) + (DEFS if s > 0 else "")
+            text += "\n".join(decls) + "\nend SignedDifferenceSets.FibreResidueRows\n"
+            (OUT / f"{fn}.lean").write_text(text, encoding="utf-8")
+
+
+if __name__ == "__main__":
+    main()

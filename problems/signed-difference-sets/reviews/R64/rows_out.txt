@@ -1,0 +1,31 @@
+N38249 SDS(375,26,1,[5,5,15]) open  | m=5 s=20 rigid=True U=[5, 5, 5] V=[3] taus=[(5, 1)] mu=336
+N45732 SDS(405,88,7,[3,3,45]) open  | m=9 s=54 rigid=True U=[3, 3, 9] V=[5] taus=[(9, 1)] mu=304
+    B KILL: p=3: 5 fibres need a point of an Omega_1 with 4 points (rank 2)
+N45747 SDS(405,97,16,[3,3,45]) open  | m=9 s=81 rigid=True U=[3, 3, 9] V=[5] taus=[(18, -1)] mu=259
+    B KILL: p=3: 5 fibres need a point of an Omega_1 with 4 points (rank 2)
+N41269 SDS(384,372,308,[2,2,2,48]) none C46 (coset-type counts on a Ma quotient) | m=8 s=344 rigid=True U=[2, 2, 2, 16] V=[3] taus=[(112, 1)] mu=4
+    M1 KILL: mass 8 = m on 1-D, mu = 4
+N41270 SDS(384,372,308,[2,2,4,24]) open  | m=8 s=344 rigid=True U=[2, 2, 4, 8] V=[3] taus=[(112, 1)] mu=4
+    M1 KILL: mass 8 = m on 1-D, mu = 4
+N41272 SDS(384,372,308,[2,4,4,12]) open  | m=8 s=344 rigid=True U=[2, 4, 4, 4] V=[3] taus=[(112, 1)] mu=4
+    M1 KILL: mass 8 = m on 1-D, mu = 4
+N41273 SDS(384,372,308,[2,4,48]) none C46 (coset-type counts on a Ma quotient) | m=8 s=344 rigid=True U=[2, 4, 16] V=[3] taus=[(112, 1)] mu=4
+    M1 KILL: mass 8 = m on 1-D, mu = 4
+N41276 SDS(384,372,308,[4,4,24]) open  | m=8 s=344 rigid=True U=[4, 4, 8] V=[3] taus=[(112, 1)] mu=4
+    M1 KILL: mass 8 = m on 1-D, mu = 4
+N11457 SDS(216,165,84,[3,6,12]) open  | m=9 s=135 rigid=True U=[3, 3, 3] V=[2, 4] taus=[(18, -1)] mu=30
+    Z2 KILL: tau=18,d=-1: special [9, 15, 21] plain [18]
+N11459 SDS(216,165,84,[6,6,6]) open  | m=9 s=135 rigid=True U=[3, 3, 3] V=[2, 2, 2] taus=[(18, -1)] mu=30
+    Z2 KILL: tau=18,d=-1: special [9, 15, 21] plain [18]
+N19345 SDS(270,189,108,[3,3,30]) open  | m=9 s=171 rigid=True U=[3, 3, 3] V=[2, 5] taus=[(18, -1)] mu=36
+    Z2 KILL: tau=18,d=-1: special [9, 15, 21] plain [18]
+N67177 SDS(486,481,400,[3,3,3,3,6]) open  | m=9 s=441 rigid=True U=[3, 3, 3, 3, 3] V=[2] taus=[(216, 1), (225, -1)] mu=4
+    Z2 KILL: tau=216,d=1: special [225, 227, 229, 231, 233, 235, 237] plain [216, 218, 220, 222, 224, 226, 228, 230, 232, 234, 236, 238]; tau=225,d=-1: special [216, 218, 220, 222, 224, 226, 228, 230, 232, 234, 236, 238] plain [225, 227, 229, 231, 233, 235, 237]
+N67178 SDS(486,481,400,[3,3,3,18]) open  | m=9 s=441 rigid=True U=[3, 3, 3, 9] V=[2] taus=[(216, 1), (225, -1)] mu=4
+    Z2 KILL: tau=216,d=1: special [225, 227, 229, 231, 233, 235, 237] plain [216, 218, 220, 222, 224, 226, 228, 230, 232, 234, 236, 238]; tau=225,d=-1: special [216, 218, 220, 222, 224, 226, 228, 230, 232, 234, 236, 238] plain [225, 227, 229, 231, 233, 235, 237]
+N67179 SDS(486,481,400,[3,3,54]) none C46 (coset-type counts on a Ma quotient) | m=9 s=441 rigid=True U=[3, 3, 27] V=[2] taus=[(216, 1), (225, -1)] mu=4
+    Z2 KILL: tau=216,d=1: special [225, 227, 229, 231, 233, 235, 237] plain [216, 218, 220, 222, 224, 226, 228, 230, 232, 234, 236, 238]; tau=225,d=-1: special [216, 218, 220, 222, 224, 226, 228, 230, 232, 234, 236, 238] plain [225, 227, 229, 231, 233, 235, 237]
+N67180 SDS(486,481,400,[3,9,18]) open  | m=9 s=441 rigid=True U=[3, 9, 9] V=[2] taus=[(216, 1), (225, -1)] mu=4
+    Z2 KILL: tau=216,d=1: special [225, 227, 229, 231, 233, 235, 237] plain [216, 218, 220, 222, 224, 226, 228, 230, 232, 234, 236, 238]; tau=225,d=-1: special [216, 218, 220, 222, 224, 226, 228, 230, 232, 234, 236, 238] plain [225, 227, 229, 231, 233, 235, 237]
+N67182 SDS(486,481,400,[9,54]) none C46 (coset-type counts on a Ma quotient) | m=9 s=441 rigid=True U=[9, 27] V=[2] taus=[(216, 1), (225, -1)] mu=4
+    Z2 KILL: tau=216,d=1: special [225, 227, 229, 231, 233, 235, 237] plain [216, 218, 220, 222, 224, 226, 228, 230, 232, 234, 236, 238]; tau=225,d=-1: special [216, 218, 220, 222, 224, 226, 228, 230, 232, 234, 236, 238] plain [225, 227, 229, 231, 233, 235, 237]

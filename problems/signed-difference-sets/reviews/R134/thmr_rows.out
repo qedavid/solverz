@@ -1,0 +1,41 @@
+Theorem R with an index-2 non-sc prime, rigid (class order of the prime over 2 > t), on non-DEAD rows:
+t=15 (4473924266, 1789569706, 715827882) m=357913941 m+=10923 m-=32767 w0=81919={81919: 1} w1=27307={7: 1, 47: 1, 83: 1}
+   p=81919 in w0: p > 27307.17; ord_p(2)=40959 index=2 p%8=7 h(-p)=237 ord[prime over 2]=237 -> RIGID
+   abelian groups of order w: 1; table rows: 1 statuses ['OPEN']; LemmaQ: None
+   Z7 x Z47 x Z83 x Z81919: status OPEN, ord_exp(2)=1884114 (table 1884114), OU applies: False / complement False; cert 'passes Q and OU; no solver run'; pub '-'
+t=14 (15708225246, 273186526, 4751070) m=2375535 m+=145 m-=16383 w0=942079={942079: 1} w1=8337={3: 1, 7: 1, 397: 1}
+   p=942079 in w0: p > 8337.49; ord_p(2)=471039 index=2 p%8=7 h(-p)=613 ord[prime over 2]=613 -> RIGID
+   abelian groups of order w: 1; table rows: 1 statuses ['OPEN']; LemmaQ: None
+   Z3 x Z7 x Z397 x Z942079: status OPEN, ord_exp(2)=20725716 (table 20725716), OU applies: False / complement False; cert 'passes Q and OU; no solver run'; pub '-'
+t=18 (336725436006, 96207267430, 27487790694) m=13743895347 m+=52429 m-=262143 w0=917503={917503: 1} w1=183501={3: 2, 20389: 1}
+   p=917503 in w0: p > 183501.30; ord_p(2)=458751 index=2 p%8=7 h(-p)=491 ord[prime over 2]=491 -> RIGID
+   abelian groups of order w: 2; table rows: 2 statuses ['OPEN', 'OPEN']; LemmaQ: None
+   Z9 x Z20389 x Z917503: status OPEN, ord_exp(2)=3117671796 (table 3117671796), OU applies: False / complement False; cert 'passes Q and OU; no solver run'; pub '-'
+   Z3 x Z3 x Z20389 x Z917503: status OPEN, ord_exp(2)=3117671796 (table 3117671796), OU applies: False / complement False; cert 'passes Q and OU; no solver run'; pub '-'
+t=15 (535262461886, 1075904446, 2162622) m=1081311 m+=33 m-=32767 w0=16302079={673: 1, 24223: 1} w1=16417={16417: 1}
+   p=24223 in w0: p > 16417.50; ord_p(2)=12111 index=2 p%8=7 h(-p)=67 ord[prime over 2]=67 -> RIGID
+   abelian groups of order w: 1; table rows: 1 statuses ['OPEN']; LemmaQ: None
+   Z673 x Z16417 x Z24223: status OPEN, ord_exp(2)=33135696 (table 33135696), OU applies: False / complement False; cert 'passes Q and OU; no solver run'; pub '-'
+t=15 (1956895064046, 1074331630, 589806) m=294903 m+=9 m-=32767 w0=59686911={3: 2, 233: 1, 28463: 1} w1=16393={13: 2, 97: 1}
+   p=28463 in w0: p > 16393.50; ord_p(2)=14231 index=2 p%8=7 h(-p)=91 ord[prime over 2]=91 -> RIGID
+   abelian groups of order w: 4; table rows: 4 statuses ['OPEN', 'OPEN', 'OPEN', 'OPEN']; LemmaQ: None
+   Z9 x Z169 x Z97 x Z233 x Z28463: status OPEN, ord_exp(2)=257524176 (table 257524176), OU applies: False / complement False; cert 'passes Q and OU; no solver run'; pub '-'
+   Z9 x Z13 x Z13 x Z97 x Z233 x Z28463: status OPEN, ord_exp(2)=19809552 (table 19809552), OU applies: False / complement False; cert 'passes Q and OU; no solver run'; pub '-'
+   Z3 x Z3 x Z169 x Z97 x Z233 x Z28463: status OPEN, ord_exp(2)=257524176 (table 257524176), OU applies: False / complement False; cert 'passes Q and OU; no solver run'; pub '-'
+   Z3 x Z3 x Z13 x Z13 x Z97 x Z233 x Z28463: status OPEN, ord_exp(2)=19809552 (table 19809552), OU applies: False / complement False; cert 'passes Q and OU; no solver run'; pub '-'
+t=18 (6494733464814, 69462389998, 742913262) m=371456631 m+=1417 m-=262143 w0=24510463={24510463: 1} w1=132489={3: 3, 7: 1, 701: 1}
+   p=24510463 in w0: p > 132489.49; ord_p(2)=12255231 index=2 p%8=7 h(-p)=2677 ord[prime over 2]=2677 -> RIGID
+   abelian groups of order w: 3; table rows: 3 statuses ['OPEN', 'OPEN', 'OPEN']; LemmaQ: None
+   Z27 x Z7 x Z701 x Z24510463: status OPEN, ord_exp(2)=25735985100 (table 25735985100), OU applies: False / complement False; cert 'passes Q and OU; no solver run'; pub '-'
+   Z9 x Z3 x Z7 x Z701 x Z24510463: status OPEN, ord_exp(2)=8578661700 (table 8578661700), OU applies: False / complement False; cert 'passes Q and OU; no solver run'; pub '-'
+   Z3 x Z3 x Z3 x Z7 x Z701 x Z24510463: status OPEN, ord_exp(2)=8578661700 (table 8578661700), OU applies: False / complement False; cert 'passes Q and OU; no solver run'; pub '-'
+t=18 (243576204689334, 68738875318, 19398582) m=9699291 m+=37 m-=262143 w0=928907263={193: 1, 4812991: 1} w1=131109={3: 1, 11: 1, 29: 1, 137: 1}
+   p=4812991 in w0: p > 131109.50; ord_p(2)=2406495 index=2 p%8=7 h(-p)=1401 ord[prime over 2]=1401 -> RIGID
+   abelian groups of order w: 1; table rows: 1 statuses ['OPEN']; LemmaQ: None
+   Z3 x Z11 x Z29 x Z137 x Z193 x Z4812991: status OPEN, ord_exp(2)=1309133280 (table 1309133280), OU applies: False / complement False; cert 'passes Q and OU; no solver run'; pub '-'
+t=18 (925204680140026, 68724581626, 5104890) m=2552445 m+=185 m-=13797 w0=185742821={11: 1, 16885711: 1} w1=2490553={13: 2, 14737: 1}
+   p=16885711 in w0: p > 131082.24; ord_p(2)=8442855 index=2 p%8=7 h(-p)=3355 ord[prime over 2]=3355 -> RIGID
+   abelian groups of order w: 2; table rows: 2 statuses ['DEAD', 'OPEN']; LemmaQ: None
+   Z11 x Z169 x Z14737 x Z16885711: status DEAD, ord_exp(2)=134781737220 (table 134781737220), OU applies: True / complement False; cert 'OU on D: ord_exp(2)=134781737220 > M=34359869440; union of 3 proper subgroups holds <= 5291940002.0 < 68724581626'; pub '-'
+   Z11 x Z13 x Z13 x Z14737 x Z16885711: status OPEN, ord_exp(2)=10367825940 (table 10367825940), OU applies: False / complement False; cert 'passes Q and OU; no solver run'; pub '-'
+OPEN rows closed by a rigid index-2 prime: 14

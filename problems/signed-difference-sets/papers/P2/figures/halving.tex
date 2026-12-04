@@ -1,0 +1,38 @@
+% Figure: halving and doubling (Theorem thm:halving) for the (54,38,2) set on Z_2 x K, K = Z_3^3; values from build/figures.tex
+% (figures.py reads the set from objects/O79.txt and its halves from Lean, and checks both and the split).
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[
+    kcell/.style={draw=black!45,minimum size=.4cm,inner sep=0pt,font=\footnotesize},
+    part0/.style={kcell,draw=black,fill=black!20}, % from Z: equal on both layers
+    part1/.style={kcell,draw=black,fill=white},    % from T: opposite on the two layers
+    blk/.style={font=\small,anchor=south}]
+  % element i of K = (i//9, i//3 mod 3, i mod 3): grid, row, column; block at (\ox,\oy)
+  \def\figKpos#1#2#3{% #1 ox, #2 oy, #3 i -> \px, \py
+    \pgfmathsetmacro\px{#1+1.35*int(#3/9)+.4*mod(#3,3)}%
+    \pgfmathsetmacro\py{#2-.4*mod(int(#3/3),3)}}
+  \def\figKgrid#1#2{\foreach \i in {0,...,26} {\figKpos{#1}{#2}{\i}\node[kcell] at (\px,\py) {};}}
+  \def\figSign#1{\ifnum#1>0 $+$\else $-$\fi}
+  \figKgrid{0}{0} \figKgrid{4.95}{0} \figKgrid{0}{-2.9} \figKgrid{4.95}{-2.9}
+  \foreach \e/\i/\d/\t in \figHalfD {
+    \pgfmathsetmacro\ox{4.95*\e}\figKpos{\ox}{0}{\i}\node[part\t] at (\px,\py) {\figSign{\d}};
+  }
+  \foreach \i/\d in \figHalfZ {\figKpos{0}{-2.9}{\i}\node[part0] at (\px,\py) {\figSign{\d}};}
+  \foreach \i/\d in \figHalfT {\figKpos{4.95}{-2.9}{\i}\node[part1] at (\px,\py) {\figSign{\d}};}
+  \node[blk] at (1.75,.3) {$D(0,y)$};
+  \node[blk] at (6.7,.3) {$D(1,y)$};
+  \node[blk] at (1.75,-2.6) {$Z(y)$};
+  \node[blk] at (6.7,-2.6) {$T(y)$};
+  \draw[-{Stealth},thick] (4.0,-1.15) -- (4.0,-2.25) node[midway,left,font=\small] {halving};
+  \draw[-{Stealth},thick] (4.6,-2.25) -- (4.6,-1.15) node[midway,right,font=\small] {doubling};
+\end{tikzpicture}
+\caption{Halving (Theorem~\ref{thm:halving}) and doubling (Theorem~\ref{thm:doubling}) for a signed difference set $D$ with parameters \figHalfParams{} in
+$\mathbb{Z}_3\times\mathbb{Z}_3\times\mathbb{Z}_6\cong\mathbb{Z}_2\times K$, $K = \mathbb{Z}_3^3$
+; $n = \figHalfN$, and $2$ is self-conjugate modulo $3$. Each block is $K$, drawn as three
+$3\times3$ grids ($y = (y_1,y_2,y_3)$: grid $y_1$, row $y_2$, column $y_3$); empty cells are $0$. Halving gives
+$Z = (D(0,\cdot)+D(1,\cdot))/2$, a signed difference set with parameters \figHalfZParams, and $T = (D(0,\cdot)-D(1,\cdot))/2$,
+one with parameters \figHalfTParams, with disjoint supports; doubling reassembles $D(0,y) = Z(y)+T(y)$ and
+$D(1,y) = Z(y)-T(y)$, that is $D = (1+[h])Z+(1-[h])T$ with $h = (1,0)$. Grey cells come from $Z$ and agree on the two
+layers $D(0,\cdot)$ and $D(1,\cdot)$; white cells with a sign come from $T$ and are opposite.}
+\label{fig:halving}
+\end{figure}

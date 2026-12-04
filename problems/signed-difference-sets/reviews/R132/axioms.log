@@ -1,0 +1,11 @@
+'SignedDifferenceSets.JohnsonARows.n31416_not_hasSDS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.JohnsonA.IsSDS.exists_fixed_of_johnsonM' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'R132.n31416' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R132.remark_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+JohnsonARows.n31416_not_hasSDS : ¬HasSDS (ZMod 341) 21 1
+
+real	0m32.450s
+user	0m0.203s
+sys	0m0.201s

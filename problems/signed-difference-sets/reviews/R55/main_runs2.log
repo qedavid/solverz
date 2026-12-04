@@ -1,0 +1,28 @@
+N15130	SDS(243,234,171,[3,3,3,9])	m2aff n1=7 t=4 f=3 g0=(0, 0, 0, 0)	135	RESULT none nodes=2219894626 sols=0 secs=119.00 orbits=135 m=15 z=9 mu=6	
+N20238	SDS(275,259,135,[275])	m2 n1=31 |M|=5	59	RESULT none nodes=605398882 sols=0 secs=489.32 orbits=59 m=33 z=16 mu=24	
+N15237	SDS(243,242,161,[3,9,9])	neg (x,-x), zero at 0	122	RESULT none nodes=23077144933 sols=0 secs=2223.61 orbits=122 m=22 z=1 mu=8	
+Traceback (most recent call last):
+  File "problems/signed-difference-sets/scratch/ideator/2026-11-17-deeper/O4-refuter/code/jobs.py", line 79, in <module>
+    with ThreadPoolExecutor(th) as ex: list(ex.map(work, js))
+                                       ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\concurrent\futures\_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\concurrent\futures\_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "problems/signed-difference-sets/scratch/ideator/2026-11-17-deeper/O4-refuter/code/jobs.py", line 74, in work
+    res, st = drive.run(shape, k, lam, orbs, cap=cap, forced_zero=fz, tag=rid)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "problems/signed-difference-sets/scratch/ideator/2026-11-17-deeper/O4-refuter/code/drive.py", line 65, in run
+    res = [l for l in out.splitlines() if l.startswith('RESULT')][0]
+          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range

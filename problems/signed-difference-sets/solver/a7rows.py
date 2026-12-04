@@ -6,6 +6,9 @@ gcd(|H|, n) = 1, fixed by a multiplier t) and the verified coset search (`CosetS
 lean/SignedDifferenceSets/CosetRows/Part<NN>.lean, one theorem per row (squarefree n through C16;
 other n for the general C10 once it is in the library); rows listed in `skip.tsv` (a pending settle
 batch of another rule) are left out.
+`a7rows.py write-targets <targets> <folder> <first part> [splits]`: rows and quotients from a list (lines
+`<id> <d1,d2,…> [t]`) into lean/SignedDifferenceSets/<folder>/Part<NN>.lean (never overwrites); `splits`
+holds `x_a7_coset split` lines, used instead of recomputing the split.
 
 Reads the exploration's kills (scratch/a7/mc2_*.out, scratch/ideator/mc_*.out, mcb_*.out), keeps
 rows still `open` in instances.csv and reruns each kill with `search`, which visits exactly the
@@ -227,6 +230,8 @@ def cost(stats, r):
 
 def split(row):
     """Depth and slice cuts [0, …, len] of the frontier so each slice fits in a declaration."""
+    if "split_pre" in row:
+        return row["split_pre"]
     S = row["search"]
     for d in range(1, S.r + 1):
         nodes = S.frontier(S.root(), d)
@@ -391,9 +396,115 @@ end SignedDifferenceSets.CosetRows
     print(f"{len(good)} rows in {len(parts)} parts")
 
 
+def check_target(table, nid, ds, t=None):
+    """`check` for a row and quotient given directly (`write-targets`); t defaults to `generator`."""
+    r = table[nid]
+    if r["status"] != OPEN:
+        return None, "not open"
+    m = re.fullmatch(r"SDS\((\d+),(\d+),(-?\d+),\[([\d,]+)\]\)", r["key"])
+    v, k, lam, ms = int(m[1]), int(m[2]), int(m[3]), [int(x) for x in m[4].split(",")]
+    n, o = k - lam, math.prod(ds)
+    if n <= 0 or len(ds) != len(ms) or any(a % d for a, d in zip(ms, ds)) or math.gcd(o, n) != 1:
+        return None, "bad quotient"
+    s = math.isqrt(k + lam * (v - 1))
+    if s * s != k + lam * (v - 1):
+        return None, "C1 fails"
+    t = generator(ds, n) if t is None else t
+    if math.gcd(t, o) != 1:
+        return None, "t not prime to |H|"
+    for p in prime_divisors(n):
+        if not any(all(t % d == pow(p, f, d) % d for d in ds) for f in range(o)):
+            return None, f"t not a power of {p}"
+    S = Search(ds, v // o, k, lam, t, s)
+    stats = [0, 0, 0]
+    if not S.run(S.root(), stats):
+        return None, "vector found"
+    return dict(nid=nid, v=v, k=k, lam=lam, ms=ms, ds=ds, c=v // o, t=t, s=s, n=n,
+                sqfree=squarefree(n), r=S.r, nodes=stats[0], iters=stats[1], leaves=stats[2],
+                search=S), "ok"
+
+
+def write_targets(path, folder, first, splits_path=None):
+    """Rows from `path` (lines `<id> <d1,d2,…> [t]`) into lean/SignedDifferenceSets/<folder>/, namespace
+    SignedDifferenceSets.<folder>; never overwrites. `splits_path`: `x_a7_coset split` lines, used as the
+    rows' (depth, cuts) instead of recomputing them."""
+    table = {r["id"]: r for r in csv.DictReader(open(ROOT / "instances.csv", encoding="utf-8"))}
+    pre = {}
+    if splits_path:
+        for line in open(splits_path, encoding="utf-8"):
+            m = re.search(r"^(N\d+) \S+ \d+ d=(\d+) cuts=\[([\d,]+)\]", line)
+            if m:
+                pre[m[1]] = (int(m[2]), [int(x) for x in m[3].split(",")])
+    good = []
+    for line in open(path, encoding="utf-8"):
+        f = line.split()
+        if not f:
+            continue
+        ds = [int(x) for x in f[1].split(",")]
+        res, why = check_target(table, f[0], ds, int(f[2]) if len(f) > 2 else None)
+        if res is None:
+            raise ValueError(f"{f[0]}: {why}")
+        if res["nid"] in pre:
+            res["split_pre"] = pre[res["nid"]]
+        good.append(res)
+        print(f"{res['nid']}: {res['nodes']} nodes", flush=True)
+    good.sort(key=lambda g: (cost([g["nodes"], g["iters"], g["leaves"]], g["r"]), int(g["nid"][1:])))
+    parts, cur, acc = [], [], 0.0
+    for g in good:
+        cst = cost([g["nodes"], g["iters"], g["leaves"]], g["r"])
+        if cur and acc + cst > PART_CAP:
+            parts.append(cur)
+            cur, acc = [], 0.0
+        cur.append(g)
+        acc += cst
+    if cur:
+        parts.append(cur)
+    out_dir = ROOT / "lean" / "SignedDifferenceSets" / folder
+    for j in range(len(parts)):
+        if (out_dir / f"Part{first + j:02d}.lean").exists():
+            raise FileExistsError(f"{folder}/Part{first + j:02d}.lean exists")
+    out_dir.mkdir(exist_ok=True)
+    for j, part in enumerate(parts):
+        num = first + j
+        mods = sorted({"CosetSearch" if g["sqfree"] else "CosetSearchWitt" for g in part})
+        imports = chr(10).join(f"public import SignedDifferenceSets.{m}" for m in mods)
+        body = chr(10).join(t for g in part for t in theorem(g, not g["sqfree"]))
+        text = f"""module
+
+{imports}
+
+/-!
+# Rows killed by coset sums fixed by a multiplier (A7) on a given quotient, part {num:02d}
+
+{wrap(f"{len(part)} open rows ({part[0]['nid']} to {part[-1]['nid']} in search order), each closed by "
+       f"C10 (`not_hasSDS_of_cosetRow` for squarefree n, `not_hasSDS_of_cosetRow'` otherwise) and the "
+       f"coset search on a quotient of order prime to n (generated by `solver/a7rows.py "
+       f"write-targets`).", "", "")}
+-/
+
+@[expose] public section
+
+namespace SignedDifferenceSets.{folder}
+
+set_option maxRecDepth 100000
+-- one kernel check at a time: a slice holds up to ~5 GB while it is checked
+set_option Elab.async false
+
+{body}
+end SignedDifferenceSets.{folder}
+"""
+        (out_dir / f"Part{num:02d}.lean").write_text(text, encoding="utf-8", newline=chr(10))
+        print(f"Part{num:02d}: {len(part)} rows, {part[0]['nid']}..{part[-1]['nid']}, "
+              f"{sum(g['nodes'] for g in part)} nodes, cost "
+              f"{sum(cost([g['nodes'], g['iters'], g['leaves']], g['r']) for g in part):.0f}")
+    print(f"{len(good)} rows in {len(parts)} parts")
+
+
 if __name__ == "__main__":
     if sys.argv[1] == "stats":
         stats_main()
+    elif sys.argv[1] == "write-targets":
+        write_targets(sys.argv[2], sys.argv[3], int(sys.argv[4]), sys.argv[5] if len(sys.argv) > 5 else None)
     elif sys.argv[1] == "write":
         if len(sys.argv) > 4:
             SKIP.update(line.split("	")[0] for line in open(sys.argv[4], encoding="utf-8") if line.strip())

@@ -1,0 +1,61 @@
+id	key	source	U	V	contr	lists	status	reason	record
+N10666	SDS(208,184,40,[4,52])	structure	[4, 4]	[13]	9	{"2": 234, "4": 416}	none	piece join empty	b_0.jsonl
+N14058	SDS(240,96,32,[2,2,60])	structure	[2, 2, 4]	[15]	4	{"2": 90, "4": 180}	none	piece join empty	b_0.jsonl
+N14132	SDS(240,160,96,[2,2,2,30])	structure	[2, 2, 2, 2]	[15]	4	{"2": 90}	none	piece join empty	b_1.jsonl
+N16297	SDS(252,80,16,[6,42])	join	[2, 2]	[3, 21]	26	{"2": 3528}	none	join empty	pass4_1.jsonl
+N20646	SDS(279,167,23,[3,93])	structure	[3, 3]	[31]	13	{"3": 2232}	none	piece join empty	a_2.jsonl
+N24870	SDS(304,208,12,[2,152])	structure	[2, 8]	[19]	27	{"2": 1026, "4": 1520, "8": 5776}	none	piece join empty	a_3.jsonl
+N24871	SDS(304,208,12,[4,76])	structure	[4, 4]	[19]	27	{"2": 1026, "4": 1520}	none	piece join empty	a_0.jsonl
+N24895	SDS(304,222,26,[2,152])	structure	[2, 8]	[19]	26	{"2": 1026, "4": 1520, "8": 5776}	none	piece join empty	a_2.jsonl
+N24896	SDS(304,222,26,[4,76])	structure	[4, 4]	[19]	26	{"2": 1026, "4": 1520}	none	piece join empty	a_3.jsonl
+N24954	SDS(304,258,62,[2,2,76])	structure	[2, 2, 4]	[19]	21	{"2": 1026, "4": 1520}	none	piece join empty	a_0.jsonl
+N24955	SDS(304,258,62,[2,152])	structure	[2, 8]	[19]	21	{"2": 1026, "4": 1520, "8": 5776}	none	piece join empty	a_1.jsonl
+N24956	SDS(304,258,62,[4,76])	structure	[4, 4]	[19]	21	{"2": 1026, "4": 1520}	none	piece join empty	a_2.jsonl
+N25000	SDS(304,286,90,[2,152])	structure	[2, 8]	[19]	26	{"2": 1026, "4": 1520, "8": 5776}	none	piece join empty	a_3.jsonl
+N25001	SDS(304,286,90,[4,76])	structure	[4, 4]	[19]	26	{"2": 1026, "4": 1520}	none	piece join empty	a_0.jsonl
+N25930	SDS(312,112,12,[2,156])	structure	[2, 4]	[39]	20	{"2": 1560, "4": 21528}	none	piece join empty	a_1.jsonl
+N26337	SDS(315,160,16,[3,105])	structure	[3, 3]	[35]	14	{"3": 6720}	none	piece join empty	a_0.jsonl
+N27530	SDS(320,262,66,[4,80])	join	[4, 16]	[5]	1	{"2": 10, "4": 60}	none	partial join empty (9 of 17 classes)	pass3_1.jsonl
+N29670	SDS(330,162,18,[330])	join	[6]	[55]	8	{"2": 440}	none	partial join empty (1 of 3 classes)	pass3_1.jsonl
+N30801	SDS(336,304,48,[2,168])	structure	[2, 8]	[21]	20	{"2": 882, "4": 840, "8": 336}	none	piece join empty	a_2.jsonl
+N30802	SDS(336,304,48,[4,84])	structure	[4, 4]	[21]	20	{"2": 882, "4": 840}	none	piece join empty	a_3.jsonl
+N31358	SDS(340,276,20,[2,170])	join	[2, 2]	[85]	32	{"2": 4080}	none	join empty	pass4_1.jsonl
+N31656	SDS(342,273,48,[3,114])	join	[3, 3]	[38]	4	{}	none	no channel of order 3 (single channel)	pass3_1.jsonl
+N35235	SDS(360,99,18,[3,120])	structure	[3, 3]	[40]	40	{"3": 6240}	none	piece join empty	a_2.jsonl
+N43586	SDS(396,259,34,[3,132])	structure	[3, 3]	[44]	328	{"3": 13200}	none	piece join empty	a_3.jsonl
+N43587	SDS(396,259,34,[6,66])	structure	[3, 3]	[2, 22]	408	{"3": 21648}	none	piece join empty	a_0.jsonl
+N43598	SDS(396,279,54,[3,132])	structure	[3, 3]	[44]	360	{"3": 13200}	none	piece join empty	a_1.jsonl
+N43599	SDS(396,279,54,[6,66])	structure	[3, 3]	[2, 22]	408	{"3": 21648}	none	piece join empty	a_2.jsonl
+N49366	SDS(420,156,12,[420])	structure	[12]	[35]	14	{"2": 910, "3": 6720, "4": 3080, "6": 6930, "12": 31500}	none	piece join empty	c_2.jsonl
+N49463	SDS(420,348,24,[2,210])	join	[2, 6]	[35]	6	{"2": 560}	none	partial join empty (3 of 7 classes)	pass2a_2.jsonl
+N49464	SDS(420,348,24,[420])	structure	[12]	[35]	6	{"2": 560, "3": 1260, "4": 3360, "6": 2940, "12": 21000}	none	piece filter empties the list of class 2	c_3.jsonl
+N52050	SDS(432,216,20,[4,108])	structure	[4, 4]	[27]	27	{"2": 486, "4": 216}	none	piece join empty	a_0.jsonl
+N52090	SDS(432,230,34,[2,216])	join	[2, 8]	[27]	24	{"2": 486}	none	partial join empty (3 of 7 classes)	pass4_2.jsonl
+N52420	SDS(432,318,122,[2,216])	join	[2, 8]	[27]	18	{"2": 486}	none	partial join empty (3 of 7 classes)	pass3_2.jsonl
+N54352	SDS(440,380,56,[440])	join	[8]	[55]	4	{"2": 440}	none	partial join empty (1 of 3 classes)	pass3_2.jsonl
+N54397	SDS(440,416,92,[440])	join	[8]	[55]	4	{"2": 440}	none	partial join empty (1 of 3 classes)	pass3_2.jsonl
+N54532	SDS(441,185,41,[3,147])	structure	[3, 3]	[49]	5	{"3": 1176}	none	piece join empty	c_3.jsonl
+N58764	SDS(456,256,60,[2,228])	structure	[2, 4]	[57]	690	{"2": 30552, "4": 25536}	none	piece join empty	a_1.jsonl
+N58877	SDS(456,380,184,[2,2,114])	structure	[2, 2, 2]	[57]	492	{"2": 30552}	none	piece join empty	a_0.jsonl
+N58878	SDS(456,380,184,[2,228])	structure	[2, 4]	[57]	492	{"2": 30552, "4": 25536}	none	piece join empty	a_1.jsonl
+N60399	SDS(462,372,48,[462])	join	[6]	[77]	2	{"2": 1232}	none	partial join empty (1 of 3 classes)	pass3_2.jsonl
+N60734	SDS(464,218,22,[2,2,116])	structure	[2, 2, 4]	[29]	9	{"2": 522, "4": 928}	none	piece join empty	c_3.jsonl
+N60736	SDS(464,218,22,[4,116])	structure	[4, 4]	[29]	9	{"2": 522, "4": 928}	none	piece join empty	c_4.jsonl
+N60749	SDS(464,232,36,[2,2,116])	structure	[2, 2, 4]	[29]	8	{"2": 522, "4": 928}	none	piece join empty	c_0.jsonl
+N60751	SDS(464,232,36,[4,116])	structure	[4, 4]	[29]	8	{"2": 522, "4": 928}	none	piece join empty	c_1.jsonl
+N60844	SDS(464,298,102,[2,2,116])	structure	[2, 2, 4]	[29]	9	{"2": 522, "4": 928}	none	piece join empty	c_3.jsonl
+N60845	SDS(464,298,102,[2,232])	structure	[2, 8]	[29]	9	{"2": 522, "4": 928, "8": 1856}	none	piece join empty	a_2.jsonl
+N61688	SDS(468,108,8,[2,234])	structure	[2, 2]	[117]	40	{"2": 2808}	none	piece join empty	c_2.jsonl
+N69017	SDS(495,159,15,[3,165])	structure	[3, 3]	[55]	8	{"3": 5280}	none	piece join empty	c_4.jsonl
+N69161	SDS(495,309,30,[3,165])	structure	[3, 3]	[55]	40	{"3": 2640}	none	piece filter empties the list of class 0	c_0.jsonl
+N69219	SDS(495,351,27,[3,165])	structure	[3, 3]	[55]	4	{"3": 3960}	none	piece join empty	c_2.jsonl
+N69339	SDS(495,429,150,[3,165])	structure	[3, 3]	[55]	40	{"3": 2640}	none	piece filter empties the list of class 0	c_3.jsonl
+N69365	SDS(495,446,5,[3,165])	structure	[3, 3]	[55]	2	{"3": 2640}	none	no piece at all	c_5.jsonl
+N69383	SDS(495,465,24,[3,165])	structure	[3, 3]	[55]	2	{"3": 2640}	none	piece filter empties the list of class 0	c_0.jsonl
+N69553	SDS(496,220,24,[2,248])	structure	[2, 8]	[31]	9	{"2": 558, "4": 992, "8": 1984}	none	piece filter empties the list of class 1	c_1.jsonl
+N69554	SDS(496,220,24,[4,124])	structure	[4, 4]	[31]	9	{"2": 558, "4": 992}	none	support patterns: 16 solutions, none refines	c_2.jsonl
+N69578	SDS(496,234,38,[2,248])	structure	[2, 8]	[31]	8	{"2": 558, "4": 992, "8": 1984}	none	piece filter empties the list of class 0	c_3.jsonl
+N69579	SDS(496,234,38,[4,124])	structure	[4, 4]	[31]	8	{"2": 558, "4": 992}	none	support patterns: 8 solutions, none refines	c_4.jsonl
+N69688	SDS(496,306,110,[2,248])	structure	[2, 8]	[31]	9	{"2": 558, "4": 992, "8": 1984}	none	piece filter empties the list of class 1	c_5.jsonl
+N69689	SDS(496,306,110,[4,124])	structure	[4, 4]	[31]	9	{"2": 558, "4": 992}	none	support patterns: 9 solutions, none refines	c_0.jsonl
+N69738	SDS(496,334,138,[2,248])	join	[2, 8]	[31]	8	{"2": 558}	none	partial join empty (3 of 7 classes)	pass3_2.jsonl

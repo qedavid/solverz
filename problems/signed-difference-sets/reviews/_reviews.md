@@ -40,6 +40,7 @@ The refuter's reports that statuses here rest on, oldest first.
 | [R34](R34.md) | N236, N1008, N11602, N14597, N14828, N31880, N31994, N14472 (I19, O61–O67, O103); N448, N463, N3539, N933, N934, N931, N449, N939 (I21, O79–O84, O101, O104) | FLAWED, credit only (I21's doubling is a published weighing-matrix construction); statements and sets SURVIVE | 2026-11-09 |
 | [R35](R35.md) | C29; N6822, N9200, N44532, N44533, N44562, N44563, N44662, N44663, N44752, N44753, N58644 | SURVIVES | 2026-11-09 |
 | [R36](R36.md) | C7 (integer form); N27692 | SURVIVES (the root import it asked for is done) | 2026-11-09 |
+| [R37](R37.md) | C31; CW(195, 100) (Arasu–Gordon–Zhang Table 10) | SURVIVES | 2026-11-09 |
 | [R38](R38.md) | C30; E14 (P2: Prop rdscomb, rem:z17, rem:z18, rem:z25, the (27, 10, 1) and (25, 12, 1) remarks) | SURVIVES (credit gap in P2's rdscomb remark: N1216, N9807) | 2026-11-09 |
 | [R39](R39.md) | C32; FieldDescentRows (60 rows) | SURVIVES (wording in C32.md) | 2026-11-09 |
 | [R40](R40.md) | C33; MaEdgeRows (151 rows) | SURVIVES (two corrections to C33.md) | 2026-11-09 |
@@ -53,3 +54,87 @@ The refuter's reports that statuses here rest on, oldest first.
 | [R48](R48.md) | C42; KleinTomographyRows (67 rows) | SURVIVES | 2026-11-10 |
 | [R49](R49.md) | C43; TomographyFlatRows (41 built); C41's 62 rows after R47 | SURVIVES (C43's wording: two errors) | 2026-11-10 |
 | [R50](R50.md) | C44, C45; TomographySquareRows (15), TwistSelfConjRows (2), TomographyLast rows (2 built) | SURVIVES | 2026-11-11 |
+| [R51](R51.md) | C46; MaCosetCountRows (77 rows) | SURVIVES (claim text: p^(2b) ∣ n; credit Arasu–Ma 2001 Thm 3.1) | 2026-11-16 |
+| [R52](R52.md) | C47; ModQSplitRows (3 rows) | SURVIVES (scope: 3 rows, not 11; C24 is Lander 1983 Thm 2.12) | 2026-11-16 |
+| [R53](R53.md) | the join (532 open rows: 494 none, 38 sets) | SURVIVES (478 of 494 none confirmed, 38 sets valid, 0 disagreements; Thm 3.4 not in Lean) | 2026-11-16 |
+| [R54](R54.md) | the ant round (775 open rows) | SURVIVES (0 disagreements: 1,030 lists, 288 rows, 59 sets; A1/A2-only rows thin) | 2026-11-16 |
+| [R55](R55.md) | complement positivity (71 rows), M2 (30), H2 (5), S8 (50); second engines for transfer A/B/C | SURVIVES (all four theorems; no disagreement) | 2026-11-18 |
+| [R56](R56.md) | the channel route (T1399; 441 join rows rest on it) | SURVIVES (validated on SDS channels) | 2026-11-16 |
+| [R57](R57.md) | I25 (162 open rows) | SURVIVES (all 162 NONE by an independent engine, 143 exact; x_modq_split FLAWED as a tool: false NONE on invalid tasks, no kill affected; 19 rows float-only) | 2026-11-19 |
+| [R58](R58.md) | the structure round's S1–S3 joins (236 rows; hand-over H88) | SURVIVES (0 failing rows; 52 rows with \|U\| ≤ 16 recomputed independently; no S3 row recomputed) | 2026-11-19 |
+| [R59](R59.md) | F2's partial multiplier theorem MF and the norm test (64 rows; hand-over H91) | SURVIVES (20 rows decided end to end; 44 UNCLEAR: the post-MF lattice closing) | 2026-11-19 |
+| [R60](R60.md) | O2's rigidity lemma RL/RL2 (29 rows; hand-over H92) | SURVIVES (all 29 rows killed again by an independent exact engine; O2's two-engine agreement FLAWED, closed by this run) | 2026-11-19 |
+| [R61](R61.md) | O3's tower rows (93 rows; hand-over H90, for H132/H141) | SURVIVES (87 of 93 confirmed: 78 by own exact quotient searches, 9 Z₃⁵ rows by C43's origin argument; 6 UNCLEAR on one engine: N1038, N1228, N1255, N2397, N2415, N22058; 0 failing) | 2026-11-19 |
+| [R62](R62.md) | F3's block integer program (25 rows; hand-over H95, for H131/H148) | SURVIVES (the model holds every SDS of a rigid row, 134 known sets; 23 of 25 rows exact none on small quotients; N8810, N8814 UNCLEAR, HiGHS only; no wrong kill) | 2026-11-19 |
+| [R63](R63.md) | I24's Ma tower and coset-type counts beyond C46 (24 rows; hand-over H99, for H135/H156) | SURVIVES (all 24 rows none by two own exact engines; the ilp kills were float, FLAWED as evidence, now exact; 9 rows need the tower beyond C46) | 2026-11-19 |
+| [R64](R64.md) | F3's fibre rules B, M1, Z2 (16 rows; hand-over H94, for H130/H151) | SURVIVES (block structure for any U and the rules re-derived; all 16 rows none, 15 by own code, N38249 by hand and a PG(2,5) brute force; M1 needs m ≥ 3, not hit; credit UNCLEAR) | 2026-11-19 |
+| [R65](R65.md) | F1's Theorem G and inertia descent (14 rows; hand-over H93, for H129/H149) | SURVIVES (both re-derived; all 14 rows none: hand proofs, N4042 three agreeing searches, N36167 two; credit FLAWED: 't need not be 1 on U' is already Tan 2018 Thm 3.4) | 2026-11-19 |
+| [R66](R66.md) | W2 and PZ (9 rows; hand-over H97, for H126/H153) | SURVIVES (both re-derived, each hypothesis located; all 9 rows none by own exact code; W2 also kills 8 more open rows) | 2026-11-19 |
+| [R67](R67.md) | F4's index-q reduction (8 rows) and the N63320 table correction (hand-over H96, H192, for H133/H152) | SURVIVES (re-derived with 3 wording fixes; all 8 rows none by own exact code, N63320 by an orbit search on Z475 without the reduction; the table correction is supported: Gordon's set lives on C5 × C95; positive control thin) | 2026-11-19 |
+| [R68](R68.md) | the self-conjugate value model χ(D) = √n·ζ and T-A5's rows (20 rows; hand-over H100, for H132/H141/H150) | SURVIVES (all 20 rows none by own exact code; the 7 T-A5 rows now die on small quotients, Z2×Z32 and Z2×Z64 with box 2, replacing the float MILP; N3806 is not in the self-conjugate class; 'O3 agrees on all rows' is false for T-A5's 7) | 2026-11-19 |
+| [R69](R69.md) | the one-zero rule T1411 and the rational-class search (8 rows; hand-over H98, for H125/H154) | SURVIVES (all 8 rows none; AJMP and the exponent-3 hypothesis never needed: a trace argument kills 6 rows, N15235 and N15237 by rationality and two own exhaustive searches) | 2026-11-19 |
+| [R70](R70.md) | N20961 under C38 and I25's none (hand-over H6) | SURVIVES (all hypotheses hold; a two-line hand proof: W ∈ 6Z, |W| ≤ 24, 240 < 246; the certificate states the right row; own search 0 vectors; settled pending one #print axioms) | 2026-11-19 |
+| [R71](R71.md) | T-A7q: the self-conjugacy congruence on a quotient with p ∣ |H| (hand-over H101) | SURVIVES (6 kills exact, hand certificates; record FLAWED: it is C14's box bound with p ∣ h; needs a Lean Turyn lemma for ramified p; N39732 already Lean-none; do not cite AGZ Thm 2.1) | 2026-11-19 |
+| [R72](R72.md) | S8, O4's block classification on Z_q² × V (hand-over H85) | SURVIVES (re-derived; the hypothesis can be weakened to self-conjugacy for each divisor w ≥ 3 of exp V) | 2026-11-17 |
+| [R73](R73.md) | The L2 family rules: orbit-count lift on the rigid image and value sets of coset sums | SURVIVES (164 kills reproduced; no known set killed; drop 3 capped rows; credit AGZ 2021 for λ = 0) | 2026-11-21 |
+| [R74](R74.md) | The G2 family angles A, B, C | FLAWED in C only (A, B SURVIVE: 11 closed-form rows, 32 with p a multiplier; C's 58 kills come from a join search) | 2026-11-21 |
+| [R75](R75.md) | The L1 family's fixed-subgroup congruences | SURVIVES for R1/R2 (114 + 35 + 12 undecided kills reproduced); R4 FLAWED as written (needs a weight lemma) | 2026-11-21 |
+| [R76](R76.md) | The G6 family angles A, C, D | SURVIVES (27 + 6 + 6 scope rows, 19 undecided; constructed n = 144 control passes) | 2026-11-21 |
+| [R77](R77.md) | The G3 family: slice lemma, rules P, W, B, ramified multiplier R | SURVIVES (102 + 46 undecided + 3 G7) | 2026-11-21 |
+| [R78](R78.md) | The G4/G5 family: confinement and integer channels | SURVIVES (24 + 26; F = 4 for odd v₂(n)) | 2026-11-21 |
+| [R79](R79.md) | The G7 line budgets on a Z_3 × Z_3 Sylow part (S8′) and B1 | SURVIVES (14 open rows incl. 7 undecided; B1: N25249, N57503) | 2026-11-22 |
+| [R80](R80.md) | The G2 round-2 angles: halving, the Z4 defect test, centre values | SURVIVES for all kills (70 of 281, 20 new); Angle 2's derivations repaired; general clause unproven | 2026-11-22 |
+| [R81](R81.md) | Orbit fibres on an enumerated image, and inner correlations (L1 round 2) | SURVIVES (209 kills + 45 undecided; any subgroup K) | 2026-11-22 |
+| [R82](R82.md) | The G1e round-2 angles (rule T, lock, reduction relation, coset ownership) | SURVIVES (55 rows incl. 4 undecided; centre hypothesis for T; T1 is Tan Thm 3.4) | 2026-11-22 |
+| [R83](R83.md) | The L2 round-2 angles: cross-link on Fix(t), three channel types over a rigid 2-group | SURVIVES (32 + 32 rows; thresholds exact; Z₂⁴ case measured) | 2026-11-22 |
+| [R84](R84.md) | The join ideator's angles: rule T on any Z_p × Z_r quotient, the centre dichotomy | SURVIVES (≈ 30 rule-T rows, 12 dichotomy rows; q·B ≤ 2c) | 2026-11-22 |
+| [R85](R85.md) | Round 3: G6's Lemma M, contrast Rule D, the weave form | FLAWED (16 kills survive; 3 claimed hand kills are not; Lemma M needs −1 ∉ ⟨p⟩ mod w) | 2026-11-23 |
+| [R86](R86.md) | Cross-family lemmas (exempt self-conjugate primes; partial multipliers on G) and Arasu–Ma 2001 in SDS form | SURVIVES (≈ 37 rows incl. 6 undecided) | 2026-11-23 |
+| [R87](R87.md) | G2 round 3: mod 8 on Z2³, Z4 × Z2 × V, order-8 quotients, Rule E | FLAWED in scope only (no kill wrong; ≈ 87 rows) | 2026-11-23 |
+| [R88](R88.md) | Round 4: Rule Q, Q2, the two C₇³ sets, SC0/SC | SURVIVES (170 rows, 2 sets); L0's planned Lean route FLAWED | 2026-11-23 |
+| [R89](R89.md) | Round 4: RM, Rule D's joined columns, SC2 | SURVIVES (≈ 36 rows) | 2026-11-23 |
+| [R90](R90.md) | Unification: descent D, monomial channels R, W2Q | D, W2Q SURVIVE; R FLAWED in its containment list only | 2026-11-24 |
+| [R91](R91.md) | G2 structure: split involution, halved join, two long factors, D along U | SURVIVES (39 rows; 14 on one engine until Lean) | 2026-11-24 |
+| [R92](R92.md) | L families: cube rule, quadratic period pair | SURVIVES (36 open rows) | 2026-11-24 |
+| [R93](R93.md) | G4/G5: odd-fibre set on Z₂ × V; evenness | SURVIVES (26 rows; 3 need an exact check) | 2026-11-24 |
+| [R94](R94.md) | H0 on Z₂ × V: spike rule S1–S5, K1–K3 | SURVIVES (H0 in full ⊇ an open LMS 2009 case) | 2026-11-24 |
+| [R95](R95.md) | Credit check: C25, C48, C50, C57, C68, C69, C73, C86, C92, C97, K3 | FLAWED (credit records; no math broken) | 2026-11-25 |
+| [R96](R96.md) | Credit check of everything ours (20 batches) | K 2, S 34, P 36, N 11; 23 credit lines corrected | 2026-11-25 |
+| [R97](R97.md) | Review of the drafted Solution proposals B1–B44 | FLAWED (text, not data); unreviewed rows in B9, B10, B16, B29 | 2026-11-26 |
+| [R98](R98.md) | Rows without a row-level review: C62, C56, C64, C80 (212 rows) | SURVIVES (all 212 reproduced) | 2026-11-26 |
+| [R99](R99.md) | C82's row statement and C102 (I9), rows N4503, N4527, N6802, N10805 | SURVIVES (credit corrected) | 2026-11-26 |
+| [R100](R100.md) | Credit gaps: C1–C4, C9, C15, C16, C24, C32, C35, C53, C77; sets Z3–Z7, Z12–Z14 | FLAWED (credit records; C24 wrong, C9/C15/C16 had none) | 2026-11-26 |
+| [R101](R101.md) | Last credit checks: N670–N677, C96, C69/C71/C73 | SURVIVES (C96's pointer corrected) | 2026-11-26 |
+| [R102](R102.md) | P2 §2's five open statements (C56, C72, C26/C37/C74, C60, C68 D, C92) | REFUTED as drafted (fixable; Lean stands; credit of C56, C60, C68 D, C72, C92 changes) | 2026-11-26 |
+| [R103](R103.md) | C18 and C30 as Lean theorems (RDS) | SURVIVES (C18 in conditional form; C30(2)(a) needs n ≡ 0 mod 4) | 2026-11-27 |
+| [R104](R104.md) | Literature on C12's NL family | UNCLEAR (open from m = 7; m = 6 is Kohnert 2007, m = 3, 4 Calderbank–Kantor) | 2026-11-27 |
+| [R105](R105.md) | C104–C107 (IndexQ, IndexQSign, IndexQSplit, OneZero; 90 open rows) | SURVIVES all four; C107's content is known (Delsarte–Goethals–Seidel 1971 Thm 2.1 + Arasu–Jungnickel–Ma–Pott 1994) | 2026-11-28 |
+| [R106](R106.md) | E1, E2, E4 and the slice lemma over Z[ζ_h] (theorems-beyond survey) | REFUTED (energy rule and E1's near-Butson clause as stated, v = p); S_h SURVIVES; E1 Butson part true but not ours; E2 SURVIVES, reach overstated; E4 FLAWED (vacuous) | 2026-11-28 |
+| [R107](R107.md) | Literature: Leung–Ma–Schmidt 2009 Thm 1.3 (i), (ii) | STILL OPEN | 2026-11-28 |
+| [R108](R108.md) | P2 prop:crosslink, prop:fibreres, prop:orbitfibres, prop:ownership, ex:ruleR against Lean | FLAWED in wording (coordinatewise quotients; fibreres fixed-point form; orbitfibres ω); ownership and ex:ruleR SURVIVE (ex:ruleR uses rules R and W; rule T also settles it) | 2026-11-29 |
+| [R109](R109.md) | C108 (multiplier theorems for SDS) | SURVIVES; also the Second Multiplier Theorem fails (N21455); Hall at lambda != 0 only with gcd(v,n) = 49; "only McFarland" unjustified; cite Hall-Ryser 1951 | 2026-11-29 |
+| [R110](R110.md) | C109, C110, C111 | SURVIVE; C109 count 60 not 44 (or exp G > 2), m \| gcd(v, s) analogue true (paper proof); C110 contradicts no published statement (Ma-Schmidt non-cyclic form holds for the example), P2 remark FLAWED; C111 (a) proved, (b) computed | 2026-11-29 |
+| [R111](R111.md) | C33, C104, C105, the transfer theorem (F17) | FLAWED, wording and credits only: C33 SURVIVES, drop Pott 1995 Thm 4.1.3 (ours: Ma + FLSS G/P step); C104/C105 SURVIVE (structure Arasu-Ma 2001 Prop. 2.3, odd q; signed counting ours); transfer: Lean SURVIVES, 142 transfer-class sets from the E4 search (theorem reaches 116), 330 other existence cases not 406, no open case (computed) | 2026-11-29 |
+| [R112](R112.md) | cross-table pipeline (t1-t5) | SURVIVES; ~700 hits re-derived, 0 errors; many hits are corrections via published theorems (Turyn on quotients, AGZ 4.1 orbit sizes, odd-order bound); RuleT-only etc. unchecked; fold proved | 2026-11-30 |
+| [R113](R113.md) | C12, the NL family construction | SURVIVES (construction, m = 7, variant, SDS step); novelty UNCLEAR: follows in two lines from Polhill 2008 / Jedwab-Li 2021 + the union lemma, family not found stated | 2026-11-30 |
+| [R114](R114.md) | Lander case round 1 (exploration) | lemmas SURVIVE; t <= 4 not new (La Jolla table); one possibly new DS table entry (4606,1536,512); OU modest | 2026-11-30 |
+| [R115](R115.md) | N14598, N14599, N14600, N14602 (243,121,40) | SURVIVES as new Solutions; open in Gordon 0363d5b; not in print | 2026-11-30 |
+| [R116](R116.md) | no SDS with n = 196 on C7 x C49 | SURVIVES; settles 7 open rows once in Lean; not in print | 2026-11-30 |
+| [R117](R117.md) | C12, C109, transfer credits (Polhill 2009, Ang-Ma 2005, Hagita-Schmidt 2001) | C12 novelty REFUTED (Polhill 2009 has the family); C109 lambda = 0 special case in Ang-Ma; transfer SURVIVES | 2026-11-30 |
+| [R118](R118.md) | ProofXiv papers A (16 Nov) and B (19 Nov) vs ours | FLAWED credit: A first on 27 Solution rows, B first on support parity and 557 rows; 0 conflicts | 2026-11-30 |
+| [R119](R119.md) | Johnson dataset v1.1 vs ours | 0 conflicts; 232 of our open rows have their (checked) sets; we first for Z1-Z45 (public GitHub), they first for ~2,300 rows of Z46-Z110; support parity public in our repo since 2026-11-06 | 2026-11-30 |
+| [R120](R120.md) | Johnson's Theorem A | SURVIVES (no Lean); sharper than our G - D repair (beta <= mu'); 15 open rows get extra multipliers | 2026-11-30 |
+| [R121](R121.md) | Masselot, Gokanakonda, 4ndrxxs vs our records | FLAWED (credit): 0 conflicts; Gokanakonda first on 2,972 rows (Z8-Z10, Z2), Masselot on 68 (Z1-Z6, Z12, Z26, Z33, parts); 4ndrxxs Lean for 21 open rows UNCLEAR (v4.36, unbuilt) | 2026-11-30 |
+| [R122](R122.md) | McFarland's M-form for SDS (WP2.8 paper proof) | SURVIVES; credit McFarland's rigidity (LMS 2014 §5, Miller 2025 Thm 6), not Johnson; corollary of thm:partial | 2026-12-01 |
+| [R123](R123.md) | signed-Lehmer classification (octic signed unions) | FLAWED: classification holds; Pell list misses 783552089 (bug), 12 curve classes untreated, L2 parity unproved, credit for the p = 73, 89 sets; families (iii), (iv) found in no source | 2026-12-01 |
+| [R124](R124.md) | the E-pattern criterion (C113) | SURVIVES; all 27 kills re-derived independently; credit Ma, Arasu-Ma 2001 Thm 3.1 | 2026-12-01 |
+| [R125](R125.md) | E36: DDGs (32,15,6,7,4,8), (32,17,8,9,4,8) | SURVIVES, not new (Goryainov-Shalaginov 2014 enumerate all Cayley cases); (32,15,6,7,4,8) not open; corrected §9.5 sentence | 2026-12-01 |
+| [R126](R126.md) | signed-Lehmer classification, second review (C114) | SURVIVES; lists complete, certificates verified, full f-odd table matched (Huczynska-Kalayci); two wording fixes | 2026-12-01 |
+| [R127](R127.md) | the C88 bundle, signed Arasu-Ma non-cyclic (C115) | SURVIVES; five kills stand; credit Arasu-Ma Props 2.1/2.3, Tan 2018 Thm 4.3 | 2026-12-01 |
+| [R128](R128.md) | E34, exact re-run of the float cases | SURVIVES; 30 of 62 decisive lists rest on one engine (spectral path); prime-power u only | 2026-12-01 |
+| [R129](R129.md) | Lean statements of the ten new settled cases | SURVIVES; axioms batch and root build still to run; thm:pds credit He-Wu (proof of Thm 5.3) | 2026-12-01 |
+| [R130](R130.md) | the 21 rows from 4ndrxxs' theorem (Cases4n.lean): the statements | SURVIVES; their IsSDS equivalent to ours, all 21 rows match, nothing hidden behind the compile; the step to our HasSDS is by hand (F5) | 2026-12-02 |
+| [R133](R133.md) | Lander case round 2 (exploration): GLOBAL's Lemma S, S', R1, R2, the reduction of m = 1 to (N), the closures | SURVIVES; m = 1 closed for t <= 60 in every abelian group (search extended to 1.07e9); subds.py line 52 latent bug (no verdict changes); the q-congruence is a tautology; Lemma S(a) classical (Aschbacher 1971), R2(d) bound Kantor 1969 | 2026-12-04 |
+| [R134](R134.md) | Lander case round 2 (exploration): ADIC's Theorem R, its 14 closures at t = 14, 15, 18, Lemmas D, T, G, K1' | SURVIVES with the criterion ord[P] > t (the wording "> 2t" REFUTED, p = 47, t = 3); the (141438,4222,126) reduction FLAWED in two minor steps, conclusion holds | 2026-12-04 |
+| [R135](R135.md) | Lander case round 2 (exploration): FAM2's MR, MR2, MR2q, QSOLVE, the sextic enumerations; LMS (ii) for 3 <= t <= 84 | SURVIVES; closed in every abelian group of order v for 3 <= t <= 84 (survey recomputed with Pratt-certified primes; t = 43, 71 by an independent field model); lattice.fp_enumerate undercounts from t = 13, so the 23 divlift confirmations at t >= 13 are not independent (no kill rests on them); La Jolla already has t = 3, 4, 6, 7 | 2026-12-04 |
+| [R136](R136.md) | Lander case round 2 (exploration): GLOBAL2's V1-V6 and global.md s.7 (biplane subfamily), COMPUTE's closures to t = 20 | SURVIVES both parts; m = 1 closed for t <= 74 (R1, R2, Lemma S) and t <= 149 (with s.7); t = 3, 4, 5, 7, 8, 9, 13 closed in every abelian group, all 39 rigid kills at t = 13..20 reproduced; lattice.fp_enumerate FLAWED as a tool (fixed float margins), no kill rests on it | 2026-12-04 |

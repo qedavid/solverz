@@ -1,49 +1,62 @@
-% P2: the full paper on run 1 (tag signed-difference-sets/run1); P1 is its short summary.
-% Build: latexmk (see latexmkrc); the PDF is build/main.pdf. Sections live in sections/.
-\documentclass[11pt]{amsart}
+% P2: the full paper on our signed difference set work (baseline tag: numbers.py's BASELINE).
+% Build: latexmk (see latexmkrc); the PDF is build/main.pdf.
+\documentclass[12pt]{article}
+\usepackage[amsmath]{e-jc} % EJC's style file (www.combinatorics.org/files/e-jc.sty); loads geometry, amsthm, amssymb, hyperref and the theorem environments
+
+% e-jc.sty is used for its layout only. The journal's own marks are taken out: the footer line with the journal's name,
+% volume and paper number, and the title's line of submission dates and copyright. They return with the style file's
+% defaults (delete this block, restore \dateline and \Copyright) if the paper is submitted there.
+\makeatletter
+\renewcommand{\ps@plain}{\renewcommand{\@oddfoot}{\hfil\thepage\hfil}\let\@evenfoot\@oddfoot}
+\pagestyle{plain}
+\renewcommand{\maketitle}{\date{}\old@maketitle}
+\makeatother
 
 \usepackage{fontspec}
 \setmonofont{DejaVu Sans Mono}[Scale=MatchLowercase]
-\usepackage{amssymb}
 \usepackage{booktabs}
-\usepackage{tabularx}
 \usepackage{longtable}
-\usepackage{fancyvrb}
-\usepackage[margin=2.5cm]{geometry}
-\usepackage[hidelinks]{hyperref}
+\usepackage{fancyvrb} % the Lean listings of Section 10
+\usepackage{pgfplots} % loads TikZ; the figures in figures/
+\pgfplotsset{compat=1.18}
+\usetikzlibrary{arrows.meta,calc,shapes.geometric,patterns,decorations.pathreplacing}
+\definecolor{figBlue}{HTML}{0072B2}\definecolor{figOrange}{HTML}{E69F00} % Okabe-Ito, distinct in colour-blind vision
+\definecolor{figGreen}{HTML}{009E73}\definecolor{figRed}{HTML}{D55E00}
 
 \input{build/numbers}
-\emergencystretch=1.5em % room for lines with long code words
-\newcommand{\zrows}[1]{\csname zrows#1\endcsname}
+\input{build/existence} % existence.py: sets per method, credits, parameters, structure
+\input{build/figures} % figures.py
+\input{build/sieve} % sieve.py: the sieve of Gordon's table by family (Section 9.2)
+\input{build/census} % census.py: Gordon v2.0, the sources per case, first public records
+\input{build/numbers_open} % opencases.py: the open cases by type, our searches, the worked case
+\input{build/crosstables} % data/crosstables/crosstables.py: \xt{<key>}
+\input{build/method} % method.py: Section 10 (the size of the check, the key check, the worked case)
+\emergencystretch=1.5em % room for lines with long Lean names
 \newcommand{\repo}{\url{https://github.com/qedavid/solverz}}
-\DeclareUrlCommand\lean{\urlstyle{tt}} % a Lean name; breaks at its dots
-\newcommand{\Z}{\mathbb{Z}}
-\makeatletter % load the math fonts early: amsart sets the abstract, with formulas, in a box
-\AtBeginDocument{\check@mathfonts}
-\makeatother
+\newcommand{\lean}[1]{\texttt{#1}}
+\newcommand{\zrows}[1]{\csname zrows#1\endcsname} % rows of a Solution (numbers.py)
+\newcommand{\lrows}[1]{\csname lrows#1\endcsname} % rows of a Lean row module (numbers.py)
+\newcommand{\opentype}[2]{\csname opentype#1#2\endcsname} % open cases of one type (opencases.py)
+\newcommand{\todo}[1]{\textbf{[TODO: #1]}}
 
+\numberwithin{theorem}{section} % e-jc.sty defines theorem, lemma, proposition, corollary, definition, example, remark
 \theoremstyle{plain}
-\newtheorem{theorem}{Theorem}[section]
-\newtheorem{lemma}[theorem]{Lemma}
-\newtheorem{proposition}[theorem]{Proposition}
-\newtheorem{corollary}[theorem]{Corollary}
-\theoremstyle{definition}
-\newtheorem{definition}[theorem]{Definition}
-\newtheorem{example}[theorem]{Example}
-\theoremstyle{remark}
-\newtheorem{remark}[theorem]{Remark}
+\newtheorem{result}[theorem]{Result} % a known result, quoted as published; its heading gives the source
+% The dagger marks a statement that is not formalized in Lean (the convention is stated in the Introduction).
+\newtheorem{theoremd}[theorem]{Theorem\textsuperscript{\textdagger}}
+\newtheorem{propositiond}[theorem]{Proposition\textsuperscript{\textdagger}}
+\newtheorem{lemmad}[theorem]{Lemma\textsuperscript{\textdagger}}
+\newtheorem{corollaryd}[theorem]{Corollary\textsuperscript{\textdagger}}
+\newtheorem{resultd}[theorem]{Result\textsuperscript{\textdagger}}
+\numberwithin{equation}{section}
 
-\title[Open cases of the SDS table]{Signed difference sets: Lean-checked results on the
-open cases of Gordon's table}
+\MSC{05B10, 05B20, 68V20}
+% Keywords (EJC takes them as metadata on submission): signed difference sets, difference sets, weighing matrices, multipliers, formal verification, Lean.
+\title{Signed difference sets in abelian groups:\\
+classical methods, new nonexistence criteria\\
+and constructions, formally verified in Lean}
 \author{David Schneider}
-\address{Independent researcher, Austria}
-\email{david.schneider1920@gmail.com}
-\renewcommand{\urladdrname}{{\itshape ORCID}}
-\urladdr{\href{https://orcid.org/0009-0009-4935-8285}{0009-0009-4935-8285}}
-\date{Draft, November 9, 2026}
-\subjclass[2020]{05B10, 05B20, 68V15}
-\keywords{signed difference set, circulant weighing matrix, multiplier, self-conjugacy,
-Ma's lemma, formal verification, Lean}
+\authortext{}{Independent researcher, Austria (\email{david.schneider1920@gmail.com}; ORCID \href{https://orcid.org/0009-0009-4935-8285}{0009-0009-4935-8285}).}
 
 \begin{document}
 
@@ -53,21 +66,32 @@ Ma's lemma, formal verification, Lean}
 \input{sections/abstract}
 \end{abstract}
 
-\input{sections/introduction}
-\input{sections/preliminaries}
-\input{sections/congruences}
-\input{sections/counting}
-\input{sections/characters}
-\input{sections/ma}
-\input{sections/multipliers}
-\input{sections/constructions}
-\input{sections/corrections}
-\input{sections/verification}
-\input{sections/open}
-\input{sections/ai}
 
-\appendix
-\input{sections/appendix}
+\setcounter{tocdepth}{1}
+\vspace*{\fill}
+\begin{center}\begin{minipage}{0.7\textwidth}\small\tableofcontents\end{minipage}\end{center}
+\vspace*{\fill}
+\newpage
+
+\input{sections/introduction}   % the table before and after; the new theorems up front; what Lean checks
+\input{sections/preliminaries}  % notation; known results, cited as "Theorem (Author [ref])", no proofs
+\input{sections/counting}       % Section 3 (frame.md): support parity, complement bounds
+\input{sections/characters}     % Section 4 (frame.md): Turyn's congruence, Ma's lemma, p-group quotients
+\input{sections/primeonce}      % Section 5 (frame.md): mod-q vanishing, Wilbrink; the slice lemma, rules P, W, R
+\input{sections/fielddescent}   % Section 6: the field descent bound, unramified descent, the inertia theorem
+\input{sections/multipliers}    % Section 7: what carries over, the counterexamples, the multiplier -1, theorems via G - D, orbit counting
+\input{sections/lines}          % Section 7 (frame.md): the Iiams-Liebler-Smith identity, line tomography, line blocks; Tan's channels, signed Arasu-Ma, the join
+\input{sections/constructions}  % Section 8 (frame.md): the transfer theorem, PDS and RDS constructions, doubling, skew Hadamard minus a PDS; the sets found
+\input{sections/census}         % Section 10: Application to Gordon's table
+\input{sections/method}         % Section 11: The Lean formalization
+\input{sections/problems}       % Section 12: Open problems
+\input{sections/ai}             % end matter, written with the Introduction (C11): use of AI tools, acknowledgements, availability
+
+\appendix % before the references, as the field does (St10)
+\input{sections/technical}      % Appendix A: Further criteria
+\input{sections/searches}       % Appendix B: Computer searches
+\input{sections/tables}         % Appendix C: Tables (the criteria by family, the new sets, sources)
+\input{sections/appendix}       % Appendix D: Index of Lean names (written by appendix.py)
 
 \bibliographystyle{amsplain}
 \bibliography{refs}

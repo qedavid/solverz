@@ -1,0 +1,266 @@
+ℹ [2861/3067] Replayed FibreProof
+info: formal-round6/FibreProof.lean:444:0: 'RoundSix.Fibre.prime_power_collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: formal-round6/FibreProof.lean:445:0: 'RoundSix.Fibre.kernel_frobenius' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: formal-round6/FibreProof.lean:446:0: 'RoundSix.Fibre.annihilates' depends on axioms: [propext]
+info: formal-round6/FibreProof.lean:447:0: 'RoundSix.Fibre.each_fibre' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: formal-round6/FibreProof.lean:448:0: 'RoundSix.Fibre.odd_pair' depends on axioms: [propext, Quot.sound]
+info: formal-round6/FibreProof.lean:449:0: 'RoundSix.Fibre.moment_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: formal-round6/FibreProof.lean:451:0: 'RoundSix.Fibre.contraction_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: formal-round6/FibreProof.lean:452:0: 'RoundSix.Fibre.large_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: formal-round6/FibreProof.lean:453:0: 'RoundSix.Fibre.pq_moment_contradiction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: formal-round6/FibreProof.lean:455:0: 'RoundSix.Fibre.pq_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3205/3355] Replayed PQ
+warning: formal-round6/PQ.lean:105:43: `Subgroup.IsComplement'.card_mul` has been deprecated: Use `Subgroup.IsComplement'.card_mul_card` instead
+warning: formal-round6/PQ.lean:116:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: formal-round6/PQ.lean:138:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: formal-round6/PQ.lean:139:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: formal-round6/PQ.lean:140:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: formal-round6/PQ.lean:152:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: formal-round6/PQ.lean:156:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: formal-round6/PQ.lean:160:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+info: formal-round6/PQ.lean:164:0: 'RoundSix.PQ.theorem_PQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: formal-round6/PQ.lean:166:0: 'RoundSix.PQ.row_203' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: formal-round6/PQ.lean:167:0: 'RoundSix.PQ.row_333_cyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: formal-round6/PQ.lean:168:0: 'RoundSix.PQ.row_333_rank_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3213/3355] Replayed RoundSix
+warning: formal-round6/RoundSix.lean:204:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+info: formal-round6/RoundSix.lean:305:0: 'RoundSix.canonical_two_stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: formal-round6/RoundSix.lean:306:0: 'RoundSix.canonical_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: formal-round6/RoundSix.lean:307:0: 'RoundSix.p2r_incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: formal-round6/RoundSix.lean:309:0: 'RoundSix.unique_fixed_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: formal-round6/RoundSix.lean:310:0: 'RoundSix.least_contains_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: formal-round6/RoundSix.lean:311:0: 'RoundSix.largest_gap_wraps' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: formal-round6/RoundSix.lean:313:0: 'RoundSix.p2r_from_lemma_C' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: formal-round6/RoundSix.lean:315:0: 'RoundSix.p2r_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: formal-round6/RoundSix.lean:317:0: 'RoundSix.exists_unique_fixed_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: formal-round6/RoundSix.lean:319:0: 'RoundSix.canonical_masks' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3215/3355] Replayed MultiplierEnergy
+warning: formal-round6/MultiplierEnergy.lean:46:47: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+info: formal-round6/MultiplierEnergy.lean:101:0: 'RoundSix.Multiplier.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: formal-round6/MultiplierEnergy.lean:102:0: 'RoundSix.Multiplier.integral_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4088/4115] Replayed MultiplierFrobenius
+info: formal-round6/MultiplierFrobenius.lean:108:0: 'RoundSix.Multiplier.prime_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4090/4115] Replayed MultiplierLift
+info: formal-round7/MultiplierLift.lean:60:0: 'RoundSeven.Multiplier.liftAnnihilation' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4092/4115] Replayed MultiplierGroup
+info: formal-round7/MultiplierGroup.lean:102:0: 'RoundSeven.Multiplier.liftGroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4094/4115] Replayed IntMultiplier
+warning: formal-local-multiplier/IntMultiplier.lean:56:47: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: formal-local-multiplier/IntMultiplier.lean:173:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [4096/4115] Replayed MultiplierCross
+warning: formal-round7/MultiplierCross.lean:69:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+info: formal-round7/MultiplierCross.lean:91:0: 'RoundSeven.Multiplier.crossDiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4098/4115] Replayed ForcedMultiplier
+info: formal-round7/ForcedMultiplier.lean:82:0: 'RoundSeven.Multiplier.forcedMultiplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4100/4115] Replayed SelfConjugate
+warning: formal-screens/SelfConjugate.lean:61:18: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: formal-screens/SelfConjugate.lean:63:18: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+⚠ [4102/4115] Replayed ForcedOrbits
+warning: formal-forced-orbits/ForcedOrbits.lean:369:21: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: formal-forced-orbits/ForcedOrbits.lean:370:21: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+⚠ [4104/4115] Replayed CosetSums
+warning: formal-screens/CosetSums.lean:111:19: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: formal-screens/CosetSums.lean:112:19: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: formal-screens/CosetSums.lean:135:21: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: formal-screens/CosetSums.lean:137:21: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: formal-screens/CosetSums.lean:164:4: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: formal-screens/CosetSums.lean:168:20: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: formal-screens/CosetSums.lean:168:29: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [4106/4115] Replayed Moments
+warning: formal-moments/Moments.lean:173:19: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: formal-moments/Moments.lean:174:19: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: formal-moments/Moments.lean:197:21: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: formal-moments/Moments.lean:199:21: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+⚠ [4108/4115] Replayed LocalMultiplier
+warning: formal-local-multiplier/LocalMultiplier.lean:274:21: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: formal-local-multiplier/LocalMultiplier.lean:275:21: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: formal-local-multiplier/LocalMultiplier.lean:297:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [4110/4115] Replayed OrbitSearch
+warning: formal-orbit-search/OrbitSearch.lean:572:22: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: formal-orbit-search/OrbitSearch.lean:573:23: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: formal-orbit-search/OrbitSearch.lean:587:25: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: formal-orbit-search/OrbitSearch.lean:926:21: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: formal-orbit-search/OrbitSearch.lean:927:21: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: formal-orbit-search/OrbitSearch.lean:949:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: formal-orbit-search/OrbitSearch.lean:988:21: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: formal-orbit-search/OrbitSearch.lean:990:21: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+⚠ [4112/4115] Replayed TowerSearch
+warning: formal-lean-multiplier/TowerSearch.lean:198:14: `List.sum_le_card_nsmul` has been deprecated: Use `List.sum_le_length_nsmul` instead
+
+Hint: Replace the deprecated name:
+  L̵i̵s̵t̵.̵s̵u̵m̵_̵l̵e̵_̵c̵a̵r̵d̵_̵n̵s̵m̵u̵l̵L̲i̲s̲t̲.̲s̲u̲m̲_̲l̲e̲_̲l̲e̲n̲g̲t̲h̲_̲n̲s̲m̲u̲l̲
+warning: formal-lean-multiplier/TowerSearch.lean:303:28: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: formal-lean-multiplier/TowerSearch.lean:565:28: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+✖ [4114/4115] Building TowerFast (9.9s)
+trace: .> LEAN_PATH=F:\WIN_DATA\lean\4nb\.lake\packages\Cli\.lake\build\lib\lean;F:\WIN_DATA\lean\4nb\.lake\packages\batteries\.lake\build\lib\lean;F:\WIN_DATA\lean\4nb\.lake\packages\Qq\.lake\build\lib\lean;F:\WIN_DATA\lean\4nb\.lake\packages\aesop\.lake\build\lib\lean;F:\WIN_DATA\lean\4nb\.lake\packages\proofwidgets\.lake\build\lib\lean;F:\WIN_DATA\lean\4nb\.lake\packages\importGraph\.lake\build\lib\lean;F:\WIN_DATA\lean\4nb\.lake\packages\LeanSearchClient\.lake\build\lib\lean;F:\WIN_DATA\lean\4nb\.lake\packages\plausible\.lake\build\lib\lean;F:\WIN_DATA\lean\4nb\.lake\packages\mathlib\.lake\build\lib\lean;F:\WIN_DATA\Documents\Coding\solverz\.worktrees\signed-difference-sets\problems\signed-difference-sets\scratch\johnson-check\proj\.lake\build\lib\lean f:\WIN_DATA\lean\elan\toolchains\leanprover--lean4---v4.36.0\bin\lean.exe -DElab.async=false -j1 F:\WIN_DATA\Documents\Coding\solverz\.worktrees\signed-difference-sets\problems\signed-difference-sets\scratch\johnson-check\proj\formal-lean-multiplier\TowerFast.lean -o F:\WIN_DATA\Documents\Coding\solverz\.worktrees\signed-difference-sets\problems\signed-difference-sets\scratch\johnson-check\proj\.lake\build\lib\lean\TowerFast.olean -i F:\WIN_DATA\Documents\Coding\solverz\.worktrees\signed-difference-sets\problems\signed-difference-sets\scratch\johnson-check\proj\.lake\build\lib\lean\TowerFast.ilean -c F:\WIN_DATA\Documents\Coding\solverz\.worktrees\signed-difference-sets\problems\signed-difference-sets\scratch\johnson-check\proj\.lake\build\ir\TowerFast.c --setup F:\WIN_DATA\Documents\Coding\solverz\.worktrees\signed-difference-sets\problems\signed-difference-sets\scratch\johnson-check\proj\.lake\build\ir\TowerFast.setup.json --json
+warning: formal-lean-multiplier/TowerFast.lean:121:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+error: formal-lean-multiplier/TowerFast.lean:124:6: No goals to be solved
+warning: formal-lean-multiplier/TowerFast.lean:126:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Some required targets logged failures:
+- TowerFast

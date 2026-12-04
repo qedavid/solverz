@@ -1,0 +1,7 @@
+kills_final rows 101 cert OK not pending 67 pending 12
+cut certs [9290, 9291, 28778, 28779, 65816, 65817, 65832, 65833, 65872, 65873]
+lean - (ok_np | cut): []
+(ok_np | cut) - lean: []
+lean & pending: []
+not in Lean, not pending: [341, 470, 1824, 6058, 6059, 11879, 16721, 20958, 28776, 28777, 61805, 61807] [(341, 'tower', ''), (470, 'tower counts', '3 2 1,2 t0 ilp'), (1824, 'tower', ''), (6058, 'tower', ''), (6059, 'tower', ''), (11879, 'tower', ''), (16721, 'tower', ''), (20958, 'tower', ''), (28776, 'tower counts', '3 1 1,1,1,4 t0 ilp'), (28777, 'tower counts', '3 1 1,1,2,2 t0 ilp'), (61805, 'tower', ''), (61807, 'tower', '')]
+mismatches 0

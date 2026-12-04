@@ -1,0 +1,42 @@
+{
+ "ref": "signed-difference-sets/p2-baseline-4",
+ "commit": "172c03938b235eef65e793248fb6064b84116ef7",
+ "all": {
+  "files": 3060,
+  "bytes": 56164560,
+  "lines": 1080513,
+  "theorems": 73329
+ },
+ "root": {
+  "files": 2948,
+  "bytes": 43188522,
+  "lines": 838751,
+  "theorems": 43952
+ },
+ "case": {
+  "files": 2623,
+  "bytes": 37667949,
+  "lines": 732297,
+  "theorems": 40285
+ },
+ "theory": {
+  "files": 325,
+  "bytes": 5520573,
+  "lines": 106454,
+  "theorems": 3667
+ },
+ "build": {
+  "timed_modules": 2510,
+  "sum_seconds": 329696,
+  "median_seconds": 38.0,
+  "excluded_artefact_times": 2,
+  "longest_module": "SignedDifferenceSets.RigidRows.Part15.S19",
+  "longest_seconds": 11009
+ },
+ "forbidden_in_root": 0,
+ "peak": {
+  "gb": 12.3,
+  "module": "SignedDifferenceSets.HalfRows.Part10",
+  "source": "README.md at the revision"
+ }
+}

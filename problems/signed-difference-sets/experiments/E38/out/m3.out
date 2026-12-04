@@ -1,0 +1,17 @@
+N3042 p 11 route lattice |W| 32 |R| 4 vnodes 1056 pairs 16 max 16052 total 251316
+N3070 p 11 route lattice |W| 32 |R| 4 vnodes 1056 pairs 16 max 16038 total 250022
+N3102 p 11 route lattice |W| 32 |R| 4 vnodes 1056 pairs 16 max 16007 total 250311
+N3066 p 11 route orbit |W| 6 |R| 3 vnodes 134 pairs 9 max 3108 total 27369
+N3078 p 11 route lattice |W| 64 |R| 8 vnodes 20224 pairs 64 max 288892 total 17966627
+N6692 p 13 route orbit |W| 16 |R| 4 vnodes 910 pairs 16 max 4430 total 60802
+N6718 p 13 route orbit |W| 16 |R| 4 vnodes 6693 pairs 16 max 4424 total 60775
+N6698 p 13 route lattice |W| 64 |R| 6 vnodes 2912 pairs 36 max 189729 total 6345500
+N6720 p 13 route lattice |W| 64 |R| 6 vnodes 2912 pairs 36 max 187319 total 6372952
+N6790 p 13 route lattice |W| 64 |R| 6 vnodes 2912 pairs 36 max 202910 total 6636261
+Traceback (most recent call last):
+  File "F:\WIN_DATA\Documents\Coding\solverz\.worktrees\signed-difference-sets\problems\signed-difference-sets\scratch\tomo-lists\sym.py", line 34, in <module>
+    out = subprocess.run([BIN, path, "sym", rp, cap], capture_output=True, text=True, check=True).stdout.split("\n")
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['F:\\WIN_DATA\\Documents\\Coding\\solverz\\.worktrees\\signed-difference-sets\\problems\\signed-difference-sets\\scratch\\tomo-lists\\target2\\release\\x_tomogol.exe', 'scratch/tomo-lists/gol_N35618.txt', 'sym', 'scratch/tomo-lists/reps_N35618.txt', '2e9']' returned non-zero exit status 143.

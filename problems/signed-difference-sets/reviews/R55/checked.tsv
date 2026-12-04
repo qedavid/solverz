@@ -1,0 +1,584 @@
+row	round	round verdict	O4 verdict	O4 method
+N469	transfer-a	none (T-A7)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=110 > 106
+N470	transfer-a	none (T-A7)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=110 > 106 | code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 137 binaries, 10.75s
+N758	transfer-a	none (T-A7)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=6 > 0 | code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 119 binaries, 1.82s
+N759	transfer-a	none (T-A7)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=6 > 0 | code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 116 binaries, 2.1s
+N760	transfer-a	none (T-A7)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=6 > 0 | code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 118 binaries, 4.18s
+N761	transfer-a	none (T-A7)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=6 > 0 | code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 109 binaries, 0.67s
+N762	transfer-a	none (T-A7)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=6 > 0 | code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 115 binaries, 2.21s
+N764	transfer-a	none (T-A7)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=6 > 0 | code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 117 binaries, 5.59s
+N765	transfer-a	none (T-A7)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=6 > 0 | code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 108 binaries, 1.56s
+N766	transfer-a	none (T-A7)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=6 > 0 | code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 112 binaries, 1.52s
+N2013	transfer-a	none (T-A7)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=420 > 392
+N3365	transfer-a	none (T-A7)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=12 > 0
+N3366	transfer-a	none (T-A7)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=12 > 0
+N3710	transfer-a	none (T-A5)	none	code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 221 binaries, 10.33s
+N3716	transfer-a	none (T-A5)	none	code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 220 binaries, 27.86s
+N3806	transfer-a	none (T-A5)	none	code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 648 binaries, 22.54s
+N3809	transfer-a	none (T-A7)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=306 > 254
+N3867	transfer-a	none (T-A7)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=552 > 512
+N10153	transfer-a	none (T-A7q)	not rechecked	none also in checked round(s): join
+N10786	transfer-a	none (T-A7)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=2 > 0
+N11657	transfer-a	none (T-A7)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=8010 > 7992
+N11661	transfer-a	none (T-A7)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=306 > 216
+N12759	transfer-a	none (T-A7)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=6972 > 6944
+N12761	transfer-a	none (T-A7)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=6972 > 6944
+N12763	transfer-a	none (T-A7b)	none	eng/orbsearch.exe (c9 |M|=20), 1 class(es), 9 nodes in total
+N13017	transfer-a	none (T-A7c)	none	eng/orbsearch.exe (c9 |M|=6), 1 class(es), 12711 nodes in total
+N13592	transfer-a	none (T-A7)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=1892 > 1864
+N14942	transfer-a	none (T-A7c)	none	eng/orbsearch.exe (c9 |M|=9), 1 class(es), 44726 nodes in total
+N15199	transfer-a	none (T-A7)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=5852 > 5808
+N15213	transfer-a	none (T-A7)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=2970 > 2904
+N15214	transfer-a	none (T-A7)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=2970 > 2904
+N15215	transfer-a	none (T-A7)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=2970 > 2904
+N15216	transfer-a	none (T-A7)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=2970 > 2904
+N15218	transfer-a	none (T-A7)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=2970 > 2904
+N16859	transfer-a	none (T-A5)	none	code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 445 binaries, 57.17s
+N17519	transfer-a	none (T-A5)	none	code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 445 binaries, 42.41s
+N17651	transfer-a	none (T-A5)	none	code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 445 binaries, 10.91s
+N17659	transfer-a	none (T-A5)	none	code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 444 binaries, 45.76s
+N17817	transfer-a	none (T-A7)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=210 > 0
+N17818	transfer-a	none (T-A7)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=210 > 128
+N17819	transfer-a	none (T-A7)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=210 > 192
+N17820	transfer-a	none (T-A7)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=210 > 192
+N19444	transfer-a	none (T-A7)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=42 > 0
+N19445	transfer-a	none (T-A7)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=42 > 0
+N22657	transfer-a	none (T-A7)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=6972 > 6912
+N25247	transfer-a	none (T-A7q)	not rechecked	none also in checked round(s): ant, search
+N25248	transfer-a	none (T-A7q)	not rechecked	none also in checked round(s): ant, join, search
+N28776	transfer-a	none (T-A7)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=420 > 322
+N28777	transfer-a	none (T-A7)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=420 > 320
+N28778	transfer-a	none (T-A7)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=420 > 322
+N28779	transfer-a	none (T-A7)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=420 > 320
+N28782	transfer-a	none (T-A7)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=420 > 322
+N28783	transfer-a	none (T-A7)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=420 > 320
+N29017	transfer-a	none (T-A7b)	none	eng/orbsearch.exe (c9 |M|=12), 1 class(es), 25 nodes in total
+N32195	transfer-a	none (T-A7)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=72 > 0
+N32196	transfer-a	none (T-A7)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=72 > 0
+N33149	transfer-a	none (T-A7q)	not rechecked	none also in checked round(s): ant, search
+N33150	transfer-a	none (T-A7q)	not rechecked	none also in checked round(s): ant, join, search
+N33702	transfer-a	none (T-A7)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=6 > 0
+N33703	transfer-a	none (T-A7)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=6 > 0
+N33704	transfer-a	none (T-A7)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=6 > 0
+N39732	transfer-a	none (T-A7q)	not rechecked	none also in checked round(s): join
+N41449	transfer-a	none (T-A7)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=14280 > 14208
+N46466	transfer-a	none (T-A7)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=2 > 0
+N46467	transfer-a	none (T-A7)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=2 > 0
+N46469	transfer-a	none (T-A7)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=2 > 0
+N52898	transfer-a	none (T-A7)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=12 > 0
+N58949	transfer-a	none (T-A7)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=90 > 0
+N58950	transfer-a	none (T-A7)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=90 > 0
+N58951	transfer-a	none (T-A7)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=90 > 0
+N65383	transfer-a	none (T-A7)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=3540 > 3360
+N65702	transfer-a	none (T-A7b)	none	eng/orbsearch.exe (c9 |M|=11), 1 class(es), 42 nodes in total
+N68429	transfer-a	none (T-A7)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=30450 > 30380
+N69390	transfer-a	none (T-A7b)	none	eng/orbsearch.exe (c9 |M|=60), 1 class(es), 16 nodes in total
+N469	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=110 > 106
+N470	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=110 > 106 | code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 137 binaries, 10.75s
+N592	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=3), 1 class(es), 12879367 nodes in total
+N758	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=6 > 0 | code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 119 binaries, 1.82s
+N759	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=6 > 0 | code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 116 binaries, 2.1s
+N760	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=6 > 0 | code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 118 binaries, 4.18s
+N761	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=6 > 0 | code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 109 binaries, 0.67s
+N762	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=6 > 0 | code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 115 binaries, 2.21s
+N764	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=6 > 0 | code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 117 binaries, 5.59s
+N765	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=6 > 0 | code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 108 binaries, 1.56s
+N766	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=6 > 0 | code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 112 binaries, 1.52s
+N822	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=3), 1 class(es), 26445266 nodes in total
+N832	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=3), 1 class(es), 130132 nodes in total
+N884	transfer-b	none (M2)	none	eng/orbsearch.exe (m2aff n1=13 t=4 f=11), 3 class(es), 6 nodes in total
+N912	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=5), 1 class(es), 203441 nodes in total
+N915	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=5), 1 class(es), 11547 nodes in total
+N950	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=6), 1 class(es), 233686 nodes in total
+N953	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=6), 1 class(es), 16474 nodes in total
+N1310	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=3), 1 class(es), 115 nodes in total
+N1333	transfer-b	none (P3)	none	hand: one zero, mu = 0 mod 4 => D symmetric, exp G = 3 => chi(D) in Z, n not a square
+N1472	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=7), 1 class(es), 5996 nodes in total
+N1535	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=5), 1 class(es), 24477 nodes in total
+N1647	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=3), 1 class(es), 25329893 nodes in total
+N2013	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=420 > 392
+N2395	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=9), 1 class(es), 171749 nodes in total
+N3365	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=12 > 0
+N3366	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=12 > 0
+N3476	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=7), 1 class(es), 164756 nodes in total
+N3487	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=7), 1 class(es), 126598 nodes in total
+N3488	transfer-b	none (M2)	none	eng/orbsearch.exe (m2 n1=37 |M|=9), 1 class(es), 0 nodes in total
+N3809	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=306 > 254
+N3810	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: coset pigeonhole (minus)
+N3811	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: coset pigeonhole (minus)
+N3812	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: coset pigeonhole (minus)
+N3867	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=552 > 512
+N3957	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=10), 1 class(es), 78080 nodes in total
+N4189	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=12), 1 class(es), 12082 nodes in total
+N4621	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=15), 1 class(es), 2224 nodes in total
+N4635	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=15), 1 class(es), 1675 nodes in total
+N4645	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=10), 1 class(es), 368056 nodes in total
+N4654	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=15), 1 class(es), 3668 nodes in total
+N4659	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=5), 1 class(es), 83321 nodes in total
+N5323	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=15), 1 class(es), 6929 nodes in total
+N5332	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=15), 1 class(es), 7094 nodes in total
+N5822	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=13), 1 class(es), 6137 nodes in total
+N7305	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=15), 1 class(es), 1171 nodes in total
+N7449	transfer-b	none (M2)	none	eng/orbsearch.exe (m2aff n1=9 t=3 f=10), 8 class(es), 26979 nodes in total
+N7451	transfer-b	none (M2)	none	eng/orbsearch.exe (m2aff n1=9 t=3 f=10), 4 class(es), 1360 nodes in total
+N7465	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=10), 1 class(es), 2196 nodes in total
+N7466	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=5), 1 class(es), 40344 nodes in total
+N7483	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=5), 1 class(es), 720 nodes in total
+N7484	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=10), 1 class(es), 192 nodes in total
+N7485	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=10), 1 class(es), 72 nodes in total
+N7486	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=10), 1 class(es), 80 nodes in total
+N7554	transfer-b	none (M2)	none	eng/orbsearch.exe (m2aff n1=25 t=5 f=58), 1 class(es), 0 nodes in total
+N9966	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=3), 1 class(es), 8456893 nodes in total
+N10056	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=21), 1 class(es), 1450 nodes in total
+N10786	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=2 > 0
+N10921	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=5), 1 class(es), 84357285 nodes in total
+N11079	transfer-b	none (M2)	none	eng/orbsearch.exe (m2aff n1=25 t=5 f=10), 1 class(es), 0 nodes in total
+N11657	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=8010 > 7992
+N11661	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=306 > 216
+N12384	transfer-b	none (M2)	none	eng/orbsearch.exe (m2aff n1=25 t=5 f=24), 4 class(es), 55 nodes in total
+N12759	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=6972 > 6944
+N12761	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=6972 > 6944
+N12763	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=20), 1 class(es), 9 nodes in total
+N12764	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=12), 1 class(es), 28085 nodes in total
+N13016	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=3), 1 class(es), 4474529 nodes in total
+N13017	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=6), 1 class(es), 12711 nodes in total
+N13057	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=19), 1 class(es), 25319 nodes in total
+N13356	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=14), 1 class(es), 107357 nodes in total
+N13592	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=1892 > 1864
+N15130	transfer-b	none (M2)	none	eng/orbsearch.exe (m2aff n1=7 t=4 f=3), 81 class(es), 2219896628 nodes in total
+N15131	transfer-b	none (M2)	none	eng/orbsearch.exe (m2aff n1=7 t=4 f=9), 27 class(es), 9188 nodes in total
+N15132	transfer-b	none (M2)	none	eng/orbsearch.exe (m2aff n1=7 t=4 f=3), 27 class(es), 9050 nodes in total
+N15134	transfer-b	none (M2)	none	eng/orbsearch.exe (m2aff n1=7 t=4 f=9), 9 class(es), 41 nodes in total
+N15178	transfer-b	none (P3)	none	hand: one zero, mu = 0 mod 4 => D symmetric, exp G = 3 => chi(D) in Z, n not a square
+N15199	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=5852 > 5808
+N15206	transfer-b	none (P3)	none	hand: one zero, mu = 0 mod 4 => D symmetric, exp G = 3 => chi(D) in Z, n not a square
+N15213	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=2970 > 2904
+N15214	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=2970 > 2904
+N15215	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=2970 > 2904
+N15216	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=2970 > 2904
+N15218	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=2970 > 2904
+N15235	transfer-b	none (P3)	none	eng/orbsearch.exe (units |U|=6 zero at 0), 1 class(es), 472696 nodes in total
+N15237	transfer-b	none (P3)	none	eng/orbsearch.exe (neg (x,-x), zero at 0), 2 class(es), 23077144994 nodes in total
+N17817	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=210 > 0
+N17818	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=210 > 128
+N17819	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=210 > 192
+N17820	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=210 > 192
+N17821	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: coset pigeonhole (minus)
+N17822	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: coset pigeonhole (minus)
+N17823	transfer-b	none (H2)	none	code/h2_check2.py exhaustive inside G[2] + hand count outside G[2] (H2 SURVIVES)
+N17824	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: coset pigeonhole (minus)
+N17825	transfer-b	none (H2)	none	code/h2_check2.py exhaustive inside G[2] + hand count outside G[2] (H2 SURVIVES)
+N17826	transfer-b	none (H2)	none	code/h2_check2.py exhaustive inside G[2] + hand count outside G[2] (H2 SURVIVES)
+N17828	transfer-b	none (H2)	none	code/h2_check2.py exhaustive inside G[2] + hand count outside G[2] (H2 SURVIVES)
+N17832	transfer-b	none (H2)	none	code/h2_check2.py exhaustive inside G[2] + hand count outside G[2] (H2 SURVIVES)
+N17981	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=14), 1 class(es), 131242 nodes in total
+N18114	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=9), 1 class(es), 1069 nodes in total
+N18215	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=12), 1 class(es), 136 nodes in total
+N18905	transfer-b	none (M2)	none	eng/orbsearch.exe (m2aff n1=25 t=5 f=18), 2 class(es), 159 nodes in total
+N19444	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=42 > 0
+N19445	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=42 > 0
+N19585	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=15), 1 class(es), 26470 nodes in total
+N20238	transfer-b	none (M2)	none	eng/orbsearch.exe (m2 n1=31 |M|=5), 1 class(es), 605398882 nodes in total
+N20961	transfer-b	none (M2)	none	eng/orbsearch.exe (m2aff n1=9 t=3 f=12), 2 class(es), 1957 nodes in total
+N21593	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=24), 1 class(es), 1376 nodes in total
+N21673	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=15), 1 class(es), 26717 nodes in total
+N22657	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=6972 > 6912
+N22875	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=3), 1 class(es), 4608588 nodes in total
+N23892	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=15), 1 class(es), 90626 nodes in total
+N23917	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=5), 1 class(es), 4497640 nodes in total
+N24501	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=21), 1 class(es), 255 nodes in total
+N24948	transfer-b	none (M2)	none	eng/orbsearch.exe (m2aff n1=25 t=5 f=9), 16 class(es), 2543424 nodes in total
+N24949	transfer-b	none (M2)	none	eng/orbsearch.exe (m2aff n1=25 t=5 f=9), 16 class(es), 2594080 nodes in total
+N24950	transfer-b	none (M2)	none	eng/orbsearch.exe (m2aff n1=25 t=5 f=18), 8 class(es), 34464 nodes in total
+N24951	transfer-b	none (M2)	none	eng/orbsearch.exe (m2aff n1=25 t=5 f=9), 16 class(es), 1424480 nodes in total
+N25003	transfer-b	none (M2)	none	eng/orbsearch.exe (m2aff n1=25 t=5 f=9), 16 class(es), 272 nodes in total
+N25004	transfer-b	none (M2)	none	eng/orbsearch.exe (m2aff n1=25 t=5 f=9), 16 class(es), 144 nodes in total
+N25005	transfer-b	none (M2)	none	eng/orbsearch.exe (m2aff n1=25 t=5 f=18), 8 class(es), 40 nodes in total
+N25006	transfer-b	none (M2)	none	eng/orbsearch.exe (m2aff n1=25 t=5 f=9), 16 class(es), 80 nodes in total
+N26536	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=12), 1 class(es), 1008617 nodes in total
+N26953	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=35), 1 class(es), 1461 nodes in total
+N27554	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=8), 1 class(es), 168892909 nodes in total
+N28776	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=420 > 322
+N28777	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=420 > 320
+N28778	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=420 > 322
+N28779	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=420 > 320
+N28782	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=420 > 322
+N28783	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=420 > 320
+N29017	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=12), 1 class(es), 25 nodes in total
+N31500	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=15), 1 class(es), 272958 nodes in total
+N31542	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=15), 1 class(es), 5625 nodes in total
+N32007	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=21), 1 class(es), 12948 nodes in total
+N32094	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=21), 1 class(es), 231 nodes in total
+N32112	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=7), 1 class(es), 357396226 nodes in total
+N32160	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=7), 1 class(es), 5811245 nodes in total
+N32195	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=72 > 0
+N32196	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=72 > 0
+N33702	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=6 > 0
+N33703	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=6 > 0
+N33704	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=6 > 0
+N34016	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=40), 1 class(es), 363 nodes in total
+N34202	transfer-b	none (M2)	none	eng/orbsearch.exe (m2aff n1=9 t=3 f=10), 8 class(es), 1788 nodes in total
+N35544	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=12), 1 class(es), 3212 nodes in total
+N35546	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=12), 1 class(es), 288 nodes in total
+N35549	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=12), 1 class(es), 66978 nodes in total
+N38228	transfer-b	none (M2)	none	eng/orbsearch.exe (m2aff n1=25 t=3 f=80), 2 class(es), 0 nodes in total
+N39109	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=21), 1 class(es), 46136 nodes in total
+N39155	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=21), 1 class(es), 1461 nodes in total
+N39946	transfer-b	none (M2)	none	eng/orbsearch.exe (m2 n1=37 |M|=9), 1 class(es), 141692 nodes in total
+N41185	transfer-b	none (M2)	none	eng/orbsearch.exe (m2aff n1=25 t=5 f=16), 8 class(es), 11210 nodes in total
+N41265	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: coset pigeonhole (minus)
+N41266	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: coset pigeonhole (minus)
+N41267	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: coset pigeonhole (minus)
+N41268	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: coset pigeonhole (minus)
+N41409	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=30), 1 class(es), 26568 nodes in total
+N41449	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=14280 > 14208
+N41786	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=21), 1 class(es), 69593 nodes in total
+N41819	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=14), 1 class(es), 58 nodes in total
+N41820	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=42), 1 class(es), 46 nodes in total
+N41838	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=21), 1 class(es), 8153 nodes in total
+N41877	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=3), 1 class(es), 24501458 nodes in total
+N41878	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=3), 1 class(es), 31958804 nodes in total
+N42343	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=12), 1 class(es), 142540 nodes in total
+N43628	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=30), 1 class(es), 24776 nodes in total
+N44767	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=20), 1 class(es), 232385 nodes in total
+N46466	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=2 > 0
+N46467	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=2 > 0
+N46469	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=2 > 0
+N46549	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=3), 1 class(es), 1887341 nodes in total
+N46784	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=45), 1 class(es), 912 nodes in total
+N50112	transfer-b	none (M2)	none	eng/orbsearch.exe (m2aff n1=7 t=4 f=23), 9 class(es), 77 nodes in total
+N50113	transfer-b	none (M2)	none	eng/orbsearch.exe (m2aff n1=7 t=4 f=69), 3 class(es), 17 nodes in total
+N52898	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=12 > 0
+N52945	transfer-b	none (M2)	none	eng/orbsearch.exe (m2aff n1=49 t=7 f=18), 12 class(es), 1319 nodes in total
+N54373	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=20), 1 class(es), 926 nodes in total
+N56999	transfer-b	none (M2)	none	eng/orbsearch.exe (m2aff n1=25 t=5 f=48), 4 class(es), 41 nodes in total
+N57667	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=20), 1 class(es), 535 nodes in total
+N58949	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=90 > 0
+N58950	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=90 > 0
+N58951	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=90 > 0
+N63075	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=35), 1 class(es), 108 nodes in total
+N65383	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=3540 > 3360
+N65632	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=33), 1 class(es), 4598 nodes in total
+N65655	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=33), 1 class(es), 1869 nodes in total
+N65668	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=33), 1 class(es), 63 nodes in total
+N65702	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=11), 1 class(es), 42 nodes in total
+N65708	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=33), 1 class(es), 186 nodes in total
+N68429	transfer-b	none (P1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=30450 > 30380
+N69389	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=20), 1 class(es), 36 nodes in total
+N69390	transfer-b	none (P2)	none	eng/orbsearch.exe (c9 |M|=60), 1 class(es), 16 nodes in total
+N321	transfer-c	none (A1)	none	code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 102 binaries, 2.32s
+N331	transfer-c	none (A1)	none	code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 102 binaries, 1.9s
+N373	transfer-c	none (A1)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it | code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 105 binaries, 13.76s
+N470	transfer-c	none (A1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=110 > 106 | code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 137 binaries, 10.75s
+N739	transfer-c	none (A1)	none	code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 109 binaries, 2.93s
+N758	transfer-c	none (A1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=6 > 0 | code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 119 binaries, 1.82s
+N759	transfer-c	none (A1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=6 > 0 | code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 116 binaries, 2.1s
+N760	transfer-c	none (A1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=6 > 0 | code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 118 binaries, 4.18s
+N761	transfer-c	none (A1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=6 > 0 | code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 109 binaries, 0.67s
+N762	transfer-c	none (A1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=6 > 0 | code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 115 binaries, 2.21s
+N764	transfer-c	none (A1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=6 > 0 | code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 117 binaries, 5.59s
+N765	transfer-c	none (A1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=6 > 0 | code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 108 binaries, 1.56s
+N766	transfer-c	none (A1)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=6 > 0 | code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 112 binaries, 1.52s
+N758	structure	none (S5)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=6 > 0 | code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 119 binaries, 1.82s
+N1899	structure	none (S1)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N2032	structure	none (S1)	cut	code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 1035 binaries, 1200.04s
+N2056	structure	none (S1)	cut	code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 1035 binaries, 1200.03s
+N2450	structure	none (S1)	cut	code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 299 binaries, 600.03s
+N2451	structure	none (S1)	cut	code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 304 binaries, 600.04s
+N4093	structure	none (S1)	not rechecked	single engine (the round itself)
+N5953	structure	none (S2)	cut	code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 341 binaries, 600.09s
+N5956	structure	none (S2)	cut	code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 340 binaries, 600.04s
+N5974	structure	none (S2)	none	code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 341 binaries, 299.46s
+N5977	structure	none (S2)	cut	code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 340 binaries, 600.05s
+N6047	structure	none (S3)	not rechecked	single engine (the round itself)
+N7230	structure	none (S1)	not rechecked	single engine (the round itself)
+N7256	structure	none (S1)	not rechecked	single engine (the round itself)
+N8538	structure	none (S2)	cut	code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 590 binaries, 600.11s
+N8803	structure	none (S3)	not rechecked	single engine (the round itself)
+N8869	structure	none (S3)	not rechecked	single engine (the round itself)
+N8911	structure	none (S3)	not rechecked	single engine (the round itself)
+N9053	structure	none (S2)	cut	code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 483 binaries, 600.06s
+N9274	structure	none (S1)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N9275	structure	none (S1)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N10665	structure	none (S1)	not rechecked	single engine (the round itself)
+N10666	structure	none (S1)	not rechecked	single engine (the round itself)
+N11546	structure	none (S3)	not rechecked	single engine (the round itself)
+N11547	structure	none (S1)	cut	code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 618 binaries, 600.09s
+N11549	structure	none (S1)	cut	code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 623 binaries, 600.07s
+N12200	structure	none (S1)	not rechecked	single engine (the round itself)
+N12221	structure	none (S1)	not rechecked	single engine (the round itself)
+N12536	structure	none (S1)	not rechecked	single engine (the round itself)
+N12568	structure	none (S1)	not rechecked	single engine (the round itself)
+N12569	structure	none (S1)	not rechecked	single engine (the round itself)
+N12604	structure	none (S1)	not rechecked	single engine (the round itself)
+N12605	structure	none (S1)	not rechecked	single engine (the round itself)
+N12632	structure	none (S1)	not rechecked	single engine (the round itself)
+N12633	structure	none (S1)	not rechecked	single engine (the round itself)
+N12704	structure	none (S1)	not rechecked	single engine (the round itself)
+N12705	structure	none (S1)	not rechecked	single engine (the round itself)
+N13542	structure	none (S3)	not rechecked	single engine (the round itself)
+N14058	structure	none (S1)	not rechecked	single engine (the round itself)
+N14132	structure	none (S1)	not rechecked	single engine (the round itself)
+N14150	structure	none (S3)	not rechecked	single engine (the round itself)
+N14214	structure	none (S3)	not rechecked	single engine (the round itself)
+N14216	structure	none (S3)	not rechecked	single engine (the round itself)
+N14225	structure	none (S3)	not rechecked	single engine (the round itself)
+N14336	structure	none (S8)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N14344	structure	none (S8)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N14354	structure	none (S8)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N14362	structure	none (S8)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N15372	structure	none (S2)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N15474	structure	none (S2)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N15522	structure	none (S1)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N16472	structure	none (S3)	not rechecked	single engine (the round itself)
+N18750	structure	none (list)	not rechecked	single engine (the round itself)
+N19378	structure	none (S2)	cut	code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 921 binaries, 600.1s
+N19382	structure	none (S3)	not rechecked	single engine (the round itself)
+N19430	structure	none (S3)	not rechecked	single engine (the round itself)
+N20039	structure	none (S1)	not rechecked	single engine (the round itself)
+N20045	structure	none (S1)	not rechecked	single engine (the round itself)
+N20067	structure	none (S1)	not rechecked	single engine (the round itself)
+N20077	structure	none (S1)	not rechecked	single engine (the round itself)
+N20087	structure	none (S1)	not rechecked	single engine (the round itself)
+N20131	structure	none (S1)	not rechecked	single engine (the round itself)
+N20161	structure	none (S1)	not rechecked	single engine (the round itself)
+N20646	structure	none (S1)	not rechecked	single engine (the round itself)
+N21930	structure	none (S3)	not rechecked	single engine (the round itself)
+N22079	structure	none (S3)	not rechecked	single engine (the round itself)
+N22082	structure	none (S3)	not rechecked	single engine (the round itself)
+N22084	structure	none (S3)	not rechecked	single engine (the round itself)
+N23591	structure	none (S3)	not rechecked	single engine (the round itself)
+N23637	structure	none (S1)	not rechecked	single engine (the round itself)
+N23811	structure	none (S1)	not rechecked	single engine (the round itself)
+N23829	structure	none (S1)	not rechecked	single engine (the round itself)
+N23897	structure	none (S3)	not rechecked	single engine (the round itself)
+N23909	structure	none (S3)	not rechecked	single engine (the round itself)
+N24870	structure	none (S1)	not rechecked	single engine (the round itself)
+N24871	structure	none (S1)	not rechecked	single engine (the round itself)
+N24895	structure	none (S1)	not rechecked	single engine (the round itself)
+N24896	structure	none (S1)	not rechecked	single engine (the round itself)
+N24954	structure	none (S1)	not rechecked	single engine (the round itself)
+N24955	structure	none (S1)	not rechecked	single engine (the round itself)
+N24956	structure	none (S1)	not rechecked	single engine (the round itself)
+N25000	structure	none (S1)	not rechecked	single engine (the round itself)
+N25001	structure	none (S1)	not rechecked	single engine (the round itself)
+N25930	structure	none (S1)	not rechecked	single engine (the round itself)
+N26337	structure	none (S1)	not rechecked	single engine (the round itself)
+N27318	structure	none (S3)	not rechecked	single engine (the round itself)
+N27449	structure	none (S3)	not rechecked	single engine (the round itself)
+N27450	structure	none (S3)	not rechecked	single engine (the round itself)
+N27453	structure	none (S3)	not rechecked	single engine (the round itself)
+N27483	structure	none (S3)	not rechecked	single engine (the round itself)
+N27493	structure	none (S1)	none	code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 685 binaries, 336.93s
+N27494	structure	none (S2)	cut	code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 723 binaries, 600.05s
+N27497	structure	none (S1)	cut	code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 684 binaries, 600.04s
+N27498	structure	none (S2)	cut	code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 720 binaries, 600.04s
+N27592	structure	none (S3)	not rechecked	single engine (the round itself)
+N27593	structure	none (S3)	not rechecked	single engine (the round itself)
+N27596	structure	none (S3)	not rechecked	single engine (the round itself)
+N27597	structure	none (S3)	not rechecked	single engine (the round itself)
+N28508	structure	none (S3)	cut	code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 923 binaries, 600.07s
+N28648	structure	none (S3)	cut	code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 923 binaries, 600.07s
+N28649	structure	none (S3)	cut	code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 940 binaries, 600.08s
+N28778	structure	none (S3)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=420 > 322
+N28779	structure	none (S3)	none	code/cp.py complement positivity, own rules: N: pairs: m(m-1)=420 > 320
+N28981	structure	none (S1)	not rechecked	single engine (the round itself)
+N30656	structure	none (S3)	not rechecked	single engine (the round itself)
+N30658	structure	none (S3)	not rechecked	single engine (the round itself)
+N30691	structure	none (S3)	not rechecked	single engine (the round itself)
+N30693	structure	none (S3)	not rechecked	single engine (the round itself)
+N30800	structure	none (S3)	not rechecked	single engine (the round itself)
+N30801	structure	none (S1)	not rechecked	single engine (the round itself)
+N30802	structure	none (S1)	not rechecked	single engine (the round itself)
+N30981	structure	none (S8)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N30993	structure	none (S8)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N30999	structure	none (S8)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N31007	structure	none (S8)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N31023	structure	none (S8)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N33173	structure	none (S1)	not rechecked	single engine (the round itself)
+N33177	structure	none (S3)	not rechecked	single engine (the round itself)
+N33183	structure	none (S1)	not rechecked	single engine (the round itself)
+N33197	structure	none (S1)	not rechecked	single engine (the round itself)
+N33219	structure	none (S1)	not rechecked	single engine (the round itself)
+N33231	structure	none (S3)	not rechecked	single engine (the round itself)
+N33263	structure	none (S3)	not rechecked	single engine (the round itself)
+N33276	structure	none (S3)	not rechecked	single engine (the round itself)
+N33277	structure	none (S1)	not rechecked	single engine (the round itself)
+N33480	structure	none (S3)	not rechecked	single engine (the round itself)
+N33481	structure	none (S3)	not rechecked	single engine (the round itself)
+N33532	structure	none (S1)	not rechecked	single engine (the round itself)
+N33559	structure	none (S1)	not rechecked	single engine (the round itself)
+N33618	structure	none (S3)	not rechecked	single engine (the round itself)
+N33619	structure	none (S3)	not rechecked	single engine (the round itself)
+N33879	structure	none (S3)	not rechecked	single engine (the round itself)
+N33882	structure	none (S3)	not rechecked	single engine (the round itself)
+N33893	structure	none (S3)	not rechecked	single engine (the round itself)
+N33896	structure	none (S3)	not rechecked	single engine (the round itself)
+N33903	structure	none (S3)	not rechecked	single engine (the round itself)
+N33938	structure	none (S3)	not rechecked	single engine (the round itself)
+N33984	structure	none (S3)	not rechecked	single engine (the round itself)
+N33987	structure	none (S3)	not rechecked	single engine (the round itself)
+N34054	structure	none (S3)	not rechecked	single engine (the round itself)
+N34057	structure	none (S3)	not rechecked	single engine (the round itself)
+N34228	structure	none (S3)	not rechecked	single engine (the round itself)
+N35235	structure	none (S1)	not rechecked	single engine (the round itself)
+N35417	structure	none (S3)	not rechecked	single engine (the round itself)
+N35474	structure	none (S3)	not rechecked	single engine (the round itself)
+N35477	structure	none (S3)	not rechecked	single engine (the round itself)
+N35541	structure	none (S3)	not rechecked	single engine (the round itself)
+N35995	structure	none (S8)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N35997	structure	none (S8)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N36003	structure	none (S8)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N36009	structure	none (S8)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N36019	structure	none (S8)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N36023	structure	none (S8)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N36039	structure	none (S8)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N36053	structure	none (S8)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N36073	structure	none (S8)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N36087	structure	none (S8)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N36121	structure	none (S8)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N36141	structure	none (S8)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N36169	structure	none (S8)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N36187	structure	none (S8)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N36332	structure	none (list)	not rechecked	single engine (the round itself)
+N39422	structure	none (S3)	not rechecked	single engine (the round itself)
+N40287	structure	none (S3)	not rechecked	single engine (the round itself)
+N40288	structure	none (S3)	not rechecked	single engine (the round itself)
+N40317	structure	none (S3)	not rechecked	single engine (the round itself)
+N40318	structure	none (S3)	not rechecked	single engine (the round itself)
+N40827	structure	none (S3)	not rechecked	single engine (the round itself)
+N40828	structure	none (S3)	not rechecked	single engine (the round itself)
+N41274	structure	none (S3)	cut	code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 991 binaries, 600.06s
+N42542	structure	none (S8)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N42544	structure	none (S8)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N42545	structure	none (S8)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N42920	structure	none (S2)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N42922	structure	none (S2)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N42923	structure	none (S2)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N43586	structure	none (S1)	not rechecked	single engine (the round itself)
+N43587	structure	none (S1)	not rechecked	single engine (the round itself)
+N43598	structure	none (S1)	not rechecked	single engine (the round itself)
+N43599	structure	none (S1)	not rechecked	single engine (the round itself)
+N45823	structure	none (S3)	not rechecked	single engine (the round itself)
+N46197	structure	none (S3)	cut	code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 1354 binaries, 600.11s
+N46342	structure	none (S3)	cut	code/specmilp.py (own 0/1 program, lists from 4-ant exact engine), 1354 binaries, 600.14s
+N48358	structure	none (S3)	not rechecked	single engine (the round itself)
+N48361	structure	none (S3)	not rechecked	single engine (the round itself)
+N48375	structure	none (S3)	not rechecked	single engine (the round itself)
+N48465	structure	none (S1)	not rechecked	single engine (the round itself)
+N48514	structure	none (S1)	not rechecked	single engine (the round itself)
+N48750	structure	none (S1)	not rechecked	single engine (the round itself)
+N48753	structure	none (S1)	not rechecked	single engine (the round itself)
+N48843	structure	none (S3)	not rechecked	single engine (the round itself)
+N48847	structure	none (S3)	not rechecked	single engine (the round itself)
+N48848	structure	none (S1)	not rechecked	single engine (the round itself)
+N48849	structure	none (S3)	not rechecked	single engine (the round itself)
+N48885	structure	none (S3)	not rechecked	single engine (the round itself)
+N49366	structure	none (S1)	not rechecked	single engine (the round itself)
+N49404	structure	none (S3)	not rechecked	single engine (the round itself)
+N49410	structure	none (list)	not rechecked	single engine (the round itself)
+N49424	structure	none (list)	not rechecked	single engine (the round itself)
+N49452	structure	none (list)	not rechecked	single engine (the round itself)
+N49464	structure	none (S1)	not rechecked	single engine (the round itself)
+N49478	structure	none (S3)	not rechecked	single engine (the round itself)
+N50776	structure	none (S1)	not rechecked	single engine (the round itself)
+N51400	structure	none (list)	not rechecked	single engine (the round itself)
+N51461	structure	none (list)	not rechecked	single engine (the round itself)
+N52050	structure	none (S1)	not rechecked	single engine (the round itself)
+N54208	structure	none (list)	not rechecked	single engine (the round itself)
+N54298	structure	none (S3)	not rechecked	single engine (the round itself)
+N54532	structure	none (S1)	not rechecked	single engine (the round itself)
+N56150	structure	none (S3)	not rechecked	single engine (the round itself)
+N56203	structure	none (S3)	not rechecked	single engine (the round itself)
+N56346	structure	none (S3)	not rechecked	single engine (the round itself)
+N56412	structure	none (S3)	not rechecked	single engine (the round itself)
+N56511	structure	none (S3)	not rechecked	single engine (the round itself)
+N56643	structure	none (S3)	not rechecked	single engine (the round itself)
+N56753	structure	none (S3)	not rechecked	single engine (the round itself)
+N56940	structure	none (list)	not rechecked	single engine (the round itself)
+N57125	structure	none (S3)	not rechecked	single engine (the round itself)
+N57129	structure	none (S3)	not rechecked	single engine (the round itself)
+N57375	structure	none (S2)	not rechecked	single engine (the round itself)
+N57391	structure	none (S2)	not rechecked	single engine (the round itself)
+N57400	structure	none (list)	not rechecked	single engine (the round itself)
+N57636	structure	none (S3)	not rechecked	single engine (the round itself)
+N57637	structure	none (S3)	not rechecked	single engine (the round itself)
+N58764	structure	none (S1)	not rechecked	single engine (the round itself)
+N58877	structure	none (S1)	not rechecked	single engine (the round itself)
+N58878	structure	none (S1)	not rechecked	single engine (the round itself)
+N59292	structure	none (S1)	not rechecked	single engine (the round itself)
+N59310	structure	none (S1)	not rechecked	single engine (the round itself)
+N59343	structure	none (S1)	not rechecked	single engine (the round itself)
+N59355	structure	none (S2)	not rechecked	single engine (the round itself)
+N59535	structure	none (S1)	not rechecked	single engine (the round itself)
+N59592	structure	none (S2)	not rechecked	single engine (the round itself)
+N59747	structure	none (S3)	not rechecked	single engine (the round itself)
+N59748	structure	none (S1)	not rechecked	single engine (the round itself)
+N60734	structure	none (S1)	not rechecked	single engine (the round itself)
+N60735	structure	none (S1)	not rechecked	single engine (the round itself)
+N60736	structure	none (S1)	not rechecked	single engine (the round itself)
+N60749	structure	none (S1)	not rechecked	single engine (the round itself)
+N60751	structure	none (S1)	not rechecked	single engine (the round itself)
+N60844	structure	none (S1)	not rechecked	single engine (the round itself)
+N60845	structure	none (S1)	not rechecked	single engine (the round itself)
+N61688	structure	none (S1)	not rechecked	single engine (the round itself)
+N61815	structure	none (list)	not rechecked	single engine (the round itself)
+N61913	structure	none (S3)	not rechecked	single engine (the round itself)
+N62057	structure	none (list)	not rechecked	single engine (the round itself)
+N62059	structure	none (list)	not rechecked	single engine (the round itself)
+N63239	structure	none (S2)	not rechecked	single engine (the round itself)
+N63311	structure	none (list)	not rechecked	single engine (the round itself)
+N63411	structure	none (list)	not rechecked	single engine (the round itself)
+N63545	structure	none (S1)	not rechecked	single engine (the round itself)
+N63551	structure	none (list)	not rechecked	single engine (the round itself)
+N63587	structure	none (S1)	not rechecked	single engine (the round itself)
+N64598	structure	none (S3)	not rechecked	single engine (the round itself)
+N64862	structure	none (S3)	not rechecked	single engine (the round itself)
+N64865	structure	none (S3)	not rechecked	single engine (the round itself)
+N65125	structure	none (S3)	cut	eng/orbsearch.exe cut (m2aff n1=49 t=7 f=4 g0=(0,))
+N65128	structure	none (S3)	not rechecked	single engine (the round itself)
+N65130	structure	none (S3)	not rechecked	single engine (the round itself)
+N65131	structure	none (S3)	not rechecked	single engine (the round itself)
+N65170	structure	none (S3)	not rechecked	single engine (the round itself)
+N65173	structure	none (S3)	not rechecked	single engine (the round itself)
+N65179	structure	none (S3)	not rechecked	single engine (the round itself)
+N65756	structure	none (S8)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N65757	structure	none (S8)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N65760	structure	none (S8)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N65761	structure	none (S8)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N65772	structure	none (S8)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N65773	structure	none (S8)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N65776	structure	none (S8)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N65777	structure	none (S8)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N65792	structure	none (S8)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N65793	structure	none (S8)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N65816	structure	none (S8)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N65817	structure	none (S8)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N65832	structure	none (S8)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N65833	structure	none (S8)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N65872	structure	none (S8)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N65873	structure	none (S8)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N65912	structure	none (S8)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N65913	structure	none (S8)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N65936	structure	none (S8)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N65937	structure	none (S8)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N65996	structure	none (S8)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N65997	structure	none (S8)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N66012	structure	none (S8)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N66013	structure	none (S8)	none	S8 (reviewed here, SURVIVES): code/s8_check.py own size list, k not in it
+N69017	structure	none (S1)	not rechecked	single engine (the round itself)
+N69101	structure	none (S3)	not rechecked	single engine (the round itself)
+N69139	structure	none (S3)	not rechecked	single engine (the round itself)
+N69161	structure	none (S1)	not rechecked	single engine (the round itself)
+N69219	structure	none (S1)	not rechecked	single engine (the round itself)
+N69335	structure	none (S3)	not rechecked	single engine (the round itself)
+N69339	structure	none (S1)	not rechecked	single engine (the round itself)
+N69365	structure	none (S1)	not rechecked	single engine (the round itself)
+N69383	structure	none (S1)	not rechecked	single engine (the round itself)
+N69387	structure	none (S3)	not rechecked	single engine (the round itself)
+N69553	structure	none (S1)	not rechecked	single engine (the round itself)
+N69554	structure	none (S2)	not rechecked	single engine (the round itself)
+N69578	structure	none (S1)	not rechecked	single engine (the round itself)
+N69579	structure	none (S2)	not rechecked	single engine (the round itself)
+N69688	structure	none (S1)	not rechecked	single engine (the round itself)
+N69689	structure	none (S2)	not rechecked	single engine (the round itself)

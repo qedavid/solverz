@@ -1,5 +1,224 @@
 # Journal
 
+## 2026-12-04
+
+- 04:45 R131 addendum: all 70 of Johnson's Lean nonexistence proofs compile in his own environment (v4.33.0-rc1, his flags) and give our `HasSDS` statement with the standard axioms: SURVIVES for all 70.
+
+## 2026-12-03
+
+- 22:15 R132 SURVIVES: C116 (Johnson's Theorem A in Lean) matches Remark rem:johnsonA and R120; N31416 SDS(341,21,1,[341]) is stated and proved correctly (independent check, standard axioms). N31416 is approved as a Solution by the user's rule of 2026-12-03 (after this check); it enters solutions.md with the new baseline.
+- 19:10 R131: Johnson's 70 Lean nonexistence theorems are the right statements (70 of 70); 55 compile here unchanged on Lean/Mathlib v4.36 (his warnings-as-errors flag off) and give our `HasSDS` statement with standard axioms (`reviews/R131/Cases55.lean`); 15 do not build on v4.36 (two files use changed Mathlib API): SURVIVES for 55, UNCLEAR for 15.
+- 18:45 C117, C118, C119 verified and C111 (a) verified for the contraction test: the four small results of the 2026-12-03 decisions are in Lean (not yet in the root).
+- 18:35 C116 verified: Johnson's Theorem A (a) in Lean (`JohnsonA.IsSDS.exists_fixed_of_johnsonM`); with it N31416 SDS(341,21,1,[341]) has no signed difference set (`JohnsonARows.n31416_not_hasSDS`), a Solution waiting for the user. N9542, N33768, N33766 need a pruning orbit search in Lean.
+- 09:28 The library root builds with `--wfail` (12,160 jobs); the ten approved cases' axioms check passes (`scratch/r-batch11/Batch11.lean`).
+
+## 2026-12-02
+
+- 00:50 R130: the 21 rows that follow from 4ndrxxs' theorem survive the statement check; they enter the census as 'formal proof elsewhere, compiled here' (the user's decision), not as our Solutions.
+- 00:00 4ndrxxs' repository compiled in full in its own environment (498 modules); `Cases4n.lean` derives our 21 open rows from `norm_cofactor_through_thirty`, standard axioms.
+
+## 2026-12-01
+
+- 20:10 Eleven cases settled in Lean overnight approved by the user as four Solutions (pending a refuter pass): N28227; N16674, N16721, N41357, N61286 (C113); N51446, N60368; N23549, N23579, N3985.
+- 18:30 R128: E34 survives (the 35 exact-re-run E labels stand).
+- 18:10 C113 step 2 in Lean: full E-pattern check and soundness built (N341's row queued).
+- 17:30 KleinJoinRows.Part16, Part05 and JoinCosetRows.Part36/37 built and imported (generator fixes); root build --wfail passed.
+- 16:40 C115 (signed Arasu–Ma, non-cyclic) proved; R127 survives.
+- 16:30 C114 (signed-Lehmer classification) proved; R126 survives (after R123 FLAWED and the fixes).
+- 16:20 C113's E-only end in Lean: N16674, N16721, N41357, N61286 settled.
+- 15:40 R125: E36 (DDG) survives but is known (Goryainov–Shalaginov 2014).
+- 15:00 C113 (E-pattern criterion) proved; R124 survives.
+- 14:10 Johnson's 232 sets for open cases certified in Lean; root build passed; open 3,330 -> 3,098.
+- 07:10 R122: McFarland's M-form for SDS survives; credit McFarland.
+- 05:30 N28227 settled in Lean via Koval's PDS (Answer.N28227.hasSDS).
+- 01:20 Records cleanup (WP3): C105, C106, C107 (in the root since 425657c9) and C110 (in the root since 17f2b965, R110) recorded verified; idea statuses set (9 solved, 16 alive); E23 (DS(4606,1536,512): none on Z₂ × Z₇² × Z₄₇, computed), E24 (no building set for the (243,177,96) twins, HiGHS) and E25 (N74: 108 sets, Gordon's Yes stands) recorded; Z39, Z47 texts reconciled with their tags.
+- 01:12 P2 completeness decisions WP1–WP3 (`papers/P2/drafts/completeness-decisions.md`).
+- 00:13 Inventory of the Lean files for open cases outside the root (`papers/P2/drafts/lean-outside-inventory.md`).
+
+## 2026-11-30
+
+- 23:14 P2 completeness check, parts A and B and the merged work list.
+- 21:36 P2 §9 number pipeline (step C8): census, state of the table, smallest open cases, open-case statistics.
+- 21:00 Credits after R121: Gokanakonda, Masselot and 4ndrxxs named where they were first.
+- 19:23 R121 recorded: Masselot, Gokanakonda and 4ndrxxs compared case by case.
+- 19:01 E20 (cross-table scan) and E21 (independent Rust re-check) recorded.
+- 18:15 P2 §8 'Constructions' and Appendix C (step C7).
+- 18:13 R120 recorded: Johnson's Theorem A SURVIVES (informal, no Lean).
+- 17:34 P2 §7 'Lines and channels' (step C6).
+- 17:26 Credit fixes after R118, R119; first-public-record notes on 63 Solutions.
+- 17:05 R119 recorded: Johnson's dataset, no conflicts.
+- 16:58 P2 §6 'Field descent and multipliers' (step C5).
+- 16:41 R118 recorded: the two ProofXiv papers were first on 27 Solution rows and on support parity.
+- 16:30 P2 §5 'A prime dividing n once' (step C4).
+- 16:24 R117 recorded: the NL family is in Polhill 2009 (C12 known); the transfer theorem's credit SURVIVES.
+- 16:08 P2 numbers from p2-baseline-4: 110 Solutions, 3,330 open.
+- 16:06 Z110: four new (243, 121, 40) SDS (N14598, N14599, N14600, N14602) settled `exists`.
+- 15:57 R116 recorded; C112 (no SDS with n = 196 on C7 × C49) proved on paper. Tier 3 Lean (cross-constant subgroups, the ramified theorem at a second prime, skew Hadamard minus PDS).
+- 11:59 R115 recorded: the four (243, 121, 40) sets SURVIVE as new Solutions.
+- 11:56 The fold (`HasDS.hasSDS_fold`) in Lean; the signed Johnsen condition at 11:48.
+- 11:47 Lean existence of the four (243, 121, 40) sets (N14598, N14600, N14602 at 11:43; N14599).
+- 11:27 R114 recorded: Lander round-1 lemmas SURVIVE. Tier 1 Lean at 11:26.
+- 06:54 R113 recorded: the NL family construction SURVIVES; C12 proved on paper.
+- 01:05 `xcheck_tables`, the independent Rust re-check of the cross-table hits.
+- 00:43 P2 §4 'Characters and self-conjugacy' (step C3); §3 'Counting conditions' (C2) at 00:18.
+- 00:21 R112 recorded: the cross-table pipeline SURVIVES.
+
+## 2026-11-29
+
+- 23:47 P2 §2 rewritten along the frame (step C1).
+- 23:25 R111 recorded: credits for C33 (ours), C104, C105 (Arasu–Ma Prop. 2.3) and the transfer theorem (counts 330 and 116).
+- 23:19 P2 `sieve.py`, the census by method family (step B1).
+- 22:30 R110 recorded: C109, C110 (single-subgroup form) and C111 SURVIVE. C109 verified.
+- 22:28 P2 `frame.md`, the plan for the reframed paper (decisions 44–49); old frame tagged p2-old-frame.
+- 22:14 R109 recorded: C108 SURVIVES (the Second Multiplier Theorem fails too). C108 verified.
+- 22:08 C110 (Ma's lemma needs a cyclic Sylow subgroup) in the root; C109 (Johnsen, Lean) at 22:07.
+- 22:04 C111 (local versus global) recorded, proved by computation.
+- 21:54 C108 (Hall's First Multiplier Theorem and the multiplier conjecture fail) recorded; its Lean in the root since 24294269.
+- 17:15 R108 recorded: five rewritten P2 statements FLAWED in wording.
+- 16:16 Ma's lemma without condition (C) in Lean (`General/Ma.lean`).
+- 16:05 P2 numbers from p2-baseline-3.
+- 16:03 Z105–Z109: 13 open rows settled `none` (rigid lift, quotient split, Klein join, orbit search, tomography).
+- 10:44 Full axiom check at p2-baseline-2: 114,731 constants in 2,933 modules, only `propext`, `Classical.choice`, `Quot.sound`.
+- 10:37 P2 numbers from p2-baseline-2 (19,069 cases ours, 3,347 open, 104 Solutions).
+- 10:33 Z102–Z104: 87 open rows settled `none` (C104–C106); 3 rows settled as a correction (C107, literature).
+- 10:33 Integration: the IndexQ, IndexQSign and OneZero rows and 13 newly checked row modules in the root; root build `--wfail` passed.
+
+## 2026-11-28
+
+- 18:57 The transfer theorem in Lean; the doubling construction (18:35) and general forms of P2's main theorems (18:34).
+- 16:58 R107 recorded: the Lander case behind the full spike rule is still open.
+- 16:14 Non-multiplier facts in Lean (O63, O448, O500, CW(91, 36)).
+- 16:08 The user approves the 87 C104–C106 cases as Solutions and the 3 C107 cases as corrections.
+- 16:04 C104–C107 recorded (C104 verified: `IndexQ.lean` in the root); R105 (C104–C107 SURVIVE; C107 known) and R106 (E1/E2/E4 refuted as stated) recorded.
+- 15:07 N2996 out of Z50, credited to Gordon; our cases decided by Gordon's 0363d5b: 105 (87 none, 18 exists).
+- 14:39 P2 revision decisions (25 points with the user).
+
+## 2026-11-27
+
+- 17:53 O33, the (4096, 2146, 1122) SDS in Z2^12, checked in Lean.
+- 17:42 R104 recorded: C12's NL family open from m = 7 in the literature reached.
+- 17:04 P2 appendix of statements and Lean names (`appendix.py`); §6 (16:47) and §7 (16:29) first drafts.
+- 16:19 R103 SURVIVES; C18 (conditional form) and C30 verified (general Lean at 15:56).
+- 15:39 P2 §5 first draft; §4 at 15:24.
+- 15:18 P2 §3.2–§3.8 first drafts (from 14:41); §3 complete.
+- 00:03 P2 §3.1 citations closed.
+
+## 2026-11-26
+
+- 23:12 P2 §3.1 first draft.
+- 22:19 P2 §2 corrected per R102.
+- 22:08 R102 recorded: P2's five open statements refuted as drafted; credits of C56, C60, C68 D, C72, C74, C92 and Z29, Z53, Z67, Z69, Z77, Z78, Z97 corrected.
+- 20:58 P2 preliminaries, first draft; introduction and abstract at 20:27; P2 restarted from a clean skeleton at 20:16.
+- 20:40 C103 (the lift search of Z33) recorded as a claim.
+- 20:05 R101 recorded; Z101 approved (six (64, 22, 6) sets, N670–N677). P2 baseline set (Z1–Z101).
+- 19:57 Z100 approved (no CW(195, 100), C31); C31 verified in the root at 19:28.
+- 18:25 Correction P5 approved (N14604, N31832, N63319: Gordon's constructions, database lag).
+- 14:10 R100 recorded: credit gaps closed.
+- 09:23 Z98 (C82, order-4 channels) and Z99 (C102, order-2 join) approved; R99 SURVIVES C82's row statement and C102 (07:55).
+- 07:39 C102 (the order-2 channel join) recorded.
+- 07:38 Z97 approved (planar zero set, 3 rows); Z96 (241 further sets) at 07:37.
+- 07:36 Z92 (slice lemma, 132), Z93 (6), Z94 (6), Z95 (order-8 join, 23) approved; Z91 (Tan's channels, 21) at 07:35.
+- 07:34 Z87 (rule T, 52), Z88 (23), Z89 (48), Z90 (line tomography, 12) approved.
+- 07:33 Z79–Z86 approved (mod-q splits, Wilbrink at p = 2, line blocks, Z3 × Z3 coset counts, coset ownership, rule D).
+- 07:31 Z75 (9), Z76 (Baumert, 11), Z77 (inertia, 44), Z78 (35) approved; Z73, Z74 at 07:29.
+- 07:28 Z69–Z72 approved (halving, halved join, odd-fibre split, spike rule).
+- 07:26 Z66 (45), Z67 (6), Z68 (25) approved; Z63–Z65 at 07:25; Z62 at 07:24.
+- 07:23 Z60, Z61 approved; Z57–Z59 at 07:22; Z55, Z56 at 07:21; Z53, Z54 at 07:19; Z52 at 07:18; Z51 at 07:17.
+- 07:15 Z51–Z56 as first approved (07:09–07:13, by P2 section) reverted: regrouped by rule.
+- 06:43 R98 recorded: C62, C56, C64, C80 rows SURVIVE; N70039 finished (no SDS); all 212 rows reproduced.
+- 03:18 R97 recorded (review of the Solution proposals); C63 verified (R96, R97).
+
+## 2026-11-25
+
+- 23:12 Solution tags written for the approved Z34–Z50: 969 rows in `instances.csv`.
+- 23:09 Imported from Gordon's sds.json 0363d5b (approved by the user): N1797, N2714, N3844, N3846, N6434, N11104 settled `none` (Character search, Gordon 2026; no Lean of ours). Table 95.13%.
+- 23:09 N63320 switched exists → none (approved by the user): our Lean proves no SDS on C475; Gordon's 0363d5b agrees. corrections.md updated.
+- 23:04 R96 recorded: the credit check of everything ours; credit corrected in 23 claims (23:03).
+- 22:44 C90 split joins: N7435 built, a second proof beside C98 (in the root; the table keeps C98 as its evidence). All 11 Z4 × Z2 rows done.
+- 22:16 C99 (odd-fibre split), C100 (spike rule), C101 (fibre residues) verified; 37 rows settled `none`. Table 95.12%.
+- 08:42 12 stored sets checked in Lean (SetRows Part02, Big.Part34; approved by the user 2026-11-24): N3010, N3245, N3387, N3389, N3406, N3540–N3543, N16891, N16915, N16916 settled `exists`. Table 95.07%.
+- 07:55 C90 with split joins: N7436 settled `none`. Table 95.05%.
+## 2026-11-24
+
+- 16:48 Z34 approved by the user: N31751, N31757 settled `exists` (sets on C₇³ by E4 transfer of O500, O501). Table 95.05%.
+- 16:46 The user approved settling the undecided (H228) rows with Lean proofs: 235 rows settled `none` (lists `scratch/w19/settle-*-new.tsv`; rules C82–C97 and earlier). New results for the paper. Table 95.05%.
+- 16:46 C90 with split joins: N21872 settled `none`. Table 94.71%.
+- 16:39 C98 (halved join, G2) verified; 13 rows settled `none`. Table 94.71%.
+- 15:53 C90 with split joins: N7341 settled `none`. Table 94.69%.
+- 14:55 C96 (cube rule) and C97 (quadratic period pair) verified; 19 rows settled `none` (17 undecided kept for the user). Table 94.69%.
+- 14:30 C90 with split joins (`Z4Z2JoinSplit`): N21760 settled `none`. Table 94.66%.
+- 11:34 C94 (descent D) and C95 (W2Q) verified; N44080, N44099, N43534 settled `none` (4 undecided kept for the user). Table 94.66%.
+- 07:56 C90's half search: N22054 settled `none`. Table 94.66%.
+- 05:54 C93 (SC2) verified; N739, N3716 settled `none`; 15 undecided rows kept for the user. Table 94.66%.
+- 05:11 Rule Q2 complete in the root (Parts 05–07, 09, 10 rebuilt one at a time): N51500, N51433 settled `none`. Table 94.65%.
+- 02:50 C90's half search (Δ even): N7471 settled `none`; Q2's N53303, N53308 (undecided) in the root for the user. Table 94.65%.
+- 00:06 Rule Q2 (C91) Parts 01–04 in the root: 7 rows settled `none`. Table 94.65%.
+- 00:05 C92 (RM) rows with packed precompute: 6 rows settled `none` (N18740 undecided, kept for the user). Table 94.64%.
+## 2026-11-23
+
+- 18:57 C90 extended to Z4 × Z2 (order-4 channels); N1174, N1175, N1179, N1180 settled `none`. Table 94.63%.
+- 18:14 C92 (RM, ramified second multiplier theorem) verified; 3 rows settled `none`. Table 94.63%.
+- 17:38 N207 settled `none` (C84, 22 slices); Rule Q's bitset rows (N25055, N58167, N34647, undecided) in the root for the user. Table 94.62%.
+- 17:09 C91 extended (relaxation, narrow DP widths): 24 more rows settled `none`; undecided rows with Lean now 79 for Rule Q. Table 94.62%.
+- 16:41 C85's joined columns (R89) and C82's ChannelPowSearch rows in the root; N12632, N12633, N7302, N4503, N4527 settled `none`. Table 94.59%.
+- 15:43 C91 (Rule Q) verified; 24 rows settled `none`; 51 undecided rows and the sets N31751, N31757 (C₇³, Lean-checked) kept for the user. Table 94.58%.
+- 13:49 C89 (Rule E) and C90 (order-8 join on Z2³) verified; 34 rows settled `none` (4 undecided kept for the user). Table 94.55%.
+- 13:39 C88 (Arasu–Ma 2001 in SDS form, cyclic) verified; 6 rows settled `none`. Table 94.50%.
+- 12:56 KleinJoinRows Parts 01–04, 09–11 (C74 Klein join) in the root; 23 G2 rows settled `none`. Table 94.49%.
+- 11:36 C86 (exempt self-conjugate primes) and C87 (partial multipliers on G) verified; 20 rows settled `none` (5 undecided kept for the user). Table 94.46%.
+- 10:55 C85 (Rule D) verified; N12604, N12605, N12704, N12705 settled `none`. Table 94.43%.
+- Audit's lying-around items settled: 35 rows (SetRows Part00 sets, N65097 by C36, N8744/N8748 by C61, Ma tower rows). R85–R87 recorded. Table 94.42%.
+- C82 (Tan Thm 3.4 at prime-power order, composite V) verified. C83 (rule T on any quotient) and C84 (centre dichotomy) verified: 22 rows; 6 more C78 rows from the split searches (`OrbitImageSplit`). 28 rows settled `none`. Paused by the user. Table 94.37%.
+- C80 (channel joins over a rigid 2-group) and C81 (cross-link on Fix(t)) verified: 66 rows; plus 11 more C78 rows from the split searches (OrbitImageRows Part39+). 77 rows settled `none`. Table 94.33%.
+- C79 (rule T, dead triples) verified; 32 rows settled `none`. R84 (the join ideator's angles) recorded: SURVIVES. Table 94.22%.
+
+## 2026-11-22
+
+- R83 (L2 round 2) recorded: SURVIVES. C78 (orbit fibres on an enumerated image, L1 round 2) verified; 153 rows settled `none`; 24 undecided rows wait for the user. Table 94.18%.
+- C77 (Tan 2018 Thm 3.4 at prime order p, V = ZMod r) verified in Lean; no rows yet.
+- C76 (integer channels) verified; 3 rows settled `none`. KleinJoinRows kept out of the root until the g2b driver reports clean (Part02 failed in the root build). Table 93.96%.
+- C75 (coset ownership, G1e) verified; 6 rows settled `none`; 2 undecided wait for the user. Agent started on Tan 2018 Thm 3.4 at general order (blocks the join/channel cluster). Table 93.96%.
+- R81 (L1 round 2), R82 (G1e round 2) recorded: SURVIVE. C74 (halving, G2 round 2) verified; 17 rows settled `none`. Table 93.95%.
+- R80 (G2 round 2) recorded: SURVIVES. C73 (the ramified multiplier and slice orbits) verified; axioms standard; 34 rows settled `none`; 2 undecided rows wait for the user. Table 93.92%.
+- C72 (confinement, agent U) verified; axioms standard; 25 rows settled `none` (15 G4/G5/G8, 10 L2c); 7 undecided rows wait for the user. Table 93.88%.
+- C71 (rule W, slice weights; G3 successor) verified; axioms standard; 39 rows settled `none`; 16 undecided rows wait for the user. Table 93.84%.
+- C70 (S8′, coset counts on Z_3 × Z_3, agent V) verified; axioms standard; 7 rows settled `none`; 7 undecided rows wait for the user. Table 93.79%.
+- R79 (G7 line budgets S8′) recorded: SURVIVES. C69 (the slice lemma and rule P, agent T) verified; axioms standard; 28 rows settled `none`; 13 undecided rows wait for the user. Table 93.78%.
+- R77 (G3 family rules) and R78 (G4/G5 family rules) recorded: both SURVIVE. G7 ideator reported. Paused by the user: no agents, no heartbeat.
+
+## 2026-11-21
+
+- 14:00 C66: FixedSubgroupRows Part01 rebuilt and in the root, axioms standard; 6 more rows settled. Table 93.74%.
+- 13:20 C66 (the fixed-subgroup congruences, the L1 family rule) verified; axioms standard; 83 rows settled `none`. Table 93.73%.
+- 13:00 C68 (edge splitting and the k = v − 1 rules, agent S) verified; axioms standard; 33 rows settled `none`. The 18 undecided rows it also kills wait for the user. Table 93.61%.
+- 12:30 C67 (orbit fibres on the rigid image, the L2 family rule; agent P) verified: root build `--wfail` 12:25, axioms standard; 160 rows settled `none`. Table 93.56%.
+- 09:50 C65 (G2's fixed-fibre squeeze, agent Q) verified: root build `--wfail` 09:44, axioms standard; 11 rows settled `none`. Running at the usage limit: agent P (L2 rules), agent R (L1 rule), ideator on G6/G7/G9; stopped, resumable from their progress files.
+- 08:35 R72 recorded (O4's review of S8, H85). C64 (S8 on Z_q² × V, agent O) verified: root build `--wfail` 08:28, axioms standard; 75 rows settled `none`. Table 93.32%.
+- 07:45 Root build `--wfail` 07:40 (12 modules); axioms standard; settled 14 (C62 OrbitLatticeRows Part06–07: 10, C54 RL: 2, C53 ChannelJoinRows: 1, sets: 1). Table 93.21%. Margins restored (RESERVE 4 GB, watchdog 4/2 GB, 4 jobs, env -M 6 GB); agent O on S8, ideators (Fable 5.2) on families L2 and G2.
+
+## 2026-11-20
+
+- 19:50 C61: FibreQuotRows Part02–03 in the root (19:35), axioms standard; 9 rows settled `none`. Table 93.19%.
+- 19:45 Root build `--wfail` 19:35 (16 modules); axioms standard on 30 rows; settled 30 (C62 OrbitLatticeRows Part04–05, MF, RL, sets). Table 93.18%. C63 (I24's Ma tower, agent M) proved; its rows next round.
+- 18:55 C62 (the mod-q split on multiplier orbits, agent I) verified: root build `--wfail` 18:44, axioms standard; 24 rows settled `none` (OrbitLatticeRows Part01–03). Table 93.14%.
+- 18:50 Root build `--wfail` 18:42 with 41 more modules (40 old A7 CosetRows parts, built but never imported); axioms standard on 91 rows; settled 91: 51 by A7 (C10, CosetRows: H1), 14 by C55 (Part29), 2 by C61 (now verified), 24 sets. Table 93.10%.
+- 17:50 C55: QuotSplitRows Part28 in the root (17:39), axioms standard; 15 rows settled `none`. Table 92.98%.
+- 17:45 C59 (W2) and C60 (planar zeros, agent K) verified: root build `--wfail` 17:39, axioms standard; settled 26: 14 by C59, 3 by C60 and 9 from the lanes. Table 92.95%.
+- 17:30 C55: QuotSplitRows Part01 in the root (16:56), axioms standard; 14 rows settled `none`. Table 92.92%.
+- 17:25 C58 (the self-conjugate value model, agent G) verified: root build `--wfail` 16:56, axioms standard; settled N18749 (C58) and N11930 (C50, MFRows Part03). Table 92.90%.
+- 15:21 C57 (F3's block structure and rules B, M1, Z2, agent F) verified: root build `--wfail` 15:19, axioms standard; 13 rows settled `none`. Table 92.90%.
+- 14:41 C56 (the inertia rule at a = 1, agent H) verified: root build `--wfail` 14:38, axioms standard; settled 48: 45 `none` (InertiaRows: H149's 11 and 34 more) and 3 sets. Table 92.88%.
+- 13:54 Root build `--wfail` clean (27 modules added: C53's ChannelJoin and Part04, C55's QuotSplit, Fincke, tests and Part26, 10 set parts, JoinCosetRows Part30 slices, MFRows Part03 slices); axioms standard on 32 rows; settled 32: 30 sets `exists` (SetRows), N3025 `none` (C55, now verified), N6802 `none` (C53). Table 92.81%. `Tests.ChannelJoin` left out of the root: stale, its last build failed (`ring`).
+
+## 2026-11-19
+- 22:54 Settled N20961 none by C38 ([R70](reviews/R70.md) SURVIVES; in the root since 2026-11-10; axioms standard). Table 92.76%
+- 22:21 Settled 86 rows (`scratch/w19/round2213-safe.tsv`): 66 `exists` by the rounds' sets (`SetRows`), 20 `none`: C50 8 (MF, `MFRows` Part01–02), C52 6 (`CycRows`), C54 4 (RL, `RigidRows` Part01), C10 2 (`A4Rows`). Root build `--wfail` 22:13 with 48 modules added (C54's Rigid, LiftFibre, RigidLift and tests, MF's tests and parts, the ant agent's chains, 22 set modules); axioms standard on all 86 (planted control caught). C50 and C54 verified. Table 92.76% (none 64,919, exists 518, open 5,106)
+- 20:14 C54 proved ([R60](reviews/R60.md) SURVIVES): RL, O2's rigidity lemma and the fibre-pruned lift (`Rigid.lean`, `LiftFibre.lean`, `RigidLift.lean`, tests built `--wfail`); 16 of the 29 rows generated (`RigidRows`, `solver/rigidrows.py`), building
+- 20:05 Settled 150 rows (`scratch/w19/round1907-safe.tsv`): 60 `exists` by the rounds' sets (`SetRows`), 90 `none`: C10 51 (`A4Rows` 33 through C16, `JoinCosetRows` 18), C53 21 (`ChannelRows`), C51 9 (`RCosetRows`), C52 5 (`CycRows`), C36 2 (N40420, N65048), C34 1 (N4195), C47 1 (N60164). Root build `--wfail` 19:16 with 59 modules added (the agents' rules, C47's ModQSplit, the set parts; `CycRows.Part11a` dropped for an unscoped option); axioms standard on all 150 (one programmatic check, a planted `native_decide` caught). C47, C51, C52, C53 verified. Table 92.64% (none 64,899, exists 452, open 5,192)
+- 18:08 C50 proved ([R59](reviews/R59.md) SURVIVES): MF, the partial multiplier theorem on a quotient (hand-over H128; `MultiplierPartial.lean` built `--wfail`, 55 s, 2.7 GB). 12 of R59's 20 decided rows generated (`MFRows`, `solver/mfrows.py`); N45481 and six rows above the kernel budget go to the end list
+- 16:16 Settled 224 rows (`scratch/settle/batch5-safe.tsv`): 163 `exists` by the rounds' sets (objects O108–O524, Lean `SetRows`, `solver/setrows.py`; each set checked exactly in Python and by `checkSet` in the kernel), 61 `none` by C48 (complement positivity, `ComplementRows`) and C49 (H2, `TwoTorsionRows`), [R55](reviews/R55.md); 9 more rows already `none` gain C48's evidence. Root build `--wfail` 16:06; axioms standard. C48, C49 verified. Table 92.43% (none 64,809, exists 392, open 5,342)
+- 13:28 Settled 96 rows none (`scratch/settle/batch4-safe.tsv`): C46 77 (`MaCosetCountRows`, [R51](reviews/R51.md)), C41 10, C36 8, C43 1 (N758). Root build `--wfail` 13:22 with MaCosetCounts, its six parts and tests and the rows built since; axioms standard (C46's 78 theorems; `scratch/settle/axioms4.out`). C46 verified. Table 92.11% (none 64,748, exists 229, open 5,566)
+
 ## 2026-11-11
 - 14:42 Settled 20 rows none (`scratch/settle/batch3-safe.tsv`): C44 15 (`TomographySquareRows`), C45 2 (N1575, N1593, `TwistSelfConjRows`), C36 2 (N8944, N8999), C41 1 (N31745). Root build `--wfail` 14:40 with TomographySquare, TwistSelfConj and their rows and tests; axioms standard (R50, `scratch/settle/axioms3.out`). C44, C45 verified. Table 91.97% (none 64,652, exists 229, open 5,662)
 - 14:20 Settled 362 rows none (and merged evidence on 4 C35 rows; `scratch/settle/batch2-safe.tsv`): C41 147 (`TomographyQuotRows`), C42 67 (`KleinTomographyRows`), C39 52 (`MaCountRows`), C43 41 (`TomographyFlatRows`), C36 32 (`MaDivided2Rows`), C38 14 (`MaDividedResRows`), C40 9 (`TomographyRows`). Root builds `--wfail` 2026-11-10 21:42 and 22:01; axioms standard (R45–R49, `scratch/settle/axioms.out`, `axioms2.out`). C36, C38–C43 verified. Table 91.95% (none 64,632, exists 229, open 5,682)

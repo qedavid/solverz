@@ -1,0 +1,12 @@
+2 (9,) (18, 16, 0) b 1 c 1 nprime 4 brute False KILL-E esols 0 roots None boxok None
+2 (3, 3) (18, 16, 0) b 1 c 1 nprime 4 brute False KILL-E esols 0 roots None boxok None
+2 (11,) (22, 16, 0) b 1 c 1 nprime 4 brute False KILL-E esols 0 roots None boxok None
+2 (11,) (22, 16, 4) b 1 c 1 nprime 3 brute False KILL-E esols 0 roots None boxok None
+2 (11,) (22, 18, 6) b 1 c 1 nprime 3 brute False KILL-E esols 0 roots None boxok None
+2 (11,) (22, 22, 2) b 1 c 1 nprime 5 brute False KILL-E esols 0 roots None boxok None
+3 (7,) (21, 21, 3) b 1 c 1 nprime 2 brute False KILL-E esols 0 roots None boxok None
+3 (7,) (42, 21, 3) b 1 c 2 nprime 2 brute False KILL-E esols 0 roots None boxok None
+3 (7,) (42, 36, 0) b 1 c 2 nprime 4 brute True FOUND esols 48 roots 21 boxok 264
+3 (7,) (42, 39, 21) b 1 c 2 nprime 2 brute False KILL-E esols 0 roots None boxok None
+3 (10,) (60, 36, 0) b 1 c 2 nprime 4 brute True FOUND esols 336 roots 50 boxok 8016
+{(False, 'KILL-E'): 9, 'skip-brute': 6, (True, 'FOUND'): 2} time 1059

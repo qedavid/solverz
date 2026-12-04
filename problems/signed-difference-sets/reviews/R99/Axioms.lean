@@ -1,0 +1,13 @@
+import SignedDifferenceSets.ChanPowRows.Part01
+import SignedDifferenceSets.ChannelJoinRows.Part03
+import SignedDifferenceSets.ChannelJoinRows.Part04
+open SignedDifferenceSets
+set_option pp.all false
+#check @SignedDifferenceSets.ChanPowRows.n4503_not_hasSDS
+#check @SignedDifferenceSets.ChanPowRows.n4527_not_hasSDS
+#check @SignedDifferenceSets.ChannelJoinRows.n6802_not_hasSDS
+#check @SignedDifferenceSets.ChannelJoinRows.n10805_not_hasSDS
+#print axioms SignedDifferenceSets.ChanPowRows.n4503_not_hasSDS
+#print axioms SignedDifferenceSets.ChanPowRows.n4527_not_hasSDS
+#print axioms SignedDifferenceSets.ChannelJoinRows.n6802_not_hasSDS
+#print axioms SignedDifferenceSets.ChannelJoinRows.n10805_not_hasSDS

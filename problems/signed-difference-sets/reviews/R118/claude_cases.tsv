@@ -1,0 +1,63 @@
+tier	key	theirs	id	gordon_v12	ours	agree	evidence	lean	solution
+d Thm3.1 Lean	SDS(9,8,1,[3,3])	none	N3	Open@e3bf810	none	yes	E1; C2	SignedDifferenceSets.Answer.N3.not_hasSDS	Z1
+a Thm4.1 Lean	SDS(25,12,1,[5,5])	exists	N49	Open@e3bf810	exists	yes	E4; O6	SignedDifferenceSets.Answer.N49.hasSDS	Z3
+a	SDS(27,10,1,[3,9])	exists	N62	Open@e3bf810	exists	yes	E4; O8	SignedDifferenceSets.Answer.N62.hasSDS	Z5
+a	SDS(27,14,5,[3,9])	exists	N68	Open@e3bf810	exists	yes	E4; O10	SignedDifferenceSets.Answer.N68.hasSDS	Z6
+a	SDS(32,20,4,[2,2,2,2,2])	exists	N127	Open@e3bf810	exists	yes	E4; O14	SignedDifferenceSets.Answer.N127.hasSDS	Z12
+a	SDS(32,20,4,[2,2,2,4])	exists	N128	Open@e3bf810	exists	yes	E4; O15	SignedDifferenceSets.Answer.N128.hasSDS	Z12
+a	SDS(32,20,4,[2,2,8])	exists	N129	Open@e3bf810	exists	yes	E4; O16	SignedDifferenceSets.Answer.N129.hasSDS	Z12
+a	SDS(32,20,4,[2,4,4])	exists	N130	Open@e3bf810	exists	yes	E4; O17	SignedDifferenceSets.Answer.N130.hasSDS	Z12
+a	SDS(32,20,4,[2,16])	exists	N131	Open@e3bf810	exists	yes	E7; O13	SignedDifferenceSets.Answer.N131.hasSDS	Z12
+a	SDS(32,20,4,[4,8])	exists	N132	Open@e3bf810	exists	yes	E4; O18	SignedDifferenceSets.Answer.N132.hasSDS	Z12
+a	SDS(32,28,12,[2,4,4])	exists	N137	Open@e3bf810	exists	yes	E4; O19	SignedDifferenceSets.Answer.N137.hasSDS	Z12
+a	SDS(32,28,12,[4,8])	exists	N139	Open@e3bf810	exists	yes	E4; O20	SignedDifferenceSets.Answer.N139.hasSDS	Z12
+a	SDS(36,11,2,[3,12])	exists	N169	Open@e3bf810	exists	yes	E4; O21	SignedDifferenceSets.Answer.N169.hasSDS	Z12
+a	SDS(48,24,8,[2,2,2,6])	exists	N319	Open@e3bf810	exists	yes	O109 (set found in the 2026-11-15/17 rounds: join); checked in Lean, SetRows	SignedDifferenceSets.SetRows.N319.hasSDS	
+a	SDS(48,24,8,[2,2,12])	exists	N320	Open@e3bf810	exists	yes	O110 (set found in the 2026-11-15/17 rounds: join); checked in Lean, SetRows	SignedDifferenceSets.SetRows.N320.hasSDS	
+a	SDS(48,24,8,[4,12])	exists	N322	Open@e3bf810	exists	yes	O111 (set found in the 2026-11-15/17 rounds: join); checked in Lean, SetRows	SignedDifferenceSets.SetRows.N322.hasSDS	Z96
+a	SDS(48,32,16,[2,2,2,6])	exists	N329	Open@e3bf810	exists	yes	O112 (set found in the 2026-11-15/17 rounds: join); checked in Lean, SetRows	SignedDifferenceSets.SetRows.N329.hasSDS	Z96
+a	SDS(48,32,16,[2,2,12])	exists	N330	Open@e3bf810	exists	yes	O113 (set found in the 2026-11-15/17 rounds: join); checked in Lean, SetRows	SignedDifferenceSets.SetRows.N330.hasSDS	Z96
+a	SDS(48,32,16,[4,12])	exists	N332	Open@e3bf810	exists	yes	O114 (set found in the 2026-11-15/17 rounds: join); checked in Lean, SetRows	SignedDifferenceSets.SetRows.N332.hasSDS	Z96
+a	SDS(54,46,10,[3,3,6])	exists	N463	Open@e3bf810	exists	yes	I21; O80	SignedDifferenceSets.Answer.N463.hasSDS	Z49
+a	SDS(64,18,2,[2,2,2,2,2,2])	exists	N658	Open@e3bf810	exists	yes	I15; O47	SignedDifferenceSets.Answer.N658.hasSDS	Z23
+a	SDS(64,18,2,[2,2,2,2,4])	exists	N659	Open@e3bf810	exists	yes	I15; O48	SignedDifferenceSets.Answer.N659.hasSDS	Z23
+a	SDS(64,18,2,[2,2,2,8])	exists	N660	Open@e3bf810	exists	yes	I15; O49	SignedDifferenceSets.Answer.N660.hasSDS	Z23
+a	SDS(64,18,2,[2,2,4,4])	exists	N661	Open@e3bf810	exists	yes	I15; O50	SignedDifferenceSets.Answer.N661.hasSDS	Z23
+a	SDS(64,18,2,[2,4,8])	exists	N663	Open@e3bf810	exists	yes	I15; O51	SignedDifferenceSets.Answer.N663.hasSDS	Z23
+a	SDS(64,18,2,[4,4,4])	exists	N665	Open@e3bf810	exists	yes	I15; O52	SignedDifferenceSets.Answer.N665.hasSDS	Z23
+a	SDS(64,18,2,[8,8])	exists	N667	Open@e3bf810	exists	yes	O119 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows	SignedDifferenceSets.SetRows.N667.hasSDS	Z96
+b Prop4.5 Lean	SDS(64,22,6,[2,2,2,2,4])	exists	N670	Open@e3bf810	exists	yes	O120 (set found in the 2026-11-15/17 rounds: ant); checked in Lean, SetRows	SignedDifferenceSets.SetRows.N670.hasSDS	Z101
+b Prop4.5 Lean	SDS(64,22,6,[2,2,2,8])	exists	N671	Open@e3bf810	exists	yes	O121 (set found in the 2026-11-15/17 rounds: ant); checked in Lean, SetRows	SignedDifferenceSets.SetRows.N671.hasSDS	Z101
+b Prop4.5 Lean	SDS(64,22,6,[2,4,8])	exists	N674	Open@e3bf810	exists	yes	O123 (set found in the 2026-11-15/17 rounds: ant); checked in Lean, SetRows	SignedDifferenceSets.SetRows.N674.hasSDS	Z101
+b Prop4.5 Lean	SDS(64,22,6,[4,4,4])	exists	N676	Open@e3bf810	exists	yes	O124 (set found in the 2026-11-15/17 rounds: constructions); checked in Lean, SetRows	SignedDifferenceSets.SetRows.N676.hasSDS	Z101
+b Prop4.5 Lean	SDS(64,22,6,[4,16])	exists	N677	Open@e3bf810	exists	yes	O125 (set found in the 2026-11-15/17 rounds: ant); checked in Lean, SetRows	SignedDifferenceSets.SetRows.N677.hasSDS	Z101
+b Prop4.5 Lean	SDS(64,46,30,[2,2,2,2,4])	exists	N736	Open@e3bf810	exists	yes	I15; O53	SignedDifferenceSets.Answer.N736.hasSDS	Z23
+b Prop4.5 Lean	SDS(64,46,30,[2,2,2,8])	exists	N737	Open@e3bf810	exists	yes	I15; O54	SignedDifferenceSets.Answer.N737.hasSDS	Z23
+b Prop4.5 Lean	SDS(64,46,30,[2,2,4,4])	exists	N738	Open@e3bf810	exists	yes	refuter; O29	SignedDifferenceSets.Answer.N738.hasSDS	Z14
+b Prop4.5 Lean	SDS(64,46,30,[2,4,8])	exists	N740	Open@e3bf810	exists	yes	I15; O55	SignedDifferenceSets.Answer.N740.hasSDS	Z23
+b Prop4.5 Lean	SDS(64,46,30,[4,4,4])	exists	N742	Open@e3bf810	exists	yes	I15; O56	SignedDifferenceSets.Answer.N742.hasSDS	Z23
+b Prop4.5 Lean	SDS(64,46,30,[8,8])	exists	N744	Open@e3bf810	exists	yes	refuter; O30	SignedDifferenceSets.Answer.N744.hasSDS	Z14
+c Prop4.6 Lean	SDS(27,14,5,[3,3,3])	exists	N67	Open@e3bf810	exists	yes	Gordon: paper Prop 2.3 (Paley and zero in GF(27))	SignedDifferenceSets.Answer.N67.hasSDS	
+c	SDS(27,17,8,[3,3,3])	exists	N73	Open@e3bf810	exists	yes	Gordon: paper Thm 4.1 (prime power pair q = 3, GF(3) + GF(9))	SignedDifferenceSets.Answer.N73.hasSDS	
+c	SDS(27,10,1,[3,3,3])	exists	N61	Open@e3bf810	exists	yes	E4; O7	SignedDifferenceSets.Answer.N61.hasSDS	Z4
+c	SDS(36,11,2,[6,6])	exists	N170	Open@e3bf810	exists	yes	E4; O22	SignedDifferenceSets.Answer.N170.hasSDS	Z12
+c	SDS(64,22,6,[2,2,2,2,2,2])	exists	N669	Open@e3bf810	exists	yes	He-Wu construction: PCP-type partial difference set		
+c	SDS(64,22,6,[2,2,4,4])	exists	N672	Open@e3bf810	exists	yes	refuter; O26	SignedDifferenceSets.Answer.N672.hasSDS	Z14
+c	SDS(64,22,6,[8,8])	exists	N678	Open@e3bf810	exists	yes	refuter; O27	SignedDifferenceSets.Answer.N678.hasSDS	Z14
+c	SDS(64,46,30,[2,2,2,2,2,2])	exists	N735	Open@e3bf810	exists	yes	other session; O28	SignedDifferenceSets.Answer.N735.hasSDS	Z14
+e Prop5.2 C-only	SDS(20,11,2,[2,10])	none	N30	Open@e3bf810	none	yes	C5; SelfConjugacyRows part01	SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS	Z8
+e	SDS(20,17,8,[2,10])	none	N32	Open@e3bf810	none	yes	E1; C3	SignedDifferenceSets.Answer.N32.not_hasSDS	Z2
+e	SDS(24,18,2,[2,12])	none	N47	Open@e3bf810	none	yes	C19; GaussCharsRows chunk 1	SignedDifferenceSets.gaussCharsRows1_not_hasSDS	Z18
+e	SDS(24,18,2,[2,2,6])	none	N46	Open@e3bf810	none	yes	C17; RealCharsRows	SignedDifferenceSets.realCharsRows_not_hasSDS	Z17
+e	SDS(27,17,4,[3,3,3])	none	N70	Open@e3bf810	none	yes	I16 (contraction to C3 x C3, lift by cosets); LiftRows Part01	SignedDifferenceSets.LiftRows.n70_not_hasSDS	Z33
+e	SDS(27,17,4,[3,9])	none	N71	Open@e3bf810	none	yes	I5 orbit exhaustion in slices (C15); OrbitRows Part62	SignedDifferenceSets.OrbitRows.n71_not_hasSDS	Z15
+e	SDS(27,22,3,[3,3,3])	none	N76	Open@e3bf810	none	yes	I16 (contraction to C3 x C3, lift by cosets); LiftRows Part02	SignedDifferenceSets.LiftRows.n76_not_hasSDS	Z33
+e	SDS(27,22,3,[3,9])	none	N77	Open@e3bf810	none	yes	I16 (contraction to C3 x C3, lift by cosets); LiftRows Part03	SignedDifferenceSets.LiftRows.n77_not_hasSDS	Z33
+e	SDS(27,22,9,[3,3,3])	none	N79	Open@e3bf810	none	yes	C3; E5; Answer.N79	SignedDifferenceSets.Answer.N79.not_hasSDS	Z26
+e	SDS(27,22,9,[3,9])	none	N80	Open@e3bf810	none	yes	C3; E5; Answer.N80	SignedDifferenceSets.Answer.N80.not_hasSDS	Z26
+e	SDS(27,17,8,[27])	none	N75	Open@e3bf810	none	yes	C21; MaRows part01	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01	Z24
+e Prop5.1 parity	SDS(27,25,16,[27])	none	N90	Open@e3bf810	none	yes	C8; ParityRows	SignedDifferenceSets.ParityRows.parityRows_not_hasSDS	Z11
+e Prop5.1 parity	SDS(27,25,16,[3,9])	none	N89	Open@e3bf810	none	yes	C8; ParityRows	SignedDifferenceSets.ParityRows.parityRows_not_hasSDS	Z11
+e	SDS(28,13,4,[2,14])	none	N93	Open@e3bf810	none	yes	C5; SelfConjugacyRows part01	SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS	Z8
+e	SDS(28,19,10,[2,14])	none	N95	Open@e3bf810	none	yes	C5; SelfConjugacyRows part01	SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS	Z8
+e	SDS(28,27,2,[2,14])	none	N99	Open@e3bf810	none	yes	C5; SelfConjugacyRows part01	SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS	Z8

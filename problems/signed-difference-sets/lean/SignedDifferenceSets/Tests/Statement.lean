@@ -38,7 +38,7 @@ example : IsSDS 4 (-1) sds541 := by decide
 def sds981 : ZMod 3 × ZMod 3 → SignType := fun p =>
   ![![-1, -1, 1], ![-1, -1, 1], ![1, 1, 0]] p.1 p.2
 
-example : IsSDS 8 (-1) sds981 := by decide
+theorem sds981_isSDS : IsSDS 8 (-1) sds981 := by decide
 
 /-! Broken copies: one sign flipped, one element dropped, wrong parameters. -/
 

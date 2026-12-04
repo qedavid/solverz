@@ -1,493 +1,515 @@
-% multipliers: Z15, Z27, Z28, Z31, Z30; exhaustive search Z1, Z2, Z26, Z33.
-% Open questions for the author:
-% - Assumed environments theorem, proposition, lemma, corollary, definition, remark (amsthm),
-%   and labels from other sections: thm:z8 (self-conjugacy rule, congruences section).
-% - \lean{...} is given names relative to the namespace SignedDifferenceSets, with raw
-%   underscores; adjust if the macro wants full names or escaped underscores.
-% - solutions.md (Z33) names the lift theorem `SignedDifferenceSets.not_hasSDS_of_lift`; in
-%   LiftSearch.lean it lies in namespace LiftSearch, so its full name is
-%   SignedDifferenceSets.LiftSearch.not_hasSDS_of_lift (used below).
-% - Lemma lem:cosetconds (C4, C7: absolute sum, parity, marked counts) may duplicate a lemma in
-%   the counting section (Z16); merge if so.
-% - Added refs.bib entry arasu-gordon-zhang (Z28's Origin cites their Algorithm 1).
-% - The hand argument for N32 after Theorem thm:z2 is ours, written for this paper; it is not
-%   in claims/ and not formalized. Drop it if unwanted.
+\section{Multipliers}\label{sec:multipliers}
 
-\section{Multipliers and exhaustive search}\label{sec:multipliers}
+McFarland's theorem (Result~\ref{res:mcfarland}) holds for signed difference sets because its proof uses only the
+character values of the element $W$ of~\eqref{eq:w}. The First and Second Multiplier Theorems use in addition that
+$D^{(t)}D^{(-1)}\ge0$, and their analogues for signed difference sets do not hold; neither do the analogues of the
+multiplier conjecture and of two of Johnsen's conditions on the multiplier $-1$. We give an explicit signed
+difference set for each of these statements (Sections~\ref{sec:fmtsmt} and~\ref{sec:minusone}). Multiplier theorems
+with a size condition hold again when the nonnegative element $G-D$ takes the place of $D$, with
+$\mu' = v-2s+\lambda$ in place of $\lambda$ (Section~\ref{sec:viacomplement}). Section~\ref{sec:orbits} bounds $n$
+by counting over the orbits of multipliers.
 
-When $n$ is prime to $v$, McFarland's multiplier theorem makes some translate of an SDS
-constant on the orbits of certain automorphisms $x \mapsto tx$, and the same holds for its
-coset sums on a quotient whose order is prime to $n$. The search space then shrinks to one
-value per orbit, and a computer can exhaust it. This section gives the multiplier theorem in
-the form we use (one translate fixed by all multipliers at once), four rules built on it
-(Z15, Z27, Z28, Z31), a bound derived from it (Z30), and the cases settled by plain exhaustive
-search (Z1, Z2, Z26, Z33). Section~\ref{sec:searchcheck} explains how Lean checks the searches.
+\subsection{Results that carry over}\label{sec:carry}
 
-\subsection{Notation}
-For a finite abelian group $H$ we work in the group ring $\mathbb{Z}[H]$ and identify a
-function $a \colon H \to \mathbb{Z}$ with $A = \sum_h a(h)[h]$. We write $H$ also for
-$\sum_{h \in H} [h]$, and for an integer $t$ we put $A^{(t)} = \sum_h a(h)[th]$, so that
-$A^{(-1)} = \sum_h a(h)[-h]$. The identity
-\begin{equation}\label{eq:autocorr}
-  \sum_{h} a(h)\,a(h+g) = n\,[g = 0] + \mu \quad (g \in H)
-  \qquad\Longleftrightarrow\qquad A A^{(-1)} = n + \mu H
-\end{equation}
-says that $a$ has \emph{autocorrelation} $n[g=0] + \mu$. An SDS $D$ on $G$ has it with
-$n = k - \lambda$ and $\mu = \lambda$; its coset sums on a quotient $H$ with fibres of size
-$c$ have it with $\mu = \lambda c$ (Lemma~\ref{lem:contraction}). Summing~\eqref{eq:autocorr}
-over $g$ gives $s^2 = n + \mu |H|$ for $s = \sum_h a(h)$.
+The following theorem contains the earlier multiplier theorems for difference sets. It asks the congruences of
+McFarland's theorem only for the primes of a divisor $n_1$ of $n$, and none at a self-conjugate prime.
 
-\begin{definition}\label{def:multipliers}
-For a finite abelian group $H$ and an integer $n \neq 0$, let $M(H, n)$ be the set of integers
-$t$ prime to $|H|$ such that for every prime $p \mid n$ there is $f \ge 0$ with $tx = p^f x$
-for all $x \in H$ (that is, $t \equiv p^f \pmod{\exp H}$).
-\end{definition}
-
-For $t$ prime to $|H|$ the map $x \mapsto tx$ is an automorphism of $H$; its orbits are the
-\emph{orbits of $t$}.
-
-\begin{lemma}\label{lem:cosetconds}
-Let $D$ be an SDS $(v, k, \lambda)$ on $G$, $\phi \colon G \to H$ surjective, $c = v/|H|$ and
-$a$ the coset sums of $D$. For $x \in \mathbb{Z}$ let $m_c(x) = c$ if $x \equiv c \pmod 2$ and
-$m_c(x) = c - 1$ otherwise. Then $\sum_h |a(h)| \le k$, $k - \sum_h |a(h)|$ is even, and
-$k \le \sum_h m_c(a(h))$.
-\end{lemma}
-
-\begin{proof}
-Let $m(h)$ be the number of marked elements in the coset of $h$. Then $a(h)$ is a sum of
-$m(h)$ signs, so $|a(h)| \le m(h) \le c$ and $m(h) \equiv a(h) \pmod 2$; hence
-$m(h) \le m_c(a(h))$. Sum over $h$, using $\sum_h m(h) = k$.
-\end{proof}
-
-\noindent Lean: \lean{IsSDS.sum_abs_contract_le}, \lean{IsSDS.sum_abs_contract_parity},
-\lean{marked_le_maxMarked} with \lean{IsSDS.sum_marked}.
-
-\begin{definition}\label{def:cosetconds}
-Let $H$ be a finite abelian group and $c, k \ge 1$, $\lambda$, $s$ integers. A function
-$a \colon H \to \mathbb{Z}$ \emph{meets the coset conditions} for $(c, k, \lambda, s)$ if
-$|a(h)| \le c$ for all $h$, $\sum_h a(h) = s$, $\sum_h a(h)^2 = k + \lambda(c-1)$,
-$\sum_h a(h)a(h+g) = \lambda c$ for $g \neq 0$, and the three conditions of
-Lemma~\ref{lem:cosetconds} hold.
-\end{definition}
-
-By Lemmas~\ref{lem:contraction} and~\ref{lem:cosetconds}, the coset sums of an SDS meet the
-coset conditions for $(c, k, \lambda, s')$ with $s' = \pm s$; since all conditions but the sum
-are even in $a$, either $a$ or $-a$ meets them for $(c, k, \lambda, s)$.
-
-\subsection{The multiplier theorem with a fixed translate}
-
-\begin{theorem}[McFarland]\label{thm:multiplier}
-Let $a \colon H \to \mathbb{Z}$ have autocorrelation $n[g=0] + \mu$ with $n \neq 0$ and
-$\gcd(n, |H|) = 1$. Then there is $b \in H$ with $a(tx + b) = a(x + b)$ for all $x \in H$ and
-all $t \in M(H, n)$.
-\end{theorem}
-
-The theorem is McFarland's (Gordon~\cite[Thm.~5.1]{gordon}, Tan~\cite[Result~3.2]{tan}); the
-classical statement gives, for each $t$, a translate fixed by $t$. That one translate serves
-every $t$ at once is the observation of McFarland and Rice~\cite{mcfarland-rice}. We give
-the proof, since Lean follows it.
-
-\begin{proof}
-Fix $t \in M(H, n)$ and let $W = A^{(t)}A^{(-1)} - \mu H$. Write $s = \sum_h a(h)$, so
-$s^2 = n + \mu|H|$.
-
-\emph{Step 1: $n$ divides every coefficient of $W$.} It suffices to show $p^e \mid W$ for
-every prime power $p^e \,\|\, n$. Let $f$ be as in Definition~\ref{def:multipliers}, so
-$A^{(t)} = A^{(p^f)}$.
-
-If $n$ is squarefree ($e = 1$), work in $\mathbb{F}_p[H]$. There $A^{p} = A^{(p)}$
-(Frobenius, since $a(h)^p \equiv a(h)$), so
-$A^{(t)} \equiv A^{p^f}$ and
+\begin{result}[Gordon and Schmidt~{\cite[Thm.~3.1]{gordon-schmidt}}]\label{res:partial}\label{res:exempt}
+Let $D$ be a difference set with parameters $(v,k,\lambda)$ in an abelian group $G$, let $n_1$ be a divisor of $n$,
+and let $t$ be an integer prime to $v$ such that every prime divisor $p$ of $n_1$ satisfies
+$t\equiv p^f\pmod{\exp G}$ for some positive integer $f$, or is self-conjugate modulo $\exp G$. If
 \[
-  W \equiv A^{p^f - 1} A A^{(-1)} - \mu H = A^{p^f-1}(n + \mu H) - \mu H
-  \equiv \mu\,(s^{p^f - 1} - 1)\,H \pmod p ,
+  \frac{n_1}{\gcd(v,n_1)}>\lambda\qquad\text{or}\qquad
+  \gcd\Bigl(v,\ M\Bigl(\frac{n\gcd(v,n_1)}{n_1},\Bigl\lfloor\frac{k\gcd(v,n_1)}{n_1}\Bigr\rfloor\Bigr)\Bigr) = 1 ,
 \]
-using $AH = sH$. If $p \mid \mu$ this vanishes; otherwise $p \nmid s^2 = n + \mu|H|$
-(as $p \nmid |H|$), and $s^{p^f - 1} \equiv 1$ by Fermat, since $p - 1 \mid p^f - 1$.
+then $t$ is a multiplier of $D$. Here $M(m,b)$ is the function defined in~\cite[\S2.3]{gordon-schmidt}, and
+$M(1,b) = 1$ for all $b$.
+\end{result}
 
-For general $e$, let $\kappa$ be a finite field of characteristic $p$ containing a primitive
-$|H|$-th root of unity, and $\Lambda = W(\kappa)$ its ring of Witt vectors: a complete discrete
-valuation ring with uniformizer $p$, containing a primitive $|H|$-th root of unity (the
-Teichmüller lift of one in $\kappa$), with a Frobenius automorphism $\sigma$ that fixes
-$\mathbb{Z}$ and maps every root of unity $u$ of order prime to $p$ to $u^p$. Let $\chi$ run
-over the characters $H \to \Lambda^\times$. For $\chi \ne 1$ we have $\chi(H) = 0$,
-$\chi(A)\chi(A^{(-1)}) = n$ and $\chi(A^{(t)}) = \sum_h a(h)\chi(h)^{p^f} = \sigma^f(\chi(A))$.
-A ring automorphism of a discrete valuation ring with $\sigma(p) = p$ preserves the
-valuation, so $\chi(W) = \sigma^f(\chi(A))\,\chi(A^{(-1)})$ has the valuation of $n$, and
-$p^e \mid \chi(W)$. For $\chi = 1$, $\chi(W) = s^2 - \mu|H| = n$. Fourier inversion,
-$|H|\,W(g) = \sum_\chi \chi(W)\chi(-g)$, gives $p^e \mid |H|\,W(g)$ in $\Lambda$; $|H|$ is a
-unit, and an integer divisible by $p^e$ in $\Lambda$ is divisible by $p^e$ in $\mathbb{Z}$.
+For $\gcd(v,n_1) = 1$ and without self-conjugate primes, the second alternative is the theorem of Leung, Ma and
+Schmidt~\cite[Thm.~1.4]{leung-ma-schmidt14}. For $n_1 = n$ prime to $v$ it holds trivially.
 
-\emph{Step 2: $W = n[g]$ for some $g \in H$.} Since $x \mapsto tx$ is an automorphism,
-$A^{(t)}A^{(-t)} = (n + \mu H)^{(t)} = n + \mu H$, and $A^{(\pm t)}H = A^{(\pm 1)} H = sH$.
-Expanding,
+Its proof first shows that $N = n_1/\gcd(v,n_1)$ divides $W$, using only the character values of $D$, and then that
+$W/N$ is a multiple of a group element, which under both alternatives uses $D^{(t)}D^{(-1)}\ge0$. The first step
+carries over to signed difference sets and to their contractions. If $n_1 = n$ is prime to the order of the group,
+nothing else is needed.
+
+\begin{corollary}[self-conjugate primes]\label{thm:exempt} % C25
+Let $a$ be the contraction of a signed difference set $D$ to a quotient $H$ of $G$, with $n\neq0$ and
+$\gcd(|H|,n) = 1$. Then some translate of $a$ is fixed by every integer $t$ prime to $|H|$ such that every prime
+divisor $p$ of $n$ satisfies $t\equiv p^f\pmod{\exp H}$ for some $f\ge0$, or is self-conjugate modulo $\exp H$ and
+divides $n$ exactly to an even power.
+\end{corollary}
+
+\begin{proof}
+Let $t$ be such an integer, let $c$ be the size of the fibres, and let $W = a^{(t)}a^{(-1)}-\lambda cH$. Let
+$p^i\,\|\,n$ with $i\ge1$. Then $p^i$ divides $\chi(W)$ for every character $\chi$ of $H$: for $p$ of the first kind
+as in the proof of Result~\ref{res:mcfarland}, and for self-conjugate $p$ by Result~\ref{res:turyn}, since
+$|\chi(W)|^2 = n^2$. By Fourier inversion $n$ divides $|H|\,W$, hence $W$. Since $WW^{(-1)} = n^2$ and the
+coefficient sum of $W$ is $n$, we get $W = n[g]$ and $a^{(t)} = [g]\,a$ for some $g\in H$. One translate of $a$ is
+fixed by all these $t$, as in the proof of Corollary~\ref{thm:mcfarland}.
+\end{proof}
+
+The condition on the exponent, which this proof does not use, is not a restriction. If $H\neq0$ and $p\nmid|H|$ is
+self-conjugate modulo $\exp H$, then every prime ideal above $p$ is unramified and fixed by complex conjugation, so
+$\chi(a)\overline{\chi(a)} = n$ shows that $p$ divides $n$ exactly to an even power; see~\cite[Results~2.2,
+2.3]{gordon-schmidt}. Corollary~\ref{thm:exempt} can take the place of Corollary~\ref{thm:contracted}, for instance
+in Remark~\ref{rem:wilbrinkquot}.
+
+For $n_1<n$ the lower bound for the coefficients comes from the nonnegative element $cH-a$
+of~\eqref{eq:complementquot}, and we state what remains of the second step as a hypothesis.
+
+\begin{corollary}[a partial multiplier theorem]\label{thm:partial} % C50, C87
+Let $H$ be a finite abelian group, and let $a\in\mathbb{Z}[H]$ satisfy $aa^{(-1)} = n+\mu H$ for integers $n\neq0$
+and $\mu$ with $\gcd(|H|,n) = 1$. Let $s$ be the coefficient sum of $a$, and let $c\ge0$ be an integer with
+$|a(h)|\le c$ for all $h\in H$. Let $n = n_1n_2$ with $n_1>0$, and let $t$ be an integer prime to $|H|$ with
+$t\in M(n_1,\exp H)$. Suppose that for some integer $L$
+\begin{itemize}
+\item[\textup{(a)}] $c^2|H|-2cs+\mu<n_1(L+1)$, and
+\item[\textup{(b)}] every $w\in\mathbb{Z}[H]$ with $ww^{(-1)} = n_2^2$, coefficient sum $n_2$ and all coefficients
+  at least $-L$ equals $n_2[g]$ for some $g\in H$.
+\end{itemize}
+Then $t$ is a multiplier of $a$.
+\end{corollary}
+
+\begin{proof}
+Let $W = a^{(t)}a^{(-1)}-\mu H$. As in the first step above, $n_1$ divides $W$, because $\gcd(|H|,n_1) = 1$.
+Since $cH-a\ge0$,
 \[
-  W W^{(-1)} = (n + \mu H)^2 - 2\mu s^2 H + \mu^2|H|H
-  = n^2 + 2\mu\,(n + \mu|H| - s^2)\,H = n^2 ,
+  0\le(cH-a)^{(t)}(cH-a)^{(-1)} = W+(c^2|H|-2cs+\mu)\,H ,
 \]
-and $\sum_h W(h) = s^2 - \mu|H| = n$. So $U = W/n \in \mathbb{Z}[H]$ has $\sum_h U(h)^2 = 1$
-(the coefficient of $[0]$ in $UU^{(-1)} = 1$) and $\sum_h U(h) = 1$: $U = [g]$.
-
-\emph{Step 3: $A^{(t)} = [g]A$.} Indeed $WA = A^{(t)}(n + \mu H) - \mu sH = nA^{(t)}$, and
-$WA = n[g]A$. In coordinates, $a(x) = a(tx - g)$ for all $x$.
-
-\emph{Step 4: one translate for all $t$.} As $\gcd(n, |H|) = 1$ and $s^2 = n + \mu|H|$, $s$ is
-prime to $|H|$, so there is $b \in H$ with $sb = \sum_h a(h)h$. The translate
-$a'(x) = a(x + b)$ has the same autocorrelation and $\sum_x a'(x)x = \sum_y a(y)(y - b) = 0$.
-Steps 1--3 for $a'$ give $g$ with $a'(x) = a'(tx - g)$. Then, substituting $y = tx$,
-\[
-  0 = t\sum_x a'(x)x = \sum_x a'(tx - g)\,tx = \sum_y a'(y - g)\,y = \sum_z a'(z)(z + g) = sg,
-\]
-so $g = 0$. Since $b$ does not depend on $t$, $a'$ is fixed by every $t \in M(H, n)$.
+so by~(a) every coefficient of $S = W/n_1$ is greater than $-(L+1)$. Moreover $SS^{(-1)} = n_2^2$, because
+$WW^{(-1)} = n^2$, and the coefficient sum of $S$ is $n/n_1 = n_2$. By~(b), $S = n_2[g]$, that is,
+$a^{(t)}a^{(-1)} = n[g]+\mu H$. Multiplying by $a$ gives $n\,a^{(t)} = n[g]\,a$.
 \end{proof}
 
-\noindent Lean: \lean{exists_translate_fixed_of_autocorr} (squarefree $n$, Step~1 by
-Frobenius, \texttt{Multiplier.lean}) and \lean{exists_translate_fixed_of_autocorr'} (every
-$n \neq 0$, Step~1 in Witt vectors, \texttt{MultiplierWitt.lean}). For an SDS:
-\lean{IsSDS.exists_translate_fixed}, \lean{IsSDS.exists_translate_fixed'}; for its coset sums
-on a quotient $H$ with $\gcd(|H|, n) = 1$: \lean{IsSDS.exists_translate_fixed_contract},
-\lean{IsSDS.exists_translate_fixed_contract'}.
+In our applications $a$ is a contraction of a signed difference set with fibres of size $c$, so that
+$\mu = \lambda c$ and the left side of~(a) is $c\mu'$, and (b) is verified by a search
+(Appendix~\ref{app:searches}).
 
-\begin{remark}
-Step~1 for squarefree $n$ is elementary; we did not find this proof in print, but every step is
-standard. The proof for general $n$ is the usual character argument with ideals of
-$\mathbb{Z}[\zeta]$ replaced by the discrete valuation ring $\Lambda$; we chose Witt vectors
-because Mathlib provides them, and found no earlier formalization of a multiplier theorem.
-\end{remark}
+McFarland's multiplier theorem in its general form~\cite[Result~1.3]{leung-ma-schmidt14} also carries over. Let $D$
+be a signed difference set in $G$, let $n = n_1n_2$ with $n_1,n_2\ge1$ and $\gcd(v,n_1) = 1$, and suppose that
+$\gcd(v,M'(n_2)) = 1$ for McFarland's function $M'$~\cite[\S5]{leung-ma-schmidt14}. Then $\gcd(v,n) = 1$, because
+every prime divisor of $n_2$ divides $M'(n_2)$, and every $X\in\mathbb{Z}[G]$ with $XX^{(-1)} = n_2^2$ is $\pm n_2[g]$ for some $g\in G$
+(McFarland~\cite{mcfarland-thesis}; see~\cite[Thm.~6]{miller}). So hypothesis~(b) of Corollary~\ref{thm:partial}
+holds for every $L$ and hypothesis~(a) for large $L$. Hence every $t\in M(n_1,\exp G)$ prime to $v$ is a multiplier
+of $D$, and one translate of $D$ is fixed by all of them, as in the proof of Corollary~\ref{thm:mcfarland}. This last
+step is formalized from the property of the $X$ with $XX^{(-1)} = n_2^2$; McFarland's theorem that $M'$ gives this
+property is not.
 
-\subsection{Orbit exhaustion}
+\subsection{Counterexamples to the First and Second Multiplier Theorems}\label{sec:fmtsmt}
 
-\begin{theorem}\label{thm:z15}
-Let $G$ be a finite abelian group of order $v$, and $k$, $\lambda$ integers with
-$n = k - \lambda > 0$ squarefree and $\gcd(n, v) = 1$. Let $t \in M(G, n)$ and let $s$ be an
-integer with $s^2 = k + \lambda(v - 1)$. Suppose there is no $D \colon G \to \{0, \pm 1\}$ with
-$D(tx) = D(x)$ for all $x$, $k$ nonzero values, $\sum_x D(x) = s$ and
-$\sum_x D(x)D(x+g) = \lambda$ for all $g \neq 0$. Then $G$ has no $(v, k, \lambda)$ SDS.
-\end{theorem}
+The first alternative of Result~\ref{res:partial} contains the two classical theorems. For $\gcd(v,n_1) = 1$ and
+without self-conjugate primes it is the Second Multiplier Theorem of Hall and
+Menon~\cite[Result~1.3]{gordon-schmidt}: if $n_1$ is a divisor of $n$ with $\gcd(v,n_1) = 1$ and $n_1>\lambda$,
+then every $t\in M(n_1,\exp G)$ prime to $v$ is a multiplier of $D$. For a prime $n_1 = t = p$ it is the First
+Multiplier Theorem of Hall and Ryser~\cite{hall-ryser51}, \cite[Result~1.1]{gordon-schmidt}: every prime
+$p\mid n$ with $p\nmid v$ and $p>\lambda$ is a multiplier of $D$. The multiplier conjecture~\cite[Conj.~1.2]{gordon-schmidt} asserts the same for
+every prime $p\mid n$ with $p\nmid v$.
 
-\begin{proof}
-Let $D$ be an SDS. It has autocorrelation $n[g=0] + \lambda$, so by
-Theorem~\ref{thm:multiplier} a translate $D'$ is fixed by $t$; $D'$ is an SDS
-(Lemma~\ref{lem:translate}) with $\sum D' = \pm s$ (Lemma~\ref{lem:square}). Either $D'$ or
-$-D'$, also fixed by $t$, is excluded by the hypothesis.
-\end{proof}
+We use two facts. A signed difference set $D$ with $n\neq0$ has no period: if $[h]D = D$, then the coefficients of
+$[h]$ and $[0]$ in $DD^{(-1)}$ agree, so $h = 0$. And since $D^{(t)}$ and $D$ have the same coefficient sum $s$, an
+equation $D^{(t)} = -[g]D$ forces $s = 0$. All sets of this section have $s\neq0$, so for them a multiplier up to
+sign is a multiplier.
 
-\noindent In Lean the group is $\mathbb{Z}_{m_1} \times \dots \times \mathbb{Z}_{m_r}$ and the
-condition $t \in M(G, n)$ reads $t \equiv p^f \pmod{m_i}$ for all $i$; the hypothesis on $D$
-is decided by a kernel computation (Section~\ref{sec:searchcheck}), as are the arithmetic
-conditions (squarefreeness, primality, coprimality, by trial division).
-
-\begin{remark}
-Lean: \lean{not_hasSDS_of_orbitRow} (\texttt{OrbitSearch.lean}); the two largest rows, N71 and
-N363, through \lean{not_hasSDS_of_orbitSlices} (\texttt{OrbitSearchSplit.lean}). It settles
-\zrows{15} rows. Origin: McFarland's multiplier theorem, as in~\cite[Thm.~5.1]{gordon}, with
-the fixed translate of~\cite{mcfarland-rice}; Gordon's database already uses orbit exhaustion
-(``Orbit Exhaust''); our part is the search for these rows and its Lean proof.
-\end{remark}
-
-\begin{theorem}\label{thm:z27}
-Theorem~\ref{thm:z15} holds without the hypothesis that $n$ is squarefree.
-\end{theorem}
-
-\begin{proof}
-The same, with Theorem~\ref{thm:multiplier} for general $n$.
-\end{proof}
-
-\begin{remark}
-Lean: \lean{not_hasSDS_of_orbitRow'} (\texttt{OrbitSearchWitt.lean}),
-\lean{not_hasSDS_of_orbitSlices'}. It settles \zrows{27} rows, all with $n$ not squarefree.
-Origin: McFarland's theorem~\cite[Thm.~5.1]{gordon}, \cite[Result~3.2]{tan}, and orbit
-exhaustion as in Gordon's database; the Lean proof through Witt vectors is ours.
-\end{remark}
-
-\subsection{Multiplier-fixed coset sums}
-
-When the orbits of $t$ on $G$ are too many to search, one searches the coset sums on a
-quotient instead.
-
-\begin{theorem}\label{thm:z28}
-Let $G = \mathbb{Z}_{m_1} \times \dots \times \mathbb{Z}_{m_r}$ of order $v$,
-$H = \mathbb{Z}_{d_1} \times \dots \times \mathbb{Z}_{d_r}$ with $d_i \mid m_i$, $\phi$ the
-reduction map and $c = v/|H|$. Let $n = k - \lambda > 0$ with $\gcd(n, |H|) = 1$,
-$t \in M(H, n)$, and $s^2 = k + \lambda(v-1)$. If no $a \colon H \to \mathbb{Z}$ with
-$a(th) = a(h)$ for all $h$ meets the coset conditions for $(c, k, \lambda, s)$, then $G$ has no
-$(v, k, \lambda)$ SDS.
-\end{theorem}
-
-\begin{proof}
-The coset sums of an SDS have autocorrelation $n[g = 0] + \lambda c$
-(Lemma~\ref{lem:contraction}), so by Theorem~\ref{thm:multiplier} a translate $a$ of them is
-fixed by $t$. A translate of the coset sums is the coset sums of a translate of $D$, so $a$ or
-$-a$ meets the coset conditions for $(c, k, \lambda, s)$ (Definition~\ref{def:cosetconds}).
-\end{proof}
-
-\begin{remark}
-Lean: \lean{not_hasSDS_of_cosetRow} (squarefree $n$) and \lean{not_hasSDS_of_cosetRow'}
-(\texttt{CosetSearch.lean}, \texttt{CosetSearchWitt.lean}); both go through
-\lean{not_hasSDS_of_cosetSearch}, which takes the multiplier theorem for coset sums as a
-hypothesis (\lean{C10Holds}), proved by \lean{c10Holds_of_squarefree} and
-\lean{c10Holds_of_ne_zero}. It settles \zrows{28} rows. Origin: the search
-of~\cite[\S5]{gordon} (after Arasu, Gordon and Zhang~\cite[Algorithm~1]{arasu-gordon-zhang}),
-on McFarland's theorem; its exhaustion as a kernel check and the Lean proof are ours.
-\end{remark}
-
-\subsection{Self-conjugate primes enlarge the multiplier group}
-
-A prime $p \mid n$ restricts $t$ to powers of $p$. If $p$ is self-conjugate on $H$, the
-restriction can be dropped: the coset sums are then constant modulo $p^{v_p(n)/2}$, which
-already gives $p^{v_p(n)} \mid W$ for every $t$.
-
-\begin{theorem}\label{thm:z31}
-Let $D$ be an SDS $(v, k, \lambda)$ on $G$, $\phi \colon G \to H$ surjective, $c = v/|H|$, $a$
-the coset sums, and $n = k - \lambda \ne 0$ with $\gcd(n, |H|) = 1$. Let $M'(H, n)$ be the set
-of integers $t$ prime to $|H|$ such that for every prime $p \mid n$, either $tx = p^f x$ on $H$
-for some $f \ge 0$, or $v_p(n)$ is even and $p^i x = -x$ on $H$ for some $i > 0$. Then
-\begin{enumerate}
-\item there is $b \in H$ with $a(th + b) = a(h + b)$ for all $h \in H$ and all
-  $t \in M'(H, n)$;
-\item consequently Theorem~\ref{thm:z28} holds with $M'(H, n)$ in place of $M(H, n)$.
-\end{enumerate}
-\end{theorem}
-
-\begin{proof}
-(1) We repeat the proof of Theorem~\ref{thm:multiplier} with $\mu = \lambda c$; only Step~1
-changes, and only for a prime $p \mid n$ of the second kind, $v_p(n) = 2j$, $p$
-self-conjugate on $H$. For such $p$, Turyn's lemma (Lemma~\ref{lem:turyn}, as used for
-Theorem~\ref{thm:z8}) gives $a = rH + p^j Z$ with $r \in \mathbb{Z}$, $Z \in \mathbb{Z}[H]$. For any
-$t$ prime to $|H|$,
-\[
-  W = A^{(t)}A^{(-1)} - \mu H = \kappa H + p^{2j} Z^{(t)}Z^{(-1)}, \qquad
-  \kappa = r^2|H| + 2rp^j\textstyle\sum_h Z(h) - \mu .
-\]
-Summing coefficients, $\kappa|H| + p^{2j}(\sum_h Z(h))^2 = \sum_h W(h) = n$, so
-$p^{2j} \mid \kappa |H|$, and $p \nmid |H|$ gives $p^{2j} \mid \kappa$. Hence $p^{2j} \mid W$.
-The other primes are handled as in Step~1, and Steps~2--4 are unchanged.
-(2) As the proof of Theorem~\ref{thm:z28}, with (1) in place of Theorem~\ref{thm:multiplier}.
-\end{proof}
-
-\begin{remark}
-If $v_p(n)$ is odd, $p$ is self-conjugate on $H$ and $|H| > 1$, there is no SDS at all
-($|\chi(a)|^2 = n$ for a nontrivial character $\chi$), so the parity condition loses nothing.
-Lean: (1) \lean{IsSDS.exists_translate_fixed_contract_selfConj}
-(\texttt{MultiplierSelfConj.lean}, with \lean{SelfConjEven}); (2)
-\lean{not_hasSDS_of_cosetRowSelfConj} (\texttt{CosetSearchSelfConj.lean}) and
-\lean{not_hasSDS_of_cosetRowCongr} (\texttt{CosetSearchCongr.lean}), which also restricts the
-search to vectors constant modulo $p^j$, trying every residue. It settles \zrows{31} rows.
-Origin: for difference sets, the self-conjugate exemption is Gordon and
-Schmidt's~\cite[Thm.~3.1]{gordon-schmidt} (generalizing a theorem of Leung, Ma and Schmidt),
-with the variant~\cite[Thm.~7]{miller}; self-conjugacy goes back to Turyn~\cite{turyn}. The
-form for SDS coset sums on quotients prime to $n$ and its Lean proof are ours.
-\end{remark}
-
-\subsection{Field descent without ramification}
-
-On a cyclic quotient, a large multiplier group forces the coset sums' characters to live on a
-small subgroup, and Parseval bounds $n$.
-
-\begin{theorem}\label{thm:z30}
-Let $D$ be an SDS $(v, k, \lambda)$ on $G$, $n = k - \lambda \neq 0$, and
-$\phi \colon G \to \mathbb{Z}_m$ surjective with $m > 1$, $v = cm$ and $\gcd(m, n) = 1$. Let
-$Fd = m$, and suppose that for every $u < d$ the integer $t_u = 1 + Fu$ is prime to $m$ and
-congruent modulo $m$ to a power of each prime $p \mid n$. Then
-\[
-  \varphi(m)\, n \le m F c^2 .
-\]
-\end{theorem}
-
-\begin{proof}
-Each $t_u$ lies in $M(\mathbb{Z}_m, n)$, so by Theorem~\ref{thm:multiplier} a translate $Y$ of
-the coset sums is fixed by every $t_u$; it has autocorrelation $n[g=0] + \lambda c$ and
-$|Y(h)| \le c$. Let $\zeta = e^{2\pi i/m}$ and $\chi_\alpha(Y) = \sum_h Y(h)\zeta^{\alpha h}$. For
-$\alpha \neq 0$, $|\chi_\alpha(Y)|^2 = n$. Let $\alpha$ be a unit. Substituting $h \mapsto t_u h$,
-\[
-  \chi_\alpha(Y) = \sum_h Y(t_u h)\zeta^{\alpha t_u h} = \sum_h Y(h)\zeta^{\alpha h} w_h^u,
-  \qquad w_h = \zeta^{\alpha F h},
-\]
-and averaging over $u < d$: $w_h$ is a $d$-th root of unity, equal to $1$ exactly when
-$Fh = 0$ in $\mathbb{Z}_m$ ($\alpha$ is a unit), so $\sum_{u<d} w_h^u$ is $d$ or $0$. Hence
-$\chi_\alpha(Y) = \chi_\alpha(Y_S)$, where $Y_S$ is $Y$ restricted to the subgroup
-$S = \{h : Fh = 0\}$ of order $F$. By Parseval,
-\[
-  \varphi(m)\,n = \sum_{\alpha \text{ unit}} |\chi_\alpha(Y_S)|^2
-  \le \sum_{\alpha \in \mathbb{Z}_m} |\chi_\alpha(Y_S)|^2 = m\sum_{h \in S} Y(h)^2 \le mFc^2. \qedhere
-\]
-\end{proof}
-
-\begin{remark}
-Lean: \lean{IsSDS.totient_mul_le}; rows through \lean{DescentRowCert.not_hasSDS}
-(\texttt{UnramifiedDescent.lean}), where a certificate gives $m$, $F$ and the map $\phi$. It
-settles \zrows{30} rows. Origin: Schmidt's field descent and the Leung--Schmidt bound, in the
-form of~\cite[Results~2.11--2.12]{tan}, with McFarland's multiplier theorem and the fixed
-translate of~\cite{mcfarland-rice}. Here the descent comes from the multiplier group and $F$ is
-read off it; for $n$ prime to $m$ the bound is at least as strong as Schmidt's, and stronger on
-N9792, $(200, 139, 18)$ in $C_2 \times C_{100}$, where it allows $F = 10$ against
-$F(100, 121) = 20$ in~\cite{tan}. This form and its Lean proof are ours.
-\end{remark}
-
-\subsection{Exhaustive search}
-
-Four Solutions settle single rows or a few rows by direct search, on $G$ or after contraction.
-
-\begin{theorem}\label{thm:z1}
-$C_3 \times C_3$ has no $(9, 8, 1)$ SDS.
-\end{theorem}
-
-\begin{proof}
-Exactly one element is unmarked; by Lemma~\ref{lem:translate} we may translate it to $0$.
-Lean evaluates the definition of an SDS on all $3^8$ assignments of $\{0, \pm1\}$ to the other
-eight elements and finds none.
-\end{proof}
-
-\begin{remark}
-Lean: \lean{Answer.N3.not_hasSDS} (case N3), by \texttt{decide}. It settles \zrows{1} row.
-Origin: ours.
-\end{remark}
-
-\begin{theorem}\label{thm:z2}
-$C_2 \times C_{10}$ has no $(20, 17, 8)$ SDS.
-\end{theorem}
-
-\begin{proof}
-Here $s = 13$. Contract to $H = C_5$, so $c = 4$. By Lemmas~\ref{lem:contraction}
-and~\ref{lem:cosetconds} the coset sums, after a sign change, would meet the coset conditions
-for $(4, 17, 8, 13)$: values in $[-4, 4]$, sum $13$, square sum $41$, autocorrelation $32$.
-A search of the vectors in $[-4, 4]^5$, run in Lean, finds none.
-\end{proof}
-
-\noindent By hand: for a generator $\chi$ of the characters of $C_5$, $|\chi(a)|^2 = n = 9$.
-As $3$ has order $4$ modulo $5$, it is inert in $\mathbb{Z}[\zeta_5]$, so
-$(\chi(a)) = (3)$ and $\chi(a) = 3u$ with $u$ a unit; the conjugates of $\chi(a)$ are the
-values of the other nontrivial characters, so $u$ has absolute value $1$ in every embedding
-and is a root of unity, $\chi(a) = \pm 3\zeta_5^j$. Then $a - (\pm 3[j])$ vanishes under every nontrivial
-character, so $a = \pm 3[j] + rH$ with $r \in \mathbb{Z}$; the sum $13 = \pm 3 + 5r$ forces
-$r = 2$ and $a(j) = 5 > c$.
-
-\begin{remark}
-Lean: \lean{Answer.N32.not_hasSDS} (case N32), by \lean{not_hasSDS_of_noVector}. It settles
-\zrows{2} row. Origin: ours.
-\end{remark}
-
-\begin{theorem}\label{thm:z26}
-Neither $C_3^3$ nor $C_3 \times C_9$ has a $(27, 22, 9)$ SDS.
-\end{theorem}
-
-\begin{proof}
-Here $s = 16$. Contract to $H = C_3 \times C_3$, $c = 3$: the coset sums would meet the coset
-conditions for $(3, 22, 9, 16)$ (values in $[-3,3]$, square sum $40$, autocorrelation $27$).
-A search over $H$, run in Lean, finds no such vector.
-\end{proof}
-
-\begin{remark}
-Lean: \lean{Answer.N79.not_hasSDS}, \lean{Answer.N80.not_hasSDS} (cases N79, N80), by
-\lean{not_hasSDS_of_noVector}. It settles \zrows{26} rows. Origin: ours; we found
-$(27, 22, 9)$ nowhere in print.
-\end{remark}
-
-When contraction alone leaves solutions, each surviving coset-sum vector can be lifted back to
-$G$ coset by coset.
-
-\begin{theorem}\label{thm:z33}
-There is no SDS with parameters $(27, 17, 4)$ in $C_3^3$; $(27, 22, 3)$ in $C_3^3$ or
-$C_3 \times C_9$; $(32, 28, 12)$ in $C_2^5$, $C_2^3 \times C_4$, $C_2^2 \times C_8$ or
-$C_2 \times C_{16}$; $(36, 29, 20)$ in $C_3 \times C_{12}$ or $C_6 \times C_6$.
-\end{theorem}
-
-\begin{proof}
-For each group take the quotient $H$ of Table~\ref{tab:lift}. \emph{Phase~1}: list every
-$a \colon H \to \mathbb{Z}$ that meets the conditions of Lemmas~\ref{lem:contraction}
-and~\ref{lem:cosetconds} except the marked-count bound, normalized by a translation and a
-sign change so that $\sum_h a(h) = s$ and $|a(0)| = \max_h |a(h)|$; the coset sums of a
-translate of $D$ or $-D$ are on the list. \emph{Phase~2}: for each listed $a$, search all
-$D \colon G \to \{0, \pm1\}$ with coset sums $a$ and autocorrelation $\lambda$, assigning the
-cosets one at a time in a fixed order, each by every sign pattern with the prescribed sum.
-After each coset the partial autocorrelation at every shift $g$ (the sum over pairs
-$(x, x+g)$ with both ends assigned) must lie within the number of pairs not yet both assigned
-of its target ($k$ at $g = 0$, $\lambda$ elsewhere). A second cut uses a list of affine bijections
-$\alpha$ of $G$ fixing every coset: these map SDSs with coset sums $a$ to SDSs with coset sums
-$a$, so it suffices to search assignments that are lexicographically least among their images
-$D \circ \alpha$; an assignment is cut as soon as an image of its assigned part is smaller. Both
-phases find nothing in all nine cases.
-\end{proof}
+\begin{proposition}\label{ex:fmt} % C108
+The analogue of the First Multiplier Theorem does not hold for signed difference sets.
+\begin{itemize}
+\item[\textup{(a)}] The element $D$ of $\mathbb{Z}[\mathbb{Z}_7\times\mathbb{Z}_{49}]$ in Table~\ref{tab:fmt} is a
+  signed difference set with parameters $(343,99,1)$. The prime $2$ divides $n = 98$, does not divide $v$ and
+  exceeds $\lambda$, and $2$ is not a multiplier up to sign of $D$. Here $\gcd(v,n) = 49$.
+\item[\textup{(b)}] Let
+  \begin{align*}
+    A &= [1]+[2]+[4]-[0]\in\mathbb{Z}[\mathbb{Z}_7],\\
+    B &= [0]+[1]+[3]+[4]+[5]+[10]-[2]-[7]-[9]\in\mathbb{Z}[\mathbb{Z}_{13}] .
+  \end{align*}
+  Then $D = \sum_{i,j}A(i)B(j)\,[(i,j)]$ is a signed difference set with parameters $(91,36,0)$ in
+  $\mathbb{Z}_7\times\mathbb{Z}_{13}$, with $\gcd(v,n) = 1$, and neither $2$ nor $3$ is a multiplier up to sign
+  of $D$.
+\end{itemize}
+\end{proposition}
 
 \begin{table}[ht]
 \centering\small
-\begin{tabular}{@{}llll@{}}
+\caption{The signed difference set $D$ of Proposition~\ref{ex:fmt}\,(a), with parameters $(343,99,1)$ in
+  $\mathbb{Z}_7\times\mathbb{Z}_{49}$: for each $i\in\mathbb{Z}_7$, the $j\in\mathbb{Z}_{49}$ with $D(i,j) = 1$ and
+  with $D(i,j) = -1$.}\label{tab:fmt}
+\begin{tabular}{@{}cll@{}}
 \toprule
-Case & $(v, k, \lambda)$ & $G \to H$ & $c$ \\ \midrule
-N70 & $(27, 17, 4)$ & $C_3^3 \to C_3^2$ & 3 \\
-N76, N77 & $(27, 22, 3)$ & $C_3^3,\ C_3 \times C_9 \to C_3^2$ & 3 \\
-N134, N135, N136 & $(32, 28, 12)$ & $C_2^5,\ C_2^3 \times C_4,\ C_2^2 \times C_8 \to C_2^3$ & 4 \\
-N138 & $(32, 28, 12)$ & $C_2 \times C_{16} \to C_2 \times C_4$ & 4 \\
-N177 & $(36, 29, 20)$ & $C_3 \times C_{12} \to C_3 \times C_4$ & 3 \\
-N178 & $(36, 29, 20)$ & $C_6 \times C_6 \to C_2 \times C_6$ & 3 \\
+$i$ & $D(i,j) = 1$ & $D(i,j) = -1$\\
+\midrule
+0 & 10, 12, 13, 20, 27, 40, 41, 45 & 5, 6, 7, 14, 17, 28, 34, 48\\
+1 & 3, 12, 17, 26, 27, 41 & 14, 21, 24, 33, 35, 48\\
+2 & 20, 31, 38, 40, 41, 47 & 17, 21, 26, 28, 34, 42\\
+3 & 3, 7, 13, 14, 19, 20, 21, 24, 26, 33, 42, 47 & 5, 12, 17, 40, 48\\
+4 & 5, 12, 17, 20, 24, 27, 31, 45 & 3, 6, 7, 10, 35, 38, 40, 42\\
+5 & 5, 7, 13, 17, 21, 28, 35, 38, 40, 41 & 6, 12, 31\\
+6 & 5, 10, 13, 14, 17, 27, 28, 33, 35, 42 & 34, 45, 47\\
 \bottomrule
 \end{tabular}
-\caption{Quotients for Theorem~\ref{thm:z33}.}\label{tab:lift}
 \end{table}
 
-\begin{remark}
-Lean: \lean{LiftSearch.not_hasSDS_of_lift} (\texttt{LiftSearch.lean}); rows
-\lean{LiftRows.n70_not_hasSDS} and so on (\texttt{LiftRows/Part01}--\texttt{09}). It settles
-\zrows{33} rows. Origin: contraction and lift as in~\cite[\S5]{gordon}; these rows and the
-Lean search are ours.
+\begin{proof}
+(a) A direct computation gives $DD^{(-1)} = 98+G$ and $s = 21$. Let $b$ be the contraction of $D$ to
+$\mathbb{Z}_{49}$. By Table~\ref{tab:fmt},
+\[
+  b(j) = \begin{cases}
+    1 & \text{if } j\equiv3 \text{ or } 5\pmod 7,\\
+    -3 & \text{if } j\in\{6,34,48\},\\
+    4 & \text{if } j\in\{13,20,27,41\},\\
+    0 & \text{otherwise.}
+  \end{cases}
+\]
+If $D^{(2)} = [g]D$, then $b^{(2)} = [h]\,b$ for the image $h$ of $g$. The support of $b$ and that of $b^{(2)}$ are
+the classes $3$, $5$ and $6$ modulo $7$, so $7\mid h$. But the coefficients other than $0$ and $1$ lie in the class
+$6$ for $[h]\,b$ and in the class $5$ for $b^{(2)}$.
+
+(b) Here $AA^{(-1)} = 4$ and $BB^{(-1)} = 9$, and $D$ is the product of the images of $A$ and $B$ in
+$\mathbb{Z}[\mathbb{Z}_7\times\mathbb{Z}_{13}]$, so $DD^{(-1)} = 36$. The contractions of $D$ to $\mathbb{Z}_7$ and
+to $\mathbb{Z}_{13}$ are $3A$ and $2B$, so a multiplier of $D$ is a multiplier of $A$ and of $B$. Now $A$ vanishes
+exactly on $\{3,5,6\}$ and $A^{(3)}$ on $\{1,2,4\}$, which is not a translate of $\{3,5,6\}$. Likewise $B$ vanishes
+exactly on $\{6,8,11,12\}$ and $B^{(2)}$ on $\{3,9,11,12\}$; in each of these sets $\{11,12\}$ is the only pair of
+consecutive elements, so the second is not a translate of the first.
+\end{proof}
+
+The set of~(b) is the circulant weighing matrix $\mathrm{CW}(91,36) = \mathrm{CW}(7,4)\otimes\mathrm{CW}(13,9)$ of
+Arasu and Seberry~\cite[Cor.~1]{arasu-seberry}. Its factors have the multipliers $2$ and $3$: $A^{(2)} = A$ and
+$B^{(3)} = [12]\,B$. We know no signed difference set with $\lambda\neq0$ and $\gcd(v,n) = 1$ that has a prime
+$p\mid n$ with $p>\lambda$ which is not a multiplier.
+
+In the next two propositions the set is a union of orbits of a multiplier. For a unit $u$ of $\mathbb{Z}_v$ and
+$x\in\mathbb{Z}_v$ let $O_u(x) = \{u^ix : i\ge0\}$.
+
+\begin{proposition}\label{ex:smt} % C108
+The analogue of the Second Multiplier Theorem does not hold for signed difference sets. In $\mathbb{Z}_{285}$ let
+\[
+  P = \bigcup_{x\in\{0,1,6,10,13,15,95,133\}}O_{17}(x),\qquad N = \bigcup_{x\in\{5,7,19,30,57\}}O_{17}(x) .
+\]
+Then $D = P-N$ is a signed difference set with parameters $(285,213,17)$. Here $n = 196 = 2^2\cdot7^2$ is prime to
+$v$, the divisor $n_1 = 49$ of $n$ exceeds $\lambda$, and $7\in M(49,285)$, but $7$ is not a multiplier up to sign
+of $D$. Neither is $2$.
+\end{proposition}
+
+\begin{proof}
+A direct computation gives $DD^{(-1)} = 196+17\,G$ and $s = 71$. By construction $D^{(17)} = D$. Let $t$ be $7$
+or $2$, and suppose that $D^{(t)} = [g]D$. Applying $x\mapsto17x$ gives $[17g]D = [g]D$, so $16g = 0$ and $g = 0$.
+Hence $D(tx) = D(x)$ for all $x$. But $D(1) = 1$, while $D(7) = -1$ and $D(2) = 0$.
+\end{proof}
+
+\begin{proposition}\label{ex:multconj} % C108
+The analogue of the multiplier conjecture for signed difference sets is false. In $\mathbb{Z}_{217}$ let
+\[
+  P = \bigcup_{x\in\{0,6,12,21,31\}}O_{38}(x),\qquad N = O_{38}(3) .
+\]
+Then $D = P-N$ is a signed difference set with parameters $(217,112,12)$. Here $n = 100$ is prime to $v$, the prime
+$5$ is a multiplier of $D$, and the prime $2$ is not a multiplier up to sign of $D$. For the set of
+Proposition~\ref{ex:smt}, neither of the primes $2$ and $7$ that divide $n$ is a multiplier up to sign.
+\end{proposition}
+
+\begin{proof}
+A direct computation gives $DD^{(-1)} = 100+12\,G$ and $s = 52$. By construction $D^{(38)} = D$, and
+$5\equiv38^5\pmod{217}$, so $D^{(5)} = D$. If $D^{(2)} = [g]D$, then applying $x\mapsto5x$ gives $4g = 0$ as in the proof of
+Proposition~\ref{ex:smt}, so $g = 0$. But $D(3) = -1$ and $D(6) = 1$.
+\end{proof}
+
+These sets do not contradict Corollary~\ref{thm:mcfarland}, which asks that $t$ be a power of every prime divisor
+of $n$: the integers $2$ and $7$ are not in $M(196,285)$, and $2$ and $5$ are not in $M(100,217)$.
+
+These sets are not isolated. A computation over the \exStored{} signed difference sets of
+Section~\ref{sec:setsfound} finds \exMultPop{} that have a prime $p\mid n$ with $p\nmid v$ and
+$p\not\equiv1\pmod{\exp G}$, and in \exMultFail{} of them such a prime is not a multiplier up to sign
+(Table~\ref{tab:nonmult}). Among these, $\gcd(v,n) = 1$ only for \exMultFailCoprimeList, the sets of
+Propositions~\ref{ex:multconj} and~\ref{ex:smt}, and the prime exceeds $|\lambda|$ only for \exFMTFailList, the set
+of Proposition~\ref{ex:fmt}\,(a).
+
+\input{build/existence-nonmult}
+
+\subsection{The multiplier \texorpdfstring{$-1$}{-1}}\label{sec:minusone}
+
+For an abelian difference set with $0<\lambda<k<v-1$ of which $-1$ is a multiplier, Johnsen~\cite{johnsen64} proves
+that $v$ and $\lambda$ are even (Thm.~3.1), that the Sylow $2$-subgroup of $G$ is not cyclic (Cor.~3.6), that
+$n = m^2$ with $m\mid\gcd(v,k,\lambda)$ (Thm.~3.4), and that $2^{s_1}\ge k/\lambda+1$, where $2^{s_1}$ is the number
+of $x\in G$ with $2x = 0$ (Thm.~3.5). His proofs of the last two conditions count with nonnegative coefficients.
+
+\begin{proposition}\label{ex:johnsen} % C109
+The analogues of Johnsen's conditions $m\mid\gcd(v,k,\lambda)$ and $2^{s_1}\ge k/\lambda+1$ do not hold for signed
+difference sets.
+\begin{itemize}
+\item[\textup{(a)}] In $G = \mathbb{Z}_6\times\mathbb{Z}_6$ let $A$ be the subgroup generated by $(1,5)$ and
+  $B = \{5\}\times\mathbb{Z}_6$. Then $D = A+B-3[(5,1)]$ is a signed difference set with parameters $(36,11,2)$, and
+  $D^{(-1)} = [(2,4)]\,D$. Here $n = 3^2$, while $\gcd(v,k,\lambda) = 1$ and $2^{s_1} = 4<11/2+1$.
+\item[\textup{(b)}] In $G = \mathbb{Z}_2^2\times\mathbb{Z}_4^2$ let $L_1$, $L_2$, $L_3$ be the subgroups generated
+  by $(0,0,0,1)$, $(0,0,1,0)$ and $(0,0,1,1)$, and let $u_1 = (1,0,0,0)$ and $u_2 = (0,1,0,0)$. Then
+  \[
+    D = (1+[u_2])\,L_1+(1+[u_1])\,L_2+(1+[u_1+u_2])\,L_3-4
+  \]
+  is a signed difference set with parameters $(64,22,6)$, and $D^{(-1)} = D$. Here $n = 4^2$, while
+  $\gcd(v,k,\lambda) = 2$ and $2^{s_1} = 16\ge22/6+1$.
+\end{itemize}
+In both cases $0<\lambda<k<v-1$.
+\end{proposition}
+
+\begin{proof}
+(a) Let $B_0 = \{0\}\times\mathbb{Z}_6$ and $e = (5,1)$. Then $A^2 = 6A$, $BB^{(-1)} = 6B_0$ and
+$AB = AB^{(-1)} = G$, while $[-e]A = A$ and $[-e]B = [e]B^{(-1)} = B_0$. Hence
+\[
+  DD^{(-1)} = 6A+2G+6B_0-6A-6B_0+9 = 9+2G .
+\]
+Moreover $[(2,4)]A = A$, $[(2,4)]B = \{1\}\times\mathbb{Z}_6 = B^{(-1)}$ and $(2,4)+e = -e$.
+
+(b) Write $w_1 = u_2$, $w_2 = u_1$ and $w_3 = u_1+u_2$, and let $U$ and $V$ be the subgroups $\mathbb{Z}_2^2$ and
+$\mathbb{Z}_4^2$ of $G$. Then $(1+[w_i])^2 = 2(1+[w_i])$ and $L_i^2 = 4L_i$, while $(1+[w_i])(1+[w_j]) = U$ and
+$L_iL_j = V$ for $i\neq j$. Since $D^{(-1)} = D$,
+\[
+  DD^{(-1)} = 8\sum_i(1+[w_i])L_i+6\,UV-8\sum_i(1+[w_i])L_i+16 = 16+6G . \qedhere
+\]
+\end{proof}
+
+In~(b) the condition on $\gcd(v,k,\lambda)$ is violated although the bound on $2^{s_1}$ holds. A computation
+over the \exStored{} sets of Section~\ref{sec:setsfound} finds \exMinusOne{} of which $-1$ is a multiplier,
+\exMinusOneIdentity{} of them in elementary abelian $2$-groups. All of them have $v$ and $\lambda$ even and a
+non-cyclic Sylow $2$-subgroup; \exJohnsenGcd{} violate $m\mid\gcd(v,k,\lambda)$, and \exJohnsenRank{} of these
+also violate $2^{s_1}\ge k/\lambda+1$.
+
+With $s$ in place of $k$, the first of the two conditions holds for signed difference sets.
+
+\begin{proposition}[the multiplier $-1$]\label{prop:johnsensigned} % C109
+Let $D$ be a signed difference set in $G$ with $n = m^2$ for an integer $m\ge0$, and suppose that $-1$ is a
+multiplier up to sign of $D$. Then $m$ divides $v\,D(x)-s$ for every $x\in G$. If moreover $0<k<v$, then
+$m\mid\gcd(v,s)$.
+\end{proposition}
+
+\begin{proof}
+Let $D^{(-1)} = \varepsilon[g]D$ with $\varepsilon = \pm1$, and let $\chi\neq\chi_0$. Then
+$\overline{\chi(D)} = \varepsilon\chi(g)\chi(D)$, and $\chi(D)\overline{\chi(D)} = m^2$ gives
+\[
+  \varepsilon\,\chi(g)\,\chi(D)^2 = m^2 .
+\]
+If $m = 0$, then $\chi(D) = 0$ for every $\chi\neq\chi_0$, and Fourier inversion gives $v\,D(x) = s$. Otherwise
+$\eta_\chi = \chi(D)/m$ satisfies $\eta_\chi^{4v} = 1$, so it is an algebraic integer. By Fourier inversion
+\[
+  v\,D(x)-s = m\sum_{\chi\neq\chi_0}\eta_\chi\,\overline{\chi(x)} ,
+\]
+and the sum is an algebraic integer and rational, hence an integer. If $0<k<v$, some $x$ has $D(x) = 0$, which
+gives $m\mid s$, and some $x$ has $D(x) = \pm1$, which then gives $m\mid v$.
+\end{proof}
+
+For a difference set $s = k$ and $\lambda = k-m^2$, so the conclusion is Johnsen's
+$m\mid\gcd(v,k,\lambda)$~\cite[Thm.~3.4]{johnsen64}. For $\lambda = 0$ and $D^{(-1)} = D$, a symmetric group
+weighing matrix, Ang and Ma~\cite[Thm.~2.5]{ang-ma05} prove $2m\mid v$ for $m\ge2$ by the same Fourier inversion.
+The sets of Proposition~\ref{ex:johnsen} have $s = 9$ and $s = 20$, and $3\mid\gcd(36,9)$ and $4\mid\gcd(64,20)$.
+
+\subsection{Multiplier theorems via \texorpdfstring{$G-D$}{G - D}}\label{sec:viacomplement}
+
+The second step of the Second Multiplier Theorem needs a lower bound for the coefficients of $W$. For a difference
+set it is $W\ge-\lambda G$. For a signed difference set we take it from $G-D\ge0$, which gives $W\ge-\mu'G$ with
+the constant $\mu' = v-2s+\lambda$ of~\eqref{eq:complement}.
+
+\begin{lemma}\label{lem:pointmass} % C65, C92 (the positivity step)
+Let $D$ be a signed difference set in $G$, let $n = n_1n_2$ with integers $n_1$ and $n_2$, and let $t$ be an
+integer prime to $v$ such that $n_1$ divides every coefficient of $W = D^{(t)}D^{(-1)}-\lambda G$. If
+\[
+  n_1>v-2s+\lambda ,
+\]
+then $D^{(t)} = [g]D$ for some $g\in(t-1)G$, and some translate of $D$ is fixed by $t$.
+\end{lemma}
+
+\begin{proof}
+If $D$ is constant, there is nothing to prove; otherwise $n>0$. Let $X = G-D$ and $\mu' = v-2s+\lambda$. Then
+$X\ge0$, and since $GD^{(t)} = sG = GD^{(-1)}$,
+\[
+  X^{(t)}X^{(-1)} = (v-2s)\,G+D^{(t)}D^{(-1)} = W+\mu'G .
+\]
+So every coefficient of $W$ is at least $-\mu'>-n_1$. Moreover $\mu'\ge0$, because by~\eqref{eq:complement} it is
+a coefficient of $XX^{(-1)}$. Hence $n_1>0$, and $R = W/n_1$ has nonnegative integer coefficients. Its coefficient sum is $n/n_1 = n_2$, and $RR^{(-1)} = WW^{(-1)}/n_1^2 = n_2^2$, so
+\[
+  \sum_gR(g)^2 = n_2^2 = \Bigl(\sum_gR(g)\Bigr)^2 .
+\]
+Therefore $R = n_2[g]$ for some $g\in G$, that is, $D^{(t)}D^{(-1)} = n[g]+\lambda G$. Multiplying by $D$ and using
+$D^{(-1)}D = n+\lambda G$ and $GD = sG = GD^{(t)}$ gives $D^{(t)} = [g]D$.
+
+Let $Q = G/(t-1)G$, and let $b$ be the contraction of $D$ to $Q$, with fibres of size $c$. Since $t$ acts trivially
+on $Q$, we have $b = [\bar g]\,b$ for the image $\bar g$ of $g$. If $\bar g\neq0$, the coefficient of $[\bar g]$ in
+$bb^{(-1)}$ equals that of $[0]$, which is $n+\lambda c$, while Result~\ref{lem:contraction} gives $\lambda c$. So
+$g = (t-1)x_0$ for some $x_0\in G$, and $[-x_0]D$ is fixed by $t$.
+\end{proof}
+
+\begin{theorem}[a second multiplier theorem]\label{thm:defectmult} % C65
+Let $D$ be a signed difference set with parameters $(v,k,\lambda)$ in $G$, let $n = n_1n_2$ with $n_1,n_2>0$ and
+$\gcd(v,n_1) = 1$, and let $t$ be an integer prime to $v$ with $t\in M(n_1,\exp G)$. If
+\[
+  n_1>v-2|s|+\lambda ,
+\]
+then $G$ has a signed difference set with parameters $(v,k,\lambda)$ that is fixed by $t$.
+\end{theorem}
+
+\begin{proof}
+Replacing $D$ by $-D$ if necessary, we may assume $s\ge0$. As in the proof of Result~\ref{res:mcfarland}, the
+automorphism $\zeta\mapsto\zeta^t$ fixes every prime ideal $\mathfrak P$ above a prime $p\mid n_1$, so
+\[
+  v_{\mathfrak P}(\chi(W)) = v_{\mathfrak P}(\chi(D))+v_{\mathfrak P}(\overline{\chi(D)}) = v_{\mathfrak P}(n)
+  \qquad\text{for all } \chi\neq\chi_0 ,
+\]
+and $\chi_0(W) = n$. By Fourier inversion and $\gcd(v,n_1) = 1$, $n_1$ divides $W$. Lemma~\ref{lem:pointmass}
+gives a translate of $D$ that is fixed by $t$.
+\end{proof}
+
+For difference sets, where $W\ge-\lambda G$ gives the condition $n_1>\lambda$, this is the Second Multiplier Theorem
+of Hall and Menon; see~\cite[Result~1.2]{leung-ma-schmidt14}. Unlike Corollary~\ref{thm:mcfarland}, the theorem
+asks $\gcd(v,n_1) = 1$ only for the divisor $n_1$ of $n$, but its size condition holds only when $|s|$ is large.
+For the set of Proposition~\ref{ex:smt}, $v-2s+\lambda = 160$ exceeds $n_1 = 49$.
+
+The divisibility of $W$ also holds at a prime that divides $v$ and $n$, with one power of the prime lost.
+
+\begin{theorem}[multipliers at a prime dividing $v$ and $n$]\label{thm:ramified} % C92
+Let $a\in\mathbb{Z}[G]$ satisfy $aa^{(-1)} = n+\mu G$ for integers $n$ and $\mu$. Let $q$ be a prime dividing $n$
+with $|G| = qv'$ and $q\nmid v'$, and write $n = q^En'$ with $q\nmid n'$. Let $t$ be an integer prime to $|G|$ with
+$t\equiv q^f\pmod{v'}$ for some $f\ge0$. Then $q^{E-1}$ divides every coefficient of $a^{(t)}a^{(-1)}-\mu G$. In
+particular, if $D$ is a signed difference set in $G$ and
+\[
+  q^{E-1}>v-2s+\lambda ,
+\]
+then $t$ is a multiplier of $D$, and some translate of $D$ is fixed by $t$.
+\end{theorem}
+
+\begin{proof}
+Let $W = a^{(t)}a^{(-1)}-\mu G$, let $\mathfrak Q$ be a prime ideal above $q$ in $\mathbb{Z}[\zeta_{qv'}]$, and let
+$\sigma_t$ be the automorphism $\zeta\mapsto\zeta^t$. On $\mathbb{Q}(\zeta_{v'})$ it acts as a power of the Frobenius
+automorphism at $q$, which fixes every prime ideal above $q$ there, and $q$ is totally ramified in
+$\mathbb{Q}(\zeta_q)$. So $\sigma_t$ fixes $\mathfrak Q$. For $\chi\neq\chi_0$ we have
+$\chi(W) = \sigma_t(\chi(a))\,\overline{\chi(a)}$, hence
+\[
+  v_{\mathfrak Q}(\chi(W)) = v_{\mathfrak Q}(\chi(a))+v_{\mathfrak Q}(\overline{\chi(a)}) = v_{\mathfrak Q}(n) ,
+\]
+and $\chi_0(W) = n$. By Fourier inversion, $|G|\,W(g) = \sum_\chi\chi(W)\overline{\chi(g)}$ lies in
+$\mathfrak Q^{v_{\mathfrak Q}(n)}$ for every $\mathfrak Q$, so $q^E$ divides $qv'\,W(g)$, and $q^{E-1}$ divides
+$W(g)$ because $q\nmid v'$. The last statement is Lemma~\ref{lem:pointmass} with $n_1 = q^{E-1}$.
+\end{proof}
+
+\begin{remark}\label{rem:ramified}
+The same argument applies at a second prime. Under the hypotheses of Theorem~\ref{thm:ramified} on $a$, let $r$ be
+a prime with $r\nmid|G|$ and $r^e\mid n'$, and let $t\equiv r^{f'}\pmod{\exp G}$ for some $f'\ge0$. Then
+$q^{E-1}r^e$ divides every coefficient of $a^{(t)}a^{(-1)}-\mu G$. If $D$ is a signed difference set in $G$ that
+satisfies these hypotheses and $q^{E-1}r^e>v-2|s|+\lambda$, then $t$ is a multiplier of $D$, and some translate of
+$D$ is fixed by $t$, by Lemma~\ref{lem:pointmass} for $D$ or for $-D$.
 \end{remark}
 
-\subsection{How the searches are checked}\label{sec:searchcheck}
+The lower bound for the coefficients of $W$ in Lemma~\ref{lem:pointmass} can be sharpened by counting in $D$ itself,
+which gives a signed form of the theorem of Gordon and Schmidt (Result~\ref{res:partial}).
 
-Each search above is a Boolean function written in Lean, together with a soundness theorem
-proved once: if the function returns \texttt{true} on given parameters, the corresponding
-hypothesis (``no $D$ fixed by $t$ \dots'', ``no $a$ \dots'') holds. A row is then closed by
-evaluating the function on its parameters with \texttt{decide +kernel}: Lean's kernel reduces
-the expression to \texttt{true} by its own evaluation rules, with natural-number arithmetic
-done by the kernel's built-in big-number routines. No compiled code is trusted
-(\texttt{native\_decide} is not used), so the only trusted component is the kernel. We describe
-what a reader needs to see that the functions compute what their soundness theorems say.
+\begin{theorem}[Johnson~\cite{johnson-sds}]\label{thm:johnsonA} % C116
+Let $D$ be a signed difference set with parameters $(v,k,\lambda)$ in $G$, let $s$ be its coefficient sum, and let
+\[
+  \beta = \lambda+\min(k,\,v-|s|)-|s| .
+\]
+For an integer $t$ prime to $v$ let $M_t$ be the product of the prime powers $q^{\max(0,\,v_q(n)-v_q(v))}$ over the
+primes $q\mid n$ such that $t$ or $-1$ is a power of $q$ modulo the part of $\exp G$ prime to $q$. If $M_t>\beta$, then
+$t$ is a multiplier of $D$, and some translate of $D$ is fixed by $t$.
+\end{theorem}
 
-\emph{Groups as numbers.} The elements of
-$\mathbb{Z}_{m_1} \times \dots \times \mathbb{Z}_{m_r}$ are numbered $0, \dots, v-1$ in mixed
-radix, $0$ first, and addition is computed on the numbers; a lemma proves that this numbering
-is a bijection compatible with addition (\texttt{Index.lean}). Sums over $G$ thus become sums
-over $0, \dots, v-1$.
+\begin{proof}
+The coefficient of $[x]$ in $D^{(t)}D^{(-1)}$ is $\sum_yD^{(t)}(x+y)\,D(y)$, and a product in this sum is $-1$ only if
+one factor is $1$ and the other is $-1$. As $D$ and $D^{(t)}$ have the same numbers of coefficients $1$ and $-1$, at
+most $k-|s|$ products are $-1$, so every coefficient of $W = D^{(t)}D^{(-1)}-\lambda G$ is at least
+$-(\lambda+k-|s|)$; with the bound $-(v-2|s|+\lambda)$ from $G-D$ or $G+D$, it is at least $-\beta$. For each prime
+$q$ in the product, $q^{\max(0,\,v_q(n)-v_q(v))}$ divides every coefficient of $W$, by the divisibility step in the
+proof of~\cite[Thm.~3.1]{gordon-schmidt}, which uses only $DD^{(-1)} = n+\lambda G$. So $M_t$ divides $W$, and $M_t$
+divides $n$. The proof of Lemma~\ref{lem:pointmass} with $n_1 = M_t$ and the lower bound $-\beta$ in place of
+$-(v-2s+\lambda)$ gives the conclusion.
+\end{proof}
 
-\emph{Untrusted data, checked.} The orbits of $x \mapsto tx$ are found by a routine whose
-correctness is not proved; instead the search checks its output. Each element $y$ gets a label
-and a distance, and \lean{OrbitSearch.labelsOK} checks that every $y$ is either a root
-(distance $0$, its own label) or that $ty$ has the same label and a smaller distance. By
-induction on the distance, every function fixed by $t$ is constant on each label class, which
-is all the soundness proof needs. Likewise the lift search's affine maps are checked by
-\lean{LiftSearch.mapOK} (bijective, affine, fixing every coset), and Phase~1's list is checked
-by rerunning the vector search with membership in the list as its leaf test.
+Here $\beta<v-2|s|+\lambda$ exactly when $k<v-|s|$, so the theorem is sharper than Lemma~\ref{lem:pointmass} for sets
+with many zeros. With an exhaustive search over the sets fixed by the multipliers it gives, it excludes further cases
+of the table (Appendix~\ref{app:searches}); only those whose search is formalized count as settled here.
 
-\emph{The orbit search} (Theorems~\ref{thm:z15}, \ref{thm:z27}) assigns a sign or $0$ to each
-class. It prunes exactly by counts: a bit mask records which pairs (number of $+$, number of
-$-$) the remaining classes can still reach, and a branch survives only if the totals
-$(\tfrac{k+s}{2}, \tfrac{k-s}{2})$ stay reachable. At a leaf it evaluates the autocorrelation at
-one shift per nonzero class root, as $\sum_{c, c'} W_g(c, c')\,\sigma_c\sigma_{c'}$ with
-precomputed weights $W_g(c, c') = \#\{y \in c : y + g \in c'\}$; the leaf must miss $\lambda$ at
-some shift. (Checking only some shifts is sound: one miss suffices.)
+For difference sets, Miller's multiplier theorem~\cite[Thm.~7]{miller} allows primes that divide both $v$ and $n$,
+with the size condition $n_1/\gcd(n_1,v)>\lambda$; this is the same argument with $D\ge0$ in place of $G-D\ge0$.
+When $q\,\|\,n$, Theorem~\ref{thm:ruleR} gives a multiplier without a size condition.
 
-\emph{The coset search} (Theorems~\ref{thm:z28}, \ref{thm:z31}) assigns a value in $[-c, c]$
-to each class of $t$ on $H$, larger classes first. A value is tried only if the remaining
-classes, of total size $R$, can still bring the sum to $s$ and the square sum to $Q$: with
-remaining sum $S_r$ and square sum $Q_r$ this needs $Q_r \ge 0$ and $S_r^2 \le R\,Q_r$
-(Cauchy--Schwarz) besides $|a| \le c$. A leaf must violate one of the coset conditions. In
-\texttt{CosetSearchCongr.lean} the values are further restricted to one residue class modulo
-$p^j$, and the search is run for every residue.
+\subsection{Orbit counting}\label{sec:orbits}
 
-\emph{The lift search} (Theorem~\ref{thm:z33}) keeps signs in two bit masks and the partial
-autocorrelation per shift as two counts; the cut of the proof above is proved sound by
-bounding the change of each product term by $1$ per pair not yet assigned.
+The multiplier theorems give a translate of $D$ that is fixed by a set $T$ of multipliers, and so is constant on
+the orbits of $T$. Counting modulo the orbit lengths gives congruences for the restriction of $D$ to the elements
+fixed by a multiplier (cf.~\cite[Lemma~1]{gordon20}), and the orbits of the coset sums on a quotient are the basis
+of the searches of Arasu, Gordon and Zhang~\cite[\S2]{agz} and Gordon~\cite[\S5]{gordon}. Two counts bound $n$
+without a search.
 
-\emph{Engineering.} Integers are shifted into $\mathbb{N}$ (values $x$ stored as $x + c$, signs
-coded $0, 1, 2$) so that the kernel uses its fast natural-number arithmetic; lemmas transfer the
-results back. Large searches are split: one declaration checks that the tree has at most $N$
-nodes at depth $d$, others check the subtrees below slices of these nodes, and a theorem joins
-them (\texttt{OrbitSearchSplit.lean}, \lean{cosetSearch_of_slices},
-\lean{LiftSearch.liftRow_of_slices}). The arithmetic hypotheses of each rule (primality,
-squarefreeness, coprimality, $s^2 = k + \lambda(v-1)$, $t \equiv p^f$) are decided in the same
-way, by trial division.
+\begin{definition}\label{def:forced}
+Let $T$ be a set of integers and $g\in G$. An element $x\in G$ is \emph{free at} $g$ if $tx\neq x+g$ for every
+$t\in T$. It is \emph{forced along} $\langle g\rangle$ if it is free at no element of $\langle g\rangle$.
+\end{definition}
 
-\emph{Controls.} The Lean files run the same functions on parameters where an SDS exists, for
-instance $(11, 6, 1)$ in $C_{11}$ and $(19, 10, 3)$ in $C_{19}$, and check that the search
-returns \texttt{false} there. Independent searches by the refuter, written separately from the
-Lean code, agree on the rows they recomputed (Reviews R26, R27, R30, R31, R32).
+\begin{proposition}[forced cosets]\label{prop:ruleq} % C91
+Let $D$ be a signed difference set in $G$, let $T$ be a finite set of integers with $D(tx) = D(x)$ for all $t\in T$
+and $x\in G$, and let $g\in G$ have odd order $\ell$. Then
+\[
+  \ell(\ell-1)\,n\le U\,(\ell^2-1),
+\]
+where $U$ is the number of elements of $G$ that are not forced along $\langle g\rangle$.
+\end{proposition}
+
+\begin{proof}
+Let $S(x) = \sum_{i=0}^{\ell-1}D(x+ig)$. Summing the coefficients of $DD^{(-1)}$ over $\langle g\rangle$ gives
+\begin{equation}\label{eq:cosetcount}
+  \sum_xD(x)\,S(x) = k+(\ell-1)\lambda = n+\ell\lambda ,
+\end{equation}
+so $f(x) = \ell D(x)^2-D(x)S(x)$ satisfies $\sum_xf(x) = \ell k-n-\ell\lambda = (\ell-1)\,n$. On a coset $C$ of
+$\langle g\rangle$ let $M_C$ be the number of nonzero coefficients of $D$ and $S_C$ their sum. Then
+\[
+  \sum_{x\in C}f(x) = \ell M_C-S_C^2 .
+\]
+This is $0$ if $D$ is constant on $C$, and at most $\ell^2-1$ otherwise, since $S_C\equiv M_C\pmod 2$ and $\ell$ is
+odd. A coset with a forced element $x$ is constant, because every $x+ig$ equals $tx$ for some $t\in T$. So at most
+$U/\ell$ cosets contribute, and $(\ell-1)\,n\le(U/\ell)(\ell^2-1)$.
+\end{proof}
+
+Identity~\eqref{eq:cosetcount} is the count of~\cite[(8) in Lemma~5.2]{gordon}. Counts over pairs of orbits are
+Arasu's~\cite{arasu89}, in general form~\cite[Thm.~2]{gordon20}.
+
+The second count compares $D$ with one of its translates. Where a multiplier maps $x$ to $x+p_0$, the fixed set has
+the same coefficient at both points.
+
+\begin{proposition}[forced zeros]\label{prop:forced} % C104, C105
+Let $D$ be a signed difference set in $G$, let $T$ be a finite set of integers with $D(tx) = D(x)$ for all $t\in T$
+and $x\in G$, and let $p_0\neq0$ in $G$. Let $F$ be the number of elements of $G$ that are free at $p_0$. Then
+\[
+  2n\le 4F \qquad\text{and}\qquad 2n\le F+3\,(k-s) .
+\]
+\end{proposition}
+
+\begin{proof}
+Expanding the square gives
+\[
+  \sum_x\bigl(D(x)-D(x+p_0)\bigr)^2 = 2k-2\lambda = 2n .
+\]
+If $x$ is not free at $p_0$, then $x+p_0 = tx$ for some $t\in T$ and $D(x+p_0) = D(x)$. So only the free $x$
+contribute, each at most $4$. For the second bound let $\nu(a) = 1$ for $a = -1$ and $\nu(a) = 0$ for
+$a\in\{0,1\}$. Then
+\[
+  (a-b)^2\le1+3\nu(a)+3\nu(b)\qquad\text{for all } a,b\in\{0,\pm1\} .
+\]
+Summing over the free $x$ with $a = D(x)$ and $b = D(x+p_0)$ gives $2n\le F+6M$, where $M$ is the number of $x$
+with $D(x) = -1$, and $2M = k-s$.
+\end{proof}
+
+Let $\gcd(v,n) = 1$ and $n\neq0$, and let $T$ be the set of the integers $0<t<\exp G$ in $M(n,\exp G)$ that are
+prime to $v$. By Corollary~\ref{thm:mcfarland} some translate of $D$, or of $-D$ if $s<0$, is fixed by every
+$t\in T$. So there is no signed difference set if $4F<2n$ or $F+3(k-|s|)<2n$ for some $p_0\neq0$.
+
+\begin{example}\label{ex:forced}
+There is no signed difference set with parameters $(475,238,117)$ in $\mathbb{Z}_{475}$. Here $n = 121$ is prime to
+$v$ and $s = \pm236$. The elements of $T$ are powers of $11$ modulo $475$, so they are congruent to $1$ modulo
+$5$. At $p_0 = 95$ the free elements are the $95$ multiples of $5$. So $F+3(k-|s|) = 101<242 = 2n$,
+while $4F = 380$.
+\end{example}
+
+For difference sets a count of this kind is known in one situation. Let $G = \mathbb{Z}_{q^j}\times H$ with $q$ an
+odd prime, $j\ge2$ and $q\nmid\exp H$, let $P$ be the subgroup of order $q$ and $K$ the subgroup of index $q$, and
+let $t\equiv1+q^{j-1}\pmod{q^j}$ and $t\equiv1\pmod{\exp H}$. If $\zeta\mapsto\zeta^t$ fixes the prime ideals above
+$n$, then an element $A$ of $\mathbb{Z}[G]$ with $|\chi(A)|^2 = n$ for the characters nontrivial on $P$ has a
+translate that is fixed by $t$, and so is a union of cosets of $P$ outside $K$~\cite[Prop.~2.3]{arasu-ma01}. For a
+difference set the coefficients of $DD^{(-1)}$ on $P$ then give $|D\cap K|\ge n$; see~\cite[Thm.~2]{arasu-ma-jspi01}
+and~\cite[proof of Thm.~1]{miller}. That count uses nonnegative coefficients. Proposition~\ref{prop:forced} uses
+only $D(tx) = D(x)$, for any set $T$ and any $p_0$, and so applies for $q = 2$ as well.
+
+Further criteria that use a fixed translate or the orbits of a multiplier are in Appendix~\ref{app:technical}.

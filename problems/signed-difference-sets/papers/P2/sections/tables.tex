@@ -1,0 +1,104 @@
+\section{Tables}\label{app:tables}
+
+This appendix collects the reference tables of the paper.
+
+\subsection{The criteria by family}\label{app:reach}
+
+Table~\ref{tab:reach} lists the criteria by family, in the order of Sections~\ref{sec:family3}--\ref{sec:family8} with
+the direct searches of Appendix~\ref{app:searches} before the constructions; within a family the criteria of the
+section come before those of Appendix~\ref{app:technical}. Each row gives three counts: \emph{cases settled}, the
+cases whose formal proof uses the criterion; \emph{excluded by its test}, the cases without a set that a test of the
+criterion rules out; and \emph{excluded by no other}, those of them that the test of no other criterion rules out. Each test
+reproduces every case whose formal proof uses its criterion, with one exception marked in the table, and rules out
+none of the \tableExists{} cases that have a signed difference set. The credits, the reach and the last column are
+computed, not formally verified.
+
+\input{build/reach}
+
+\subsection{The parameters of the new sets}\label{app:triples}
+
+Table~\ref{tab:triples} lists the parameter sets of the signed difference sets of Section~\ref{sec:setsfound} with the
+groups that carry them; \exTriplesCyclic{} of them have a cyclic group among these.
+
+\input{build/existence-triples}
+
+\subsection{Sources for the new sets}
+
+Table~\ref{tab:credits} lists the \exCredited{} new sets behind which a construction or a framework in print stands,
+with what is new here. Feng, Momihara and Xiang~\cite{fmx} are the first public record of the sets with parameters
+$(79,61,38)$, $(127,109,90)$ and $(217,193,168)$ and of the \excount{fmx}{} sets of their row; their Table~1 also gives
+$(399,313,192)$ in $\mathbb{Z}_{399}$. Theorem~\ref{thm:rdscomb}(a) gives by construction the $(64,18,2)$ sets of the
+ProofXiv note~\cite{proofxiv-a} on six groups and its $(64,46,30)$ sets on four; on $\mathbb{Z}_2^6$ Gokanakonda's
+families~\cite{gokanakonda} gave them before. He and Wu's Theorem~5.3~\cite{he-wu} does not give the \exHeWuOther{} sets with parameters $(64,22,6)$ on the
+other groups of order $64$: an exhaustive computer search finds no $(64,21,8,6)$ partial difference set there (for
+$\mathbb{Z}_4\times\mathbb{Z}_{16}$ see also~\cite[Thm.~5.6(b)]{ma94}).
+
+\input{build/existence-credits}
+
+\subsection{Other public sources}
+
+Besides the literature, public sources decide cases of Gordon's table: the datasets of Masselot~\cite{masselot}, for
+order at most $36$, and of Johnson~\cite{johnson-sds}, Gokanakonda's preprint~\cite{gokanakonda}, version~2.0 of
+Gordon's table, two ProofXiv notes~\cite{proofxiv-a,proofxiv-b}, and the repository of 4ndrxxs~\cite{4ndrxxs}, with
+formal proofs for $p\mid v$, $p\,\|\,n$, $n/p\le 30$. The ProofXiv notes and Johnson's dataset were generated with AI
+tools, as stated by the deposits. Table~\ref{tab:state} gives for each source the cases open in version~1.2 that it
+decides, those of them settled here and not, its evidence by kind (\emph{checked here}: by a program of ours; we did not
+compile the formal proofs of other sources), and the cases settled here for which it is the first public record of the
+answer that we know. Wherever a source and our results both decide a case, they agree.
+
+\begin{table}[ht]\footnotesize
+\caption{Public sources that decide cases of Gordon's table.}\label{tab:state}
+\begin{tabular}{@{}p{0.2\textwidth}rrrp{0.34\textwidth}r@{}}
+\toprule
+Source & Decides & Settled & Not settled & Evidence & First\\
+\midrule
+Masselot~\cite{masselot} & \masselotDecides & \masselotOverlap & \masselotOurOpen & \raggedright sets, checked
+  here (\masselotSetVerified); searches and SAT proofs (\masselotComputed) & \masselotFirst\tabularnewline
+He and Wu~\cite{he-wu} & \heWuSettled & \heWuOverlap & \heWuOurOpen & theorems & \heWuFirst\tabularnewline
+Gokanakonda~\cite{gokanakonda} & \gokanakondaDecides & \gokanakondaOverlap & \gokanakondaOurOpen & \raggedright
+  a theorem with proof (\gokanakondaPaper); sets, checked here (\gokanakondaSetVerified) &
+  \gokanakondaFirst\tabularnewline
+This paper & \ourRows & \ourRows & -- & formal proofs & \oursFirst\tabularnewline
+\raggedright Gordon, version~2.0~\cite{gordon-db-0363d5b} & \gordonVtwoDecides & \gordonDecided & \gordonVtwoOurOpen &
+  \raggedright He and Wu's results (\gordonVtwoPaper); searches (\gordonVtwoComputed); sets (\gordonVtwoSet) &
+  \gordonVtwoFirst\tabularnewline
+ProofXiv note~\cite{proofxiv-a} & \proofxivADecides & \proofxivAOverlap & \proofxivAOurOpen & \raggedright formal
+  proofs (\proofxivALean); searches (\proofxivAComputed) & \proofxivAFirst\tabularnewline
+ProofXiv note~\cite{proofxiv-b} & \proofxivBDecides & \proofxivBOverlap & \proofxivBOurOpen & \raggedright formal
+  proofs (\proofxivBLean); published results (\proofxivBPaper) & \proofxivBFirst\tabularnewline
+Johnson~\cite{johnson-sds} & \johnsonDecides & \johnsonOverlap & \johnsonOurOpen & \raggedright sets, checked here
+  (\johnsonSetVerified); formal proofs (\johnsonLean); scripts that recompute the case, not run here
+  (\johnsonReplay); a sketched criterion (\johnsonSketch); claimed, no public evidence (\johnsonClaim) &
+  \johnsonFirst\tabularnewline
+4ndrxxs~\cite{4ndrxxs} & \fourndrxxsDecides & \fourndrxxsOverlap & \fourndrxxsOurOpen & formal proofs
+  (\fourndrxxsLean) & \fourndrxxsFirst\tabularnewline
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Other tables}
+
+The exclusions of Table~\ref{tab:crosstables} (Section~\ref{sec:dscw}) are computational proofs: the criterion is
+formalized, and two independent programs checked its hypotheses for the entry; the second, written from the formal
+statements alone, implements part of the criteria, and entries that only one program excludes are given as counts
+only. Gordon's tables are those of 12 November 2026; each entry of the last row stands for one open entry of the table
+of difference sets in a group $\mathbb{Z}_2\times H$.
+
+\begin{table}[ht]\small
+\caption{Open entries of other tables that the criteria exclude.}\label{tab:crosstables}
+\begin{tabular}{@{}p{0.4\textwidth}rrrr@{}}
+\toprule
+Table & Open & Both programs & First only & Second only\\
+\midrule
+Weighing matrices, abelian groups~\cite{arasu-hollon,tan} & \xt{t1.rows.open} & \xt{t1.both} & \xt{t1.pyOnly} &
+\xt{t1.rsOnly}\\
+Circulant weighing matrices~\cite{gordon-cw-db} & \xt{t2.rows.open} & \xt{t2.both} & \xt{t2.pyOnly} & \xt{t2.rsOnly}\\
+Difference sets~\cite{gordon-ds-db}, $v\le\xt{t4.vmax}$ & \xt{t4.rows.open} & \xt{t4.both} & \xt{t4.pyOnly} &
+\xt{t4.rsOnly}\\
+Difference sets in $\mathbb{Z}_2\times H$, folded & \xt{t5.rows.open} & \xt{t5.both} & \xt{t5.pyOnly} &
+\xt{t5.rsOnly}\\
+\midrule
+Total & & \xt{all.both} & \xt{all.pyOnly} & \xt{all.rsOnly}\\
+\bottomrule
+\end{tabular}
+\end{table}

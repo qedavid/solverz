@@ -1,0 +1,59 @@
+% Figure (revision decision 40, item 3): the p+1 = 4 lines through 0 of Z_3^2, drawn as point sets (they wrap mod 3).
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,
+    pt/.style={draw=black!70,line width=.4pt,inner sep=0pt,minimum size=7pt},
+    l10/.style={pt,rectangle,fill=figBlue},
+    l01/.style={pt,regular polygon,regular polygon sides=3,minimum size=9pt,fill=figOrange},
+    l11/.style={pt,diamond,minimum size=9pt,fill=figGreen},
+    l12/.style={pt,circle,fill=figRed},
+    zero/.style={pt,star,star points=5,minimum size=10pt,fill=black},
+    c0/.style={pt,circle,minimum size=8pt,fill=figRed},
+    c1/.style={pt,circle,minimum size=8pt,fill=white},
+    c2/.style={pt,circle,minimum size=8pt,fill=black!35}]
+  % (a) the four lines through 0
+  \begin{scope}
+    \foreach \i in {0,1,2} {
+      \node[font=\scriptsize,below] at (\i,-.35) {$\i$};
+      \node[font=\scriptsize,left] at (-.35,\i) {$\i$};
+    }
+    \draw[black!25] (-.3,-.3) rectangle (2.3,2.3);
+    \node[l10] at (1,0) {}; \node[l10] at (2,0) {};
+    \node[l01] at (0,1) {}; \node[l01] at (0,2) {};
+    \node[l11] at (1,1) {}; \node[l11] at (2,2) {};
+    \node[l12] at (1,2) {}; \node[l12] at (2,1) {};
+    \node[zero] at (0,0) {};
+    \node[font=\small] at (1,-1.05) {(a) the lines through $0$};
+    \begin{scope}[shift={(3,0)},font=\small]
+      \node[zero] at (0,2.2) {}; \node[right] at (.25,2.2) {$0$, on all four};
+      \node[l10] at (0,1.6) {};  \node[right] at (.25,1.6) {$\langle(1,0)\rangle$};
+      \node[l01] at (0,1.0) {};  \node[right] at (.25,1.0) {$\langle(0,1)\rangle$};
+      \node[l11] at (0,0.4) {};  \node[right] at (.25,0.4) {$\langle(1,1)\rangle$};
+      \node[l12] at (0,-.2) {};  \node[right] at (.25,-.2) {$\langle(1,2)\rangle$};
+    \end{scope}
+  \end{scope}
+  % (b) the cosets of <(1,2)>, the fibres of its line contraction (the form x+y)
+  \begin{scope}[shift={(7.6,0)}]
+    \foreach \i in {0,1,2} {
+      \node[font=\scriptsize,below] at (\i,-.35) {$\i$};
+      \node[font=\scriptsize,left] at (-.35,\i) {$\i$};
+    }
+    \draw[black!25] (-.3,-.3) rectangle (2.3,2.3);
+    \foreach \x in {0,1,2} \foreach \y in {0,1,2} {
+      \pgfmathtruncatemacro\f{mod(\x+\y,3)}
+      \node[c\f] at (\x,\y) {};
+    }
+    \node[font=\small] at (1,-1.05) {(b) the cosets of $\langle(1,2)\rangle$};
+    \begin{scope}[shift={(3,0)},font=\small]
+      \node[c0] at (0,1.6) {}; \node[right] at (.25,1.6) {$x+y=0$};
+      \node[c1] at (0,1.0) {}; \node[right] at (.25,1.0) {$x+y=1$};
+      \node[c2] at (0,0.4) {}; \node[right] at (.25,0.4) {$x+y=2$};
+    \end{scope}
+  \end{scope}
+\end{tikzpicture}
+\caption{The $p+1 = 4$ lines through $0$ of $\mathbb{Z}_3^2$ are its subgroups of order $3$; they wrap around modulo $3$,
+so they are drawn as point sets, and every point $\neq0$ lies on exactly one. The contraction along a line sums over its
+cosets (b), and line tomography restricts each of the $p+1$ line contractions $Y_L$ by the criteria for $\mathbb{Z}_p$ and
+combines them through $\sum_LY_L = s+p\,a$.}
+\label{fig:lines}
+\end{figure}
