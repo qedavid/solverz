@@ -186,8 +186,9 @@ consecutive elements, so the second is not a translate of the first.
 
 The set of~(b) is the circulant weighing matrix $\mathrm{CW}(91,36) = \mathrm{CW}(7,4)\otimes\mathrm{CW}(13,9)$ of
 Arasu and Seberry~\cite[Cor.~1]{arasu-seberry}. Its factors have the multipliers $2$ and $3$: $A^{(2)} = A$ and
-$B^{(3)} = [12]\,B$. We know no signed difference set with $\lambda\neq0$ and $\gcd(v,n) = 1$ that has a prime
-$p\mid n$ with $p>\lambda$ which is not a multiplier.
+$B^{(3)} = [12]\,B$. An example with $\lambda\neq0$ and $\gcd(v,n) = 1$ is Johnson's~\cite[Ex.~7.5(ii)]{johnson-p3}:
+for the difference set $E = \{0,1,4,6\}$ in $\mathbb{Z}_{13}$, the element $G-2E$ is a signed difference set with
+parameters $(13,13,1)$, and the prime $2$ of $n = 12$, which exceeds $\lambda$, is not a multiplier up to sign.
 
 In the next two propositions the set is a union of orbits of a multiplier. For a unit $u$ of $\mathbb{Z}_v$ and
 $x\in\mathbb{Z}_v$ let $O_u(x) = \{u^ix : i\ge0\}$.
@@ -223,6 +224,9 @@ A direct computation gives $DD^{(-1)} = 100+12\,G$ and $s = 52$. By construction
 $5\equiv38^5\pmod{217}$, so $D^{(5)} = D$. If $D^{(2)} = [g]D$, then applying $x\mapsto5x$ gives $4g = 0$ as in the proof of
 Proposition~\ref{ex:smt}, so $g = 0$. But $D(3) = -1$ and $D(6) = 1$.
 \end{proof}
+
+Johnson's set $G-2E$ in $\mathbb{Z}_{13}$ above is a smaller counterexample to the conjecture, with $n = 12$ and
+the prime $2$; see~\cite[Ex.~7.5(ii)]{johnson-p3}.
 
 These sets do not contradict Corollary~\ref{thm:mcfarland}, which asks that $t$ be a power of every prime divisor
 of $n$: the integers $2$ and $7$ are not in $M(196,285)$, $2$ is not in $M(100,217)$ (nor is $5$, although $5$ is
