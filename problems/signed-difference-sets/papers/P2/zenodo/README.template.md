@@ -167,6 +167,8 @@ Sources of the methods (column `method`, credits above):
   doi:10.1016/0097-3165(90)90009-L
 - Schmidt, B. Characters and Cyclotomic Fields in Finite Geometry. Lecture Notes in Math. 1797, Springer (2002).
   doi:10.1007/b84213
+- Schneider, D. R. Signed difference sets in abelian groups: classical methods, new nonexistence criteria and
+  constructions, formally verified in Lean. In preparation.
 - Tan, M. M. Group invariant weighing matrices. Des. Codes Cryptogr. 86 (2018) 2677–2702. doi:10.1007/s10623-018-0466-5
 - Tan, M. M. Character and multiplier obstructions for circulant weighing matrices. Preprint, arXiv:2608.18468 (2026).
 - Turyn, R. J. Character sums and difference sets. Pacific J. Math. 15 (1965) 319–346. doi:10.2140/pjm.1965.15.319
