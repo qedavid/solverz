@@ -19,12 +19,21 @@ round 2 (`papers/P2/drafts/round2-log.md`; changed pages on the user's desktop);
 `problems/lander-lms`).
 **Lander.** Its own problem since 2026-12-04 (`problems/lander-lms`, worktree `.worktrees/lander-lms`); the reviews
 R114, R133 to R136 stay here and are cited from there.
-**Main.** Everything is merged into main (2026-12-04, ef1a05f5); nothing pushed.
+**Main.** Everything is merged into main (2026-12-04, ef1a05f5), pushed 2026-12-04 17:58; the solve branch was
+pushed 2026-11-30 (3a39ca8c).
+**Data release** (a second session, 2026-12-04). P2's v1.0 on Zenodo: `papers/P2/zenodo/release.py` (de65d93a) builds
+it from a history-free snapshot (p2-baseline-6's files with `objects/` and `papers/P2/zenodo/`; planned tag
+`signed-difference-sets/data-v1.0`); checks clean: 19,393 rows, each theorem states its row, 506 sets equal to the sets
+their theorems check. Next: `methods.tsv` (names, credits), `metadata.md`, then the refuter after the usage reset.
+Found: census.py reads our pushes only to 2026-11-19, so 12 of the 13 cases it calls first public in this paper were
+public with the push of 2026-11-30 (`papers/P2/zenodo/late-pushes.tsv`); P2's census needs the same fix.
 
 ## Needs the user
 - N36257 as a Solution, after R137.
-- The v1.0 data package (once drafted): check it, publish it, send Gordon the link.
+- The v1.0 data release: the Zenodo draft is saved (DOI 10.5281/zenodo.24839500); approve `methods.tsv` and the
+  README, push the snapshot tag, upload, publish, send Gordon the link.
 - The round-2 changed pages: `F:\WIN_DATA\Desktop\P2-round2-changed-pages.pdf`.
 - The 27 sources and the two model papers (`F:\WIN_DATA\Desktop\P2-sources-to-fetch.txt`).
 - Audit row 2.3 (the PDS sentence): written at the source step, once the papers are fetched (the user, 2026-12-04).
-- A public push needs a clean snapshot: the history holds third-party texts (the user: no history rewrite).
+- A public push needs a clean snapshot: the history holds third-party texts (the user: no history rewrite). Main,
+  with its history, was pushed 2026-12-04 17:58.
