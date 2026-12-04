@@ -50,6 +50,6 @@ Status: `[ ]` open · `[~]` running · `[x]` done (with the commit).
     merge.
 
 ## Later, after P2 is with Gordon
-`drafts/open-items.md` ("Later"): Theorem A's three cases, Z7 x Z49 (C112), E38, Klein3Rows 11-14, C113 step 2, C115,
+`drafts/open-items.md` ("Later"): Theorem A's last case (N9542), Z7 x Z49 (C112), E38, Klein3Rows 11-14, C113 step 2, C115,
 MFGRows, the cyclotomic congruences, the Bose family, McFarland's M'. Lander: `problems/lander-lms` (goal audit,
 claims, Lean, maybe a note).
