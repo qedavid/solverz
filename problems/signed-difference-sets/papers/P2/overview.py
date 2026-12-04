@@ -33,6 +33,9 @@ RESULTS = {"lem:square", "lem:translate", "lem:contraction", "thm:pds",  # print
            "thm:fbound", "thm:kronecker", "thm:mcfarland", "thm:contracted", "thm:exempt", "thm:partial",  # Section 6
            "thm:ils", "thm:tan"}  # Section 7
 TIMEOUTS = "timeouts"
+# the runs of the tests on the cases with a set (App. C.1's claim): experiments E27, E28, relative to the problem folder
+SET_RUNS = ("experiments/E28/gaps.tsv", "experiments/E28/z110.tsv", "experiments/E27/validate.tsv")
+NO_VERDICT, KILL = {"TIMEOUT", "ERR", "RAM"}, "K"
 OVERVIEW, KNOWN_COLS = "pprrrpp", "pppp"  # column kinds of the two tables
 NOT_IN_LEAN = "not in Lean"
 SOLUTION = re.compile(r"Z\d+")
@@ -297,6 +300,15 @@ def reach_rows() -> dict[str, dict]:
     for name, r in base.items():
         r["label"] = work[name]["label"]
     return base
+
+
+def unfinished_on_sets(rows: list[dict]) -> int:
+    """The runs of a test on a case with a set (E27, E28) that gave no verdict; none may exclude such a case."""
+    exists = {r["id"] for r in rows if r["status"] == nums.EXISTS}
+    runs = [r for f in SET_RUNS for r in csv.DictReader((nums.PROBLEM / f).open(encoding="utf-8"), delimiter="\t")
+            if r["id"] in exists]
+    assert not [r for r in runs if r["verdict"] == KILL], "a test excludes a case with a set"
+    return sum(r["verdict"] in NO_VERDICT for r in runs)
 
 
 def reach_cells(r: dict, notes: list[str]) -> list[str]:
@@ -780,7 +792,9 @@ def reach_table_all(ours: list[dict], rows: list[dict], reach: dict[str, dict], 
             r"\begin{tabular}[b]{@{}r@{}}Excluded by\\no other\end{tabular} & Example\\")
     cols = r"@{}p{0.23\textwidth}p{0.29\textwidth}rrrp{0.15\textwidth}@{}"
     legend = (NO_TEST + r""": no test that runs on the whole table (a search, or a
-set). Example: the case of the Example of the criterion, else the smallest case it settles.""")
+set). Excluded by no other: an upper bound where a test of another criterion did not finish. On the cases that have a
+set, """ + nums.fmt(unfinished_on_sets(rows)) + r""" runs of tests did not finish. Example: the case of the Example of
+the criterion, else the smallest case it settles.""")
     marks = (r" $^*$\,Lower bound: the scan ran out of time on a few cases." if any("$*$" in b for b in body) else "")
     return (r"""\begingroup\scriptsize\setlength{\tabcolsep}{3pt}
 \begin{longtable}{""" + cols + r"""}
