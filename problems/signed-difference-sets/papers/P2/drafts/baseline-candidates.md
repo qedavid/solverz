@@ -1,7 +1,7 @@
 # Candidate Solutions of the new baseline (2026-12-04): for the user's approval
 
 **Approved by the user (2026-12-04 19:45): the 23 by C90, C55 and C54, entered as Z116 (Klein3Rows, 14), Z117
-(QuotSplitRows.Part30, 7), Z118 (RigidRows, 2). N36257 (C41) is not approved yet: a refuter checks its row
+(QuotSplitRows.Part30, 7), Z118 (RigidRows, 2). N36257 (C41) was approved later (2026-12-04 20:34, after R137 SURVIVES) as Z119; before that a refuter checked its row
 first.**
 
 Cases that the modules newly imported into the library root (commit 29135ba4) settle in Lean and that are not
