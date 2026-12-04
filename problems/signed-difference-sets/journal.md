@@ -20,6 +20,7 @@
 
 ## 2026-12-01
 
+- 21:19 R129: the Lean statements of the ten cases approved at 20:10 SURVIVE (the refuter pass the 20:10 line waits for).
 - 20:10 Eleven cases settled in Lean overnight approved by the user as four Solutions (pending a refuter pass): N28227; N16674, N16721, N41357, N61286 (C113); N51446, N60368; N23549, N23579, N3985.
 - 18:30 R128: E34 survives (the 35 exact-re-run E labels stand).
 - 18:10 C113 step 2 in Lean: full E-pattern check and soundness built (N341's row queued).
