@@ -114,3 +114,9 @@ with the user's read, refuter, release.
   check 1 (`rem:ramified`): formalized, gets its own index row.
 - Round 2, question 1: the PDS sentence (row 2.3) waits for the source step (plan step 12): the verdicts become a
   committed data file read by a generator, each of the 43 cited from a source we read.
+- Round 2, question 2: row 2.1 (five clauses on what does not work): an agent re-derives the three counts as
+  recorded experiments, then writes all five clauses.
+- Round 2, question 3: McFarland's thesis is cited "Thm. 6, as quoted in Gordon-Schmidt" (multipliers.tex).
+- Round 2, question 4: Panasenko-Shalaginov's journal version goes on the user's fetch list; arXiv until then.
+- Round 2, question 5: keep overview.py's reading of E27/E28 (the "14 runs" from data) and the agent's five
+  judgment calls (s >= 0; the period d; 10.5's computation named; the date form; the table note's method names).
