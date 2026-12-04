@@ -121,3 +121,26 @@ patch), then rerun `data/method/size.py` and `keycheck.py` (they record the tag)
 and `SignedDifferenceSets/` (the root's closure, 3,218 modules, with `JohnsonSets/NOTICE.md`), `data/cases.csv` (70,543
 rows, from the preview's regenerated `data/cases.tsv`; `scratch/baseline5/package/make_cases.py`), `data/objects/`
 (the 532 committed objects and `_objects.md`). Not built there (a standalone build needs the Mathlib download).
+
+## 2026-12-04 evening: the baseline finished (the researcher's brief of 19:45)
+
+- 19:46 Step 1 (e4705320): the 23 approved candidates as Z116 (order-8 join, C90, 14), Z117 (mod-q split, C55, 7),
+  Z118 (rigid image without lift, C54, 2); N36257 left out (refuter first).
+- 19:50 Step 2 (bb022e87): C116 (only N9542 left to the pruning search), C113's status, open-items.md, plan.md, and
+  P2's Limitations (one case left, (198,150,50); (341,21,1) settled with a formalized search). No other passage of
+  the paper counted Theorem A's cases.
+- 19:57 Step 3 (9f78a88d, tagged `signed-difference-sets/p2-baseline-5`, local): the tag-time files with the 23 (lists.tsv
+  without N31416, N33765, N33766, N33768; sieve.py and overview.py with Z116-Z118; the two new criteria rows named as
+  the paper names the statements: "Normal form along $P$" for thm:epattern, "Johnson's theorem" for thm:johnsonA).
+  Previewed first in a throwaway repository. size.py, keycheck.py at the tag (1aacd6cf): 3,218 root files, 19,158
+  cases, 0 mismatches.
+- 20:11 Step 4 (1fc9cacd): sentences 1 to 3 in census.tex, tables.tex, method.tex; typology.py skips the modules the
+  root imports (`\openLeanOutside` 23 at the tag, so sentence 4 stands as written); Kovaľ in refs.bib (author, title,
+  Zenodo DOI from Johnson's v1.1 ATTRIBUTION.md; the date 7 October 2026 from R129; no version number known) and the
+  credits row for N28227. The worktree's latexmk failed on another agent's uncommitted edit (`\plainCountsCases`,
+  characters.tex l. 300, undefined until its experiment E39 writes it), so the PDF was built from HEAD plus this
+  step's files in a throwaway repository: 114 pages, no error, one undefined reference (`fig:open`, as before);
+  `build/P2-baseline5.pdf`, changed pages `build/P2-baseline5-changed-pages.pdf`. Its regenerated data equal the
+  worktree's.
+- 20:13 Step 5: the package regenerated from the tag (`F:\WIN_DATA\Documents\Coding\sds-data-v1.0\`).
+- 20:14 Step 6 (76c4857a): the problem README's status and build size, `_papers.md` P2 row.
