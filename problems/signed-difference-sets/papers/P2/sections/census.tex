@@ -11,7 +11,8 @@ matrices.
 Gordon's La Jolla Signed Difference Set Repository~\cite{gordon-db}, which we call \emph{Gordon's table}, records for
 each parameter set $(v,k,\lambda)$ in its range and each abelian group of order $v$ that a signed difference set
 exists, that none exists, or that the question is open. A \emph{case} is a parameter set together with one group,
-given by its invariant factors; all counts here are counts of cases.
+given by its invariant factors; all counts here are counts of cases. From here on, \emph{a set} means a signed
+difference set.
 
 We start from version~1.2 (24 April 2026). It has \tableRows{} cases with $\tableVmin\le v\le\tableVmax$ and
 $\lambda$ between \tableLamMin{} and \tableLamMax; \sourceOpen{} of them are listed as open, \sourceNo{} as having no
@@ -165,7 +166,7 @@ If a prime $p$ divides both $v$ and $n$, no multiplier theorem applies to $G$; C
 nontrivial multiplier of the contraction to $G/U$, $U$ the product of the Sylow subgroups at the primes dividing
 $\gcd(v,n)$, in \openGcdQuotientMult{} of these cases, but the lift to $G$ is not decided. Ma's lemma, the criteria
 built on it and the lines of Section~\ref{sec:family7} need the $p$-part of $n$ to be large against the Sylow
-$p$-subgroup. For $p\parallel n$, the cases that Section~\ref{sec:family5} leaves, Ma's lemma says nothing; for
+$p$-subgroup. For $p\parallel n$, the cases that Section~\ref{sec:family5} leaves, Ma's lemma gives no condition; for
 $p^2\parallel n$ it gives congruences modulo $p$ only, on one chain of cyclic quotients or, if the Sylow $p$-subgroup
 is not cyclic, on many, where the line criteria apply without deciding; for $p^e\parallel n$, $e\ge3$, a computation
 shows that its congruences modulo $p^{\lfloor e/2\rfloor}$ and the conditions built on them have solutions on these
@@ -219,8 +220,8 @@ $\mathbb{Z}_7\times\mathbb{Z}_{49}$ by an argument on all quotients at once; the
 here.
 
 \begin{table}[ht]\footnotesize\setlength{\tabcolsep}{4pt}
-\caption{The \smallestOpenCount{} smallest cases not settled here. Search: E exhaustive, N not exhaustive
-(Appendix~\ref{app:searches}).}\label{tab:smallest}
+\caption{The \smallestOpenCount{} smallest cases not settled here. Search: the labels E and N of
+Section~\ref{sec:conventions}.}\label{tab:smallest}
 \input{build/tab-smallest-open}
 \end{table}
 

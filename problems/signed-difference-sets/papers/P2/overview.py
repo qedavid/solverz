@@ -495,7 +495,7 @@ FAMILIES = (
                  ("Z16", "Z38"), tests=(Test("Marked counts per coset"),)),
                crit("Coset-type weights", "thm:defect", r"Ma's setting; a linear certificate on coset-type weights",
                  ("Z46",), tests=(Test("Coset types on a Ma quotient"),)),
-               crit("Block structure", "thm:block", r"$n = p^{2a}$, $p$ self-conjugate modulo $\exp(G/U)$; rules B, M, Z",
+               crit("Block structure", "thm:block", r"$n = p^{2a}$, $p$ self-conjugate modulo $\exp(G/U)$; Props.~\ref{prop:blockB}--\ref{prop:blockZ}",
                  ("Z65",)),
                crit("Even coset sums", "thm:rulee", r"a quotient $\mathbb{Z}_4\times\mathbb{Z}_8\times V$, $|V|$ odd, $4\mid n$",
                  ("Z68",), tests=(Test("Rule E"),)),
