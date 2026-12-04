@@ -27,6 +27,12 @@ Files here:
   figures.py and census.py move them from the open count to the cases decided elsewhere.
 - `literature.tsv` (id, year, source): sets in print before every repository: Feng, Momihara and Xiang 2016 (Table 1
   and Section 4.3; `drafts/source-check.md` X1 to X4). census.py takes the year as the first public record.
+- `compiled.tsv` (id, key, source, review, how): the cases whose formal proof in another source was compiled here, the
+  census sub-class 'formal proof elsewhere, compiled here' (the user, 2026-12-02 and 2026-12-03): Johnson's 70 Lean
+  theorems (R131 and its addendum: his package built in his environment, each bridged to our `HasSDS` in Lean) and
+  4ndrxxs' 21 rows (R130: built in their environment; the last step to our `HasSDS` by reading, R130 F5). census.py
+  counts them among the open cases whose best claim is Lean (`\openClaimLeanCompiled`), writes the source and review
+  into `data/cases.tsv` (`compiled_here`), and checks each against its source's Lean claim.
 - `open.tsv` (id, key): the cases open after the sieve's flow, written by sieve.py; the open-case scripts
   (data/open/, opencases.py) read it.
 

@@ -6,7 +6,8 @@ data/cases.tsv (one row per case of Gordon's table). latexmk runs it after sieve
 Inputs: the derived source tables of data/census/ (SOURCES.md), the reviews' committed TSVs (R118, R119, R121), and
 data/existence/first_public.tsv as it is when this runs (the first public record of each of our sets), and two small
 committed files for what Section 9 names case by case: data/census/lists.tsv (the cases of C112, of Johnson's Theorem A,
-the open twins) and data/census/constants.tsv (counts taken from a review or a claim, each with its source)."""
+the open twins) and data/census/constants.tsv (counts taken from a review or a claim, each with its source); and
+data/census/compiled.tsv, the cases whose formal proof elsewhere was compiled here (R130, R131)."""
 import csv
 import importlib.util
 import io
@@ -48,6 +49,7 @@ TYPOLOGY_TSV = HERE / "data" / "open" / "typology.tsv"
 SEARCHES_TSV = HERE / "data" / "open" / "searches.tsv"
 LISTS_TSV = CENSUS / "lists.tsv"  # list, id, source: the open cases Section 9 names (C112, Theorem A, the twins)
 CONSTANTS_TSV = CENSUS / "constants.tsv"  # name, value, source: counts from a review or a claim, not recomputed here
+COMPILED_TSV = CENSUS / "compiled.tsv"  # id, key, source, review, how: another source's Lean proof, compiled here
 CASES_TSV = HERE / "data" / "cases.tsv"
 LITERATURE_TSV = HERE / "data" / "census" / "literature.tsv"  # sets in print before every repository (id, year, source)
 SMALLEST_TEX = nb.BUILD / "tab-smallest-open.tex"
@@ -437,6 +439,18 @@ def main() -> None:
         return min(evs, key=EVIDENCE.index) if evs else None
     best_now = Counter(best(k) for _, k in open_now)
     out += [m(f"openClaim{EV_MACRO[e]}", f(best_now[e])) for e in EVIDENCE]
+    # the sub-class of the Lean class: formal proof elsewhere, compiled here (R130, R131)
+    compiled = {r["id"]: r for r in read_tsv(COMPILED_TSV)}
+    for i, r in compiled.items():
+        assert by_id[i]["key"] == r["key"] and claims[r["source"]].get(r["key"], Claim(OPEN, "")).evidence == Ev.LEAN, i
+        assert i in open_before or by_id[i]["solution"], f"{i}: compiled here, but neither open here nor ours"
+    lean_now = [i for i, k in open_now if best(k) == Ev.LEAN]
+    out += [m("openClaimLeanCompiled", f(sum(i in compiled for i in lean_now))),
+            m("openClaimLeanNotCompiled", f(sum(i not in compiled for i in lean_now))),
+            m("compiledCases", f(len(compiled))),
+            m("compiledOurs", f(sum(bool(by_id[i]["solution"]) for i in compiled)))]
+    out += [m(f"{STATE[s]}OpenLeanCompiled", f(sum(compiled[i]["source"] == s for i in lean_now if i in compiled)))
+            for s in (Src.JOHNSON, Src.FOURNDRXXS)]
     union = sorted(((i, k) for i, k in open_now if best(k) is None), key=lambda t: size_order(t[1]))
     out += [m("unionOpen", f(len(union))),
             m("unionOpenTriples", f(len({parse(k)[:3] for _, k in union}))),
@@ -584,13 +598,13 @@ def main() -> None:
             kept.append(line)
     CENSUS_TEX.write_text("".join(kept), encoding="utf-8", newline="\n")
     certified_lean = {r["id"]: r["lean"] for r in read_tsv(nb.JOHNSON_CERTIFIED)}
-    write_cases(rows, claims, first, gordon, {r["id"]: r for r in sieved}, certified_lean)
+    write_cases(rows, claims, first, gordon, {r["id"]: r for r in sieved}, certified_lean, compiled)
 
 
-def write_cases(rows, claims, first, gordon, sieved, certified_lean) -> None:
+def write_cases(rows, claims, first, gordon, sieved, certified_lean, compiled) -> None:
     """data/cases.tsv (D8): one row per case of Gordon's table, in our id order."""
     cols = ["id", "key", "gordon_v1.2", "gordon_v2.0", "status", "lean", "solution", "sieve_family", "sieve_criterion",
-            "first_public", "first_public_date", "claims"]
+            "first_public", "first_public_date", "claims", "compiled_here"]
     lines = ["\t".join(cols)]
     for r in rows:
         s = sieved.get(r["id"])
@@ -600,7 +614,8 @@ def write_cases(rows, claims, first, gordon, sieved, certified_lean) -> None:
                       for src in OTHERS if r["key"] in claims[src])
         lines.append("\t".join([r["id"], r["key"], r["source"].split("@")[0], gordon[r["key"]]["status"], status, lean,
             r["solution"], s["family"] if s else "",
-            s["criterion"] if s else "", fp.src if fp else "", fp.date if fp and fp.src != Src.PAPER else "", cl]))
+            s["criterion"] if s else "", fp.src if fp else "", fp.date if fp and fp.src != Src.PAPER else "", cl,
+            f"{compiled[r['id']]['source']}:{compiled[r['id']]['review']}" if r["id"] in compiled else ""]))
     CASES_TSV.write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
 
 
