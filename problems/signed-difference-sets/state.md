@@ -6,7 +6,10 @@ Until 2026-12-04 this file also held the history since 2026-11-09; it is in git:
 `git show 017c771c:problems/signed-difference-sets/state.md`.
 **Next step.** Phase A: round 2 of the clean pass, the two checks, round 3 (the stale records), the new baseline,
 the v1.0 data release; then the audit's wave 1 (`papers/P2/drafts/audit-plan.md`).
-**Running.** Nothing (2026-12-04 19:40). Finished this evening: the baseline agent (Z111-Z115, the census class
+**Running** (since about 19:45): the baseline agent, resumed (the 23 approved Solutions, C116 with only N9542 left,
+the tag `signed-difference-sets/p2-baseline-5`, the baseline's sentences, N28227's credit, the v1.0 package at the tag);
+refuter R137 on N36257's row (`reviews/R137.md`); the row-2.1 agent (experiments first, edits after the tag).
+Finished this evening: the baseline agent (Z111-Z115, the census class
 "compiled here", the root with 107 more modules, three root builds `--wfail`, axioms clean, 24 candidates in
 `papers/P2/drafts/baseline-candidates.md`, the previewed numbers, the tag patch `scratch/baseline5/tagtime/`, the
 v1.0 package draft in `F:\WIN_DATA\Documents\Coding\sds-data-v1.0\`; log `papers/P2/drafts/baseline-log.md`);
@@ -18,8 +21,7 @@ R114, R133 to R136 stay here and are cited from there.
 **Main.** Everything is merged into main (2026-12-04, ef1a05f5); nothing pushed.
 
 ## Needs the user
-- The 24 candidate Solutions in `papers/P2/drafts/baseline-candidates.md`, before the baseline tag.
-- Round 2's open questions (rows 2.1, 1.20 McFarland and Panasenko-Shalaginov, 1.15's generator code, five judgment calls).
+- N36257 as a Solution, after R137.
 - The v1.0 data package (once drafted): check it, publish it, send Gordon the link.
 - The round-2 changed pages: `F:\WIN_DATA\Desktop\P2-round2-changed-pages.pdf`.
 - The 27 sources and the two model papers (`F:\WIN_DATA\Desktop\P2-sources-to-fetch.txt`).
