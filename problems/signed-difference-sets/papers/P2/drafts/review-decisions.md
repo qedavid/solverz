@@ -129,3 +129,14 @@ with the user's read, refuter, release.
   (3) (field descent at p = 2 needs 8 | d) and (5) (p^b <= 2c is attained) written; (2) was false (E40 excludes 4
   open cases on Z9 x Z3: N8521, N23592, N33274, N33715, by computation only) and (4) out of date: both dropped.
   The 4 cases go on the later list (Lean rows and a refuter, then Solutions in a later version).
+
+## Decisions on the audit's wave 1 (2026-12-04 night)
+
+- The clear fixes of R138, R139, R141, R142 and R140 are applied by one agent, checked by the researcher; the
+  changed pages go to the user.
+- The four statements printed more generally than Lean (Thm 7.10's strong form, three Section 4 results with a
+  certificate hypothesis, Cor 7.2's parity clause, Thm 8.9's primitive-root data): closed in Lean (an agent).
+- N29069 and Proposition 3.6(b) (R140 U1): a refuter checks the argument with Arasu-Jungnickel-Ma-Pott first (R144);
+  if it survives, part (b), an AJMP Result with a dagger, and N29069 to "settled by published work".
+- Arasu-Xiang 1995 credited "as quoted in Arasu-Seberry, Thm. 12" (on the fetch list); Proposition 9.10 stays,
+  with a sentence that its only instance is (243,121,40) by AJMP Thm 1.1.
