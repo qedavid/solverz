@@ -120,3 +120,6 @@ with the user's read, refuter, release.
 - Round 2, question 4: Panasenko-Shalaginov's journal version goes on the user's fetch list; arXiv until then.
 - Round 2, question 5: keep overview.py's reading of E27/E28 (the "14 runs" from data) and the agent's five
   judgment calls (s >= 0; the period d; 10.5's computation named; the date form; the table note's method names).
+- The baseline's candidate Solutions (2026-12-04 evening): the user approves 23 of the 24 in
+  `drafts/baseline-candidates.md` (14 by C90, 7 by C55, 2 by C54); N36257 (C41) after a short refuter check of
+  its row, then to the user again. The tag waits only for the 23.
