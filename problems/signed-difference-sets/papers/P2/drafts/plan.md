@@ -14,7 +14,7 @@ Status: `[ ]` open · `[~]` running · `[x]` done (with the commit).
 
 ## Phase A: fix
 1. [x] Round 2 of the clean pass (done 18:45, `drafts/round2-log.md`; pages to the user; row 2.3 waits for the sources; row 2.1
-   by an agent since 19:50 after re-deriving its counts; 1.21 folded into the audit's O4): the text fixes of `drafts/audit/README.md` §1 (1.1 to 1.23) and the decided
+   done (clauses 1, 3, 5 written; 2 and 4 dropped; `drafts/row21-log.md`); 1.21 folded into the audit's O4): the text fixes of `drafts/audit/README.md` §1 (1.1 to 1.23) and the decided
    content of §2 not yet written, applied by an agent and checked by the researcher; the researcher's line-by-line
    read of Appendices B and C (1.21). Then the changed pages to **you**.
 2. [x] The two checks (2026-12-04, d909b2bb, c5944ed6): `rem:ramified` is formalized (`General.pow_mul_pow_dvd_cross_ram`,
@@ -30,8 +30,8 @@ Status: `[ ]` open · `[~]` running · `[x]` done (with the commit).
    sets in Section 10.6), which remove a dagger and a "not formalized".
 
 ## Phase B: audit, wave 1 (`drafts/audit-plan.md`)
-6. [~] Started 20:41 (the user's go): F2 Sec 7 (R138), F5 Sec 9 (R139), O1 Sec 2+3 (R140). Waiting for row 2.1:
-   F1 Sec 4, F3 Sec 8, F4 Sec 5+6, F6 and F7 App A. Was: F1 Sec 4, F2 Sec 7, F3 Sec 8, F4 Sec 5+6, F5 Sec 9, F6 and F7 App A (Fable, in this order, two at once);
+6. [~] Started 20:41 (the user's go): F2 Sec 7 (R138, done), F5 Sec 9 (R139), O1 Sec 2+3 (R140); F1 Sec 4 (R141,
+   since 20:58). Next: F3 Sec 8, F4 Sec 5+6, F6 and F7 App A. The follow-up tag p2-baseline-6 (Z119, row 2.1) since 20:58. Was: F1 Sec 4, F2 Sec 7, F3 Sec 8, F4 Sec 5+6, F5 Sec 9, F6 and F7 App A (Fable, in this order, two at once);
    O1 Sec 2+3 (Opus xhigh). Each a Review from R137, ranked findings, edits nothing.
 7. [ ] The findings with **you**, part by part; the researcher applies what is agreed.
 
