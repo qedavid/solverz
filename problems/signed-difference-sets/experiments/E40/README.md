@@ -21,9 +21,10 @@ then the same with `run` · **Commit.** this folder; `solver/src/bin/x_tomo_cyc.
 settled at the paper's baseline with such a quotient was run.
 **Limits per pair.** One process, one thread, 60 s, 2·10⁶ nodes per list of contractions to Z_(p^l), 10⁵ vectors kept per
 level; a pair starts only with 6 GB RAM free. A pair that hits a limit is TIMEOUT or CUT: undecided, not a kill.
-**Validated.** Pending (stated before the run): no KILL on the 317 pairs of the cases with a set; the 38 reference pairs
-(settled cases with a quotient Z_p² or Z_(p²) × Z_p, killed by the same binary on 2026-11-10: 17 at l = 1, 21 at l = 2)
-killed again at the same level.
+**Validated.** (2026-12-04, before the run; `validate-exists.tsv`, `validate-e8kill.tsv`) No KILL on the 317 pairs of
+the cases with a set: 209 FOUND, 108 stopped at a limit (CUT at l = 1: 4, l = 2: 42, l = 3: 1, l = 4: 61), no TIMEOUT,
+no ERROR. The 38 reference pairs (settled cases with a quotient Z_p² or Z_(p²) × Z_p, killed by the same binary on
+2026-11-10) are killed again at the same level: 17 at l = 1, 21 at l = 2.
 **Machine, Runtime.** Ryzen 7 3700X, 4 processes at a time (beside E39's 8 threads), below-normal priority.
 **Checked.** No Review.
 

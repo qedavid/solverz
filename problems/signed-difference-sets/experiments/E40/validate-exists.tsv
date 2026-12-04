@@ -1,0 +1,318 @@
+id	p	a	verdict	level	seconds	levels
+N62	3	2	FOUND		0.3	3,9]) p=3 a=2 s=6 [l1:U=2,V=6,nodes=72,int=135,valid=45 l2:U=45,V=54,nodes=5832,int=1458,valid=342
+N68	3	2	FOUND		0.3	3,9]) p=3 a=2 s=12 [l1:U=2,V=6,nodes=72,int=135,valid=44 l2:U=44,V=45,nodes=3825,int=648,valid=216
+N74	3	2	FOUND		0.3	3,9]) p=3 a=2 s=15 [l1:U=2,V=6,nodes=72,int=135,valid=37 l2:U=37,V=36,nodes=2304,int=324,valid=108
+N128	2	2	FOUND		0.3	2,2,2,4]) p=2 a=2 s=12 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=15
+N129	2	3	FOUND		0.3	2,2,8]) p=2 a=3 s=12 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=15 l3:U=15,V=56,nodes=106,int=400,valid=129
+N130	2	2	FOUND		0.2	2,4,4]) p=2 a=2 s=12 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=15
+N131	2	4	CUT	4	2.1	2,16]) p=2 a=4 s=12 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=15 l3:U=15,V=56,nodes=106,int=400,valid=129
+N132	2	3	FOUND		0.2	4,8]) p=2 a=3 s=12 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=15 l3:U=15,V=56,nodes=106,int=400,valid=129
+N137	2	2	FOUND		0.2	2,4,4]) p=2 a=2 s=20 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=8
+N139	2	3	FOUND		0.2	4,8]) p=2 a=3 s=20 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=8 l3:U=8,V=32,nodes=28,int=124,valid=19
+N320	2	2	FOUND		0.2	2,2,12]) p=2 a=2 s=20 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N322	2	2	FOUND		0.2	4,12]) p=2 a=2 s=20 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N330	2	2	FOUND		0.2	2,2,12]) p=2 a=2 s=28 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=15
+N332	2	2	FOUND		0.2	4,12]) p=2 a=2 s=28 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=15
+N449	3	2	FOUND		0.4	3,18]) p=3 a=2 s=12 [l1:U=2,V=6,nodes=72,int=135,valid=45 l2:U=45,V=54,nodes=5832,int=1458,valid=342
+N659	2	2	FOUND		0.2	2,2,2,2,4]) p=2 a=2 s=12 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N660	2	3	FOUND		0.3	2,2,2,8]) p=2 a=3 s=12 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=512,valid=256
+N661	2	2	FOUND		0.2	2,2,4,4]) p=2 a=2 s=12 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N662	2	4	CUT	4	2.0	2,2,16]) p=2 a=4 s=12 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=512,valid=256
+N663	2	3	FOUND		0.3	2,4,8]) p=2 a=3 s=12 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=512,valid=256
+N665	2	2	FOUND		0.3	4,4,4]) p=2 a=2 s=12 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N666	2	4	CUT	4	1.9	4,16]) p=2 a=4 s=12 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=512,valid=256
+N667	2	3	FOUND		0.3	8,8]) p=2 a=3 s=12 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=512,valid=256
+N670	2	2	FOUND		0.2	2,2,2,2,4]) p=2 a=2 s=20 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N671	2	3	FOUND		0.2	2,2,2,8]) p=2 a=3 s=20 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=512,valid=248
+N672	2	2	FOUND		0.2	2,2,4,4]) p=2 a=2 s=20 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N673	2	4	CUT	4	1.8	2,2,16]) p=2 a=4 s=20 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=512,valid=248
+N674	2	3	FOUND		0.2	2,4,8]) p=2 a=3 s=20 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=512,valid=248
+N676	2	2	FOUND		0.2	4,4,4]) p=2 a=2 s=20 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N677	2	4	CUT	4	1.9	4,16]) p=2 a=4 s=20 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=512,valid=248
+N678	2	3	FOUND		0.2	8,8]) p=2 a=3 s=20 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=512,valid=248
+N733	2	3	FOUND		0.2	8,8]) p=2 a=3 s=26 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=16,valid=8 l3:U=8,V=96,nodes=96,int=360,valid=129
+N736	2	2	FOUND		0.2	2,2,2,2,4]) p=2 a=2 s=44 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=15
+N737	2	3	FOUND		0.2	2,2,2,8]) p=2 a=3 s=44 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=15 l3:U=15,V=56,nodes=106,int=400,valid=130
+N738	2	2	FOUND		0.2	2,2,4,4]) p=2 a=2 s=44 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=15
+N740	2	3	FOUND		0.2	2,4,8]) p=2 a=3 s=44 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=15 l3:U=15,V=56,nodes=106,int=400,valid=130
+N742	2	2	FOUND		0.2	4,4,4]) p=2 a=2 s=44 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=15
+N743	2	4	CUT	4	1.8	4,16]) p=2 a=4 s=44 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=15 l3:U=15,V=56,nodes=106,int=400,valid=130
+N744	2	3	FOUND		0.3	8,8]) p=2 a=3 s=44 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=15 l3:U=15,V=56,nodes=106,int=400,valid=130
+N934	2	2	FOUND		0.2	6,12]) p=2 a=2 s=18 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=16,valid=8
+N940	2	2	FOUND		0.2	6,12]) p=2 a=2 s=30 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=16,valid=8
+N1190	2	2	FOUND		0.2	4,20]) p=2 a=2 s=34 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=16,valid=8
+N1788	2	4	CUT	4	2.3	2,48]) p=2 a=4 s=42 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=16,valid=8 l3:U=8,V=96,nodes=96,int=360,valid=172
+N1834	2	2	FOUND		0.2	2,2,2,12]) p=2 a=2 s=40 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N1836	2	2	FOUND		0.2	2,4,12]) p=2 a=2 s=40 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N3010	2	2	FOUND		0.2	2,60]) p=2 a=2 s=32 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N3243	5	2	CUT	2	4.0	5,25]) p=5 a=2 s=20 [l1:U=2,V=10,nodes=20000,int=21875,valid=4375
+N3315	5	2	CUT	2	3.3	5,25]) p=5 a=2 s=95 [l1:U=2,V=10,nodes=20000,int=21875,valid=985
+N3540	2	2	FOUND		0.2	2,2,2,2,2,4]) p=2 a=2 s=24 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N3541	2	3	FOUND		0.3	2,2,2,2,8]) p=2 a=3 s=24 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=511
+N3542	2	2	FOUND		0.2	2,2,2,4,4]) p=2 a=2 s=24 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N3543	2	4	CUT	4	2.6	2,2,2,16]) p=2 a=4 s=24 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=511
+N3544	2	3	FOUND		0.3	2,2,4,8]) p=2 a=3 s=24 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=511
+N3545	2	5	CUT	4	2.6	2,2,32]) p=2 a=5 s=24 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=511
+N3546	2	2	FOUND		0.2	2,4,4,4]) p=2 a=2 s=24 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N3547	2	4	CUT	4	2.6	2,4,16]) p=2 a=4 s=24 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=511
+N3548	2	3	FOUND		0.3	2,8,8]) p=2 a=3 s=24 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=511
+N3550	2	3	FOUND		0.3	4,4,8]) p=2 a=3 s=24 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=511
+N3551	2	5	CUT	4	2.7	4,32]) p=2 a=5 s=24 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=511
+N3552	2	4	CUT	4	2.7	8,16]) p=2 a=4 s=24 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=511
+N3615	2	2	FOUND		0.2	2,2,2,2,2,4]) p=2 a=2 s=40 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N3616	2	3	FOUND		0.3	2,2,2,2,8]) p=2 a=3 s=40 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=504
+N3617	2	2	FOUND		0.2	2,2,2,4,4]) p=2 a=2 s=40 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N3618	2	4	CUT	4	3.2	2,2,2,16]) p=2 a=4 s=40 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=504
+N3619	2	3	FOUND		0.3	2,2,4,8]) p=2 a=3 s=40 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=504
+N3621	2	2	FOUND		0.2	2,4,4,4]) p=2 a=2 s=40 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N3622	2	4	CUT	4	3.1	2,4,16]) p=2 a=4 s=40 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=504
+N3623	2	3	FOUND		0.3	2,8,8]) p=2 a=3 s=40 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=504
+N3625	2	3	FOUND		0.3	4,4,8]) p=2 a=3 s=40 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=504
+N3627	2	4	CUT	4	3.2	8,16]) p=2 a=4 s=40 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=504
+N3675	2	2	FOUND		0.2	2,2,2,2,2,4]) p=2 a=2 s=56 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N3676	2	3	FOUND		0.3	2,2,2,2,8]) p=2 a=3 s=56 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=471
+N3677	2	2	FOUND		0.2	2,2,2,4,4]) p=2 a=2 s=56 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N3678	2	4	CUT	4	2.7	2,2,2,16]) p=2 a=4 s=56 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=471
+N3679	2	3	FOUND		0.3	2,2,4,8]) p=2 a=3 s=56 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=471
+N3681	2	2	FOUND		0.2	2,4,4,4]) p=2 a=2 s=56 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N3682	2	4	CUT	4	2.6	2,4,16]) p=2 a=4 s=56 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=471
+N3683	2	3	FOUND		0.3	2,8,8]) p=2 a=3 s=56 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=471
+N3685	2	3	FOUND		0.3	4,4,8]) p=2 a=3 s=56 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=471
+N3687	2	4	CUT	4	3.4	8,16]) p=2 a=4 s=56 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=471
+N3705	2	2	FOUND		0.2	2,2,2,2,2,4]) p=2 a=2 s=72 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N3706	2	3	FOUND		0.3	2,2,2,2,8]) p=2 a=3 s=72 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=352
+N3707	2	2	FOUND		0.2	2,2,2,4,4]) p=2 a=2 s=72 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N3708	2	4	CUT	4	4.7	2,2,2,16]) p=2 a=4 s=72 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=352
+N3709	2	3	FOUND		0.3	2,2,4,8]) p=2 a=3 s=72 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=352
+N3711	2	2	FOUND		0.2	2,4,4,4]) p=2 a=2 s=72 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N3712	2	4	CUT	4	4.2	2,4,16]) p=2 a=4 s=72 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=352
+N3713	2	3	FOUND		0.3	2,8,8]) p=2 a=3 s=72 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=352
+N3715	2	3	FOUND		0.5	4,4,8]) p=2 a=3 s=72 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=352
+N4671	2	2	FOUND		1.0	2,6,12]) p=2 a=2 s=18 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=16,valid=8
+N4675	2	3	FOUND		0.6	6,24]) p=2 a=3 s=18 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=16,valid=8 l3:U=8,V=96,nodes=96,int=216,valid=108
+N4676	2	2	FOUND		0.7	12,12]) p=2 a=2 s=18 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=16,valid=8
+N4681	2	2	FOUND		0.3	2,6,12]) p=2 a=2 s=30 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=16,valid=8
+N5885	2	4	CUT	4	4.1	2,80]) p=2 a=4 s=26 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=16,valid=8 l3:U=8,V=96,nodes=96,int=360,valid=180
+N5952	2	2	FOUND		0.4	2,2,2,20]) p=2 a=2 s=72 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N5954	2	2	FOUND		0.4	2,4,20]) p=2 a=2 s=72 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N5973	2	2	FOUND		0.5	2,2,2,20]) p=2 a=2 s=88 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N5975	2	2	FOUND		0.3	2,4,20]) p=2 a=2 s=88 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N6159	3	2	CUT	2	17.3	3,3,18]) p=3 a=2 s=27 [l1:U=2,V=6,nodes=72,int=432,valid=144 l2:U=144,V=108,nodes=43176,int=304765,valid=0
+N6161	3	2	CUT	2	16.1	9,18]) p=3 a=2 s=27 [l1:U=2,V=6,nodes=72,int=432,valid=144 l2:U=144,V=108,nodes=43176,int=304765,valid=0
+N6164	3	2	FOUND		13.7	3,3,18]) p=3 a=2 s=45 [l1:U=2,V=6,nodes=72,int=432,valid=144 l2:U=144,V=108,nodes=46656,int=262440,valid=80867
+N6166	3	2	FOUND		12.3	9,18]) p=3 a=2 s=45 [l1:U=2,V=6,nodes=72,int=432,valid=144 l2:U=144,V=108,nodes=46656,int=262440,valid=80867
+N6169	3	2	CUT	2	1.2	3,3,18]) p=3 a=2 s=63 [l1:U=2,V=6,nodes=72,int=432,valid=144
+N6171	3	2	CUT	2	1.1	9,18]) p=3 a=2 s=63 [l1:U=2,V=6,nodes=72,int=432,valid=144
+N6191	3	2	CUT	2	1.3	9,18]) p=3 a=2 s=81 [l1:U=2,V=6,nodes=72,int=432,valid=144
+N6626	2	2	FOUND		0.3	2,84]) p=2 a=2 s=64 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N8741	2	2	FOUND		0.3	2,2,2,2,12]) p=2 a=2 s=40 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N8742	2	3	FOUND		0.3	2,2,2,24]) p=2 a=3 s=40 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N8743	2	2	FOUND		0.2	2,2,4,12]) p=2 a=2 s=40 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N8745	2	3	FOUND		0.3	2,4,24]) p=2 a=3 s=40 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N8747	2	2	FOUND		0.2	4,4,12]) p=2 a=2 s=40 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N8749	2	3	FOUND		0.5	8,24]) p=2 a=3 s=40 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N8785	2	2	FOUND		0.3	2,2,2,2,12]) p=2 a=2 s=56 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N8786	2	3	FOUND		0.5	2,2,2,24]) p=2 a=3 s=56 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N8787	2	2	FOUND		0.3	2,2,4,12]) p=2 a=2 s=56 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N8789	2	3	FOUND		0.5	2,4,24]) p=2 a=3 s=56 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N8791	2	2	FOUND		0.3	4,4,12]) p=2 a=2 s=56 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N8793	2	3	FOUND		0.3	8,24]) p=2 a=3 s=56 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N8807	2	2	FOUND		0.3	2,2,2,2,12]) p=2 a=2 s=88 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N8808	2	3	FOUND		0.5	2,2,2,24]) p=2 a=3 s=88 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=511
+N8809	2	2	FOUND		0.3	2,2,4,12]) p=2 a=2 s=88 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N8811	2	3	FOUND		0.5	2,4,24]) p=2 a=3 s=88 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=511
+N8813	2	2	FOUND		0.2	4,4,12]) p=2 a=2 s=88 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N8815	2	3	FOUND		0.5	8,24]) p=2 a=3 s=88 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=511
+N8840	2	2	FOUND		0.3	2,2,2,2,12]) p=2 a=2 s=104 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N8841	2	3	FOUND		0.7	2,2,2,24]) p=2 a=3 s=104 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=504
+N8842	2	2	FOUND		0.3	2,2,4,12]) p=2 a=2 s=104 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N8844	2	3	FOUND		0.8	2,4,24]) p=2 a=3 s=104 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=504
+N8846	2	2	FOUND		0.3	4,4,12]) p=2 a=2 s=104 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N8848	2	3	FOUND		0.7	8,24]) p=2 a=3 s=104 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=504
+N9051	2	2	FOUND		0.3	2,2,4,12]) p=2 a=2 s=152 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=15
+N11304	2	2	FOUND		0.3	3,6,12]) p=2 a=2 s=63 [l1:U=1,V=2,nodes=2,int=2,valid=1 l2:U=1,V=4,nodes=2,int=2,valid=1
+N11305	3	2	CUT	2	1.5	3,72]) p=3 a=2 s=63 [l1:U=2,V=6,nodes=72,int=432,valid=144
+N11331	2	2	FOUND		0.2	3,6,12]) p=2 a=2 s=81 [l1:U=1,V=2,nodes=2,int=2,valid=1 l2:U=1,V=4,nodes=2,int=2,valid=1
+N11332	3	2	CUT	2	1.6	3,72]) p=3 a=2 s=81 [l1:U=2,V=6,nodes=72,int=432,valid=144
+N12197	2	2	FOUND		0.2	2,2,2,28]) p=2 a=2 s=104 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N12198	2	3	FOUND		0.5	2,2,56]) p=2 a=3 s=104 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N12199	2	2	FOUND		0.4	2,4,28]) p=2 a=2 s=104 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N12218	2	2	FOUND		0.2	2,2,2,28]) p=2 a=2 s=120 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N12220	2	2	FOUND		0.2	2,4,28]) p=2 a=2 s=120 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N14472	3	2	FOUND		11.3	3,3,3,9]) p=3 a=2 s=18 [l1:U=2,V=6,nodes=72,int=432,valid=144 l2:U=144,V=108,nodes=46656,int=262440,valid=87480
+N14474	3	2	FOUND		11.2	3,9,9]) p=3 a=2 s=18 [l1:U=2,V=6,nodes=72,int=432,valid=144 l2:U=144,V=108,nodes=46656,int=262440,valid=87480
+N14476	3	3	CUT	3	16.1	9,27]) p=3 a=3 s=18 [l1:U=2,V=6,nodes=72,int=432,valid=144 l2:U=144,V=108,nodes=46656,int=262440,valid=87480
+N14521	3	2	CUT	2	1.3	3,3,3,9]) p=3 a=2 s=72 [l1:U=2,V=6,nodes=72,int=432,valid=144
+N14522	3	3	CUT	2	1.3	3,3,27]) p=3 a=3 s=72 [l1:U=2,V=6,nodes=72,int=432,valid=144
+N14523	3	2	CUT	2	1.5	3,9,9]) p=3 a=2 s=72 [l1:U=2,V=6,nodes=72,int=432,valid=144
+N14556	3	2	CUT	2	1.1	3,3,3,9]) p=3 a=2 s=90 [l1:U=2,V=6,nodes=72,int=432,valid=144
+N14557	3	3	CUT	2	1.3	3,3,27]) p=3 a=3 s=90 [l1:U=2,V=6,nodes=72,int=432,valid=144
+N14558	3	2	CUT	2	1.2	3,9,9]) p=3 a=2 s=90 [l1:U=2,V=6,nodes=72,int=432,valid=144
+N14598	3	2	CUT	2	1.2	3,3,3,9]) p=3 a=2 s=99 [l1:U=2,V=6,nodes=72,int=432,valid=144
+N14599	3	3	CUT	2	1.2	3,3,27]) p=3 a=3 s=99 [l1:U=2,V=6,nodes=72,int=432,valid=144
+N14600	3	2	CUT	2	1.2	3,9,9]) p=3 a=2 s=99 [l1:U=2,V=6,nodes=72,int=432,valid=144
+N14602	3	3	CUT	2	1.2	9,27]) p=3 a=3 s=99 [l1:U=2,V=6,nodes=72,int=432,valid=144
+N14829	3	2	CUT	2	1.5	3,3,3,9]) p=3 a=2 s=153 [l1:U=2,V=6,nodes=72,int=432,valid=144
+N16762	2	2	FOUND		0.2	2,2,2,2,2,2,4]) p=2 a=2 s=24 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N16763	2	3	FOUND		0.2	2,2,2,2,2,8]) p=2 a=3 s=24 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16764	2	2	FOUND		0.2	2,2,2,2,4,4]) p=2 a=2 s=24 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N16765	2	4	CUT	4	2.8	2,2,2,2,16]) p=2 a=4 s=24 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16766	2	3	FOUND		0.3	2,2,2,4,8]) p=2 a=3 s=24 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16767	2	5	CUT	4	3.2	2,2,2,32]) p=2 a=5 s=24 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16768	2	2	FOUND		0.2	2,2,4,4,4]) p=2 a=2 s=24 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N16769	2	4	CUT	4	2.9	2,2,4,16]) p=2 a=4 s=24 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16770	2	3	FOUND		0.3	2,2,8,8]) p=2 a=3 s=24 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16772	2	3	FOUND		0.4	2,4,4,8]) p=2 a=3 s=24 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16773	2	5	CUT	4	2.9	2,4,32]) p=2 a=5 s=24 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16774	2	4	CUT	4	2.8	2,8,16]) p=2 a=4 s=24 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16776	2	2	FOUND		0.2	4,4,4,4]) p=2 a=2 s=24 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N16777	2	4	CUT	4	2.8	4,4,16]) p=2 a=4 s=24 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16778	2	3	FOUND		0.3	4,8,8]) p=2 a=3 s=24 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16780	2	5	CUT	4	2.8	8,32]) p=2 a=5 s=24 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16781	2	4	CUT	4	2.8	16,16]) p=2 a=4 s=24 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16806	2	2	FOUND		0.2	2,2,2,2,2,2,4]) p=2 a=2 s=40 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N16807	2	3	FOUND		0.4	2,2,2,2,2,8]) p=2 a=3 s=40 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16808	2	2	FOUND		0.2	2,2,2,2,4,4]) p=2 a=2 s=40 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N16809	2	4	CUT	4	3.2	2,2,2,2,16]) p=2 a=4 s=40 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16810	2	3	FOUND		0.3	2,2,2,4,8]) p=2 a=3 s=40 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16812	2	2	FOUND		0.2	2,2,4,4,4]) p=2 a=2 s=40 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N16813	2	4	CUT	4	3.2	2,2,4,16]) p=2 a=4 s=40 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16814	2	3	FOUND		0.3	2,2,8,8]) p=2 a=3 s=40 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16816	2	3	FOUND		0.3	2,4,4,8]) p=2 a=3 s=40 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16818	2	4	CUT	4	3.1	2,8,16]) p=2 a=4 s=40 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16820	2	2	FOUND		0.2	4,4,4,4]) p=2 a=2 s=40 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N16821	2	4	CUT	4	3.3	4,4,16]) p=2 a=4 s=40 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16822	2	3	FOUND		0.3	4,8,8]) p=2 a=3 s=40 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16824	2	5	CUT	4	3.3	8,32]) p=2 a=5 s=40 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16825	2	4	CUT	4	3.2	16,16]) p=2 a=4 s=40 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16850	2	2	FOUND		0.2	2,2,2,2,2,2,4]) p=2 a=2 s=56 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N16851	2	3	FOUND		0.4	2,2,2,2,2,8]) p=2 a=3 s=56 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16852	2	2	FOUND		0.2	2,2,2,2,4,4]) p=2 a=2 s=56 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N16853	2	4	CUT	4	2.8	2,2,2,2,16]) p=2 a=4 s=56 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16854	2	3	FOUND		0.3	2,2,2,4,8]) p=2 a=3 s=56 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16856	2	2	FOUND		0.2	2,2,4,4,4]) p=2 a=2 s=56 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N16857	2	4	CUT	4	2.9	2,2,4,16]) p=2 a=4 s=56 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16858	2	3	FOUND		0.3	2,2,8,8]) p=2 a=3 s=56 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16860	2	3	FOUND		0.4	2,4,4,8]) p=2 a=3 s=56 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16862	2	4	CUT	4	2.9	2,8,16]) p=2 a=4 s=56 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16864	2	2	FOUND		0.3	4,4,4,4]) p=2 a=2 s=56 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N16865	2	4	CUT	4	2.8	4,4,16]) p=2 a=4 s=56 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16866	2	3	FOUND		0.3	4,8,8]) p=2 a=3 s=56 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16868	2	5	CUT	4	2.6	8,32]) p=2 a=5 s=56 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16869	2	4	CUT	4	2.7	16,16]) p=2 a=4 s=56 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16872	2	2	FOUND		0.2	2,2,2,2,2,2,4]) p=2 a=2 s=72 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N16873	2	3	FOUND		0.3	2,2,2,2,2,8]) p=2 a=3 s=72 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16874	2	2	FOUND		0.2	2,2,2,2,4,4]) p=2 a=2 s=72 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N16875	2	4	CUT	4	2.9	2,2,2,2,16]) p=2 a=4 s=72 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16876	2	3	FOUND		0.3	2,2,2,4,8]) p=2 a=3 s=72 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16878	2	2	FOUND		0.2	2,2,4,4,4]) p=2 a=2 s=72 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N16879	2	4	CUT	4	2.9	2,2,4,16]) p=2 a=4 s=72 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16880	2	3	FOUND		0.3	2,2,8,8]) p=2 a=3 s=72 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16882	2	3	FOUND		0.3	2,4,4,8]) p=2 a=3 s=72 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16884	2	4	CUT	4	3.2	2,8,16]) p=2 a=4 s=72 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16886	2	2	FOUND		0.2	4,4,4,4]) p=2 a=2 s=72 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N16888	2	3	FOUND		0.3	4,8,8]) p=2 a=3 s=72 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16890	2	5	CUT	4	3.1	8,32]) p=2 a=5 s=72 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16891	2	4	CUT	4	2.9	16,16]) p=2 a=4 s=72 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16916	2	2	FOUND		0.2	2,2,2,2,2,2,4]) p=2 a=2 s=88 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N16917	2	3	FOUND		0.3	2,2,2,2,2,8]) p=2 a=3 s=88 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16918	2	2	FOUND		0.3	2,2,2,2,4,4]) p=2 a=2 s=88 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N16920	2	3	FOUND		0.4	2,2,2,4,8]) p=2 a=3 s=88 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16922	2	2	FOUND		0.3	2,2,4,4,4]) p=2 a=2 s=88 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N16923	2	4	CUT	4	3.3	2,2,4,16]) p=2 a=4 s=88 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16924	2	3	FOUND		0.4	2,2,8,8]) p=2 a=3 s=88 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16926	2	3	FOUND		0.4	2,4,4,8]) p=2 a=3 s=88 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16928	2	4	CUT	4	3.6	2,8,16]) p=2 a=4 s=88 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16930	2	2	FOUND		0.2	4,4,4,4]) p=2 a=2 s=88 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N16932	2	3	FOUND		0.3	4,8,8]) p=2 a=3 s=88 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16934	2	5	CUT	4	3.2	8,32]) p=2 a=5 s=88 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16935	2	4	CUT	4	3.4	16,16]) p=2 a=4 s=88 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16938	2	2	FOUND		0.3	2,2,2,2,2,2,4]) p=2 a=2 s=104 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N16939	2	3	FOUND		0.3	2,2,2,2,2,8]) p=2 a=3 s=104 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16940	2	2	FOUND		0.2	2,2,2,2,4,4]) p=2 a=2 s=104 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N16941	2	4	CUT	4	3.5	2,2,2,2,16]) p=2 a=4 s=104 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16942	2	3	FOUND		0.4	2,2,2,4,8]) p=2 a=3 s=104 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16943	2	5	CUT	4	3.5	2,2,2,32]) p=2 a=5 s=104 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16944	2	2	FOUND		0.2	2,2,4,4,4]) p=2 a=2 s=104 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N16945	2	4	CUT	4	3.4	2,2,4,16]) p=2 a=4 s=104 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16946	2	3	FOUND		0.3	2,2,8,8]) p=2 a=3 s=104 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16948	2	3	FOUND		0.3	2,4,4,8]) p=2 a=3 s=104 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16949	2	5	CUT	4	3.5	2,4,32]) p=2 a=5 s=104 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16950	2	4	CUT	4	3.7	2,8,16]) p=2 a=4 s=104 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16952	2	2	FOUND		0.2	4,4,4,4]) p=2 a=2 s=104 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N16953	2	4	CUT	4	3.6	4,4,16]) p=2 a=4 s=104 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16954	2	3	FOUND		0.5	4,8,8]) p=2 a=3 s=104 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16956	2	5	CUT	4	3.6	8,32]) p=2 a=5 s=104 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N16957	2	4	CUT	4	3.7	16,16]) p=2 a=4 s=104 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=512
+N17188	2	3	FOUND		0.6	2,2,8,8]) p=2 a=3 s=118 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=24,nodes=24,int=144,valid=72 l3:U=72,V=288,nodes=864,int=3240,valid=1620
+N17196	2	3	FOUND		0.7	4,8,8]) p=2 a=3 s=118 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=24,nodes=24,int=144,valid=72 l3:U=72,V=288,nodes=864,int=3240,valid=1620
+N17202	2	2	FOUND		0.2	2,2,2,2,2,2,4]) p=2 a=2 s=152 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N17203	2	3	FOUND		0.4	2,2,2,2,2,8]) p=2 a=3 s=152 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=511
+N17204	2	2	FOUND		0.2	2,2,2,2,4,4]) p=2 a=2 s=152 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N17206	2	3	FOUND		0.3	2,2,2,4,8]) p=2 a=3 s=152 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=511
+N17208	2	2	FOUND		0.2	2,2,4,4,4]) p=2 a=2 s=152 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N17209	2	4	CUT	4	4.7	2,2,4,16]) p=2 a=4 s=152 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=511
+N17210	2	3	FOUND		0.4	2,2,8,8]) p=2 a=3 s=152 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=511
+N17212	2	3	FOUND		0.4	2,4,4,8]) p=2 a=3 s=152 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=511
+N17214	2	4	CUT	4	4.5	2,8,16]) p=2 a=4 s=152 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=511
+N17216	2	2	FOUND		0.2	4,4,4,4]) p=2 a=2 s=152 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N17218	2	3	FOUND		0.4	4,8,8]) p=2 a=3 s=152 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=511
+N17364	2	3	FOUND		0.6	2,2,8,8]) p=2 a=3 s=138 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=24,nodes=24,int=144,valid=72 l3:U=72,V=288,nodes=864,int=3240,valid=1591
+N17372	2	3	FOUND		0.6	4,8,8]) p=2 a=3 s=138 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=24,nodes=24,int=144,valid=72 l3:U=72,V=288,nodes=864,int=3240,valid=1591
+N17378	2	2	FOUND		0.2	2,2,2,2,2,2,4]) p=2 a=2 s=168 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N17379	2	3	FOUND		0.4	2,2,2,2,2,8]) p=2 a=3 s=168 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=504
+N17380	2	2	FOUND		0.2	2,2,2,2,4,4]) p=2 a=2 s=168 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N17382	2	3	FOUND		0.5	2,2,2,4,8]) p=2 a=3 s=168 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=504
+N17384	2	2	FOUND		0.2	2,2,4,4,4]) p=2 a=2 s=168 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N17388	2	3	FOUND		0.4	2,4,4,8]) p=2 a=3 s=168 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=504
+N17392	2	2	FOUND		0.3	4,4,4,4]) p=2 a=2 s=168 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N17510	2	2	FOUND		0.2	2,2,2,2,2,2,4]) p=2 a=2 s=184 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N17511	2	3	FOUND		0.4	2,2,2,2,2,8]) p=2 a=3 s=184 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=471
+N17512	2	2	FOUND		0.2	2,2,2,2,4,4]) p=2 a=2 s=184 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N17513	2	4	CUT	4	4.7	2,2,2,2,16]) p=2 a=4 s=184 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=471
+N17514	2	3	FOUND		0.4	2,2,2,4,8]) p=2 a=3 s=184 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=471
+N17516	2	2	FOUND		0.2	2,2,4,4,4]) p=2 a=2 s=184 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N17520	2	3	FOUND		0.3	2,4,4,8]) p=2 a=3 s=184 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=471
+N17524	2	2	FOUND		0.2	4,4,4,4]) p=2 a=2 s=184 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N17642	2	2	FOUND		0.3	2,2,2,2,2,2,4]) p=2 a=2 s=200 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N17643	2	3	FOUND		0.4	2,2,2,2,2,8]) p=2 a=3 s=200 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=352
+N17644	2	2	FOUND		0.2	2,2,2,2,4,4]) p=2 a=2 s=200 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N17646	2	3	FOUND		0.4	2,2,2,4,8]) p=2 a=3 s=200 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=352
+N17648	2	2	FOUND		0.2	2,2,4,4,4]) p=2 a=2 s=200 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N17652	2	3	FOUND		0.4	2,4,4,8]) p=2 a=3 s=200 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16 l3:U=16,V=64,nodes=128,int=1024,valid=352
+N17656	2	2	FOUND		0.2	4,4,4,4]) p=2 a=2 s=200 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N23628	3	2	CUT	2	1.3	3,99]) p=3 a=2 s=90 [l1:U=2,V=6,nodes=72,int=432,valid=144
+N27083	2	2	FOUND		0.2	2,2,2,2,20]) p=2 a=2 s=72 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N27085	2	2	FOUND		0.2	2,2,4,20]) p=2 a=2 s=72 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N27490	2	2	FOUND		0.2	2,2,2,2,20]) p=2 a=2 s=248 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N27492	2	2	FOUND		0.2	2,2,4,20]) p=2 a=2 s=248 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N28118	3	2	CUT	2	12.7	3,3,36]) p=3 a=2 s=27 [l1:U=2,V=6,nodes=72,int=432,valid=144 l2:U=144,V=108,nodes=42834,int=298613,valid=0
+N28119	3	2	CUT	2	13.0	3,6,18]) p=3 a=2 s=27 [l1:U=2,V=6,nodes=72,int=432,valid=144 l2:U=144,V=108,nodes=42834,int=298613,valid=0
+N28122	3	2	CUT	2	12.7	9,36]) p=3 a=2 s=27 [l1:U=2,V=6,nodes=72,int=432,valid=144 l2:U=144,V=108,nodes=42834,int=298613,valid=0
+N28123	3	2	CUT	2	12.8	18,18]) p=3 a=2 s=27 [l1:U=2,V=6,nodes=72,int=432,valid=144 l2:U=144,V=108,nodes=42834,int=298613,valid=0
+N28132	3	2	FOUND		11.0	9,36]) p=3 a=2 s=45 [l1:U=2,V=6,nodes=72,int=432,valid=144 l2:U=144,V=108,nodes=46656,int=262440,valid=87480
+N28133	3	2	FOUND		11.1	18,18]) p=3 a=2 s=45 [l1:U=2,V=6,nodes=72,int=432,valid=144 l2:U=144,V=108,nodes=46656,int=262440,valid=87480
+N28142	3	2	CUT	2	1.1	9,36]) p=3 a=2 s=63 [l1:U=2,V=6,nodes=72,int=432,valid=144
+N28143	3	2	CUT	2	1.1	18,18]) p=3 a=2 s=63 [l1:U=2,V=6,nodes=72,int=432,valid=144
+N28148	3	2	CUT	2	1.2	3,3,36]) p=3 a=2 s=81 [l1:U=2,V=6,nodes=72,int=432,valid=144
+N28149	3	2	CUT	2	1.1	3,6,18]) p=3 a=2 s=81 [l1:U=2,V=6,nodes=72,int=432,valid=144
+N28168	3	2	CUT	2	1.2	3,3,36]) p=3 a=2 s=99 [l1:U=2,V=6,nodes=72,int=432,valid=144
+N28169	3	2	CUT	2	1.1	3,6,18]) p=3 a=2 s=99 [l1:U=2,V=6,nodes=72,int=432,valid=144
+N28172	3	2	CUT	2	1.1	9,36]) p=3 a=2 s=99 [l1:U=2,V=6,nodes=72,int=432,valid=144
+N28173	3	2	CUT	2	1.2	18,18]) p=3 a=2 s=99 [l1:U=2,V=6,nodes=72,int=432,valid=144
+N28208	3	2	CUT	2	1.3	3,3,36]) p=3 a=2 s=117 [l1:U=2,V=6,nodes=72,int=432,valid=144
+N28209	3	2	CUT	2	1.3	3,6,18]) p=3 a=2 s=117 [l1:U=2,V=6,nodes=72,int=432,valid=144
+N28212	3	2	CUT	2	1.3	9,36]) p=3 a=2 s=117 [l1:U=2,V=6,nodes=72,int=432,valid=144
+N28213	3	2	CUT	2	1.5	18,18]) p=3 a=2 s=117 [l1:U=2,V=6,nodes=72,int=432,valid=144
+N28348	3	2	CUT	2	1.7	3,3,36]) p=3 a=2 s=207 [l1:U=2,V=6,nodes=72,int=432,valid=144
+N28349	3	2	CUT	2	1.9	3,6,18]) p=3 a=2 s=207 [l1:U=2,V=6,nodes=72,int=432,valid=144
+N28352	3	2	CUT	2	1.8	9,36]) p=3 a=2 s=207 [l1:U=2,V=6,nodes=72,int=432,valid=144
+N28353	3	2	CUT	2	1.9	18,18]) p=3 a=2 s=207 [l1:U=2,V=6,nodes=72,int=432,valid=144
+N31722	7	2	CUT	1	13.9	7,49]) p=7 a=2 s=42 [l1:U=2,V=14,nodes=490150,int=111350,valid=0
+N31752	7	2	CUT	1	12.5	7,49]) p=7 a=2 s=21 [l1:U=4,V=28,nodes=13723,int=100001,valid=0
+N31758	7	2	CUT	1	12.5	7,49]) p=7 a=2 s=28 [l1:U=4,V=28,nodes=56843,int=100001,valid=0
+N32088	7	2	CUT	1	13.5	7,49]) p=7 a=2 s=287 [l1:U=2,V=14,nodes=457602,int=100001,valid=0
+N40201	2	2	FOUND		0.5	2,2,2,2,2,12]) p=2 a=2 s=40 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N40216	2	2	FOUND		0.2	2,2,2,2,2,12]) p=2 a=2 s=56 [l1:U=1,V=2,nodes=2,int=4,valid=2 l2:U=2,V=8,nodes=8,int=32,valid=16
+N45724	3	2	FOUND		10.2	9,45]) p=3 a=2 s=36 [l1:U=2,V=6,nodes=72,int=432,valid=144 l2:U=144,V=108,nodes=46656,int=262440,valid=87480
+N45754	3	2	CUT	2	1.1	9,45]) p=3 a=2 s=99 [l1:U=2,V=6,nodes=72,int=432,valid=144
