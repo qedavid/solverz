@@ -109,6 +109,7 @@ CRITERIA = [Criterion(*c) for c in [
     ("edge", "thm:edge", Family.CHARACTERS),
     ("sc2", "prop:sc2", Family.CHARACTERS),
     ("matower", "rem:matower", Family.CHARACTERS),
+    ("epattern", "thm:epattern", Family.CHARACTERS),  # C113, the E-only end
     ("modqsplit", "prop:modqsplit", Family.PRIME_ONCE),
     ("wilbrink", "thm:wilbrink", Family.PRIME_ONCE),
     ("ruleP", "cor:ruleP", Family.PRIME_ONCE),
@@ -126,6 +127,7 @@ CRITERIA = [Criterion(*c) for c in [
     ("partial", "thm:partial", Family.DESCENT),
     ("defectmult", "thm:defectmult", Family.DESCENT),
     ("ramified", "thm:ramified", Family.DESCENT),
+    ("johnsonA", "thm:johnsonA", Family.DESCENT),  # C116, with the orbit exhaustion
     ("ruleqplain", "prop:ruleq", Family.DESCENT),  # the plain bound L0, as scanned
     ("ruleq", "prop:ruleq", Family.DESCENT),  # signed, relaxed, bitset, Q2 forms
     ("forcedzeros", "C104", Family.DESCENT),  # C104 and C105 (frame: §6 beside rule Q)
@@ -210,18 +212,18 @@ LEAN = {
     "Z11": "parity", "Z97": "planar", "Z67": "fullweight", "Z104": "splitsearch",
     "Z47": {"ComplementRows": "complement", "TwoTorsionRows": "twotorsion"},
     "Z8": "turyn", "Z9": "turyn", "Z22": "composite", "Z10": "box", "Z62": "selfconjvalue", "Z61": "descent",
-    "Z60": "rigid", "Z105": "rigid", "Z24": "ma", "Z35": "maedge", "Z48": "macomb",
+    "Z60": "rigid", "Z105": "rigid", "Z118": "rigid", "Z24": "ma", "Z35": "maedge", "Z48": "macomb",
     "Z29": {"HalfRows": "halving", "descentRows": "mod8"}, "Z37": "halvingother", "Z40": "halvingother",
     "Z69": "halvingother", "Z32": "even", "Z39": "divided", "Z42": "divided",
     "Z43": {"MaCountRows": "dividedcounts", "MaDividedResRows": "divided"}, "Z63": "divided",
     "Z17": "smallexp2", "Z18": "smallexp4", "Z19": "smallexp3", "Z25": "sylow", "Z74": "cube",
     "Z16": "marked", "Z38": "marked", "Z46": "defect", "Z65": "block", "Z68": "rulee", "Z66": "edge", "Z73": "sc2",
-    "Z64": "matower",
-    "Z79": "modqsplit", "Z80": "modqsplit", "Z81": "modqsplit", "Z106": "modqsplit", "Z82": "wilbrink",
+    "Z64": "matower", "Z112": "epattern",
+    "Z79": "modqsplit", "Z80": "modqsplit", "Z81": "modqsplit", "Z106": "modqsplit", "Z117": "modqsplit", "Z82": "wilbrink",
     "Z92": {"G3Rows": "ruleP", "G3WRows": "ruleW", "G3RRows": "ruleR"},
     "Z36": {"fieldDescentRows": "fboundstep", "fieldDescentChainRows": "fboundchain"}, "Z30": "unram",
     "Z75": "kronecker", "Z77": "inertia", "Z76": "baumert", "Z15": "mcfarland", "Z27": "mcfarland", "Z108": "mcfarland",
-    "Z28": "contracted", "Z51": "contracted", "Z31": "exempt", "Z52": "partial", "Z54": "defectmult", "Z53": "ramified",
+    "Z28": "contracted", "Z51": "contracted", "Z113": "contracted", "Z115": "johnsonA", "Z31": "exempt", "Z52": "partial", "Z54": "defectmult", "Z53": "ramified",
     "Z57": {"RuleQRows": "ruleqplain", "RuleQRamRows": "ruleqplain", "RuleQSignRows": "ruleq", "RuleQSignNarrowRows": "ruleq",
             "RuleQSignBitsRows": "ruleq", "RuleQRelaxRows": "ruleq", "RuleQ2Rows": "ruleq"},
     "Z102": "forcedzeros", "Z103": "forcedzeros",
@@ -230,9 +232,9 @@ LEAN = {
     "Z44": {"KleinTomographyRows": "klein", "TomographyRows": "ils", "TomographyQuotRows": "ils",
             "TomographyFlatRows": "ils"}, "Z90": "ils", "Z109": "ils", "Z45": {"TomographySquareRows": "tomosq", "TwistSelfConjRows": "twist"},
     "Z83": "lineblocks", "Z84": "z3z3", "Z85": "ownership", "Z86": "ruleD", "Z91": "tan", "Z98": "tan",
-    "Z94": "signedam", "Z93": "dichotomy", "Z87": "ruleT", "Z99": "join2", "Z88": "join4", "Z107": "join4",
-    "Z95": "join8", "Z70": "halvedjoin", "Z71": "oddfibre", "Z89": "twoadic", "Z72": "spike",
-    "Z14": "pds", "Z21": "rdsminus", "Z23": "rdscomb",
+    "Z94": "signedam", "Z93": "dichotomy", "Z87": "ruleT", "Z99": "join2", "Z88": "join4", "Z107": "join4", "Z114": "join4",
+    "Z95": "join8", "Z116": "join8", "Z70": "halvedjoin", "Z71": "oddfibre", "Z89": "twoadic", "Z72": "spike",
+    "Z14": "pds", "Z111": "pds", "Z21": "rdsminus", "Z23": "rdscomb",
     **{z: "sets" for z in ["Z3", "Z4", "Z5", "Z6", "Z7", "Z12", "Z13", "Z20", "Z34", "Z49", "Z50", "Z96", "Z101", "Z110"]},
 }
 
