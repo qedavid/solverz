@@ -1,0 +1,51 @@
+# P2: the current plan (agreed with the user 2026-12-04 evening)
+
+The one plan from now to release; it supersedes the roadmap's old steps and `handoff.md`'s list. Rule: nothing is
+audited before it is fixed. **You** marks the user's steps; the researcher stops there and asks in a dialog.
+Status: `[ ]` open · `[~]` running · `[x]` done (with the commit).
+
+## Running
+- [~] The baseline agent (since about 18:05): the ten approved cases and N31416 into `solutions.md`; Johnson's 70 and
+  4ndrxxs' 21 into the class "formal proof elsewhere, compiled here"; the new modules into the root, the root build,
+  the axioms check; `drafts/baseline-candidates.md` (about 22 cases for approval); the numbers regenerated; the
+  sentences that change with the baseline proposed (not applied); the v1.0 package draft in
+  `F:\WIN_DATA\Documents\Coding\sds-data-v1.0\`. No tag, nothing published.
+- [~] COMPUTE2 (Lander, the whole family to t = 20); its output goes to `problems/lander-lms`, not to P2.
+
+## Phase A: fix
+1. [ ] Round 2 of the clean pass: the text fixes of `drafts/audit/README.md` §1 (1.1 to 1.23) and the decided
+   content of §2 not yet written, applied by an agent and checked by the researcher; the researcher's line-by-line
+   read of Appendices B and C (1.21). Then the changed pages to **you**.
+2. [ ] The two checks: the remark after Theorem 7.12 (`rem:ramified`: in Lean, then its index row; else a mark);
+   Theorem A.x (`thm:epattern`) against Lean (a dagger or a narrower statement if Lean has less).
+3. [ ] Round 3: the 24 stale record entries (`drafts/audit/README.md` §8).
+4. [ ] The baseline: **you** approve the candidate Solutions; then the tag, the numbers regenerate, the researcher
+   applies the sentences that change with it.
+5. [ ] The v1.0 data release: **you** check the package, publish it and send Gordon the link.
+   Optional, any time: the two small Lean results (Hollon-Rangaswamy-Setlur `rem:pds`; the fold of relative difference
+   sets in Section 10.6), which remove a dagger and a "not formalized".
+
+## Phase B: audit, wave 1 (`drafts/audit-plan.md`)
+6. [ ] F1 Sec 4, F2 Sec 7, F3 Sec 8, F4 Sec 5+6, F5 Sec 9, F6 and F7 App A (Fable, in this order, two at once);
+   O1 Sec 2+3 (Opus xhigh). Each a Review from R137, ranked findings, edits nothing.
+7. [ ] The findings with **you**, part by part; the researcher applies what is agreed.
+
+## Phase C: the Introduction
+8. [ ] Introduction, abstract, title, end matter: planned with **you**, written by an agent (handoff item 7 lists
+   what it takes back).
+
+## Phase D: audit, wave 2
+9. [ ] F8 Introduction (Fable); O2 Sec 10+12, O3 Sec 11 + App D, O4 App B+C (Opus xhigh); the findings with **you**.
+
+## Phase E: finish
+10. [ ] The trim to about 100 pages (Section 4's three blocks decided here with **you**; no statement changes).
+11. [ ] The polish with the two model papers (Leung-Schmidt 2016, Nelson-Swartz 2025); **you** read the whole paper.
+12. [ ] The source comparison once **you** have fetched the 27 sources (`F:\WIN_DATA\Desktop\P2-sources-to-fetch.txt`).
+13. [ ] The final night: clean timed full build, axioms scan, `size.py`, `keycheck.py`.
+14. [ ] **You** approve; release: version PDF and tag, arXiv endorser, Gordon first, venue, contacts, archive, push,
+    merge.
+
+## Later, after P2 is with Gordon
+`drafts/open-items.md` ("Later"): Theorem A's three cases, Z7 x Z49 (C112), E38, Klein3Rows 11-14, C113 step 2, C115,
+MFGRows, the cyclotomic congruences, the Bose family, McFarland's M'. Lander: `problems/lander-lms` (goal audit,
+claims, Lean, maybe a note).

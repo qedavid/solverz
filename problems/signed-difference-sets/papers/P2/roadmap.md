@@ -6,7 +6,12 @@ in `drafts/completeness.md`. Tick an item when it is committed; add the commit.
 
 Status: `[ ]` open · `[~]` running · `[x]` done.
 
-## 0. Where we are (2026-12-02 22:45)
+## 0. Where we are (2026-12-04 evening)
+
+**The current plan is `drafts/plan.md`** (agreed with the user 2026-12-04; phases A to E, the user's steps marked). It
+supersedes the steps below, which stay as history.
+
+### As of 2026-12-02 22:45
 
 - **Now:** items 1 to 4 of the open list (`drafts/handoff.md`) are done: the evening's decisions and the five
   decided sentences are in the text, Appendix A and Sections 10-11 are checked by the main session (no error), the
