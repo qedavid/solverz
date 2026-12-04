@@ -112,3 +112,5 @@ with the user's read, refuter, release.
   impossible, 13 unknown), numbers as macros from the data; given to the round-2 fix agent.
 - Check 2 (`thm:epattern` vs Lean): close the gap in Lean (a certificate-free corollary and the explicit alpha);
   check 1 (`rem:ramified`): formalized, gets its own index row.
+- Round 2, question 1: the PDS sentence (row 2.3) waits for the source step (plan step 12): the verdicts become a
+  committed data file read by a generator, each of the 43 cited from a source we read.

@@ -23,5 +23,5 @@ R114, R133 to R136 stay here and are cited from there.
 - The v1.0 data package (once drafted): check it, publish it, send Gordon the link.
 - The round-2 changed pages: `F:\WIN_DATA\Desktop\P2-round2-changed-pages.pdf`.
 - The 27 sources and the two model papers (`F:\WIN_DATA\Desktop\P2-sources-to-fetch.txt`).
-- Audit row 2.3, never decided: a sentence on the partial-difference-set targets (2 exist, 43 do not, 13 unknown).
+- Audit row 2.3 (the PDS sentence): written at the source step, once the papers are fetched (the user, 2026-12-04).
 - A public push needs a clean snapshot: the history holds third-party texts (the user: no history rewrite).
