@@ -1,0 +1,641 @@
+This is 0 if D is constant on C, and at most 2 - 1 otherwise, since SC  MC (mod 2)
+and  is odd. A coset with a forced element x is constant, because every x + ig equals tx
+for some t  T . So at most U / cosets contribute, and ( - 1) n  (U /)(2 - 1).
+
+    Identity (7.1) is the count of [38, (8) in Lemma 5.2]. Counts over pairs of orbits are
+Arasu's [4], in general form [37, Thm. 2].
+
+    The second count compares D with one of its translates. Where a multiplier maps x
+to x + p0, the fixed set has the same coefficient at both points.
+
+Proposition 7.16 (forced zeros). Let D be a signed difference set in G, let T be a finite
+set of integers with D(tx) = D(x) for all t  T and x  G, and let p0 = 0 in G. Let F be
+the number of elements of G that are free at p0. Then
+
+                              2n  4F and 2n  F + 3 (k - s).
+
+Proof. Expanding the square gives
+
+                              (D(x) - D(x + p0))2 = 2k - 2 = 2n.
+
+                                                x
+
+If x is not free at p0, then x + p0 = tx for some t  T and D(x + p0) = D(x). So only
+the free x contribute, each at most 4. For the second bound let (a) = 1 for a = -1 and
+(a) = 0 for a  {0, 1}. Then
+
+                      (a - b)2  1 + 3(a) + 3(b) for all a, b  {0, ±1}.
+
+Summing over the free x with a = D(x) and b = D(x + p0) gives 2n  F + 6M , where M
+is the number of x with D(x) = -1, and 2M = k - s.
+
+    Let gcd(v, n) = 1 and n = 0, and let T be the set of the integers 0 < t < exp G
+in M (n, exp G) that are prime to v. By Corollary 2.11 some translate of D, or of -D
+if s < 0, is fixed by every t  T . So there is no signed difference set if 4F < 2n or
+F + 3(k - |s|) < 2n for some p0 = 0.
+
+Example 7.17. There is no signed difference set with parameters (475, 238, 117) in Z475.
+Here n = 121 is prime to v and s = ±236. The elements of T are powers of 11 modulo 475,
+so they are congruent to 1 modulo 5. At p0 = 95 the free elements are the 95 multiples
+of 5. So F + 3(k - |s|) = 101 < 242 = 2n, while 4F = 380.
+
+    For difference sets a count of this kind is known in one situation. Let G = Zqj × H
+with q an odd prime, j  2 and q  exp H, let P be the subgroup of order q and K the
+subgroup of index q, and let t  1 + qj-1 (mod qj) and t  1 (mod exp H). If    t
+fixes the prime ideals above n, then an element A of Z[G] with |(A)|2 = n for the
+characters nontrivial on P has a translate that is fixed by t, and so is a union of cosets of
+P outside K [16, Prop. 2.3]. For a difference set the coefficients of DD(-1) on P then give
+|D  K|  n; see [15, Thm. 2] and [67, proof of Thm. 1]. That count uses nonnegative
+coefficients. Proposition 7.16 uses only D(tx) = D(x), for any set T and any p0, and so
+applies for q = 2 as well.
+
+    Further criteria that use a fixed translate or the orbits of a multiplier are in Ap-
+pendix A.
+
+                                                       41
+8 Combining several quotients
+
+The criteria so far use one quotient of G at a time; here several are used together. For
+a quotient Zp2, the identity of Iiams, Liebler and Smith expresses the contraction to Zp2
+by the contractions to its p + 1 cyclic quotients, so the conditions on these have to hold
+together, and at n = p2 this gives a criterion without a search (Theorem 8.2) and, in the
+groups Z2q × V , a formula for k (Theorem 8.4). Contractions twisted by a character admit
+Tan's multiplier theorem, and with it we prove a signed form of a theorem of Arasu and
+Ma on circulant weighing matrices of prime-power weight (Theorem 8.9).
+
+8.1 Line sums on Zp2
+
+When a Sylow p-subgroup is not cyclic, Ma's lemma (Corollary 4.10) applies only to its
+cyclic quotients, and each of them alone may admit coset sums although G has no signed
+difference set. The inversion formula of Iiams, Liebler and Smith recovers the contraction
+of a difference set to Zpr from its sums over the cosets of the subgroups of index p. It is a
+counting identity, and we use it in the following form.
+
+Lemma 8.1 (the inversion formula; see Iiams, Liebler and Smith [48, §2], Iiams [47, §2]).
+
+Let  : G  Q be a homomorphism to an abelian group Q, let p be a prime, and let
+
+f1, . . . , fN : Q  Zp be homomorphisms such that every z  Q lies in the kernel of all of
+
+them  or  of exactly     of  them.   Let Q0  =         ker fi,  and  let  D  Z[G]  have coefficients       in
+
+                                                    i
+
+{0, ±1} and coefficient sum s. Then, for every g  Q,
+
+                      N
+
+                                                                          
+
+                                     D(x) =  s + (N - )                       D(x),
+
+                 i=1 fi((x))=fi(g)                                   (x)-gQ0
+
+the inner sums over x  G.
+
+Proof. For x  G, the number of indices i with fi((x) - g) = 0 is N if (x) - g  Q0,
+and  otherwise. Multiplying by D(x) and summing over x gives the identity.
+
+    For Q = Zpr and one homomorphism onto Zp with kernel U for each subgroup U of
+index p, we have N = (pr - 1)/(p - 1),  = (pr-1 - 1)/(p - 1) and Q0 = 0, and the identity
+expresses pr-1(D)(g) by the sums of (D) over the cosets g + U and by s.
+
+    Now let  : G  Z2p be surjective with fibres of size c. The p + 1 subgroups L of order
+p of Zp2 are its lines. Let a = (D), and let YL be the contraction of D to Z2p/L = Zp,
+which has fibres of size cp. Then
+
+                                                                for all g  Z2p.                      (8.1)
+                             YL(g + L) = s + p a(g)
+
+                           L
+
+Each YL satisfies the conditions for the cyclic quotient Zp, and (8.1) couples them: the
+
+parameters  are  excluded    if  no  choice  of  one  admissible  YL  for  each  line  makes         YL(g  +
+
+                                                                                                  L
+
+L) - s divisible by p with quotient in [-c, c] for every g. We call this test line tomography
+
+                                                      42
+            2                                 0, on all four                 2
+                                              (1, 0)
+                                              (0, 1)                                                        x+y = 0
+                                              (1, 1)
+            1                                 (1, 2)                         1                             x+y = 1
+
+            0                                                                                               x+y = 2
+
+                                                                             0
+
+                  0      1           2                                          0     1        2
+
+            (a) the lines through 0                                   (b) the cosets of (1, 2)
+
+Figure 3: (a) The p + 1 = 4 lines through 0 of Z23, drawn as point sets since they wrap
+around modulo 3; every point = 0 lies on exactly one. (b) The cosets of the line (1, 2),
+over which its contraction sums.
+
+(Figure 3); it is a finite check (Appendix B). At n = p2 no search is needed. In this case
+s2 = n + v = p2(1 + c) by Result 2.2, so a signed difference set has s = ±pq with
+q2 = 1 + c.
+
+Theorem 8.2 (line sums at n = p2). Let p be a prime, let G have a quotient Z2p with
+fibres of size c, and let (v, k, ) be parameters with n = p2 and 1 + c = q2 for an integer
+q  0. If
+
+                                  cp < q + p - 1 and p  q + 1,
+
+then G has no signed difference set with parameters (v, k, ).
+
+Proof. Let D be such a set. Replacing D by -D if necessary, s = pq. Let L be a line and
+Y = YL. By Result 2.5, Y Y (-1) = p2 + cp Zp and |Y (x)|  cp. For a character  = 0
+of Zp we have |(Y )|2 = p2 in Z[p], where p is totally ramified, so p divides (Y ). By
+
+Fourier inversion,
+                             p (Y (x) - Y (y)) =  (Y )((x) - (y))
+
+                                                                 =0
+
+lies in p(1 - p)Z[p]  Z = p2Z. So the coefficients of Y are congruent modulo p.
+
+       Let  d  =  Y   - q Zp.    Since            Y  (x)  =  pq  and         Y  (x)2  =  p2 + cp      =  pq2 + p(p - 1),  we
+
+                                               x                          x
+
+have                                                                   d(x)2 = p(p - 1).
+                                     d(x) = 0
+                                                          and
+
+                                    x                                 x
+
+Write  d(x)       =      + p e(x)       with  one    integer  .   Then          e(x)  =    -,   and   the  second  relation
+
+                         e(x)2       2                                       x
+
+becomes        p      x          -      =  p  -   1.  So   ±1         (mod p), and we may take  = ±1; then
+
+       e(x)2   =  1,     and  e  is  -  at    one    point   and  0  elsewhere.       For    =    -1  one  coefficient  of  Y
+
+    x
+
+is q + p - 1 > cp, which is excluded. Hence  = 1, and YL(x)  q + 1 (mod p) for every
+
+line L and every x. Now (8.1) at g = 0 gives
+
+                              
+                         0  YL(L) - s  (p + 1)(q + 1) - pq  q + 1 (mod p).
+
+                                   L
+
+    For difference sets the congruence of the coefficients of YL modulo p is Turyn's [81,
+Lemma 3].
+
+                                                                 43
+Example 8.3. There is no signed difference set with parameters (147, 134, 85) in Z7 ×Z21.
+Here n = 49, p = 7, c = 3 and 1 + c = 162, so q = 16, cp = 21 < q + p - 1 = 22 and
+7  17. For a single line the proof leaves the coset sums (17, . . . , 17, 10) up to translation,
+which satisfy all conditions of Result 2.5 on Z7. The contradiction comes only from (8.1)
+over all eight lines.
+
+The groups Zq2 × V at n = q2. Let G = Zq2 × V with q  |V |. For a line L of Z2q the
+group HL = (Zq2/L) × V is a quotient of G of the form Zq × V , so the block structure
+of Theorem 4.19 holds for each of the q + 1 lines. Together with Theorem 4.8 for the
+
+contraction to V it determines k.
+
+Theorem 8.4 (line blocks). Let q be an odd prime and V a finite abelian group with
+
+|V |  2 such that q is self-conjugate modulo exp V . Let D be a signed difference set with
+parameters (v, k, ) and n = q2 in a group G with a surjective homomorphism  : G  V
+whose kernel K has order q2, and let 0, . . . , q : G  Zq ×V be surjective homomorphisms
+
+with second coordinate  such that every nonzero element of K lies in the kernel of exactly
+one j. Then for every y  V the sum of D over -1(y) is qy for an integer y, and
+
+there are integers y, y  0 with
+
+q | y + y - y,      y + y  q + 1,  y2 + (q - 1)(y + y)  q2
+
+for all y  V , and
+
+                      k = (2y + (q - 1)(y + y)).
+    (y + y) = q + 1,
+                              yV
+yV
+
+Moreover, y = b +  y,y0 for some b  Z,   {±1} and y0  V , so that
+                                           k = q2 + |V | b2 + 2b.
+
+    For G = Z2q × V ,  the projection and L the projections along the q + 1 lines L of
+Zq2, the hypothesis holds, as every nonzero vector of Zq2 lies on exactly one line.
+
+Proof. The kernels of the j are q + 1 subgroups of K of order q that cover K, so K = Zq2
+and they are its lines. We write the proof for G = Z2q × V as above; in general the same
+argument runs on each coset -1(y) of K.
+
+    Let aV be the contraction of D to V , and for y  V let Dy  Z[Z2q] be the restriction
+of D to Zq2 × {y}, with Dy(x) = D(x, y) and ky nonzero coefficients. Fix a line L, let aL
+be the contraction of D to HL, and let P = (Zq2/L) × 0 be the subgroup of order q of HL.
+The cosets of P are the fibres of HL  V , so the sum S(h) of Theorem 4.19 is aV (y) for
+h in the fibre of y. That theorem, with j = 1, K = V and n = q2, gives hL  HL and
+L  {±1} with
+
+                                       q aL - S = L q (P - q) [hL].
+
+Let yL be the image of hL in V ; we say that yL owns the line L. It follows that q divides
+every aV (y), so aV (y) = qy. The coefficients of aL in the fibre of y are the sums of Dy
+
+                      44
+over the q cosets of L. They all equal y if y = yL. If y = yL, they are y + L(1 - q) on
+
+one coset xL + L and y + L on the others.
+
+    Let y and y be the numbers of lines L owned by y with L = 1 and with L = -1.
+
+Every  line  has  one  owner,      so         (y  +  y )  =    q  +  1.  A  nontrivial  character     of Z2q  with
+
+                                           y
+
+kernel L has (Dy) = -Lq (xL) if y owns L and (Dy) = 0 otherwise, and each line is
+
+the kernel of q - 1 characters. Hence Parseval's identity and Fourier inversion on Z2q give
+
+       ky = 2y + (q - 1)(y + y)                   and                                                
+                                                               q D(x, y) = y + y - y - q L,
+
+                                                                                                   L
+
+the last sum over the lines L owned by y with x  xL + L. This gives the congruence,
+
+ky    q2  gives  the  last  inequality,   and     k  =         ky .
+
+                                                            y
+    By Theorem 4.8, aV = bV + q[y0]. As q divides aV and |V |  2, we get b = qb and
+
+y   =  b + y,y0.  Then             y2  =  |V |b2 +2b+1,        and   k   =  |V |b2 +2b+1+(q -1)(q +1).
+
+                                y
+
+    Since D has coefficients in {0, ±1}, the sums of Dy over the cosets of a line, which the
+proof determines, are at most q in absolute value, their absolute values add up to at most
+ky, and a coset with an even sum contains a zero of D, as q is odd. With these conditions
+the theorem leaves a short list of values of k for given q and |V |, and no signed difference
+set exists if k is not among them. This is the method of Turyn and Ma in the form of
+Ma and Schmidt [61, Thm. 3.2], for signed coefficients. For difference sets the congruence
+between the sums over parallel lines is in [48].
+
+The group Z7 × Z49. In G = Z7 × Z49 the quotient G/7G is Z27, and the cosets of
+Z7 × 7Z49 are the preimages of the cosets of one of its lines. On them the contraction to
+G/7G can be compared with the characters of order 49.
+
+Proposition 8.5 (Z7 × Z49). There is no signed difference set with n = 196 in Z7 × Z49.
+
+Proof. Suppose that D is a signed difference set with n = 196 in G = Z7 × Z49. Let
+ = e2i/49 and  = 7, and let  be the contraction of D to G/7G = Z27, so that (x, c)
+is the sum of the seven coefficients D(x, y) with y  c (mod 7). The element
+
+                   = -( + 2 + 4) satisfies  + ¯ = 1, ¯ = 2.
+
+    Step 1: the character values. Let  be a character of G of order 49. We show that
+
+             (D) = 7  u j with   {±1}, u  {2, 2, ¯2}, j  Z49.                                                 (8.2)
+
+In Z[] we have (7) = (1-)42, and (2) is the product of two distinct prime ideals, because
+2 has order 21 modulo 49 [71, Result 1.2.7]. As ¯ = 2 and neither factor is a unit, these
+prime ideals are () and (¯). Complex conjugation fixes (1 - ) and exchanges () and
+(¯), so (D)(D) = 196 gives
+
+                       ((D)) = (7) ()i (¯)2-i for some i  {0, 1, 2}.
+
+                                                          45
+Hence (D) = 7u with u  {¯2, 2, 2} and a unit  of Z[]. The conjugates of (D) are
+
+the values t(D), of absolute value 14, and those of u are u and u¯, of absolute value 2.
+
+So every conjugate of  has absolute value 1, and  = ±j by Result 4.4.
+
+    Step 2: Fourier inversion. The characters of G of order 49 are the powers at , 7  t,
+of the seven characters a(x, y) = axy, a  Z7, and at (D) is the image of a(D) under
+  t. The other characters of G are those of G/7G. So Fourier inversion on G reads
+
+     343 D(x, y) = 49 (x, c) +  Tr(a(D) -ax-y)                                          for y  c (mod 7),
+
+                                                       aZ7
+
+with the trace from Q() to Q. Write a(D) = 7auaja as in (8.2). Here ua lies in Q(),
+and the trace of i from Q() to Q() is 7i if 7 | i and 0 otherwise. So the term of a
+
+vanishes unless y  ja (mod 7). For c  Z7 let Ac be the set of all a with ja  c (mod 7),
+and for i  Z7 let Ta(i) = a TrQ()/Q(uai). Then
+
+                                                      (  ja  -  y         )
+                                                   Ta        7         ax
+            7 D(x, y)       =  (x, c)   +                           -             for y  c (mod 7),               (8.3)
+
+                                           aAc
+
+where (ja - y)/7 is read in 7Z49 = Z7. The trace of i is 6 for i = 0 and -1 otherwise,
+and 2 =  - 2. So the values aTa(0), . . . , aTa(6) are
+
+(12, -2, -2, -2, -2, -2, -2), (-9, 5, 5, -2, 5, -2, -2), (-9, -2, -2, 5, -2, 5, 5)
+
+for ua = 2, 2 and ¯2, and in each case
+
+                                          Ta(i)2 = 168,                Ta(i)  -2a (mod 7).                        (8.4)
+                    Ta(i) = 0,
+                                           i
+                  i
+
+     Step 3: at most two. Fix c, let m = |Ac|, and let w  49 be the number of nonzero
+
+coefficients D(x, y) with y  c (mod 7). For fixed x the argument of Ta in (8.3) runs over
+
+Z7 as y does, and for a = a in Ac the pair of the arguments of Ta and Ta runs over Z72
+
+as (x, y) does. By the first two relations of (8.4), the sum F (x, y) on the right of (8.3)
+
+therefore   satisfies         F (x, y)  =  0  for  every     x  and           F (x, y)2  =   7·168 m.  Squaring   (8.3)
+
+                           y                                             x,y
+
+and  summing    over   x      and  y  gives   49w  =     7         (x, c)2    +   1176 m,  that  is,
+
+                                                                x
+
+                                          (x, c)2 = 7 (w - 24m).                                                  (8.5)
+
+                                         xZ7
+
+Hence m  2.
+
+     Step 4: not two. Let Ac = {a, a}. By (8.3) and (8.4), (x, c)  2(a + a) (mod 7)
+
+for  every  x,  and         (x,  c)2  =  7(w - 48)           7  by  (8.5).    If  a  =  a ,  then  |(x, c)|    3  for  all
+
+                         x
+
+seven x, which is too much. If a = -a, then 7 divides every (x, c), so (x, c) = 0 for
+
+all x and w = 48. But a vanishing sum of seven numbers in {0, ±1} has an even number
+
+of nonzero terms, at most six, so w  42.
+
+                                                             46
+    Step 5: exactly one. The seven sets Ac partition Z7 and have at most one element
+each, so Ac = {a} for every c. Then (8.3) shows that (x, c) + Ta(i)  {0, ±7} for all
+i  Z7. By the values of Ta this forces
+
+                      (x, c) = -5a if ua = 2, (x, c) = 2a otherwise.
+
+So (x, c) does not depend on x, and () = 0 for the character (x, c) = x of G/7G.
+But () = (D) for the character (x, y) = x of G, and |(D)|2 = 196.
+
+    The proof uses neither  nor s. Its first two steps are Turyn's ideal argument with
+Kronecker's theorem, as in Schmidt's field descent [75]. In Z73 there are signed difference
+sets with n = 196, with parameters (343, 199, 3) and (343, 247, 51) (Section 10.3), so no
+condition on the quotient Z27 alone gives the proposition.
+
+8.2 Twisted contractions and Tan's multiplier theorem
+
+A contraction to a quotient H carries only the characters of G that are trivial on the
+kernel. Twisting the contraction by a character of G brings in others.
+
+Definition 8.6. Let  : G  H be a surjective homomorphism,  : G  Zd a homomor-
+phism that is nontrivial on ker , and d a primitive d-th root of unity. The contraction
+of D  Z[G] to H twisted by  is
+
+                               X =  D(x) d(x) [(x)]  Z[d][H].
+
+                                         xG
+
+We call the twisted contractions of D its channels.
+
+For    X  =         Xh[h]  in  Z[d ][H ]  and  an  integer  t  prime  to  d |H|  let  X (t)  =         t(Xh)[th],
+
+                 h                         dt;     in particular X(-1)                              h
+
+where t   is the automorphism d                                           =      h    Xh  [-h].  A character
+
+ of H  maps X       to  (X )   =         Xh(h).    If X  is a channel of a signed difference set D,
+
+                                      h
+then (X) = (D) for the character  = d · (  ) of G, which is nontrivial on ker . So
+(XX(-1)) = |(X)|2 = n for every , and by Fourier inversion
+
+                                               XX(-1) = n.                                             (8.6)
+
+Result 8.7 (Tan [78, Lemma 3.3, Thm. 3.4]). Let H be a finite abelian group, d a positive
+integer and X  Z[d][H].
+
+  (a) If XX(-1) = 1, then X = ±dj[g] for some g  H and j  Z.
+
+  (b) Let XX(-1) = n for a positive integer n with gcd(n, |H|) = 1, let m = lcm(d, exp H),
+       and let t be an integer prime to d |H| such that m  mt fixes every prime ideal of
+       Z[m] above n. Then
+
+                              X(t) = ±dj [g] X for some g  H and j  Z.
+
+                                                   47
+    Tan proves this for group invariant weighing matrices. The statement is about ele-
+
+ments of Z[d][H], and by (8.6) it applies to the channels of a signed difference set. The
+automorphism m   mt fixes the prime ideals above a prime q if t lies in the decomposi-
+tion group of q modulo m [71, Result 1.2.7]. For a cyclic quotient the theorem takes the
+
+following form.
+
+Corollary 8.8 (the form we use). Let a be the contraction of a signed difference set with
+n > 0 to Zu, where u = pb+1w with a prime p, b  0 and gcd(n, w) = 1, and let T be an
+integer prime to u that lies in the decomposition group of every prime divisor of n modulo
+u. Then there are   {±1}, x0  Zu and C  Z[Zu] such that
+
+      a(T x) =  a(x - x0) + C(x) and C(x + u/p) = C(x) for all x  Zu.
+
+If u = pr with a prime r = p not dividing n, and T  1 (mod p), then one may take
+ = 1 and rx0 = 0.
+
+Proof. We may assume p  w. Let d = pb+1 and Zu = Zd ×Zw. The map  : [(i, y)]   di [y]
+sends a to a channel X  Z[d][Zw] of the signed difference set, and its kernel consists
+
+of the elements of Z[Zu] that are constant on the cosets of the subgroup of order p.
+Result 8.7(b), applied with an inverse T  of T modulo u, gives
+
+      X(T ) =  dj [g] X,      that is,  (a(T ) -  [x0] a) = 0 with x0 = (j, g),
+
+which is the first statement, as a(T )(x) = a(T x). If u = pr and T  1 (mod p), then X(T )
+and X have the same nonzero value under the trivial character of Zr, so pj = 1.
+
+    Corollary 8.8 restricts the channels of order 2 and of prime-power order that sat-
+isfy (8.6) to those with the stated multipliers (Appendix B). On a cyclic group with n a
+power of p the channel of order p has integer coefficients.
+
+Theorem 8.9 (the channel of order p on a cyclic group). Let D be a signed difference set
+with parameters (v, k, ) in Zpw, where p is a prime with p  w and n = pe with n/p  3
+(mod 4). Suppose that for every  = 0 in Zw with (p - 1) = 0 there is an x  Zw with
+4x = 0 such that the product x in the ring Zw has order 2. Then there are X0, A  Z[Zw]
+such that A and A + X0 have coefficients in {0, ±1},
+
+                X0X0(-1) = n  and        A(y)(p A(y) + 2X0(y)) = .
+
+                                        yZw
+
+In particular |X0(y)|  2 for all y, and if p  10, then   2n - 2w.
+
+Proof. As n/p = pe-1  3 (mod 4), we have p  3 (mod 4). Identify Zpw = Zp × Zw, let
+
+t  1  (mod  w)  be  a  primitive root  modulo  p,  let    = p,  and  let  X  =             D(l,  y)   l [y]  
+
+                                                                                    (l,y)
+
+Z[][Zw] be the channel of the proof of Corollary 8.8 for u = pw. As t lies in the decom-
+
+position group of p modulo pw and gcd(n, w) = 1, that proof gives
+
+                X(t) =  j [g] X with   {±1}, j  Zp, g  Zw,                                           (8.7)
+
+                                               48
+where   X (t)     =         t  (Xy  )[y]     because    t     1   (mod w).         The translate [(f, 0)]D has the
+
+                         y
+
+channel f X, for which j becomes j + (t - 1)f . As t  1 (mod p), we may assume j = 0.
+
+  The sign and the shift. Let  be a character of Zw of order dividing 4, and extend
+
+t to Q(, i) by t(i) = i. By (8.7), t((X)) =  (g) (X). We show that (g) = -1.
+
+The  Gauss     sum       =           (    l  )  l  has  2  =  -p  and   t()        =  -,  because      t  is  not  a  square
+                                          p
+                                lZp
+
+modulo p. If t((X)) = -(X), then z = (X)/ is fixed by t, which generates the
+
+Galois group of Q(, i) over Q(i), so z  Q(i). Moreover pz2 = -(X)2 is an algebraic
+
+integer and p is squarefree in Z[i], so z = A0 + B0i with integers A0 and B0, and by (8.6)
+
+                                             n = |(X)|2 = p (A20 + B02),
+
+which is impossible for n/p  3 (mod 4). The trivial character now gives  = 1. Apply-
+
+ing (8.7) p - 1 times gives X = [(p - 1)g]X, and X is invertible in Q()[Zw] by (8.6),
+
+so (p - 1)g = 0. If g = 0, the hypothesis gives an x with 4x = 0 and xg of order 2,
+
+and the character (y) = e2ixy/w has order dividing 4 and (g) = -1. Hence g = 0, and
+
+X(t) = X.
+
+  The shape.         Every coefficient Xy               =         D(l,  y)  l  is  fixed  by  t  and   so  is  an  integer,
+
+                                                               l
+
+since t is a primitive root modulo p. The only linear relation between the powers of
+
+ is 1 +  + · · · + p-1 = 0. So D(l, y) has the same value A(y) for all l = 0, and
+
+D(0, y) = A(y) + Xy, that is,
+
+                     D = P A + X0 with P = Zp × 0 and X0 = X  Z[Zw].
+
+Then X0X0(-1) = n by (8.6), and A and A + X0 have coefficients in {0, ±1}.
+    The count. The coefficient of [(1, 0)] in DD(-1) is
+
+               (            2)A(y)2          2A(y)(A(y)                   )           A(y)(p               2X0(y)).
+                     (p                                           X0(y))
+        =                -           +                        +                =                 A(y)  +
+
+               y                                                                   y
+
+Let p  10. If A(y) = 0, then |X0(y)|  1, and the term of y is 0  2X0(y)2 - 2.
+
+If A(y) = ±1, the term is at least p - 4  6  2X0(y)2 - 2. Summing over y gives
+
+     2         X0(y)2    -  2w  =   2n    -  2w.
+
+            y
+
+    For  = 0 Arasu and Ma prove, without the conditions on n/p and on Zw, that a trans-
+
+late of D is fixed by t and has the form X0 + P A, where X0 has coefficients of absolute
+value at most 2 and X0X0(-1) = n; see [16, Lemma 3.2, Thm. 3.1]. For  = 0 our deter-
+mination of the sign and of the shift uses the two conditions. By Result 2.10 a translate
+
+of X0 is fixed by p, and so is constant on the orbits of y   py on Zw (Appendix B).
+
+Twisted contractions over an elementary abelian 2-group. Several channels to-
+
+gether determine a contraction. Let G  E × V be surjective with fibres of size c, where
+
+E is an elementary abelian 2-group, let a be the contraction of D to E × V , and for a
+
+character  of E let                                
+
+                                    X =                     (e) a(e, h) [h]  Z[V ],
+
+                                                   eE, hV
+
+                                                              49
+the contraction to V twisted by  ; for  = 0 it is the contraction to V . Fourier inversion
+
+on E gives
+
+                                                                                    (8.8)
+                      (e) X (h) = |E| a(e, h) for all e  E, h  V,
+
+                 
+
+and X X(-1) = n for  = 0 by (8.6). If gcd(|V |, n) = 1, then Result 8.7 gives multipliers
+that fix a translate of each X with  = 0, and Corollary 2.12 does so for X0. Each X
+then lies in a finite list, and the parameters are excluded if no choice from the lists, with
+independent translates, satisfies (8.8) with |a(e, h)|  c. We call this test a join of the
+channels. It combines the inversion of Lemma 8.1 with Result 8.7.
+
+    Further criteria of this family are in Appendix A: counts on the lines of Zp2 × V and
+on the signs L, two criteria for the channels of a quotient Zp × Zr, five joins (Proposi-
+tions A.37­A.41), and two criteria for channels over a 2-group.
+
+9 Constructions
+
+This section constructs signed difference sets. The transfer theorem (Theorem 9.2), a
+signed form of Davis and Jedwab's covering extended building sets [23], carries a signed
+difference set from one group to others with the same subgroup and quotient. Relative
+difference sets give signed difference sets (Theorems 9.6 and 9.7), doubling is the converse
+of halving (Theorem 9.8), and a skew Hadamard difference set minus a partial difference
+set is a signed difference set (Proposition 9.10). The sets obtained in the cases of Gordon's
+table are listed in Section 10.3.
+
+9.1 Transfer
+
+Definition 9.1. Let N be a subgroup of G and D  Z[G] with coefficients in {0, ±1}.
+Then D is cross-constant over N if for all x, y  G with y - x / N the sum
+
+                            
+                                D(x + a) D(y + a + m)
+
+                            aN
+
+does not depend on m  N .
+
+We  write   (x)  =          D(x + a)  for  the  coset  sums  of D  over N .  If  D  is cross-constant
+
+                        aN
+
+over N , the autocorrelation of D outside N depends only on , and the pieces of D on
+
+the cosets of N can be moved to the cosets of a copy of N in another group.
+
+Theorem 9.2 (transfer). Let G and H be finite abelian groups, N a subgroup of G, and
+D  Z[G] an element with coefficients in {0, ±1} that is cross-constant over N , with coset
+sums .
+
+(a) If  : G  G satisfies  (x + a) =  (x) + a and  (x) - x / N for all x  G and
+
+     a  N , then
+                                  |N |2  D(x) D( x) =  (x) ( x).
+
+                            xG                         xG
+
+                                                50
+
