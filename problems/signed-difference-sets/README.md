@@ -2,9 +2,9 @@
 
 Which ±1 patterns with perfectly flat autocorrelation exist? Settling open entries of
 Gordon's table of signed difference sets, circulant weighing matrices included.
-**Status:** 19,120 open entries settled: 482 sets found, 18,638 proved impossible; 95.7% of
-Gordon's table settled, counting results from the literature and other sources (3,065 not settled here; baseline
-`signed-difference-sets/p2-baseline-5`, 2026-12-04).
+**Status:** 19,121 open entries settled: 482 sets found, 18,639 proved impossible; 95.7% of
+Gordon's table settled, counting results from the literature and other sources (3,064 not settled here; baseline
+`signed-difference-sets/p2-baseline-6`, 2026-12-04).
 
 ## Solutions
 [solutions.md](solutions.md) (Z1–Z119); entries the table lists as open although published work
