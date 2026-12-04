@@ -39,16 +39,23 @@ def keyed(prefix: str, key: str, value: str) -> str:
 
 
 def johnson_certified(opened: list[dict]) -> set[str]:
-    """Ids of JOHNSON_CERTIFIED: cases open after He and Wu that are not ours, open at the baseline or already recorded
-    there as Lean without a Solution. They leave the open count as decided elsewhere (Johnson's, not ours)."""
+    """Ids of JOHNSON_CERTIFIED that are not ours at the baseline: cases open after He and Wu, open at the baseline or
+    already recorded there as Lean without a Solution. They leave the open count as decided elsewhere (Johnson's, not
+    ours). A case that is a Solution of ours at the baseline counts as ours (N28227, Z111); his set stays certified."""
     with JOHNSON_CERTIFIED.open(encoding="utf-8") as f:
         ids = [r["id"] for r in csv.DictReader(f, delimiter="\t")]
     by_id = {r["id"]: r for r in opened}
     assert len(set(ids)) == len(ids), "johnson_certified.tsv lists a case twice"
+    out = set()
     for i in ids:
         r = by_id.get(i)
-        assert r and not r["solution"] and (r["status"] == "open" or r["lean"]), f"{i}: not a case open here"
-    return set(ids)
+        assert r, f"{i}: not a case open in Gordon's table"
+        if r["solution"]:
+            assert r["status"] == EXISTS, f"{i}: certified as Johnson's set, but ours says {r['status']}"
+            continue
+        assert r["status"] == "open" or r["lean"], f"{i}: not a case open here"
+        out.add(i)
+    return out
 
 
 def main() -> None:

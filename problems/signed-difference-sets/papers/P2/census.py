@@ -597,7 +597,7 @@ def main() -> None:
         else:
             kept.append(line)
     CENSUS_TEX.write_text("".join(kept), encoding="utf-8", newline="\n")
-    certified_lean = {r["id"]: r["lean"] for r in read_tsv(nb.JOHNSON_CERTIFIED)}
+    certified_lean = {r["id"]: r["lean"] for r in read_tsv(nb.JOHNSON_CERTIFIED) if r["id"] in johnson_certified}
     write_cases(rows, claims, first, gordon, {r["id"]: r for r in sieved}, certified_lean, compiled)
 
 

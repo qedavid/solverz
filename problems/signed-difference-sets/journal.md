@@ -2,7 +2,7 @@
 
 ## 2026-12-04
 
-- 18:14 Z111-Z115 into `solutions.md` (approved by the user: the ten cases of 2026-12-01 after R129 and the axioms check of 2026-12-03, N31416 on 2026-12-03 after R132): N28227 exists (Z111); N16674, N16721, N41357, N61286 (Z112), N51446, N60368 (Z113), N23549, N23579, N3985 (Z114), N31416 (Z115) none; 11 rows settled in `instances.csv`; N28227 leaves `papers/P2/data/census/johnson_certified.tsv` (Johnson's set stays its first public record). The FMX notes of Z20, Z50, Z96 corrected (Feng-Momihara-Xiang 2016 first public record for 10 of our sets; P2 source check X1-X4).
+- 18:14 Z111-Z115 into `solutions.md` (approved by the user: the ten cases of 2026-12-01 after R129 and the axioms check of 2026-12-03, N31416 on 2026-12-03 after R132): N28227 exists (Z111); N16674, N16721, N41357, N61286 (Z112), N51446, N60368 (Z113), N23549, N23579, N3985 (Z114), N31416 (Z115) none; 11 rows settled in `instances.csv`; N28227 counts as ours in the census (Johnson's set stays certified in Lean and its first public record). The FMX notes of Z20, Z50, Z96 corrected (Feng-Momihara-Xiang 2016 first public record for 10 of our sets; P2 source check X1-X4).
 - 04:45 R131 addendum: all 70 of Johnson's Lean nonexistence proofs compile in his own environment (v4.33.0-rc1, his flags) and give our `HasSDS` statement with the standard axioms: SURVIVES for all 70.
 
 ## 2026-12-03
