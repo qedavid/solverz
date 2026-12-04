@@ -1,6 +1,6 @@
 \section{Counting conditions}\label{sec:family3}
 
-The criteria of this section use no characters: they count the pairs $(x,x+g)$ by the coefficients of a signed
+The criteria of Sections~\ref{sec:parity} and~\ref{sec:complement} use no characters: they count the pairs $(x,x+g)$ by the coefficients of a signed
 difference set $D$ at $x$ and at $x+g$. For $v$ odd and $\lambda$ even, parity makes every $g\neq0$ a difference of two
 zeros of $D$. The nonnegativity of $G-D$ bounds the number of coefficients $-1$, and for $k = v-1$ and
 $n\equiv1\pmod4$ either $s = 0$ or $n$ is a square.
@@ -47,9 +47,10 @@ In the proof of Theorem~\ref{thm:parity}, $u(g)$ is odd for every $g\neq0$. If $
 positive integers have the sum $v-1$, so $u(g) = 1$ for every $g\neq0$, while $u(0) = d$.
 \end{proof}
 
-For $\lambda = 0$ and $v>1$ the bound of Theorem~\ref{thm:parity} reads $v\ge k+\sqrt k+1$. For weighing matrices of
-odd order, equality is known to hold only if there is a projective plane of order $\sqrt k = d-1$;
-see~\cite[p.~1]{christian-shader}.
+For $\lambda = 0$ and $v>1$ the bound of Theorem~\ref{thm:parity} reads $v\ge k+\sqrt k+1$. For all weighing
+matrices of odd order, equality needs a projective plane of order $\sqrt k = d-1$~\cite[\S2]{wallis-whiteman},
+\cite[Thm.~1(iv)]{arasu-seberry}; see also~\cite[p.~1]{christian-shader}. For $G$-invariant ones
+Corollary~\ref{rem:parity} gives more: the zeros form a planar difference set of order $d-1$ in $G$.
 
 \begin{example}\label{ex:parity}
 There is no signed difference set with parameters $(47,41,20)$ in $\mathbb{Z}_{47}$: here $d = 6$ and
@@ -95,24 +96,34 @@ gives~\eqref{eq:comp2}.
 
 The theorem does not assume $s\ge0$, and it is strong when $s>0$ is large, so that $\mu'$ is small. A related
 counting argument is the proof of Arasu, Bayes and Nabavi~\cite[Thm.~3.4]{abn} that there is no
-$\mathrm{CW}(88,81)$: it contracts to $\mathbb{Z}_{44}$ and counts how the zeros pair up under the multiplier orbits,
-and it does not use $G-D$.
+$\mathrm{CW}(88,81)$: it contracts to $\mathbb{Z}_{44}$, counts how the seven zeros meet the fibres, and then fits
+the coefficients to the orbits of the multiplier $3$; it does not use $G-D$.
 
 \begin{example}\label{ex:complement}
-There is no signed difference set with parameters $(9,8,1)$ in $\mathbb{Z}_3^2$. Here $s^2 = 16$, and we may take
-$s = 4$. Then $k_- = 2$ and $\mu' = 2$, so that~\eqref{eq:comp1} with $E = 0$ reads $2\le0$.
+There is no signed difference set with parameters $(54,52,16)$ in a group of order $54$. Here $s^2 = 900$, and we
+may take $s = 30$. Then $k_- = 11$ and $\mu' = 10$, so that~\eqref{eq:comp1} with $E = 0$ reads $110\le106$.
 \end{example}
 
 \subsection{Signed difference sets with one zero}\label{sec:onezero}
 
-\begin{proposition}[after Delsarte, Goethals and Seidel, and Arasu, Jungnickel, Ma and Pott]\label{res:onezero} % C107
+\begin{proposition}[one zero]\label{res:onezero} % C107
 Let $D$ be a signed difference set with parameters $(v,v-1,\lambda)$ such that $n = v-1-\lambda$ is positive and
 $n\equiv1\pmod4$. Then $s = 0$, or $n = m^2$ for an integer $m$ that divides $s$.
 \end{proposition}
 
-Such a $D$ has one zero. For $n\equiv1\pmod 4$ it is symmetric up to a
-translate~\cite[Thm.~2.1 and \S2, remark~(ii)]{dgs71}, its minus points form a partial difference
-set~\cite{ajmp}, and the integrality of the eigenvalue multiplicities gives the conclusion.
+\begin{proof}
+Such a $D$ has one zero; translating $D$, we may assume that it is $0$. The coefficients of $X = G-D$ are $1$ at $0$,
+$2$ at the minus points and $0$ elsewhere. For $g\neq0$ the coefficient of $[g]$ in $XX^{(-1)}$ is therefore
+congruent to $X(g)+X(-g)$ modulo $4$, as its other terms are $0$ or $4$, and by~\eqref{eq:complement} it is
+$\mu' = v-2s+\lambda$. As $s\equiv k = n+\lambda\pmod 2$, we get $\mu'\equiv1-n\equiv0\pmod 4$. So $X(g)+X(-g)$, a sum
+of two elements of $\{0,2\}$, is divisible by $4$, and $D = D^{(-1)}$. Then every $\chi(D)$ is real, and
+$\chi(D) = \pm\sqrt n$ for $\chi\neq\chi_0$ by~\eqref{eq:sdschar}. If $f_+$ of these values are $\sqrt n$ and $f_-$
+are $-\sqrt n$, Fourier inversion at $0$ gives $0 = v\,D(0) = s+(f_+-f_-)\sqrt n$. So $s = 0$, or
+$\sqrt n = -s/(f_+-f_-)$ is rational, hence an integer $m$, and $m$ divides $s$.
+\end{proof}
+
+For $\lambda\neq0$ the symmetry is~\cite[Thm.~2.1]{dgs71}, and by Theorem~\ref{thm:pdsconverse} the minus points then
+form a partial difference set.
 
 Further criteria of this kind are in Appendix~\ref{app:technical}: for the equality case of
 Corollary~\ref{rem:parity} (Theorem~\ref{thm:planar}), for $k = v-1$ (Theorem~\ref{thm:pdsconverse},
