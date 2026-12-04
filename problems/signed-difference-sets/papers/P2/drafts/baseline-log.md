@@ -68,6 +68,9 @@ Work list: the researcher's brief of 2026-12-04 (steps 1 to 5, then the data pac
 - 18:58-18:59 Root build 2 with CosetRows Part90 and Part92 (built by lane 2): passed, 12,263 jobs, 65 s; their two
   theorems standard axioms (`Axioms4.lean`). Committed (9b7e57e6). Root closure now 3,216 modules; 233 committed
   modules stay outside.
+- 19:02 Root build 3 with General.EPattern and Tests.GeneralEPattern (committed at 18:49 in c5944ed6, after the
+  survey; built, sorry-free): passed, 12,265 jobs, 30 s; `General.ma_exists_epattern` standard axioms. Committed
+  (9633fc2e). Root closure now 3,218 modules; 233 committed modules stay outside.
 
 ## Step 5: what changes in the text with the baseline (not edited here)
 
@@ -112,9 +115,9 @@ patch), then rerun `data/method/size.py` and `keycheck.py` (they record the tag)
 
 ## Part 2: the data package draft
 
-`F:\WIN_DATA\Documents\Coding\sds-data-v1.0\` (outside the repository; 63 MB, 3,758 files; nothing published):
+`F:\WIN_DATA\Documents\Coding\sds-data-v1.0\` (outside the repository; 63 MB, 3,760 files; nothing published):
 `README.md` (placeholders `<TAG>`, `<DATE>`), `NOTICE.md`, `LICENSE` (Apache-2.0), `LICENSE-CC-BY-4.0.txt`,
 `lakefile.toml`, `lean-toolchain`, `lake-manifest.json` (the repository's, renamed package), `SignedDifferenceSets.lean`
-and `SignedDifferenceSets/` (the root's closure, 3,216 modules, with `JohnsonSets/NOTICE.md`), `data/cases.csv` (70,543
+and `SignedDifferenceSets/` (the root's closure, 3,218 modules, with `JohnsonSets/NOTICE.md`), `data/cases.csv` (70,543
 rows, from the preview's regenerated `data/cases.tsv`; `scratch/baseline5/package/make_cases.py`), `data/objects/`
 (the 532 committed objects and `_objects.md`). Not built there (a standalone build needs the Mathlib download).
