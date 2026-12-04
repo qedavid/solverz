@@ -611,7 +611,7 @@ FAMILIES = (
     Family(7, "Combining several quotients",
            main=(
                crit("Line tomography", "thm:ils", r"a quotient $\mathbb{Z}_p^2$: one vector per line; a search",
-                 ("Z44", "Z90", "Z109"), ("TomographyFlat.sum_contract_flat",)),
+                 ("Z44", "Z90", "Z109", "Z119"), ("TomographyFlat.sum_contract_flat",)),
                crit("Line sums at $n = p^2$", "thm:tomosq", r"a quotient $\mathbb{Z}_p^2$, $n = p^2$, $cp<q+p-1$, $p\nmid q+1$",
                  ("TomographySquareRows",), ("Tomography.not_hasSDS_sq",), example="ex:tomosq",
                  tests=(Test("Tomography at $n = p^2$"),)),

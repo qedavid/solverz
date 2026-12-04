@@ -30,7 +30,7 @@ sys.path.insert(0, str(HERE))
 import stats  # noqa: E402  (git helpers: tree, blobs, closure)
 
 OUT = HERE / "keycheck.json"
-BASELINE_DEFAULT = "signed-difference-sets/p2-baseline-5"
+BASELINE_DEFAULT = "signed-difference-sets/p2-baseline-6"
 ROOT = stats.ROOT
 NONE, EXISTS = "none", "exists"
 DIRECT, LISTED = "direct", "list"

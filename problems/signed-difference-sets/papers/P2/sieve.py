@@ -230,7 +230,7 @@ LEAN = {
     "Z78": {"ConfinementRows": "confinement", "IntegerChannelRows": "intchannel"}, "Z59": "fibreres",
     "Z55": "crosslink", "Z56": "orbitfibres", "Z58": "periodpair",
     "Z44": {"KleinTomographyRows": "klein", "TomographyRows": "ils", "TomographyQuotRows": "ils",
-            "TomographyFlatRows": "ils"}, "Z90": "ils", "Z109": "ils", "Z45": {"TomographySquareRows": "tomosq", "TwistSelfConjRows": "twist"},
+            "TomographyFlatRows": "ils"}, "Z90": "ils", "Z109": "ils", "Z119": "ils", "Z45": {"TomographySquareRows": "tomosq", "TwistSelfConjRows": "twist"},
     "Z83": "lineblocks", "Z84": "z3z3", "Z85": "ownership", "Z86": "ruleD", "Z91": "tan", "Z98": "tan",
     "Z94": "signedam", "Z93": "dichotomy", "Z87": "ruleT", "Z99": "join2", "Z88": "join4", "Z107": "join4", "Z114": "join4",
     "Z95": "join8", "Z116": "join8", "Z70": "halvedjoin", "Z71": "oddfibre", "Z89": "twoadic", "Z72": "spike",

@@ -10268,6 +10268,7 @@ N36253	SDS(363,329,20,[11,33])	none	7	ils	thm:ils	lean	7	ils			7	yes	Z90	SignedD
 N36254	SDS(363,329,20,[363])	none	5	ruleR	thm:ruleR	lean	5	ruleR			5	yes	Z92	SignedDifferenceSets.G3RRows.n36254_not_hasSDS
 N36255	SDS(363,329,208,[11,33])	none	7	tomosq	thm:tomosq	both	7	tomosq	7	tomosq,lineblocks	7	yes	Z45	SignedDifferenceSets.TomographySquareRows.N36255.not_hasSDS
 N36256	SDS(363,329,208,[363])	none	4	ma	thm:ma	both	4	ma	4,6	ma,maedge,defect,fboundstep,fboundchain,confinement	4,6	yes	Z24	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part04
+N36257	SDS(363,333,54,[11,33])	none	7	ils	thm:ils	lean	7	ils			7	no	Z119	SignedDifferenceSets.TomographyQuotRows.N36257.not_hasSDS
 N36260	SDS(363,333,134,[363])	none	6	unram	thm:unram	both	6	unram	6	fboundstep,fboundchain,unram,ruleqplain,confinement	6	yes	Z30	SignedDifferenceSets.unramifiedRows3_not_hasSDS
 N36265	SDS(363,337,24,[11,33])	none	7	ils	thm:ils	lean	7	ils			7	yes	Z44	SignedDifferenceSets.TomographyQuotRows.N36265.not_hasSDS
 N36266	SDS(363,337,24,[363])	none	6	mcfarland	thm:mcfarland	both	6	mcfarland	6	fboundstep,fboundchain,unram,ruleqplain,confinement	6	yes	Z15	SignedDifferenceSets.OrbitRows.n36266_not_hasSDS
