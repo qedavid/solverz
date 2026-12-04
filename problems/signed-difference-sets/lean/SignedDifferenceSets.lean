@@ -2050,6 +2050,14 @@ public import SignedDifferenceSets.CosetRows.Part89
 public import SignedDifferenceSets.CosetRows.Part90
 public import SignedDifferenceSets.CosetRows.Part92
 public import SignedDifferenceSets.General.EPattern
+public import SignedDifferenceSets.General.MaRules
+public import SignedDifferenceSets.General.Defect
+public import SignedDifferenceSets.General.SelfConjEven
+public import SignedDifferenceSets.General.ArasuMa
+public import SignedDifferenceSets.Tests.GeneralMaRules
+public import SignedDifferenceSets.Tests.GeneralDefect
+public import SignedDifferenceSets.Tests.GeneralSelfConjEven
+public import SignedDifferenceSets.Tests.GeneralArasuMa
 public import SignedDifferenceSets.Tests.GeneralEPattern
 
 /-!

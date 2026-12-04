@@ -63,7 +63,9 @@ CLOSER = {
     "thm:johnsonA": ["JohnsonA.IsSDS.exists_fixed_of_johnsonM", "JohnsonA.neg_beta_le", "JohnsonA.johnsonM_dvd_W"],
     "thm:mcfarland": ["IsSDS.exists_translate_fixed'"],
     "thm:contracted": ["IsSDS.exists_translate_fixed_contract'"],  # numbered in step C5
-    "thm:exempt": ["IsSDS.exists_translate_fixed_contract_selfConj"],
+    "thm:exempt": ["General.IsSDS.exists_translate_fixed_contract_selfConj", "General.IsSDS.selfConjEven_contract",
+                   "IsSDS.exists_translate_fixed_contract_selfConj"],
+    "cor:macomb": ["General.ma_comb"],
     "thm:partial": ["MF.exists_multiplier_of_partial"],
     "thm:fbound": ["IsSDS.totient_mul_le_of_chain"],
     "thm:kronecker": ["IsSDS.exists_translate_fixed_of_prime"],
@@ -89,12 +91,12 @@ CLOSER = {
     "thm:halving": ["hasSDS_half_of_parity", "halves_of_isSDS", "IsSDS.exists_halving_params", "exists_halves_params"],
     "prop:divided": ["General.ma_exists_divided", "General.ma_exists_divided2", "General.ma_dvd_contract_quot_sub",
                      "IsSDS.exists_divided", "IsSDS.exists_divided2", "Ma.dvd_contract_quot_sub", "IsSDS.prod_dvd_divided_sub"],
-    "cor:mod8": ["not_hasSDS_of_maDescent", "DescentCert.not_hasSDS"],  # C26's HalfCert.not_hasSDS is thm:halving's
-    "thm:block": ["FibreBlock.IsSDS.block_cls", "FibreBlock.block"],
+    "cor:mod8": ["General.ma_mod8", "not_hasSDS_of_maDescent", "DescentCert.not_hasSDS"],  # C26's HalfCert.not_hasSDS is thm:halving's
+    "thm:block": ["General.block", "FibreBlock.IsSDS.block_cls", "FibreBlock.block"],
     "rem:defect": ["FibreBlock.sum_prim_sq"],  # Lemma (variation along P)
     "thm:epattern": ["General.ma_exists_epattern", "IsSDS.exists_epattern_root", "IsSDS.exists_epattern", "EOnlyCert.not_hasSDS"],  # C113, normal form along P
     "lem:pointmass": ["General.pointmass", "General.exists_multiplier_of_dvd_W"],
-    "thm:defectmult": ["IsSDS.exists_fixed_of_defect"],
+    "thm:defectmult": ["General.exists_fixed_of_defect", "IsSDS.exists_fixed_of_defect"],
     "thm:ramified": ["RM.pow_dvd_cross_ram", "General.pointmass"],
     "rem:ramified": ["General.pow_mul_pow_dvd_cross_ram", "General.exists_fixed_of_ramified"],
     "prop:ruleq": ["RuleQ.mul_le_unforced"],
@@ -115,7 +117,7 @@ CLOSER = {
                          "IndexQSplit.false_of_splitCheck"],
     "thm:ils": ["TomographyFlat.sum_contract_flat", "Tomography.sum_contract_lines"],
     "thm:tan": ["IsSDS.exists_channel_twist", "IsSDS.exists_channel_shift"],
-    "thm:signedam": ["ArasuMa.exists_x0_of_a1Base", "ArasuMa.two_mul_sub_le"],
+    "thm:signedam": ["General.exists_x0", "ArasuMa.exists_x0_of_a1Base", "ArasuMa.two_mul_sub_le"],
     "thm:dichotomy": ["CentreDichotomy.dichotomy", "CentreDichotomy.sq_dvd_of_const_mod"],
     # the technical appendix
     "prop:exp27": ["not_hasSDS_of_d3"],
@@ -201,11 +203,8 @@ CLAUSE = {
                  r"gives; the next two for a composite $q$", []),
     "thm:selfconjvalue": (r"in the equivalent form on the primitive part of the coset sums", []),
     "thm:modq": (r"in the form for every $\psi$ with $\psi(G) = 0$", []),
-    "cor:macomb": (CYCLO, ["General.cycloFacts_pow"]),
     "prop:divided": (r"in~(b) the sum relation is squared, which allows either sign of $s$", []),
     "prop:maedge": (r"the sentence after it: {0}", ["General.IsSDS.prime_dvd_lam_of_cyclic_sylow"]),
-    "cor:mod8": (CYCLO, ["General.cycloFacts_pow"]),
-    "thm:block": (CYCLO, ["General.cycloFacts_pow"]),
     "thm:smallexp": (r"as tests, the contrapositive for both signs of $s$; that $n$ is a square: {0}",
                      ["General.exists_sq_of_two_quot"]),
     "ex:complement": (r"the two cases of the table; the bound holds in every group of order $54$", []),
@@ -213,7 +212,6 @@ CLAUSE = {
     "ex:smt": (r"for a translate of the printed set", []),
     "thm:lineblocks": (CYCLO + r"; the formula for $k$ is a step of {1}",
                        ["General.cycloFacts_pow", "LineBlocks.not_hasSDS"]),
-    "thm:signedam": (r"for a given primitive root $t$, the certificate \lean{ArasuMa.A1Base}", []),
     "ex:twins": (r"the four sets; the pieces and the transfer between them are not formalized", []),
     "ex:skewpds": (r"for the given $Q$ and $B$; that they are Paley's set and the set of Berlekamp, van Lint and Seidel "
                    r"is not formalized", []),
