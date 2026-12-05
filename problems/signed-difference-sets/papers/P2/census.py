@@ -415,6 +415,8 @@ def main() -> None:
         out.append(m(f"{stem}First", f(first_ours[s])))
     out.append(m("oursFirstPaper", f(first_ours[Src.PAPER])))
     assert sum(first_ours.values()) == len(ours)
+    # the cases settled here for which another public source has the earlier record (the Introduction, R148 O1)
+    out.append(m("othersFirst", f(len(ours) - first_ours[Src.OURS] - first_ours[Src.PAPER])))
     assert len(decided_v2) == sum(not gordon[k]["method"].startswith(GORDON_HE_WU) for k in claims[Src.GORDON_V2]
                                   if by_key[k]["source"].startswith(GORDON_V1_OPEN)), "v2.0 and we split He-Wu differently"
     only_ours = [r for r in ours if not any(claims[s].get(r["key"], Claim(OPEN, "")).verdict in DECIDED for s in OTHERS)]

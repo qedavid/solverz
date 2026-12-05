@@ -8,7 +8,7 @@
     ybar stacked, bar width=0.62,
     xmin=-0.6, xmax=4.6, ymin=0, ymax=31000, % room for the label of the highest bar
     xtick=data, xticklabels from table={build/fig-open.dat}{label},
-    xlabel={order $v$}, ylabel={cases},
+    xlabel={group order $v$}, ylabel={cases},
     scaled y ticks=false,
     yticklabel style={/pgf/number format/1000 sep={\mbox{,}}},
     tick label style={font=\small}, label style={font=\small},
@@ -28,8 +28,9 @@
   \legend{open after this paper, settled here, settled otherwise, settled by He and Wu}
 \end{axis}
 \end{tikzpicture}
-\caption{The \sourceOpen{} cases listed as open in Gordon's table~\cite{gordon-db}, by order $v$: the full bars before, the
+\caption{The \sourceOpen{} cases listed as open in Gordon's table~\cite{gordon-db}, by group order $v$: the full bars before, the
 dark parts (numbers above the bars) the \stillOpen{} still open after this paper. He and Wu~\cite{he-wu} settled
-\heWuSettled{}, this paper \ourRows{}, and \figOpenOther{} were settled otherwise (by published results, or first in Gordon's repository).}
+\heWuSettled{}, this paper \ourRows{}, and \figOpenOther{} were settled otherwise (by published results, first in version~2.0 of Gordon's table, or by sets of Johnson's
+dataset~\cite{johnson-sds}).}
 \label{fig:open}
 \end{figure}

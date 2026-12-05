@@ -4,7 +4,8 @@
 We settle \ourRows{} of the \openAfterHeWu{} cases of Gordon's table of signed difference sets in abelian groups
 that were open after the work of He and Wu: we give a set in \ourExists{} of them and prove that the other
 \ourNone{} have none. Each case is settled by a theorem that the proof assistant Lean~4~\cite{lean4,mathlib} has
-checked.
+checked. For \othersFirst{} of these cases, \exFirstOthers{} of them with a set, an earlier public record of the
+answer is in one of the sources named at the end of Section~\ref{sec:intro-table}.
 
 \subsection{Signed difference sets and Gordon's table}\label{sec:intro-table}
 
@@ -15,7 +16,8 @@ $G$ is an element $D$ of the group ring $\mathbb{Z}[G]$ with coefficients in $\{
 \]
 that is, $D$ has $k$ nonzero coefficients and $\sum_xD(x)D(x+g) = \lambda$ for every $g\neq0$. Gordon~\cite{gordon}
 introduced these objects as a common generalization of difference sets, which have no coefficient $-1$, and of
-circulant weighing matrices, which have $\lambda = 0$ and $G$ cyclic. His table~\cite{gordon-db} records, for each
+circulant weighing matrices, which have $\lambda = 0$ and $G$ cyclic. For cyclic $G$ these are the ternary
+sequences with two-level autocorrelation~\cite{hrs}; constructions are in~\cite{gordon,hcg}. His table~\cite{gordon-db} records, for each
 parameter set in its range and each abelian group of order $v$, whether a signed difference set exists, does not
 exist, or is not known; we call a parameter set with one group a \emph{case}. In the version we start from,
 \sourceOpen{} of the \tableRows{} cases are open. He and Wu~\cite{he-wu} settled \heWuSettled{} of them by four
@@ -27,12 +29,20 @@ difference set and \ourNone{} have none. For each of these \ourRows{} cases (\ou
 theorem of the Lean library described in Section~\ref{sec:method}.
 \end{theorem}
 
-Figure~\ref{fig:open} shows the open cases by order, before and after. Of the cases that Theorem~\ref{thm:main}
+Figure~\ref{fig:open} shows the open cases by group order, before and after. Of the cases that Theorem~\ref{thm:main}
 leaves, \sieveElsewhere{} are decided by published results, by version~2.0 of the table or by sets of Johnson's
 dataset~\cite{johnson-sds} (Section~\ref{sec:settling}); among them are \correctionsOpen{} that the table lists as
 open although published results decide them (Section~\ref{sec:corrections}). The other \stillOpen{} cases are not
 settled here. Other public sources claim an answer for most of them, and \unionOpen{} are decided in no source we
 know (Section~\ref{sec:open}).
+
+The public sources that decide cases of the table besides the literature are version~2.0 of the table
+itself~\cite{gordon-db-0363d5b}, the datasets of Masselot~\cite{masselot} and Johnson~\cite{johnson-sds}, the
+preprints of Gokanakonda~\cite{gokanakonda} and Johnson~\cite{johnson-method,johnson-p3,johnson-135,johnson-p2b},
+two ProofXiv notes~\cite{proofxiv-a,proofxiv-b} and the repository of 4ndrxxs~\cite{4ndrxxs}.
+Table~\ref{tab:state} in Appendix~\ref{app:tables} counts, for each source, the cases settled here for which it is
+the first public record that we know; the data file gives the source for each case. Where a statement of this paper
+is also in one of these sources, or is contained in a result there, we say so at the statement.
 
 \input{figures/open}
 
@@ -77,12 +87,12 @@ Schmidt's field descent and the $F$-bound & \S\ref{sec:fielddescent}\\
 McFarland's multiplier theorem; Gordon and Schmidt's exemption of self-conjugate primes &
   \S\ref{sec:prelimmult}, \S\ref{sec:carry}\\
 The inversion formula of Iiams, Liebler and Smith; Tan's multiplier theorem & \S\ref{sec:lines}, \S\ref{sec:channels}\\
+The zero-count bound for weighing matrices of odd order, for $v$ odd and $\lambda$ even & \S\ref{sec:parity}\\
 \midrule
 \multicolumn{2}{@{}l}{\emph{Carries over at a cost}: $\mu'$ in place of $\lambda$}\\
 \midrule
 The Second Multiplier Theorem and Miller's theorem at a prime dividing $v$, for $G-D$ &
   \S\ref{sec:viacomplement}\\
-Bounds from the complement of a difference set, now on the coefficients $-1$ & \S\ref{sec:complement}\\
 \midrule
 \multicolumn{2}{@{}l}{\emph{Does not hold, or is open}}\\
 \midrule
@@ -92,7 +102,7 @@ Ma and Schmidt's lemma for a non-cyclic Sylow $p$-subgroup: open & \S\ref{sec:pr
 \midrule
 \multicolumn{2}{@{}l}{\emph{New}}\\
 \midrule
-Support parity: counting with the zeros of $D$ & \S\ref{sec:parity}\\
+Bounds on the number of coefficients $-1$, from $G-D\ge0$ & \S\ref{sec:complement}\\
 Character values on quotients of prime-power order, without self-conjugacy & \S\ref{sec:pgroup}\\
 Slice congruences at a prime that divides $v$ and divides $n$ exactly once & \S\ref{sec:slice}\\
 The $F$-bound from multipliers & \S\ref{sec:fielddescent}\\
@@ -109,7 +119,7 @@ Signed combinations of relative difference sets; a skew Hadamard difference set 
 \subsection{New results}\label{sec:intro-new}
 
 Where the classical results did not decide a case, we looked for new criteria, and for constructions where a
-search found a set. Five results show their kind. In each, $D$ is a signed difference set with parameters
+search found a set. Four results show their kind. In each, $D$ is a signed difference set with parameters
 $(v,k,\lambda)$ in $G$.
 
 \begin{itemize}
@@ -119,10 +129,6 @@ $(v,k,\lambda)$ in $G$.
 \item \emph{Cube rule} (Theorem~\ref{thm:cube}). Let $n = pm^2$ with a prime $p\equiv1\pmod 3$ and every prime
   divisor of $m$ congruent to $2$ modulo $3$, and write $p = x^2-xy+y^2$. If $G$ has a quotient $\mathbb{Z}_3^r$,
   then $r\le2w+1$, where $3^w$ is the power of $3$ in $xy(x-y)$. The bound depends on $p$ alone.
-\item \emph{Large primes} (Corollary~\ref{cor:ruleP}). Let $|G| = pw$ with a prime $p\nmid w$ and
-  $3\le w\le p-2$. Then $G$ has no signed difference set such that $p$ divides $n$ exactly once. This follows from
-  congruences modulo $p$ between the restrictions of $D$ to the cosets of the subgroup of index $p$
-  (Theorem~\ref{thm:slice}).
 \item \emph{The $F$-bound from multipliers} (Theorem~\ref{thm:unram}). Let $\mathbb{Z}_u$ be a quotient of $G$
   with fibres of size $c$ and $\gcd(u,n) = 1$, and let $u = Fd$ be such that every $t = 1+Fj$ with $0\le j<d$ is
   prime to $u$ and lies in the set $M(n,u)$ of~\eqref{eq:mset}. Then $\phi(u)\,n\le uFc^2$. Here McFarland's
@@ -130,34 +136,30 @@ $(v,k,\lambda)$ in $G$.
 \item \emph{A construction} (Theorem~\ref{thm:rdsminus}). Let $R$ be a relative difference set in $G$ relative to
   a subgroup $N$ of order $m\ge2$, with $q>0$ elements, one in each coset of $N$ other than $N$ itself. Then
   $R-N$ is a signed difference set if and only if $q = (m+1)^2$, and its parameters are then
-  $\bigl(m((m+1)^2+1),\,(m+1)^2+m,\,m\bigr)$. For $m = 2,3,4$ these are the parameters of three of the sporadic sets
+  $\bigl(m((m+1)^2+1),\,(m+1)^2+m,\,m\bigr)$. Such $R$ exist in cyclic groups whenever $m+1$ is a prime
+  power (Bose; Section~\ref{sec:pdsrds}). For $m = 2,3,4$ these are the parameters of three of the sporadic sets
   of~\cite[Table~1]{gordon}.
 \end{itemize}
 
 The \ourExists{} sets have \exTriples{} parameter sets; most were found by searches that the theory guides
 (Section~\ref{sec:setsfound}, Appendix~\ref{app:setsearch}).
 
-\subsection{Formal verification and related work}\label{sec:intro-lean}
+\subsection{Formal verification}\label{sec:intro-lean}
 
 Each criterion is proved once in Lean, for every finite abelian group. A case is settled when the library proves
-that its group has a signed difference set with its parameters, or that it has none, by a theorem whose statement
-names the group and the parameters. For a case without a set the proof applies a criterion to the case; where the
+that its group has a signed difference set with its parameters, or that it has none, by a theorem about the case,
+or about every case of a list that contains it (Section~\ref{sec:method-case}). For a case without a set the proof applies a criterion to the case; where the
 criterion needs a finite computation, the result of the computation is a certificate that Lean checks. The
 programs that search and write the certificates are not trusted. Section~\ref{sec:conventions} states the
-conventions: every numbered statement is formalized, except those marked with a dagger; a Result is a known
+conventions: every numbered Theorem, Proposition, Lemma and Corollary is formalized, except those marked with a
+dagger; a Result is a known
 theorem, quoted with its source; and claims that rest on a computer search without a Lean certificate are named as
 such and settle no case.
-
-Independently, Johnson~\cite{johnson-sds,johnson-p3,johnson-p2b,johnson-135,johnson-method},
-4ndrxxs~\cite{4ndrxxs}, the authors of two ProofXiv notes~\cite{proofxiv-a,proofxiv-b} and He and Wu~\cite{he-wu}
-have worked on the open cases of this table; Section~\ref{sec:census} credits the first public record of each case
-(Table~\ref{tab:state}). Where a statement of this paper is also in one of these sources, or is contained in a
-result there, we say so at the statement.
 
 \subsection{Organization}\label{sec:intro-outline}
 
 Section~\ref{sec:prelim} fixes the notation. Sections~\ref{sec:family3} to~\ref{sec:family7} give the nonexistence
-criteria by method, in the order of Table~\ref{tab:carryover}; each states the known results it uses with their
+criteria by method; each states the known results it uses with their
 sources, then the new ones. Section~\ref{sec:family8} has the constructions. Section~\ref{sec:census} applies all
 of this to Gordon's table and to tables of difference sets and weighing matrices, and describes the cases not
 settled here. Section~\ref{sec:method} describes the formalization, and Section~\ref{sec:problems} lists open

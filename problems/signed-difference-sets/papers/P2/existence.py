@@ -175,7 +175,8 @@ def main() -> None:
             macro("exFirstFmx", fmt(sum(w == FIRST_FMX for w in first.values()))),
             macro("exFirstJohnson", fmt(sum(w == FIRST_JOHNSON for w in first.values()))),
             macro("exFirstMasselot", fmt(sum(w == FIRST_MASSELOT for w in first.values()))),
-            macro("exFirstGokanakonda", fmt(sum(w == FIRST_GOKANAKONDA for w in first.values())))]
+            macro("exFirstGokanakonda", fmt(sum(w == FIRST_GOKANAKONDA for w in first.values()))),
+            macro("exFirstOthers", fmt(sum(w != FIRST_OURS for w in first.values())))]  # another source first (R148 O1)
     assert TRANSFER_EXPLAINS <= sum(cls[r["method_class"]][1] == "transfer" for r in methods)
     out += [macro("exTransferReach", fmt(TRANSFER_REACH)), macro("exTransferExplains", fmt(TRANSFER_EXPLAINS))]
     out += [macro("exSets", fmt(len(methods))),
