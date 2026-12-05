@@ -33,7 +33,10 @@ history-free snapshot (p2-baseline-6's files with `objects/`, `papers/P2/zenodo/
 tag `signed-difference-sets/data-v1.0`). Refuter R145 then R151: statements, sets, package, counts SURVIVE; the credits
 (as P2 states them), the references (one list, checked both ways) and our first public records (`ours.py`: the first push
 whose state has the answer in the case table or in a Lean theorem of any name without hypotheses; ProofXiv B first on
-2026-11-19) fixed through 63bc8eea. Candidate: snapshot baa5d059, `F:\WIN_DATA\Documents\Coding\sds-data-v1.0\`.
+2026-11-19) fixed through 63bc8eea. Scope (the user, 2026-12-05): only what P2 counts as settled here (our Solutions,
+19,121 cases) and the 3 sets beyond the repository; the zip holds only the 2,660 modules these need, under a generated
+root in lean/ (checked with lake env lean); the paper's title is not named. Candidate: snapshot ea3f4855,
+`F:\WIN_DATA\Documents\Coding\sds-data-v1.0\`.
 Next: the user's approval, the tag, publishing. For P2: census.py reads our case table only up to 2026-11-19, so its
 first public records miss Lean theorems and later pushes; `papers/P2/zenodo/our-records.tsv` has them (115 cases
 move from Johnson to us, R145/R151); and its same-day order puts us before ProofXiv B, whose page says 00:23 UTC.
