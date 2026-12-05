@@ -188,7 +188,8 @@ a contradiction.
 \end{proof}
 
 By~\cite{4ndrxxs}, a signed difference set with $p\,\|\,n$ in a group of order $pw$ with $w>1$ has $p<w$ and
-$p^2<2n$; this contains Corollary~\ref{cor:ruleP} and the cases $w = 2$ and $w = p-1$.
+$p^2<2n$; this contains Corollary~\ref{cor:ruleP}, which was found independently, and the cases $w = 2$ and
+$w = p-1$.
 
 \begin{example}\label{ex:ruleP}
 There is no signed difference set with parameters $(77,45,1)$ in $\mathbb{Z}_{77}$: here $n = 44 = 4\cdot11$, so
@@ -206,8 +207,8 @@ If $p$ is odd, the two congruences determine $\kappa_j$ modulo $2p$ from $|z_j|$
 \end{corollary}
 
 \begin{proof}
-The coefficient of $[0]$ in $D_jD_j^{(-1)}$ is $\kappa_j$, so Theorem~\ref{thm:slice} with $i = j$ gives the
-congruence modulo $p$. The other statements hold because $D(x)^2 = |D(x)|\equiv D(x)\pmod 2$. If $p$ is odd, then
+The coefficient of $[0]$ in $D_jD_j^{(-1)}$ is $\kappa_j$, so Theorem~\ref{thm:slice} with $i = j$, a case that is
+also in~\cite{4ndrxxs}, gives the congruence modulo $p$. The other statements hold because $D(x)^2 = |D(x)|\equiv D(x)\pmod 2$. If $p$ is odd, then
 $\kappa_j$ is determined modulo $p$ by $z_j^2$, as $p\nmid w$, and modulo $2$ by $|z_j|$.
 \end{proof}
 
@@ -261,7 +262,7 @@ translate, of the element $\sum_j\zeta_p^ja_j$ of $\mathbb{Z}[\zeta_p][V]$, and 
 $t\equiv1\pmod p$ and $p\,\|\,n$ this multiplier lifts to $a$ itself. A multiplier theorem for signed difference sets with $p\,\|\,n$ under conditions of the
 form~\eqref{eq:ramhyp} is also in~\cite{4ndrxxs}. For signed difference sets and their contractions, part~(a) was
 found independently and is the case $t\equiv1\pmod p$ of Johnson's~\cite[Prop.~8.6]{johnson-p3} (see
-also~\cite[Thm.~8.2(b)]{johnson-p3} and~\cite[function \texttt{coprime\_part\_multipliers}]{johnson-sds}). His
+also~\cite[Thm.~8.2(b)]{johnson-p3} and~\cite{johnson-sds}). His
 proposition allows several primes that divide $v$ and divide $n$ exactly once, asks only that $t$ be a square modulo
 each of them, and has a converse.
 
