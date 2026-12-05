@@ -178,3 +178,15 @@ with the user's read, refuter, release.
 - 3b: the 15 order-135 cases with a written proof in Johnson's preprint P1 get the census class "written proof, not
   checked by us" (still not settled here). The census records the kind of public evidence, not its correctness.
 - Open: 3c (the credits table's "new here" for hcg-blocks, hcg-paley; citing Johnson's checker functions by name).
+- From the data release (the user, 2026-12-05: "take the fixes"), on top of the above: (1) the first-public-record
+  rule of `papers/P2/zenodo/ours.py` / `our-records.tsv` (ours = the first push whose state names the answer by the
+  case table or any Lean theorem stating it; the same rule as for other sources) also for P2's census; (2) the
+  credits per method of `papers/P2/zenodo/methods.tsv` for P2's statements and credits table; (3) sources cited by
+  author and year, first public records by author and DOI, no function names (settles 3c); (4) the use of AI in the
+  user's own wording of the release README (replaces 2c).
+- 4: Proposition 'levels' stays as Lean has it; a remark (not formalized) says the condition always holds for
+  gcd(n, w) = 1 by Leung-Schmidt Theorem A (R150).
+- 7: open problem 3 gets one sentence: no counterexample in all stored sets and small groups; open in groups with two
+  cyclic factors of order p^2 or more (the sketch stays unreviewed, no theorem claimed).
+- 8a: N37218, N37219 approved as one Solution (Johnson's dataset v1.0 first public record). 8b: the other ten
+  Klein3Rows cases go on the later list (a cheaper certificate, after Gordon).
