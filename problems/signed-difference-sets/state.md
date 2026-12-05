@@ -9,6 +9,8 @@ the v1.0 data release; then the audit's wave 1 (`papers/P2/drafts/audit-plan.md`
 **Running** (night of 2026-12-05): audit O3 (Section 11, App D, `reviews/R147.md`); the fix agent for R149 (App A first
 half), R146 (second half) and R148 (the Introduction), log `papers/P2/drafts/audit2-fixes-log.md`. Done tonight: the
 Johnson credits (`drafts/johnson-credits-log.md`), the Introduction (baf0b8f6), audits R146, R148, R149, Z120.
+Also running (the second session, since 2026-12-05 03:25): the refuter's second round on the data release's
+credits and first_public (snapshot 20ac8eed; report `scratch/release-v1.0/round2/report.md`).
 **Review IDs:** the user's other session also writes reviews here (R145, the data release). Check `git log -- reviews/R<n>.md`
 before using an ID; the audit of App A's first half moved from R145 to R149.
 **Morning, with the user:** the Introduction; the findings of F6, F7, O3; the user's eight points on Sections 9 to 11.
@@ -23,13 +25,15 @@ round 2 (`papers/P2/drafts/round2-log.md`; changed pages on the user's desktop);
 R114, R133 to R136 stay here and are cited from there.
 **Main.** Everything is merged into main (2026-12-04, ef1a05f5), pushed 2026-12-04 17:58; the solve branch was
 pushed 2026-11-30 (3a39ca8c).
-**Data release** (a second session, 2026-12-04). P2's v1.0 on Zenodo: `papers/P2/zenodo/release.py` (de65d93a) builds
-it from a history-free snapshot (p2-baseline-6's files with `objects/` and `papers/P2/zenodo/`; planned tag
-`signed-difference-sets/data-v1.0`); checks clean: 19,393 rows, each theorem states its row, 506 sets equal to the sets
-their theorems check; `methods.tsv` (names, credits as sources: "Schneider, in preparation" for ours) and
-`metadata.md` done. Next: the refuter's report (running), the user's approval, the snapshot tag, publishing.
-Found: census.py reads our pushes only to 2026-11-19, so 12 of the 13 cases it calls first public in this paper were
-public with the push of 2026-11-30 (`papers/P2/zenodo/late-pushes.tsv`); P2's census needs the same fix.
+**Data release** (a second session, 2026-12-04/05). P2's v1.0 on Zenodo, built by `papers/P2/zenodo/release.py` from a
+history-free snapshot (p2-baseline-6's files with `objects/`, `papers/P2/zenodo/` and Johnson's corrected notice; planned
+tag `signed-difference-sets/data-v1.0`). Refuter R145 (2026-12-05): statements, sets, package, counts SURVIVE; fixed
+since: the 87 credits as P2 states them (0b3c19c3), our first public records from every push, case table or Lean, built
+or not (`ours.py`, `our-records.tsv`; 09e82077: 77 cases move from Johnson to us, 13 of ours to 2026-11-07, none is
+first public in the dataset), the README's references (one author-year list, checked both ways). Candidate: snapshot
+20ac8eed, `F:\WIN_DATA\Documents\Coding\sds-data-v1.0\`. Next: the refuter's second round (running), the user's
+approval, the tag, publishing. For P2: census.py reads our case table only up to 2026-11-19, so its first public
+records miss the Lean pushes and the later pushes; `papers/P2/zenodo/our-records.tsv` has them.
 
 ## Needs the user
 - N36257 as a Solution, after R137.
