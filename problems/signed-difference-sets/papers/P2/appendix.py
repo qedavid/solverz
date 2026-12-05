@@ -4,7 +4,7 @@ A statement's claims are read from the `% C<n>` comment on its \\begin line (or 
 from the Lean column of ../../claims/_claims.md, corrected by RENAME and preceded by the statement's own theorems in CLOSER (not
 repeated; REPLACED: the claims' names are dropped, as they are not this statement's theorem); TESTS go last, after a semicolon.
 A remark gets a row only if CLOSER lists it; NOTE gives the text of a row without a single Lean name; the remarks in brackets
-after a row's names come from AS_TEST, CYCLO_ROWS, T_ARITH_ROWS and CLAUSE; EXTRA lists the searches of Appendix C, which are
+after a row's names come from AS_TEST and CLAUSE; EXTRA lists the searches of Appendix C, which are
 not numbered statements. Every name is checked to be declared in a git-tracked module of the root's import closure. Run it
 after a change to the statements or the claims. How the cited Lean relates to each printed statement is audited in
 data/scope.tsv (an internal file, not printed).
@@ -32,6 +32,10 @@ RENAME = {
     ("C55", "not_hasSDS_of_quot"): "QuotSplit.not_hasSDS_of_quot",
     ("C61", "not_hasSDS_of_quot"): "FibreQuot.not_hasSDS_of_quot",
     ("C83", "not_hasSDS_quot"): "RuleTQuot.not_hasSDS_quot",
+    ("C83", "not_hasSDS_quot_sc"): "RuleTQuot.not_hasSDS_quot_sc",
+    ("C79", "not_hasSDS_sc"): "RuleT.not_hasSDS_sc",
+    ("C75", "not_hasSDS_pigeon"): "CosetOwnership.not_hasSDS_pigeon",
+    ("C75", "not_hasSDS_of_not_dvd"): "CosetOwnership.not_hasSDS_of_not_dvd",
     ("C47", "not_hasSDS_of_modQ"): "ModQSplit.not_hasSDS_of_modQ",
     ("C62", "not_hasSDS_of_orbLat"): "OrbitLattice.not_hasSDS_of_orbLat",
     ("C101", "false_of_resSearch_fixed"): "FibreResidue.false_of_resSearch_fixed",
@@ -90,7 +94,7 @@ CLOSER = {
                   "General.sylow_two_not_dvd_quot"],
     "thm:cube": ["General.cube_rule"],
     "thm:inertia": ["General.no_autocorr_inertia", "General.IsSDS.no_contraction_inertia", "InertiaDescent.false_of_inertia"],
-    "thm:confinement": ["Confinement.mul_le_of_confined"],
+    "thm:confinement": ["General.mul_le_of_confined", "Confinement.mul_le_of_confined"],
     "thm:rigid": ["Rigid.eq_rigid", "FibreBlock.IsSDS.rigid_fibres"],
     "thm:halving": ["hasSDS_half_of_parity", "halves_of_isSDS", "IsSDS.exists_halving_params", "exists_halves_params"],
     "prop:divided": ["General.ma_exists_divided", "General.ma_exists_divided2", "General.ma_dvd_contract_quot_sub",
@@ -121,27 +125,34 @@ CLOSER = {
     "thm:ils": ["TomographyFlat.sum_contract_flat", "Tomography.sum_contract_lines"],
     "thm:tan": ["IsSDS.exists_channel_twist", "IsSDS.exists_channel_shift"],
     "thm:signedam": ["General.exists_x0", "ArasuMa.exists_x0_of_a1Base", "ArasuMa.two_mul_sub_le"],
-    "thm:dichotomy": ["CentreDichotomy.dichotomy", "CentreDichotomy.sq_dvd_of_const_mod"],
+    "thm:dichotomy": ["General.dichotomy", "CentreDichotomy.dichotomy", "CentreDichotomy.sq_dvd_of_const_mod"],
     # the technical appendix
     "prop:exp27": ["not_hasSDS_of_d3"],
-    "thm:edge": ["IsSDS.two_dvd_sub_of_edge", "hasSDS_half_of_parity", "HasSDS.add_le_sq"],
-    "cor:edgeblocks": ["EdgeBlocks.not_hasSDS_of_blocks"],
+    "thm:edge": ["General.IsSDS.two_dvd_sub_of_edge", "IsSDS.two_dvd_sub_of_edge", "hasSDS_half_of_parity",
+                 "HasSDS.add_le_sq"],
+    "cor:edgeblocks": ["General.IsSDS.le_of_edgeBlocks", "EdgeBlocks.not_hasSDS_of_blocks"],
     "thm:rulee": ["RuleE.even_contract"],
-    "prop:blockB": ["false_of_blocking"],
-    "prop:blockM": ["false_of_mass"],
+    "prop:blockB": ["General.card_le_of_blocking", "false_of_blocking"],
+    "prop:blockM": ["General.le_of_mass", "false_of_mass"],
     "prop:blockZ": ["false_of_count3"],
-    "prop:levels": ["Confinement.exists_level", "Confinement.uniform"],
-    "thm:intchannel": ["IntegerChannel.exists_level_sign", "IntegerChannel.fixed_of_rel", "IntegerChannel.mul_le_of_fixed"],
-    "thm:lineblocks": ["General.IsSDS.k_eq_of_lineBlocks", "LineBlocks.IsSDS.fibreTypes", "FibreBlock.IsSDS.rigid_fibres"],
+    "prop:levels": ["General.exists_level", "General.mul_le_of_levels", "Confinement.exists_level", "Confinement.uniform"],
+    "thm:intchannel": ["General.exists_level_sign", "General.le_of_channel", "IntegerChannel.exists_level_sign",
+                       "IntegerChannel.fixed_of_rel", "IntegerChannel.mul_le_of_fixed"],
+    "thm:lineblocks": ["General.IsSDS.k_eq_of_lineBlocks", "General.LineBlocks.IsSDS.fibreTypes", "LineBlocks.IsSDS.fibreTypes",
+                       "FibreBlock.IsSDS.rigid_fibres"],
     "prop:join4": ["not_hasSDS_of_kleinJoinRow"],
     "prop:join8": ["not_hasSDS_of_klein3Row", "not_hasSDS_of_z4z2Row"],
     "prop:oddfibre": ["not_hasSDS_of_liftJoinRow", "not_hasSDS_of_noTwistRow"],
     "prop:fibreres": ["FibreResidue.false_of_resSearch_fixed", "FibreResidue.false_of_varCheck"],
     "prop:orbitfibres": ["OrbitFibres.not_hasSDS_of_row", "OrbitImage.not_hasSDS_of_f2Row"],
-    "prop:ruleD": ["RuleD.not_hasSDS", "RuleD.not_hasSDS_joint", "RuleD.not_hasSDS_vec"],
-    "prop:halvedjoin": ["HalvedJoin.exists_halfPair"],
+    "prop:ruleD": ["General.RuleD.not_hasSDS", "General.RuleD.not_hasSDS_joint", "General.RuleD.not_hasSDS_vec",
+                   "RuleD.not_hasSDS", "RuleD.not_hasSDS_joint", "RuleD.not_hasSDS_vec"],
+    "prop:ruleT": ["General.RuleT.not_hasSDS_sc", "General.RuleTQuot.not_hasSDS_quot_sc",
+                   "General.KroneckerExempt.not_hasSDS_sc_exempt"],  # then the names of C79, C83, C86
+    "prop:ownership": ["General.CosetOwnership.not_hasSDS_pigeon", "General.CosetOwnership.not_hasSDS_of_not_dvd"],
+    "prop:halvedjoin": ["General.HalvedJoin.exists_halfPair", "HalvedJoin.exists_halfPair"],
     "prop:twoadic": ["TwoAdicJoin.exists_normal"],
-    "prop:spike": ["SpikeRule.even_of_spike"],
+    "prop:spike": ["General.SpikeRule.even_of_spike", "SpikeRule.even_of_spike"],
     # section 9
     "res:onezero": ["General.IsSDS.dvd_of_oneZero", "General.IsSDS.skew_of_oneZero", "IsSDS.sum_eq_zero_or"],
     # constructions
@@ -170,7 +181,8 @@ CLOSER = {
     # the technical appendix, new in step C10
     "prop:marked": ["not_hasSDS_of_marked", "not_hasSDS_of_counts"],
     # the audits of 2026-12-05 (R146 M9, R147 O1, R149 O3)
-    "thm:defect": ["IsSDS.false_of_cosetWeights"],
+    "thm:defect": ["General.not_hasSDS_of_cosetWeights", "IsSDS.false_of_cosetWeights"],
+    "thm:periodpair": ["General.not_hasSDS_periodPair"],  # then the names of C97
     "thm:z3z3": ["LineBudgets.not_hasSDS"],
     "prop:modqsplit": ["QuotSplit.no_vector_of_split"],
     "rem:matower": ["MaTowerCert.not_hasSDS"],
@@ -220,18 +232,9 @@ TESTS = {
     "thm:johnsonA": ["JohnsonARows.n31416_not_hasSDS"],
 }
 # rows whose names are only the soundness of a finite check (R147 O1)
-AS_TEST = {"thm:defect", "rem:matower", "prop:blockquot", "prop:modqsplit", "prop:fibreres", "prop:crosslink",
-           "prop:orbitfibres", "prop:ownership", "prop:ruleD", "prop:join2", "prop:join4", "prop:join8", "prop:oddfibre",
-           "thm:periodpair", "thm:z3z3"}
+AS_TEST = {"rem:matower", "prop:blockquot", "prop:modqsplit", "prop:fibreres", "prop:crosslink", "prop:orbitfibres",
+           "prop:ownership", "prop:ruleD", "prop:join2", "prop:join4", "prop:join8", "prop:oddfibre", "thm:z3z3"}
 AS_TEST_TEXT = "as a test"
-# rows whose theorems assume CycloFacts at a prime and a power of it, which General.cycloFacts_pow proves (R147 O2, R149 O1)
-CYCLO_LEMMA = "General.cycloFacts_pow"
-CYCLO_ROWS = {"thm:lineblocks", "thm:defect", "prop:ruleD", "prop:ruleT", "thm:edge", "cor:edgeblocks", "prop:ownership",
-              "prop:halvedjoin", "prop:blockB", "prop:blockM"}
-# rows whose theorems take the arithmetic of t as hypotheses, checked for each case by the row theorems (R149 O1)
-T_ARITH = r"with the arithmetic of $t$ as hypotheses, checked for each case"
-T_ARITH_ROWS = {"thm:confinement", "prop:levels", "thm:intchannel"}
-CYCLO = r"with the hypothesis \lean{CycloFacts} at a prime and a power of it, which {0} proves"
 # label -> a remark in brackets after the row's names, with {0}, {1}, ... for Lean names (checked like the others)
 CLAUSE = {
     "prop:box": (r"the first with Result~\ref{lem:contraction}, for coset sums that are not all equal, as $n\neq0$ "
@@ -250,12 +253,7 @@ CLAUSE = {
     "thm:pdsconverse": (r"in the form $E = E^{(-1)}$ and $4(N(g)+e(g)) = \beta$ for $g\neq0$", []),
     "prop:blockZ": (r"with $B = 27\,\delta_{x,0}$ and the fibre sizes as hypotheses, checked for each group", []),
     "prop:sc2": (r"the first states it, the other two are its steps", []),
-    "thm:periodpair": (r"with the class data and the certificate {0} as hypotheses; the class data for $r = 7$ and "
-                       r"$r = 11$: {1}, {2}, {3}, {4}",
-                       ["PeriodPair.PairKills", "PeriodPairRows.hM7", "PeriodPairRows.hM7'", "PeriodPairRows.hM11",
-                        "PeriodPairRows.hM11'"]),
-    "thm:dichotomy": (r"with $t\in M(n,r)$ as a hypothesis", []),
-    "prop:spike": (r"with the integer $M$ that is $1$ on $P$ and $0$ on $Q$ as a hypothesis", []),
+    "prop:spike": (r"the spike test is the Boolean {0}", ["SpikeRule.spikeOK"]),
 }
 # the searches of Appendix C (paragraphs, not numbered statements): row heading, claim
 EXTRA = [
@@ -397,8 +395,7 @@ def main() -> None:
                     groups.append(rest)
         if tests:
             groups.append(tests)
-        parts = ([(AS_TEST_TEXT, [])] if label in AS_TEST else []) + ([(CYCLO, [CYCLO_LEMMA])] if label in CYCLO_ROWS else []) \
-            + ([(T_ARITH, [])] if label in T_ARITH_ROWS else []) + ([CLAUSE[label]] if label in CLAUSE else [])
+        parts = ([(AS_TEST_TEXT, [])] if label in AS_TEST else []) + ([CLAUSE[label]] if label in CLAUSE else [])
         texts = []
         for text, own in parts:
             own = [qualify(n) for n in own]
@@ -425,7 +422,7 @@ def main() -> None:
     unresolved = sorted({n for n in printed if "SignedDifferenceSets." + n not in full})
     assert not unresolved, unresolved
     assert len(labels) == len(set(labels)), [l for l in labels if labels.count(l) > 1]
-    keyed = set(CLOSER) | set(NOTE) | set(CLAUSE) | set(TESTS) | AS_TEST | CYCLO_ROWS | T_ARITH_ROWS
+    keyed = set(CLOSER) | set(NOTE) | set(CLAUSE) | set(TESTS) | AS_TEST
     assert keyed <= set(labels) and REPLACED <= set(CLOSER), (keyed - set(labels), REPLACED - set(CLOSER))
     body = "\n".join(rows)
     (HERE / "sections" / "appendix.tex").write_text(r"""\section{Index of Lean names}\label{app:lean}
