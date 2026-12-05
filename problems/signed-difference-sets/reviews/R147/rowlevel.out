@@ -1,0 +1,16 @@
+thm:defect | IsSDS.false_of_cosetWeights, MaCosetCert.not_hasSDS
+rem:matower | MaTowerCert.not_hasSDS
+prop:blockquot | FibreQuot.not_hasSDS_of_quot, FibreQuot.not_hasSDS_of_quotRes
+prop:modqsplit | ModQSplit.not_hasSDS_of_modQ
+prop:fibreres | FibreResidue.false_of_resSearch_fixed, FibreResidue.false_of_varCheck
+prop:crosslink | CrossLink.not_hasSDS_of_linkRow
+prop:orbitfibres | OrbitFibres.not_hasSDS_of_row, OrbitImage.not_hasSDS_of_f2Row
+thm:periodpair | PeriodPair.not_hasSDS_pair
+thm:z3z3 | LineBudgets.not_hasSDS_data
+prop:ownership | CosetOwnership.not_hasSDS_pigeon, CosetOwnership.not_hasSDS_of_not_dvd
+prop:ruleD | RuleD.not_hasSDS, RuleD.not_hasSDS_joint, RuleD.not_hasSDS_vec
+prop:join2 | not_hasSDS_of_join1Row
+prop:join4 | not_hasSDS_of_kleinJoinRow
+prop:join8 | not_hasSDS_of_klein3Row, not_hasSDS_of_z4z2Row
+prop:oddfibre | OddFibre.not_hasSDS_of_liftJoinRow, OddFibre.not_hasSDS_of_noTwistRow
+prop:spike | SpikeRule.even_of_spike

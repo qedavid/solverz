@@ -1,0 +1,73 @@
+===== IsSDS.charSum_mul_charSum_neg
+lean/SignedDifferenceSets/ModQ.lean:24
+/-- C24: `ψ(D) ψ(D^(−1)) = 0` when `q ∣ k − λ`, `K` has characteristic `q` and `Σ ψ = 0`. -/
+theorem IsSDS.charSum_mul_charSum_neg {k : ℕ} {lam : ℤ} {D : G → SignType}
+    (hD : IsSDS k lam D) (q : ℕ) [CharP K q] (hq : (q : ℤ) ∣ (k : ℤ) - lam)
+    (ψ : Multiplicative G →* K) (hψ : ∑ x : G, ψ (Multiplicative.ofAdd x) = 0) :
+    charSumMod ψ D * charSumMod ψ (fun x => D (-x)) = 0 := by
+===== IsSDS.false_of_cosetWeights
+lean/SignedDifferenceSets/MaCosetCounts.lean:287
+/-- I24 at level 0: on a C21 quotient `ZMod (r p) × K` (fibres `c`), weights passing the type
+check (values congruent mod `p^b`) whose weighted right sides add up to `< 0` leave no SDS. -/
+theorem IsSDS.false_of_cosetWeights {G K : Type} [AddCommGroup G] [Fintype G] [AddCommGroup K]
+    [Fintype K] {p r i e b c k : ℕ} {lam : ℤ} [hp : Fact p.Prime]
+    [NeZero (r * p)] [NeZero r] {φ : G →+ ZMod (r * p) × K} (hφ : Function.Surjective φ)
+    (hcard : Fintype.card G = c * Fintype.card (ZMod (r * p) × K)) (hr : 0 < r) (hi : 0 < i)
+    (hc : ∀ x : K, p ^ i • x = -x) (hn : (p : ℤ) ^ e ∣ (k : ℤ) - lam) (hb : 2 * b ≤ e)
+    (hcert : CycloFacts p r) {s : ℤ} (hs : s * s = k + lam * ((Fintype.card G : ℤ) - 1))
+    {w : CosetWeights} (hA : 0 ≤ w.wA) (hM : 0 ≤ w.wM)
+    (htypes : typesOk w p ((p : ℤ) ^ b) c
+      (p * (k + lam * ((c : ℤ) - 1)) - (k + lam * ((p : ℤ) * c - 1))) = true)
+    (htot : w.w0 * ((r * Fintype.card K : ℕ) : ℤ) + w.w1 * s +
+      w.w2 * (k + lam * ((p : ℤ) * c - 1)) + w.w3 * (k + lam * ((c : ℤ) - 1)) +
+      (w.wA - w.wM) * k < 0)
+    {D : G → SignType} (hD : IsSDS k lam D) : False := by
+===== CosetOwnership.not_hasSDS_pigeon
+lean/SignedDifferenceSets/CosetOwnership.lean:629
+/-- S8 at `n = 4p²`, rule A: when every channel of `(p, W, n')` is one coset with lines of both
+signs, the `p + 1` directions need `p + 1` distinct cosets. -/
+theorem not_hasSDS_pigeon {k i n' : ℕ} {lam : ℤ} (hn : (k : ℤ) - lam = p ^ 2 * n')
+    (hn' : 0 < n') (hi : 0 < i) (hc : ∀ x : W, p ^ i • x = -x) (hcert : CycloFacts p 1)
+    (hsc : SupportCert p n' W) (hloc : LocalOk p n' (BothSigns p))
+    (hW : Fintype.card W < p + 1) : ¬ HasSDS ((ZMod p × ZMod p) × W) k lam := by
+===== CosetOwnership.not_hasSDS_of_not_dvd
+lean/SignedDifferenceSets/CosetOwnership.lean:709
+/-- Rule B: no SDS when `p² ∤ k`. -/
+theorem not_hasSDS_of_not_dvd {k i n' : ℕ} {lam : ℤ} (hn : (k : ℤ) - lam = p ^ 2 * n')
+    (hi : 0 < i) (hc : ∀ x : W, p ^ i • x = -x) (hcert : CycloFacts p 1)
+    (hsc : SupportCert p n' W) (hloc : LocalOk p n' (AllSigns p)) (hk : ¬ p ^ 2 ∣ k) :
+    ¬ HasSDS ((ZMod p × ZMod p) × W) k lam := by
+===== IsSDS.dvd_card_mul_sub_sum
+NOT FOUND
+===== IsSDS.dvd_card_and_dvd_sum
+NOT FOUND
+===== cw195_100_not_hasSDS
+lean/SignedDifferenceSets/CirculantWeighing.lean:20
+/-- No SDS (195, 100, 0) in `ZMod 195`, i.e. no CW(195, 100). -/
+theorem cw195_100_not_hasSDS : ¬ HasSDS (ZMod 195) 100 0 :=
+===== Transfer.sub_le_card_sq
+lean/SignedDifferenceSets/Transfer/Bound.lean:217
+/-- **`n ≤ |N|²`.** An SDS (v, k, λ) cross-constant over a subgroup `N ≠ 0` has
+`k − λ ≤ |N|²`. -/
+theorem sub_le_card_sq {k : ℕ} {lam : ℤ} {D : G → SignType} (hD : IsSDS k lam D)
+    (hC : CrossConst N D) (hN : N ≠ ⊥) : (k : ℤ) - lam ≤ (Fintype.card N : ℤ) ^ 2 := by
+===== IsSDS.exists_zeros_of_parity
+lean/SignedDifferenceSets/Parity.lean:31
+/-- With `v` odd and `λ` even, every `g ≠ 0` joins two unmarked elements. -/
+theorem IsSDS.exists_zeros_of_parity (hD : IsSDS k lam D) (hv : Odd (Fintype.card G))
+    (hlam : Even lam) {g : G} (hg : g ≠ 0) : ∃ x, D x = 0 ∧ D (x + g) = 0 := by
+===== not_hasSDS_of_realChars
+lean/SignedDifferenceSets/RealChars.lean:116
+`|T| ≤ 2^r − 1`. -/
+theorem not_hasSDS_of_realChars [Fintype H] {r : ℕ} {φ : G →+ H}
+    (hφ : Function.Surjective φ) (hH : ∀ h : H, h + h = 0) (hr : 0 < r)
+    (hcard : Fintype.card H = 2 ^ r) {m s : ℤ}
+    (hm : m ^ 2 = k - lam) (hs : s ^ 2 = k + lam * ((Fintype.card G : ℤ) - 1))
+    (hkill : ∀ s' ∈ [s, -s], ∀ T : ℤ, Odd T → |T| ≤ 2 ^ r - 1 → ¬ (2 : ℤ) ^ r ∣ s' + m * T) :
+    ¬ HasSDS G k lam := by
+===== General.exists_sq_of_two_quot
+lean/SignedDifferenceSets/General/SylowQuot.lean:101
+/-- Thm. sylow (2), first claim: a quotient of order `2^t`, `t ≥ 1`, makes `n` a square. -/
+theorem exists_sq_of_two_quot (hD : IsSDS k lam D) {H : Type*}
+    [AddCommGroup H] [Fintype H] (φ : G →+ H) (hφ : Function.Surjective φ) {t : ℕ}
+    (ht : Fintype.card H = 2 ^ t) (ht1 : 1 ≤ t) : ∃ m : ℤ, (k : ℤ) - lam = m ^ 2 := by
