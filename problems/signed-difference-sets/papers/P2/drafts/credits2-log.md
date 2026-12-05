@@ -10,7 +10,7 @@ census). Scratch: `scratch/credits2/` (not committed).
 
 Method: for each of the 87 rows, `scratch/credits2/show.py` prints the statement at `paper_label`, its proof's end and
 the paragraph after it; the text before a statement was read where the credit names a source not found after it
-(`block`, `fullweight`, `contracted`, `mcfarland`, `johnsonA`). P2 already says what methods.tsv says for 82 rows.
+(`block`, `fullweight`, `contracted`, `mcfarland`, `johnsonA`). At the statements P2 already said what methods.tsv says for 83 rows (changed: `ruleP`, `ruleW`; differing and kept: `lineblocks`, `defectmult`, below); in the credits table the methods `pds` and `sets` needed changes.
 Changes:
 
 - `ruleP` (methods.tsv: "4ndrxxs 2026 (in their bound p < w); independently Schneider, in preparation"),
