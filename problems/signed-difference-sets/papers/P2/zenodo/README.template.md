@@ -70,7 +70,8 @@ The first command downloads Mathlib's compiled files; the second compiles every 
 warnings as errors. No module contains `sorry`, an `axiom` of its own or `native_decide`; `#print axioms` on a case
 theorem shows `propext`, `Classical.choice` and `Quot.sound`.
 
-We built it on an AMD Ryzen 7 3700X (8 cores) with 32 GB of RAM, where the modules' build times add up to 108 hours.
+We built it on an AMD Ryzen 7 3700X (8 cores) with 32 GB of RAM, where building the modules took more than 108 hours
+in total.
 
 ## The paper
 
@@ -89,16 +90,19 @@ tried to break it.
 
 Built by `papers/P2/zenodo/release.py` of the problem `signed-difference-sets` from tag `${snapshot_tag}` of
 github.com/qedavid/solverz (commit `${snapshot_commit}`): the files of the project's commit `${base_commit}` (tag
-`${base_tag}`) with the release files.
+`${base_tag}`) with the release files. Comments in the Lean files refer to files of that repository, such as
+`objects/` and `solver/`; the tag has them.
 
 ## Earlier public records
 
-The column `first_public` names, for each case, the earliest public record of its answer that we know. These sources
-published answers first; this dataset adds the Lean proof:
+The column `first_public` names, for each case, the earliest public record of its answer that we know: a source that
+states the answer, with or without a proof. For this project it is the first push of its repository that states the
+answer, in its table of cases or in a Lean theorem. These sources published answers first; this dataset adds the Lean
+proof:
 
 ${first_public_table}
 
-The other cases were first public in this project's repository (github.com/qedavid/solverz) or are first public here.
+${ours_sentence}
 
 ## References
 

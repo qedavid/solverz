@@ -31,7 +31,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 PROBLEM = "problems/signed-difference-sets"
 ZENODO = f"{PROBLEM}/papers/P2/zenodo"
-OVERLAY = (f"{PROBLEM}/objects", ZENODO)
+OVERLAY = (f"{PROBLEM}/objects", ZENODO, f"{PROBLEM}/lean/SignedDifferenceSets/JohnsonSets/NOTICE.md")
 ROOT_FILES = ("lean-toolchain", "lake-manifest.json", "LICENSE", "LICENSE-CC-BY-4.0.txt")
 INPUTS = (f"{PROBLEM}/lean", f"{PROBLEM}/objects", f"{PROBLEM}/papers/P2/data", ZENODO) + ROOT_FILES
 LIB = "SignedDifferenceSets"
@@ -89,6 +89,7 @@ class Src(StrEnum):
 
 
 OUR_REPO = "Schneider, github.com/qedavid/solverz"
+OURS_FIRST_ON_TIE = {Src.GORDON_V2, Src.PROOFXIV_A, Src.PROOFXIV_B, Src.JOHNSON, Src.FOURNDRXXS}  # census TIE_ORDER
 THIS_DATASET = "this dataset"
 CITATION = {
     Src.GOKANAKONDA: "Gokanakonda, Zenodo 10.5281/zenodo.22741543",
@@ -464,9 +465,12 @@ def read_tsv(path: Path) -> list[dict]:
         return list(csv.DictReader(f, delimiter="\t"))
 
 
+def objects_index_text(text: str) -> list[list[str]]:
+    return [[c.strip() for c in ln.split("|")[1:-1]] for ln in text.splitlines() if ln.startswith("| O")]
+
+
 def objects_index(path: Path) -> list[list[str]]:
-    return [[c.strip() for c in ln.split("|")[1:-1]] for ln in path.read_text(encoding="utf-8").splitlines()
-            if ln.startswith("| O")]
+    return objects_index_text(path.read_text(encoding="utf-8"))
 
 
 # --- build
@@ -485,7 +489,7 @@ def build(ref: str, out: Path, date: str, local: bool) -> int:
         cases = read_tsv(prob / "papers/P2/data/cases.tsv")
         fmx_ids = {r["id"] for r in read_tsv(prob / "papers/P2/data/census/literature.tsv") if r["source"] == "fmx"}
         methods = {r["code"]: r for r in read_tsv(zen / "methods.tsv")}
-        late = {r["key"]: r for r in read_tsv(zen / "late-pushes.tsv")}
+        ours = {r["key"]: r for r in read_tsv(zen / "our-records.tsv")}  # ours.py
         objs = objects_index(prob / "objects/_objects.md")
 
         # the Lean library: the root's import closure, with the notices of its folders
@@ -515,15 +519,19 @@ def build(ref: str, out: Path, date: str, local: bool) -> int:
         unrecognised: Counter = Counter()
 
         def credit(r: dict, key: str) -> tuple[str, str]:
+            """The earlier of the census's first public record and ours (our-records.tsv); on the same day, the
+            census's order (ours before the sources in OURS_FIRST_ON_TIE)."""
             src_ = r["first_public"]
-            if key in late:
-                if src_ not in (Src.PAPER, ""):
-                    fails.append(f"{key}: late push for a case first public in {src_}")
-                return OUR_REPO, late[key]["date"]
-            if src_ == Src.PAPER:
-                return THIS_DATASET, date
-            if src_ == Src.OURS:
-                return OUR_REPO, r["first_public_date"]
+            mine = ours[key]["date"] if key in ours else ""
+            if src_ in (Src.OURS, Src.PAPER, ""):
+                dates = [d for d in (r["first_public_date"] if src_ == Src.OURS else "", mine) if d]
+                return (OUR_REPO, min(dates)) if dates else (THIS_DATASET, date)
+            cite, when = others(r, key, src_)
+            if mine and (mine < when or (mine == when and src_ in OURS_FIRST_ON_TIE)):
+                return OUR_REPO, mine
+            return cite, when
+
+        def others(r: dict, key: str, src_: str) -> tuple[str, str]:
             if src_ == Src.JOHNSON:
                 if r["first_public_date"] not in JOHNSON_BY_DATE:
                     fails.append(f"{key}: Johnson date {r['first_public_date']}")
@@ -632,9 +640,10 @@ def build(ref: str, out: Path, date: str, local: bool) -> int:
             for c in FREE_TEXT:
                 if INTERNAL_ID.search(str(r[c])):
                     fails.append(f"{r['gordon_key'] or r['set_file']}: internal ID in {c}: {r[c]!r}")
-        for k_ in late:
-            if not any(r["gordon_key"] == k_ or r["set_file"] == f"sets/{k_}.txt" for r in rows):
-                fails.append(f"late-pushes.tsv: {k_} is no row")
+        row_keys = {r["gordon_key"] for r in rows} | {r["set_file"][5:-4] for r in rows if r["set_file"]}
+        for k_ in ours:
+            if k_ not in row_keys:
+                fails.append(f"our-records.tsv: {k_} is no row")
 
         # counts
         in_repo = [r for r in rows if r["gordon_key"]]
@@ -701,6 +710,8 @@ def build(ref: str, out: Path, date: str, local: bool) -> int:
                       n_johnson=f"{n['johnson']:,}", n_beyond=f"{n['beyond']:,}", n_sets=f"{n['sets']:,}",
                       n_ours=f"{fp_counts[OUR_REPO] + fp_counts[THIS_DATASET]:,}", n_modules=f"{len(mods):,}",
                       first_public_table="\n".join(fp_rows), method_key="\n".join(key_rows),
+                      ours_sentence="The other cases were first public in this project's repository (github.com/qedavid/solverz)"
+                      + (" or are first public here." if fp_counts[THIS_DATASET] else "."),
                       snapshot_tag=SNAPSHOT_TAG, snapshot_commit=commit[:12], base_commit=base[:12], base_tag=BASE_TAG)
         readme = string.Template((zen / "README.template.md").read_text(encoding="utf-8")).substitute(values)
         for ln in re.sub(r"```.*?```", "", readme, flags=re.S).splitlines():  # code may name modules
