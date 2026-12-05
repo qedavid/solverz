@@ -6,13 +6,14 @@ Until 2026-12-04 this file also held the history since 2026-11-09; it is in git:
 `git show 017c771c:problems/signed-difference-sets/state.md`.
 **Next step.** Phase A: round 2 of the clean pass, the two checks, round 3 (the stale records), the new baseline,
 the v1.0 data release; then the audit's wave 1 (`papers/P2/drafts/audit-plan.md`).
-**Running:** nothing (2026-12-05 08:55). The night is done: Johnson credits, the Introduction, audits R146 to R150 and
-their fixes, the Appendix A gaps in Lean (ten general forms) with their index rows, Result 2.8 and the relative
-difference set fold in Lean, the Klein3Rows generator fixed (N37218, N37219 built), the structure check, the
-open-problem-3 search (no counterexample). The paper builds clean, 125 pages.
+**Running:** nothing (2026-12-05 18:40). Today: the agenda decided (review-decisions.md), baseline 7 at Gordon's version
+2.0 (6da6e65d: 19,012 of 22,325 settled, 457 sets; Z120, Z121), the release's credits and rules, the Introduction and
+end matter in the user's voice, Result 2.8 and the RDS fold in Lean. The paper builds clean, 124 pages.
+**Next:** the last audits (Sections 10 and 12; Appendices B and C) on the user's go; then the trim (structure check),
+the polish, Gordon 2023 once the user has it, the user's read, the final build night, sending on Monday.
 **Review IDs:** the user's other session also writes reviews here (R145, the data release). Check `git log -- reviews/R<n>.md`
 before using an ID; the audit of App A's first half moved from R145 to R149.
-**For the user:** `papers/P2/drafts/morning-2026-12-05.md` (items 2 to 8), one at a time.
+**For the user:** the morning agenda is done; the user reads `papers/P2/build/main.pdf`.
 
 ## Needs the user
 - The v1.0 data release (the second session; `papers/P2/zenodo/`, reviews R145, R151): our Solutions and 3 sets beyond
