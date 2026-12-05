@@ -102,79 +102,82 @@ The other cases were first public in this project's repository (github.com/qedav
 
 ## References
 
-Sources of the answers (column `first_public`):
+Credits and the column `first_public` cite these by author and year.
 
-- Gordon, D. M. La Jolla Signed Difference Set Repository, `sds.json` at commit `e3bf810` (version 1.2, 2026-04-24) and
-  `0363d5b` (2026-11-12). https://github.com/dmgordo/signed-difference-sets
-- He, Z., Wu, J. Nonexistence results and constructions for signed difference sets. Preprint, arXiv:2608.22936 (2026).
-- Johnson, A. J. Signed difference sets in abelian groups of order up to 499: existence and nonexistence for the open
-  cases of Gordon's table. Zenodo dataset, v1.1 (2026-11-29), doi:10.5281/zenodo.24643024; v1.0 (2026-11-25),
-  doi:10.5281/zenodo.24543368.
-- Masselot, N. Certified small signed difference sets: CNF and DRAT proof archive. Zenodo dataset, v1.0 (2026-08-12),
-  doi:10.5281/zenodo.21901580.
-- Gokanakonda, K. B. Hyperoval constructions and coefficient obstructions for signed difference sets. Zenodo preprint,
-  v1.0.0 (2026-09-13), doi:10.5281/zenodo.22741543.
-- 4ndrxxs. Signed difference sets with norm cofactor at most 30. GitHub repository, commit `c2dc261` (2026-11-28).
-  https://github.com/4ndrxxs/signed-difference-set-cofactors
-- ProofXiv. Settling small open cases of signed difference sets. Version 1 (2026-11-16).
-  https://proofxiv.org/papers/3cd746a4-57e0-473a-942c-477399181a53
-- ProofXiv. Zero positions in signed difference sets form a difference cover under a parity condition (2026-11-19).
-  https://proofxiv.org/papers/d2f7c98f-11cd-4839-ba80-4ddb8d9e84f9
-- Feng, T., Momihara, K., Xiang, Q. Three-valued Gauss periods, circulant weighing matrices and association schemes.
-  J. Algebraic Combin. 43 (2016) 851–875. doi:10.1007/s10801-016-0664-z
-- Gordon, D. M. Signed difference sets. Des. Codes Cryptogr. 91 (2023) 2107–2115. doi:10.1007/s10623-022-01171-8
-- He, Z., Chen, T., Ge, G. New constructions of signed difference sets. Des. Codes Cryptogr. 92 (2024) 2323–2340.
-  doi:10.1007/s10623-024-01389-8
-- Delsarte, P., Goethals, J. M., Seidel, J. J. Orthogonal matrices with zero diagonal. II. Canad. J. Math. 23 (1971)
-  816–832. doi:10.4153/CJM-1971-091-X
-- Arasu, K. T., Jungnickel, D., Ma, S. L., Pott, A. Strongly regular Cayley graphs with λ − μ = −1. J. Combin. Theory
-  Ser. A 67 (1994) 116–125. doi:10.1016/0097-3165(94)90007-8
-
-Sources of the methods (column `method`, credits above):
-
-- Arasu, K. T. On Wilbrink's theorem. J. Combin. Theory Ser. A 44 (1987) 156–158. doi:10.1016/0097-3165(87)90068-9
-- Arasu, K. T. Singer groups of biplanes of order 25. Arch. Math. 53 (1989) 622–624. doi:10.1007/BF01199823
-- Arasu, K. T., Davis, J. A., Jedwab, J. A nonexistence result for abelian Menon difference sets using perfect binary
-  arrays. Combinatorica 15 (1995) 311–317. doi:10.1007/BF01299738
-- Arasu, K. T., Gordon, D. M., Zhang, Y. New nonexistence results on circulant weighing matrices. Cryptogr. Commun. 13
-  (2021) 775–789. doi:10.1007/s12095-021-00492-0
-- Arasu, K. T., Ma, S. L. Abelian difference sets without self-conjugacy. Des. Codes Cryptogr. 15 (1998) 223–230.
-  doi:10.1023/A:1008323907194
-- Arasu, K. T., Ma, S. L. Some new results on circulant weighing matrices. J. Algebraic Combin. 14 (2001) 91–101.
+- 4ndrxxs (2026). Signed difference sets with norm cofactor at most 30. GitHub repository, commit `c2dc261`
+  (2026-11-28). https://github.com/4ndrxxs/signed-difference-set-cofactors
+- Arasu, K. T. (1987). On Wilbrink's theorem. J. Combin. Theory Ser. A 44, 156–158. doi:10.1016/0097-3165(87)90068-9
+- Arasu, K. T. (1989). Singer groups of biplanes of order 25. Arch. Math. 53, 622–624. doi:10.1007/BF01199823
+- Arasu, K. T. (1998). A reduction theorem for circulant weighing matrices. Australas. J. Combin. 18, 111–114.
+- Arasu, K. T., Davis, J. A., Jedwab, J. (1995). A nonexistence result for abelian Menon difference sets using perfect
+  binary arrays. Combinatorica 15, 311–317. doi:10.1007/BF01299738
+- Arasu, K. T., Gordon, D. M., Zhang, Y. (2021). New nonexistence results on circulant weighing matrices. Cryptogr.
+  Commun. 13, 775–789. doi:10.1007/s12095-021-00492-0
+- Arasu, K. T., Jungnickel, D., Ma, S. L., Pott, A. (1994). Strongly regular Cayley graphs with λ − μ = −1. J. Combin.
+  Theory Ser. A 67, 116–125. doi:10.1016/0097-3165(94)90007-8
+- Arasu, K. T., Ma, S. L. (2001a). Some new results on circulant weighing matrices. J. Algebraic Combin. 14, 91–101.
   doi:10.1023/A:1011903510338
-- Baumert, L. D. Cyclic Difference Sets. Lecture Notes in Math. 182, Springer (1971). doi:10.1007/BFb0061260
-- Gordon, D. M. On difference sets with small λ. J. Algebraic Combin. 55 (2022) 109–115. doi:10.1007/s10801-020-00992-x
-- Gordon, D. M., Schmidt, B. A survey of the multiplier conjecture. Des. Codes Cryptogr. 78 (2016) 221–236.
+- Arasu, K. T., Ma, S. L. (2001b). A nonexistence result on difference sets, partial difference sets and divisible
+  difference sets. J. Statist. Plann. Inference 95, 67–73. doi:10.1016/S0378-3758(00)00278-0
+- Arasu, K. T., Seberry, J. (1998). On circulant weighing matrices. Australas. J. Combin. 17, 21–37.
+- Baumert, L. D. (1971). Cyclic Difference Sets. Lecture Notes in Math. 182, Springer. doi:10.1007/BFb0061260
+- Bhatia, R., Davis, C. (2000). A better bound on the variance. Amer. Math. Monthly 107, 353–357. doi:10.2307/2589180
+- Delsarte, P., Goethals, J. M., Seidel, J. J. (1971). Orthogonal matrices with zero diagonal. II. Canad. J. Math. 23,
+  816–832. doi:10.4153/CJM-1971-091-X
+- Feng, T., Momihara, K., Xiang, Q. (2016). Three-valued Gauss periods, circulant weighing matrices and association
+  schemes. J. Algebraic Combin. 43, 851–875. doi:10.1007/s10801-016-0664-z
+- Gokanakonda, K. B. (2026). Hyperoval constructions and coefficient obstructions for signed difference sets. Zenodo
+  preprint, v1.0.0 (2026-09-13). doi:10.5281/zenodo.22741543
+- Gordon, D. M. (2022). On difference sets with small λ. J. Algebraic Combin. 55, 109–115.
+  doi:10.1007/s10801-020-00992-x
+- Gordon, D. M. (2023). Signed difference sets. Des. Codes Cryptogr. 91, 2107–2115. doi:10.1007/s10623-022-01171-8
+- Gordon, D. M. (2026). La Jolla Signed Difference Set Repository, `sds.json` at commit `e3bf810` (version 1.2,
+  2026-04-24) and `0363d5b` (2026-11-12). https://github.com/dmgordo/signed-difference-sets
+- Gordon, D. M., Schmidt, B. (2016). A survey of the multiplier conjecture. Des. Codes Cryptogr. 78, 221–236.
   doi:10.1007/s10623-015-0153-8
-- Iiams, J. E. Lander's tables are complete! In: Difference Sets, Sequences and their Correlation Properties, NATO Sci.
-  Ser. C 542, Kluwer (1999) 239–257. doi:10.1007/978-94-011-4459-9_10
-- Iiams, J. E., Liebler, R. A., Smith, K. W. Difference sets in nilpotent groups with large Frattini quotient: geometric
-  methods and (375,34,3). In: Groups, Difference Sets, and the Monster, de Gruyter (1996) 157–168.
+- He, Z., Chen, T., Ge, G. (2024). New constructions of signed difference sets. Des. Codes Cryptogr. 92, 2323–2340.
+  doi:10.1007/s10623-024-01389-8
+- He, Z., Wu, J. (2026). Nonexistence results and constructions for signed difference sets. Preprint,
+  arXiv:2608.22936.
+- Iiams, J. E. (1999). Lander's tables are complete! In: Difference Sets, Sequences and their Correlation Properties,
+  NATO Sci. Ser. C 542, Kluwer, 239–257. doi:10.1007/978-94-011-4459-9_10
+- Iiams, J. E., Liebler, R. A., Smith, K. W. (1996). Difference sets in nilpotent groups with large Frattini quotient:
+  geometric methods and (375,34,3). In: Groups, Difference Sets, and the Monster, de Gruyter, 157–168.
   doi:10.1515/9783110893106.157
-- Lander, E. S. Symmetric Designs: An Algebraic Approach. London Math. Soc. Lecture Note Ser. 74, Cambridge University
-  Press (1983). doi:10.1017/CBO9780511662164
-- Leung, K. H., Ma, S. L., Schmidt, B. A multiplier theorem. J. Combin. Theory Ser. A 124 (2014) 228–243.
+- Johnson, A. J. (2026). Signed difference sets in abelian groups of order up to 499: existence and nonexistence for
+  the open cases of Gordon's table. Zenodo dataset, v1.1 (2026-11-29), doi:10.5281/zenodo.24643024; v1.0
+  (2026-11-25), titled "Signed difference sets: decisions for Open rows of Gordon's table v2.0",
+  doi:10.5281/zenodo.24543368.
+- Lander, E. S. (1983). Symmetric Designs: An Algebraic Approach. London Math. Soc. Lecture Note Ser. 74, Cambridge
+  University Press. doi:10.1017/CBO9780511662164
+- Leung, K. H., Ma, S. L., Schmidt, B. (2014). A multiplier theorem. J. Combin. Theory Ser. A 124, 228–243.
   doi:10.1016/j.jcta.2014.02.001
-- Leung, K. H., Schmidt, B. The field descent method. Des. Codes Cryptogr. 36 (2005) 171–188.
-  doi:10.1007/s10623-004-1703-7
-- Ma, S. L. Polynomial addition sets. PhD thesis, University of Hong Kong (1985). doi:10.5353/th_b3123054
-- Ma, S. L., Schmidt, B. (1995a) The structure of abelian groups containing McFarland difference sets. J. Combin. Theory
-  Ser. A 70 (1995) 313–322. doi:10.1016/0097-3165(95)90096-9
-- Ma, S. L., Schmidt, B. (1995b) On (p^a, p, p^a, p^(a−1))-relative difference sets. Des. Codes Cryptogr. 6 (1995) 57–71.
+- Ma, S. L. (1985). Polynomial addition sets. PhD thesis, University of Hong Kong. doi:10.5353/th_b3123054
+- Ma, S. L., Schmidt, B. (1995a). The structure of abelian groups containing McFarland difference sets. J. Combin.
+  Theory Ser. A 70, 313–322. doi:10.1016/0097-3165(95)90096-9
+- Ma, S. L., Schmidt, B. (1995b). On (p^a, p, p^a, p^(a−1))-relative difference sets. Des. Codes Cryptogr. 6, 57–71.
   doi:10.1007/BF01390771
-- McFarland, R. L. On multipliers of abelian difference sets. PhD thesis, Ohio State University (1970).
-- McFarland, R. L. Sub-difference sets of Hadamard difference sets. J. Combin. Theory Ser. A 54 (1990) 112–122.
+- Masselot, N. (2026). Certified small signed difference sets: CNF and DRAT proof archive. Zenodo dataset, v1.0
+  (2026-08-12). doi:10.5281/zenodo.21901580
+- McFarland, R. L. (1970). On multipliers of abelian difference sets. PhD thesis, Ohio State University.
+- McFarland, R. L. (1990). Sub-difference sets of Hadamard difference sets. J. Combin. Theory Ser. A 54, 112–122.
   doi:10.1016/0097-3165(90)90009-L
-- Schmidt, B. Characters and Cyclotomic Fields in Finite Geometry. Lecture Notes in Math. 1797, Springer (2002).
+- Miller, N. (2025). Forbidden multipliers in abelian difference sets. Preprint, arXiv:2511.10231.
+- ProofXiv (2026a). Settling small open cases of signed difference sets. Version 1 (2026-11-16).
+  https://proofxiv.org/papers/3cd746a4-57e0-473a-942c-477399181a53
+- ProofXiv (2026b). Zero positions in signed difference sets form a difference cover under a parity condition
+  (2026-11-19). https://proofxiv.org/papers/d2f7c98f-11cd-4839-ba80-4ddb8d9e84f9
+- Schmidt, B. (2002). Characters and Cyclotomic Fields in Finite Geometry. Lecture Notes in Math. 1797, Springer.
   doi:10.1007/b84213
-- Schneider, D. R. Signed difference sets in abelian groups: classical methods, new nonexistence criteria and
-  constructions, formally verified in Lean. In preparation.
-- Tan, M. M. Group invariant weighing matrices. Des. Codes Cryptogr. 86 (2018) 2677–2702. doi:10.1007/s10623-018-0466-5
-- Tan, M. M. Character and multiplier obstructions for circulant weighing matrices. Preprint, arXiv:2608.18468 (2026).
-- Turyn, R. J. Character sums and difference sets. Pacific J. Math. 15 (1965) 319–346. doi:10.2140/pjm.1965.15.319
-- Wallis, J. S., Whiteman, A. L. Some results on weighing matrices. Bull. Austral. Math. Soc. 12 (1975) 433–447.
+- Schneider, D. R. (in preparation). Signed difference sets in abelian groups: classical methods, new nonexistence
+  criteria and constructions, formally verified in Lean.
+- Tan, M. M. (2018). Group invariant weighing matrices. Des. Codes Cryptogr. 86, 2677–2702.
+  doi:10.1007/s10623-018-0466-5
+- Turyn, R. J. (1965). Character sums and difference sets. Pacific J. Math. 15, 319–346.
+  doi:10.2140/pjm.1965.15.319
+- Wallis, J. S., Whiteman, A. L. (1975). Some results on weighing matrices. Bull. Austral. Math. Soc. 12, 433–447.
   doi:10.1017/S0004972700024096
-- Wilbrink, H. A. A note on planar difference sets. J. Combin. Theory Ser. A 38 (1985) 94–95.
+- Wilbrink, H. A. (1985). A note on planar difference sets. J. Combin. Theory Ser. A 38, 94–95.
   doi:10.1016/0097-3165(85)90028-7
 
 The Lean library builds on Lean 4 (de Moura, L., Ullrich, S. The Lean 4 theorem prover and programming language.

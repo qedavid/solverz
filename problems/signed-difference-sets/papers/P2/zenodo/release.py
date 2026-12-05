@@ -108,6 +108,29 @@ LITERATURE_BY_YEAR = {  # census.py LITERATURE_YEAR and literature.tsv
     "1994": "Delsarte, Goethals, Seidel, Canad. J. Math. 23 (1971), with Arasu, Jungnickel, Ma, Pott, "
             "J. Combin. Theory Ser. A 67 (1994), doi:10.1016/0097-3165(94)90007-8",
 }
+# the reference list's keys (surnames, year) of each first_public citation
+FP_REFS = {
+    CITATION[Src.GOKANAKONDA]: [(("Gokanakonda",), "2026")], CITATION[Src.MASSELOT]: [(("Masselot",), "2026")],
+    CITATION[Src.FOURNDRXXS]: [(("4ndrxxs",), "2026")], CITATION[Src.GORDON_V2]: [(("Gordon",), "2026")],
+    CITATION[Src.PROOFXIV_A]: [(("ProofXiv",), "2026a")], CITATION[Src.PROOFXIV_B]: [(("ProofXiv",), "2026b")],
+    **{c: [(("Johnson",), "2026")] for c in JOHNSON_BY_DATE.values()},
+    LITERATURE_BY_YEAR[FMX_YEAR]: [(("Feng", "Momihara", "Xiang"), "2016")],
+    LITERATURE_BY_YEAR["2023"]: [(("Gordon",), "2023")], LITERATURE_BY_YEAR["2024"]: [(("He", "Chen", "Ge"), "2024")],
+    LITERATURE_BY_YEAR["1994"]: [(("Delsarte", "Goethals", "Seidel"), "1971"),
+                                 (("Arasu", "Jungnickel", "Ma", "Pott"), "1994")],
+}
+OURS_CITE = "Schneider, in preparation"
+OURS_REF = (("Schneider",), "in preparation")
+AUTHOR_YEAR = re.compile(r"((?:[A-Z][\w'’-]+|4ndrxxs)(?:(?:, | and )[A-Z][\w'’-]+)*) (\d{4}[ab]?)\b")
+REF_ENTRY = re.compile(r"^- (.+?) \((\d{4}[ab]?|in preparation)\)\.", re.M)
+INITIALS = re.compile(r"(?:[A-Z]\.\s?)+")
+
+
+def ref_key(names: str, year: str) -> tuple[tuple[str, ...], str]:
+    parts = [x.strip() for x in names.replace(" and ", ", ").split(",") if x.strip()]
+    return tuple(x for x in parts if not INITIALS.fullmatch(x)), year
+
+
 SET_CODE = "sets"  # methods.tsv's code for an explicit set
 JOHNSON_PREFIX = f"{LIB}.JohnsonSets."
 BEYOND_PREFIX = "BeyondSets."
@@ -658,10 +681,18 @@ def build(ref: str, out: Path, date: str, local: bool) -> int:
 
         used = Counter(r["method"] for r in rows if r["method"])
         key_rows = ["| Family | Method | Cases | Credit |", "|---|---|---|---|"]
+        cited: set = set()  # reference keys the credits and the first_public column cite
         for code, mrow in methods.items():
             c = sum(1 for r in rows if r["method"] == mrow["name"] and r["method_family"] == mrow["family"])
             if c:
                 key_rows.append(f"| {mrow['family']} | {mrow['name']} | {c:,} | {mrow['credit']} |")
+                cited |= {ref_key(nm, y) for nm, y in AUTHOR_YEAR.findall(mrow["credit"])}
+                if OURS_CITE in mrow["credit"]:
+                    cited.add(OURS_REF)
+        for fp in {r["first_public"] for r in rows} - {OUR_REPO, THIS_DATASET}:
+            if fp not in FP_REFS:
+                fails.append(f"first_public {fp!r} has no reference")
+            cited |= set(FP_REFS.get(fp, []))
         fp_rows = ["| First published by | Cases |", "|---|---|"] + [f"| {s} | {c:,} |" for s, c in fp_counts.most_common()
                                                                  if s not in (OUR_REPO, THIS_DATASET)]  # others only
         year = date[:4]
@@ -675,6 +706,11 @@ def build(ref: str, out: Path, date: str, local: bool) -> int:
         for ln in re.sub(r"```.*?```", "", readme, flags=re.S).splitlines():  # code may name modules
             if INTERNAL_ID.search(re.sub(r"`[^`]*`", "", ln)):
                 fails.append(f"README: internal ID in {ln!r}")
+        refs = {ref_key(nm, y) for nm, y in REF_ENTRY.findall(readme)}
+        for k_ in sorted(cited - refs):
+            fails.append(f"README: cited but not in the references: {k_}")
+        for k_ in sorted(refs - cited):
+            fails.append(f"README: in the references but not cited: {k_}")
         (up / "README.md").write_text(readme, encoding="utf-8", newline="\n")
         (unp / "README.md").write_text(readme, encoding="utf-8", newline="\n")
         shutil.copy2(up / "cases.csv", unp / "cases.csv")
@@ -690,7 +726,8 @@ def build(ref: str, out: Path, date: str, local: bool) -> int:
 
         report = [f"source {ref} = {commit}, base {base}", f"modules {len(mods):,}, declarations indexed {len(decls):,}",
                   f"rows {len(rows):,}: {n}", f"first public: {dict(fp_counts)}", f"methods used: {len(used)}",
-                  f"set files {len(set_files)}; against the Lean set: {dict(set_vs_lean)}", "", "theorem statements not read by the check:"]
+                  f"set files {len(set_files)}; against the Lean set: {dict(set_vs_lean)}",
+                  f"references: {len(refs)} listed, {len(cited)} cited", "", "theorem statements not read by the check:"]
         report += [f"  {c:6,} {p}" for p, c in unrecognised.most_common()]
         report += ["", f"FAILURES {len(fails)}"] + [f"  {x}" for x in fails[:300]]
         report += ["", f"WARNINGS {len(warns)}"] + [f"  {x}" for x in warns[:300]]
