@@ -25,8 +25,7 @@ must be trusted; the library declares no axiom; and \lean{\#print axioms} shows 
 \lean{propext}, \lean{Classical.choice} and \lean{Quot.sound}, the three axioms of Lean's logic that Mathlib itself
 uses. The sources at the tag given below contain no \lean{sorry}, no \lean{native\_decide} and
 no axiom declaration, and the last scan of all constants, at the tag \texttt{\axiomScanTag}, found no other axiom
-among \axiomScanConstants{} constants in \axiomScanModules{} modules; modules added since were checked as they were
-added.
+among \axiomScanConstants{} constants in \axiomScanModules{} modules.
 A reader therefore has to trust Lean's kernel, including its arithmetic on numerals, the two definitions above and
 the Mathlib definitions they use, and that each case's statement names the group and parameters of its table entry
 (Section~\ref{sec:method-keys}); the programs that search and write the case
