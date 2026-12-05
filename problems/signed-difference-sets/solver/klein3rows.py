@@ -3,7 +3,7 @@ three coordinate characters of U and their sums, each a signed translate of a li
 `exists_translate_fixed_twist`), must meet `full8` (sum_tau (-1)^(tau.e) X_tau = 8 * coset sums of Phi) at every point.
 
 `klein3rows.py check <id> ...`: lists and the join (`join3`, the same search as Lean) for each row, with costs.
-`klein3rows.py write <part> <id> ...`: lean/SignedDifferenceSets/Klein3Rows/Part<part>.lean and settle lines to
+`klein3rows.py write <part> <id> ... [--chunk N]`: lean/SignedDifferenceSets/Klein3Rows/Part<part>.lean and settle lines to
 scratch/w19/r87/klein3-<part>.tsv. Standard library only; Lean rechecks everything.
 """
 import math
@@ -149,14 +149,15 @@ def check(R, nid):
     return g
 
 
-CHUNK = 3000  # join tests per declaration of the join
+CHUNK = 3000  # join tests per declaration of the join (Parts 01-10); `--chunk` lowers it: the kernel's memory per
+# declaration grows with v and the buckets (N37218, 2,760 tests on Z23: over 7.5 GB)
 
 
-def jproof(name, i, g):
+def jproof(name, i, g, chunk=CHUNK):
     per = g["per"][i]
     cuts, acc = [0], 0
     for j, t in enumerate(per):
-        if acc + t > CHUNK and j > cuts[-1]:
+        if acc + t > chunk and j > cuts[-1]:
             cuts.append(j)
             acc = 0
         acc += t
@@ -181,7 +182,7 @@ def jproof(name, i, g):
     return "".join(out)
 
 
-def theorem(g, part):
+def theorem(g, part, chunk=CHUNK):
     name = g["nid"].lower()
     ds = lean_list(g["ds"])
     C8, c, t = g["C8"], g["c"], g["t"]
@@ -193,7 +194,7 @@ def theorem(g, part):
     bdef = (f"set_option maxHeartbeats 0 in\n-- a long literal\ndef {name}B : List (ℕ × List (List ℤ)) :=\n"
             + wl([f"({sum(x * 4 ** y for y, x in enumerate(k))}, {lean_list([zv(x) for x in bk])})" for k, bk in g["Bk"].items()])
             + "\n")
-    jv = "\n".join(jproof(name, i, g) for i in range(len(g["VL0"])))
+    jv = "\n".join(jproof(name, i, g, chunk) for i in range(len(g["VL0"])))
     js = " ".join(f"{name}_j{i}" for i in range(len(g["VL0"])))
     as_, us = g["as_"], g["us"]
     doc = (f"{g['nid']}: V = {' × '.join(f'ZMod {d}' for d in g['ds'])}, x ↦ {t}x, c = {c}; "
@@ -257,7 +258,7 @@ theorem {name}_not_hasSDS (inst : Fintype (Grp {lean_list(g['ms'])})) :
 """
 
 
-def write(R, part, ids):
+def write(R, part, ids, chunk=CHUNK):
     rows = []
     for nid in ids:
         g = check(R, nid)
@@ -269,7 +270,7 @@ def write(R, part, ids):
         print(nid, len(g["L0"]), len(g["L1"]), "ops", g["ops"], flush=True)
     out_dir = ROOT / "lean" / "SignedDifferenceSets" / FOLDER
     out_dir.mkdir(exist_ok=True)
-    body = "\n".join(theorem(g, part) for g in rows)
+    body = "\n".join(theorem(g, part, chunk) for g in rows)
     intro = wrap(f"{len(rows)} rows ({', '.join(g['nid'] for g in rows)}), each closed by "
                  f"`not_hasSDS_of_klein3Row`: the lists of fixed contractions and fixed channels of order 2 "
                  f"(complete by `cosetListCheck`) admit no choice of seven signed translates meeting `full8` at "
@@ -323,7 +324,9 @@ def main():
             print(nid, g["ms"], g["ds"], "c", g["c"], "t", g["t"], "L0", len(g["L0"]), "L1", len(g["L1"]),
                   "A", len(g["A"]), "ops", g["ops"], "killed", g["killed"], "false", hyps(g), flush=True)
     elif sys.argv[1] == "write":
-        write(R, sys.argv[2], sys.argv[3:])
+        ids = sys.argv[3:]
+        chunk = int(ids.pop(ids.index("--chunk") + 1)) if "--chunk" in ids else CHUNK
+        write(R, sys.argv[2], [a for a in ids if a != "--chunk"], chunk)
 
 
 if __name__ == "__main__":
