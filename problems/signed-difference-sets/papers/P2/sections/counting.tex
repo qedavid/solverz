@@ -112,9 +112,10 @@ may take $s = 30$. Then $k_- = 11$ and $\mu' = 10$, so that~\eqref{eq:comp1} wit
 Let $D$ be a signed difference set with parameters $(v,v-1,\lambda)$ such that $v\ge2$ and $n = v-1-\lambda$ is
 positive.
 \begin{enumerate}
-\item[(a)] If $n\equiv1\pmod4$, then $s = 0$, or $n = m^2$ for an integer $m$ that divides $s$.
+\item[(a)] If $n\equiv1\pmod4$, then $s = 0$ or $n$ is a square, and if $n = m^2$ for an integer $m$, then $m$
+  divides $s$ and $v$.
 \item[(b)] If $n\equiv3\pmod4$, then $v$ is odd, $\lambda = -1$, and the translate $D'$ of $D$ with $D'(0) = 0$
-  satisfies $D'^{(-1)} = -D'$ (not formalized).
+  satisfies $D'^{(-1)} = -D'$.
 \end{enumerate}
 \end{proposition}
 
@@ -128,7 +129,13 @@ $\mu' = v-2s+\lambda$. As $s\equiv k = n+\lambda\pmod 2$, we get $\mu'\equiv1-n\
 $\chi(D)$ is real, and
 $\chi(D) = \pm\sqrt n$ for $\chi\neq\chi_0$ by~\eqref{eq:sdschar}. If $f_+$ of these values are $\sqrt n$ and $f_-$
 are $-\sqrt n$, Fourier inversion at $0$ gives $0 = v\,D(0) = s+(f_+-f_-)\sqrt n$. So $s = 0$, or
-$\sqrt n = -s/(f_+-f_-)$ is rational, hence an integer $m$, and $m$ divides $s$.
+$\sqrt n = -s/(f_+-f_-)$ is rational, hence an integer. If $n = m^2$, then $\chi(D) = \varepsilon_\chi m$ with
+$\varepsilon_\chi = \pm1$ for $\chi\neq\chi_0$, and Fourier inversion at $x$ gives
+\[
+  v\,D(x)-s = m\sum_{\chi\neq\chi_0}\varepsilon_\chi\,\overline{\chi(x)} .
+\]
+The sum is an algebraic integer and rational, hence an integer, so $m$ divides $v\,D(x)-s$ for every $x$. At $x = 0$
+this gives $m\mid s$, and at any $x\neq0$, where $D(x) = \pm1$, it gives $m\mid v$.
 
 (b) Here $X(g)+X(-g)\equiv2\pmod 4$, so exactly one of $g$ and $-g$ is a minus point. Hence $g\neq-g$ for every
 $g\neq0$, so $v$ is odd, and $D^{(-1)} = -D$. Then $s = 0$, and $s^2 = (v-1)(1+\lambda)$ with $v\ge2$ gives
