@@ -21,3 +21,13 @@
    (chosen after the Johnson comparison; the user sees them with the changed pages). Not the results-by-family table
    (it is Table `tab:overlap` in Section 10). Also, from handoff item 7: one sentence pointing to the conventions of
    Section 11.1; the material in `drafts/fix/intro-material.tex`.
+
+## Written (2026-12-05 night, baf0b8f6; `build/P2-intro.pdf` on the user's desktop)
+Open for the user: (1) Theorem 1.1 is still a count (the structure review En1 objected; the index refers to
+`thm:main`); (2) the related-work sentence lists He and Wu under "Independently" though the paper starts from their
+work, and omits Gordon v2.0, Masselot, Gokanakonda; (3) the dropped small table "difference set against signed
+difference set" and the shortened transfer list could come back; (4) Table 1's "fails" row relies on Section 7.2 for
+Johnson's smaller counterexample; (5) m for |N| in the construction item vs n in Section 9, "affine" not used;
+(6) Section 11.6 still says the DOI comes at release (align with Availability once the DOI exists); (7) headings 1.1
+to 1.5. Main new theorems chosen: Thm 4.12 (no CW(195,100)), Thm 4.24 (cube rule), Cor 5.7 with Thm 5.6, Thm 6.4,
+Thm 9.6 (all verdict a in the Johnson comparison).
