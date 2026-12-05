@@ -53,3 +53,27 @@ Brief: the researcher's of 2026-12-05 afternoon (seven decisions; data, Section 
   reference, our records, written.tsv). Tag `signed-difference-sets/p2-baseline-7` made at HEAD 9b38ae0d (inputs as at
   6209b4ae: instances.csv, solutions.md, corrections.md, lean/, zenodo/ unchanged), the chain run in the worktree (all
   but method.py): every generated file equals the copy's but `\baselineTag`.
+- 17:26 Committed 6da6e65d (the generators, the text, the data); the tag moved to it (`git tag -f`, local only); the
+  chain rerun at the tag gives the same files (no diff in data/, numbers, census, sieve, existence).
+- 17:28-17:30 Root build at the tag (`lean-slot.sh root baseline7`, exclusive): `lake build --wfail SignedDifferenceSets`
+  completed successfully, 12,306 jobs, 107 s, the one known `info` of MaLemma.lean. `size.py` at the tag: 3,259 root files
+  (3,492 tracked), no forbidden construct; `keycheck.py`: 19,162 cases' Lean statements against their keys, 0
+  mismatches. `typology.py`: N58697's untracked row module Klein3Rows.Part15 added to `scratch/unbuilt/inventory.tsv`
+  (the inventory knew only Part12, now in the root; before: `scratch/baseline7/inventory.before.tsv`); 3,061 open
+  cases, 21 with a Lean row outside the root (was 23: N37218, N37219 are Z121; N58697 stays, in Part15).
+- 17:31 Source scan (`data/method/axioms/scan.py`) at the tag: the root's closure 3,259 modules, none untracked, no
+  forbidden token (comments and strings stripped); 3,492 tracked files, no hit; the one raw "sorry" is in a comment of
+  the root file, as before.
+- 17:32 Constant scan (`data/method/axioms/AxAll.lean`, R147 M2) through `lean-slot.sh env`: declared at 8 GB it waited
+  for admission (about 9.7 GB free, so 8 GB + 4 GB reserve did not fit); stopped (`taskkill`, no Lean child yet) and
+  rerun declared at 4 GB.
+- 17:35-17:42 The constant scan at the tag, rerun: 3,259 modules loaded, 133,406 constants (106,820 theorems), none
+  outside the namespace; the union of their axioms exactly propext, Classical.choice, Quot.sound; 0 offenders, 0 axiom,
+  unsafe, opaque, extern or implemented_by constants; the three controls as expected. 7 min 35 s, nearly all of it
+  page faults on the oleans of F: (cold cache: 1,700 pages/s); a sequential read of the library's oleans at 17:40
+  (27 s) sped it up. `AxAll.out` and `scan.out` into `data/method/axioms/`; method.py's `AXIOM_SCAN_TAG` is
+  `p2-baseline-7` (was `p2-baseline-2`), so `\axiomScanTag`, `\axiomScanModules` 3,259, `\axiomScanConstants` 133,406.
+- 17:37 Committed 788a76e9 (the Section 10.4 and tab:state wording).
+- 17:34 Text in the worktree: 10.4 reworded so that only 10.1 names the snapshot the work began from (10.4 refers to
+  "the 134 cases of Section 10.1 that version 2.0 decides"); the FMX sentence; Table tab:state's caption ("cases open in
+  version 2.0").

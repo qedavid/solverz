@@ -1,33 +1,33 @@
 {
- "ref": "signed-difference-sets/p2-baseline-6",
- "commit": "c4440e23af1676724fc5ea4e7c25eae80d918c31",
+ "ref": "signed-difference-sets/p2-baseline-7",
+ "commit": "6da6e65da8c2c1cfb10b0f84d41c4a643e6d080c",
  "all": {
-  "files": 3451,
-  "bytes": 59852502,
-  "lines": 1182832,
-  "theorems": 85007
+  "files": 3492,
+  "bytes": 60180806,
+  "lines": 1189229,
+  "theorems": 85433
  },
  "root": {
-  "files": 3218,
-  "bytes": 46015914,
-  "lines": 918650,
-  "theorems": 51783
+  "files": 3259,
+  "bytes": 46344218,
+  "lines": 925047,
+  "theorems": 52209
  },
  "case": {
-  "files": 2744,
-  "bytes": 39156673,
-  "lines": 764913,
-  "theorems": 44258
+  "files": 2745,
+  "bytes": 39292745,
+  "lines": 767399,
+  "theorems": 44568
  },
  "theory": {
-  "files": 474,
-  "bytes": 6859241,
-  "lines": 153737,
-  "theorems": 7525
+  "files": 514,
+  "bytes": 7051473,
+  "lines": 157648,
+  "theorems": 7641
  },
  "build": {
-  "timed_modules": 2652,
-  "sum_seconds": 390251,
+  "timed_modules": 2692,
+  "sum_seconds": 394876,
   "median_seconds": 39.0,
   "excluded_artefact_times": 2,
   "longest_module": "SignedDifferenceSets.RigidRows.Part15.S19",
