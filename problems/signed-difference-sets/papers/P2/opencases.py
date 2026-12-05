@@ -14,7 +14,9 @@ sys.path[:] = [p for p in sys.path if Path(p or ".").resolve() != HERE.resolve()
 import csv  # noqa: E402
 import importlib.util  # noqa: E402
 import math  # noqa: E402
+import re  # noqa: E402
 import statistics  # noqa: E402
+import subprocess  # noqa: E402
 from collections import Counter  # noqa: E402
 
 DATA = HERE / "data" / "open"
@@ -56,6 +58,20 @@ WORKED_QUOTIENTS = {"Three": [3], "Five": [5], "Nine": [3, 3]}  # quotients of Z
 def read_tsv(path: Path) -> list[dict]:
     with path.open(encoding="utf-8", errors="replace") as f:
         return list(csv.DictReader(f, delimiter="\t"))
+
+
+LEAN_DIR = HERE.parents[1] / "lean"
+# the library's files in the repository (git-tracked); generated files that were never committed do not count
+TRACKED_LEAN = set(subprocess.run(["git", "ls-files", "--", "."], cwd=LEAN_DIR, capture_output=True, text=True,
+                                  check=True).stdout.splitlines())
+LEAN_DETAIL = re.compile(r"\blean ([^;]+)")
+
+
+def lean_files(detail: str) -> list[str]:
+    """The files of the Lean modules named in a typology detail ("lean A.B,C.D; ..."), relative to lean/."""
+    m = LEAN_DETAIL.search(detail)
+    mods = [s.strip() for s in m.group(1).split(",")] if m else []
+    return [f"SignedDifferenceSets/{mod.replace('.', '/')}.lean" for mod in mods if mod]
 
 
 def invariants(group: str) -> list[int]:
@@ -156,7 +172,10 @@ def open_macros() -> list[str]:
             m("openExhCertSmall", nb.fmt(bands["small"])), m("openExhCertMid", nb.fmt(bands["mid"])),
             m("openExhCertLarge", nb.fmt(bands["large"])), m("openExhCertUnmeasured", nb.fmt(bands["none"]))]
     stage = Counter(r["stage"] for r in rows)
-    out += [m("openRuleFires", nb.fmt(stage[STAGE_RULE])), m("openLeanOutside", nb.fmt(stage[STAGE_LEAN]))]
+    outside = [r for r in rows if r["stage"] == STAGE_LEAN]
+    tracked = sum(any(f in TRACKED_LEAN for f in lean_files(r["detail"])) for r in outside)  # R147 O3
+    out += [m("openRuleFires", nb.fmt(stage[STAGE_RULE])), m("openLeanOutside", nb.fmt(tracked)),
+            m("openLeanOutsideUntracked", nb.fmt(len(outside) - tracked))]
     return out + worked_macros(rows)
 
 

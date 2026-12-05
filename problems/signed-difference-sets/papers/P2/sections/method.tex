@@ -15,7 +15,7 @@ and \lean{IsSDS k lam D} says that $D\colon G\to\{0,\pm1\}$ has exactly $k$ nonz
 $\sum_xD(x)D(x+g) = \lambda$ for every $g\neq0$.
 
 A case of the table (Section~\ref{sec:gordon-table}) with parameters $(v,k,\lambda)$ and invariant factors
-$m_1\mid\dots\mid m_r$ is the proposition \lean{HasSDS (ZMod m₁ × ⋯ × ZMod mᵣ) k λ}, where \lean{ZMod m} is
+$m_1\mid\dots\mid m_r$ is the proposition \lean{HasSDS (ZMod m₁ × ⋯ × ZMod mᵣ) k lam}, where \lean{ZMod m} is
 Mathlib's $\mathbb{Z}_m$. It is \emph{settled} when the library proves this proposition or its negation by a theorem
 without hypotheses or by one about every row of a list (Section~\ref{sec:method-case}).
 
@@ -27,14 +27,19 @@ uses. The sources at the tag given below contain no \lean{sorry}, no \lean{nativ
 no axiom declaration, and the last scan of all constants, at the tag \texttt{\axiomScanTag}, found no other axiom
 among \axiomScanConstants{} constants in \axiomScanModules{} modules; modules added since were checked as they were
 added.
-A reader therefore has to trust Lean's kernel, the two definitions above, and that each case's statement names the
-group and parameters of its table entry (Section~\ref{sec:method-keys}); the programs that search and write the case
+A reader therefore has to trust Lean's kernel, including its arithmetic on numerals, the two definitions above and
+the Mathlib definitions they use, and that each case's statement names the group and parameters of its table entry
+(Section~\ref{sec:method-keys}); the programs that search and write the case
 files are not trusted.
 
-\paragraph{Three kinds of claim.}\label{sec:conventions}
+\paragraph{What is formalized and what is computed.}\label{sec:conventions}
 Every numbered Theorem, Proposition, Lemma and Corollary is formalized, and every Result in the form of the
 Corollary after it where the published form differs; a statement with a dagger is not formalized and settles no case.
 This covers numbered statements only; where the running text states a result that is not formalized, it says so.
+A criterion whose hypothesis is a finite check (Appendix~\ref{app:technical} and Theorem~\ref{thm:smallexp}) is
+formalized as the soundness of that check: if the check, run by the kernel on a case's data, fails, the case has no
+signed difference set. That the check computes the printed condition is by construction, not a theorem; the index
+(Appendix~\ref{app:lean}) marks these statements.
 Other claims rest on programs that Lean does not check: exhaustive computer searches (label \textbf{E},
 Section~\ref{sec:open}), \emph{computational proofs} of entries of other tables, where two independent programs
 checked the hypotheses of a formalized criterion (Section~\ref{sec:dscw}), and counts over the table. A search that
@@ -52,7 +57,8 @@ $(45,37,21)$ in $G = \mathbb{Z}_3\times\mathbb{Z}_{15}$, with $n = 16$ and $s = 
 The criterion is the theorem \lean{not\_hasSDS\_of\_box}. It has the hypotheses of Corollary~\ref{thm:turyn} and
 Lemma~\ref{prop:box}, with $p^i\equiv-1\pmod{\exp H}$, $i\ge1$, for the self-conjugacy of $p$, and excludes a signed
 difference set if for both signs $s'=\pm s$ and every residue $0\le t_0<q = p^j$ the test \lean{BoxOk} fails: $S_1$
-or $S_2$ is not an integer, $S_1\not\equiv S_2\pmod 2$, or a variance inequality or the bound of the lemma fails. The
+or $S_2$ is not an integer, or the bound of the lemma fails (the test also checks two elementary conditions:
+$S_2\equiv S_1\pmod 2$, and the least second moment of $N$ integers with sum $S_1$). The
 case file \lean{BoxRows/Part01.lean}, written by a script, holds \certExRows{} rows; our entry, a row and its
 certificate, and the file's two theorems are
 \begin{Verbatim}[fontsize=\small]
@@ -80,7 +86,8 @@ theorem \lean{ScCert.not\_hasSDS\_of\_boxKills}, proved once for all rows, then 
 For the last theorem of the file, Lean answers \lean{\#print axioms} with
 \VerbatimInput[fontsize=\scriptsize]{build/method-axioms.txt}
 \noindent At the entry of our case the theorem reads \lean{¬ HasSDS (ZMod 3 × ZMod 15) 37 21}, since the row's group
-\lean{Grp [3, 15]} unfolds by definition to \lean{ZMod 3 × ZMod 15}, a step Lean also checks.
+\lean{Grp [3, 15]} unfolds by definition to \lean{ZMod 3 × ZMod 15}, a step Lean checks in the file
+\texttt{papers/P2/data/method/example.lean}.
 
 Signed difference sets are checked in the same way, as tables of signs on which the kernel evaluates \lean{IsSDS};
 for criteria that need a search, the certificate is the search tree, cut into parts that the kernel checks one by
@@ -92,16 +99,17 @@ At the tag below the library has \leanFiles{} Lean files (\leanMB~MB). The build
 the \leanRootFiles{} files its root imports, with \leanRootLines{} lines and \leanRootTheorems{} theorems:
 \leanTheoryFiles{} files of definitions and general theorems and \leanCaseFiles{} case files, most of them generated.
 Nothing in this paper rests on the other \leanOutsideFiles{} files. The \keyCases{} cases with a Lean theorem cite
-\keyTheorems{} distinct theorems. Single builds of \buildTimedModules{} of the modules took \buildHours{}
+\keyTheorems{} distinct theorems. The last logged builds of \buildTimedModules{} of the modules took \buildHours{}
 hours of single-process time on one desktop machine, a lower bound for the whole; the largest peak memory measured for
 one module is \buildPeakGB~GB.
 
-A wrong output of a generator cannot become a claim: its file does not compile. This happened twice. A generator
+A wrong output of a generator cannot become a false theorem: its file does not compile; a theorem about the wrong
+case is caught by the check of Section~\ref{sec:method-keys}. Lean rejected a generated file twice. A generator
 closed some cases of Theorem~\ref{thm:halving} by citing an orbit search by its number of leaves, without the search,
 and Lean rejected the file; two of these cases, $(198,148,48)$ and $(198,150,50)$ in
 $\mathbb{Z}_3\times\mathbb{Z}_{66}$, halve to $(99,49,24)$ and $(99,50,25)$, the parameters
 of the twin prime power difference set~\cite[Result~2.1.9]{pott} and its complement, so the search could not have been empty, and both are open. A generated
-file for $(456,116,16)$ in $\mathbb{Z}_2^2\times\mathbb{Z}_{114}$ (Proposition~\ref{prop:join4}) used $5$ as a
+file for $(456,116,16)$ in $\mathbb{Z}_2^2\times\mathbb{Z}_{114}$ (Proposition~\ref{prop:join8}(a)) used $5$ as a
 multiplier on $\mathbb{Z}_{57}$, but Corollary~\ref{thm:contracted} needs $5$ to be a power of $2$ modulo $57$, as
 $2\mid n = 100$; the kernel evaluated this hypothesis to false, and the case is open.
 
@@ -119,15 +127,18 @@ transcription and is not a proof.
 
 \subsection{Limitations}
 
-The statements with a dagger are not formalized: Result~\ref{rem:pds}, Proposition~\ref{rem:c7c49},
-Corollary~\ref{rem:nl}, and Propositions~\ref{prop:lehmer} and~\ref{prop:amnoncyclic}. None of them settles a case:
+The statements with a dagger are not formalized: Results~\ref{rem:pds}, \ref{res:ajmp}
+and~\ref{rem:leungschmidtAB}, Proposition~\ref{rem:c7c49}, Corollary~\ref{rem:nl}, and
+Propositions~\ref{prop:lehmer} and~\ref{prop:amnoncyclic}. None of them settles a case:
 the cases with $n = 196$ in $\mathbb{Z}_7\times\mathbb{Z}_{49}$ that Proposition~\ref{rem:c7c49} excludes, and those
 that Proposition~\ref{prop:amnoncyclic} would exclude, are not settled here; nor is $(198,150,50)$ in
 $\mathbb{Z}_3\times\mathbb{Z}_{66}$, which Theorem~\ref{thm:johnsonA} decides only together with an orbit search that is
 not formalized (for $(341,21,1)$ in $\mathbb{Z}_{341}$ the search is formalized, and the case is settled here). The
 cases labelled E have no Lean certificate, and Baumert's method
 (Appendix~\ref{app:searches}) is a Lean theorem only for cyclic groups.
-For \openLeanOutside{} cases of Section~\ref{sec:open} a Lean file exists that the library root does not import.
+For \openLeanOutside{} cases of Section~\ref{sec:open} the repository has a Lean file that the library root does
+not import (not built, or not compiling), and for \openLeanOutsideUntracked{} more there is only a generated file,
+not in the repository, from the generator whose fault is described above; all of them count as open.
 For the \openClaimLeanCompiled{} cases of Section~\ref{sec:open} with a formal proof in another source, we compiled
 that proof in its author's environment (Johnson's~\cite{johnson-sds} with a Lean derivation of our statement,
 4ndrxxs'~\cite{4ndrxxs} with the last step to our definition checked by reading); they are not counted as settled
@@ -149,4 +160,4 @@ lake build --wfail SignedDifferenceSets
 \end{Verbatim}
 \noindent fetches the compiled Mathlib and checks every formalized statement and every settled case.
 \lean{\#print axioms} gives the axioms of any theorem;
-Appendix~\ref{app:lean} gives the Lean name of every statement, and \texttt{instances.csv} that of every case.
+Appendix~\ref{app:lean} gives the Lean name of every formalized statement, and \texttt{instances.csv} that of every case.
