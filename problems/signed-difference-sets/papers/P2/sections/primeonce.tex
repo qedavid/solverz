@@ -82,7 +82,8 @@ divides $s^2 = n+\lambda v$, hence $p^2\mid s^2$ and $p^2\mid n$. So $G = \mathb
 we compare the restrictions of $D$ to the cosets of $V$.
 
 No signed difference set with $p\,\|\,n$, $p\mid v$ and $v>p$ is known, and by~\cite{4ndrxxs} there is none with
-$n/p\le30$. For $V\neq0$ the hypotheses of Theorem~\ref{thm:slice} below force $p$ and $|V|$ to be odd and $p$ not to
+$n/p\le30$. For $n = p$, Johnson~\cite[Thm.~9.1]{johnson-p3} shows that $v = p$ and that $D$ is, up to sign and
+translation, the Legendre symbol modulo $p$. For $V\neq0$ the hypotheses of Theorem~\ref{thm:slice} below force $p$ and $|V|$ to be odd and $p$ not to
 be self-conjugate modulo any divisor $d>1$ of $\exp V$ (not formalized): otherwise $n$ is a square, by the element
 $a_0-a_1$ of $\mathbb{Z}[V]$ for $p = 2$ or by a real character of order $2$ for $|V|$ even, or $p$ divides $n$ to an
 even power, as after Corollary~\ref{thm:exempt}. The results of this subsection are conditions that such a set
@@ -258,7 +259,11 @@ Theorem~\ref{thm:ramified}, and Tan's form of the multiplier theorem of Arasu an
 Result~\ref{res:tan}(b): for $\gcd(n,|V|) = 1$ it gives $t$ as a multiplier, up to a sign, a root of unity and a
 translate, of the element $\sum_j\zeta_p^ja_j$ of $\mathbb{Z}[\zeta_p][V]$, and part~(a) says that for
 $t\equiv1\pmod p$ and $p\,\|\,n$ this multiplier lifts to $a$ itself. A multiplier theorem for signed difference sets with $p\,\|\,n$ under conditions of the
-form~\eqref{eq:ramhyp} is also in~\cite{4ndrxxs}.
+form~\eqref{eq:ramhyp} is also in~\cite{4ndrxxs}. For signed difference sets and their contractions, part~(a) was
+found independently and is the case $t\equiv1\pmod p$ of Johnson's~\cite[Prop.~8.6]{johnson-p3} (see
+also~\cite[Thm.~8.2(b)]{johnson-p3} and~\cite[function \texttt{coprime\_part\_multipliers}]{johnson-sds}). His
+proposition allows several primes that divide $v$ and divide $n$ exactly once, asks only that $t$ be a square modulo
+each of them, and has a converse.
 
 \begin{example}\label{ex:ruleR}
 There is no signed difference set with parameters $(69,64,25)$ in $\mathbb{Z}_{69}$, which we write as
