@@ -41,7 +41,7 @@ exists, for ${n_exists} one exists. It also gives ${n_beyond} sets for parameter
 | `lean_theorem` | the theorem of this library that proves the answer |
 | `set_file` | for `exists`, the set in `sets/` |
 | `method_family`, `method` | how the case is settled (Methods below) |
-| `first_public`, `first_public_date` | the earliest public record of the answer that I know, and its date |
+| `first_public`, `first_public_date` | the earliest public record of the answer that we know, and its date |
 | `note` | `not in the La Jolla repository` for the sets beyond it |
 
 A file in `sets/` is named by the case's key. Its first line gives the group's cyclic factors and (v, k, λ), e.g.
@@ -54,7 +54,7 @@ paper's headings where it has one. Methods that settle no case here are not list
 source of each method:
 
 - an author and year: the published source; the paper proves the method for signed difference sets where needed;
-- Schneider, in preparation: the paper below, where my literature searches found no earlier source;
+- Schneider, in preparation: the paper below, where our literature searches found no earlier source;
 - after a semicolon: other sources the paper names for the same result or a part of it, or for what the method extends
   or uses; "independently" where another source published the method first.
 
@@ -71,7 +71,7 @@ The first command downloads Mathlib's compiled files; the second compiles every 
 warnings as errors. No module contains `sorry`, an `axiom` of its own or `native_decide`; `#print axioms` on a case
 theorem shows `propext`, `Classical.choice` and `Quot.sound`.
 
-I built it on an AMD Ryzen 7 3700X (8 cores) with 32 GB of RAM, where building the modules took more than 98 hours
+We built it on an AMD Ryzen 7 3700X (8 cores) with 32 GB of RAM, where building the modules took more than 98 hours
 in total.
 
 ## The paper
@@ -82,9 +82,9 @@ link it.
 
 ## Use of AI
 
-I did this work with AI tools (Anthropic's Claude models). They searched the literature, found and proved the
-nonexistence criteria, ran the searches and wrote the Lean proofs; I directed the work and decided which results to
-keep. Every answer here is checked by Lean 4; before I accepted a result of my own, a separate AI agent tried to break
+We did this work with AI tools (Anthropic's Claude models). They searched the literature, found and proved the
+nonexistence criteria, ran the searches and wrote the Lean proofs; we directed the work and decided which results to
+keep. Every answer here is checked by Lean 4; before we accepted a result of our own, a separate AI agent tried to break
 it.
 
 ## Source
@@ -96,7 +96,7 @@ github.com/qedavid/solverz (commit `${snapshot_commit}`): the files of the proje
 
 ## Earlier public records
 
-The column `first_public` names, for each case, the earliest public record of its answer that I know: a source that
+The column `first_public` names, for each case, the earliest public record of its answer that we know: a source that
 states the answer, with or without a proof. For this project it is the first push whose state of the
 repository states the answer: in its table of cases, or in a Lean theorem without further hypotheses, whatever its
 name. These sources published answers first; this dataset adds the Lean

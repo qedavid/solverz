@@ -35,14 +35,14 @@ This dataset settles 19,121 of them in Lean 4: for 18,639 no signed difference s
 an explicit set. Three further sets, for parameters outside the repository, are included and marked.
 
 Files: cases.csv has one row per case: Gordon's key, the answer, the Lean theorem, the set file, the method that settles
-it and the earliest public record of the answer that I know; where another source published an answer first, that
+it and the earliest public record of the answer that we know; where another source published an answer first, that
 column credits it. The zip holds the Lean library, the sets and the licences.
 
 How to check: run lake exe cache get, then lake build --wfail SignedDifferenceSets.
 
-Use of AI: I did this work with AI tools (Anthropic's Claude models). They searched the literature, found and proved
-the nonexistence criteria, ran the searches and wrote the Lean proofs; I directed the work and decided which results to
-keep. Every answer here is checked by Lean 4; before I accepted a result of my own, a separate AI agent tried to break
+Use of AI: we did this work with AI tools (Anthropic's Claude models). They searched the literature, found and proved
+the nonexistence criteria, ran the searches and wrote the Lean proofs; we directed the work and decided which results to
+keep. Every answer here is checked by Lean 4; before we accepted a result of our own, a separate AI agent tried to break
 it.
 
 A paper in preparation presents the methods. It proves the methods credited to "Schneider, in preparation" in the
