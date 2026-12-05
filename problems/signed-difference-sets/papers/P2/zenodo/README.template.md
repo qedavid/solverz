@@ -82,10 +82,9 @@ link it.
 
 ## Use of AI
 
-We did this work with AI tools (Anthropic's Claude models). They searched the literature, found and proved the
-nonexistence criteria, ran the searches and wrote the Lean proofs; we directed the work and decided which results to
-keep. Every answer here is checked by Lean 4; before we accepted a result of our own, a separate AI agent tried to break
-it.
+I did this work with AI tools (Anthropic's Claude models). They searched the literature, found and proved the
+nonexistence criteria, ran the searches and wrote the Lean proofs; I directed the work and decided which results to
+keep. Every answer here is checked by Lean 4; before a result was accepted, one or more AI agents tried to break it.
 
 ## Source
 
