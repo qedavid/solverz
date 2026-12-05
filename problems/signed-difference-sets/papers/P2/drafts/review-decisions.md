@@ -199,3 +199,4 @@ with the user's read, refuter, release.
 - The AI paragraph, final (the user, 2026-12-05): "Use of AI", the user's Zenodo wording adapted to the paper (adds
   constructions, "this text", and that daggered statements and computed claims are not formalized); replaces the
   "About this work" version.
+- Voice, final: the body and proofs say "we"; the end matter (use of AI, acknowledgement) is in the author's "I".
