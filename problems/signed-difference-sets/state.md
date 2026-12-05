@@ -15,7 +15,6 @@ before using an ID; the audit of App A's first half moved from R145 to R149.
 **For the user:** `papers/P2/drafts/morning-2026-12-05.md` (items 2 to 8), one at a time.
 
 ## Needs the user
-- N36257 as a Solution, after R137.
 - The v1.0 data release: the Zenodo draft is saved (DOI 10.5281/zenodo.24839500); approve `methods.tsv` and the
   README, push the snapshot tag, upload, publish, send Gordon the link.
 - The round-2 changed pages: `F:\WIN_DATA\Desktop\P2-round2-changed-pages.pdf`.
