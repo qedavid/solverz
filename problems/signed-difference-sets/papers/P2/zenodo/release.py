@@ -710,11 +710,17 @@ def build(ref: str, out: Path, date: str, local: bool) -> int:
         mods = sorted(shipped | {LIB})
 
         # the package
-        if out.exists():  # empty it in place: the folder itself may be open elsewhere (Windows)
-            for child in out.iterdir():
-                shutil.rmtree(child) if child.is_dir() else child.unlink()
+        if out.exists():  # empty it in place: a folder may be open elsewhere (Windows), so folders stay
+            for p in sorted(out.rglob("*"), key=lambda x: len(x.parts), reverse=True):
+                if p.is_file():
+                    p.unlink()
+                else:
+                    try:
+                        p.rmdir()
+                    except OSError:
+                        pass
         up, unp = out / "upload", out / "unpacked"
-        up.mkdir(parents=True)
+        up.mkdir(parents=True, exist_ok=True)
         for rel, text in files.items():
             (unp / LEAN_DIR / rel).parent.mkdir(parents=True, exist_ok=True)
             (unp / LEAN_DIR / rel).write_text(text, encoding="utf-8", newline="\n")
