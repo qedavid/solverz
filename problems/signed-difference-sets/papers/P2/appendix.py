@@ -97,7 +97,7 @@ CLOSER = {
     "thm:epattern": ["General.ma_exists_epattern", "IsSDS.exists_epattern_root", "IsSDS.exists_epattern", "EOnlyCert.not_hasSDS"],  # C113, normal form along P
     "lem:pointmass": ["General.pointmass", "General.exists_multiplier_of_dvd_W"],
     "thm:defectmult": ["General.exists_fixed_of_defect", "IsSDS.exists_fixed_of_defect"],
-    "thm:ramified": ["RM.pow_dvd_cross_ram", "General.pointmass"],
+    "thm:ramified": ["General.exists_fixed_of_ramified_one", "RM.pow_dvd_cross_ram", "General.pointmass"],
     "rem:ramified": ["General.pow_mul_pow_dvd_cross_ram", "General.exists_fixed_of_ramified"],
     "prop:ruleq": ["RuleQ.mul_le_unforced"],
     # section 6, new in step C5
@@ -129,7 +129,7 @@ CLOSER = {
     "prop:blockZ": ["false_of_count3"],
     "prop:levels": ["Confinement.exists_level", "Confinement.uniform"],
     "thm:intchannel": ["IntegerChannel.exists_level_sign", "IntegerChannel.fixed_of_rel", "IntegerChannel.mul_le_of_fixed"],
-    "thm:lineblocks": ["LineBlocks.IsSDS.fibreTypes", "FibreBlock.IsSDS.rigid_fibres"],
+    "thm:lineblocks": ["General.IsSDS.k_eq_of_lineBlocks", "LineBlocks.IsSDS.fibreTypes", "FibreBlock.IsSDS.rigid_fibres"],
     "prop:join4": ["not_hasSDS_of_kleinJoinRow"],
     "prop:join8": ["not_hasSDS_of_klein3Row", "not_hasSDS_of_z4z2Row"],
     "prop:oddfibre": ["not_hasSDS_of_liftJoinRow", "not_hasSDS_of_noTwistRow"],
@@ -140,7 +140,8 @@ CLOSER = {
     "prop:twoadic": ["TwoAdicJoin.exists_normal"],
     "prop:spike": ["SpikeRule.even_of_spike"],
     # section 9
-    "res:onezero": ["IsSDS.sum_eq_zero_or", "OneZero.not_hasSDS_of_oneZeroRow"],
+    "res:onezero": ["General.IsSDS.dvd_of_oneZero", "General.IsSDS.skew_of_oneZero", "IsSDS.sum_eq_zero_or",
+                    "OneZero.not_hasSDS_of_oneZeroRow"],
     # constructions
     "ex:doubling": ["Doubling.N448.hasSDS"],
     "thm:rdsminus": ["IsRDS.isSDS_rMinusN_affine_sq"],
@@ -208,10 +209,7 @@ CLAUSE = {
     "thm:smallexp": (r"as tests, the contrapositive for both signs of $s$; that $n$ is a square: {0}",
                      ["General.exists_sq_of_two_quot"]),
     "ex:complement": (r"the two cases of the table; the bound holds in every group of order $54$", []),
-    "res:onezero": (r"part~(a); part~(b) is not formalized", []),
     "ex:smt": (r"for a translate of the printed set", []),
-    "thm:lineblocks": (CYCLO + r"; the formula for $k$ is a step of {1}",
-                       ["General.cycloFacts_pow", "LineBlocks.not_hasSDS"]),
     "ex:twins": (r"the four sets; the pieces and the transfer between them are not formalized", []),
     "ex:skewpds": (r"for the given $Q$ and $B$; that they are Paley's set and the set of Berlekamp, van Lint and Seidel "
                    r"is not formalized", []),
