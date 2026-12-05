@@ -210,6 +210,8 @@ $H/P$ the sum is
 which is at most the left side of the second inequality by~\eqref{eq:marked}.
 \end{proof}
 
+For $c<p^b$ see also Johnson's system of moment conditions~\cite[Thm.~4.4]{johnson-p3}.
+
 \begin{remark}[Ma's lemma along the tower]\label{rem:matower} % C63
 In the setting~(M), Corollary~\ref{thm:ma} applies to every quotient $\mathbb{Z}_{p^m}\times K$, $1\le m\le j$: each
 coset sum for $m-1$ is the sum of $p$ coset sums for $m$ that are congruent modulo $p^b$ and have
@@ -738,6 +740,10 @@ to $0$ and are congruent modulo $3$, so they vanish. Hence $\kappa_y\le6$ if $|\
 $k = \sum_y\kappa_y\le8|V|+u_1-2u_2+u_3$.
 \end{proof}
 
+The theorem was found independently. A related bound from the same count, $6|s|+k\le3v+4\lambda$ for the groups
+whose Sylow $3$-subgroup is $\mathbb{Z}_3\times\mathbb{Z}_{3^e}$ with $e\ge1$, is Johnson's~\cite[Thm.~5.1]{johnson-p3},
+first public in his dataset~\cite[function \texttt{nine\_point\_plane}]{johnson-sds}.
+
 \begin{proposition}[ownership]\label{prop:ownership} % C75
 In the setting~(L) let $n = p^2n'$. Call $\ell\in\mathbb{Z}[\mathbb{Z}_p]$ \emph{admissible} if its coefficients lie
 in $[-p,p]$ and are congruent modulo $p$, and $\ell\ell^{(-1)} = p^2n'+\mu\,\mathbb{Z}_p$ for some integer $\mu$.
@@ -842,7 +848,9 @@ $|\chi(a_r)|^2 = n$ gives $p^2\mid n$.
 \end{proof}
 
 The second alternative is tested with Lemma~\ref{prop:box} for $q = p$, the first by a search
-(Appendix~\ref{app:searches}).
+(Appendix~\ref{app:searches}). The theorem was found independently; it is the case of the quotient
+$\mathbb{Z}_p\times\mathbb{Z}_r$ in Johnson's~\cite[Thm.~8.2(b), (c)]{johnson-p3}, first public in his
+dataset~\cite[function \texttt{coprime\_part\_multipliers}]{johnson-sds}.
 
 \begin{proposition}[no channel on $\mathbb{Z}_p\times\mathbb{Z}_r$]\label{prop:ruleT} % C79, C83, C86
 In the setting~(C) let $q = 1$, or $q = p$ if $p^2\mid n$ and $p$ is self-conjugate modulo $r$, let $B$ and $M$ be
@@ -864,7 +872,8 @@ So the parameters are excluded if no such $y$ exists (a finite check). For $G = 
 $q = p$ the condition on $t$ is needed only for the prime divisors of $n$ that are not self-conjugate modulo $pr$:
 complex conjugation fixes the prime ideals above a self-conjugate prime, so the argument behind
 Corollary~\ref{thm:tan} needs no condition on $t$ at these ideals
-(\cite[proof of Thm.~3.1, (9)(ii)]{gordon-schmidt}; \cite[Thm.~3.4]{tan}).
+(\cite[proof of Thm.~3.1, (9)(ii)]{gordon-schmidt}; \cite[Thm.~3.4]{tan}). A different finite system on such
+quotients is Johnson's~\cite[Cor.~8.7]{johnson-p3}.
 
 \paragraph{The channel of order $p$ over a non-cyclic group.}
 Theorems~\ref{thm:signedam} and~\ref{thm:confinement} extend from cyclic groups to the groups
