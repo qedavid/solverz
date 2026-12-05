@@ -48,7 +48,7 @@ Status: `[ ]` open · `[~]` running · `[x]` done (with the commit).
 9b. [ ] A cheap structure check (one Opus agent, the user's idea 2026-12-05): P2 against similar papers on disk
    (chosen with the user first): how much navigation and connecting text the sections need, whether more belongs in
    an appendix, and whether the split between body and appendices is normal for such a paper.
-10. [ ] The trim to about 100 pages (Section 4's three blocks decided here with **you**; no statement changes).
+10. [ ] The trim (with `drafts/structure-check.md`'s list; C.5 into 10.6 'Gordon's other tables') to about 100 pages (Section 4's three blocks decided here with **you**; no statement changes).
 11. [ ] The polish with the two model papers (Leung-Schmidt 2016, Nelson-Swartz 2025); **you** read the whole paper.
 12. [ ] The source comparison once **you** have fetched the 27 sources (`F:\WIN_DATA\Desktop\P2-sources-to-fetch.txt`).
 13. [ ] The final night: clean timed full build, axioms scan, `size.py`, `keycheck.py`.

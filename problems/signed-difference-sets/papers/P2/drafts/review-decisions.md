@@ -200,3 +200,7 @@ with the user's read, refuter, release.
   constructions, "this text", and that daggered statements and computed claims are not formalized); replaces the
   "About this work" version.
 - Voice, final: the body and proofs say "we"; the end matter (use of AI, acknowledgement) is in the author's "I".
+- C.5 into Section 10.6 (the user, 2026-12-05 evening; sharpens decision 8): at the trim, 10.6 takes C.5's table of
+  open entries of Gordon's other tables (weighing matrices, circulant weighing matrices, difference sets) and its
+  explanation, and is retitled "Gordon's other tables"; C.5 goes. The text keeps saying that these exclusions are
+  computed (criterion formalized, hypotheses checked per entry by two independent programs), not Lean-checked per entry.
