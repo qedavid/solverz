@@ -55,7 +55,11 @@ fixed by all these $t$, as in the proof of Corollary~\ref{thm:mcfarland}.
 \end{proof}
 
 For $\lambda = 0$ the corollary is contained in the multiplier theorem of Arasu and Xiang~\cite{arasu-xiang}, as
-quoted in~\cite[Thm.~12]{arasu-seberry}.
+quoted in~\cite[Thm.~12]{arasu-seberry}. Johnson~\cite[Thm.~8.2]{johnson-p3} extends it to a quotient
+$H = H_r\times H_u$ whose part $H_r$ at the primes of $n$ is not trivial, for $t\equiv1\pmod{\exp H_r}$: $t$ is a
+multiplier of $a$ if every prime dividing $|H_r|$ divides $n$ exactly once, and if exactly one of them divides $n$
+more often, either $t$ is a multiplier or $a$ has a period modulo that prime; see also~\cite[Props.~8.5, 8.6,
+Cor.~8.7]{johnson-p3}.
 
 Such a prime divides $n$ to an even power: if $H\neq0$ and $p\nmid|H|$ is self-conjugate modulo $\exp H$, then
 every prime ideal above $p$ is unramified and fixed by complex conjugation, so $\chi(a)\overline{\chi(a)} = n$ shows
@@ -91,7 +95,9 @@ $a^{(t)}a^{(-1)} = n[g]+\mu H$. Multiplying by $a$ gives $n\,a^{(t)} = n[g]\,a$.
 
 In our applications $a$ is a contraction of a signed difference set with fibres of size $c$, so that
 $\mu = \lambda c$ and the left side of~(a) is $c\mu'$, and (b) is a finite check
-(Appendix~\ref{app:searches}).
+(Appendix~\ref{app:searches}). Its analogue for $D$ itself is Johnson's~\cite[Thm.~7.4(c),
+Prop.~7.6(iii)]{johnson-p3}, first public in his dataset~\cite[function
+\texttt{first\_multiplier\_theorem}]{johnson-sds}; the corollary was found independently.
 
 McFarland's multiplier theorem~\cite[Thm.~6]{mcfarland-thesis} in the form quoted
 in~\cite[Result~1.4]{gordon-schmidt}, \cite[Result~1.3]{leung-ma-schmidt14} also carries over; its case $\lambda = 0$
@@ -352,6 +358,9 @@ $bb^{(-1)}$ equals that of $[0]$, which is $n+\lambda c$, while Result~\ref{lem:
 $g = (t-1)x_0$ for some $x_0\in G$, and $[-x_0]D$ is fixed by $t$.
 \end{proof}
 
+The lemma was found independently and is a weaker form of Johnson's~\cite[Lemma~7.3, Thm.~7.4(a)]{johnson-p3},
+which has the lower bound of Theorem~\ref{thm:johnsonA} below and is first public in his dataset~\cite{johnson-sds}.
+
 \begin{theorem}[a second multiplier theorem]\label{thm:defectmult} % C65
 Let $D$ be a signed difference set with parameters $(v,k,\lambda)$ in $G$, let $n = n_1n_2$ with $n_1,n_2>0$ and
 $\gcd(v,n_1) = 1$, and let $t$ be an integer prime to $v$ with $t\in M(n_1,\exp G)$. If
@@ -371,7 +380,9 @@ gives a translate of $D$ that is fixed by $t$.
 For difference sets the same proof, with $W\ge-\lambda G$ in place of $W\ge-\mu'G$, gives the Second Multiplier
 Theorem of Hall and Menon~\cite[Result~1.3]{gordon-schmidt}. Unlike Corollary~\ref{thm:mcfarland}, the theorem
 asks $\gcd(v,n_1) = 1$ only for the divisor $n_1$ of $n$, but its size condition holds only when $|s|$ is large.
-For the set of Proposition~\ref{ex:smt}, $v-2s+\lambda = 160$ exceeds $n_1 = 49$.
+For the set of Proposition~\ref{ex:smt}, $v-2s+\lambda = 160$ exceeds $n_1 = 49$. The theorem was found
+independently and is contained in Johnson's Theorem~\ref{thm:johnsonA} below, first public in his
+dataset~\cite{johnson-sds}.
 
 The divisibility of $W$ also holds at a prime that divides $n$ and divides $v$ exactly once, with one power of the
 prime lost.
@@ -406,10 +417,15 @@ satisfies these hypotheses and $q^{E-1}r^e>v-2|s|+\lambda$, then $t$ is a multip
 $D$ is fixed by $t$, by Lemma~\ref{lem:pointmass} for $D$ or for $-D$.
 \end{remark}
 
+For a signed difference set the divisibility in Theorem~\ref{thm:ramified} is the case $v_q(v) = 1$ of Johnson's
+divisibility lemma~\cite[Lemma~7.2(L)]{johnson-p3}. The last statement of Theorem~\ref{thm:ramified} and
+Remark~\ref{rem:ramified} were found independently and are contained in Johnson's Theorem~\ref{thm:johnsonA}, first
+public in his dataset~\cite{johnson-sds}.
+
 The lower bound for the coefficients of $W$ in Lemma~\ref{lem:pointmass} can be sharpened by counting in $D$ itself,
 which gives a signed form of the theorem of Gordon and Schmidt (Result~\ref{res:partial}).
 
-\begin{theorem}[Johnson~\cite{johnson-sds}]\label{thm:johnsonA} % C116
+\begin{theorem}[Johnson~{\cite{johnson-sds}; \cite[Thm.~7.4(a)]{johnson-p3}}]\label{thm:johnsonA} % C116
 Let $D$ be a signed difference set with parameters $(v,k,\lambda)$ in $G$, let $s$ be its coefficient sum, and let
 \[
   \beta = \lambda+\min(k,\,v-|s|)-|s| .
@@ -437,6 +453,13 @@ $v_q(n)$ is not defined, $D$ is $0$ or $\pm G$ and every $t$ is a multiplier. He
 $k<v-|s|$, so the theorem is sharper than Lemma~\ref{lem:pointmass} for sets
 with many zeros. With an exhaustive search over the sets fixed by the multipliers it gives, it excludes further cases
 of the table (Appendix~\ref{app:searches}); only those whose search is formalized count as settled here.
+
+Johnson states the theorem for every positive integer $B$ that divides all coefficients of $W$ in place of $M_t$,
+with two further clauses: $t$ is a multiplier also if $k = v>1$ and $\mathrm{lcm}(4,B)>\beta$, or if every
+$Y\in\mathbb{Z}[G]$ with $YY^{(-1)} = (n/B)^2$ and coefficient sum $n/B$ is $\pm(n/B)[g]$ for some
+$g\in G$~\cite[Thm.~7.4(b), (c)]{johnson-p3}. His divisibility lemma gives further divisors of $W$ at primes that
+divide $v$, with an exact test when the Sylow subgroup is cyclic~\cite[Lemma~7.2(I), (M)]{johnson-p3}, and a test
+that uses the symmetries of $W/B$ is~\cite[Prop.~7.6]{johnson-p3}.
 
 For difference sets, Gordon and Schmidt's theorem allows a prime that divides both $v$ and $n$ if it is
 self-conjugate, and Miller's multiplier theorem~\cite[Thm.~7]{miller} also allows one of which $t$ is a power modulo
