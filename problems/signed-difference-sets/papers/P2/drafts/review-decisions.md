@@ -143,3 +143,8 @@ with the user's read, refuter, release.
 - R144 SURVIVES: Proposition 3.6 gets v >= 2, part (b) (n = 3 mod 4 gives a skew set, lambda = -1) and the AJMP
   classification as a Result with a dagger (given to the fix agent). N29069: a small Lean row after the usage reset
   (the step m | v), then to the user as a Solution credited to Johnson (v1.0, 2026-11-25) as first public record.
+- Johnson credits applied (2026-12-05 night, `drafts/johnson-credits-log.md`). Open for the user: (1) the 15 order-135
+  rows (N4089 to N4242) are still counted 'claimed without public evidence' though Johnson's preprint P1 now gives
+  written proofs (a census change); (2) the credits table's 'new here' column for hcg-blocks and hcg-paley ('the
+  sets') while first_public.tsv lists Johnson's dataset first; (3) whether citations should name his checker
+  functions (e.g. 'function square_pulse') or cite the dataset plainly.
