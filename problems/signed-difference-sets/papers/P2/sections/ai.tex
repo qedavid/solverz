@@ -1,14 +1,15 @@
-% End matter (C11): use of AI, acknowledgements, availability. Wording as planned with the author (drafts/intro-plan.md).
+% End matter: use of AI, acknowledgements, availability. The use of AI is the author's own wording, from the section
+% "Use of AI" of the data release's README (zenodo/README.template.md); keep the two in step.
 \providecommand{\zenodoDOI}{\todo{Zenodo DOI of version 1.0, once published}} % the DOI goes here, as a \href
 
 \section*{Use of AI}
-The searches, proofs and Lean formalization were produced with AI assistance (Anthropic's Claude) under the
-author's direction; every result counted here is checked by Lean, and separate AI reviews tried to refute each
-before it was recorded. The author takes responsibility for the content.
+This work was carried out under my direction with AI tools (Anthropic's Claude models). They searched the literature,
+found and proved the nonexistence criteria, ran the computer searches, and wrote the Lean proofs and programs. Every
+case here is settled by a Lean~4 theorem, checked by Lean with only its standard axioms. In addition, separate referee
+agents reviewed every result and its credits for errors.
 
 \section*{Acknowledgements}
-I thank Daniel Gordon for maintaining the table and its data, and for confirming (email, 19 November 2026) that he
-knew of no earlier proof that no $\mathrm{CW}(195,100)$ exists.
+We thank D. M. Gordon for maintaining the table and its data, and for helpful correspondence.
 
 \section*{Availability}
 The Lean library, the programs, the data for every case and the scripts behind every number of this paper are

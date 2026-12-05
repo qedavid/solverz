@@ -79,3 +79,19 @@ Commit 9d4b31ce.
   Set Repository [gordon-db], which we call Gordon's table") and is left to the census session (listed for the
   researcher). The other mentions outside the Introduction already say "Gordon's table"; the caption of Figure 1
   (`figures/open.tex`) says "Gordon's table [gordon-db]", kept.
+
+Commit f27a5dfe.
+
+## 3. End matter (`sections/ai.tex`)
+
+- Use of AI: replaced by the section "Use of AI" of `zenodo/README.template.md`, word for word; the only change is
+  "Lean 4" -> "Lean~4" (a tie, as elsewhere in the paper). "Every case here" kept; no sentence added. Gone with the
+  old text: "The author takes responsibility for the content." (not in the README wording; release decision 4
+  replaces 2c).
+- Acknowledgement: "We thank D. M. Gordon for maintaining the table and its data, and for helpful correspondence."
+  (was "I thank Daniel Gordon ... and for confirming (email, 19 November 2026) that he knew of no earlier proof that
+  no CW(195,100) exists"). No other mention of the email in the printed paper (the bib entry `gordon-26` with
+  "personal communication" is not cited).
+- The file's comment now says where the wording comes from and that the two texts are kept in step.
+- For the author: the README's "under my direction" (first person singular) now stands before the acknowledgement's
+  "We thank" (the paper's "we"); kept as instructed.
