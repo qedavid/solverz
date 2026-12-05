@@ -185,6 +185,6 @@ newline plus "eq" / "mid" (the PDF printed "Heq0", "pmid|H|"); restored.
    v1.1.
 4. The dataset credits name his checker functions in the citation (`\cite[function \texttt{square_pulse}]{johnson-sds}`
    and four others) so a reader can find the claim; drop them if you prefer the plain `\cite{johnson-sds}`.
-5. Tooling: the command text of the shell tool loses one level of backslash escaping, so a Python edit with `"\neq"`
-   writes a newline plus "eq". That is what broke c1161bd4 (fixed in 6f885e76) and briefly credits.tsv here (fixed
+5. Tooling: the command text of the shell tool loses one level of backslash escaping, so a Python string typed with
+   two backslashes before "neq" reaches Python with one, and Python writes a newline plus "eq". That is what broke c1161bd4 (fixed in 6f885e76) and briefly credits.tsv here (fixed
    before its commit). Raw strings or the Edit tool avoid it.
