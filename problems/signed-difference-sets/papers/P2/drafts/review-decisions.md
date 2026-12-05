@@ -192,3 +192,7 @@ with the user's read, refuter, release.
   Klein3Rows cases go on the later list (a cheaper certificate, after Gordon).
 - Voice: the mathematical "we" throughout, also for a single author; the use-of-AI paragraph says "under the author's
   direction" (the user, 2026-12-05).
+- The end matter's AI paragraph becomes "About this work", in the user's first person (his own words, 2026-12-05):
+  not a mathematician; the mathematics produced by AI under his direction; Lean checks every settled case; AI reviewers
+  checked each result and its credits before he approved it; what Lean does not check (that statements say what the
+  paper says; definitions printed in Section 11; the key check); daggers and computed claims not formalized.
