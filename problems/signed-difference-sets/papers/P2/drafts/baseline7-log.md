@@ -1,0 +1,55 @@
+# Baseline 7: Gordon's v2.0 as the reference, the author's census decisions (log)
+
+Brief: the researcher's of 2026-12-05 afternoon (seven decisions; data, Section 10 and Appendix C only). Times local
+(`date`). Scratch: `scratch/baseline7/` (not committed).
+
+## 2026-12-05
+
+- 16:47 Read: `review-decisions.md` (last three sections), `baseline-log.md`, `plan.md`.
+- 16:55 Work copy `scratch/baseline7/p2/` (papers/P2 without build/ and drafts/; the problem-folder roots of numbers.py,
+  appendix.py, opencases.py, stats.py, crosstables.py, extract_worked.py, common.py patched to the real folder), so the
+  shared worktree keeps building while the generators change. The chain at `p2-baseline-6` there gives exactly the last
+  build's macros and the committed data (cases.tsv, sieve.tsv, open.tsv, typology.tsv): before-values in
+  `scratch/baseline7/before-head/`.
+- 17:00 Z121 committed by the researcher (61809154); the text agent's commits through 9b38ae0d synced into the copy.
+- 17:05 Analysis at `p2-baseline-6` against v2.0 (`scratch/baseline7/analyse.py`): 22,325 open in v2.0, all open in
+  v1.2; 19,016 of our 19,121 among them (the 105 of `gordon-0363d5b.tsv` are decided there). Of the 11 ids of
+  `literature.tsv`, 10 are our Solutions (Z20: N1164, N3486, N11650; Z50: N9959, N11635; Z96: five); N1164, N3486,
+  N11650 (and N44153, not ours) are decided in v2.0, so 7 leave our count for "published". The other open cases of v2.0:
+  14 corrections still open there, 231 Johnson-certified, 3,064 not settled here. So at baseline 6 the new split is
+  22,325 = 19,009 ours + 21 published + 231 Johnson + 3,064 not settled.
+- 17:10-17:45 Generators changed in the copy:
+  - `numbers.py`: `split()` (the parts of v2.0's open cases, used by every generator); macros `\openAfterHeWu` now
+    v2.0's open count, `\openSnapshot` new (22,459), `\correctionsOpen` now the published ones open in v2.0 (21),
+    `\correctionsVoneOpen` new (17, the old meaning), `\literatureOurs` (10), `\literatureOpen` (7); ours from `split()`.
+  - `sieve.py`: ours from `split()`; elsewhere = published + Johnson; the start row "Open in version 2.0"; Z120 credited
+    to a new criterion `onezero` (res:onezero, counting), Z121 to `join8`.
+  - `overview.py`: ours from `split()`; a "One zero" row (Prop. res:onezero, Z120); Z121 in the join8 row; rows whose
+    cases all left (exhaustion, lift) print 0 and "---".
+  - `census.py`: v2.0 as the reference; the state table counts within v2.0's open cases, without the rows of He and Wu
+    and of v2.0 (both are in v2.0, so they decide none of its open cases); first public records by the release's rule
+    (`zenodo/our-records.tsv` at the baseline; same day: ProofXiv B before ours, ours before v2.0, ProofXiv A, Johnson,
+    4ndrxxs; for our sets the sources `first_public.tsv` names, and ours); a new evidence class `written` (written proof,
+    not checked here) from the new `data/census/written.tsv` (the 15 order-135 cases, Johnson's preprint
+    `johnson-135`, Thms. A to D); `data/cases.tsv` gets a column `census` (ours, published, johnson, not-settled,
+    decided-v2.0); the "How to attack a case" asserts dropped (`\sieveCheapShare` no longer written).
+  - `existence.py`: our sets are those `split()` counts (457, was 482); first public records from `data/cases.tsv`;
+    `triples.tsv` filtered (sets no longer ours move to the "elsewhere" column); the v2.0 daggers and notes only when
+    there are any (none now). It now runs after census.py (latexmkrc reordered).
+  - `figures.py`: the open-cases figure's fates from `split()`; the sieve figure starts at "Open in version 2.0".
+  - `data/existence/credits.tsv` (the researcher's go): rows fmx, fmx-79, singer-projection (the FMX sets) and hcg-m1
+    (N61), pds-rook (N170) (decided in v2.0) dropped.
+- 17:15-17:25 Text (copy): `sections/census.tex` 10.1 (Gordon's table named once, `[gordon-db]`, as the researcher
+  asked; v2.0 the reference; one sentence on the snapshot the work began from), 10.2 (the figure, the counts; the
+  overlap table and paragraph moved to Appendix C.1; "How to attack a case" deleted), 10.3 (the (25,12,1) example is
+  "the smallest set that our searches found", a case v2.0 also decides), 10.4 (the corrections against v1.2; the seven
+  FMX cases open in v2.0; the 134 cases v2.0 decides of the snapshot, none counted ours), 10.5 (the written-proof
+  class); `sections/tables.tex` C.1 (Table tab:overlap and the overlap paragraph, as supplementary data), C.3 (the FMX
+  sentence: published, not among the new sets), C.4 (the state table within v2.0's open cases, the rows of He and Wu
+  and of v2.0 gone, Masselot's evidence only searches, Johnson's written proofs, our records' rule in one clause);
+  `figures/sieve.tex` caption. Built in the copy (method.tex of baseline 6): 124 pages, no warning.
+- 17:30 Synced into the worktree (`scratch/baseline7/sync_back.py`: roots restored, BASELINE
+  `signed-difference-sets/p2-baseline-7`), keycheck.py BASELINE_DEFAULT likewise, `data/census/SOURCES.md` (the
+  reference, our records, written.tsv). Tag `signed-difference-sets/p2-baseline-7` made at HEAD 9b38ae0d (inputs as at
+  6209b4ae: instances.csv, solutions.md, corrections.md, lean/, zenodo/ unchanged), the chain run in the worktree (all
+  but method.py): every generated file equals the copy's but `\baselineTag`.

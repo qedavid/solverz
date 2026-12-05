@@ -28,12 +28,19 @@ KEY = re.compile(r"SDS\((\d+),")
 class Fate:
     """What became of a case listed as open in Gordon's table (numbers.py's split of `opened`)."""
     HE_WU = "heWu"    # settled by He and Wu (heWuSettled)
-    OURS = "ours"     # our Solutions (ourRows)
-    OTHER = "other"   # Lean, no Solution (leanOther: corrections, decided upstream first), Gordon's own (gordonOwn), Johnson's sets certified here (johnsonCertified)
+    OURS = "ours"     # settled here (ourRows: numbers.split)
+    OTHER = "other"   # decided in version 2.0 (also where we settle it), by published results or by Johnson's sets
     OPEN = "open"     # still open (stillOpen)
 
 
 COLUMNS = [Fate.OPEN, Fate.OURS, Fate.OTHER, Fate.HE_WU]  # stacking order, bottom to top
+
+
+@dataclass(frozen=True)
+class SplitIds:
+    """The ids of numbers.split's parts that fate() needs."""
+    ours_ids: set[str]
+    open_ids: set[str]
 
 # Figure of the contraction (Section 2): a real signed difference set on Z_6, contracted to Z_3 by x -> x mod 3.
 CONTR_V, CONTR_H = 6, 3
@@ -84,23 +91,15 @@ class Part:
     T = 1
 
 
-def fate(r: dict, johnson: set[str]) -> str:
-    """numbers.py's definitions; each opened case gets exactly one (asserted in main)."""
-    if r["id"] in johnson:
-        return Fate.OTHER  # numbers.py's johnson_certified
-    fates = []
+def fate(r: dict, split) -> str:
+    """numbers.py's definitions (numbers.split for the cases open in version 2.0); one per opened case."""
     if not r["lean"] and any(m in r["evidence"] for m in nb.HE_WU_MARKS):
-        fates.append(Fate.HE_WU)
-    if r["lean"] and r["solution"]:
-        fates.append(Fate.OURS)
-    if r["lean"] and not r["solution"]:
-        fates.append(Fate.OTHER)
-    if r["status"] == "open":
-        fates.append(Fate.OPEN)
-    if r["status"] != "open" and not r["lean"] and Fate.HE_WU not in fates:
-        fates.append(Fate.OTHER)  # numbers.py's upstream_only
-    assert len(fates) == 1, (r["id"], fates)
-    return fates[0]
+        return Fate.HE_WU
+    if r["id"] in split.ours_ids:
+        return Fate.OURS
+    if r["id"] in split.open_ids:
+        return Fate.OPEN
+    return Fate.OTHER
 
 
 def paper_number(numbers_tex: str, name: str) -> int:
@@ -194,7 +193,7 @@ def sieve_figure(paper: str) -> tuple[str, list[str]]:
     the cases decided elsewhere, what stays open."""
     sieve = (nb.BUILD / "sieve.tex").read_text(encoding="utf-8")
     start, still_open = paper_number(paper, "openAfterHeWu"), paper_number(paper, "stillOpen")
-    rows = [SieveRow("Open after He and Wu", left=start)]
+    rows = [SieveRow("Open in version 2.0", left=start)]
     left = start
     for f in sv.Family:
         settled = paper_number(sieve, f"sieve{sv.FAMILY_MACRO[f]}")
@@ -216,12 +215,13 @@ def sieve_figure(paper: str) -> tuple[str, list[str]]:
 def main() -> None:
     rows = list(csv.DictReader(io.StringIO(nb.baseline_text("instances.csv"))))
     opened = [r for r in rows if r["source"].startswith(nb.OPEN_IN_SOURCE)]
-    johnson = nb.johnson_certified(opened)
+    split = nb.split(rows)
+    parts = SplitIds({r["id"] for r in split.ours}, {r["id"] for r in split.still_open})
     by_band = [Counter() for _ in BANDS]
     for r in opened:
         v = int(KEY.match(r["key"]).group(1))
         (i,) = [i for i, (lo, hi) in enumerate(BANDS) if lo <= v < hi]
-        by_band[i][fate(r, johnson)] += 1
+        by_band[i][fate(r, parts)] += 1
     total = sum(by_band, Counter())
 
     paper = (nb.BUILD / "numbers.tex").read_text(encoding="utf-8")
@@ -229,8 +229,8 @@ def main() -> None:
     assert total[Fate.HE_WU] == paper_number(paper, "heWuSettled")
     assert total[Fate.OURS] == paper_number(paper, "ourRows")
     assert total[Fate.OPEN] == paper_number(paper, "stillOpen")
-    assert total[Fate.OTHER] == (paper_number(paper, "leanOther") + paper_number(paper, "gordonOwn")
-                                 + paper_number(paper, "johnsonCertified"))
+    assert total[Fate.OTHER] == (paper_number(paper, "openSnapshot") - paper_number(paper, "openAfterHeWu")
+                                 + paper_number(paper, "correctionsOpen") + paper_number(paper, "johnsonCertified"))
     for band, name in zip(by_band, BAND_MACROS):
         assert band[Fate.OPEN] == paper_number(paper, name), name
 

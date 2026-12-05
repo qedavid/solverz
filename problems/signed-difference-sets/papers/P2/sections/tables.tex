@@ -4,10 +4,40 @@ This appendix collects the reference tables of the paper.
 
 \subsection{The criteria by family}\label{app:reach}
 
+As supplementary data to Section~\ref{sec:settling}, Table~\ref{tab:overlap} gives for each family the cases credited
+to it there (\emph{cases settled}), the cases that it settles wherever it stands in the order, by the criterion of a
+formal proof or by a test of one of its criteria (\emph{settled by its tests}), and those of them that no other family
+settles (\emph{settled by no other}).
+
+\begin{table}[ht]\small
+\caption{The families of results in the order of Figure~\ref{fig:sieve}.}\label{tab:overlap}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Family & \begin{tabular}[b]{@{}r@{}}Cases\\settled\end{tabular}
+  & \begin{tabular}[b]{@{}r@{}}Settled by\\its tests\end{tabular}
+  & \begin{tabular}[b]{@{}r@{}}Settled by\\no other\end{tabular}\\
+\midrule
+Counting (\S\ref{sec:family3}) & \sieveCounting & \sieveReachCounting & \sieveOnlyCounting\\
+Self-conjugacy and character values (\S\ref{sec:family4}) & \sieveCharacters & \sieveReachCharacters & \sieveOnlyCharacters\\
+Primes dividing $n$ exactly once (\S\ref{sec:family5}) & \sievePrimeOnce & \sieveReachPrimeOnce & \sieveOnlyPrimeOnce\\
+Field descent and multipliers (\S\S\ref{sec:family6}, \ref{sec:multipliers}) & \sieveDescent & \sieveReachDescent & \sieveOnlyDescent\\
+Combining several quotients (\S\ref{sec:family7}) & \sieveLines & \sieveReachLines & \sieveOnlyLines\\
+Direct search (App.~\ref{app:searches}) & \sieveSearch & \sieveReachSearch & \sieveOnlySearch\\
+Constructions (\S\ref{sec:family8}) & \sieveConstructions & \sieveReachConstructions & \sieveOnlyConstructions\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The families overlap little: of the \ourRows{} cases settled here, \sieveOnlyOne{} are settled by one family only and
+\sieveSeveral{} by several, \sieveThree{} of these by three; the largest overlap, of
+\sieveBothCharactersDescent{} cases, is between characters and field descent with multipliers. A criterion that is
+only a search settles only the cases of its own proofs, so the overlaps are lower bounds; like the credits, they are
+computed, not formally verified.
+
 Table~\ref{tab:reach} lists the criteria by family, in the order of Sections~\ref{sec:family3}--\ref{sec:family8} with
 the direct searches of Appendix~\ref{app:searches} before the constructions; within a family the criteria of the
 section come before those of Appendix~\ref{app:technical}. Each row gives three counts: \emph{cases settled}, the
-cases whose formal proof uses the criterion; \emph{excluded by its test}, the cases without a set that a test of the
+cases open in version~2.0 whose formal proof uses the criterion; \emph{excluded by its test}, the cases without a set that a test of the
 criterion rules out; and \emph{excluded by no other}, those of them that the test of no other criterion rules out. Each test
 reproduces every case whose formal proof uses its criterion, with one exception marked in the table, and rules out
 none of the \tableExists{} cases that have a signed difference set where its run finished; the note to the table
@@ -26,9 +56,8 @@ groups that carry them; \exTriplesCyclic{} of them have a cyclic group among the
 \subsection{Sources for the new sets}
 
 Table~\ref{tab:credits} lists the \exCredited{} new sets behind which a construction or a framework in print stands,
-with what is new here. Feng, Momihara and Xiang~\cite{fmx} are the first public record of the sets with parameters
-$(79,61,38)$, $(127,109,90)$ and $(217,193,168)$ and of the \excount{fmx}{} sets of their row; their Table~1 also gives
-$(399,313,192)$ in $\mathbb{Z}_{399}$. Theorem~\ref{thm:rdscomb}(a) gives by construction the $(64,18,2)$ sets of the
+with what is new here. The sets of Feng, Momihara and Xiang~\cite{fmx} that we verify are published, and not among the
+new sets (Section~\ref{sec:corrections}). Theorem~\ref{thm:rdscomb}(a) gives by construction the $(64,18,2)$ sets of the
 ProofXiv note~\cite{proofxiv-a} on six groups and its $(64,46,30)$ sets on four; on $\mathbb{Z}_2^6$ Gokanakonda's
 families~\cite{gokanakonda} gave them before. He and Wu's Theorem~5.3~\cite{he-wu} does not give the \exHeWuOther{} sets with parameters $(64,22,6)$ on the
 other groups of order $64$: an exhaustive computer search finds no $(64,21,8,6)$ partial difference set there (for
@@ -38,14 +67,17 @@ $\mathbb{Z}_4\times\mathbb{Z}_{16}$ see also~\cite[Thm.~5.6(b)]{ma94}).
 
 \subsection{Other public sources}
 
-Besides the literature, public sources decide cases of Gordon's table: the datasets of Masselot~\cite{masselot}, for
-order at most $36$, and of Johnson~\cite{johnson-sds}, Gokanakonda's preprint~\cite{gokanakonda}, version~2.0 of
-Gordon's table, two ProofXiv notes~\cite{proofxiv-a,proofxiv-b}, and the repository of 4ndrxxs~\cite{4ndrxxs}, with
-formal proofs for $p\mid v$, $p\,\|\,n$, $n/p\le 30$. The ProofXiv notes and Johnson's dataset were generated with AI
-tools, as stated by the deposits. Johnson describes the evidence and provenance of his dataset in~\cite{johnson-method}. Table~\ref{tab:state} gives for each source the cases open in version~1.2 that it
+Besides the literature and version~2.0 of Gordon's table, public sources decide cases of the table: the datasets of
+Masselot~\cite{masselot}, for order at most $36$, and of Johnson~\cite{johnson-sds}, Gokanakonda's
+preprint~\cite{gokanakonda}, two ProofXiv notes~\cite{proofxiv-a,proofxiv-b}, and the repository of
+4ndrxxs~\cite{4ndrxxs}, with formal proofs for $p\mid v$, $p\,\|\,n$, $n/p\le 30$. The ProofXiv notes and Johnson's
+dataset were generated with AI tools, as stated by the deposits. Johnson describes the evidence and provenance of his
+dataset in~\cite{johnson-method}. Table~\ref{tab:state} gives for each source the cases open in version~2.0 that it
 decides, those of them settled here and not, its evidence by kind (\emph{checked here}: by a program of ours; the formal
-proofs of other sources for the cases of Section~\ref{sec:open} we compiled in their authors' environments), and the cases settled here for which it is the first public record of the
-answer that we know. Wherever a source and our results both decide a case, they agree.
+proofs of other sources for the cases of Section~\ref{sec:open} we compiled in their authors' environments), and the
+cases settled here for which it is the first public record of the answer that we know: the earliest public statement
+of the answer, where ours is the first state of our public repository that states it, in the table of cases or in a
+Lean theorem. Wherever a source and our results both decide a case, they agree.
 Johnson's preprint~\cite{johnson-p2b} gives constructions for several sets of his dataset: $(125,32,7)$ in
 $\mathbb{Z}_5^3$ and $(343,58,9)$ in $\mathbb{Z}_7^3$~\cite[Thm.~5.5]{johnson-p2b}, $(63,39,3)$ in
 $\mathbb{Z}_3\times\mathbb{Z}_{21}$ and the $(432,360,36)$ sets~\cite[Thm.~6.1]{johnson-p2b}, and $(208,108,8)$ in
@@ -57,23 +89,20 @@ $\mathbb{Z}_{208}$ and $(312,112,12)$ in $\mathbb{Z}_{312}$~\cite[Cor.~6.8]{john
 \toprule
 Source & Decides & Settled & Not settled & Evidence & First\\
 \midrule
-Masselot~\cite{masselot} & \masselotDecides & \masselotOverlap & \masselotOurOpen & \raggedright sets, checked
-  here (\masselotSetVerified); searches and SAT proofs (\masselotComputed) & \masselotFirst\tabularnewline
-He and Wu~\cite{he-wu} & \heWuSettled & \heWuOverlap & \heWuOurOpen & theorems & \heWuFirst\tabularnewline
+Masselot~\cite{masselot} & \masselotDecides & \masselotOverlap & \masselotOurOpen & \raggedright searches and SAT
+  proofs (\masselotComputed) & \masselotFirst\tabularnewline
 Gokanakonda~\cite{gokanakonda} & \gokanakondaDecides & \gokanakondaOverlap & \gokanakondaOurOpen & \raggedright
   a theorem with proof (\gokanakondaPaper); sets, checked here (\gokanakondaSetVerified) &
   \gokanakondaFirst\tabularnewline
 This paper & \ourRows & \ourRows & -- & formal proofs & \oursFirst\tabularnewline
-\raggedright Gordon, version~2.0~\cite{gordon-db-0363d5b} & \gordonVtwoDecides & \gordonDecided & \gordonVtwoOurOpen &
-  \raggedright He and Wu's results (\gordonVtwoPaper); searches (\gordonVtwoComputed); sets (\gordonVtwoSet) &
-  \gordonVtwoFirst\tabularnewline
 ProofXiv note~\cite{proofxiv-a} & \proofxivADecides & \proofxivAOverlap & \proofxivAOurOpen & \raggedright formal
   proofs (\proofxivALean); searches (\proofxivAComputed) & \proofxivAFirst\tabularnewline
 ProofXiv note~\cite{proofxiv-b} & \proofxivBDecides & \proofxivBOverlap & \proofxivBOurOpen & \raggedright formal
   proofs (\proofxivBLean); published results (\proofxivBPaper) & \proofxivBFirst\tabularnewline
 Johnson~\cite{johnson-sds} & \johnsonDecides & \johnsonOverlap & \johnsonOurOpen & \raggedright sets, checked here
   (\johnsonSetVerified); formal proofs (\johnsonLean); scripts that recompute the case, not run here
-  (\johnsonReplay); a sketched criterion (\johnsonSketch); claimed, no public evidence (\johnsonClaim) &
+  (\johnsonReplay); written proofs, not checked here (\johnsonWritten); a sketched criterion (\johnsonSketch); claimed,
+  no public evidence (\johnsonClaim) &
   \johnsonFirst\tabularnewline
 4ndrxxs~\cite{4ndrxxs} & \fourndrxxsDecides & \fourndrxxsOverlap & \fourndrxxsOurOpen & formal proofs
   (\fourndrxxsLean) & \fourndrxxsFirst\tabularnewline

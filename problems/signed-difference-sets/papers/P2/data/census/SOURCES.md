@@ -17,7 +17,7 @@ evidence class, date), with attribution.
 | Masselot | Zenodo 10.5281/zenodo.21901580 (record 21901581); GitHub nlarch/certified-small-sds-census | v1.0, 2026-08-12 | CC BY 4.0 (record metadata); repository MIT | `reviews/R121/masselot-cases.tsv` read directly (68 cases; 16 sets checked by R121, 52 exclusions by DRAT and search: computed) |
 | Gokanakonda | Zenodo 10.5281/zenodo.22741543 (record 22741544); GitHub gkamal666/signed-difference-sets-elementary-abelian | v1.0.0, 2026-09-13 | data and text CC BY 4.0, code MIT (repo `LICENSE.md`; record `cc-by-4.0`) | `reviews/R121/gokanakonda-cases.tsv` (40 cases) and `reviews/R121/tsv/gokanakonda-certificates.tsv` (3,065 certificates of the coefficient-congruence theorem, whose proof R121 checked: paper; the 2 sets checked: set-verified) |
 | 4ndrxxs | GitHub 4ndrxxs/signed-difference-set-cofactors | commit c2dc261, pushed 2026-11-28 (archived) | no licence file | `reviews/R121/4ndrxxs-cases.tsv` read directly (3,774 cases its Lean theorems cover, computed by R121 from their statements; Lean v4.36, not built here) |
-| Our public record | GitHub qedavid/solverz, pushes 2026-11-05 to 2026-11-19 | | ours | `reviews/R121/firstpub.tsv`: per case, our first push with today's verdict |
+| Our public record | GitHub qedavid/solverz, every push (origin/main and origin/solve/signed-difference-sets reflogs) | | ours | `papers/P2/zenodo/our-records.tsv` (`zenodo/ours.py`, read at the baseline tag): per case, our first push whose state names the answer, in `instances.csv` or in a Lean theorem stating it (the release's rule, the user 2026-12-05); was `reviews/R121/firstpub.tsv` (pushes to 2026-11-19) |
 
 Files here:
 - `gordon-v2.tsv`, `johnson-v1.1.tsv`: derived by `derive.py` (rerun it when a source changes; it reads the raw
@@ -35,8 +35,17 @@ Files here:
   into `data/cases.tsv` (`compiled_here`), and checks each against its source's Lean claim.
 - `open.tsv` (id, key): the cases open after the sieve's flow, written by sieve.py; the open-case scripts
   (data/open/, opencases.py) read it.
+- `written.tsv` (id, key, source, cite, where): the cases not settled here with a written proof elsewhere that we have
+  not checked, the census class 'written proof, not checked by us' (the user, 2026-12-05): the 15 order-135 cases with
+  n = 36 of Johnson's preprint `johnson-135` (Thms. A to D). census.py upgrades the source's claim (evidence `claim`)
+  to `written`; the class records the kind of public evidence, not its correctness.
+
+Reference (the user, 2026-12-05): version 2.0 (`gordon-v2.tsv`, status Open) is the reference for every count;
+numbers.py `split()` divides its open cases into ours, those published results decide (the corrections still open
+there and the sets of `literature.tsv`), Johnson's certified sets, and the cases not settled here.
 
 Public dates used for the first public record of a case (census.py `DATE`): the dates above; ours is the date of our
-first push of the case's verdict; corrections settled by published results take the year of the result (Gordon 2023,
-He-Chen-Ge 2024, Delsarte-Goethals-Seidel 1971 with Arasu-Jungnickel-Ma-Pott 1994); for our sets the source in
-`data/existence/first_public.tsv` decides.
+first push that states the answer (`zenodo/our-records.tsv`), else this paper; on the same day ProofXiv B comes before
+ours, and ours before v2.0, ProofXiv A, Johnson and 4ndrxxs (as the release); corrections settled by published results
+take the year of the result (Gordon 2023, He-Chen-Ge 2024, Delsarte-Goethals-Seidel 1971 with
+Arasu-Jungnickel-Ma-Pott 1994); for our sets the sources `data/existence/first_public.tsv` names, and ours.

@@ -1,20 +1,28 @@
 """Writes build/numbers.tex from instances.csv and solutions.md as they are at the paper's baseline tag,
-so a rebuild always gives the same numbers. latexmk runs it before every build; every number in the text comes from here."""
+so a rebuild always gives the same numbers. latexmk runs it before every build; every number in the text comes from here.
+
+The reference for every count is version 2.0 of Gordon's table (commit 0363d5b, data/census/gordon-v2.tsv; the user,
+2026-12-05): `split()` divides its open cases into ours, those decided by published work, those decided by Johnson's
+sets (certified here) and those not settled here. The other generators take their cases from `split()`."""
 import csv
 import io
 import math
 import re
 import subprocess
 from collections import Counter
+from dataclasses import dataclass
 from pathlib import Path
 
 PROBLEM = Path(__file__).resolve().parents[2]
-BASELINE = "signed-difference-sets/p2-baseline-6"  # git tag of the data the paper reports
+BASELINE = "signed-difference-sets/p2-baseline-7"  # git tag of the data the paper reports
 BUILD = Path(__file__).parent / "build"
 NOLOSS = Path(__file__).parent / "data" / "noloss"  # the no-loss Ma test (D14x), reused unchanged
 GORDON_UPDATE = Path(__file__).parent / "data" / "gordon-0363d5b.tsv"  # our Solution rows Gordon's 0363d5b decided (working file: not in BASELINE yet)
 JOHNSON_CERTIFIED = Path(__file__).parent / "data" / "census" / "johnson_certified.tsv"  # Johnson's sets for cases open here, certified in Lean as his (id, lean)
+GORDON_V2_TSV = Path(__file__).parent / "data" / "census" / "gordon-v2.tsv"  # version 2.0 (0363d5b), the reference: key, status, ...
+LITERATURE_TSV = Path(__file__).parent / "data" / "census" / "literature.tsv"  # sets in print before every repository (FMX 2016)
 OPEN_IN_SOURCE = "Open"
+V2_OPEN = "Open"  # gordon-v2.tsv `status` of an open case
 HE_WU_MARKS = ("He-Wu", "He–Wu")
 NONE, EXISTS = "none", "exists"
 
@@ -58,20 +66,69 @@ def johnson_certified(opened: list[dict]) -> set[str]:
     return out
 
 
+def correction_rows() -> list[list[str]]:
+    """corrections.md at the baseline: its table rows, split at the bars."""
+    return [l.split("|") for l in baseline_text("corrections.md").splitlines() if re.match(r"^\| N\d", l)]
+
+
+def corrections_open() -> set[str]:
+    """Ids of the cases version 1.2 lists as open that published results decide (corrections.md)."""
+    return {i for c in correction_rows() if c[2].strip().startswith(OPEN_IN_SOURCE) for i in re.findall(r"N\d+", c[1])}
+
+
+def literature() -> set[str]:
+    """Ids of the sets in print before every repository (data/census/literature.tsv)."""
+    with LITERATURE_TSV.open(encoding="utf-8") as f:
+        return {r["id"] for r in csv.DictReader(f, delimiter="\t")}
+
+
+def v2_status() -> dict[str, str]:
+    """Version 2.0's status of every case, by key (Yes, All, No, Open)."""
+    with GORDON_V2_TSV.open(encoding="utf-8") as f:
+        return {r["key"]: r["status"] for r in csv.DictReader(f, delimiter="\t")}
+
+
+@dataclass(frozen=True)
+class Split:
+    """The cases open in version 2.0 (the reference), each in exactly one part."""
+    reference: list[dict]  # open in version 2.0
+    ours: list[dict]  # our Solutions among them, less those published results decide
+    published: list[dict]  # decided by published results: the corrections still open there and the sets in print
+    johnson: set[str]  # ids decided by Johnson's sets, certified here (johnson_certified)
+    still_open: list[dict]  # not settled here
+
+
+def split(rows: list[dict]) -> Split:
+    v2 = v2_status()
+    assert set(v2) == {r["key"] for r in rows}, "version 2.0's cases are not exactly ours"
+    reference = [r for r in rows if v2[r["key"]] == V2_OPEN]
+    assert all(r["source"].startswith(OPEN_IN_SOURCE) for r in reference), "a case open in v2.0 was decided in v1.2"
+    in_print = corrections_open() | literature()
+    published = [r for r in reference if r["id"] in in_print]
+    assert all(r["lean"] for r in published), "a published result not checked here"
+    ours = [r for r in reference if r["lean"] and r["solution"] and r["id"] not in in_print]
+    johnson = johnson_certified(reference)
+    still_open = [r for r in reference if r["status"] == "open" and r["id"] not in johnson]
+    parts = [{r["id"] for r in ours}, {r["id"] for r in published}, johnson, {r["id"] for r in still_open}]
+    assert sum(map(len, parts)) == len(reference) == len(set().union(*parts)), "the parts of v2.0's open cases overlap or miss one"
+    return Split(reference, ours, published, johnson, still_open)
+
+
 def main() -> None:
     rows = list(csv.DictReader(io.StringIO(baseline_text("instances.csv"))))
     opened = [r for r in rows if r["source"].startswith(OPEN_IN_SOURCE)]
-    johnson = johnson_certified(opened)
     he_wu = [r for r in opened if not r["lean"] and any(m in r["evidence"] for m in HE_WU_MARKS)]
-    ours = [r for r in opened if r["lean"] and r["solution"]]
-    lean_other = [r for r in opened if r["lean"] and not r["solution"] and r["id"] not in johnson]  # corrections, rows decided upstream first
-    still_open = [r for r in opened if r["status"] == "open" and r["id"] not in johnson]
+    s = split(rows)
+    ours, johnson, still_open = s.ours, s.johnson, s.still_open
+    lean_other = [r for r in opened if r["lean"] and not r["solution"] and r["id"] not in johnson]  # v1.2: corrections, rows decided upstream first
     ours_status = Counter(r["status"] for r in ours)
     solutions = re.findall(r"^\| Z(\d+) \|", baseline_text("solutions.md"), re.M)
-    corr = [l.split("|") for l in baseline_text("corrections.md").splitlines() if re.match(r"^\| N\d", l)]
+    corr = correction_rows()
     corr_open = sum(len(re.findall(r"N\d+", c[1])) for c in corr if c[2].strip().startswith(OPEN_IN_SOURCE))
     corr_other = sum(len(re.findall(r"N\d+", c[1])) for c in corr if not c[2].strip().startswith(OPEN_IN_SOURCE))
     upstream_only = [r for r in opened if r["status"] != "open" and not r["lean"] and r not in he_wu]
+    lit = literature()
+    lit_ours = [r for r in rows if r["id"] in lit and r["lean"] and r["solution"]]  # our Solutions that are sets in print
 
     out = [
         macro("baselineTag", BASELINE),
@@ -80,17 +137,21 @@ def main() -> None:
         macro("tableExists", fmt(sum(r["status"] == EXISTS for r in rows))),
         macro("sourceOpen", fmt(len(opened))),
         macro("heWuSettled", fmt(len(he_wu))),
-        macro("openAfterHeWu", fmt(len(opened) - len(he_wu))),
+        macro("openSnapshot", fmt(len(opened) - len(he_wu))),  # v1.2 less He and Wu (e3bf810): where the work started
+        macro("openAfterHeWu", fmt(len(s.reference))),  # the reference: open in version 2.0
         macro("ourRows", fmt(len(ours))),
         macro("ourNone", fmt(ours_status[NONE])),
         macro("ourExists", fmt(ours_status[EXISTS])),
-        macro("ourShare", f"{100 * len(ours) / (len(opened) - len(he_wu)):.1f}"),
+        macro("ourShare", f"{100 * len(ours) / len(s.reference):.1f}"),
         macro("leanOther", fmt(len(lean_other))),
         macro("johnsonCertified", fmt(len(johnson))),
         macro("stillOpen", fmt(len(still_open))),
         macro("solutionCount", fmt(len(solutions))),
-        macro("correctionsOpen", fmt(corr_open)),
+        macro("correctionsOpen", fmt(len(s.published))),  # open in v2.0, decided by published results
+        macro("correctionsVoneOpen", fmt(corr_open)),  # open in v1.2, decided by published results (corrections.md)
         macro("correctionsOther", fmt(corr_other)),
+        macro("literatureOurs", fmt(len(lit_ours))),
+        macro("literatureOpen", fmt(sum(r["id"] in lit for r in s.published))),
         macro("gordonOwn", fmt(len(upstream_only))),
     ]
     # our Solution rows that Gordon's database update 0363d5b (2026-11-12) also decided

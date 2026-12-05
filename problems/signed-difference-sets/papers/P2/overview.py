@@ -321,18 +321,18 @@ def reach_cells(r: dict, notes: list[str]) -> list[str]:
 
 
 def overview(rows: list[dict], reach: dict[str, dict], known: set[str], in_rows: set[str]) -> str:
-    ours = [r for r in rows if r["source"].startswith(nums.OPEN_IN_SOURCE) and r["lean"] and r["solution"]]
+    ours = nums.split(rows).ours
     used = [t.name for c in CRITERIA for t in c.tests]
     assert len(used) == len(set(used)) and set(used) <= set(reach), set(used) - set(reach)
     body, notes = [], []
     for c in CRITERIA:
         lean_ok(c.label, c.lean, (), known, in_rows)
         mine = [r for r in ours if r["solution"] in c.settles or (r["lean"].count(".") >= 2 and r["lean"].split(".")[1] in c.settles)]
-        assert mine and all(SOLUTION.fullmatch(s) or any(r["lean"].split(".")[1] == s for r in ours) for s in c.settles), c.name
+        assert all(SOLUTION.fullmatch(s) or any(r["lean"].split(".")[1] == s for r in ours) for s in c.settles), c.name
         if c.example:
             case = tex_case(*example_case(c.example, rows)) + r" (Ex.~\ref{" + c.example + "})"
         else:
-            case = tex_case(*min(parse_key(r["key"]) for r in mine))
+            case = tex_case(*min(parse_key(r["key"]) for r in mine)) if mine else "---"
         inline = [t for t in c.tests if t.sub is None]
         assert len(inline) <= 1 and (not inline or len(c.tests) == 1), c.name
         nums_cells = reach_cells(reach[inline[0].name], notes) if inline else ["", ""] if c.tests else ["---", "---"]
@@ -448,6 +448,8 @@ FAMILIES = (
                crit("Complement bounds", "thm:complement", r"$s$ large: minus points counted on $1-D\ge0$",
                  ("ComplementRows",), ("General.complement_bounds",), example="ex:complement",
                  tests=(Test("Complement positivity"),)),
+               crit("One zero", "res:onezero", r"$k = v-1$, $n = m^2\equiv1\pmod4$: $m$ divides $v$",
+                 ("Z120",), ("General.IsSDS.dvd_of_oneZero",)),
            ),
            appendix=(
                crit("Planar zero sets", "thm:planar",
@@ -634,7 +636,7 @@ FAMILIES = (
                crit("Join, kernel of order $2$", "prop:join2", r"complete lists of contractions and channels", ("Z99",)),
                crit("Join, kernel $\\mathbb{Z}_2^2$", "prop:join4", r"complete lists; four channels joined", ("Z88", "Z107", "Z114")),
                crit("Joins, kernels of order $8$", "prop:join8", r"$\mathbb{Z}_2^3$ or $\mathbb{Z}_2\times\mathbb{Z}_{4w}$; complete lists",
-                 ("Z95", "Z116")),
+                 ("Z95", "Z116", "Z121")),
                crit("Halved join", "prop:halvedjoin", r"Ma's setting at $p = 2$, $n = 4m^2$, $m^2 = q^e$", ("Z70",)),
                crit("Kernel of order $2$, $\\lambda$ of either sign", "prop:oddfibre", r"a kernel $\{0,u\}$, $\gcd(|V|,n) = 1$; complete lists", ("Z71",)),
                crit("Normal form over a $2$-group", "prop:twoadic", r"$U\times\mathbb{Z}_r$, $U$ a $2$-group, $n = q^2$", ("Z89",)),
@@ -759,7 +761,7 @@ def reach_table_all(ours: list[dict], rows: list[dict], reach: dict[str, dict], 
     body, notes = [], []
     for n, (family, heading, main, app) in enumerate(blocks):
         total = sum(credit[c.name] for c in (*main, *app))
-        assert total == per_family[family], (heading, total, per_family[family])
+        assert total == per_family.get(family, 0), (heading, total, per_family.get(family, 0))
         body.append((r"\midrule" + "\n" if n else "") + r"\multicolumn{" + str(width) + r"}{@{}l}{\textbf{" + heading
                     + r"}}\\")
         for block, cs in (("main", main), ("appendix", app)):
@@ -767,8 +769,7 @@ def reach_table_all(ours: list[dict], rows: list[dict], reach: dict[str, dict], 
                 body.append(rf"\multicolumn{{{width}}}{{@{{}}l}}{{\quad\emph{{In Appendix~\ref{{app:technical}}}}}}\\")
             for c in cs:
                 assert c.label in labels, (c.name, c.label, "no such label")
-                mine = credited(c, ours)
-                assert mine, c.name
+                mine = credited(c, ours)  # may be empty: its cases are all decided in version 2.0
                 inline = [t for t in c.tests if t.sub is None]
                 assert len(inline) <= 1 and (not inline or len(c.tests) == 1), c.name
                 cells = reach_cells(reach[inline[0].name], notes) if inline else ["", ""] if c.tests else [NO_TEST, NO_TEST]
@@ -783,7 +784,7 @@ def reach_table_all(ours: list[dict], rows: list[dict], reach: dict[str, dict], 
                     if c.example:
                         example = tex_case(*example_case(c.example, rows)) + r" (Ex.~\ref{" + c.example + "})"
                     else:
-                        example = tex_case(*min(parse_key(r["key"]) for r in mine))
+                        example = tex_case(*min(parse_key(r["key"]) for r in mine)) if mine else NO_TEST
                 else:
                     assert not c.lean and not c.example, (c.name, "Example and Lean name only for main rows")
                 del lean  # checked above; Lean names stand in the index only (structure review Mt13, Ap4)
@@ -797,8 +798,9 @@ def reach_table_all(ours: list[dict], rows: list[dict], reach: dict[str, dict], 
     cols = r"@{}p{0.23\textwidth}p{0.29\textwidth}rrrp{0.15\textwidth}@{}"
     legend = (NO_TEST + r""": no test that runs on the whole table (a search, or a
 set). Excluded by no other: an upper bound where a test of another criterion did not finish. On the cases that have a
-set, """ + nums.fmt(unfinished_on_sets(rows)) + r""" runs of tests did not finish. Example: the case of the Example of
-the criterion, else the smallest case it settles.""")
+set, """ + nums.fmt(unfinished_on_sets(rows)) + r""" runs of tests did not finish. Cases settled: among the cases open
+in version~2.0 of Gordon's table. Example: the case of the Example of the criterion, else the smallest case it settles
+(""" + NO_TEST + r""": none).""")
     marks = (r" $^*$\,Lower bound: the scan ran out of time on a few cases." if any("$*$" in b for b in body) else "")
     return (r"""\begingroup\scriptsize\setlength{\tabcolsep}{3pt}
 \begin{longtable}{""" + cols + r"""}
@@ -874,7 +876,7 @@ def check_placement(ours: list[dict], reach: dict[str, dict]) -> None:
             assert r["status"] == nums.NONE and r["id"] not in seen, (c.name, r["id"], seen.get(r["id"]))
             seen[r["id"]] = c.name
     rest = {r["solution"] for r in ours if r["status"] == nums.NONE and r["id"] not in seen}
-    assert rest == set(UNPLACED), (rest ^ set(UNPLACED))
+    assert rest <= set(UNPLACED), (rest - set(UNPLACED))  # some may have left: decided in version 2.0
 
 
 def main() -> None:
@@ -884,7 +886,7 @@ def main() -> None:
     nums.BUILD.mkdir(exist_ok=True)
     overview(rows, reach, known, in_rows)  # the old overview table: only its checks still run (C6)
     # Table 5 (the known results with their Lean names) is dropped from the paper (structure review St11): not written any more.
-    ours = [r for r in rows if r["source"].startswith(nums.OPEN_IN_SOURCE) and r["lean"] and r["solution"]]
+    ours = nums.split(rows).ours  # among the cases open in version 2.0
     check_placement(ours, reach)
     labels = paper_labels()
     (nums.BUILD / "reach.tex").write_text(reach_table_all(ours, rows, reach, known, in_rows, labels), encoding="utf-8",
