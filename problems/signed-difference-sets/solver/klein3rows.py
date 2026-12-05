@@ -87,8 +87,51 @@ def row_data(R, nid):
     assert s * s == k + lam * (v - 1)
     unit = lambda a: [1 if t == a else 0 for t in range(len(ms))]
     us = lambda a: [ds[a] if t == a else 0 for t in range(len(ms))]
-    return dict(nid=nid, v=v, k=k, lam=lam, n=n, m=m, ms=ms, ds=ds, c=U // 8, C8=U, t=p, s=s, s2=2 * m,
-                as_=[unit(i) for i in ev[:3]], us=[us(i) for i in ev[:3]])
+    # t must be a power of every prime of n on V (`CosetRow`); the least prime of m alone is not (N18641, N58697).
+    return dict(nid=nid, v=v, k=k, lam=lam, n=n, m=m, ms=ms, ds=ds, c=U // 8, C8=U, t=kj.multiplier(ds, n, p), s=s,
+                s2=2 * m, as_=[unit(i) for i in ev[:3]], us=[us(i) for i in ev[:3]])
+
+
+def is_prime_td(p):
+    """Lean's `IsPrimeTD`."""
+    return p >= 2 and all(p % d for d in range(2, p))
+
+
+def coset_row(ms, ds, C, k, lam, t, s):
+    """Lean's `CosetRow ms ds C k lam t s` (CosetSearch.lean), clause by clause."""
+    n, P = k - lam, math.prod(ds)
+    nn = max(n, 0)
+    return (len(ds) == len(ms) and all(m % d == 0 for d, m in zip(ds, ms)) and math.prod(ms) == C * P and n > 0
+            and math.gcd(P, nn) == 1 and math.gcd(t, P) == 1
+            and all(any(all(t % d == pow(p, f, d) for d in ds) for f in range(P))
+                    for p in range(2, nn + 1) if nn % p == 0 and is_prime_td(p))
+            and s * s == k + lam * (math.prod(ms) - 1))
+
+
+def hyps(g):
+    """The decidable hypotheses of `not_hasSDS_of_klein3Row` that fail for row `g` (empty: the certificate's row
+    data is right; the lists and the join are `check`'s)."""
+    ms, ds = g["ms"], g["ds"]
+    bad = []
+    if not (len(ds) == len(ms) and all(m % d == 0 for d, m in zip(ds, ms))):
+        bad.append("hdv")
+    for i, (a, u) in enumerate(zip(g["as_"], g["us"]), 1):
+        if any(x * m % 2 for x, m in zip(a, ms)):
+            bad.append(f"hF{i}")
+        if any(x % d for x, d in zip(u, ds)):
+            bad.append(f"hu{i}")
+        for j, b in enumerate(g["as_"], 1):
+            if sum(x * y for x, y in zip(b, u)) % 2 != (i == j):
+                bad.append(f"h{j}{i}")
+    if g["n"] != g["k"] - g["lam"]:
+        bad.append("hn")
+    if g["lam"] < 0:
+        bad.append("hlam")
+    if not coset_row(ms, ds, g["C8"], g["k"], g["lam"], g["t"], g["s"]):
+        bad.append("hrow")
+    if not coset_row(ms, ds, g["C8"], g["n"], 0, g["t"], g["s2"]):
+        bad.append("hrow2")
+    return bad
 
 
 def check(R, nid):
@@ -218,6 +261,8 @@ def write(R, part, ids):
     rows = []
     for nid in ids:
         g = check(R, nid)
+        if hyps(g):
+            raise ValueError(f"{nid}: hypotheses false: {', '.join(hyps(g))}")
         if not g["killed"]:
             raise ValueError(f"{nid}: the join has a solution")
         rows.append(g)
@@ -276,7 +321,7 @@ def main():
                 print(nid, "out of scope", e, flush=True)
                 continue
             print(nid, g["ms"], g["ds"], "c", g["c"], "t", g["t"], "L0", len(g["L0"]), "L1", len(g["L1"]),
-                  "A", len(g["A"]), "ops", g["ops"], "killed", g["killed"], flush=True)
+                  "A", len(g["A"]), "ops", g["ops"], "killed", g["killed"], "false", hyps(g), flush=True)
     elif sys.argv[1] == "write":
         write(R, sys.argv[2], sys.argv[3:])
 
