@@ -1,10 +1,10 @@
 code	family	name	credit	paper_label
-parity	Counting conditions	Support parity	Schneider, in preparation; for λ = 0 Wallis and Whiteman 1975, Arasu and Seberry 1998; part of the case d = 1 He and Wu 2026; also in ProofXiv 2026b, the case d = 2 in ProofXiv 2026a	thm:parity
+parity	Counting conditions	Support parity	Schneider, in preparation; for λ = 0 Wallis and Whiteman 1975 (who credit Geramita, Geramita and Wallis), Arasu and Seberry 1998; part of the case d = 1 He and Wu 2026; also in ProofXiv 2026b, the case d = 2 in ProofXiv 2026a	thm:parity
 complement	Counting conditions	Complement bounds	Schneider, in preparation	thm:complement
 planar	Counting conditions	Planar zero sets	Schneider, in preparation; the counting argument of Hall and Mann (see Baumert 1971); the case v = 343, d = 19 in ProofXiv 2026b	thm:planar
 fullweight	Counting conditions	Full weight k = v − 1	Schneider, in preparation; uses Arasu, Jungnickel, Ma and Pott 1994	cor:fullweight
 twotorsion	Counting conditions	The parameters (256, 246, 182)	Schneider, in preparation	thm:twotorsion
-turyn	Self-conjugacy and character values	Turyn's congruence	Turyn 1965	thm:turyn
+turyn	Self-conjugacy and character values	Turyn's congruence	Turyn 1965; the weakening to p | n for j = 1 and H = G is in Gokanakonda 2026	thm:turyn
 composite	Self-conjugacy and character values	Turyn's congruence for a composite modulus	Turyn 1965	thm:turyn
 box	Self-conjugacy and character values	Interval bound	Schneider, in preparation; the inequality is Bhatia and Davis 2000	prop:box
 selfconjvalue	Self-conjugacy and character values	Character values	Kronecker's theorem; see Tan 2018	thm:selfconjvalue
@@ -33,7 +33,7 @@ sc2	Self-conjugacy and character values	One nonzero difference	Schneider, in pre
 matower	Self-conjugacy and character values	Ma's lemma along the tower	Schneider, in preparation; applies Ma 1985	rem:matower
 epattern	Self-conjugacy and character values	Normal form along a cyclic quotient	Schneider, in preparation; a step for circulant weighing matrices is in Arasu and Ma 2001a	thm:epattern
 modqsplit	A prime dividing n exactly once	The alternatives modulo p	Schneider, in preparation	prop:modqsplit
-wilbrink	A prime dividing n exactly once	Wilbrink's theorem	Wilbrink 1985; Arasu 1987	thm:wilbrink
+wilbrink	A prime dividing n exactly once	Wilbrink's theorem	Arasu 1987; Wilbrink 1985 for planar difference sets	thm:wilbrink
 ruleP	A prime dividing n exactly once	Large primes	4ndrxxs 2026 (in their bound p < w); independently Schneider, in preparation	cor:ruleP
 ruleW	A prime dividing n exactly once	Slice weights	Schneider, in preparation; part of the slice lemma it uses is also in 4ndrxxs 2026	cor:ruleW
 ruleR	A prime dividing n exactly once	A multiplier theorem for p ∥ n	4ndrxxs 2026 (a multiplier theorem of this form); independently Schneider, in preparation	thm:ruleR
@@ -44,12 +44,12 @@ kronecker	Field descent and multipliers	A translate of the contraction fixed by 
 inertia	Field descent and multipliers	The inertia theorem	Schneider, in preparation	thm:inertia
 baumert	Field descent and multipliers	Baumert's method	Baumert 1971	app:searches
 mcfarland	Field descent and multipliers	McFarland's multiplier theorem	McFarland 1970; this form for difference sets Lander 1983	thm:mcfarland
-contracted	Field descent and multipliers	Multipliers of contractions	Lander 1983; Arasu, Gordon and Zhang 2021	thm:contracted
+contracted	Field descent and multipliers	Multipliers of contractions	McFarland 1970	thm:contracted
 exempt	Field descent and multipliers	Self-conjugate primes as multipliers	Gordon and Schmidt 2016	thm:exempt
 partial	Field descent and multipliers	A partial multiplier theorem	Gordon and Schmidt 2016	thm:partial
 defectmult	Field descent and multipliers	A second multiplier theorem	Schneider, in preparation; for difference sets the Second Multiplier Theorem of Hall and Menon (see Leung, Ma and Schmidt 2014)	thm:defectmult
 ramified	Field descent and multipliers	Multipliers at a prime dividing v and n	Schneider, in preparation	thm:ramified
-johnsonA	Field descent and multipliers	Johnson's multiplier theorem	Johnson 2026; extends Gordon and Schmidt 2016	thm:johnsonA
+johnsonA	Field descent and multipliers	Johnson's multiplier theorem	Johnson 2026; extends Gordon and Schmidt 2016; for difference sets the argument is Miller 2025	thm:johnsonA
 ruleqplain	Field descent and multipliers	Forced cosets, plain bound	Schneider, in preparation; the coset count is Gordon 2023, the counts over pairs of orbits Arasu 1989 and Gordon 2022	prop:ruleq
 ruleq	Field descent and multipliers	Forced cosets	Schneider, in preparation; the coset count is Gordon 2023, the counts over pairs of orbits Arasu 1989 and Gordon 2022	prop:ruleq
 forcedzeros	Field descent and multipliers	Forced zeros	Schneider, in preparation; for difference sets a count of this kind is Arasu and Ma 2001b and Miller 2025	prop:forced
@@ -69,7 +69,7 @@ z3z3	Combining several quotients	Coset counts on ℤ₃ × ℤ₃	Schneider, in 
 ownership	Combining several quotients	Ownership	Schneider, in preparation	prop:ownership
 ruleD	Combining several quotients	Line signs	Schneider, in preparation	prop:ruleD
 tan	Combining several quotients	Tan's multiplier theorem for twisted contractions	Tan 2018	thm:tan
-signedam	Combining several quotients	The channel of order p on a cyclic group	Schneider, in preparation; extends Arasu and Ma 2001a	thm:signedam
+signedam	Combining several quotients	The channel of order p on a cyclic group	Schneider, in preparation; the case λ = 0 is Arasu and Ma 2001a	thm:signedam
 dichotomy	Combining several quotients	The centre dichotomy	Schneider, in preparation	thm:dichotomy
 ruleT	Combining several quotients	No channel on ℤₚ × ℤᵣ	Schneider, in preparation	prop:ruleT
 join2	Combining several quotients	Join for a kernel of order 2	Schneider, in preparation	prop:join2
@@ -80,8 +80,8 @@ oddfibre	Combining several quotients	The odd-fibre split	Schneider, in preparati
 twoadic	Combining several quotients	A normal form over a 2-group	Schneider, in preparation	prop:twoadic
 spike	Combining several quotients	The spike rule	Schneider, in preparation	prop:spike
 exhaustive	Direct search	Search over the whole group	Schneider, in preparation, computer search; uses the normal form of Gordon 2023	lem:translate
-contraction	Direct search	Search on a contraction	Schneider, in preparation, computer search; uses the contraction lemma of He and Wu 2026 and Gordon 2023	lem:contraction
-lift	Direct search	Contraction, then a lift	Schneider, in preparation, computer search; uses the contraction lemma of He and Wu 2026 and Gordon 2023	app:searches
+contraction	Direct search	Search on a contraction	Gordon 2023, after Arasu, Gordon and Zhang 2021; computer search	lem:contraction
+lift	Direct search	Contraction, then a lift	Gordon 2023, after Arasu, Gordon and Zhang 2021; computer search	app:searches
 pds	Constructions	From a partial difference set	He and Wu 2026	thm:pds
 rdsminus	Constructions	R − N for an affine relative difference set	Schneider, in preparation	thm:rdsminus
 rdscomb	Constructions	Further combinations of a relative difference set	Schneider, in preparation; for n = 2^m the two sets of part (a) are in Gokanakonda 2026	thm:rdscomb

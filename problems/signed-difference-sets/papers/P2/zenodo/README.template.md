@@ -54,8 +54,8 @@ source of each method:
 
 - an author and year: the published source; the paper proves the method for signed difference sets where needed;
 - Schneider, in preparation: the paper below, where our literature searches found no earlier source;
-- after a semicolon: related work the paper cites (cf., extends, uses); "independently" where another source
-  published the method first.
+- after a semicolon: other sources the paper names for the same result or a part of it, or for what the method extends
+  or uses; "independently" where another source published the method first.
 
 ${method_key}
 
@@ -91,13 +91,14 @@ tried to break it.
 Built by `papers/P2/zenodo/release.py` of the problem `signed-difference-sets` from tag `${snapshot_tag}` of
 github.com/qedavid/solverz (commit `${snapshot_commit}`): the files of the project's commit `${base_commit}` (tag
 `${base_tag}`) with the release files. Comments in the Lean files refer to files of that repository, such as
-`objects/` and `solver/`; the tag has them.
+`objects/` and `solver/`; some refer to working files that the repository does not keep.
 
 ## Earlier public records
 
 The column `first_public` names, for each case, the earliest public record of its answer that we know: a source that
-states the answer, with or without a proof. For this project it is the first push of its repository that states the
-answer, in its table of cases or in a Lean theorem. These sources published answers first; this dataset adds the Lean
+states the answer, with or without a proof. For this project it is the first push whose state of the
+repository states the answer: in its table of cases, or in a Lean theorem without further hypotheses, whatever its
+name. These sources published answers first; this dataset adds the Lean
 proof:
 
 ${first_public_table}
@@ -106,7 +107,7 @@ ${ours_sentence}
 
 ## References
 
-Credits and the column `first_public` cite these by author and year.
+The credits cite these by author and year, the column `first_public` by author and DOI or address.
 
 - 4ndrxxs (2026). Signed difference sets with norm cofactor at most 30. GitHub repository, commit `c2dc261`
   (2026-11-28). https://github.com/4ndrxxs/signed-difference-set-cofactors
