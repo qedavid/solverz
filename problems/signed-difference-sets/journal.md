@@ -1,5 +1,9 @@
 # Journal
 
+## 2026-12-05
+
+- 02:00 Z120 into `solutions.md` (approved by the user): N29069 (325, 324, 99) on ℤ₅ × ℤ₆₅, none (Proposition 3.6, Lean `General.n29069_not_hasSDS`); first public record Johnson v1.0.
+
 ## 2026-12-04
 
 - 20:35 Z119 into `solutions.md` (approved by the user after R137 SURVIVES): N36257 (363, 333, 54) on ℤ₁₁ × ℤ₃₃, none (C41).
