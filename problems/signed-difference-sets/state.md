@@ -15,8 +15,11 @@ before using an ID; the audit of App A's first half moved from R145 to R149.
 **For the user:** `papers/P2/drafts/morning-2026-12-05.md` (items 2 to 8), one at a time.
 
 ## Needs the user
-- The v1.0 data release: the Zenodo draft is saved (DOI 10.5281/zenodo.24839500); approve `methods.tsv` and the
-  README, push the snapshot tag, upload, publish, send Gordon the link.
+- The v1.0 data release (the second session; `papers/P2/zenodo/`, reviews R145, R151): our Solutions and 3 sets beyond
+  the repository, built from the history-free snapshot 9859648a, tagged `signed-difference-sets/data-v1.0` and pushed
+  2026-12-05 (only the tag). Upload the three files of `F:\WIN_DATA\Documents\Coding\sds-data-v1.0\upload\` to the
+  Zenodo draft (DOI 10.5281/zenodo.24845874), publish, send Gordon the link. For P2: census.py reads our case table
+  only up to 2026-11-19; `papers/P2/zenodo/our-records.tsv` has the first public records from every push.
 - The round-2 changed pages: `F:\WIN_DATA\Desktop\P2-round2-changed-pages.pdf`.
 - The 27 sources and the two model papers (`F:\WIN_DATA\Desktop\P2-sources-to-fetch.txt`).
 - Audit row 2.3 (the PDS sentence): written at the source step, once the papers are fetched (the user, 2026-12-04).
