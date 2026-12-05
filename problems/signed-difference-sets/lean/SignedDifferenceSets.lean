@@ -1955,6 +1955,7 @@ public import SignedDifferenceSets.Klein3Rows.Part07
 public import SignedDifferenceSets.Klein3Rows.Part08
 public import SignedDifferenceSets.Klein3Rows.Part09
 public import SignedDifferenceSets.Klein3Rows.Part10
+public import SignedDifferenceSets.Klein3Rows.Part12
 public import SignedDifferenceSets.MaDividedRows.N19445.Check
 public import SignedDifferenceSets.MaDividedRows.N19445.Part00
 public import SignedDifferenceSets.MaDividedRows.N19445.Part01
