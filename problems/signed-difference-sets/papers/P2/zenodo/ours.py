@@ -88,7 +88,7 @@ def main(ref: str, out_path: Path) -> None:
                                 delimiter="\t"))
     todo = {}  # key -> (case id or None, theorem, group, k, λ, answer)
     for r in cases:
-        if r["lean"]:
+        if r["lean"] and r["solution"]:  # the release's rows: our Solutions
             v, k, lam, ms = R.parse_key(r["key"])
             todo[r["key"]] = (int(r["id"][1:]), r["lean"], ms, k, lam, R.Answer(r["status"]))
     for o in R.objects_index_text(R.git("show", f"{ref}:{R.PROBLEM}/objects/_objects.md")):

@@ -35,6 +35,7 @@ OVERLAY = (f"{PROBLEM}/objects", ZENODO, f"{PROBLEM}/lean/SignedDifferenceSets/J
 ROOT_FILES = ("lean-toolchain", "lake-manifest.json", "LICENSE", "LICENSE-CC-BY-4.0.txt")
 INPUTS = (f"{PROBLEM}/lean", f"{PROBLEM}/objects", f"{PROBLEM}/papers/P2/data", ZENODO) + ROOT_FILES
 LIB = "SignedDifferenceSets"
+LEAN_DIR = "lean"  # the library's folder in the package, as in the repository
 PACKAGE = "sds-data"
 VERSION = "1.0"
 ZIP_NAME = f"signed-difference-sets-lean-v{VERSION}.zip"
@@ -66,6 +67,7 @@ rev = "v4.35.0"
 
 [[lean_lib]]
 name = "{LIB}"
+srcDir = "{LEAN_DIR}"
 """
 
 
@@ -137,6 +139,16 @@ def ref_key(names: str, year: str) -> tuple[tuple[str, ...], str]:
 
 SET_CODE = "sets"  # methods.tsv's code for an explicit set
 JOHNSON_PREFIX = f"{LIB}.JohnsonSets."
+STATEMENT = f"{LIB}.Statement"
+TESTS = f"{LIB}.Tests."
+ROOT_DOC = """
+/-!
+# Signed difference sets: the data release's library
+
+The root of this release: it imports the modules that declare the theorems of `cases.csv`, the definitions in
+`SignedDifferenceSets.Statement`, everything they import, and the tests of these modules; `lake build` checks them.
+-/
+"""
 BEYOND_PREFIX = "BeyondSets."
 
 
@@ -450,6 +462,16 @@ def file_word(text: str) -> tuple[list[int], list[int]]:
     return ms, word
 
 
+def closure_of(seeds: set[str], imports: dict[str, list[str]]) -> set[str]:
+    seen, stack = set(), list(seeds)
+    while stack:
+        m = stack.pop()
+        if m not in seen:
+            seen.add(m)
+            stack.extend(imports[m])
+    return seen
+
+
 def closure(lean: Path) -> list[str]:
     seen, stack = set(), [LIB]
     while stack:
@@ -591,9 +613,11 @@ def build(ref: str, out: Path, date: str, local: bool) -> int:
             return name
 
         for r in cases:
-            if not r["lean"]:
+            if not (r["lean"] and r["solution"]):  # the cases P2 counts as settled here: our Solutions
                 continue
             key = r["key"]
+            if r["lean"].startswith(JOHNSON_PREFIX):
+                fails.append(f"{key}: a Solution proved by Johnson's set {r['lean']}")
             v, k, lam, ms = parse_key(key)
             answer = Answer(r["status"])
             problem = check_theorem(decls, lists, r["lean"], int(r["id"][1:]), ms, k, lam, answer)
@@ -613,6 +637,8 @@ def build(ref: str, out: Path, date: str, local: bool) -> int:
                         o = os_[0]  # its tie to the theorem is checked element by element in add_set
                         set_file = add_set(key, o[1].split("](")[1].rstrip(")"), ms, v, k, lam, r["lean"])
             fam, meth = method(code, key)
+            if not meth:
+                fails.append(f"{key}: no method")
             fp, fpd = credit(r, key)
             rows.append(dict(gordon_key=key, v=v, k=k, **{"lambda": lam}, n=k - lam, group=" x ".join(f"Z{m}" for m in ms),
                              answer=answer, lean_theorem=r["lean"], set_file=set_file, method_family=fam, method=meth,
@@ -665,6 +691,24 @@ def build(ref: str, out: Path, date: str, local: bool) -> int:
             fails.append(f"counts: {n['none']} + {n['exists']} != {n['total']}")
         fp_counts = Counter(r["first_public"] for r in in_repo)
 
+        # the shipped Lean: the modules that declare the rows' theorems, the statement, their imports, and the tests
+        # that import nothing else; a root that imports them. A part of the library closed under imports compiles
+        # because the whole did: Lean builds each module from its imports only.
+        imports = {m: IMPORT.findall(files[m.replace(".", "/") + ".lean"]) for m in mods}
+        seeds = {STATEMENT} | {decls[r["lean_theorem"]].file[:-5].replace("/", ".") for r in rows}
+        need = closure_of(seeds, imports)
+        root_imports = imports[LIB]
+        tests = {m for m in root_imports if m.startswith(TESTS) and closure_of({m}, imports) - {m} <= need}
+        shipped = need | tests
+        direct = [m for m in root_imports if m in shipped] + sorted(shipped - set(root_imports))  # every shipped module
+        root_text = "module\n\n" + "".join(f"public import {m}\n" for m in direct) + ROOT_DOC
+        if closure_of(set(direct), imports) != shipped:
+            fails.append("the release root's import closure differs from the shipped modules")
+        files = {rel: text for rel, text in files.items() if rel[:-5].replace("/", ".") in shipped}
+        files[LIB + ".lean"] = root_text
+        dropped = sorted(set(mods) - shipped - {LIB})
+        mods = sorted(shipped | {LIB})
+
         # the package
         if out.exists():  # empty it in place: the folder itself may be open elsewhere (Windows)
             for child in out.iterdir():
@@ -672,13 +716,13 @@ def build(ref: str, out: Path, date: str, local: bool) -> int:
         up, unp = out / "upload", out / "unpacked"
         up.mkdir(parents=True)
         for rel, text in files.items():
-            (unp / rel).parent.mkdir(parents=True, exist_ok=True)
-            (unp / rel).write_text(text, encoding="utf-8", newline="\n")
+            (unp / LEAN_DIR / rel).parent.mkdir(parents=True, exist_ok=True)
+            (unp / LEAN_DIR / rel).write_text(text, encoding="utf-8", newline="\n")
         lean_dirs = {str(Path(rel).parent).replace("\\", "/") for rel in files}
         for p in lean.rglob("*"):
             rel = p.relative_to(lean).as_posix()
             if p.is_file() and p.suffix != ".lean" and str(Path(rel).parent).replace("\\", "/") in lean_dirs:
-                shutil.copy2(p, unp / rel)
+                shutil.copy2(p, unp / LEAN_DIR / rel)
                 warns.append(f"copied notice {rel}")
         for name, text in set_files.items():
             (unp / name).parent.mkdir(parents=True, exist_ok=True)
@@ -744,7 +788,10 @@ def build(ref: str, out: Path, date: str, local: bool) -> int:
                     info.external_attr = 0o644 << 16
                     z.writestr(info, p.read_bytes())
 
-        report = [f"source {ref} = {commit}, base {base}", f"modules {len(mods):,}, declarations indexed {len(decls):,}",
+        report = [f"source {ref} = {commit}, base {base}",
+                  f"modules shipped {len(mods):,} (with the generated root), of the library's {len(mods) + len(dropped):,};"
+                  f" {sum(m.startswith(JOHNSON_PREFIX) for m in dropped)} of Johnson's dropped;"
+                  f" declarations indexed {len(decls):,}",
                   f"rows {len(rows):,}: {n}", f"first public: {dict(fp_counts)}", f"methods used: {len(used)}",
                   f"set files {len(set_files)}; against the Lean set: {dict(set_vs_lean)}",
                   f"references: {len(refs)} listed, {len(cited)} cited", "", "theorem statements not read by the check:"]
