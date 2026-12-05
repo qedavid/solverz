@@ -1,6 +1,6 @@
 """Our earliest public record of each case of the release: the first push (origin/main and origin/solve/<problem>
-reflogs) at which our repository states the case's answer, in the case table (instances.csv) or in a Lean theorem of
-the release's name, built or not.
+reflogs) at which the pushed state of our repository states the case's answer, in the case table (instances.csv) or in
+a Lean theorem of any name without hypotheses, built or not (the user, 2026-12-05).
 
   ours.py <ref> <out.tsv>    <ref>: the commit the release is built from (its census and objects index)
 
@@ -40,6 +40,36 @@ def pushes() -> list[tuple[str, str, str]]:
     return sorted(out, key=lambda x: (x[0], R.git("log", "-1", "--format=%ct", x[1]).strip()))
 
 
+LEAD = re.compile(r"^(?:@\[[^\]]*\]\s*)*(?:(?:private|protected|public|noncomputable)\s+)*")
+PLAIN = re.compile(r"^(?:theorem|lemma)\s+\S+\s*:\s*(.*)$", re.S)  # no hypotheses
+LISTED = re.compile(r"^(?:theorem|lemma)\s+\S+\s*\{x : [^}]+\}\s*\(hx : x ∈ [\w'.]+\)\s*"
+                    r"\(inst : Fintype \(Grp x(?:\.1)?\.ms\)\)\s*:")
+
+
+def stated(decls: dict) -> set[tuple]:
+    """(elementary divisors, k, λ, negated) of every case that a theorem of any name states without hypotheses:
+    `¬ HasSDS G k λ` or `HasSDS G k λ` for a concrete G, or a row of a literal list."""
+    out, lists = set(), {}
+    for name, d in decls.items():
+        if d.kind not in ("theorem", "lemma"):
+            continue
+        st = LEAD.sub("", " ".join(d.statement().split()))
+        if (m := PLAIN.match(st)) and (h := R.DIRECT_HAS.fullmatch(m.group(1).strip())):
+            ms = R.parse_group(h.group(2))
+            if ms:
+                lam = int(R.INT_LIT.search(h.group(4).replace(" ", "")).group(0))
+                out.add((tuple(R.canonical(ms)), int(h.group(3)), lam, bool(h.group(1))))
+        elif LISTED.match(st) and (h := R.LIST_HAS.search(st)) and (m := R.LIST_STMT.search(st)):
+            lst = R.resolve(decls, name.rsplit(".", 1)[0], m.group(1))
+            if lst is None:
+                continue
+            if id(lst) not in lists:
+                lists[id(lst)] = R.list_rows(lst) or {}
+            for ms, k, lam in lists[id(lst)].values():
+                out.add((tuple(R.canonical(ms)), k, lam, bool(h.group(1))))
+    return out
+
+
 def lean_files(commit: str) -> dict[str, str]:
     path = f"{R.PROBLEM}/lean"
     if not R.git("ls-tree", commit, "--", path).strip():
@@ -71,6 +101,7 @@ def main(ref: str, out_path: Path) -> None:
     found: dict[str, tuple[str, str, str, str]] = {}
     last_tree = None
     decls: dict = {}
+    said: set = set()
     for date, commit, branch in pushes():
         left = {k_: t for k_, t in todo.items() if k_ not in found}
         if not left:
@@ -81,13 +112,15 @@ def main(ref: str, out_path: Path) -> None:
         tree = R.git("ls-tree", commit, "--", f"{R.PROBLEM}/lean").strip()
         if tree != last_tree:
             decls = R.index_lean(lean_files(commit)) if tree else {}
+            said = stated(decls)
             last_tree = tree
         lists: dict = {}
         n0 = len(found)
         for key, (rid, theorem, ms, k, lam, answer) in left.items():
             if status.get(key) == answer:
                 found[key] = (date, commit, branch, Record.TABLE)
-            elif decls and R.check_theorem(decls, lists, theorem, rid, ms, k, lam, answer) == "":
+            elif decls and ((tuple(R.canonical(ms)), k, lam, answer == R.Answer.NONE) in said
+                            or R.check_theorem(decls, lists, theorem, rid, ms, k, lam, answer) == ""):
                 found[key] = (date, commit, branch, Record.LEAN)
         print(f"{date} {commit[:8]} {branch}: {len(decls):,} declarations, {len(found) - n0:,} new", flush=True)
     with open(out_path, "w", encoding="utf-8", newline="") as f:

@@ -89,7 +89,10 @@ class Src(StrEnum):
 
 
 OUR_REPO = "Schneider, github.com/qedavid/solverz"
-OURS_FIRST_ON_TIE = {Src.GORDON_V2, Src.PROOFXIV_A, Src.PROOFXIV_B, Src.JOHNSON, Src.FOURNDRXXS}  # census TIE_ORDER
+OURS_FIRST_ON_TIE = {Src.GORDON_V2, Src.PROOFXIV_A, Src.JOHNSON, Src.FOURNDRXXS}  # census TIE_ORDER, but:
+# ProofXiv B's page dates its version 1 at 2026-11-19 00:23 UTC, before our push that day (02:16 UTC); the user,
+# 2026-12-05: on that day it comes first. Its claims are in the census's column `claims`.
+CLAIM_FIRST = {Src.PROOFXIV_B: "2026-11-19"}
 THIS_DATASET = "this dataset"
 CITATION = {
     Src.GOKANAKONDA: "Gokanakonda, Zenodo 10.5281/zenodo.22741543",
@@ -525,7 +528,13 @@ def build(ref: str, out: Path, date: str, local: bool) -> int:
             mine = ours[key]["date"] if key in ours else ""
             if src_ in (Src.OURS, Src.PAPER, ""):
                 dates = [d for d in (r["first_public_date"] if src_ == Src.OURS else "", mine) if d]
-                return (OUR_REPO, min(dates)) if dates else (THIS_DATASET, date)
+                if not dates:
+                    return THIS_DATASET, date
+                for c in r.get("claims", "").split(";"):
+                    s, _, rest = c.partition(":")
+                    if s in CLAIM_FIRST and rest.split(":")[0] == r["status"] and CLAIM_FIRST[s] <= min(dates):
+                        return CITATION[Src(s)], CLAIM_FIRST[s]
+                return OUR_REPO, min(dates)
             cite, when = others(r, key, src_)
             if mine and (mine < when or (mine == when and src_ in OURS_FIRST_ON_TIE)):
                 return OUR_REPO, mine
