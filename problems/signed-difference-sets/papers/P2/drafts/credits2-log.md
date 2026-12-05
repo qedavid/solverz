@@ -119,3 +119,31 @@ Commit adeb1f59.
   more." No theorem claimed; the proof sketch of `scratch/prob-ma/notes.md` is not mentioned (unreviewed). The facts:
   469 (object, prime) pairs with the hypothesis among the stored sets, all decompose; exhaustive enumeration of the
   small groups listed there (some cases of order 48 capped, all classes found decompose).
+
+Commit 6c6bc75c.
+
+## Build and changed pages
+
+- Built 2026-12-05 17:05 with `latexmk` in this folder (no other latexmk, lualatex or generator was running; checked
+  with Get-Process). No errors; no undefined references or citations (none before either); bibtex: the old warning on
+  panasenko-shalaginov only. 125 pages, as before. The only label that changed is `thm:main` (gone); every other
+  statement keeps its number.
+- `build/P2-credits2-changed-pages.pdf` (20 pages; pdfpages with pdflatex, `build/credits2-changed.tex`, from a copy
+  `build/credits2-main.pdf`): pages 3-6 (Introduction), 13 (after Thm 3.4), 17 (after Thm 4.8), 23 (after Thm 4.19),
+  30 (Cor 5.7, Cor 5.9), 32 (after Thm 5.10), 38 (after Cor 7.3), 75 (open problem 3, Use of AI,
+  Acknowledgements), 85-86 (after Prop A.22), 90 (after Thm A.29), 92-93 (after Thm A.32, Prop A.33), 109-111
+  (Table 13), 114 (Appendix D, first row). Found by the text of each change (`scratch/credits2/changed_pages.py`).
+
+## For the author
+
+1. `sections/census.tex` l. 11 names the table in full a second time ("Gordon's La Jolla Signed Difference Set
+   Repository [gordon-db], which we call Gordon's table"); for point 1 it would read "Gordon's table records ...".
+   Left to the census session.
+2. If baseline 7 moves the ten FMX sets out of our sets (agenda 3a), the rows `fmx`, `fmx-79` and
+   `singer-projection` of `data/existence/credits.tsv` must go with them (`existence.py` asserts that every credited
+   set is ours).
+3. For a later version of the release (methods.tsv not changed here): `lineblocks` should cite Ma and Schmidt 1995a
+   (P2 since R142 W2), `defectmult` may point to Gordon and Schmidt 2016 (P2 since R138); the Johnson credits of
+   2026-12-04 are in P2 but not in methods.tsv (e.g. `rigid`, `block`, `partial`, `z3z3`, `dichotomy`, `ruleT`,
+   `complement`'s special case).
+4. Use of AI: "under my direction" (the README's first person) next to "We thank" in the acknowledgement.
