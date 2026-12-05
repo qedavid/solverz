@@ -2068,6 +2068,10 @@ public import SignedDifferenceSets.General.IntegerChannel
 public import SignedDifferenceSets.General.PeriodPair
 public import SignedDifferenceSets.General.CentreDichotomy
 public import SignedDifferenceSets.General.SpikeRule
+public import SignedDifferenceSets.General.PdsMinusOne
+public import SignedDifferenceSets.General.RdsFold
+public import SignedDifferenceSets.Tests.GeneralPdsMinusOne
+public import SignedDifferenceSets.Tests.GeneralRdsFold
 public import SignedDifferenceSets.Tests.GeneralLineRules
 public import SignedDifferenceSets.Tests.GeneralBlockRules
 public import SignedDifferenceSets.Tests.GeneralEdge

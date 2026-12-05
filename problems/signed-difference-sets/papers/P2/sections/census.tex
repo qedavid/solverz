@@ -238,10 +238,12 @@ Sections~\ref{sec:family3}--\ref{sec:family7} that excludes the signed differenc
 circulant weighing matrices, Theorem~\ref{thm:cw195} excludes $\mathrm{CW}(195,100)$, which is listed as open
 in~\cite[Table~10]{agz} and in Gordon's table of circulant weighing matrices~\cite{gordon-cw-db}.
 A relative difference set $R$ in a cyclic group of order $mn$, relative to the subgroup $N$ of order $n$, with
-$m$ odd and $n$ even, folds in the same way: the character $\chi$ of order $2$ is nontrivial on $N$, so
+$m$ odd and $n$ even, behaves the same way under the character $\chi$ of order $2$: $\chi$ is nontrivial on $N$, so
 $\chi(R)^2 = |R|$, and $|R|$ is a square. Hence there is no relative difference set with parameters
 $(m,n,k,\lambda) = (469,n,208,92/n)$ for $n = 2,4,46,92$; Gordon's table of relative difference
-sets~\cite{gordon-rds-db} lists these four as open. This argument is not formalized.
+sets~\cite{gordon-rds-db} lists these four as open. In the library these are
+\lean{General.\allowbreak IsRDS.\allowbreak isSquare\_\allowbreak card\_\allowbreak of\_\allowbreak cyclic} and
+\lean{General.\allowbreak not\_\allowbreak isRDS\_\allowbreak 469}.
 
 We applied the criteria to the open entries of four tables: the group-developed weighing matrices on
 abelian groups of order below $100$ of Arasu and Hollon~\cite[Table~14]{arasu-hollon}, less those that Tan

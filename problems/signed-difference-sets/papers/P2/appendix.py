@@ -52,6 +52,7 @@ RENAME = {
 }
 # label -> the library theorems that state the statement as printed, the general form first
 CLOSER = {
+    "rem:pds": ["General.IsPDS.isSDS_twoPMinusG", "General.IsPDS.hasSDS_twoPMinusG"],
     "lem:square": ["IsSDS.sum_sq"],
     "rem:fold": ["IsDS.isSDS_fold", "HasDS.hasSDS_fold_of_addEquiv", "HasDS.hasSDS_fold"],  # Lemma (folding)
     "res:mcfarland": ["exists_translate_fixed_of_autocorr'"],  # the Result as published; its corollaries follow
@@ -206,7 +207,6 @@ NOTE = {
     "res:partial": r"in the form of Corollaries~\ref{thm:exempt} and~\ref{thm:partial}",
     "res:tan": r"in the form of Corollary~\ref{thm:tan}",
     # statements with a dagger: not formalized; what the library has of them
-    "rem:pds": r"not formalized; a converse for $k = v-1$ and $n\equiv1\pmod 4$ is Theorem~\ref{thm:pdsconverse}",
     "rem:c7c49": r"not formalized",
     "res:ajmp": r"not formalized",
     "rem:nl": r"not formalized; the sets for $m = 3$ and $m = 4$: \lean{Answer.N735.hasSDS}, \lean{Answer.N17201.hasSDS}",
@@ -237,6 +237,7 @@ AS_TEST = {"rem:matower", "prop:blockquot", "prop:modqsplit", "prop:fibreres", "
 AS_TEST_TEXT = "as a test"
 # label -> a remark in brackets after the row's names, with {0}, {1}, ... for Lean names (checked like the others)
 CLAUSE = {
+    "rem:pds": (r"a converse for $k = v-1$ and $n\equiv1\pmod 4$ is Theorem~\ref{thm:pdsconverse}", []),
     "prop:box": (r"the first with Result~\ref{lem:contraction}, for coset sums that are not all equal, as $n\neq0$ "
                  r"gives; the next two for a composite $q$", []),
     "thm:selfconjvalue": (r"in the equivalent form on the primitive part of the coset sums", []),
