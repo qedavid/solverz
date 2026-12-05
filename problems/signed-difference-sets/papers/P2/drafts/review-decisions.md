@@ -162,3 +162,19 @@ with the user's read, refuter, release.
 7. Limitations to remove before Monday: Hollon-Rangaswamy-Setlur (small Lean) and the Klein3Rows 11-14 generator
    (11 cases, then to the user). The rest stay listed.
 8. C.5 merges into Section 10.6 at the trim.
+
+## The morning agenda, items 2 and 3 (2026-12-05 afternoon)
+
+- 2a: Theorem 4.22 (Sylow divisibility) replaces Corollary 5.7 among the Introduction's main new results.
+- 2b: Theorem 1.1 becomes prose (no theorem environment); the index row that refers to `thm:main` is adjusted.
+- 2c: the use-of-AI statement takes the audit's wording (R148 O3): the mathematics, searches, Lean and text produced
+  with AI assistance; every settled case and every numbered statement without a dagger checked by Lean; daggered
+  statements and computed claims not; AI reviews; the author takes responsibility.
+- 2d: the acknowledgement thanks Gordon for the table and its data "and for helpful correspondence", without quoting
+  the email.
+- 2e: "found by searches that the theory guides" becomes "the sets come from searches and constructions".
+- 3a: the ten Feng-Momihara-Xiang 2016 sets move to "decided by published work", like the 17 corrections (our sets
+  482 -> 472 at the next baseline).
+- 3b: the 15 order-135 cases with a written proof in Johnson's preprint P1 get the census class "written proof, not
+  checked by us" (still not settled here). The census records the kind of public evidence, not its correctness.
+- Open: 3c (the credits table's "new here" for hcg-blocks, hcg-paley; citing Johnson's checker functions by name).
