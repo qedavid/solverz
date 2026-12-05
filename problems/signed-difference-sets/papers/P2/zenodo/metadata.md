@@ -5,7 +5,7 @@ draft until the files are uploaded and the user publishes it.
 
 | Field | Value |
 |---|---|
-| DOI | 10.5281/zenodo.24839500 (reserved) |
+| DOI | 10.5281/zenodo.24845874 (reserved) |
 | Resource type | Dataset |
 | Title | Signed difference sets in abelian groups: Lean 4 proofs of nonexistence for 18,639 cases, and verified sets for 485 |
 | Publication date | the day of publishing |
