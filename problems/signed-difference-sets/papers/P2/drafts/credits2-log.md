@@ -95,3 +95,17 @@ Commit f27a5dfe.
 - The file's comment now says where the wording comes from and that the two texts are kept in step.
 - For the author: the README's "under my direction" (first person singular) now stands before the acknowledgement's
   "We thank" (the paper's "we"); kept as instructed.
+
+Commit 7939f533.
+
+## 5. Proposition 'levels' (`technical.tex`, Prop A.22, `prop:levels`)
+
+- Statement and proof unchanged (as Lean has them). New paragraph after the proof (running text, so no numbering
+  changes and no index row; marked "(not formalized)" as the paper does elsewhere): under gcd(n, w) = 1 all y_g are
+  equal by Leung and Schmidt's Theorem A, so p(p-1)n <= (u/p)(p^2-1) holds without that condition. The argument is
+  R150 F1 in three sentences: the hypothesis on t gives p^2 not dividing F(p^2 w, n) [leung-schmidt, Def. 2.6];
+  Theorem A of Result A.20 with <x_0> = Z_{p^2}, H = Z_w gives D = [g_0]D_A + PX with D_A on pZ_u; t fixes pZ_u
+  pointwise, so y_g = (t-1)g_0 for every g.
+- Not changed: the sentence after Result A.20 ("For G = Z_{p^2 w} with p^2 not dividing F(p^2 w, n), Theorem A makes a
+  translate of D constant ...") and the index row (`General.exists_level`, `General.mul_le_of_levels`, ...), which
+  still describes the formalized, conditional form.

@@ -526,6 +526,14 @@ characters of these orders are those that are nontrivial on $P$, so Theorem~\ref
 $y_g$ are equal.
 \end{proof}
 
+Under the hypothesis $\gcd(n,w) = 1$ the condition that all $y_g$ are equal always holds, by Leung and Schmidt's
+Theorem~A, so the bound $p(p-1)\,n\le(u/p)(p^2-1)$ holds without it (not formalized). Indeed, the hypothesis on $t$
+gives $p^2\nmid F(p^2w,n)$ in the notation of~\cite[Def.~2.6]{leung-schmidt}, and Theorem~A of
+Result~\ref{rem:leungschmidtAB}, with $\langle x_0\rangle = \mathbb{Z}_{p^2}$ and $H = \mathbb{Z}_w$, gives
+$D = [g_0]D_A+PX$ with $D_A$ supported on $p\,\mathbb{Z}_u$. Multiplication by $t$ fixes $p\,\mathbb{Z}_u$
+pointwise, so $\chi(D^{(t)}) = \chi((t-1)g_0)\,\chi(D)$ for every $\chi$ that is nontrivial on $P$, that is,
+$y_g = (t-1)g_0$ for every $g$.
+
 \begin{theorem}[integer channels]\label{thm:intchannel} % C76
 Let $D$ be a signed difference set in $\mathbb{Z}_u$, where $u = pw$ with an odd prime $p\nmid w$ and
 $\gcd(p-1,2w) = 2$, let $P$ be the subgroup of order $p$, and let $t\equiv1\pmod w$ be a primitive root modulo $p$
