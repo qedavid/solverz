@@ -109,3 +109,13 @@ Commit 7939f533.
 - Not changed: the sentence after Result A.20 ("For G = Z_{p^2 w} with p^2 not dividing F(p^2 w, n), Theorem A makes a
   translate of D constant ...") and the index row (`General.exists_level`, `General.mul_le_of_levels`, ...), which
   still describes the formalized, conditional form.
+
+Commit adeb1f59.
+
+## 6. Open problem 3 (`problems.tex`, `prob:ma`)
+
+- One sentence at the end of the item: "Computations on all our stored sets and on small groups find no
+  counterexample; the question is open for groups whose Sylow p-subgroup has two cyclic factors of order p^2 or
+  more." No theorem claimed; the proof sketch of `scratch/prob-ma/notes.md` is not mentioned (unreviewed). The facts:
+  469 (object, prime) pairs with the hypothesis among the stored sets, all decompose; exhaustive enumeration of the
+  small groups listed there (some cases of order 48 capped, all classes found decompose).
