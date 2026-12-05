@@ -71,7 +71,7 @@ The first command downloads Mathlib's compiled files; the second compiles every 
 warnings as errors. No module contains `sorry`, an `axiom` of its own or `native_decide`; `#print axioms` on a case
 theorem shows `propext`, `Classical.choice` and `Quot.sound`.
 
-We built it on an AMD Ryzen 7 3700X (8 cores) with 32 GB of RAM, where building the modules took more than 108 hours
+We built it on an AMD Ryzen 7 3700X (8 cores) with 32 GB of RAM, where building the modules took more than 98 hours
 in total.
 
 ## The paper
