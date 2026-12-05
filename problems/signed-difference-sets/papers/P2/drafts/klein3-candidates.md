@@ -60,3 +60,5 @@ generator mode: the author's call.
 Records to update (not done here): `drafts/open-items.md` names N18641 "a case on [2, 2, 114]"; it is on
 [2, 2, 66]. `data/open/typology.tsv` gives Part12 for N58697 (now Part15). `method.tex` l. 112 describes the
 N58697 fault; Parts 13-14 had the same fault (t = 7 on ℤ31) but were never built.
+
+**Approved 2026-12-05 by the user: N37218, N37219 as Z121.** The other ten: the later list (decision 8b).

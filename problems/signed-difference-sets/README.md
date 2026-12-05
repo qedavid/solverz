@@ -7,7 +7,7 @@ Gordon's table settled, counting results from the literature and other sources (
 `signed-difference-sets/p2-baseline-6`, 2026-12-04).
 
 ## Solutions
-[solutions.md](solutions.md) (Z1–Z120); entries the table lists as open although published work
+[solutions.md](solutions.md) (Z1–Z121); entries the table lists as open although published work
 settles them: [corrections.md](corrections.md); papers: [papers](papers/_papers.md).
 Check it yourself: `lake exe cache get`, then `lake build --wfail SignedDifferenceSets`.
 A fresh build compiles 3,218 modules, about 108 hours of single-process time on an 8-core desktop

@@ -2,6 +2,7 @@
 
 ## 2026-12-05
 
+- 17:05 Z121 into `solutions.md` (approved by the user): N37218, N37219 (368, 338, 14), none (C90, Klein3Rows Part12 after the generator fix); first public record Johnson v1.0.
 - 02:00 Z120 into `solutions.md` (approved by the user): N29069 (325, 324, 99) on ℤ₅ × ℤ₆₅, none (Proposition 3.6, Lean `General.n29069_not_hasSDS`); first public record Johnson v1.0.
 
 ## 2026-12-04
