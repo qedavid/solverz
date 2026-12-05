@@ -204,3 +204,11 @@ with the user's read, refuter, release.
   open entries of Gordon's other tables (weighing matrices, circulant weighing matrices, difference sets) and its
   explanation, and is retitled "Gordon's other tables"; C.5 goes. The text keeps saying that these exclusions are
   computed (criterion formalized, hypotheses checked per entry by two independent programs), not Lean-checked per entry.
+- Section 10's frame (the user, 2026-12-05 evening): (A) a new 10.4 "The state of the table" replaces today's 10.4: one
+  table of tiers (settled here / decided elsewhere: 21 published, 231 Johnson's sets / others' evidence for the cases
+  not settled here, by kind / open in every source), our exhaustive searches as one line, the list of published
+  decisions as its evidence; 10.5 keeps only the mathematics of the remaining cases. (B) Table tab:state stays,
+  minimal. (C) Version 1.2 stays only as history: Figure 1's caption as the flow (v1.2 open -> He and Wu -> version 2.0
+  -> this paper -> others -> open everywhere) and one paragraph in 10.1 (He and Wu's share; our corrections of
+  9 November taken into version 2.0; the 105 cases version 2.0 decides that we settle too, 103 of them public in our
+  repository first); the long comparison paragraph goes; the corrections are stated against version 2.0.
