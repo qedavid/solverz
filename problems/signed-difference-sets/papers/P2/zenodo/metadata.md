@@ -47,7 +47,7 @@ tried to break it.
 
 The methods are presented in a paper in preparation: D. R. Schneider, "Signed difference sets in abelian groups:
 classical methods, new nonexistence criteria and constructions, formally verified in Lean". The method names in
-cases.csv follow its headings. A later version of this dataset is to link it and give each method's place in it.
+cases.csv follow its headings where it has one. A later version of this dataset is to link it and give each method's place in it.
 
 ## Related works
 
@@ -65,9 +65,13 @@ cases.csv follow its headings. A later version of this dataset is to link it and
 | References | https://proofxiv.org/papers/3cd746a4-57e0-473a-942c-477399181a53 | Publication / Preprint |
 | References | https://proofxiv.org/papers/d2f7c98f-11cd-4839-ba80-4ddb8d9e84f9 | Publication / Preprint |
 | References | 10.1007/s10801-016-0664-z | Publication / Journal article |
+| References | 10.1007/s10623-022-01171-8 | Publication / Journal article |
+| References | 10.1007/s10623-024-01389-8 | Publication / Journal article |
+| References | 10.4153/CJM-1971-091-X | Publication / Journal article |
+| References | 10.1016/0097-3165(94)90007-8 | Publication / Journal article |
 | Requires | https://github.com/leanprover-community/mathlib4/tree/v4.35.0 | Software |
 | Is supplement to | P2, once it has a DOI or arXiv ID | Publication |
 
 ## References
 
-One entry per line: the README's References, both lists, then Lean 4 and Mathlib.
+One entry per line: the README's References, then Lean 4 and Mathlib.
