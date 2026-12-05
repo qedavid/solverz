@@ -196,3 +196,6 @@ with the user's read, refuter, release.
   not a mathematician; the mathematics produced by AI under his direction; Lean checks every settled case; AI reviewers
   checked each result and its credits before he approved it; what Lean does not check (that statements say what the
   paper says; definitions printed in Section 11; the key check); daggers and computed claims not formalized.
+- The AI paragraph, final (the user, 2026-12-05): "Use of AI", the user's Zenodo wording adapted to the paper (adds
+  constructions, "this text", and that daggered statements and computed claims are not formalized); replaces the
+  "About this work" version.
