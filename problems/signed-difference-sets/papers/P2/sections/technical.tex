@@ -2,7 +2,8 @@
 
 This appendix states the nonexistence criteria that settle cases of Gordon's table beyond those of
 Sections~\ref{sec:family3}--\ref{sec:lines}: criteria with a finite hypothesis that is checked case by case, criteria
-for narrow families of groups, and results for single parameter sets. The main text does not depend on it. Its
+for narrow families of groups, and results for single parameter sets. The main text uses only
+Theorem~\ref{thm:pdsconverse}, in Section~\ref{sec:onezero}. Its
 subsections follow those sections and use their notation; Appendix~\ref{app:searches} describes the computations
 behind the finite checks.
 
@@ -26,8 +27,9 @@ exactly once.
 \end{proof}
 
 The proof uses $D$ only through the planar difference set $Z$; it is the counting argument of Hall and Mann,
-see~\cite[Thm.~4.3]{baumert}. For $v = 343$ and $d = 19$ the conclusion is in~\cite[Cor.~2]{proofxiv-b}, from the
-nonexistence of an abelian planar difference set of order $18$.
+see~\cite[Thm.~4.3]{baumert}. For $v = 343$ and $d = 19$, which gives the cases $(343,324,128)$ in
+$\mathbb{Z}_7^3$ and $\mathbb{Z}_7\times\mathbb{Z}_{49}$ and $(343,324,176)$ in $\mathbb{Z}_7^3$, the conclusion is
+in~\cite[Cor.~2]{proofxiv-b}, from the nonexistence of an abelian planar difference set of order $18$.
 
 \paragraph{One zero.}
 For $k = v-1$ a translate of $D$ has its zero at $0$.
@@ -81,10 +83,9 @@ $2$ is a primitive root modulo both, so $jz\in E$ for every $j$ prime to $3$. Th
 $(2z,5z)$ and $(4z,7z)$ in $E$ have the difference $3z\neq0$, so $N(3z)\ge3$.
 \end{proof}
 
-An abelian partial difference set with $\lambda_P-\mu_P = -1$ is, up to complementation, of Paley type or has
-parameters $(243,22,1,2)$; see~\cite[Thm.~1.1]{ajmp}. With Theorem~\ref{thm:pdsconverse} this also gives
-Corollary~\ref{cor:fullweight}, and Proposition~\ref{prop:exp27} treats the latter parameters, which occur in
-$\mathbb{Z}_3^5$~\cite{bvls73}.
+By Result~\ref{res:ajmp} with Theorem~\ref{thm:pdsconverse} only $\lambda = -1$, $\lambda = v-2$ and
+$(243,242,161)$ remain (Section~\ref{sec:onezero}); this gives Corollary~\ref{cor:fullweight} again, and
+Proposition~\ref{prop:exp27} treats the last parameters, which occur in $\mathbb{Z}_3^5$~\cite{bvls73}.
 
 \paragraph{The parameters $(256,246,182)$.}
 
@@ -94,7 +95,7 @@ parameters $(256,246,182)$.
 \end{theorem}
 
 \begin{proof}
-Let $D$ be such a set and $E\cong\mathbb{Z}_2^4$ the subgroup. Here $s^2 = 216^2$, and we take $s = 216$. Then
+Let $D$ be such a set and $F\cong\mathbb{Z}_2^4$ the subgroup. Here $s^2 = 216^2$, and we take $s = 216$. Then
 $d = 10$, $k_- = 15$ and $\mu' = 6$. For $g\neq0$ let $c_Z(g)$, $c_{Z-}(g)$, $c_{-Z}(g)$ and $c_-(g)$ be the numbers
 of $x$ for which $x$ and $x+g$ are two zeros, a zero and a minus point, a minus point and a zero, and two minus
 points. As in the proof of Theorem~\ref{thm:complement}, the coefficient of $[g]$ in $(G-D)(G-D)^{(-1)}$ gives
@@ -102,31 +103,31 @@ points. As in the proof of Theorem~\ref{thm:complement}, the coefficient of $[g]
   c_Z(g)+2c_{Z-}(g)+2c_{-Z}(g)+4c_-(g) = 6 .
 \]
 
-Let $g\in E\setminus\{0\}$. Then $c_{Z-}(g) = c_{-Z}(g)$ and $c_-(g)$ is even, so $c_-(g) = 0$ and
+Let $g\in F\setminus\{0\}$. Then $c_{Z-}(g) = c_{-Z}(g)$ and $c_-(g)$ is even, so $c_-(g) = 0$ and
 \begin{equation}\label{eq:twotorsion}
   c_Z(g)+4c_{Z-}(g) = 6 .
 \end{equation}
-Hence each of the $16$ cosets of $E$ contains at most one minus point: $15$ cosets contain one, and one coset $R$
+Hence each of the $16$ cosets of $F$ contains at most one minus point: $15$ cosets contain one, and one coset $R$
 contains none. Let $z_C$ be the number of zeros in a coset $C$ and $w$ the number of zeros outside $R$.
-Summing~\eqref{eq:twotorsion} over $g\in E\setminus\{0\}$ gives $\sum_{C\neq R}z_C^2 = 16w-w^2$. With
+Summing~\eqref{eq:twotorsion} over $g\in F\setminus\{0\}$ gives $\sum_{C\neq R}z_C^2 = 16w-w^2$. With
 $M = \max_{C\neq R}z_C$ and $\sum_{C\neq R}z_C = w$ this forces
 \[
   M^2\le16w-w^2\le\min\bigl(wM,\ M^2+(w-M)^2\bigr),
 \]
 hence $w = 0$ or $w = M = 8$.
 
-If $w = 0$, all zeros lie in $R$. The $15\cdot14 = 210$ differences of two minus points lie outside $E$ and are
-pairwise distinct, as $4c_-\le6$. Since $|G\setminus E| = 240$, some $g\notin E$ is not such a difference. Then
+If $w = 0$, all zeros lie in $R$. The $15\cdot14 = 210$ differences of two minus points lie outside $F$ and are
+pairwise distinct, as $4c_-\le6$. Since $|G\setminus F| = 240$, some $g\notin F$ is not such a difference. Then
 $c_Z(g) = c_-(g) = 0$, so $c_{Z-}(g)+c_{-Z}(g) = 3$; but $c_{Z-}(g),c_{-Z}(g)\le1$, because $R+g$ and $R-g$ contain
 one minus point each.
 
 If $w = M = 8$, one coset contains its minus point $x_0$, $8$ zeros and $7$ plus points, and $R$ contains the other
-two zeros, $r$ and $r+y_0$. Let $S$ be the set of the $y\in E$ with $D(x_0+y) = 0$. Then~\eqref{eq:twotorsion}, for
-all $g\in E\setminus\{0\}$, reads
+two zeros, $r$ and $r+y_0$. Let $S$ be the set of the $y\in F$ with $D(x_0+y) = 0$. Then~\eqref{eq:twotorsion}, for
+all $g\in F\setminus\{0\}$, reads
 \[
-  S^2+4S+2[y_0] = 2+6E\qquad\text{in } \mathbb{Z}[E] ,
+  S^2+4S+2[y_0] = 2+6F\qquad\text{in } \mathbb{Z}[F] ,
 \]
-and a character $\chi$ of $E$ with $\chi(y_0) = -1$ gives $(\chi(S)+2)^2 = 8$, which no integer $\chi(S)$ satisfies.
+and a character $\chi$ of $F$ with $\chi(y_0) = -1$ gives $(\chi(S)+2)^2 = 8$, which no integer $\chi(S)$ satisfies.
 \end{proof}
 
 \subsection{Self-conjugacy and character values}\label{app:tech-characters}
@@ -165,16 +166,18 @@ $\sum_ha(h)^2 = Q$, summing the first inequality over the values $x = a(h)$ give
 $\gamma N+\beta s+\alpha Q\le d\sum_h|a(h)|\le dk$ by~\eqref{eq:marked}, and the second gives the reverse bound.
 \end{proof}
 
-By linear programming duality such weights exist whenever no real counts of the values in $V_{t_0}$ with the moments
-$N$, $s'$ and $Q$ satisfy~\eqref{eq:marked}. Integer counts can exclude more: for $(320,306,162)$ in
+By linear programming duality such weights, integers after scaling, exist whenever no real counts of the values in
+$V_{t_0}$ with the moments $N$, $s'$ and $Q$ satisfy~\eqref{eq:marked} (since $|x|\le\bar m(x)$, one of its two
+inequalities alone is then infeasible). Integer counts can exclude more: for $(320,306,162)$ in
 $\mathbb{Z}_2\times\mathbb{Z}_4\times\mathbb{Z}_{40}$ and the quotient $\mathbb{Z}_2\times\mathbb{Z}_4^2$ with
 $q = 3$, real counts reach $\sum_h\bar m(a(h)) = 306.4\ge k$, integer counts at most $304$.
 
 \begin{example}\label{ex:n464} % C37 (b)
 There is no signed difference set with parameters $(54,46,10)$ in $\mathbb{Z}_3\times\mathbb{Z}_{18}$. Here $n = 36$
 and $2^3\equiv-1\pmod9$, so by Theorem~\ref{thm:halving}(b) such a set gives signed difference sets with parameters
-$(27,14,5)$ and $(27,9,0)$ in $\mathbb{Z}_3\times\mathbb{Z}_9$ with disjoint supports, and a search over the first
-set, normalized, finds no such pair (Appendix~\ref{app:searches}).
+$(27,14,5)$ and $(27,9,0)$ in $\mathbb{Z}_3\times\mathbb{Z}_9$ with disjoint supports. An exhaustive search finds no
+such pair (Appendix~\ref{app:searches}); it takes the first set with coefficient sum $12$ and its one coefficient $-1$
+at $0$, and the second with either coefficient sum, $\pm3$.
 \end{example}
 
 \paragraph{Cosets of $P$ counted by type.}
@@ -249,54 +252,54 @@ For circulant weighing matrices of weight $p^{2b}$ the comparison of coefficient
 the proof of~\cite[Thm.~3.1]{arasu-ma01}.
 
 \paragraph{Arguments on the block structure.}
-Let $n = p^{2a}$ for a prime $p$, let $U$ be the Sylow $p$-subgroup of $G$ and $\rho\colon G\to V = G/U$ the quotient
+Let $n = p^{2r}$ for a prime $p$, let $U$ be the Sylow $p$-subgroup of $G$ and $\rho\colon G\to V = G/U$ the quotient
 map, with $p$ self-conjugate modulo $\exp V$, and let $t_y$ be the coset sum of $D$ at $y\in V$. For $i = 1,\dots,J$
-let $\psi_i\colon G\to H_i = \mathbb{Z}_{r_ip}\times V$ be a surjective homomorphism that induces $\rho$ on $V$, with
-$r_i$ a power of $p$, let $a_i$ be the contraction of $D$ to $H_i$, $P_i$ the subgroup of order $p$ of $H_i$, and
+let $\psi_i\colon G\to H_i = \mathbb{Z}_{m_ip}\times V$ be a surjective homomorphism that induces $\rho$ on $V$, with
+$m_i$ a power of $p$, let $a_i$ be the contraction of $D$ to $H_i$, $P_i$ the subgroup of order $p$ of $H_i$, and
 $S_i(h) = \sum_{e\in P_i}a_i(h+e)$. By Theorem~\ref{thm:block} with $K = V$,
 \[
-  p\,a_i-S_i = p^aZ_i,\qquad Z_i = \eta_i\,(P_i-p)\,[h_i] ,
+  p\,a_i-S_i = p^rZ_i,\qquad Z_i = \eta_i\,(P_i-p)\,[h_i] ,
 \]
 for some $h_i\in H_i$ and $\eta_i\in\{\pm1\}$. We say that $y\in V$ \emph{owns} $\psi_i$ if $h_i$ lies over $y$; then
 $Z_i\circ\psi_i$ vanishes outside $\rho^{-1}(y)$. For $x\in U$ let
 \[
-  B(x) = 1+\sum_ir_i\bigl(p\,\delta_{\psi_i(x),0}-\delta_{p\psi_i(x),0}\bigr) .
+  B(x) = 1+\sum_im_i\bigl(p\,\delta_{\psi_i(x),0}-\delta_{p\psi_i(x),0}\bigr) .
 \]
 The sums of $D(g+x)$ over $x\in U$, $x\in\ker\psi_i$ and $x\in\psi_i^{-1}(P_i)$ are $t_{\rho(g)}$, $a_i(\psi_i(g))$
 and $S_i(\psi_i(g))$, so
 \begin{equation}\label{eq:blockinv}
-  \sum_{x\in U}D(g+x)\,B(x) = t_{\rho(g)}+p^a\sum_ir_i\,Z_i(\psi_i(g))\qquad\text{for all } g\in G ,
+  \sum_{x\in U}D(g+x)\,B(x) = t_{\rho(g)}+p^r\sum_im_i\,Z_i(\psi_i(g))\qquad\text{for all } g\in G .
 \end{equation}
-The following four propositions assume a property of $B$, which is checked for each group.
+Three of the following four propositions assume a property of $B$, which is checked for each group.
 
 \begin{proposition}[pigeonhole on the owners]\label{prop:blockB} % C57 (B)
-In this setting suppose that $p^{a+1}$ divides $B(x)$ for every $x\in U$ and $p^{a+1}\nmid t_y$ for every $y\in V$.
-Then at least $|V|$ of the maps $\psi_i$ have $r_i = 1$.
+In this setting suppose that $p^{r+1}$ divides $B(x)$ for every $x\in U$ and $p^{r+1}\nmid t_y$ for every $y\in V$.
+Then at least $|V|$ of the maps $\psi_i$ have $m_i = 1$.
 \end{proposition}
 
 \begin{proof}
-Modulo $p^{a+1}$ the left side of~\eqref{eq:blockinv} vanishes, and so do the terms with $p\mid r_i$. A term with
-$r_i = 1$ is nonzero only on $\rho^{-1}(y)$ for the $y$ that owns $\psi_i$. As $p^{a+1}\nmid t_y$, every $y\in V$ owns
-some $\psi_i$ with $r_i = 1$, and each map has one owner.
+Modulo $p^{r+1}$ the left side of~\eqref{eq:blockinv} vanishes, and so do the terms with $p\mid m_i$. A term with
+$m_i = 1$ is nonzero only on $\rho^{-1}(y)$ for the $y$ that owns $\psi_i$. As $p^{r+1}\nmid t_y$, every $y\in V$ owns
+some $\psi_i$ with $m_i = 1$, and each map has one owner.
 \end{proof}
 
 \begin{proposition}[mass of a fibre]\label{prop:blockM} % C57 (M1)
-In this setting let $p = 2$, $a\ge2$ and $B(x) = |U|\,\delta_{x,0}$ for $x\in U$. If
-$\sum_{x\in F}(1-D(x)) = 2^a$ for a fibre $F$ of $\rho$, then $v-2s+\lambda\ge2^a$.
+In this setting let $p = 2$, $r\ge2$ and $B(x) = |U|\,\delta_{x,0}$ for $x\in U$. If
+$\sum_{x\in F}(1-D(x)) = 2^r$ for a fibre $F$ of $\rho$, then $v-2s+\lambda\ge2^r$.
 \end{proposition}
 
 \begin{proof}
 Let $F = \rho^{-1}(y_0)$, $X = G-D$ and $T = \{x\in F:X(x)\neq0\}$. If $y_0$ owns $\psi_i$, the coset sums of $X$
-along $\psi_i$ at the two points of $h_i+P_i$ differ by $2^a$, are nonnegative and add up to at most $2^a$; so one of
-them is $2^a$, and $\psi_i$ is constant on $T$. Otherwise $Z_i\circ\psi_i$ vanishes on $F$. So the right side
+along $\psi_i$ at the two points of $h_i+P_i$ differ by $2^r$, are nonnegative and add up to at most $2^r$; so one of
+them is $2^r$, and $\psi_i$ is constant on $T$. Otherwise $Z_i\circ\psi_i$ vanishes on $F$. So the right side
 of~\eqref{eq:blockinv}, which is $|U|\,D(g)$, has the same value at $x$ and at $x+g$ for $x\in T$ and $g = x_2-x_1$
-with $x_1,x_2\in T$. Hence $X$ is constant on $T$, say $X = \kappa$ there, with $\kappa|T| = 2^a$, and
-$T+g\subseteq T$. As $a\ge2$, there is such a $g\neq0$, and the coefficient of $[g]$ in $XX^{(-1)}$, which is
-$v-2s+\lambda$ by~\eqref{eq:complement}, is at least $\kappa^2|T|\ge2^a$.
+with $x_1,x_2\in T$. Hence $X$ is constant on $T$, say $X = \kappa$ there, with $\kappa|T| = 2^r$, and
+$T+g\subseteq T$. As $r\ge2$, there is such a $g\neq0$, and the coefficient of $[g]$ in $XX^{(-1)}$, which is
+$v-2s+\lambda$ by~\eqref{eq:complement}, is at least $\kappa^2|T|\ge2^r$.
 \end{proof}
 
 \begin{proposition}[a count on $\mathbb{Z}_3^3$]\label{prop:blockZ} % C57 (Z2)
-In this setting let $p = 3$, $a = 2$ and $U\cong\mathbb{Z}_3^3$, let $\psi_1,\dots,\psi_{13}$ have $r_i = 1$ and the
+In this setting let $p = 3$, $r = 2$ and $U\cong\mathbb{Z}_3^3$, let $\psi_1,\dots,\psi_{13}$ have $m_i = 1$ and the
 $13$ subgroups of index $3$ of $U$ as their kernels, and suppose that $t_y = 18$ for all $y\in V$ except one, where
 $t_y = 9$. Then $13\le|V|+2$.
 \end{proposition}
@@ -317,22 +320,26 @@ $13\le(|V|-1)+3$.
 
 \begin{proposition}[blocks on a quotient]\label{prop:blockquot} % C61
 In this setting let $|V|\ge2$ and $K_0 = U\cap\bigcap_i\ker\psi_i$, and suppose that $B = N'K_0$ in $\mathbb{Z}[U]$ for an
-integer $N'\ge0$. Then the right side of~\eqref{eq:blockinv} is $N'\sum_{x\in K_0}D(g+x)$, that is, $N'$ times an
-integer of absolute value at most $|K_0|$. Hence $G$ has no signed difference set with parameters $(v,k,\lambda)$
-if, for each $s\ge0$ with $s^2 = k+\lambda(v-1)$ and each form $t = bV+\varepsilon p^a[y_0]$ of the contraction to
-$V$ with $|V|b+\varepsilon p^a = s$ (Theorem~\ref{thm:rigid}), no choice of $h_i\in H_i$ and $\eta_i\in\{\pm1\}$
-makes the right side, formed with $Z_i = \eta_i(P_i-p)[h_i]$, such a multiple of $N'$ for every $g$ in a given
-subset of $G$ (a finite check).
+integer $N'\ge0$. Suppose that for each $s\ge0$ with $s^2 = k+\lambda(v-1)$ and each form
+$t = bV+\varepsilon p^r[y_0]$ of the contraction to $V$ with $|V|b+\varepsilon p^r = s$, no choice of $h_i\in H_i$
+and $\eta_i\in\{\pm1\}$ makes the right side of~\eqref{eq:blockinv}, formed with $Z_i = \eta_i(P_i-p)[h_i]$, $N'$
+times an integer of absolute value at most $|K_0|$ for every $g$ in a given subset of $G$ (a finite check). Then $G$
+has no signed difference set with parameters $(v,k,\lambda)$.
 \end{proposition}
 
+\begin{proof}
+Let $D$ be such a set, with coefficient sum $s\ge0$ after replacing $D$ by $-D$. By Theorem~\ref{thm:rigid} its
+contraction to $V$ is one of the stated forms, and the left side of~\eqref{eq:blockinv} is
+$N'\sum_{x\in K_0}D(g+x)$, that is, $N'$ times an integer of absolute value at most $|K_0|$.
+\end{proof}
+
 The counting over several quotients in Proposition~\ref{prop:blockB} is that of Arasu, Davis and
-Jedwab~\cite{adj95}; see~\cite[Thm.~2.4.12]{pott}. For difference sets the parameters that these propositions
-exclude are excluded by Turyn's exponent bound; see~\cite[Thm.~4.33]{lander}.
+Jedwab~\cite{adj95}; see~\cite[Thm.~2.4.12]{pott}.
 
 \paragraph{Non-cyclic Sylow $2$-subgroups.}
-Let $D$ be a signed difference set in $G$, let the Sylow $2$-subgroup $U$ of $G$ have order $2^{\mathrm u}$ and
+Let $D$ be a signed difference set in $G$, let the Sylow $2$-subgroup $U$ of $G$ have order $2^{e}$ and
 exponent $2^j$, and let $V = G/U$, with $2$ self-conjugate modulo $\exp V$. Let $4^\alpha\mid n$ with $\alpha\ge1$ and
-$j = \mathrm u-\alpha+1$, the case of equality $2^\alpha = 2c$ in Corollary~\ref{thm:ma} for a quotient
+$j = e-\alpha+1$, the case of equality $2^\alpha = 2c$ in Corollary~\ref{thm:ma} for a quotient
 $\mathbb{Z}_{2^j}\times V$, and let $h\in2^{j-1}U$ have order $2$.
 
 \begin{theorem}[parity from several cyclic quotients]\label{thm:edge} % C68 (A)
@@ -349,10 +356,11 @@ signed difference set with parameters $(v/2,(k+\lambda)/4,\lambda/2)$, and $2|s|
 The coefficient of $[x]$ in $K_iD$ is the coset sum $a_i(\pi_i(x))$ of $D$ along $\pi_i$. So $2^\alpha$ divides
 $(1-[h])K_iD$ by Corollary~\ref{thm:ma} with $b = \alpha$ and $u = \pi_i(h)$, and summing over $i$,
 \eqref{eq:edge} shows that $2^\alpha$ divides $2^{\alpha-1}(1-[h])D$. The set of Theorem~\ref{thm:halving}(a) has
-the coefficient sum $s/2$ and $(k+\lambda)/4$ nonzero coefficients.
+the coefficient sum $s/2$ and $(k+\lambda)/4$ nonzero coefficients, so $2|s|\le k+\lambda$, since a signed difference
+set has $|s|\le k$.
 \end{proof}
 
-We do not know whether such homomorphisms exist for every non-cyclic $U$. For $n = 4^\alpha$ they give more.
+For $n = 4^\alpha$ such homomorphisms give more.
 
 \begin{corollary}\label{cor:edgeblocks} % C68 (A, E4c)
 In Theorem~\ref{thm:edge} let $n = 4^\alpha$, and suppose that all the sets $K_i\cup(K_i+h)$ are equal to the kernel
@@ -415,8 +423,8 @@ $1,\zeta,\dots,\zeta^{w-1}$ is an integral basis of $\mathbb{Z}[\zeta]$. So exac
 and it is $\pm2^e$.
 \end{proof}
 
-By Result~\ref{lem:contraction} this applies to the contraction of a signed difference set with $n = 4^e$ to every
-quotient $\mathbb{Z}_{2^l}$. For a $2$-group these conditions, with the number $k_-$ of minus points, are decided by
+For the contraction of a signed difference set with $n = 4^e$ to a quotient $\mathbb{Z}_{2^l}$ this is the case
+$p = 2$, $K = 0$ of Theorem~\ref{thm:block}; the proposition needs only the equation for $f$. For a $2$-group these conditions, with the number $k_-$ of minus points, are decided by
 a search (Appendix~\ref{app:searches}).
 
 \subsection{Primes dividing \texorpdfstring{$n$}{n} exactly once}\label{app:tech-primeonce}
@@ -452,7 +460,7 @@ cyclic case we first replace $D$ by the translate of Corollary~\ref{thm:mcfarlan
 The two bounds of this subsection apply the descent of Section~\ref{sec:family6} on a cyclic group at a prime $p$
 that may divide $n$.
 
-\begin{remark}[Leung and Schmidt; see~{\cite[Thms.~A, B]{leung-schmidt}}]\label{rem:leungschmidtAB}
+\begin{resultd}[Leung and Schmidt~{\cite[Thms.~A, B]{leung-schmidt}}]\label{rem:leungschmidtAB}
 Let $G = \langle x_0\rangle\oplus H$ with $u_0 = o(x_0)$ and $w = \exp H$ coprime, let $P_1,\dots,P_r$ be the
 subgroups of prime order of $\langle x_0\rangle$, let $n$ be prime to $w$, and let $D\in\mathbb{Z}[G]$ satisfy
 $|\chi(D)|^2 = n$ for every character $\chi$ with $\chi(x_0)$ a primitive $u_0$-th root of unity. Let
@@ -464,10 +472,12 @@ $\gcd(\operatorname{ord}_{u_q}(q),p-1) = 1$, where $u_q$ is the largest divisor 
 \[ D = [h]D_B\sum_{i=1}^{p-1}(-1)^{\ell i}[ig+t^ix_p]+\sum_iP_iX_i \]
 with $g,h\in G$, $o(g)\mid p-1$, $\ell\in\{0,1\}$, $D_B\in\mathbb{Z}[B\oplus H]$ for the subgroup
 $B\le\langle x_0\rangle$ of order $F_{u_0}/p$, a primitive root $t$ modulo $p$ and $x_p$ of order $p$. For $n = p$
-and $G = \mathbb{Z}_{pe}$ it applies with $\langle x_0\rangle = \mathbb{Z}_p$, $H = \mathbb{Z}_e$ and $B = 0$. For
-$G = \mathbb{Z}_{p^2w}$ with $p^2\nmid F(p^2w,n)$, Theorem~A makes a translate of $D$ constant on the cosets of the
-subgroup of order $p$ outside $p\,\mathbb{Z}_{p^2w}$, as in the proof of Theorem~\ref{thm:confinement}.
-\end{remark}
+and $G = \mathbb{Z}_{pe}$ it applies with $\langle x_0\rangle = \mathbb{Z}_p$, $H = \mathbb{Z}_e$ and $B = 0$.
+\end{resultd}
+
+For $G = \mathbb{Z}_{p^2w}$ with $p^2\nmid F(p^2w,n)$, Theorem~A makes a translate of $D$ constant on the cosets of
+the subgroup of order $p$ outside $p\,\mathbb{Z}_{p^2w}$, as in the proof of Theorem~\ref{thm:confinement} (not
+formalized).
 
 Let $P$ be a subgroup of odd prime order $p$ of $G$, and let $f\in\mathbb{Z}[G]$ have coefficients in $\{0,\pm1\}$
 and satisfy $ff^{(-1)} = n+\mu G$. For a coset $C$ of $P$ let $M_C$ be the number of nonzero coefficients of $f$ on
@@ -480,7 +490,7 @@ and the term of $C$ is $0$ if $f$ is constant on $C$ and at most $p^2-1$ otherwi
 \begin{theorem}[confinement]\label{thm:confinement} % C72
 Let $p$ be an odd prime with $p^2\mid u$, let $P$ be the subgroup of order $p$ of $\mathbb{Z}_u$, and let
 $f\in\mathbb{Z}[\mathbb{Z}_u]$ have coefficients in $\{0,\pm1\}$ and satisfy $ff^{(-1)} = n+\mu\,\mathbb{Z}_u$. Let
-$t\equiv1\pmod{u/p}$ and $t\not\equiv1\pmod u$. If there is a $y\in P$ with
+$t\equiv1\pmod{u/p}$ and $t\not\equiv1\pmod u$ (then $t$ is prime to $u$). If there is a $y\in P$ with
 \[
   \chi(f^{(t)}) = \chi(y)\,\chi(f)\qquad\text{for every character $\chi$ of $\mathbb{Z}_u$ that is nontrivial on } P ,
 \]
@@ -508,8 +518,10 @@ If all $y_g$ are equal, then $p(p-1)\,n\le(u/p)(p^2-1)$.
 
 \begin{proof}
 Let $\chi$ have order $u/g$. As at the beginning of Section~\ref{sec:family6},
-$\chi(D^{(t)}) = \sigma_t(\chi(D)) = \rho\,\chi(D)$ with a root of unity $\rho$, and $\rho^p = 1$ because
-$t^p\equiv1\pmod u$; so $\rho = \chi(y_g)$ with $y_g\in P$, and $\sigma_z$ gives the same $y_g$ for $\chi^z$. The
+$\chi(D^{(t)}) = \sigma_t(\chi(D)) = \rho\,\chi(D)$ with a root of unity $\rho = \pm\zeta_u^m$. As
+$t^p\equiv1\pmod u$, the product of the $\sigma_t^i(\rho)$, $0\le i<p$, is $\sigma_t^p(\chi(D))/\chi(D) = 1$, and it
+is $(\pm1)^p\zeta_u^{m(1+t+\dots+t^{p-1})} = \rho^p$, as $1+t+\dots+t^{p-1}\equiv p\pmod u$ for odd $p$. So
+$\rho^p = 1$, $\rho = \chi(y_g)$ with $y_g\in P$, and $\sigma_z$ gives the same $y_g$ for $\chi^z$. The
 characters of these orders are those that are nontrivial on $P$, so Theorem~\ref{thm:confinement} applies if the
 $y_g$ are equal.
 \end{proof}
@@ -528,7 +540,8 @@ If all $\varepsilon_g$ are $1$ and all $y_g$ are equal, then $n\le4w$.
 \begin{proof}
 As in the last proof, $\chi(D^{(t)}) = \rho\,\chi(D)$ with a root of unity $\rho = \pm\zeta_p^i\zeta_w^{i'}$. As
 $\sigma_t$ has order $p-1$ and fixes $\zeta_w$, the product of the $\sigma_t^l(\rho)$, $0\le l<p-1$, is
-$\zeta_w^{i'(p-1)} = 1$; so $\zeta_w^{i'} = \pm1$ because $\gcd(p-1,w)\le2$, and $\rho = \pm\chi(y_g)$.
+$\zeta_w^{i'(p-1)} = 1$; so $\zeta_w^{i'} = \pm1$ because $\gcd(p-1,w)\le2$, and $\rho = \pm\chi(y_g)$. (This is all
+that the proof uses of the hypothesis $\gcd(p-1,2w) = 2$.)
 
 Let all $\varepsilon_g$ be $1$ and all $y_g$ equal. As in the proof of Theorem~\ref{thm:confinement}, where again
 $(t-1)\mathbb{Z}_u = P$, a translate $f$ of $D$ has $\chi(f^{(t)}) = \chi(f)$ for the characters that are
@@ -542,11 +555,14 @@ $\beta_b$ on the rest of this coset, whose term in~\eqref{eq:pcount} is
 Summing over the $w$ cosets gives $(p-1)\,n\le4(p-1)\,w$.
 \end{proof}
 
-In both statements the hypotheses on the $\varepsilon_g$ and $y_g$ are finite checks: the element
-$D^{(t)}D^{(-1)}-\lambda\,\mathbb{Z}_u$ has integer coefficients and the character values
-$n\,\varepsilon_g\chi(y_g)$, and $n$ at the characters that are trivial on $P$. For $n$ a power of $p$ with
-$n/p\equiv3\pmod 4$, Theorem~\ref{thm:signedam} gives $f^{(t)} = f$ under its own condition on $\mathbb{Z}_w$;
-compare Theorem~B in Remark~\ref{rem:leungschmidtAB}.
+For given $u$, $n$ and $t$ the uniform case can be forced by a finite check (Appendix~\ref{app:searches}): the
+element $D^{(t)}D^{(-1)}-\lambda\,\mathbb{Z}_u$ has integer coefficients, with the character values
+$n\,\varepsilon_g\chi(y_g)$, and $n$ at the characters that are trivial on $P$, and for every other choice of the
+$\varepsilon_g$ and $y_g$ Fourier inversion of these values fails to give integers, or, for a sign $\varepsilon_g = -1$
+at the characters whose restriction to $\mathbb{Z}_w$ has order dividing $4$, $n$ is not of the form $p(A^2+B^2)$ with
+integers $A$ and $B$. For $n$ a power of $p$ with $n/p\equiv3\pmod 4$, Theorem~\ref{thm:signedam} gives
+$f^{(t)} = f$ under its own condition on $\mathbb{Z}_w$; compare Theorem~B in Result~\ref{rem:leungschmidtAB}, and
+for the first statement of Theorem~\ref{thm:intchannel} with $n$ a power of $p$ compare~\cite[Lemma~3.2]{arasu-ma01}.
 
 \subsection{Multipliers}\label{app:tech-multipliers}
 
