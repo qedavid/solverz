@@ -1,0 +1,44 @@
+    def ndist(ci): return max(len(set(zip(t[1][(ci, 0)].tolist(), t[1][(ci, 1)].tolist()))) for t in BT)
+    cheap = [ci for ci in clsA if ndist(ci) <= 8]; rest = [ci for ci in clsA if ci not in cheap]
+    groups = []
+    for t in BT:
+        g = {}
+        for u in range(len(t[0])):
+            g.setdefault(tuple((int(t[1][(ci, 0)][u]), int(t[1][(ci, 1)][u])) for ci in cheap), []).append(u)
+        groups.append(g)
+    keyl = [list(g) for g in groups]
+    print('cheap classes', len(cheap), 'keys per block', [len(k) for k in keyl])
+    good = []
+    for combo in itertools.product(*keyl):
+        if all((m0[ci] + sum(k[c][0] for k in combo)) % p * ((m0n[ci] + sum(k[c][1] for k in combo)) % p) % p == tgt[ci]
+               for c, ci in enumerate(cheap)):
+            good.append(combo)
+    print('key tuples passing the cheap classes', len(good))
+    survivors = []; grid = 0
+    def sums(blks, cand, ci, sd):
+        mg = np.meshgrid(*[np.array(c) for c in cand], indexing='ij')
+        s = np.zeros(mg[0].size, dtype=np.int64)
+        for b, m in zip(blks, mg): s = (s + BT[b][1][(ci, sd)][m.ravel()]) % p
+        return s, [m.ravel() for m in mg]
+    for combo in good:
+        cand = [groups[b][combo[b]] for b in range(5)]
+        LV = {}; RVv = {}
+        for ci in rest:
+            for sd in (0, 1):
+                LV[(ci, sd)], Lix = sums((0, 1, 2), cand[:3], ci, sd)
+                RVv[(ci, sd)], Rix = sums((3, 4), cand[3:], ci, sd)
+        if not rest:
+            Lix = [m.ravel() for m in np.meshgrid(*[np.array(c) for c in cand[:3]], indexing='ij')]
+            Rix = [m.ravel() for m in np.meshgrid(*[np.array(c) for c in cand[3:]], indexing='ij')]
+        nl = len(Lix[0]); nr = len(Rix[0]); grid += nl * nr
+        step = max(1, 4000000 // max(nr, 1))
+        for l0 in range(0, nl, step):
+            li = np.repeat(np.arange(l0, min(nl, l0 + step)), nr); ri = np.tile(np.arange(nr), min(nl, l0 + step) - l0)
+            for ci in rest:
+                a = (LV[(ci, 0)][li] + RVv[(ci, 0)][ri] + m0[ci]) % p
+                b = (LV[(ci, 1)][li] + RVv[(ci, 1)][ri] + m0n[ci]) % p
+                ok = (a * b) % p == tgt[ci]; li = li[ok]; ri = ri[ok]
+                if not len(li): break
+            for x, y in zip(li, ri):
+                survivors.append((int(Lix[0][x]), int(Lix[1][x]), int(Lix[2][x]), int(Rix[0][y]), int(Rix[1][y])))
+    print('grid pairs tested', grid)

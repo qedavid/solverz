@@ -1,0 +1,25 @@
+small primes 6457 range 17 299993 mismatches 0 []
+  case 0 ind2 mod 8: {0: 797, 4: 804}
+  case 0 Y mod 8: {0: 797, 4: 804}
+  case 0 B mod 8: {0: 794, 4: 807}
+  case 0 X mod 16: {7: 797, 15: 804}
+  case 0 A mod 16: {7: 797, 15: 804}
+  case 0: joint sub-classes (ind2 mod 8, Y, B mod 8, X, A mod 16) hit: 8, min count 194
+  case 1 ind2 mod 8: {2: 808, 6: 818}
+  case 1 Y mod 8: {2: 818, 6: 808}
+  case 1 B mod 8: {2: 812, 6: 814}
+  case 1 X mod 16: {7: 818, 15: 808}
+  case 1 A mod 16: {3: 808, 11: 818}
+  case 1: joint sub-classes (ind2 mod 8, Y, B mod 8, X, A mod 16) hit: 8, min count 191
+  case 2 ind2 mod 8: {0: 834, 4: 787}
+  case 2 Y mod 8: {0: 787, 4: 834}
+  case 2 B mod 8: {2: 787, 6: 834}
+  case 2 X mod 16: {3: 814, 11: 807}
+  case 2 A mod 16: {7: 807, 15: 814}
+  case 2: joint sub-classes (ind2 mod 8, Y, B mod 8, X, A mod 16) hit: 8, min count 176
+  case 3 ind2 mod 8: {2: 814, 6: 795}
+  case 3 Y mod 8: {2: 814, 6: 795}
+  case 3 B mod 8: {0: 797, 4: 812}
+  case 3 X mod 16: {3: 811, 11: 798}
+  case 3 A mod 16: {3: 798, 11: 811}
+  case 3: joint sub-classes (ind2 mod 8, Y, B mod 8, X, A mod 16) hit: 8, min count 187

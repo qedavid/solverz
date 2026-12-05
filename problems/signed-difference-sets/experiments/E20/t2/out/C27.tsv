@@ -1,0 +1,751 @@
+#at 0
+#at 100
+#at 200
+#at 300
+#at 400
+#at 500
+#at 600
+#at 700
+#at 800
+#at 900
+#at 1000
+#at 1100
+CW(160,11)	open	KILL	(160, 40)
+CW(192,13)	open	KILL	(64, 4)
+CW(200,11)	open	KILL	(100, 10)
+CW(224,13)	open	KILL	(224, 56)
+#at 1200
+CW(270,13)	open	KILL	(135, 15)
+#at 1300
+CW(288,13)	open	KILL	(144, 12)
+CW(294,16)	open	KILL	(147, 21)
+#at 1400
+CW(320,11)	open	KILL	(320, 40)
+#at 1500
+CW(378,13)	open	KILL	(189, 21)
+#at 1600
+CW(384,13)	open	KILL	(128, 4)
+CW(384,17)	open	KILL	(128, 16)
+CW(384,19)	open	KILL	(128, 8)
+CW(400,11)	open	KILL	(400, 40)
+CW(405,19)	open	KILL	(81, 9)
+#at 1700
+CW(432,13)	open	KILL	(216, 12)
+CW(432,19)	open	KILL	(432, 72)
+CW(448,13)	open	KILL	(448, 56)
+CW(450,11)	open	KILL	(225, 15)
+CW(450,16)	open	KILL	(225, 15)
+#at 1800
+CW(459,19)	open	KILL	(459, 153)
+#at 1900
+CW(486,19)	open	KILL	(243, 9)
+CW(490,16)	open	KILL	(245, 35)
+#at 2000
+CW(512,17)	open	KILL	(256, 16)
+#at 2100
+CW(567,19)	open	KILL	(567, 189)
+#at 2200
+CW(576,11)	open	KILL	(576, 24)
+CW(576,13)	open	KILL	(288, 12)
+CW(576,19)	open	KILL	(576, 72)
+#at 2300
+#at 2400
+CW(640,11)	open	KILL	(640, 40)
+#at 2500
+CW(686,8)	open	KILL	(343, 7)
+CW(686,16)	open	KILL	(343, 7)
+#at 2600
+#at 2700
+#at 2800
+CW(750,11)	open	KILL	(375, 15)
+CW(768,13)	open	KILL	(256, 4)
+CW(768,19)	open	KILL	(256, 8)
+#at 2900
+CW(800,11)	open	KILL	(800, 40)
+#at 3000
+CW(810,13)	open	KILL	(405, 15)
+CW(810,19)	open	KILL	(405, 45)
+#at 3100
+CW(833,13)	open	KILL	(833, 119)
+#at 3200
+CW(864,13)	open	KILL	(432, 12)
+CW(864,19)	open	KILL	(864, 72)
+#at 3300
+CW(891,19)	open	KILL	(891, 99)
+CW(896,13)	open	KILL	(896, 56)
+#at 3400
+#at 3500
+#at 3600
+CW(972,19)	open	KILL	(243, 9)
+#at 3700
+CW(1000,11)	open	KILL	(500, 10)
+CW(25,3)	none	KILL	(25, 5)
+CW(25,4)	none	KILL	(25, 5)
+CW(27,4)	none	KILL	(27, 3)
+CW(27,5)	none	KILL	(27, 3)
+CW(32,5)	none	KILL	(32, 4)
+#at 3800
+CW(49,3)	none	KILL	(49, 7)
+CW(49,4)	none	KILL	(49, 7)
+CW(49,5)	none	KILL	(49, 7)
+CW(49,6)	none	KILL	(49, 7)
+CW(50,6)	none	KILL	(25, 5)
+CW(54,5)	none	KILL	(27, 3)
+CW(54,7)	none	KILL	(27, 3)
+#at 3900
+CW(64,5)	none	KILL	(64, 4)
+CW(64,7)	none	KILL	(64, 16)
+CW(75,8)	none	KILL	(25, 5)
+#at 4000
+CW(81,4)	none	KILL	(81, 3)
+CW(81,5)	none	KILL	(81, 3)
+CW(81,7)	none	KILL	(27, 3)
+CW(81,8)	none	KILL	(27, 3)
+#at 4100
+CW(98,6)	none	KILL	(49, 7)
+CW(98,8)	none	KILL	(49, 7)
+CW(98,9)	none	KILL	(49, 7)
+CW(99,8)	none	KILL	(99, 33)
+CW(100,9)	none	KILL	(100, 20)
+#at 4200
+CW(108,7)	none	KILL	(108, 6)
+CW(108,10)	none	KILL	(27, 3)
+#at 4300
+CW(121,4)	none	KILL	(121, 11)
+CW(121,5)	none	KILL	(121, 11)
+CW(121,7)	none	KILL	(121, 11)
+CW(121,8)	none	KILL	(121, 11)
+CW(121,10)	none	KILL	(121, 11)
+CW(125,3)	none	KILL	(125, 5)
+CW(125,4)	none	KILL	(125, 5)
+CW(125,6)	none	KILL	(125, 5)
+CW(125,7)	none	KILL	(125, 25)
+CW(125,8)	none	KILL	(125, 5)
+CW(125,9)	none	KILL	(125, 5)
+CW(125,11)	none	KILL	(125, 5)
+CW(128,5)	none	KILL	(128, 4)
+CW(128,7)	none	KILL	(128, 16)
+CW(128,9)	none	KILL	(64, 8)
+CW(128,11)	none	KILL	(64, 8)
+#at 4400
+CW(135,7)	none	KILL	(135, 15)
+CW(135,8)	none	KILL	(135, 15)
+CW(135,11)	none	KILL	(27, 3)
+#at 4500
+CW(144,11)	none	KILL	(144, 24)
+CW(147,8)	none	KILL	(147, 21)
+CW(147,9)	none	KILL	(49, 7)
+CW(147,10)	none	KILL	(49, 7)
+CW(147,11)	none	KILL	(49, 7)
+CW(147,12)	none	KILL	(49, 7)
+CW(150,11)	none	KILL	(75, 15)
+#at 4600
+CW(153,10)	none	KILL	(153, 51)
+CW(153,11)	none	KILL	(153, 51)
+CW(162,5)	none	KILL	(81, 3)
+CW(162,7)	none	KILL	(81, 3)
+CW(162,8)	none	KILL	(81, 3)
+CW(162,10)	none	KILL	(81, 3)
+CW(162,11)	none	KILL	(81, 3)
+#at 4700
+CW(169,4)	none	KILL	(169, 13)
+CW(169,5)	none	KILL	(169, 13)
+CW(169,6)	none	KILL	(169, 13)
+CW(169,7)	none	KILL	(169, 13)
+CW(169,8)	none	KILL	(169, 13)
+CW(169,9)	none	KILL	(169, 13)
+CW(169,10)	none	KILL	(169, 13)
+CW(169,11)	none	KILL	(169, 13)
+CW(169,12)	none	KILL	(169, 13)
+#at 4800
+CW(175,8)	none	KILL	(175, 35)
+CW(175,9)	none	KILL	(175, 35)
+CW(175,11)	none	KILL	(175, 35)
+CW(175,12)	none	KILL	(175, 35)
+CW(175,13)	none	KILL	(175, 35)
+#at 4900
+CW(189,11)	none	KILL	(189, 63)
+CW(189,13)	none	KILL	(189, 21)
+CW(192,11)	none	KILL	(192, 24)
+#at 5000
+CW(196,9)	none	KILL	(196, 28)
+CW(196,11)	none	KILL	(196, 14)
+CW(196,12)	none	KILL	(49, 7)
+CW(196,13)	none	KILL	(49, 7)
+CW(200,13)	none	KILL	(200, 40)
+#at 5100
+CW(207,11)	none	KILL	(207, 69)
+CW(207,13)	none	KILL	(207, 69)
+CW(207,14)	none	KILL	(207, 69)
+#at 5200
+CW(216,11)	none	KILL	(216, 24)
+CW(216,13)	none	KILL	(108, 12)
+#at 5300
+CW(225,8)	none	KILL	(225, 15)
+CW(225,11)	none	KILL	(225, 15)
+CW(225,13)	none	KILL	(225, 15)
+CW(225,14)	none	KILL	(225, 75)
+#at 5400
+#at 5500
+CW(242,7)	none	KILL	(121, 11)
+CW(242,8)	none	KILL	(121, 11)
+CW(242,10)	none	KILL	(121, 11)
+CW(242,13)	none	KILL	(121, 11)
+CW(242,14)	none	KILL	(121, 11)
+CW(243,4)	none	KILL	(243, 3)
+CW(243,5)	none	KILL	(243, 3)
+CW(243,7)	none	KILL	(81, 3)
+CW(243,8)	none	KILL	(81, 3)
+CW(243,10)	none	KILL	(81, 3)
+CW(243,11)	none	KILL	(81, 3)
+CW(243,13)	none	KILL	(81, 3)
+CW(243,14)	none	KILL	(81, 3)
+CW(245,8)	none	KILL	(245, 35)
+CW(245,9)	none	KILL	(245, 35)
+CW(245,11)	none	KILL	(245, 35)
+CW(245,12)	none	KILL	(245, 35)
+CW(245,13)	none	KILL	(245, 35)
+CW(245,15)	none	KILL	(49, 7)
+CW(250,6)	none	KILL	(125, 5)
+CW(250,8)	none	KILL	(125, 5)
+CW(250,9)	none	KILL	(125, 5)
+CW(250,11)	none	KILL	(125, 5)
+CW(250,12)	none	KILL	(125, 5)
+CW(250,13)	none	KILL	(125, 5)
+CW(250,14)	none	KILL	(125, 25)
+#at 5600
+CW(256,5)	none	KILL	(256, 4)
+CW(256,7)	none	KILL	(256, 16)
+CW(256,9)	none	KILL	(128, 8)
+CW(256,11)	none	KILL	(128, 8)
+CW(256,13)	none	KILL	(64, 4)
+CW(256,15)	none	KILL	(128, 8)
+#at 5700
+CW(261,13)	none	KILL	(261, 87)
+CW(261,14)	none	KILL	(261, 87)
+CW(261,16)	none	KILL	(261, 87)
+#at 5800
+CW(270,11)	none	KILL	(135, 15)
+CW(270,14)	none	KILL	(135, 15)
+CW(270,16)	none	KILL	(135, 15)
+#at 5900
+CW(279,16)	none	KILL	(279, 93)
+#at 6000
+CW(288,11)	none	KILL	(288, 24)
+CW(289,5)	none	KILL	(289, 17)
+CW(289,6)	none	KILL	(289, 17)
+CW(289,7)	none	KILL	(289, 17)
+CW(289,8)	none	KILL	(289, 17)
+CW(289,9)	none	KILL	(289, 17)
+CW(289,10)	none	KILL	(289, 17)
+CW(289,11)	none	KILL	(289, 17)
+CW(289,12)	none	KILL	(289, 17)
+CW(289,13)	none	KILL	(289, 17)
+CW(289,14)	none	KILL	(289, 17)
+CW(289,15)	none	KILL	(289, 17)
+CW(289,16)	none	KILL	(289, 17)
+#at 6100
+CW(294,13)	none	KILL	(147, 21)
+CW(294,17)	none	KILL	(147, 21)
+CW(297,8)	none	KILL	(297, 33)
+CW(297,10)	none	KILL	(297, 33)
+CW(297,13)	none	KILL	(297, 33)
+CW(297,14)	none	KILL	(297, 33)
+CW(297,16)	none	KILL	(297, 33)
+CW(297,17)	none	KILL	(297, 99)
+CW(300,17)	none	KILL	(300, 60)
+#at 6200
+#at 6300
+#at 6400
+CW(324,7)	none	KILL	(324, 6)
+CW(324,10)	none	KILL	(81, 3)
+CW(324,11)	none	KILL	(81, 3)
+CW(324,13)	none	KILL	(81, 3)
+CW(324,14)	none	KILL	(81, 3)
+CW(324,16)	none	KILL	(81, 3)
+CW(324,17)	none	KILL	(81, 9)
+CW(325,11)	none	KILL	(325, 65)
+CW(325,12)	none	KILL	(325, 65)
+CW(325,16)	none	KILL	(325, 65)
+CW(325,17)	none	KILL	(325, 65)
+CW(325,18)	none	KILL	(325, 65)
+#at 6500
+#at 6600
+CW(338,8)	none	KILL	(169, 13)
+CW(338,9)	none	KILL	(169, 13)
+CW(338,10)	none	KILL	(169, 13)
+CW(338,11)	none	KILL	(169, 13)
+CW(338,12)	none	KILL	(169, 13)
+CW(338,14)	none	KILL	(169, 13)
+CW(338,15)	none	KILL	(169, 13)
+CW(338,16)	none	KILL	(169, 13)
+CW(338,17)	none	KILL	(169, 13)
+CW(338,18)	none	KILL	(169, 13)
+#at 6700
+CW(343,3)	none	KILL	(343, 7)
+CW(343,4)	none	KILL	(343, 7)
+CW(343,5)	none	KILL	(343, 7)
+CW(343,6)	none	KILL	(343, 7)
+CW(343,8)	none	KILL	(343, 7)
+CW(343,9)	none	KILL	(343, 7)
+CW(343,10)	none	KILL	(343, 7)
+CW(343,11)	none	KILL	(343, 7)
+CW(343,12)	none	KILL	(343, 7)
+CW(343,13)	none	KILL	(343, 7)
+CW(343,15)	none	KILL	(343, 7)
+CW(343,16)	none	KILL	(343, 7)
+CW(343,17)	none	KILL	(343, 7)
+CW(343,18)	none	KILL	(343, 7)
+#at 6800
+CW(350,16)	none	KILL	(175, 35)
+CW(350,17)	none	KILL	(175, 35)
+CW(350,18)	none	KILL	(175, 35)
+CW(351,14)	none	KILL	(351, 117)
+CW(351,16)	none	KILL	(351, 117)
+CW(352,15)	none	KILL	(352, 88)
+#at 6900
+CW(361,5)	none	KILL	(361, 19)
+CW(361,6)	none	KILL	(361, 19)
+CW(361,7)	none	KILL	(361, 19)
+CW(361,8)	none	KILL	(361, 19)
+CW(361,9)	none	KILL	(361, 19)
+CW(361,10)	none	KILL	(361, 19)
+CW(361,11)	none	KILL	(361, 19)
+CW(361,12)	none	KILL	(361, 19)
+CW(361,13)	none	KILL	(361, 19)
+CW(361,14)	none	KILL	(361, 19)
+CW(361,15)	none	KILL	(361, 19)
+CW(361,16)	none	KILL	(361, 19)
+CW(361,17)	none	KILL	(361, 19)
+CW(361,18)	none	KILL	(361, 19)
+CW(363,8)	none	KILL	(363, 33)
+CW(363,10)	none	KILL	(363, 33)
+CW(363,13)	none	KILL	(121, 11)
+CW(363,14)	none	KILL	(121, 11)
+CW(363,16)	none	KILL	(121, 11)
+CW(363,17)	none	KILL	(121, 11)
+CW(363,19)	none	KILL	(121, 11)
+#at 7000
+CW(369,14)	none	KILL	(369, 123)
+CW(369,16)	none	KILL	(369, 123)
+#at 7100
+CW(375,8)	none	KILL	(125, 5)
+CW(375,9)	none	KILL	(125, 5)
+CW(375,11)	none	KILL	(125, 5)
+CW(375,12)	none	KILL	(125, 5)
+CW(375,13)	none	KILL	(125, 5)
+CW(375,14)	none	KILL	(375, 75)
+CW(375,16)	none	KILL	(125, 5)
+CW(375,17)	none	KILL	(125, 5)
+CW(375,18)	none	KILL	(125, 5)
+CW(375,19)	none	KILL	(125, 5)
+#at 7200
+CW(384,11)	none	KILL	(384, 24)
+CW(384,15)	none	KILL	(128, 8)
+#at 7300
+CW(387,16)	none	KILL	(387, 129)
+CW(392,13)	none	KILL	(392, 56)
+CW(392,15)	none	KILL	(392, 56)
+CW(392,17)	none	KILL	(196, 28)
+#at 7400
+CW(400,17)	none	KILL	(400, 80)
+#at 7500
+CW(400,19)	none	KILL	(400, 40)
+CW(405,7)	none	KILL	(405, 15)
+CW(405,8)	none	KILL	(405, 15)
+CW(405,11)	none	KILL	(81, 3)
+CW(405,13)	none	KILL	(81, 3)
+CW(405,14)	none	KILL	(81, 3)
+CW(405,16)	none	KILL	(81, 3)
+CW(405,17)	none	KILL	(405, 45)
+#at 7600
+#at 7700
+#at 7800
+CW(423,16)	none	KILL	(423, 141)
+CW(425,11)	none	KILL	(425, 85)
+CW(425,12)	none	KILL	(425, 85)
+CW(425,13)	none	KILL	(425, 85)
+CW(425,16)	none	KILL	(425, 85)
+CW(425,18)	none	KILL	(425, 85)
+CW(425,19)	none	KILL	(425, 85)
+#at 7900
+CW(432,11)	none	KILL	(432, 24)
+#at 8000
+CW(441,11)	none	KILL	(441, 63)
+CW(441,13)	none	KILL	(441, 21)
+CW(441,16)	none	KILL	(441, 63)
+CW(441,17)	none	KILL	(441, 63)
+#at 8100
+CW(448,15)	none	KILL	(448, 56)
+CW(448,19)	none	KILL	(448, 56)
+CW(450,13)	none	KILL	(225, 15)
+CW(450,19)	none	KILL	(225, 45)
+#at 8200
+#at 8300
+CW(459,10)	none	KILL	(459, 51)
+CW(459,11)	none	KILL	(459, 51)
+CW(459,13)	none	KILL	(459, 51)
+CW(459,14)	none	KILL	(459, 51)
+CW(459,16)	none	KILL	(459, 51)
+#at 8400
+#at 8500
+CW(475,12)	none	KILL	(475, 95)
+CW(475,13)	none	KILL	(475, 95)
+CW(475,16)	none	KILL	(475, 95)
+CW(475,17)	none	KILL	(475, 95)
+CW(475,18)	none	KILL	(475, 95)
+CW(477,16)	none	KILL	(477, 159)
+#at 8600
+CW(484,13)	none	KILL	(484, 44)
+CW(484,14)	none	KILL	(121, 11)
+CW(484,16)	none	KILL	(121, 11)
+CW(484,17)	none	KILL	(121, 11)
+CW(484,19)	none	KILL	(121, 11)
+CW(486,5)	none	KILL	(243, 3)
+CW(486,7)	none	KILL	(243, 3)
+CW(486,8)	none	KILL	(243, 3)
+CW(486,10)	none	KILL	(243, 3)
+CW(486,11)	none	KILL	(243, 3)
+CW(486,13)	none	KILL	(81, 3)
+CW(486,14)	none	KILL	(81, 3)
+CW(486,16)	none	KILL	(81, 3)
+CW(486,17)	none	KILL	(243, 9)
+#at 8700
+CW(490,17)	none	KILL	(245, 35)
+CW(490,18)	none	KILL	(245, 35)
+#at 8800
+CW(500,9)	none	KILL	(500, 20)
+CW(500,11)	none	KILL	(125, 5)
+CW(500,12)	none	KILL	(125, 5)
+CW(500,13)	none	KILL	(125, 5)
+CW(500,16)	none	KILL	(125, 5)
+CW(500,17)	none	KILL	(125, 5)
+CW(500,18)	none	KILL	(125, 5)
+CW(500,19)	none	KILL	(125, 5)
+#at 8900
+CW(507,8)	none	KILL	(507, 39)
+CW(507,10)	none	KILL	(507, 39)
+CW(507,11)	none	KILL	(507, 39)
+CW(507,12)	none	KILL	(169, 13)
+CW(507,14)	none	KILL	(169, 13)
+CW(507,15)	none	KILL	(169, 13)
+CW(507,16)	none	KILL	(169, 13)
+CW(507,17)	none	KILL	(169, 13)
+CW(507,18)	none	KILL	(169, 13)
+#at 9000
+CW(512,5)	none	KILL	(512, 4)
+CW(512,7)	none	KILL	(512, 16)
+CW(512,9)	none	KILL	(256, 8)
+CW(512,11)	none	KILL	(256, 8)
+CW(512,13)	none	KILL	(128, 4)
+CW(512,15)	none	KILL	(256, 8)
+CW(512,19)	none	KILL	(128, 8)
+#at 9100
+#at 9200
+CW(525,16)	none	KILL	(525, 105)
+CW(525,17)	none	KILL	(525, 105)
+CW(525,19)	none	KILL	(525, 105)
+CW(529,5)	none	KILL	(529, 23)
+CW(529,6)	none	KILL	(529, 23)
+CW(529,7)	none	KILL	(529, 23)
+CW(529,8)	none	KILL	(529, 23)
+CW(529,9)	none	KILL	(529, 23)
+CW(529,10)	none	KILL	(529, 23)
+CW(529,11)	none	KILL	(529, 23)
+CW(529,12)	none	KILL	(529, 23)
+CW(529,13)	none	KILL	(529, 23)
+CW(529,14)	none	KILL	(529, 23)
+CW(529,15)	none	KILL	(529, 23)
+CW(529,16)	none	KILL	(529, 23)
+CW(529,17)	none	KILL	(529, 23)
+CW(529,18)	none	KILL	(529, 23)
+CW(529,19)	none	KILL	(529, 23)
+#at 9300
+#at 9400
+CW(539,10)	none	KILL	(539, 77)
+CW(539,12)	none	KILL	(539, 77)
+CW(539,13)	none	KILL	(539, 77)
+CW(539,15)	none	KILL	(539, 77)
+CW(539,16)	none	KILL	(539, 77)
+CW(539,17)	none	KILL	(539, 77)
+CW(539,18)	none	KILL	(539, 77)
+#at 9500
+#at 9600
+#at 9700
+CW(567,11)	none	KILL	(567, 63)
+CW(567,13)	none	KILL	(567, 21)
+CW(567,16)	none	KILL	(81, 3)
+#at 9800
+CW(575,13)	none	KILL	(575, 115)
+CW(575,16)	none	KILL	(575, 115)
+CW(575,17)	none	KILL	(575, 115)
+CW(575,18)	none	KILL	(575, 115)
+CW(575,19)	none	KILL	(575, 115)
+#at 9900
+CW(578,9)	none	KILL	(289, 17)
+CW(578,10)	none	KILL	(289, 17)
+CW(578,11)	none	KILL	(289, 17)
+CW(578,12)	none	KILL	(289, 17)
+CW(578,13)	none	KILL	(289, 17)
+CW(578,14)	none	KILL	(289, 17)
+CW(578,15)	none	KILL	(289, 17)
+CW(578,16)	none	KILL	(289, 17)
+CW(578,18)	none	KILL	(289, 17)
+CW(578,19)	none	KILL	(289, 17)
+#at 10000
+#at 10100
+CW(594,16)	none	KILL	(297, 33)
+#at 10200
+#at 10300
+CW(605,13)	none	KILL	(605, 55)
+CW(605,14)	none	KILL	(605, 55)
+CW(605,16)	none	KILL	(605, 55)
+CW(605,17)	none	KILL	(605, 55)
+CW(605,19)	none	KILL	(121, 11)
+#at 10400
+#at 10500
+CW(621,11)	none	KILL	(621, 69)
+CW(621,13)	none	KILL	(621, 69)
+CW(621,14)	none	KILL	(621, 69)
+CW(621,16)	none	KILL	(621, 69)
+CW(621,19)	none	KILL	(621, 207)
+CW(625,3)	none	KILL	(625, 5)
+CW(625,4)	none	KILL	(625, 5)
+CW(625,6)	none	KILL	(625, 5)
+CW(625,7)	none	KILL	(625, 25)
+CW(625,8)	none	KILL	(625, 5)
+CW(625,9)	none	KILL	(625, 5)
+CW(625,11)	none	KILL	(625, 5)
+CW(625,12)	none	KILL	(625, 5)
+CW(625,13)	none	KILL	(125, 5)
+CW(625,14)	none	KILL	(625, 25)
+CW(625,16)	none	KILL	(125, 5)
+CW(625,17)	none	KILL	(125, 5)
+CW(625,18)	none	KILL	(125, 5)
+CW(625,19)	none	KILL	(125, 5)
+#at 10600
+#at 10700
+CW(637,11)	none	KILL	(637, 91)
+CW(637,12)	none	KILL	(637, 91)
+CW(637,15)	none	KILL	(637, 91)
+CW(637,16)	none	KILL	(637, 91)
+CW(637,17)	none	KILL	(637, 91)
+CW(637,18)	none	KILL	(637, 91)
+CW(640,19)	none	KILL	(640, 40)
+#at 10800
+CW(648,11)	none	KILL	(648, 24)
+CW(648,13)	none	KILL	(324, 12)
+CW(648,17)	none	KILL	(648, 72)
+CW(648,19)	none	KILL	(324, 18)
+#at 10900
+CW(650,19)	none	KILL	(325, 65)
+#at 11000
+#at 11100
+#at 11200
+CW(675,8)	none	KILL	(675, 15)
+CW(675,11)	none	KILL	(675, 15)
+CW(675,13)	none	KILL	(675, 15)
+CW(675,14)	none	KILL	(675, 75)
+CW(675,16)	none	KILL	(225, 15)
+CW(675,17)	none	KILL	(675, 45)
+CW(675,19)	none	KILL	(675, 45)
+CW(676,9)	none	KILL	(676, 26)
+CW(676,11)	none	KILL	(676, 52)
+CW(676,15)	none	KILL	(676, 52)
+CW(676,16)	none	KILL	(169, 13)
+CW(676,17)	none	KILL	(169, 13)
+CW(676,18)	none	KILL	(169, 13)
+#at 11300
+CW(686,6)	none	KILL	(343, 7)
+CW(686,9)	none	KILL	(343, 7)
+CW(686,10)	none	KILL	(343, 7)
+CW(686,11)	none	KILL	(343, 7)
+CW(686,12)	none	KILL	(343, 7)
+CW(686,13)	none	KILL	(343, 7)
+CW(686,15)	none	KILL	(343, 7)
+CW(686,17)	none	KILL	(343, 7)
+CW(686,18)	none	KILL	(343, 7)
+#at 11400
+#at 11500
+#at 11600
+CW(704,15)	none	KILL	(704, 88)
+CW(704,19)	none	KILL	(704, 88)
+#at 11700
+#at 11800
+CW(722,9)	none	KILL	(361, 19)
+CW(722,10)	none	KILL	(361, 19)
+CW(722,11)	none	KILL	(361, 19)
+CW(722,12)	none	KILL	(361, 19)
+CW(722,13)	none	KILL	(361, 19)
+CW(722,14)	none	KILL	(361, 19)
+CW(722,15)	none	KILL	(361, 19)
+CW(722,16)	none	KILL	(361, 19)
+CW(722,17)	none	KILL	(361, 19)
+CW(722,18)	none	KILL	(361, 19)
+#at 11900
+CW(725,16)	none	KILL	(725, 145)
+CW(725,17)	none	KILL	(725, 145)
+CW(725,18)	none	KILL	(725, 145)
+CW(725,19)	none	KILL	(725, 145)
+CW(726,16)	none	KILL	(363, 33)
+CW(726,17)	none	KILL	(363, 33)
+CW(726,19)	none	KILL	(363, 33)
+CW(729,4)	none	KILL	(729, 3)
+CW(729,5)	none	KILL	(729, 3)
+CW(729,7)	none	KILL	(243, 3)
+CW(729,8)	none	KILL	(243, 3)
+CW(729,10)	none	KILL	(243, 3)
+CW(729,11)	none	KILL	(243, 3)
+CW(729,13)	none	KILL	(243, 3)
+CW(729,14)	none	KILL	(243, 3)
+CW(729,16)	none	KILL	(243, 3)
+CW(729,17)	none	KILL	(243, 9)
+CW(729,19)	none	KILL	(243, 9)
+#at 12000
+CW(735,16)	none	KILL	(735, 105)
+CW(735,17)	none	KILL	(735, 105)
+#at 12100
+#at 12200
+CW(750,13)	none	KILL	(375, 15)
+CW(750,16)	none	KILL	(125, 5)
+CW(750,17)	none	KILL	(125, 5)
+CW(750,18)	none	KILL	(125, 5)
+CW(750,19)	none	KILL	(125, 5)
+#at 12300
+#at 12400
+CW(768,11)	none	KILL	(768, 24)
+CW(768,15)	none	KILL	(256, 8)
+CW(768,17)	none	KILL	(256, 16)
+#at 12500
+#at 12600
+CW(783,13)	none	KILL	(783, 87)
+CW(783,14)	none	KILL	(783, 87)
+CW(783,16)	none	KILL	(783, 87)
+CW(784,13)	none	KILL	(784, 56)
+CW(784,15)	none	KILL	(784, 56)
+CW(784,17)	none	KILL	(784, 112)
+#at 12700
+#at 12800
+#at 12900
+CW(800,19)	none	KILL	(800, 40)
+#at 13000
+CW(810,11)	none	KILL	(405, 15)
+CW(810,14)	none	KILL	(405, 15)
+CW(810,16)	none	KILL	(405, 15)
+#at 13100
+#at 13200
+#at 13300
+CW(833,15)	none	KILL	(833, 119)
+CW(833,16)	none	KILL	(833, 119)
+CW(833,18)	none	KILL	(833, 119)
+#at 13400
+CW(837,16)	none	KILL	(837, 93)
+CW(841,6)	none	KILL	(841, 29)
+CW(841,7)	none	KILL	(841, 29)
+CW(841,8)	none	KILL	(841, 29)
+CW(841,9)	none	KILL	(841, 29)
+CW(841,10)	none	KILL	(841, 29)
+CW(841,11)	none	KILL	(841, 29)
+CW(841,12)	none	KILL	(841, 29)
+CW(841,13)	none	KILL	(841, 29)
+CW(841,14)	none	KILL	(841, 29)
+CW(841,15)	none	KILL	(841, 29)
+CW(841,16)	none	KILL	(841, 29)
+CW(841,17)	none	KILL	(841, 29)
+CW(841,18)	none	KILL	(841, 29)
+CW(841,19)	none	KILL	(841, 29)
+#at 13500
+CW(845,11)	none	KILL	(845, 65)
+CW(845,12)	none	KILL	(845, 65)
+CW(845,14)	none	KILL	(845, 65)
+CW(845,16)	none	KILL	(845, 65)
+CW(845,17)	none	KILL	(845, 65)
+CW(845,18)	none	KILL	(845, 65)
+CW(847,10)	none	KILL	(847, 77)
+CW(847,13)	none	KILL	(847, 77)
+CW(847,16)	none	KILL	(847, 77)
+CW(847,17)	none	KILL	(847, 77)
+CW(847,19)	none	KILL	(847, 77)
+#at 13600
+#at 13700
+CW(864,11)	none	KILL	(864, 24)
+#at 13800
+CW(867,10)	none	KILL	(867, 51)
+CW(867,11)	none	KILL	(867, 51)
+CW(867,13)	none	KILL	(289, 17)
+CW(867,14)	none	KILL	(289, 17)
+CW(867,15)	none	KILL	(289, 17)
+CW(867,16)	none	KILL	(289, 17)
+CW(867,18)	none	KILL	(289, 17)
+CW(867,19)	none	KILL	(289, 17)
+#at 13900
+CW(875,8)	none	KILL	(875, 35)
+CW(875,9)	none	KILL	(875, 35)
+CW(875,11)	none	KILL	(875, 35)
+CW(875,12)	none	KILL	(875, 35)
+CW(875,13)	none	KILL	(875, 35)
+CW(875,16)	none	KILL	(875, 35)
+CW(875,17)	none	KILL	(875, 35)
+CW(875,18)	none	KILL	(125, 5)
+CW(875,19)	none	KILL	(125, 5)
+#at 14000
+CW(882,13)	none	KILL	(441, 21)
+#at 14100
+CW(891,8)	none	KILL	(891, 33)
+CW(891,10)	none	KILL	(891, 33)
+CW(891,13)	none	KILL	(891, 33)
+CW(891,14)	none	KILL	(891, 33)
+CW(891,16)	none	KILL	(891, 33)
+CW(891,17)	none	KILL	(891, 99)
+CW(896,15)	none	KILL	(896, 56)
+CW(896,19)	none	KILL	(896, 56)
+#at 14200
+#at 14300
+#at 14400
+#at 14500
+CW(925,16)	none	KILL	(925, 185)
+CW(925,17)	none	KILL	(925, 185)
+CW(925,18)	none	KILL	(925, 185)
+CW(925,19)	none	KILL	(925, 185)
+#at 14600
+CW(931,13)	none	KILL	(931, 133)
+CW(931,15)	none	KILL	(931, 133)
+CW(931,16)	none	KILL	(931, 133)
+CW(931,17)	none	KILL	(931, 133)
+CW(931,18)	none	KILL	(931, 133)
+#at 14700
+#at 14800
+#at 14900
+#at 15000
+CW(961,6)	none	KILL	(961, 31)
+CW(961,7)	none	KILL	(961, 31)
+CW(961,8)	none	KILL	(961, 31)
+CW(961,9)	none	KILL	(961, 31)
+CW(961,10)	none	KILL	(961, 31)
+CW(961,11)	none	KILL	(961, 31)
+CW(961,12)	none	KILL	(961, 31)
+CW(961,13)	none	KILL	(961, 31)
+CW(961,14)	none	KILL	(961, 31)
+CW(961,15)	none	KILL	(961, 31)
+CW(961,16)	none	KILL	(961, 31)
+CW(961,17)	none	KILL	(961, 31)
+CW(961,18)	none	KILL	(961, 31)
+CW(961,19)	none	KILL	(961, 31)
+#at 15100
+CW(968,17)	none	KILL	(968, 88)
+CW(968,19)	none	KILL	(968, 88)
+CW(972,7)	none	KILL	(972, 6)
+CW(972,10)	none	KILL	(243, 3)
+CW(972,11)	none	KILL	(243, 3)
+CW(972,13)	none	KILL	(243, 3)
+CW(972,14)	none	KILL	(243, 3)
+CW(972,16)	none	KILL	(243, 3)
+CW(972,17)	none	KILL	(243, 9)
+#at 15200
+#at 15300
+#at 15400
+#at 15500
+CW(1000,13)	none	KILL	(1000, 40)
+CW(1000,17)	none	KILL	(500, 20)
+CW(1000,19)	none	KILL	(500, 20)
+#done 2

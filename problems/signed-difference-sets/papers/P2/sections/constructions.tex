@@ -1,0 +1,378 @@
+\section{Constructions}\label{sec:family8}
+
+This section constructs signed difference sets. The transfer theorem (Theorem~\ref{thm:transfer}), a signed form of
+Davis and Jedwab's covering extended building sets~\cite{davis-jedwab}, carries a signed difference set from one group
+to others with the same subgroup and quotient. Relative difference sets give signed difference sets
+(Theorems~\ref{thm:rdsminus} and~\ref{thm:rdscomb}), doubling is the converse of halving
+(Theorem~\ref{thm:doubling}), and a skew Hadamard difference set minus a partial difference set is a signed
+difference set (Proposition~\ref{prop:skewpds}). The sets obtained in the cases of Gordon's table are listed in
+Section~\ref{sec:setsfound}.
+
+\subsection{Transfer}\label{sec:transfer}
+
+\begin{definition}\label{def:crossconstant}
+Let $N$ be a subgroup of $G$ and $D\in\mathbb{Z}[G]$ with coefficients in $\{0,\pm1\}$. Then $D$ is
+\emph{cross-constant} over $N$ if for all $x,y\in G$ with $y-x\notin N$ the sum
+\[
+  \sum_{a\in N}D(x+a)\,D(y+a+m)
+\]
+does not depend on $m\in N$.
+\end{definition}
+
+We write $\sigma(x) = \sum_{a\in N}D(x+a)$ for the coset sums of $D$ over $N$. If $D$ is cross-constant over $N$, the
+autocorrelation of $D$ outside $N$ depends only on $\sigma$, and the pieces of $D$ on the cosets of $N$ can be moved
+to the cosets of a copy of $N$ in another group.
+
+\begin{theorem}[transfer]\label{thm:transfer} % F17
+Let $G$ and $H$ be finite abelian groups, $N$ a subgroup of $G$, and $D\in\mathbb{Z}[G]$ an element with coefficients
+in $\{0,\pm1\}$ that is cross-constant over $N$, with coset sums $\sigma$.
+\begin{enumerate}
+\item[(a)] If $\tau\colon G\to G$ satisfies $\tau(x+a) = \tau(x)+a$ and $\tau(x)-x\notin N$ for all $x\in G$ and
+  $a\in N$, then
+  \[
+    |N|^2\sum_{x\in G}D(x)\,D(\tau x) = \sum_{x\in G}\sigma(x)\,\sigma(\tau x).
+  \]
+\item[(b)] Let $D$ have $k$ nonzero coefficients and $\sum_xD(x)D(x+m) = \lambda$ for every $m\in N\setminus\{0\}$.
+  Let $\beta\colon G\to H$ be a bijection and $\varphi\colon N\to H$ a map with $\beta(x+m) = \beta(x)+\varphi(m)$ for
+  all $x\in G$ and $m\in N$. If
+  \[
+    \sum_{u\in H}\sigma(\beta^{-1}u)\,\sigma(\beta^{-1}(u+h)) = \lambda|N|^2\qquad\text{for every }h\in H\setminus\varphi(N),
+  \]
+  then $\sum_xD(x)[\beta x]$ is a signed difference set in $H$ with parameters $(|H|,k,\lambda)$.
+\item[(c)] If $D$ is a signed difference set with parameters $(v,k,\lambda)$ and $H$ has a subgroup $N'\cong N$ with
+  $H/N'\cong G/N$, then $H$ has a signed difference set with parameters $(v,k,\lambda)$.
+\item[(d)] If $D$ is a signed difference set with parameters $(v,k,\lambda)$, $|H| = v$, $H$ has a subgroup
+  $N'\cong N$, and $\sigma$ takes one value on all cosets of $N$ but one, then $H$ has a signed difference set with
+  parameters $(v,k,\lambda)$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(a) Replacing $x$ by $x+a$ and summing over $a\in N$ gives
+$|N|\sum_xD(x)D(\tau x) = \sum_x\sum_{a\in N}D(x+a)D(\tau x+a)$. As $\tau x-x\notin N$, the inner sum does not change
+when $\tau x$ is replaced by $\tau x+m$ with $m\in N$. Taking the mean over $m$,
+\[
+  |N|\sum_{a\in N}D(x+a)\,D(\tau x+a) = \sum_{a\in N}D(x+a)\sum_{m\in N}D(\tau x+a+m) = \sigma(x)\,\sigma(\tau x).
+\]
+
+(b) The element $\sum_xD(x)[\beta x]$ has $k$ nonzero coefficients, and its autocorrelation at $h\neq0$ is
+$\sum_xD(x)D(\tau x)$ with $\tau x = \beta^{-1}(\beta x+h)$. If $h = \varphi(m)$ with $m\in N$, then $\tau x = x+m$,
+and $m\neq0$ because $\varphi(0) = 0$; so the sum is $\lambda$. Otherwise $\tau(x+a) = \tau(x)+a$ for $a\in N$, and
+$\tau x-x\notin N$, since $\tau x = x+m$ would give $h = \varphi(m)$. Then the sum is $\lambda$ by~(a) and the
+hypothesis.
+
+(c), (d) Choose a representative in every coset of $N$ and of $N'$, an isomorphism $\varphi\colon N\to N'$ and a
+bijection $e\colon G/N\to H/N'$, in~(c) the given isomorphism. Let $\beta$ send $r+a$, for a representative $r$ and
+$a\in N$, to the representative of $e(r+N)$ plus $\varphi(a)$. This is a bijection as in~(b), and
+$\sigma\circ\beta^{-1}$ is $\sigma$, as a function on $G/N$, carried to $H/N'$ by $e$. In~(c) its autocorrelation at
+$h\notin N'$ is that of $\sigma$ at some $g\notin N$, which is $\lambda|N|^2$ by~(a) with $\tau x = x+g$. For~(d),
+a function on a group $K$ that is $b$ off one coset of a subgroup $M$ and $b+d$ on it has the autocorrelation
+\[
+  b^2|K|+2bd\,|M|
+\]
+at every shift outside $M$. This value is the same for $\sigma$ on $G$ and for the carried function on $H$, and on
+$G$ it is $\lambda|N|^2$ by~(a).
+\end{proof}
+
+\begin{corollary}[size of the subgroup]\label{cor:transferbound}
+Let $D$ be a signed difference set in $G$ that is cross-constant over a subgroup $N\neq\{0\}$. Then $n\le|N|^2$.
+\end{corollary}
+
+\begin{proof}
+Choose representatives $x_t$ of the cosets of $N$, and let $A_t = \sum_{a\in N}D(x_t+a)[a]\in\mathbb{Z}[N]$ be the
+piece of $D$ on $x_t+N$, moved to $N$. Cross-constancy says that $A_uA_t^{(-1)}$ is a multiple of $N$ for $t\neq u$,
+so
+\begin{equation}\label{eq:pieces}
+  \psi(A_u)\,\overline{\psi(A_t)} = 0\qquad\text{for } t\neq u \text{ and every nontrivial character } \psi \text{ of } N ;
+\end{equation}
+that is, $\psi$ is nonzero on at most one piece (cf.~\cite[Lemma~4.2]{hagita-schmidt}). Let $\chi$ be a character of
+$G$ whose restriction $\psi$ to $N$ is nontrivial. Then $\chi(D) = \sum_t\chi(x_t)\,\psi(A_t)$ has at most one nonzero
+term, and $n = |\chi(D)|^2\le|N|^2$.
+\end{proof}
+
+By Fourier inversion on $N$, condition~\eqref{eq:pieces} is equivalent to cross-constancy. Davis and Jedwab's covering
+extended building sets~\cite[pp.~22--23]{davis-jedwab} are families of subsets of $N$ with sizes $a,\dots,a,a\pm m$
+such that every nontrivial character of $N$ is nonzero on exactly one of them, with absolute value $m$. They give a
+difference set with $n = m^2$ in every group that contains $N$ with the number of subsets as
+index~\cite[Thm.~2.4]{davis-jedwab}; part~(d) is the signed form of this theorem. There $m$ divides
+$|N|$~\cite[p.~24]{davis-jedwab}, which contains Corollary~\ref{cor:transferbound} for these difference sets. For
+index $2$, Dillon~\cite[\S4]{dillon85} carries a difference set from the generalized dihedral extension of an abelian
+group to every abelian group that contains it with index $2$. Hagita and Schmidt~\cite[Thms.~4.5,
+4.6]{hagita-schmidt} carry difference sets, relative difference sets and group invariant weighing matrices along
+explicit bijections $\mathbb{Z}_{p^m}\times T\to P\times T$ under a condition on the field of the character values;
+in~(b) the bijection is arbitrary and the condition is cross-constancy.
+
+\begin{example}\label{ex:twins} % Z110
+There are signed difference sets with parameters $(243,121,40)$ in $\mathbb{Z}_9\times\mathbb{Z}_{27}$ and in
+$\mathbb{Z}_3\times\mathbb{Z}_9^2$. Let $N = \mathbb{Z}_9^2$. A computer search (Appendix~\ref{app:searches}) finds
+$A_0,A_1,A_2\in\mathbb{Z}[N]$ with coefficients in $\{0,\pm1\}$ and coefficient sums $36$, $36$ and $27$ such that
+every nontrivial character of $N$ is nonzero on exactly one of them, with absolute value $9$. The elements given by
+$D(a,3b+t) = A_t(a,b)$ in $\mathbb{Z}_9\times\mathbb{Z}_{27}$ and by $D(t,a,b) = A_t(a,b)$ in
+$\mathbb{Z}_3\times\mathbb{Z}_9^2$, for $t\in\{0,1,2\}$, are signed difference sets. Each is cross-constant over a
+copy of $N$ with coset sums $36$, $36$, $27$, so each is the transfer of the other by
+Theorem~\ref{thm:transfer}(d); these are the two groups of order $243$ with a subgroup $\mathbb{Z}_9^2$. In the same
+way three pieces on $\mathbb{Z}_3^2\times\mathbb{Z}_9$ give a set in $\mathbb{Z}_3^2\times\mathbb{Z}_{27}$, and three
+pieces on $\mathbb{Z}_3^4$ give one in $\mathbb{Z}_3^3\times\mathbb{Z}_9$; for the last the characters of
+$\mathbb{Z}_3^4$ are divided among the pieces along a partition of $\mathrm{PG}(3,3)$ into four
+ovoids~\cite[Thm.~3 and \S5]{ebert85}. With Example~\ref{ex:skewpds} these parameters are decided in all seven groups
+of order $243$: $\mathbb{Z}_3\times\mathbb{Z}_{81}$ and $\mathbb{Z}_{243}$ have no such set
+(Corollary~\ref{thm:ma}).
+\end{example}
+
+\subsection{Partial and relative difference sets}\label{sec:pdsrds}
+
+Besides the sets from spreads of~\cite[Thm.~5.3]{he-wu}, Result~\ref{thm:pds} applies to partial difference sets
+of~\cite{calderbank-kantor,ma94,malandro-smith} (Section~\ref{sec:setsfound}) and to an infinite family. A partial
+difference set of negative Latin square type has parameters
+$(u^2,\ r(u+1),\ -u+r^2+3r,\ r^2+r)$~\cite{polhill09}, so $\lambda_P-\mu_P = 2r-u$, which is $2$ for $r = u/2+1$.
+
+\begin{corollaryd}[an infinite family]\label{rem:nl} % C12
+For every $m\ge3$ the group $\mathbb{Z}_2^{2m}$ has a signed difference set with parameters
+\[
+  \bigl(2^{2m},\ (2^m+1)\,r+1,\ r(r+1)\bigr),\qquad r = 2^{m-1}+1 .
+\]
+\end{corollaryd}
+
+\begin{proof}
+A partial difference set of negative Latin square type with $u = 2^m$ and $r = u/2+1$ exists in
+$\mathbb{Z}_2^{2m}$: for $m = 3$ and $m = 4$ by Calderbank and Kantor~\cite{calderbank-kantor}, and for $m\ge5$ by
+Polhill~\cite[Thm.~5.2, Cor.~6.1 and the unions on p.~276]{polhill09}, who also obtains it in
+$\mathbb{Z}_4^2\times\mathbb{Z}_2^{2m-4}$. Apply Result~\ref{thm:pds}.
+\end{proof}
+
+For $m = 3$ a set with these parameters, $(64,46,30)$, is in~\cite[Thm.~2.4]{gokanakonda}.
+
+A \emph{relative difference set} in $G$ relative to a subgroup $N$, with parameter $\lambda$, is a subset $R$ of $G$
+with
+\[
+  RR^{(-1)} = |R|+\lambda(G-N) ,
+\]
+see~\cite[\S1.1]{pott}. In the rest of this subsection $n$ denotes the order of $N$. We call $R$ \emph{affine} if
+$|R| = q$ and $|G| = n(q+1)$, so that $q = n\lambda+1$ if $q>0$, and \emph{semiregular} if $|R| = n^2$, $|G| = n^3$
+and $\lambda = n$. No two elements of $R$ lie in the same coset of $N$. So an affine $R$ with $R\cap N = \emptyset$
+meets each of the $q$ other cosets once, and $RN = G-N$. Since $N^2 = nN$, this gives for all integers $b$ and $c$
+\begin{equation}\label{eq:rdscomb}
+  (bR+cN)(bR+cN)^{(-1)} = b^2q+(b^2\lambda+2bc)(G-N)+c^2n\,N .
+\end{equation}
+
+\begin{theorem}[$R-N$ for an affine relative difference set]\label{thm:rdsminus} % C18
+Let $R$ be an affine relative difference set in $G$ relative to $N$, with $n\ge2$, $q>0$ and $R\cap N = \emptyset$.
+Then $R-N$ is a signed difference set if and only if $q = (n+1)^2$, and then its parameters are
+$\bigl(n((n+1)^2+1),\ (n+1)^2+n,\ n\bigr)$.
+\end{theorem}
+
+\begin{proof}
+The coefficients of $R-N$ lie in $\{0,\pm1\}$ because $R\cap N = \emptyset$. By~\eqref{eq:rdscomb} with $b = 1$ and
+$c = -1$,
+\[
+  (R-N)(R-N)^{(-1)} = q+(\lambda-2)(G-N)+n\,N .
+\]
+As $N\neq\{0\}$ and $N\neq G$, the right side has the form~\eqref{eq:sds} exactly if $\lambda-2 = n$, that is, if
+$q = n(n+2)+1 = (n+1)^2$. Then it is $q+nG$.
+\end{proof}
+
+For a prime power $Q$, the elements of trace $1$ in $\mathrm{GF}(Q^2)^\times$ form a cyclic relative difference set
+with $Q$ elements, forbidden subgroup of order $Q-1$ and $\lambda = 1$, due to Bose~\cite[Thm.~2.2.12]{pott}, and its
+image in a quotient by a subgroup of the forbidden subgroup is again a relative difference
+set~\cite[Lemma~1.1.12]{pott}. For $Q = (n+1)^2$ with $n\ge2$ a translate of such an image satisfies the hypotheses
+of Theorem~\ref{thm:rdsminus}, so the cyclic group of order $n((n+1)^2+1)$ has a signed difference set with the
+parameters of the theorem whenever $n+1$ is a prime power (not formalized; the sets of the cases below are checked
+formally). For $n = 6$ these are the parameters $(300,55,6)$
+(Section~\ref{sec:setsfound}), and for $n = 2,3,4$ those of three of Gordon's sporadic sets, $(20,11,2)$, $(51,19,3)$
+and $(104,29,4)$~\cite[Table~1]{gordon}.
+
+\begin{theorem}[further combinations of $R$, $N$ and $G$]\label{thm:rdscomb} % C30
+Let $R$ be a relative difference set in $G$ relative to $N$.
+\begin{enumerate}
+\item[(a)] If $R$ is semiregular with $R\cap N = \{0\}$, then $R-N$ is a signed difference set with parameters
+  $(n^3,\ n^2+n-2,\ n-2)$, and $G-R-N$ is one with parameters $(n^3,\ n^3-n^2-n+2,\ n^3-2n^2-n+2)$.
+\item[(b)] If $R$ is affine with $R\cap N = \emptyset$ and $q>0$, then $G-2R-N$ is a signed difference set with
+  parameters $(n(q+1),\ nq,\ q(n-4))$ when $4q = (n-2)^2$, and $G-R-2N$ is one with parameters
+  $(n(q+1),\ n(q+1)-q,\ n(q+1)-2q)$ when $q = (2n-1)^2$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+The conditions on $R\cap N$ put the coefficients of the four elements in $\{0,\pm1\}$. We show that each satisfies an
+equation of the form~\eqref{eq:sds}, which gives its parameters, using that $GX = |X|\,G$ for every subset $X$ of $G$.
+
+(a) A semiregular $R$ meets each of the $n^2$ cosets of $N$ once, so $RN = G$ and
+\[
+  (R\pm N)(R\pm N)^{(-1)} = n^2+n(G-N)\pm2G+n\,N = n^2+(n\pm2)\,G .
+\]
+The lower sign is the claim for $R-N$, and the upper sign gives
+$(G-R-N)(G-R-N)^{(-1)} = n^2+(n^3-2(n^2+n)+n+2)\,G$.
+
+(b) By~\eqref{eq:rdscomb},
+\[
+  (G-bR-cN)(G-bR-cN)^{(-1)} = b^2q+\bigl(|G|-2bq-2cn+b^2\lambda+2bc\bigr)G+\bigl(c^2n-b^2\lambda-2bc\bigr)N .
+\]
+The coefficient of $N$ vanishes for $(b,c) = (2,1)$ if $n = 4\lambda+4$, and for $(b,c) = (1,2)$ if
+$4n = \lambda+4$. With $q = n\lambda+1$ these conditions are $4q = (n-2)^2$ and $q = (2n-1)^2$, and the coefficient of
+$G$ becomes $q(n-4)$ and $n(q+1)-2q$.
+\end{proof}
+
+At $n = 5$ the set $R-N$ of~(a) has the parameters $(125,28,3)$ of the set of He and Wu~\cite[Thm.~5.6]{he-wu}, and
+$G-R-2N$ at $n = 3$ has those of Gordon's sporadic set $(78,53,28)$~\cite[Table~1]{gordon}. For $n = 2^m$ and the
+relative difference set in $\mathrm{GF}(n)^3$ that belongs to a hyperoval of $\mathrm{PG}(2,n)$, the two sets
+of~(a) are in~\cite[Thms.~2.2 and~2.4]{gokanakonda}.
+
+\subsection{Doubling}\label{sec:doubling}
+
+Theorem~\ref{thm:halving}(b) splits a signed difference set in $\mathbb{Z}_2\times K$ as $(1+[u])Z+(1-[u])T$ with
+$u = (1,0)$. Doubling builds a signed difference set from $Z$ and $T$. It does not need $\lambda = 0$, because the two
+summands annihilate each other: $(1+[u])(1-[u]) = 0$.
+
+\begin{theorem}[doubling]\label{thm:doubling} % I21
+Let $k$ and $\lambda$ be integers and $n = k-\lambda$.
+\begin{enumerate}
+\item[(a)] Let $u\in G$ be an element of order $2$ and $\pi\colon G\to H$ a surjective homomorphism with kernel
+  $\{0,u\}$. Let $Z,T\in\mathbb{Z}[G]$ have coefficients in $\{0,\pm1\}$ such that for every $g\in G$ at most one of
+  $Z(g)$, $Z(g+u)$, $T(g)$, $T(g+u)$ is nonzero. If the contraction $\pi(Z)$ is a signed difference set in $H$ with
+  parameters $(v/2,(k+\lambda)/4,\lambda/2)$ and
+  \[
+    (1-[u])\,TT^{(-1)} = \tfrac n4\,(1-[u]) ,
+  \]
+  then $D = (1+[u])Z+(1-[u])T$ is a signed difference set in $G$ with parameters $(v,k,\lambda)$.
+\item[(b)] Let $Z$ and $T$ be signed difference sets in a finite abelian group $K$ with parameters
+  $(|K|,(k+\lambda)/4,\lambda/2)$ and $(|K|,n/4,0)$ and with disjoint supports. Then
+  \[
+    D(0,y) = Z(y)+T(y),\qquad D(1,y) = Z(y)-T(y)\qquad (y\in K)
+  \]
+  defines a signed difference set in $\mathbb{Z}_2\times K$ with parameters $(2|K|,k,\lambda)$.
+\item[(c)] Let $|K|$ be odd, $4\mid n$, and $2$ self-conjugate modulo $\exp K$. Then $\mathbb{Z}_2\times K$ has a
+  signed difference set with parameters $(2|K|,k,\lambda)$ if and only if $K$ has signed difference sets $Z$ and $T$
+  as in~(b).
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(a) The condition on $Z$ and $T$ puts the coefficients of $D$ in $\{0,\pm1\}$. Since $-u = u$, and
+$(1\pm[u])^2 = 2(1\pm[u])$ and $(1+[u])(1-[u]) = 0$,
+\[
+  DD^{(-1)} = 2(1+[u])\,ZZ^{(-1)}+2(1-[u])\,TT^{(-1)} .
+\]
+For $X\in\mathbb{Z}[G]$ the coefficient of $(1+[u])X$ at $g$ is that of $\pi(X)$ at $\pi(g)$. So
+$\pi(Z)\pi(Z)^{(-1)} = n/4+(\lambda/2)H$ gives
+$(1+[u])ZZ^{(-1)} = (n/4)(1+[u])+(\lambda/2)G$, and
+\[
+  DD^{(-1)} = \tfrac n2(1+[u])+\lambda G+\tfrac n2(1-[u]) = n+\lambda G .
+\]
+
+(b) This is~(a) for $G = \mathbb{Z}_2\times K$, $u = (1,0)$, the projection $\pi$ to $K$, and $Z$ and $T$ as
+elements of $\mathbb{Z}[\{0\}\times K]$: there $\pi(Z) = Z$ and $TT^{(-1)} = n/4$.
+
+(c) One direction is~(b), the other is Theorem~\ref{thm:halving}(b).
+\end{proof}
+
+For $\lambda = 0$, and with $TT^{(-1)} = n/4$ in place of the condition on $(1-[u])TT^{(-1)}$, part~(a) is the
+doubling of weighing matrices of Arasu, Leung, Ma, Nabavi and Ray-Chaudhuri~\cite[Thm.~2.3]{almnr06}, who note that
+it was mentioned by Arasu and Dillon~\cite{arasu-dillon}; see also~\cite[Thm.~4]{akks10}. The weaker condition on
+$T$ matters when $\langle u\rangle$ is not a direct factor of $G$.
+
+\begin{example}\label{ex:doubling}
+There is a signed difference set with parameters $(54,38,2)$ in
+$\mathbb{Z}_3^2\times\mathbb{Z}_6\cong\mathbb{Z}_2\times\mathbb{Z}_3^3$. Write $abc$ for the element $(a,b,c)$ of
+$K = \mathbb{Z}_3^3$. Let $Z$ be $1$ on $000$, $120$, $121$, $210$, $212$, $220$, $221$, $222$ and $-1$ on $122$, $211$,
+and let $T$ be $1$ on $001$, $002$, $010$, $012$, $100$, $110$ and $-1$ on $011$, $020$, $201$. Then $Z$ and $T$ are
+signed difference sets in $K$ with parameters $(27,10,1)$ and $(27,9,0)$ and disjoint supports, and
+Theorem~\ref{thm:doubling}(b) applies.
+\end{example}
+
+Appendix~\ref{app:opensearch} counts the cases not settled here to which part~(c) applies.
+
+\subsection{A skew Hadamard difference set minus a partial difference set}\label{sec:skewpds}
+
+A \emph{skew Hadamard difference set} is a difference set $Q$ in $G$ with $Q\cap Q^{(-1)} = \emptyset$ and
+$Q\cup Q^{(-1)} = G\setminus\{0\}$; we write $\lambda_Q$ for its parameter $\lambda$.
+
+\begin{proposition}[skew Hadamard minus partial]\label{prop:skewpds}
+Let $Q$ be a skew Hadamard difference set in $G$, and $B$ a partial difference set in $G$ with $B = B^{(-1)}$,
+$0\notin B$ and $\lambda_B-\mu_B = -1$. Then $Q-B$ is a signed difference set with parameters
+\[
+  \bigl(v,\ |Q|,\ \lambda_Q+\mu_B-|B|\bigr) .
+\]
+Here $|Q| = (v-1)/2$, and if $v>1$ and $r,s$ are integers with $r+s = -1$ and $rs = \mu_B-|B|$, then
+$4n = v+(r-s)^2$.
+\end{proposition}
+
+\begin{proof}
+The coefficients of $Q-B$ are $1$ on $Q\setminus B$, $-1$ on $B\setminus Q$ and $0$ elsewhere. We have
+$QQ^{(-1)} = (|Q|-\lambda_Q)+\lambda_QG$ and $Q+Q^{(-1)} = G-1$, and $B^2 = (|B|-\mu_B)-B+\mu_BG$ because
+$\lambda_B-\mu_B = -1$. Hence
+\[
+  (Q-B)(Q-B)^{(-1)} = QQ^{(-1)}-B\bigl(Q+Q^{(-1)}\bigr)+B^2 = (|Q|-\lambda_Q+|B|-\mu_B)+(\lambda_Q-|B|+\mu_B)\,G ,
+\]
+and the two coefficients add up to $k = |Q|$. Finally $v = 2|Q|+1 = 4\lambda_Q+3$ for $v>1$, so
+$4n = 4|Q|-4\lambda_Q+4|B|-4\mu_B = v+1-4rs = v+(r-s)^2$.
+\end{proof}
+
+Such $r$ and $s$ are the eigenvalues of $B$ other than $|B|$.
+
+\begin{example}\label{ex:skewpds}
+There is a signed difference set with parameters $(243,121,40)$ in $\mathbb{Z}_3^5$. Let $Q$ be Paley's skew Hadamard
+difference set of $\mathrm{GF}(3^5)$~\cite{paley33}, with $|Q| = 121$ and $\lambda_Q = 60$, and $B$ the partial
+difference set with parameters $(243,22,1,2)$ of Berlekamp, van Lint and Seidel~\cite{bvls73}, with $r,s = 4,-5$.
+Then $Q-B$ has parameters $(243,121,40)$, and $4n = 243+81$.
+\end{example}
+
+\paragraph{Sets from cyclotomy.}
+For a prime power $q\equiv1\pmod 3$, Feng, Momihara and Xiang~\cite[\S4.3 with Lemma~2.5]{fmx} obtain from
+three-valued Gauss periods of $\mathrm{GF}(q^3)$ an element of $\mathbb{Z}[\mathbb{Z}_N]$, $N = (q^2+q+1)/3$, with
+coefficients in $\{0,\pm1\}$, which by their equation~(2.3) is a signed difference set with parameters
+\[
+  \bigl((q^2+q+1)/3,\ (q-1)^2/3+1,\ (q-1)(q-4)/3\bigr) .
+\]
+For $q = 19$ and $q = 25$ these are the parameters $(127,109,90)$ and $(217,193,168)$ of two sets of
+Section~\ref{sec:setsfound}.
+
+Let $p\equiv1\pmod 8$ be a prime, $g$ a primitive root modulo $p$, and $C_i = g^i\langle g^8\rangle$,
+$i\in\mathbb{Z}_8$, the cyclotomic classes of order $8$ in $G = \mathbb{Z}_p$. Lehmer~\cite{lehmer53} determined when
+$C_0$ or $C_0+[0]$ is a difference set. With signs there are two more families and four more sets.
+
+\begin{propositiond}[signed unions of cyclotomic classes of order $8$]\label{prop:lehmer} % C114
+Let $D = \varepsilon[0]+\sum_{i\in\mathbb{Z}_8}\varepsilon_iC_i$ with $\varepsilon,\varepsilon_i\in\{0,\pm1\}$, and
+suppose that $D$ is none of $0$, $\pm[0]$, $\pm G$, $\pm(G-[0])$, $\pm(G-2[0])$ and $\pm\sum_i(-1)^iC_i$. Then $D$
+is a signed difference set in $\mathbb{Z}_p$ if and only if, after replacing $D$ by $-D$, every $C_i$ by $C_{i+j}$
+for some $j$, and $g$ by another primitive root, one of the following holds, with integers $w$, $t$ and $b$.
+\begin{enumerate}
+\item[(a)] $p = 9+64w^2 = 1+8t^2$, and $D$ is $C_0$, $G-C_0$ or $G-2C_0$.
+\item[(b)] $p = 441+64w^2 = 49+8t^2$, and $D$ is $C_0+[0]$, $G-C_0-[0]$ or $G-2C_0-2[0]$.
+\item[(c)] $p = 25+64w^2 = 18b^2+8b+1$, and $D = C_0-C_1-C_3$, with parameters
+  $\bigl(p,\ 3(p-1)/8,\ (p-25)/64\bigr)$.
+\item[(d)] $p = 1225+64w^2 = 18b^2-56b+49$, and $D = C_0-C_1-C_3-[0]$, with parameters
+  $\bigl(p,\ (3p+5)/8,\ (p-9)/64\bigr)$.
+\item[(e)] $p = 73$ and $D = C_0+C_1-C_2+C_4$ or $D = C_0+C_1+C_2-C_3-C_4+C_5-C_7-[0]$, with parameters
+  $(73,36,4)$ and $(73,64,0)$; or $p = 89$ and $D = C_0+C_1-C_3$, with parameters $(89,33,1)$; or $p = 4201$ and
+  $D = C_0+C_1+C_2-C_3-C_5$, with parameters $(4201,2625,65)$.
+\end{enumerate}
+\end{propositiond}
+
+\begin{proof}
+Let $p = 8f+1$, and let $(i,j)$ be the cyclotomic number of order $8$, the number of $z\in C_i$ with $z+1\in C_j$.
+Since $-1\in C_{4f}$,
+\[
+  DD^{(-1)} = k+\sum_{m\in\mathbb{Z}_8}\lambda_mC_m,\qquad
+  \lambda_m = \sum_{i,j}\varepsilon_i\varepsilon_j\,(i-m,\,j-m)+\varepsilon\,(\varepsilon_m+\varepsilon_{m+4f}) ,
+\]
+where $k$ is the number of nonzero coefficients of $D$, and $D$ is a signed difference set if and only if
+$\lambda_0 = \dots = \lambda_7$. By Lehmer's formulas each $64\,(i,j)$ is an integer linear form in $p$, $x$, $y$,
+$a$, $b$ and $1$, where $p = x^2+4y^2 = a^2+2b^2$ and $x\equiv a\equiv1\pmod 4$, in each of four cases, according to
+the parity of $f$ and to whether $2$ is a fourth power modulo $p$; see~\cite[Table~1]{li-momihara} for $f$ even and
+the appendix of~\cite{huczynska-kalayci} for $f$ odd. So for each choice of the signs and each case the condition
+is a system of seven linear equations in $(p,x,y,a,b)$, and it suffices to treat one choice of the signs from each
+orbit of the three operations of the statement. An exact computation (Appendix~\ref{app:searches}) shows that each
+system is inconsistent; or has, with the two quadratic equations, finitely many integer solutions, among which $p$
+is prime only in~(e); or leaves a curve. The systems that leave a curve belong to the excluded elements, force $p$
+to be composite, have no integer solution, by a congruence modulo $64$ or a definite quadratic form, or are those
+of~(a)--(d), where the curve is given by the two stated representations of $p$.
+\end{proof}
+
+Cases (a) and~(b) are Lehmer's~\cite{lehmer53}, with the sets $G-2E$ of a difference set
+$E$~\cite[Prop.~2.1]{gordon}; in all cases $p\equiv9\pmod{16}$ and $2$ is a fourth power modulo $p$. Family~(c)
+contains $p = 89$, $601$ and $87641$, and family~(d) contains $p = 1289$; so there are signed difference sets with
+parameters $(601,225,9)$, $(1289,484,20)$, $(4201,2625,65)$ and $(87641,32865,1369)$, beyond the range of Gordon's
+table. At $p = 89$ the sets of~(c) and~(e) have the same parameters. The primes of each family lie on finitely many
+orbits of solutions of a Pell equation, and we do not know whether any family is infinite. For the prime powers
+$q\equiv1\pmod 8$ with $q\le10^5$ that are not prime, an exhaustive search over the same elements for
+$\mathrm{GF}(q)$ finds further sets only at $q = 25$ and $q = 361$, with parameters $(25,12,1)$ and $(361,316,141)$.

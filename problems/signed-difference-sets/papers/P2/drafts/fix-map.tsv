@@ -1,0 +1,148 @@
+label	old number	kind	file	destination	note
+thm:main	1.1	theorem	introduction	dropped	En1: the counts become prose and the family table of §1
+lem:square	2.1	result	preliminaries	s02	
+lem:translate	2.2	result	preliminaries	s02	
+lem:contraction	2.3	result	preliminaries	s02	
+rem:fold	2.4	remark	preliminaries	s02	En2: Lemma (folding), done
+thm:pds	2.5	result	preliminaries	s02	
+rem:pds	2.6	remark	preliminaries	s02	En2: Result†, done
+tab:carryover	1	table	preliminaries	s01	St4: with the transfer overview (drafts/fix/intro-material.tex)
+thm:parity	3.1	theorem	counting	s03	
+rem:parity	3.2	remark	counting	s03	
+ex:parity	3.3	example	counting	s03	
+thm:complement	3.4	theorem	counting	s03	
+ex:complement	3.5	example	counting	s03	
+thm:turyn	4.1	result	characters	s04	
+prop:box	4.2	proposition	characters	s04	En15: a Lemma
+thm:selfconjvalue	4.3	result	characters	s04	
+rem:selfconjvalue	4.4	remark	characters	dropped	En3: its content becomes the Result as published; thm:selfconjvalue the Corollary
+thm:descent	4.5	result	characters	s04	
+rem:descent	4.6	remark	characters	dropped	En3: its content becomes the Result as published; thm:descent the Corollary
+thm:rigid	4.7	theorem	characters	s04	
+thm:ma	4.8	result	characters	s04	
+rem:ma-general	4.9	remark	characters	dropped	En3: its content becomes the Result as published; thm:ma the Corollary
+prop:maedge	4.10	proposition	characters	s04	
+ex:ma-noncyclic	4.11	example	characters	s04	
+rem:ma-noncyclic	4.12	remark	characters	s04	En10: split into the Example and the open question of §12
+cor:macomb	4.13	result	characters	s04	
+thm:halving	4.14	theorem	characters	s04	
+rem:halving	4.15	remark	characters	dropped	En4: the theorem states the conclusion; the remark goes
+ex:halving	4.16	example	characters	s04	
+cor:mod8	4.17	corollary	characters	s04	
+prop:divided	4.18	proposition	characters	s04	
+thm:smallexp	4.19	theorem	characters	s04	
+rem:smallexp	4.20	remark	characters	dropped	En2: deleted
+thm:sylow	4.21	theorem	characters	s04	
+ex:sylow	4.22	example	characters	s04	
+thm:cube	4.23	theorem	characters	s04	
+ex:cube	4.24	example	characters	s04	
+thm:modq	5.1	result	primeonce	s05	
+thm:wilbrink	5.2	result	primeonce	s05	
+thm:slice	5.3	theorem	primeonce	s05	
+cor:ruleP	5.4	corollary	primeonce	s05	
+ex:ruleP	5.5	example	primeonce	s05	
+cor:ruleW	5.6	corollary	primeonce	s05	
+thm:ruleR	5.7	theorem	primeonce	s05	
+ex:ruleR	5.8	example	primeonce	s05	
+rem:sliceh	5.9	remark	primeonce	dropped	Mt7, En2: out
+thm:fbound	6.1	result	descent	s06	
+thm:unram	6.2	theorem	descent	s06	
+thm:kronecker	6.3	result	descent	s06	
+thm:inertia	6.4	theorem	descent	s06	
+ex:inertia	6.5	example	descent	s06	
+rem:leungschmidt	6.6	remark	descent	s06	En2, En3: a Result† or a sentence
+thm:mcfarland	6.7	result	descent	s02	St3, En3: Corollary of Result res:mcfarland, done
+rem:mcfarland	6.8	remark	descent	dropped	En3: merged into Result res:mcfarland, done
+thm:contracted	6.9	result	descent	s02	St3: Corollary (contractions), done
+thm:exempt	6.10	result	descent	s07	En3: Corollary of the Result as published
+rem:exempt	6.11	remark	descent	dropped	En3: its content becomes the Result as published
+thm:partial	6.12	result	descent	s07	En3: Corollary of the Result as published
+rem:partial	6.13	remark	descent	dropped	En3: its content becomes the Result as published
+ex:fmt	6.14	example	descent	s07	En5, Cv35: a Proposition, the set printed
+ex:smt	6.15	example	descent	s07	En5, Cv35: a Proposition, the set printed
+ex:multconj	6.16	example	descent	s07	En5, Cv35: a Proposition, the set printed
+ex:johnsen	6.17	example	descent	s07	En5, Cv35: a Proposition, the set printed
+prop:johnsensigned	6.18	proposition	descent	s07	
+lem:pointmass	6.19	lemma	descent	s07	
+thm:defectmult	6.20	theorem	descent	s07	
+thm:ramified	6.21	theorem	descent	s07	
+rem:ramified	6.22	remark	descent	s07	
+prop:ruleq	6.23	proposition	descent	s07	En8: no 'rule Q'
+prop:forced	6.24	proposition	descent	s07	
+thm:ils	7.1	result	lines	s08	
+rem:ils	7.2	remark	lines	dropped	En3: its content becomes the Result as published; thm:ils the Corollary
+thm:tomosq	7.3	theorem	lines	s08	
+ex:tomosq	7.4	example	lines	s08	
+thm:lineblocks	7.5	theorem	lines	s08	
+thm:tan	7.6	result	lines	s08	
+rem:tan	7.7	remark	lines	dropped	En3: its content becomes the Result as published; thm:tan the Corollary
+thm:signedam	7.8	theorem	lines	s08	
+rem:arasuma	7.9	remark	lines	s08	
+thm:transfer	8.1	theorem	constructions	s09	
+cor:transferbound	8.2	corollary	constructions	s09	
+ex:twins	8.3	example	constructions	s09	
+ex:pds	8.4	example	constructions	s09	
+rem:nl	8.5	remark	constructions	s09	
+thm:rdsminus	8.6	theorem	constructions	s09	
+thm:rdscomb	8.7	theorem	constructions	s09	
+thm:doubling	8.8	theorem	constructions	s09	
+prop:skewpds	8.9	proposition	constructions	s09	
+ex:skewpds	8.10	example	constructions	s09	
+ex:n49	8.11	example	constructions	s09	
+tab:overlap	2	table	census	s10	
+res:onezero	9.1	result	census	s03	St7, St13: new 3.3 'One zero'
+tab:corrections	3	table	census	s10	
+tab:state	4	table	census	s10	
+tab:opentypes	5	table	census	s10	
+tab:searches	6	table	census	appB	Mt4: with 'Our searches'
+tab:smallest	7	table	census	s10	
+rem:localglobal	9.2	remark	census	s10	St7: three sentences, no numbered remark
+rem:c7c49	9.3	remark	census	s08	St7: a Proposition† with a full proof in the lines section
+thm:cw195	9.4	theorem	census	s04	St7: after cor:macomb, with its proof
+tab:crosstables	8	table	census	appC	Mt6: three sentences in §10, the table to the tables appendix or a supplement
+thm:planar	B.1	theorem	technical	appA	
+rem:planar	B.2	remark	technical	appA	
+thm:pdsconverse	B.3	theorem	technical	appA	
+rem:pdsconverse	B.4	remark	technical	appA	
+cor:fullweight	B.5	corollary	technical	appA	
+thm:twotorsion	B.6	theorem	technical	appA	
+prop:exp27	B.7	proposition	technical	appA	
+prop:marked	B.8	proposition	technical	appA	
+ex:n464	B.9	example	technical	appA	
+rem:defect	B.10	remark	technical	s04	Mt10: its identity moves with thm:block; credit Arasu-Davis-Jedwab (source-check)
+thm:defect	B.11	theorem	technical	appA	
+thm:block	B.12	theorem	technical	s04	Mt10: into 4.2 with the identity of rem:defect, before the lines section uses it
+prop:blockB	B.13	proposition	technical	appA	
+prop:blockM	B.14	proposition	technical	appA	
+prop:blockZ	B.15	proposition	technical	appA	
+prop:blockquot	B.16	proposition	technical	appA	
+rem:matower	B.17	remark	technical	appA	
+thm:edge	B.18	theorem	technical	appA	
+cor:edgeblocks	B.19	corollary	technical	appA	
+thm:rulee	B.20	theorem	technical	appA	
+prop:sc2	B.21	proposition	technical	appA	
+prop:modqsplit	B.22	proposition	technical	appA	
+rem:leungschmidtAB	B.23	remark	technical	appA	
+thm:confinement	B.24	theorem	technical	appA	
+prop:levels	B.25	proposition	technical	appA	
+thm:intchannel	B.26	theorem	technical	appA	
+prop:fibreres	B.27	proposition	technical	appA	
+prop:crosslink	B.28	proposition	technical	appA	
+prop:orbitfibres	B.29	proposition	technical	appA	
+thm:periodpair	B.30	theorem	technical	appA	
+prop:splitsearch	B.31	proposition	technical	appA	
+thm:z3z3	B.32	theorem	technical	appA	
+prop:ownership	B.33	proposition	technical	appA	
+prop:ruleD	B.34	proposition	technical	appA	
+thm:dichotomy	B.35	theorem	technical	appA	
+prop:ruleT	B.36	proposition	technical	appA	
+prop:klein	B.37	proposition	technical	appA	
+ex:twist	B.38	example	technical	appA	
+prop:join2	B.39	proposition	technical	appA	
+prop:join4	B.40	proposition	technical	appA	
+prop:join8	B.41	proposition	technical	appA	
+prop:halvedjoin	B.42	proposition	technical	appA	
+prop:oddfibre	B.43	proposition	technical	appA	
+prop:twoadic	B.44	proposition	technical	appA	
+prop:spike	B.45	proposition	technical	appA	
+tab:tests	9	table	data	appB	

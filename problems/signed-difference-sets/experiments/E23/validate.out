@@ -1,0 +1,22 @@
+DS(7,3,1) in Z_7: candidates=2 solutions=2 -> OK
+DS(15,7,3) in Z_15: candidates=3 solutions=2 -> OK
+DS(21,5,1) in Z_21: candidates=2 solutions=2 -> OK
+DS(31,15,7) in Z_31: candidates=20 solutions=8 -> OK
+DS(73,9,1) in Z_73: candidates=8 solutions=8 -> OK
+DS(63,31,15) in Z_63: candidates=252 solutions=12 -> OK
+DS(85,21,5) in Z_85: candidates=45 solutions=8 -> OK
+DS(273,17,1) in Z_273: candidates=44 solutions=12 -> OK
+DS(127,63,31) in Z_127: candidates=48620 solutions=80 -> OK
+   brute force count in Z_7: 2; all_invariant: 2 -> OK
+   brute force count in Z_15: 2; all_invariant: 2 -> OK
+   brute force count in Z_21: 2; all_invariant: 2 -> OK
+   brute force count in Z_31: 8; all_invariant: 8 -> OK
+   brute force count in Z_63: 12; all_invariant: 12 -> OK
+   brute force count in Z_73: 8; all_invariant: 8 -> OK
+CW(7,4): candidates=2 solutions=2 -> OK
+CW(21,16): candidates=4 solutions=2 -> OK
+CW(31,16): candidates=60 solutions=12 -> OK
+CW(63,16): candidates=144 solutions=8 -> OK
+reject: 0/1 functions on Z_15 of weight 7 with autocorrelation 2 (should be none): 0 -> OK
+reject: CW(15,16) impossible weight: candidates=0 solutions=0 -> OK
+structure constants = brute force on Z_3 x Z_3 x Z_7 (20 random functions): OK

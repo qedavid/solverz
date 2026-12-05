@@ -1,0 +1,39 @@
+\section{Open problems}\label{sec:problems}
+
+We end with questions this work leaves open.
+
+\begin{enumerate}
+\item\label{prob:twins} \emph{The parameters $(243,177,96)$.} Of the groups of order $243$,
+  $\mathbb{Z}_3^5$ and $\mathbb{Z}_3^3\times\mathbb{Z}_9$ have a signed difference set with these parameters, and
+  $\mathbb{Z}_3\times\mathbb{Z}_{81}$ and $\mathbb{Z}_{243}$ have none (Corollary~\ref{thm:ma}). For $(243,121,40)$
+  the other three groups have sets built from three pieces on a subgroup of index $3$ (Example~\ref{ex:twins}); for
+  $(243,177,96)$ a search for such pieces on $\mathbb{Z}_9^2$ and $\mathbb{Z}_3^2\times\mathbb{Z}_9$, not
+  exhaustive, found none. Do $\mathbb{Z}_3^2\times\mathbb{Z}_{27}$, $\mathbb{Z}_3\times\mathbb{Z}_9^2$ and
+  $\mathbb{Z}_9\times\mathbb{Z}_{27}$ have one?
+\item\label{prob:lander} \emph{Lander's conjecture at $p = 2$.} Leung, Ma and Schmidt~\cite[Thm.~1.3]{lms10} show
+  that an abelian difference set with $k<v/2$, order $n = 2^b$ and a cyclic Sylow $2$-subgroup $S$ has $n = 4^t$ and
+  $|S| = 2$, so $G = \mathbb{Z}_2\times V$ with $|V|$ odd, and that $v\equiv\lambda\equiv2\pmod 4$ or
+  $(v,k,\lambda) = (9\cdot2^{2t-1}-2,\,3\cdot2^{2t-1},\,2^{2t-1})$. Gordon~\cite[\S4]{gordon20} excludes the members
+  with $\lambda = 2$ in cyclic groups for $t\le15$. Does every signed difference set with $\lambda>0$ in
+  $\mathbb{Z}_2\times V$, $|V|$ odd, $n$ even and prime to $|V|$, have fibres $\{(0,x),(1,x)\}$ of even weight? For a
+  difference set $D = D_0+[u]D_1$ this would give $D_0 = D_1$, so the fold $D_0-D_1$ would vanish, although it has
+  $n\neq0$ nonzero coefficients (Lemma~\ref{rem:fold}); so a positive answer leaves both families empty.
+  Proposition~\ref{prop:spike} gives even fibres under further hypotheses. Partial results on both families (no member
+  with $\lambda = 2$ for $t\le149$ and none of the second form for $t\le84$, in every abelian group; computed, not
+  formalized) will appear separately.
+\item\label{prob:ma} \emph{Ma and Schmidt's lemma.} The lemma of Ma and Schmidt~\cite[Lemma~3.2]{ma-schmidt} for a
+  non-cyclic Sylow $p$-subgroup is proved for elements with nonnegative coefficients. Do its conclusion and the
+  exponent bounds built on it hold for signed difference sets? The set with parameters $(9,8,-1)$ in
+  $\mathbb{Z}_3^2$ of Example~\ref{ex:ma-noncyclic} has the form that the lemma gives.
+\item\label{prob:oneminus} \emph{Sets with one coefficient $-1$.} For \oneMinusNotSettled{} of the cases not
+  settled here, \oneMinusOpen{} of them open in every source, $|s| = k-2$, so that up to sign a signed difference
+  set would have exactly one coefficient $-1$. Do the arguments that need nonnegative coefficients, such as the
+  lemma of Problem~\ref{prob:ma}, extend to such sets?
+\item\label{prob:twoprimes} \emph{Two primes dividing $\gcd(v,n)$.} Is there a multiplier theorem for signed
+  difference sets when two primes divide $\gcd(v,n)$, or a criterion that combines the $p$-local conditions of two
+  primes? This is the type of \opentype{TwoPrimes}{union} of the cases open in every source
+  (Table~\ref{tab:opentypes}).
+\item\label{prob:nomult} \emph{No multiplier and no self-conjugate prime.} Is there a criterion that works with $D$
+  on $G$ itself rather than with its contractions when the multiplier group is trivial and no prime divisor of $n$ is
+  self-conjugate, as for $(\wkV,\wkK,\wkLam)$ in Section~\ref{sec:open}?
+\end{enumerate}

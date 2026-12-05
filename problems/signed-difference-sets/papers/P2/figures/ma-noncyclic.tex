@@ -1,0 +1,46 @@
+% Figure: the (9,8,-1) set sds981 on Z_3^2 (Example ex:ma-noncyclic) and its Ma-Schmidt form (Remark rem:ma-noncyclic);
+% values from build/figures.tex (figures.py reads them from the Lean sources and checks the set, the cosets and the sum).
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[
+    cell/.style={draw,minimum size=.9cm,inner sep=0pt,font=\small},
+    mk/.style={draw=black!70,line width=.4pt,inner sep=0pt},
+    m0/.style={mk,circle,minimum size=6pt,fill=figRed},
+    m1/.style={mk,rectangle,minimum size=5.5pt,fill=white},
+    m2/.style={mk,regular polygon,regular polygon sides=3,minimum size=8pt,fill=black!35},
+    sm/.style={draw=black!50,minimum size=.3cm,inner sep=0pt},
+    smon/.style={sm,draw=black,fill=black!70},
+    idx/.style={font=\scriptsize,black!60}]
+  % (a) D, row x_1, column x_2; the marker in a corner names the coset of <(1,1)>
+  \foreach \r/\c/\d/\m in \figMaD {
+    \node[cell] (d\r\c) at (.9*\c,-.9*\r) {$\d$};
+    \node[m\m] at ($(d\r\c.north west)+(.17,-.17)$) {};
+  }
+  \foreach \i in {0,1,2} {
+    \node[idx,left] at (d\i0.west) {$\i$};
+    \node[idx,above] at (d0\i.north) {$\i$};
+  }
+  \node[idx] at (-1.15,-.9) {$x_1$};
+  \node[idx] at (.9,1.1) {$x_2$};
+  \node[font=\small] at (.9,-3.05) {(a) $D$ and the cosets of $\langle(1,1)\rangle$};
+  % (b) D as a signed sum of four shifted subgroups
+  \begin{scope}[shift={(4.2,-.9)}]
+    \node[font=\small] at (-.1,0) {$D\;=$};
+    \foreach \t/\s/\ua/\ub/\xa/\xb in \figMaTerms {
+      \begin{scope}[shift={(1.75*\t+.65,0)}]
+        \ifnum\t>0 \node[font=\small] at (-.45,0) {$\s$};\fi
+        \ifnum\t=0 \if\s-\node[font=\small] at (-.45,0) {$-$};\fi\fi
+        \foreach \r in {0,1,2} \foreach \c in {0,1,2} \node[sm] at (.3*\c,.3-.3*\r) {};
+        \node[font=\scriptsize,anchor=north] at (.3,-.62) {$\langle(\ua,\ub)\rangle$};
+        \node[font=\scriptsize,anchor=north] at (.3,-.98) {$[(\xa,\xb)]$};
+      \end{scope}
+    }
+    \foreach \t/\r/\c in \figMaCells \node[smon] at (1.75*\t+.65+.3*\c,.3-.3*\r) {};
+    \node[font=\small] at (3.25,-2.15) {(b) four cosets, one of each subgroup of order $3$};
+  \end{scope}
+\end{tikzpicture}
+\caption{The signed difference set $D$ with parameters $(9,8,-1)$ in $\mathbb{Z}_3^2$ of Example~\ref{ex:ma-noncyclic},
+with $D(x_1,x_2)$ in row $x_1$, column $x_2$. (a) The three cosets of $\langle(1,1)\rangle$, marked by circle, square
+and triangle. (b) $D$ as a signed sum of four cosets $x+U$, one of each subgroup $U$ of order $3$ (filled cells).}
+\label{fig:ma-noncyclic}
+\end{figure}

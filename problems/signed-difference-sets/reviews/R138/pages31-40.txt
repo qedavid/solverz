@@ -1,0 +1,583 @@
+there are a translate b = [g] b and a sign  with (b()) = (b) for every nontrivial .
+Let R = p b - s Zp. Its coefficient sum is 0, so R() = R by Fourier inversion, and
+
+           R(j) = R(j) for all j,                                        R(j)2 = p2(p - 1),
+                                                   R(j) = 0,
+                                                                          j
+                                                 j
+
+the  last  because         b(j)2  =  p  +  µe  and  s2  =   p  +  µpe.
+
+                        j
+     If  = 1, then R takes one value r on Zp \ {0}, and R(0) = -(p - 1)r; the sum of
+
+the squares gives r2 = p, which is impossible. If  = -1, then R(0) = 0 and R(m) =
+
+(-1)mR(1), so R(1) = ±p. Then b takes the value s/p once and each of the values s/p ± 1
+
+at (p - 1)/2 points, and so does its translate b. So b is not constant on Zp \ {0}, and
+
+b(j) - b(j) is ±1 or ±2 for some j. By (6.4), e divides 1 or 2, a contradiction.
+
+Example 6.8. There is no signed difference set with parameters (55, 13, 2) in Z55: here
+n = 11, and Theorem 6.7 applies with p = 11 and e = 5.
+
+    For a difference set, nonexistence at n = p is Lander's conjecture at prime order,
+which the decomposition theorems of Leung and Schmidt reach; see [57, Thms. A, B]
+and Remark A.20. Their theorems apply to every element of Z[G] with |(D)|2 = n at
+the characters of full order on a cyclic direct factor, so to signed difference sets and their
+contractions. Theorem 6.7 is the nonexistence that their decomposition gives for n = p
+on Zpe, proved here for every element of Z[Zpe].
+
+    Further criteria of this kind are in Appendix A, and Baumert's method (Appendix B)
+applies the descent of Result 6.6 on every quotient of a cyclic group.
+
+7 Multipliers
+
+McFarland's theorem (Result 2.10) holds for signed difference sets because its proof uses
+only the character values of the element W of (2.6). The First and Second Multiplier
+Theorems use in addition that D(t)D(-1)  0, and their analogues for signed difference sets
+do not hold, nor do those of the multiplier conjecture and of two of Johnsen's conditions
+on the multiplier -1, as explicit sets show. Multiplier theorems with a size condition hold
+again when the nonnegative element G - D takes the place of D, and counting over the
+orbits of multipliers bounds n.
+
+7.1 Results that carry over
+
+The following theorem contains the earlier multiplier theorems for difference sets. It asks
+the congruences of McFarland's theorem only for the primes of a divisor n1 of n, and none
+at a self-conjugate prime.
+
+Result 7.1 (Gordon and Schmidt [39, Thm. 3.1]). Let D be a difference set with param-
+eters (v, k, ) in an abelian group G, let n1 be a divisor of n, and let t be an integer prime
+
+                                                        31
+to v such that every prime divisor p of n1 satisfies t  pf (mod exp G) for some positive
+integer f , or is self-conjugate modulo exp G. If
+
+n1          >  or      (                 ( n  gcd(v,  n1) ,   k  gcd(v,  n1) ))  =  1,
+                   gcd v,             M
+gcd(v, n1)                                    n1                 n1
+
+then t is a multiplier of D. Here M (m, b) is the function defined in [39, §2.3], and
+M (1, b) = 1 for all b.
+
+    For gcd(v, n1) = 1 and without self-conjugate primes, the second alternative is the
+theorem of Leung, Ma and Schmidt [56, Thm. 1.4]. For n1 = n prime to v it holds
+trivially.
+
+    Its proof first shows that N = n1/ gcd(v, n1) divides W , using only the character
+values of D, and then that W /N is a multiple of a group element, which under both
+alternatives uses D(t)D(-1)  0. The first step carries over to signed difference sets and
+to their contractions. If n1 = n is prime to the order of the group, nothing else is needed.
+
+Corollary 7.2 (self-conjugate primes). Let a be the contraction of a signed difference set
+D to a quotient H of G, with n = 0 and gcd(|H|, n) = 1. Then some translate of a is
+fixed by every integer t prime to |H| such that every prime divisor p of n satisfies t  pf
+(mod exp H) for some f  0, or is self-conjugate modulo exp H and divides n exactly to
+an even power.
+
+Proof. Let t be such an integer, let c be the size of the fibres, and let W = a(t)a(-1) - cH.
+Let pi  n with i  1. Then pi divides (W ) for every character  of H: for p of the
+
+first kind as in the proof of Result 2.10, and for self-conjugate p by Result 4.1, since
+|(W )|2 = n2. By Fourier inversion n divides |H| W , hence W . Since W W (-1) = n2 and
+the coefficient sum of W is n, we get W = n[g] and a(t) = [g] a for some g  H. One
+
+translate of a is fixed by all these t, as in the proof of Corollary 2.11.
+
+    The condition on the exponent, which this proof does not use, is not a restriction.
+If H = 0 and p  |H| is self-conjugate modulo exp H, then every prime ideal above p is
+unramified and fixed by complex conjugation, so (a)(a) = n shows that p divides n
+exactly to an even power; see [39, Results 2.2, 2.3]. Corollary 7.2 can take the place of
+Corollary 2.12, for instance in Remark 5.4.
+
+    For n1 < n the lower bound for the coefficients comes from the nonnegative element
+cH - a of (2.4), and we state what remains of the second step as a hypothesis.
+
+Corollary 7.3 (a partial multiplier theorem). Let H be a finite abelian group, and let
+a  Z[H] satisfy aa(-1) = n + µH for integers n = 0 and µ with gcd(|H|, n) = 1. Let
+s be the coefficient sum of a, and let c  0 be an integer with |a(h)|  c for all h  H.
+Let n = n1n2 with n1 > 0, and let t be an integer prime to |H| with t  M (n1, exp H).
+Suppose that for some integer L
+
+(a) c2|H| - 2cs + µ < n1(L + 1), and
+
+                                      32
+  (b) every w  Z[H] with ww(-1) = n22, coefficient sum n2 and all coefficients at least
+       -L equals n2[g] for some g  H.
+
+Then t is a multiplier of a.
+
+Proof. Let W = a(t)a(-1) - µH. As in the first step above, n1 divides W , because
+gcd(|H|, n1) = 1. Since cH - a  0,
+
+                     0  (cH - a)(t)(cH - a)(-1) = W + (c2|H| - 2cs + µ) H,
+
+so by (a) every coefficient of S = W /n1 is greater than -(L + 1). Moreover SS(-1) = n22,
+because W W (-1) = n2, and the coefficient sum of S is n/n1 = n2. By (b), S = n2[g], that
+is, a(t)a(-1) = n[g] + µH. Multiplying by a gives n a(t) = n[g] a.
+
+    In our applications a is a contraction of a signed difference set with fibres of size c, so
+that µ = c and the left side of (a) is cµ, and (b) is a finite check (Appendix B).
+
+    McFarland's multiplier theorem in its general form [56, Result 1.3] also carries over.
+Let D be a signed difference set in G, let n = n1n2 with n1, n2  1 and gcd(v, n1) = 1, and
+suppose that gcd(v, M (n2)) = 1 for McFarland's function M  [56, §5]. Then gcd(v, n) = 1,
+because every prime divisor of n2 divides M (n2), and every X  Z[G] with XX(-1) = n22
+is ±n2[g] for some g  G (McFarland [65, Thm. 6], as quoted in [39]; see also [67, Thm. 6]).
+So hypothesis (b) of Corollary 7.3 holds for every L and hypothesis (a) for large L. Hence
+every t  M (n1, exp G) prime to v is a multiplier of D, and one translate of D is fixed
+by all of them, as in the proof of Corollary 2.11. This last step is formalized from the
+property of the X with XX(-1) = n22; McFarland's theorem that M  gives this property
+is not.
+
+7.2 Counterexamples to the First and Second Multiplier Theorems
+
+The first alternative of Result 7.1 contains the two classical theorems. For gcd(v, n1) =
+1 and without self-conjugate primes it is the Second Multiplier Theorem of Hall and
+Menon [39, Result 1.3]: if n1 is a divisor of n with gcd(v, n1) = 1 and n1 > , then every
+t  M (n1, exp G) prime to v is a multiplier of D. For a prime n1 = t = p it is the First
+Multiplier Theorem of Hall and Ryser [42], [39, Result 1.1]: every prime p | n with p  v
+and p >  is a multiplier of D. The multiplier conjecture [39, Conj. 1.2] asserts the same
+for every prime p | n with p  v.
+
+    We use two facts. A signed difference set D with n = 0 has no period: if [h]D = D,
+then the coefficients of [h] and [0] in DD(-1) agree, so h = 0. And since D(t) and D have
+the same coefficient sum s, an equation D(t) = -[g]D forces s = 0. All sets of this section
+have s = 0, so for them a multiplier up to sign is a multiplier.
+
+Proposition 7.4. The analogue of the First Multiplier Theorem does not hold for signed
+difference sets.
+
+  (a) The element D of Z[Z7 × Z49] in Table 1 is a signed difference set with parameters
+       (343, 99, 1). The prime 2 divides n = 98, does not divide v and exceeds , and 2 is
+       not a multiplier up to sign of D. Here gcd(v, n) = 49.
+
+                                                       33
+(b) Let
+
+               A = [1] + [2] + [4] - [0]  Z[Z7],
+               B = [0] + [1] + [3] + [4] + [5] + [10] - [2] - [7] - [9]  Z[Z13].
+
+Then     D  =           A(i)B(j)  [(i,  j)]  is  a  signed  difference  set  with  parameters  (91,  36,  0)
+
+                   i,j
+
+in Z7 × Z13, with gcd(v, n) = 1, and neither 2 nor 3 is a multiplier up to sign of D.
+
+Table 1: The signed difference set D of Proposition 7.4 (a), with parameters (343, 99, 1)
+
+in Z7 × Z49: for each i  Z7, the j  Z49 with D(i, j) = 1 and with D(i, j) = -1.
+
+         i D(i, j) = 1                                      D(i, j) = -1
+
+         0 10, 12, 13, 20, 27, 40, 41, 45                   5, 6, 7, 14, 17, 28, 34, 48
+
+         1 3, 12, 17, 26, 27, 41                            14, 21, 24, 33, 35, 48
+
+         2 20, 31, 38, 40, 41, 47                           17, 21, 26, 28, 34, 42
+
+         3 3, 7, 13, 14, 19, 20, 21, 24, 26, 33, 42, 47 5, 12, 17, 40, 48
+
+         4 5, 12, 17, 20, 24, 27, 31, 45                    3, 6, 7, 10, 35, 38, 40, 42
+
+         5 5, 7, 13, 17, 21, 28, 35, 38, 40, 41             6, 12, 31
+
+         6 5, 10, 13, 14, 17, 27, 28, 33, 35, 42            34, 45, 47
+
+Proof. (a) A direct computation gives DD(-1) = 98 + G and s = 21. Let b be the
+contraction of D to Z49. By Table 1,
+
+                                1                if j  3 or 5 (mod 7),
+                                                 if j  {6, 34, 48},
+                                                 if j  {13, 20, 27, 41},
+                                -3               otherwise.
+                        b(j) =
+                                4
+                                
+                                
+                                0
+
+If D(2) = [g]D, then b(2) = [h] b for the image h of g. The support of b and that of b(2)
+
+are the classes 3, 5 and 6 modulo 7, so 7 | h. But the coefficients other than 0 and 1 lie
+in the class 6 for [h] b and in the class 5 for b(2).
+
+    (b) Here AA(-1) = 4 and BB(-1) = 9, and D is the product of the images of A and B
+in Z[Z7 × Z13], so DD(-1) = 36. The contractions of D to Z7 and to Z13 are 3A and 2B,
+
+so a multiplier of D is a multiplier of A and of B. Now A vanishes exactly on {3, 5, 6}
+and A(3) on {1, 2, 4}, which is not a translate of {3, 5, 6}. Likewise B vanishes exactly on
+{6, 8, 11, 12} and B(2) on {3, 9, 11, 12}; in each of these sets {11, 12} is the only pair of
+
+consecutive elements, so the second is not a translate of the first.
+
+    The set of (b) is the circulant weighing matrix CW(91, 36) = CW(7, 4)  CW(13, 9)
+of Arasu and Seberry [17, Cor. 1]. Its factors have the multipliers 2 and 3: A(2) = A and
+B(3) = [12] B. We know no signed difference set with  = 0 and gcd(v, n) = 1 that has a
+
+prime p | n with p >  which is not a multiplier.
+
+    In the next two propositions the set is a union of orbits of a multiplier. For a unit u
+of Zv and x  Zv let Ou(x) = {uix : i  0}.
+
+                                                    34
+Proposition 7.5. The analogue of the Second Multiplier Theorem does not hold for signed
+difference sets. In Z285 let
+
+                                                            
+
+P=                                            O17(x),  N=                    O17(x).
+
+                    x{0,1,6,10,13,15,95,133}                x{5,7,19,30,57}
+
+Then D = P - N is a signed difference set with parameters (285, 213, 17). Here n =
+196 = 22 · 72 is prime to v, the divisor n1 = 49 of n exceeds , and 7  M (49, 285), but 7
+is not a multiplier up to sign of D. Neither is 2.
+
+Proof. A direct computation gives DD(-1) = 196 + 17 G and s = 71. By construction
+D(17) = D. Let t be 7 or 2, and suppose that D(t) = [g]D. Applying x   17x gives
+[17g]D = [g]D, so 16g = 0 and g = 0. Hence D(tx) = D(x) for all x. But D(1) = 1,
+while D(7) = -1 and D(2) = 0.
+
+Proposition 7.6. The analogue of the multiplier conjecture for signed difference sets is
+
+false. In Z217 let
+
+                             
+
+                    P=                        O38(x), N = O38(3).
+
+                        x{0,6,12,21,31}
+
+Then D = P - N is a signed difference set with parameters (217, 112, 12). Here n = 100
+is prime to v, the prime 5 is a multiplier of D, and the prime 2 is not a multiplier up to
+sign of D. For the set of Proposition 7.5, neither of the primes 2 and 7 that divide n is
+a multiplier up to sign.
+
+Proof. A direct computation gives DD(-1) = 100 + 12 G and s = 52. By construction
+D(38) = D, and 5  385 (mod 217), so D(5) = D. If D(2) = [g]D, then applying x  5x
+gives 4g = 0 as in the proof of Proposition 7.5, so g = 0. But D(3) = -1 and D(6) =
+1.
+
+    These sets do not contradict Corollary 2.11, which asks that t be a power of every
+prime divisor of n: the integers 2 and 7 are not in M (196, 285), and 2 and 5 are not in
+M (100, 217).
+
+    These sets are not isolated. A computation over the 480 signed difference sets of
+Section 10.3 finds 40 that have a prime p | n with p  v and p  1 (mod exp G), and in 12
+of them such a prime is not a multiplier up to sign (Table 2). Among these, gcd(v, n) = 1
+only for (217, 112, 12) in Z217 and (285, 213, 17) in Z285, the sets of Propositions 7.6 and 7.5,
+and the prime exceeds || only for (343, 99, 1) in Z7 × Z49, the set of Proposition 7.4 (a).
+
+Table 2: The new sets with a prime p | n, p  v, that is not a
+multiplier up to sign.
+
+                      vk       Group                   n gcd(v, n) p
+
+                     63 39    3 Z3 × Z21               36   92
+                    175 111  11 Z5 × Z35
+                                                       100  25 2
+
+                                              35
+           v k  Group                      n gcd(v, n) p
+
+           217 112 12 Z217              100   12
+                                             25 2
+           225 105 5 Z125               100   92
+                                              1 2, 7
+           225 161 17 Z215              144   92
+                                             49 2
+           285 213 17 Z285              196  49 2
+                                             49 2
+           315 187 43 Z3 × Z105 144          49 2
+                                              92
+           343 99 1 Z7 × Z49 98
+
+           343 100 2 Z7 × Z49 98
+
+           343 115 17 Z73               98
+
+           343 247 51 Z37               196
+
+           459 299 155 Z32 × Z51 144
+
+7.3 The multiplier -1
+
+For an abelian difference set with 0 <  < k < v - 1 of which -1 is a multiplier,
+Johnsen [50] proves that v and  are even (Thm. 3.1), that the Sylow 2-subgroup of G is
+not cyclic (Cor. 3.6), that n = m2 with m | gcd(v, k, ) (Thm. 3.4), and that 2s1  k/+1,
+where 2s1 is the number of x  G with 2x = 0 (Thm. 3.5). His proofs of the last two
+conditions count with nonnegative coefficients.
+
+Proposition 7.7. The analogues of Johnsen's conditions m | gcd(v, k, ) and 2s1 
+k/ + 1 do not hold for signed difference sets.
+
+(a) In G = Z6 × Z6 let A be the subgroup generated by (1, 5) and B = {5} × Z6. Then
+
+     D = A + B - 3[(5, 1)] is a signed difference set with parameters (36, 11, 2), and
+     D(-1) = [(2, 4)] D. Here n = 32, while gcd(v, k, ) = 1 and 2s1 = 4 < 11/2 + 1.
+
+(b) In G = Z22 × Z24 let L1, L2, L3 be the subgroups generated by (0, 0, 0, 1), (0, 0, 1, 0)
+     and (0, 0, 1, 1), and let u1 = (1, 0, 0, 0) and u2 = (0, 1, 0, 0). Then
+
+                 D = (1 + [u2]) L1 + (1 + [u1]) L2 + (1 + [u1 + u2]) L3 - 4
+
+is a signed difference set with parameters (64, 22, 6), and D(-1) = D. Here n = 42,
+while gcd(v, k, ) = 2 and 2s1 = 16  22/6 + 1.
+
+In both cases 0 <  < k < v - 1.
+
+Proof. (a) Let B0 = {0} × Z6 and e = (5, 1). Then A2 = 6A, BB(-1) = 6B0 and
+AB = AB(-1) = G, while [-e]A = A and [-e]B = [e]B(-1) = B0. Hence
+
+        DD(-1) = 6A + 2G + 6B0 - 6A - 6B0 + 9 = 9 + 2G.
+
+Moreover [(2, 4)]A = A, [(2, 4)]B = {1} × Z6 = B(-1) and (2, 4) + e = -e.
+
+    (b) Write w1 = u2, w2 = u1 and w3 = u1 + u2, and let U and V be the subgroups Z22
+and Z24 of G. Then (1 + [wi])2 = 2(1 + [wi]) and L2i = 4Li, while (1 + [wi])(1 + [wj]) = U
+and LiLj = V for i = j. Since D(-1) = D,
+
+DD(-1)  =                        + 6UV                    + 16  =  16 + 6G.
+           8 (1 + [wi])Li               - 8 (1 + [wi])Li
+
+           i                            i
+
+                                 36
+    In (b) the condition on gcd(v, k, ) is violated although the bound on 2s1 holds. A
+computation over the 480 sets of Section 10.3 finds 61 of which -1 is a multiplier, 16 of
+them in elementary abelian 2-groups. All of them have v and  even and a non-cyclic
+Sylow 2-subgroup; 50 violate m | gcd(v, k, ), and 10 of these also violate 2s1  k/ + 1.
+
+    With s in place of k, the first of the two conditions holds for signed difference sets.
+
+Proposition 7.8 (the multiplier -1). Let D be a signed difference set in G with n = m2
+for an integer m  0, and suppose that -1 is a multiplier up to sign of D. Then m divides
+v D(x) - s for every x  G. If moreover 0 < k < v, then m | gcd(v, s).
+
+Proof. Let D(-1) = [g]D with  = ±1, and let  = 0. Then (D) = (g)(D), and
+(D)(D) = m2 gives
+
+                                              (g) (D)2 = m2.
+
+If m = 0, then (D) = 0 for every  = 0, and Fourier inversion gives v D(x) = s.
+Otherwise  = (D)/m satisfies 4v = 1, so it is an algebraic integer. By Fourier
+inversion
+
+                                                            
+                                       v D(x) - s = m  (x),
+
+                                                                                         =0
+
+and the sum is an algebraic integer and rational, hence an integer. If 0 < k < v, some x
+has D(x) = 0, which gives m | s, and some x has D(x) = ±1, which then gives m | v.
+
+    For a difference set s = k and  = k - m2, so the conclusion is Johnsen's m |
+gcd(v, k, ) [50, Thm. 3.4]. For  = 0 and D(-1) = D, a symmetric group weighing
+matrix, Ang and Ma [2, Thm. 2.5] prove 2m | v for m  2 by the same Fourier inversion.
+The sets of Proposition 7.7 have s = 9 and s = 20, and 3 | gcd(36, 9) and 4 | gcd(64, 20).
+
+7.4 Multiplier theorems via G - D
+
+The second step of the Second Multiplier Theorem needs a lower bound for the coefficients
+of W . For a difference set it is W  -G. For a signed difference set we take it from
+G - D  0, which gives W  -µG with the constant µ = v - 2s +  of (2.3).
+
+Lemma 7.9. Let D be a signed difference set in G, let n = n1n2 with integers n1
+and n2, and let t be an integer prime to v such that n1 divides every coefficient of
+W = D(t)D(-1) - G. If
+
+                                              n1 > v - 2s + ,
+then D(t) = [g]D for some g  (t - 1)G, and some translate of D is fixed by t.
+
+Proof. If D is constant, there is nothing to prove; otherwise n > 0. Let X = G - D and
+µ = v - 2s + . Then X  0, and since GD(t) = sG = GD(-1),
+
+                          X(t)X(-1) = (v - 2s) G + D(t)D(-1) = W + µG.
+
+                                                       37
+So every coefficient of W is at least -µ > -n1. Moreover µ  0, because by (2.3) it is a
+coefficient of XX(-1). Hence n1 > 0, and R = W /n1 has nonnegative integer coefficients.
+Its coefficient sum is n/n1 = n2, and RR(-1) = W W (-1)/n21 = n22, so
+
+   R(g)2     n22     (        )2
+                        R(g) .
+          =       =
+
+g                    g
+
+Therefore R = n2[g] for some g  G, that is, D(t)D(-1) = n[g] + G. Multiplying by D
+and using D(-1)D = n + G and GD = sG = GD(t) gives D(t) = [g]D.
+
+    Let Q = G/(t - 1)G, and let b be the contraction of D to Q, with fibres of size c. Since
+
+t acts trivially on Q, we have b = [g¯] b for the image g¯ of g. If g¯ = 0, the coefficient of [g¯]
+in bb(-1) equals that of [0], which is n + c, while Result 2.5 gives c. So g = (t - 1)x0 for
+
+some x0  G, and [-x0]D is fixed by t.
+
+Theorem 7.10 (a second multiplier theorem). Let D be a signed difference set with
+parameters (v, k, ) in G, let n = n1n2 with n1, n2 > 0 and gcd(v, n1) = 1, and let t be an
+integer prime to v with t  M (n1, exp G). If
+
+   n1 > v - 2|s| + ,
+
+then G has a signed difference set with parameters (v, k, ) that is fixed by t.
+
+Proof. Replacing D by -D if necessary, we may assume s  0. As in the proof of
+Result 2.10, the automorphism    t fixes every prime ideal P above a prime p | n1, so
+
+vP((W )) = vP((D)) + vP((D)) = vP(n) for all  = 0,
+
+and 0(W ) = n. By Fourier inversion and gcd(v, n1) = 1, n1 divides W . Lemma 7.9 gives
+a translate of D that is fixed by t.
+
+    For difference sets, where W  -G gives the condition n1 > , this is the Second
+Multiplier Theorem of Hall and Menon; see [56, Result 1.2]. Unlike Corollary 2.11, the
+theorem asks gcd(v, n1) = 1 only for the divisor n1 of n, but its size condition holds only
+when |s| is large. For the set of Proposition 7.5, v - 2s +  = 160 exceeds n1 = 49.
+
+    The divisibility of W also holds at a prime that divides v and n, with one power of
+the prime lost.
+
+Theorem 7.11 (multipliers at a prime dividing v and n). Let a  Z[G] satisfy aa(-1) =
+n + µG for integers n and µ. Let q be a prime dividing n with |G| = qv and q  v, and
+write n = qEn with q  n. Let t be an integer prime to |G| with t  qf (mod v) for
+some f  0. Then qE-1 divides every coefficient of a(t)a(-1) - µG. In particular, if D is
+
+a signed difference set in G and
+
+   qE-1 > v - 2s + ,
+
+then t is a multiplier of D, and some translate of D is fixed by t.
+
+             38
+Proof. Let W = a(t)a(-1) - µG, let Q be a prime ideal above q in Z[qv], and let t be
+the automorphism   t. On Q(v) it acts as a power of the Frobenius automorphism
+at q, which fixes every prime ideal above q there, and q is totally ramified in Q(q). So t
+
+fixes Q. For  = 0 we have (W ) = t((a)) (a), hence
+
+                          vQ((W )) = vQ((a)) + vQ((a)) = vQ(n),
+
+and  0(W )   =  n.  By  Fourier    inversion,  |G| W (g)     =        (W     )(g)   lies  in  QvQ(n)  for  every
+
+                                                                    
+
+Q, so qE divides qv W (g), and qE-1 divides W (g) because q  v. The last statement is
+
+Lemma 7.9 with n1 = qE-1.
+
+Remark 7.12. The same argument applies at a second prime. Under the hypotheses of
+Theorem 7.11 on a, let r be a prime with r  |G| and re | n, and let t  rf (mod exp G)
+for some f   0. Then qE-1re divides every coefficient of a(t)a(-1) - µG. If D is a signed
+difference set in G that satisfies these hypotheses and qE-1re > v - 2|s| + , then t is a
+multiplier of D, and some translate of D is fixed by t, by Lemma 7.9 for D or for -D.
+
+    The lower bound for the coefficients of W in Lemma 7.9 can be sharpened by counting
+in D itself, which gives a signed form of the theorem of Gordon and Schmidt (Result 7.1).
+
+Theorem 7.13 (Johnson [51]). Let D be a signed difference set with parameters (v, k, )
+in G, let s be its coefficient sum, and let
+
+                                    =  + min(k, v - |s|) - |s|.
+
+For an integer t prime to v let Mt be the product of the prime powers qmax(0, vq(n)-vq(v))
+over the primes q | n such that t or -1 is a power of q modulo the part of exp G prime to
+q. If Mt > , then t is a multiplier of D, and some translate of D is fixed by t.
+
+Proof.  The  coefficient  of  [x]  in  D(t)D(-1)  is         D(t)(x   +  y)  D(y),  and   a   product  in  this
+
+                                                          y
+
+sum is -1 only if one factor is 1 and the other is -1. As D and D(t) have the same
+
+numbers of coefficients 1 and -1, at most k - |s| products are -1, so every coefficient of
+
+W = D(t)D(-1) - G is at least -( + k - |s|); with the bound -(v - 2|s| + ) from G - D
+
+or G + D, it is at least -. For each prime q in the product, qmax(0, vq(n)-vq(v)) divides
+
+every coefficient of W , by the divisibility step in the proof of [39, Thm. 3.1], which uses
+
+only DD(-1) = n + G. So Mt divides W , and Mt divides n. The proof of Lemma 7.9
+
+with n1 = Mt and the lower bound - in place of -(v - 2s + ) gives the conclusion.
+
+    Here  < v - 2|s| +  exactly when k < v - |s|, so the theorem is sharper than
+Lemma 7.9 for sets with many zeros. With an exhaustive search over the sets fixed by
+the multipliers it gives, it excludes further cases of the table (Appendix B); only those
+whose search is formalized count as settled here.
+
+    For difference sets, Miller's multiplier theorem [67, Thm. 7] allows primes that divide
+both v and n, with the size condition n1/ gcd(n1, v) > ; this is the same argument with
+D  0 in place of G - D  0. When q  n, Theorem 5.10 gives a multiplier without a size
+condition.
+
+                                                  39
+7.5 Orbit counting
+
+The multiplier theorems give a translate of D that is fixed by a set T of multipliers, and
+so is constant on the orbits of T . Counting modulo the orbit lengths gives congruences
+for the restriction of D to the elements fixed by a multiplier (cf. [37, Lemma 1]), and the
+orbits of the coset sums on a quotient are the basis of the searches of Arasu, Gordon and
+Zhang [9, §2] and Gordon [38, §5]. Two counts bound n without a search.
+
+Definition 7.14. Let T be a set of integers and g  G. An element x  G is free at g if
+tx = x + g for every t  T . It is forced along g if it is free at no element of g.
+
+Proposition 7.15 (forced cosets). Let D be a signed difference set in G, let T be a finite
+
+set of integers with D(tx) = D(x) for all t  T and x  G, and let g  G have odd order
+
+. Then
+                                          ( - 1) n  U (2 - 1),
+
+where U is the number of elements of G that are not forced along g.
+
+Proof.  Let   S(x)  =  -1       D(x  +  ig).  Summing     the     coefficients  of  DD(-1)  over  g gives
+
+                           i=0
+
+                                                                                                      (7.1)
+                                    D(x) S(x) = k + ( - 1) = n + ,
+
+                                  x
+
+so  f (x)  =  D(x)2  - D(x)S(x)      satisfies         f  (x)  =  k  - n -      =   ( - 1) n.  On  a  coset  C
+
+                                                    x
+
+of g let MC be the number of nonzero coefficients of D and SC their sum. Then
+
+                                         f (x) = MC - SC2 .
+
+                                        xC
+
+This is 0 if D is constant on C, and at most 2 - 1 otherwise, since SC  MC (mod 2)
+
+and  is odd. A coset with a forced element x is constant, because every x + ig equals tx
+for some t  T . So at most U / cosets contribute, and ( - 1) n  (U /)(2 - 1).
+
+    Identity (7.1) is the count of [38, (8) in Lemma 5.2]. Counts over pairs of orbits are
+Arasu's [4], in general form [37, Thm. 2].
+
+    The second count compares D with one of its translates. Where a multiplier maps x
+to x + p0, the fixed set has the same coefficient at both points.
+
+Proposition 7.16 (forced zeros). Let D be a signed difference set in G, let T be a finite
+set of integers with D(tx) = D(x) for all t  T and x  G, and let p0 = 0 in G. Let F be
+the number of elements of G that are free at p0. Then
+
+                       2n  4F and 2n  F + 3 (k - s).
+
+Proof. Expanding the square gives
+
+                              (D(x) - D(x + p0))2 = 2k - 2 = 2n.
+
+                                                x
+
+                                                       40
+

@@ -1,0 +1,13 @@
+checker validated
+semiregular {(x,y,xy)} in F_2^3: {'R-N': ((4, 0), (4, 0), True), 'G-R-N': ((4, 0), (4, 0), True)}
+semiregular {(x,y,xy)} in F_3^3: {'R-N': ((10, 1), (10, 1), True), 'G-R-N': ((17, 8), (17, 8), True)}
+semiregular {(x,y,xy)} in F_5^3: {'R-N': ((28, 3), (28, 3), True), 'G-R-N': ((97, 72), (97, 72), True)}
+test affine Z20 (q=9,n=2,lam=4): {'R-N': (11, 2), 'G-2R-N': None, 'G-R-2N': (11, 2)} ok
+test affine Z80 (q=9,n=8,lam=1): {'R-N': None, 'G-2R-N': (72, 36), 'G-R-2N': None} ok
+test affine Z40 (q=9,n=4,lam=2): {'R-N': None, 'G-2R-N': None, 'G-R-2N': None} ok
+n=5,q=1 G-2R-N: None
+q=0: IsRDS(empty, G, 7) = True  R-N: (3, 3)
+Bose cases 291 mismatches 0
+R-N SDS for n>=2 at (q, n, v, k, lam): [(9, 2, 20, 11, 2), (16, 3, 51, 19, 3), (25, 4, 104, 29, 4), (49, 6, 300, 55, 6), (64, 7, 455, 71, 7), (81, 8, 656, 89, 8), (121, 10, 1220, 131, 10)]
+G-2R-N SDS for n>=2 at (q, n, v, k, lam): [(9, 8, 80, 72, 36), (25, 12, 312, 300, 200), (49, 16, 800, 784, 588), (81, 20, 1640, 1620, 1296), (121, 24, 2928, 2904, 2420)]
+G-R-2N SDS for n>=2 at (q, n, v, k, lam): [(9, 2, 20, 11, 2), (25, 3, 78, 53, 28), (49, 4, 200, 151, 102), (81, 5, 410, 329, 248), (121, 6, 732, 611, 490)]

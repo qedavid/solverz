@@ -1,0 +1,49 @@
+13320457 case 2 ind2 mod 8 4 OK
+23203529 case 3 ind2 mod 8 6 OK
+28909721 case 3 ind2 mod 8 6 OK
+34568393 case 3 ind2 mod 8 6 OK
+45764473 case 3 ind2 mod 8 2 OK
+51289033 case 3 ind2 mod 8 2 OK
+63438569 case 2 ind2 mod 8 4 OK
+63948553 case 2 ind2 mod 8 4 OK
+66453977 case 2 ind2 mod 8 4 OK
+67634377 case 2 ind2 mod 8 0 OK
+68281289 case 2 ind2 mod 8 0 OK
+70351657 case 2 ind2 mod 8 0 OK
+70789993 case 2 ind2 mod 8 4 OK
+73087753 case 3 ind2 mod 8 2 OK
+74309929 case 2 ind2 mod 8 4 OK
+78695689 case 3 ind2 mod 8 6 OK
+79145401 case 3 ind2 mod 8 6 OK
+83233529 case 3 ind2 mod 8 2 OK
+86848889 case 3 ind2 mod 8 6 OK
+88721497 case 3 ind2 mod 8 6 OK
+90552809 case 2 ind2 mod 8 4 OK
+96542921 case 2 ind2 mod 8 0 OK
+113094697 case 2 ind2 mod 8 0 OK
+118063513 case 2 ind2 mod 8 0 OK
+big primes 24 range 13320457 118063513 mismatches 0 []
+  case 0 ind2 mod 8: {}
+  case 0 Y mod 8: {}
+  case 0 B mod 8: {}
+  case 0 X mod 16: {}
+  case 0 A mod 16: {}
+  case 0: joint sub-classes (ind2 mod 8, Y, B mod 8, X, A mod 16) hit: 0, min count 0
+  case 1 ind2 mod 8: {}
+  case 1 Y mod 8: {}
+  case 1 B mod 8: {}
+  case 1 X mod 16: {}
+  case 1 A mod 16: {}
+  case 1: joint sub-classes (ind2 mod 8, Y, B mod 8, X, A mod 16) hit: 0, min count 0
+  case 2 ind2 mod 8: {0: 6, 4: 7}
+  case 2 Y mod 8: {0: 7, 4: 6}
+  case 2 B mod 8: {2: 4, 6: 9}
+  case 2 X mod 16: {3: 11, 11: 2}
+  case 2 A mod 16: {7: 2, 15: 11}
+  case 2: joint sub-classes (ind2 mod 8, Y, B mod 8, X, A mod 16) hit: 6, min count 1
+  case 3 ind2 mod 8: {2: 4, 6: 7}
+  case 3 Y mod 8: {2: 4, 6: 7}
+  case 3 B mod 8: {0: 6, 4: 5}
+  case 3 X mod 16: {3: 6, 11: 5}
+  case 3 A mod 16: {3: 5, 11: 6}
+  case 3: joint sub-classes (ind2 mod 8, Y, B mod 8, X, A mod 16) hit: 7, min count 1

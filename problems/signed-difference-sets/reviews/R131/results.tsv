@@ -1,0 +1,102 @@
+OrbitEnum	ok	17:30	OrbitEnum: exit 0, 19 s, peak 0.99 GB 
+FibreProof	ok	17:31	FibreProof: exit 0, 19 s, peak 1.11 GB 
+PQ	ok	17:31	PQ: exit 0, 18 s, peak 1.12 GB 
+RoundSix	ok	17:31	RoundSix: exit 0, 15 s, peak 1.04 GB 
+MultiplierEnergy	ok	17:38	MultiplierEnergy: exit 0, 22 s, peak 1.12 GB 
+MultiplierFrobenius	ok	17:39	MultiplierFrobenius: exit 0, 21 s, peak 1.22 GB 
+MultiplierLift	ok	17:39	MultiplierLift: exit 0, 15 s, peak 1.22 GB 
+MultiplierGroup	ok	17:45	MultiplierGroup: exit 0, 17 s, peak 1.22 GB 
+IntForced	ok	17:45	IntForced: exit 0, 20 s, peak 1.23 GB 
+SelfConjugate	ok	17:46	SelfConjugate: exit 0, 21 s, peak 1.23 GB 
+QuotientImage	ok	17:48	QuotientImage: exit 0, 19 s, peak 1.24 GB 
+OrbitBridge	ok	17:48	OrbitBridge: exit 0, 17 s, peak 1.23 GB 
+OrbitScreen	ok	17:48	OrbitScreen: exit 0, 24 s, peak 1.26 GB 
+ScreenRow	ok	17:49	ScreenRow: exit 0, 34 s, peak 1.27 GB 
+G1R175_154_3_175Data	ok	17:50	G1R175_154_3_175Data: exit 0, 44 s, peak 3.44 GB 
+G1R175_154_3_175P0	ok	17:52	G1R175_154_3_175P0: exit 0, 128 s, peak 2.67 GB 
+G1R175_154_3_175P1	ok	17:54	G1R175_154_3_175P1: exit 0, 145 s, peak 2.99 GB 
+G1R175_154_3_175P2	ok	17:56	G1R175_154_3_175P2: exit 0, 114 s, peak 2.64 GB 
+G1R175_154_3_175P3	ok	17:59	G1R175_154_3_175P3: exit 0, 142 s, peak 2.91 GB 
+G1R175_154_3_175P4	ok	18:01	G1R175_154_3_175P4: exit 0, 134 s, peak 2.77 GB 
+G1R175_154_3_175P5	ok	18:05	G1R175_154_3_175P5: exit 0, 124 s, peak 2.73 GB 
+G1R175_154_3_175P6	ok	18:07	G1R175_154_3_175P6: exit 0, 125 s, peak 2.65 GB 
+G1R175_154_3_175P7	ok	18:09	G1R175_154_3_175P7: exit 0, 130 s, peak 3.01 GB 
+G1R175_154_3_175	ok	18:10	G1R175_154_3_175: exit 0, 15 s, peak 1.16 GB 
+IntMultiplier	ok	18:10	IntMultiplier: exit 0, 20 s, peak 1.23 GB 
+MultiplierCross	ok	18:10	MultiplierCross: exit 0, 16 s, peak 1.21 GB 
+ForcedMultiplier	ok	18:12	ForcedMultiplier: exit 0, 15 s, peak 1.21 GB 
+ForcedOrbits	ok	18:12	ForcedOrbits: exit 0, 19 s, peak 1.25 GB 
+CosetSums	ok	18:15	CosetSums: exit 0, 19 s, peak 1.23 GB 
+Moments	ok	18:16	Moments: exit 0, 23 s, peak 1.25 GB 
+LocalMultiplier	ok	18:17	LocalMultiplier: exit 0, 20 s, peak 1.24 GB 
+OrbitSearch	ok	18:17	OrbitSearch: exit 0, 21 s, peak 1.28 GB 
+TowerSearch	ok	18:18	TowerSearch: exit 0, 23 s, peak 1.28 GB 
+TowerFast	FAILED	18:18	TowerFast: exit 1, 15 s, peak 1.19 GB 
+TowerScreen	skipped	import TowerFast failed
+TowerRows1	skipped	import TowerScreen failed
+TowerRows10	skipped	import TowerScreen failed
+TowerRows12	skipped	import TowerScreen failed
+TowerRows15	skipped	import TowerScreen failed
+TowerRows2	skipped	import TowerScreen failed
+TowerRows21	skipped	import TowerScreen failed
+TowerRows3	skipped	import TowerScreen failed
+TowerRows5	skipped	import TowerScreen failed
+TowerRows6	skipped	import TowerScreen failed
+TowerRows7	skipped	import TowerScreen failed
+TowerRows8	skipped	import TowerScreen failed
+CenteredOrigin	ok	18:18	CenteredOrigin: exit 0, 26 s, peak 1.30 GB 
+OriginRows3_0	ok	18:19	OriginRows3_0: exit 0, 18 s, peak 1.23 GB 
+OriginRows3_1	ok	18:19	OriginRows3_1: exit 0, 18 s, peak 1.22 GB 
+OriginRows3_2	ok	18:19	OriginRows3_2: exit 0, 18 s, peak 1.23 GB 
+OriginRows3_3	ok	18:20	OriginRows3_3: exit 0, 20 s, peak 1.25 GB 
+OriginRows5_0	ok	18:20	OriginRows5_0: exit 0, 16 s, peak 1.32 GB 
+OriginRows5_1	ok	18:20	OriginRows5_1: exit 0, 17 s, peak 1.50 GB 
+OriginRows5_10	ok	18:21	OriginRows5_10: exit 0, 42 s, peak 3.50 GB 
+OriginRows5_11	ok	18:23	OriginRows5_11: exit 0, 110 s, peak 3.96 GB 
+OriginRows5_12	ok	18:25	OriginRows5_12: exit 0, 113 s, peak 3.90 GB 
+OriginRows5_13	ok	18:26	OriginRows5_13: exit 0, 69 s, peak 3.72 GB 
+OriginRows5_16	ok	18:28	OriginRows5_16: exit 0, 68 s, peak 3.91 GB 
+OriginRows5_17	ok	18:30	OriginRows5_17: exit 0, 136 s, peak 3.95 GB 
+OriginRows5_2	ok	18:30	OriginRows5_2: exit 0, 22 s, peak 1.98 GB 
+OriginRows5_3	ok	18:31	OriginRows5_3: exit 0, 21 s, peak 1.80 GB 
+OriginRows5_4	ok	18:31	OriginRows5_4: exit 0, 17 s, peak 1.41 GB 
+OriginRows5_5	ok	18:31	OriginRows5_5: exit 0, 16 s, peak 1.36 GB 
+OriginRows5_6	ok	18:32	OriginRows5_6: exit 0, 21 s, peak 1.80 GB 
+OriginRows5_7	ok	18:33	OriginRows5_7: exit 0, 54 s, peak 3.82 GB 
+OriginRows5_8	ok	18:34	OriginRows5_8: exit 0, 52 s, peak 3.89 GB 
+OriginRows5_9	ok	18:35	OriginRows5_9: exit 0, 70 s, peak 3.72 GB 
+LocalMultiplierRows5	ok	18:38	LocalMultiplierRows5: exit 0, 57 s, peak 1.92 GB 
+ForcedLabelRows0	ok	18:39	ForcedLabelRows0: exit 0, 61 s, peak 2.67 GB 
+ForcedLabelRows1	ok	18:39	ForcedLabelRows1: exit 0, 33 s, peak 1.63 GB 
+OrbitSweepMultipleRows1	ok	18:40	OrbitSweepMultipleRows1: exit 0, 29 s, peak 1.60 GB 
+OrbitSweepMultipleRows10	ok	18:43	OrbitSweepMultipleRows10: exit 0, 52 s, peak 2.58 GB 
+OrbitSweepMultipleRows11	ok	18:44	OrbitSweepMultipleRows11: exit 0, 62 s, peak 2.20 GB 
+OrbitSweepMultipleRows27	ok	18:45	OrbitSweepMultipleRows27: exit 0, 52 s, peak 2.30 GB 
+OrbitSweepMultipleRows7	ok	18:46	OrbitSweepMultipleRows7: exit 0, 51 s, peak 2.48 GB 
+OrbitSweepMultipleRows8	ok	18:48	OrbitSweepMultipleRows8: exit 0, 63 s, peak 2.90 GB 
+OrbitSweepRows1	ok	18:49	OrbitSweepRows1: exit 0, 59 s, peak 1.75 GB 
+OrbitSweepRows2	ok	18:53	OrbitSweepRows2: exit 0, 237 s, peak 3.11 GB 
+OrbitSweepRows3	ok	18:56	OrbitSweepRows3: exit 0, 162 s, peak 3.15 GB 
+OrbitSweepRows4	ok	18:59	OrbitSweepRows4: exit 0, 173 s, peak 3.38 GB 
+OrbitSweepRows5	ok	19:00	OrbitSweepRows5: exit 0, 90 s, peak 3.06 GB 
+OrbitSweepRows6	ok	19:02	OrbitSweepRows6: exit 0, 116 s, peak 2.27 GB 
+FourierRoute	ok	19:03	FourierRoute: exit 0, 26 s, peak 1.32 GB 
+CharacterNorm	ok	19:03	CharacterNorm: exit 0, 11 s, peak 0.93 GB 
+CyclotomicRoute	FAILED	19:04	CyclotomicRoute: exit 1, 38 s, peak 1.54 GB 
+CyclotomicUnit	ok	19:04	CyclotomicUnit: exit 0, 18 s, peak 1.53 GB 
+CyclotomicConjugation	ok	19:04	CyclotomicConjugation: exit 0, 18 s, peak 1.56 GB 
+FourierSpectrum	skipped	import CyclotomicRoute failed
+FourierOrbit	ok	19:05	FourierOrbit: exit 0, 18 s, peak 1.54 GB 
+Ramanujan	ok	19:05	Ramanujan: exit 0, 13 s, peak 1.11 GB 
+RouteInversion	ok	19:05	RouteInversion: exit 0, 24 s, peak 1.54 GB 
+FourierKernels	ok	19:06	FourierKernels: exit 0, 17 s, peak 1.54 GB 
+FourierProjection	skipped	import FourierSpectrum failed
+RouteGeometry	ok	19:06	RouteGeometry: exit 0, 24 s, peak 1.10 GB 
+RouteZ	ok	19:06	RouteZ: exit 0, 12 s, peak 0.98 GB 
+RouteClosure	ok	19:06	RouteClosure: exit 0, 13 s, peak 1.05 GB 
+RouteRows	skipped	import FourierProjection failed
+YPlane	ok	19:07	YPlane: exit 0, 31 s, peak 1.96 GB 
+YMoments	ok	19:07	YMoments: exit 0, 14 s, peak 1.10 GB 
+YJoin	ok	19:08	YJoin: exit 0, 14 s, peak 1.10 GB 
+FamilyAnnihilator	ok	19:08	FamilyAnnihilator: exit 0, 14 s, peak 1.11 GB 
+TheoremY	skipped	import FourierProjection failed

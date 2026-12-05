@@ -1,0 +1,491 @@
+{
+ "baseline": "signed-difference-sets/p2-baseline",
+ "baseline_commit": "fc9b1cd",
+ "head_commit": "0d82ac9",
+ "lean_files": 2934,
+ "lean_bytes": 54943716,
+ "closure_modules": 2817,
+ "closure_bytes": 41623721,
+ "row_modules": 2530,
+ "row_bytes": 36423707,
+ "row_module_bytes_max": [
+  6355559,
+  "SignedDifferenceSets.OrbitLatticeRows.Part06"
+ ],
+ "row_module_bytes_median": 1408.0,
+ "answer_modules": 120,
+ "hasSDS_theorem_decls_in_row_modules": 8235,
+ "instances_with_lean": 19017,
+ "instances_distinct_lean_names": 8021,
+ "cases_with_attributed_bytes": 17953,
+ "lean_cases_without_attributed_bytes": 1064,
+ "cert_bytes_max": [
+  "N60164",
+  887499
+ ],
+ "cert_bytes_median": 81,
+ "cert_bytes_p90": 265,
+ "cert_bytes_min": 22,
+ "cert_bytes_total": 11000301,
+ "shared_bytes_in_row_modules": 25423406,
+ "cert_top": [
+  [
+   "N60164",
+   887499
+  ],
+  [
+   "N40420",
+   320644
+  ],
+  [
+   "N7435",
+   275649
+  ],
+  [
+   "N7436",
+   271149
+  ],
+  [
+   "N31778",
+   195227
+  ],
+  [
+   "N5089",
+   195185
+  ],
+  [
+   "N7471",
+   181615
+  ],
+  [
+   "N7451",
+   178463
+  ],
+  [
+   "N15434",
+   170876
+  ],
+  [
+   "N21872",
+   168593
+  ]
+ ],
+ "share_bytes_median": 100.216,
+ "share_bytes_p90": 596.0833333333334,
+ "share_top": [
+  [
+   "N1942",
+   1273685,
+   [
+    "SignedDifferenceSets.FixedSubgroupRows.Part01",
+    "SignedDifferenceSets.OrbitLatticeRows.Part06"
+   ]
+  ],
+  [
+   "N3924",
+   1271112,
+   [
+    "SignedDifferenceSets.OrbitLatticeRows.Part06"
+   ]
+  ],
+  [
+   "N15641",
+   1271112,
+   [
+    "SignedDifferenceSets.OrbitLatticeRows.Part06"
+   ]
+  ],
+  [
+   "N47822",
+   1271112,
+   [
+    "SignedDifferenceSets.OrbitLatticeRows.Part06"
+   ]
+  ],
+  [
+   "N3921",
+   1271112,
+   [
+    "SignedDifferenceSets.OrbitLatticeRows.Part06"
+   ]
+  ],
+  [
+   "N60164",
+   887499,
+   [
+    "SignedDifferenceSets.ModQSplitRows.N60164",
+    "SignedDifferenceSets.ModQSplitRows.N60164.Data",
+    "SignedDifferenceSets.ModQSplitRows.N60164.Part00",
+    "SignedDifferenceSets.ModQSplitRows.N60164.Part01"
+   ]
+  ],
+  [
+   "N3",
+   809720,
+   [
+    "SignedDifferenceSets.Answer.N3",
+    "SignedDifferenceSets.OrbitFibreRows.Part01",
+    "SignedDifferenceSets.OrbitFibreRows.Part02",
+    "SignedDifferenceSets.OrbitFibreRows.Part03"
+   ]
+  ],
+  [
+   "N822",
+   638636,
+   [
+    "SignedDifferenceSets.OrbitLatticeRows.Part05"
+   ]
+  ],
+  [
+   "N49278",
+   638636,
+   [
+    "SignedDifferenceSets.OrbitLatticeRows.Part05"
+   ]
+  ],
+  [
+   "N18114",
+   638636,
+   [
+    "SignedDifferenceSets.OrbitLatticeRows.Part05"
+   ]
+  ]
+ ],
+ "cases_of_top_modules": {
+  "SignedDifferenceSets.ChannelJoinRows.Part03": [
+   "N10805"
+  ],
+  "SignedDifferenceSets.KleinJoinRows.Part02": [
+   "N24763",
+   "N24764",
+   "N24766",
+   "N24783"
+  ],
+  "SignedDifferenceSets.Klein3Rows.Part04": [
+   "N24763",
+   "N24764",
+   "N24783",
+   "N24784",
+   "N24813",
+   "N24814"
+  ],
+  "SignedDifferenceSets.HalvingRows.Part12": [
+   "N33804"
+  ],
+  "SignedDifferenceSets.QuotSplitRows.Part29": [
+   "N23705",
+   "N23706",
+   "N23727",
+   "N23728",
+   "N3",
+   "N38456",
+   "N38457",
+   "N38771",
+   "N51459",
+   "N51489",
+   "N51497",
+   "N69221",
+   "N69222",
+   "N69385",
+   "N9176"
+  ],
+  "SignedDifferenceSets.HalvingRows.Part11": [
+   "N33860"
+  ]
+ },
+ "nodes_max": [
+  2018949,
+  "SignedDifferenceSets.TomographyQuotRows.N5089"
+ ],
+ "logs_build_files": 3272,
+ "baseline_root": {
+  "modules": 2817,
+  "with_log_time": 2397,
+  "log_newer_than_last_commit": 2397,
+  "bogus_times": [
+   [
+    "SignedDifferenceSets.ModQSplitRows.N60164.Part06",
+    673475,
+    "build-SignedDifferenceSets.ModQSplitRows.N60164.Part06.log"
+   ],
+   [
+    "SignedDifferenceSets.MaDivided2Rows.N40420B42.Part01",
+    673918,
+    "build-SignedDifferenceSets.MaDivided2Rows.N40420B42.Part01.log"
+   ]
+  ],
+  "sum_seconds": 289892,
+  "sum_seconds_rows": 279405,
+  "median_seconds": 37,
+  "top": [
+   [
+    "SignedDifferenceSets.ChannelJoinRows.Part03",
+    10216,
+    "build-SignedDifferenceSets.ChannelJoinRows.Part03.log",
+    1
+   ],
+   [
+    "SignedDifferenceSets.KleinJoinRows.Part02",
+    5319,
+    "build-SignedDifferenceSets.KleinJoinRows.Part02.log",
+    4
+   ],
+   [
+    "SignedDifferenceSets.Klein3Rows.Part04",
+    3520,
+    "build-SignedDifferenceSets.Klein3Rows.Part04.log",
+    6
+   ],
+   [
+    "SignedDifferenceSets.HalvingRows.Part12",
+    3479,
+    "build-SignedDifferenceSets.HalvingRows.Part12.log",
+    1
+   ],
+   [
+    "SignedDifferenceSets.QuotSplitRows.Part29",
+    3140,
+    "build-SignedDifferenceSets.QuotSplitRows.Part29.log",
+    15
+   ],
+   [
+    "SignedDifferenceSets.HalvingRows.Part11",
+    2838,
+    "build-SignedDifferenceSets.HalvingRows.Part11.log",
+    1
+   ],
+   [
+    "SignedDifferenceSets.TomographyQuotRows.N31778",
+    2379,
+    "build-SignedDifferenceSets.TomographyQuotRows.N31778.log",
+    1
+   ],
+   [
+    "SignedDifferenceSets.OrbitLatticeRows.Part06",
+    2285,
+    "build-SignedDifferenceSets.OrbitLatticeRows.Part06.log",
+    5
+   ],
+   [
+    "SignedDifferenceSets.QuotSplitRows.Part28",
+    2196,
+    "build-SignedDifferenceSets.QuotSplitRows.Part28.log",
+    16
+   ],
+   [
+    "SignedDifferenceSets.TomographyQuotRows.N5089",
+    2065,
+    "build-SignedDifferenceSets.TomographyQuotRows.N5089.log",
+    1
+   ],
+   [
+    "SignedDifferenceSets.KleinJoinRows.Part03",
+    1995,
+    "build-SignedDifferenceSets.KleinJoinRows.Part03.log",
+    4
+   ],
+   [
+    "SignedDifferenceSets.LiftRows.Part06",
+    1875,
+    "build-SignedDifferenceSets.LiftRows.Part06.log",
+    1
+   ]
+  ],
+  "no_log_rows": 404,
+  "no_log_other": 16,
+  "no_log_sample": [
+   "SignedDifferenceSets.A4Rows.Part02a",
+   "SignedDifferenceSets.A4Rows.Part02b",
+   "SignedDifferenceSets.A4Rows.Part02c",
+   "SignedDifferenceSets.A4Rows.Part02d",
+   "SignedDifferenceSets.A4Rows.Part02e",
+   "SignedDifferenceSets.A4Rows.Part02f",
+   "SignedDifferenceSets.A4Rows.Part05a",
+   "SignedDifferenceSets.A4Rows.Part05b"
+  ],
+  "root_logged": true
+ },
+ "head_root": {
+  "modules": 2822,
+  "with_log_time": 2402,
+  "log_newer_than_last_commit": 2402,
+  "bogus_times": [
+   [
+    "SignedDifferenceSets.ModQSplitRows.N60164.Part06",
+    673475,
+    "build-SignedDifferenceSets.ModQSplitRows.N60164.Part06.log"
+   ],
+   [
+    "SignedDifferenceSets.MaDivided2Rows.N40420B42.Part01",
+    673918,
+    "build-SignedDifferenceSets.MaDivided2Rows.N40420B42.Part01.log"
+   ]
+  ],
+  "sum_seconds": 290044,
+  "sum_seconds_rows": 279405,
+  "median_seconds": 37.0,
+  "top": [
+   [
+    "SignedDifferenceSets.ChannelJoinRows.Part03",
+    10216,
+    "build-SignedDifferenceSets.ChannelJoinRows.Part03.log"
+   ],
+   [
+    "SignedDifferenceSets.KleinJoinRows.Part02",
+    5319,
+    "build-SignedDifferenceSets.KleinJoinRows.Part02.log"
+   ],
+   [
+    "SignedDifferenceSets.Klein3Rows.Part04",
+    3520,
+    "build-SignedDifferenceSets.Klein3Rows.Part04.log"
+   ],
+   [
+    "SignedDifferenceSets.HalvingRows.Part12",
+    3479,
+    "build-SignedDifferenceSets.HalvingRows.Part12.log"
+   ],
+   [
+    "SignedDifferenceSets.QuotSplitRows.Part29",
+    3140,
+    "build-SignedDifferenceSets.QuotSplitRows.Part29.log"
+   ],
+   [
+    "SignedDifferenceSets.HalvingRows.Part11",
+    2838,
+    "build-SignedDifferenceSets.HalvingRows.Part11.log"
+   ],
+   [
+    "SignedDifferenceSets.TomographyQuotRows.N31778",
+    2379,
+    "build-SignedDifferenceSets.TomographyQuotRows.N31778.log"
+   ],
+   [
+    "SignedDifferenceSets.OrbitLatticeRows.Part06",
+    2285,
+    "build-SignedDifferenceSets.OrbitLatticeRows.Part06.log"
+   ],
+   [
+    "SignedDifferenceSets.QuotSplitRows.Part28",
+    2196,
+    "build-SignedDifferenceSets.QuotSplitRows.Part28.log"
+   ],
+   [
+    "SignedDifferenceSets.TomographyQuotRows.N5089",
+    2065,
+    "build-SignedDifferenceSets.TomographyQuotRows.N5089.log"
+   ],
+   [
+    "SignedDifferenceSets.KleinJoinRows.Part03",
+    1995,
+    "build-SignedDifferenceSets.KleinJoinRows.Part03.log"
+   ],
+   [
+    "SignedDifferenceSets.LiftRows.Part06",
+    1875,
+    "build-SignedDifferenceSets.LiftRows.Part06.log"
+   ]
+  ],
+  "no_log_rows": 404,
+  "no_log_other": 16,
+  "no_log_sample": [
+   "SignedDifferenceSets.A4Rows.Part02a",
+   "SignedDifferenceSets.A4Rows.Part02b",
+   "SignedDifferenceSets.A4Rows.Part02c",
+   "SignedDifferenceSets.A4Rows.Part02d",
+   "SignedDifferenceSets.A4Rows.Part02e",
+   "SignedDifferenceSets.A4Rows.Part02f",
+   "SignedDifferenceSets.A4Rows.Part05a",
+   "SignedDifferenceSets.A4Rows.Part05b"
+  ],
+  "root_logged": true
+ },
+ "head_closure_minus_baseline": [
+  "SignedDifferenceSets.O33.Set",
+  "SignedDifferenceSets.O33.XorCube",
+  "SignedDifferenceSets.Rds",
+  "SignedDifferenceSets.RdsSds",
+  "SignedDifferenceSets.Tests.RdsSds"
+ ],
+ "baseline_closure_minus_head": 0,
+ "longest_single_case_modules": [
+  [
+   "SignedDifferenceSets.ChannelJoinRows.Part03",
+   10216
+  ],
+  [
+   "SignedDifferenceSets.HalvingRows.Part12",
+   3479
+  ],
+  [
+   "SignedDifferenceSets.HalvingRows.Part11",
+   2838
+  ],
+  [
+   "SignedDifferenceSets.TomographyQuotRows.N31778",
+   2379
+  ],
+  [
+   "SignedDifferenceSets.TomographyQuotRows.N5089",
+   2065
+  ]
+ ],
+ "peak_gb_top": [
+  [
+   9.05,
+   "SignedDifferenceSets.Answer.N80",
+   1,
+   68,
+   "stale-rebuild.log"
+  ],
+  [
+   9.0,
+   "SignedDifferenceSets.Answer.N32",
+   1,
+   302,
+   "stale-rebuild.log"
+  ],
+  [
+   8.86,
+   "SignedDifferenceSets.Answer.N58470",
+   1,
+   111,
+   "root-build.log"
+  ],
+  [
+   8.52,
+   "SignedDifferenceSets",
+   1,
+   96,
+   "root-build.log"
+  ],
+  [
+   8.34,
+   "SignedDifferenceSets.OrbitRows.Part32",
+   0,
+   229,
+   "root-build.log"
+  ],
+  [
+   7.55,
+   "SignedDifferenceSets",
+   0,
+   128,
+   "stale-rebuild.log"
+  ],
+  [
+   7.53,
+   "SignedDifferenceSets.Answer.N79",
+   0,
+   103,
+   "stale-rebuild.log"
+  ],
+  [
+   6.76,
+   "SignedDifferenceSets.Answer.N224",
+   0,
+   94,
+   "stale-rebuild.log"
+  ]
+ ]
+}

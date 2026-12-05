@@ -1,0 +1,102 @@
+% Material for the Introduction (C11), moved out of Section 2 by the fix pass (St4, St1):
+% the transfer principle, Table tab:carryover, what fails and what is open. Not built.
+% The last paragraph (Ma's lemma for a non-cyclic Sylow subgroup, the (9,8,-1) example) belongs to
+% Section 4 (Example ex:ma-noncyclic) and to the open problems; its 'proved on paper' is stale
+% (Lean: Tests.MaNonCyclic.sds981_eq_subgroup_sum).
+% Also for C11, from Section 2's old opening: the conventions (a Result is known and its heading
+% gives the source; statements marked with a dagger are not formalized).
+
+\subsection{How classical arguments transfer}\label{sec:carryover}
+
+The later sections take the nonexistence theory of difference sets and weighing matrices and ask, result by result, whether
+it holds for signed difference sets. One principle decides most of these questions. We state it here once; it is a guide to
+the proofs, not a theorem, and each result it leads to is stated and proved in its place.
+
+\subsubsection*{What a classical proof uses}
+A proof about a difference set $D$ draws on three kinds of facts:
+\begin{enumerate}
+\item the equation $DD^{(-1)} = n+\lambda G$, that is, $|\chi(D)|^2 = n$ for $\chi\neq\chi_0$;
+\item the integrality of the coefficients of $D$ and of its contractions;
+\item that $D$ is a set: its coefficients are $0$ or $1$, so $D\ge0$, $\chi_0(D) = k$, and the coset sums on a quotient with
+  fibres of size $c$ lie in $[0,c]$.
+\end{enumerate}
+A signed difference set has (1) and (2) unchanged. Of (3) it keeps only a weaker form (Table~\ref{tab:carryover}): the
+coefficients lie in $\{0,\pm1\}$, the coset sums in $[-c,c]$ (Result~\ref{lem:contraction}), and $\chi_0(D) = s$, which is
+tied to the parameters only through $s^2 = n+\lambda v$ (Result~\ref{lem:square}).
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{@{}lll@{}}
+\toprule
+& difference set & signed difference set\\
+\midrule
+$|\chi(D)|^2$, $\chi\neq\chi_0$ & $n$ & $n$\\
+$\chi_0(D)$ & $k$ & $s$, with $s^2 = n+\lambda v$\\
+coefficients of $D$ & $0$, $1$ & $0$, $\pm1$\\
+coset sums, fibres of size $c$ & in $[0,c]$ & in $[-c,c]$\\
+nonnegative elements & $D$ and $G-D$ & $G-D$ and $G+D$, coefficients $0$, $1$, $2$\\
+their autocorrelation constant & $\lambda$ and $v-2k+\lambda$ & $\mu' = v\mp2s+\lambda$\\
+\bottomrule
+\end{tabular}
+\caption{What a proof can use: difference sets and signed difference sets.}\label{tab:carryover}
+\end{table}
+
+\subsubsection*{Character arguments transfer verbatim}
+A proof that uses $D$ only through (1) and (2) holds for signed difference sets word for word. This covers the published
+results that we state in the later sections: Turyn's congruences and the self-conjugate values
+(Results~\ref{thm:turyn} and~\ref{thm:selfconjvalue}), Ma's lemma (Corollary~\ref{thm:ma}), mod-$q$ vanishing
+(Result~\ref{thm:modq}), McFarland's descent and multiplier theorems with the self-conjugate exemption
+(Results~\ref{thm:descent}, \ref{thm:mcfarland} and~\ref{thm:exempt}), the partial multiplier theorem up to its last step
+(Corollary~\ref{thm:partial}), field and Kronecker descent (Results~\ref{thm:fbound} and~\ref{thm:kronecker}), Leung and
+Schmidt's decomposition (Remark~\ref{rem:leungschmidt}), the identity of Iiams, Liebler and Smith (Result~\ref{thm:ils}),
+Tan's channels (Result~\ref{thm:tan}) and Wilbrink's theorem (Result~\ref{thm:wilbrink}).
+
+Where such a proof ends with a bound on coefficients, the weaker form of (3) changes the hypothesis and nothing else. The
+box $[-c,c]$ replaces $[0,c]$: two coset sums that are congruent modulo $m$ are equal once $m>2c$, where a difference set
+needs only $m>c$. So bounds of the form $p^b>c$ become $p^b>2c$, as in Corollary~\ref{thm:ma}. Where a proof evaluates the
+trivial character, $s$ takes the place of $k$.
+
+\subsubsection*{Nonnegativity returns only through $G\mp D$}
+A step that uses $D\ge0$ does not transfer. The typical such step ends a multiplier theorem. For an integer $t$ prime to $v$
+and a divisor $n_1$ of $n$, the proof shows that $n_1$ divides every coefficient of $W = D^{(t)}D^{(-1)}-\lambda G$; this
+part is a character argument. It then needs $R = W/n_1\ge0$: an element $R\ge0$ of $\mathbb{Z}[G]$ with
+$RR^{(-1)} = n_2^2$ and coefficient sum $n_2$ is $n_2[g]$ for some $g\in G$, and this makes $t$ a multiplier. For a difference
+set, $D^{(t)}D^{(-1)}\ge0$ gives $W\ge-\lambda$, so $n_1>\lambda$ is enough. For a signed difference set the coefficients of
+$D^{(t)}D^{(-1)}$ are only bounded below by $-k$.
+
+For a signed difference set, nonnegativity is available only for $G-D$ and $G+D$. Their coefficients lie in $\{0,1,2\}$,
+and since $GD = sG = GD^{(-1)}$,
+\begin{equation}\label{eq:complement}
+  (G\mp D)(G\mp D)^{(-1)} = n + \mu' G,\qquad \mu' = v\mp 2s+\lambda .
+\end{equation}
+So $G\mp D$ has the character values $\mp\chi(D)$ at every $\chi\neq\chi_0$ and autocorrelation $n[g=0]+\mu'$, with
+$\mu'\ge0$. A step that needs $n_1>\lambda$ for a difference set therefore needs $n_1>\mu'$ here: with $X = G-D$,
+$X^{(t)}X^{(-1)} = W+\mu'G\ge0$ gives $W\ge-\mu'$. The cost of nonnegativity is $\mu'$ in place of $\lambda$. With the sign
+chosen so that $\mu' = v-2|s|+\lambda$, the cost is small only when $|s|$ is large, that is, when most values of $D$ have the
+same sign. For a difference set, $G-D$ is the complement and $v-2k+\lambda$ its parameter; in this sense the route is
+classical, and only its price is new. On a quotient $H$ with fibres of size $c$ the same holds for $cH\mp a$, at cost
+$c\mu'$.
+
+The paper takes this route in the point-mass lemma (Lemma~\ref{lem:pointmass}), which gives the second multiplier
+theorem on $G-D$ (Theorem~\ref{thm:defectmult}) and the ramified multiplier theorem (Theorem~\ref{thm:ramified}); in the
+last step of the partial multiplier theorem (Corollary~\ref{thm:partial}, condition~(1)); and in the bounds on the minus
+points from $1-D$ (Theorem~\ref{thm:complement}), where the coefficient $2$ of $G-D$ is counted separately.
+
+\subsubsection*{What fails, and what is open}
+Without the cost, the theorems that rest on such a step are false for signed difference sets. Hall's First Multiplier
+Theorem~\cite[Thm.~3.1]{hall-ryser51}, which needs a prime $p>\lambda$, the Second Multiplier
+Theorem~\cite[Result~1.2]{leung-ma-schmidt14}, which needs a divisor $n_1>\lambda$ of $n$, and the multiplier
+conjecture~\cite{gordon-schmidt} all fail. Two of Johnsen's restrictions on $-1$ as a
+multiplier~\cite{johnsen64} fail as well. Each failure is an explicit set, given next to the theorem it
+limits (Section~\ref{sec:multipliers}, Examples~\ref{ex:fmt}--\ref{ex:johnsen}). McFarland's multiplier theorem, a character argument for $\gcd(v,n) = 1$, holds
+(Result~\ref{thm:mcfarland}). Miller's multiplier theorem at a prime dividing $v$ and $n$~\cite[Thm.~7]{miller} keeps its
+divisibility step and needs the route through $G-D$ for the rest (Theorem~\ref{thm:ramified}).
+
+Not every classical result is settled by this principle. Ma's lemma for a cyclic Sylow $p$-subgroup is a character argument
+and transfers (Corollary~\ref{thm:ma}). Its published form for a non-cyclic Sylow $p$-subgroup, by Ma and
+Schmidt~\cite[Lemma~3.2]{ma-schmidt} (see~\cite[Lemma~4.2]{schmidt-jaco}), is stated for a subset $D$ of $G$, and its proof
+uses $D\ge0$. Whether its conclusion holds for signed difference sets is open: we have neither a proof nor a
+counterexample. The signed difference set with parameters $(9,8,-1)$ on $\mathbb{Z}_3^2$ of Example~\ref{ex:ma-noncyclic} is not
+one. It shows only that the conclusion of Corollary~\ref{thm:ma}, with a single subgroup of order $p$, does not extend to a
+non-cyclic Sylow subgroup. It has the form that Ma and Schmidt's lemma concludes, a sum over the four subgroups of order $3$
+(Example~\ref{ex:ma-noncyclic}; a direct computation, proved on paper).

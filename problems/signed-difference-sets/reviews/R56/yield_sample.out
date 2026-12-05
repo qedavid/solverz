@@ -1,0 +1,78 @@
+stratum ('cyclic', 'orb11-40') size 184
+stratum ('cyclic', 'orb<=10') size 224
+stratum ('cyclic', 'orb>40') size 18
+stratum ('noncyclic', 'orb11-40') size 182
+stratum ('noncyclic', 'orb<=10') size 1410
+stratum ('noncyclic', 'orb>40') size 18
+N891 SDS(70,52,16,[70]) n=36 dead [(2, 2, 4, 1, [9], 'none')] ('cyclic', 'orb<=10')
+N1054 SDS(75,65,40,[5,15]) n=25 alive [(5, 25, 2, 1, 2, 'X')] ('noncyclic', 'orb<=10')
+N2592 SDS(112,40,4,[112]) n=36 alive [(2, 16, 2, 1, 3, 'X')] ('cyclic', 'orb<=10')
+N6802 SDS(170,74,10,[170]) n=64 cut [(2, 2, 2, 1, 12, 'cut:nodes')] ('cyclic', 'orb11-40')
+N7554 SDS(177,148,73,[177]) n=75 dead [(3, 3, 3, 1, [3], 'none')] ('cyclic', 'orb<=10')
+N8195 SDS(186,114,14,[186]) n=100 cut [(2, 2, 32, 2, 62, 'cut:nodes')] ('cyclic', 'orb>40')
+N8789 SDS(192,80,16,[2,4,24]) n=64 alive [(2, 64, 2, 1, 2, 'X')] ('noncyclic', 'orb<=10')
+N13010 SDS(228,212,16,[2,114]) n=196 cut [(2, 4, 7, 2, 21, 'cut:nodes')] ('noncyclic', 'orb11-40')
+N13561 SDS(234,202,6,[234]) n=196 cut [(2, 2, 64, 3, 63, 'cut:nodes')] ('cyclic', 'orb>40')
+N19396 SDS(270,224,160,[3,3,30]) n=64 cut [(2, 2, 2, 1, 41, 'cut:nodes')] ('noncyclic', 'orb>40')
+N19403 SDS(270,228,32,[3,90]) n=196 cut [(2, 2, 4, 5, 45, 'cut:nodes')] ('noncyclic', 'orb>40')
+N21547 SDS(286,216,72,[286]) n=144 cut [(2, 2, 3, 1, 15, 'cut:nodes')] ('cyclic', 'orb11-40')
+N22393 SDS(288,267,42,[6,48]) n=225 cut [(3, 9, 9, 8, 24, 'cut:nodes')] ('noncyclic', 'orb11-40')
+N25729 SDS(310,184,40,[310]) n=144 cut [(2, 2, 4, 1, 21, 'cut:nodes')] ('cyclic', 'orb11-40')
+N26013 SDS(312,243,162,[2,2,78]) n=81 cut [(3, 3, 3, 8, 40, 'cut:nodes')] ('noncyclic', 'orb11-40')
+N26394 SDS(315,204,60,[315]) n=144 cut [(3, 9, 4, 1, 9, 'cut:nodes')] ('cyclic', 'orb<=10')
+N27597 SDS(320,284,140,[8,40]) n=144 alive [(2, 64, 2, 1, 2, 'X')] ('noncyclic', 'orb<=10')
+N30800 SDS(336,304,48,[2,2,84]) n=256 alive [(2, 16, 2, 1, 6, 'X')] ('noncyclic', 'orb<=10')
+N30801 SDS(336,304,48,[2,168]) n=256 alive [(2, 16, 2, 1, 6, 'X')] ('noncyclic', 'orb<=10')
+N31318 SDS(340,208,64,[2,170]) n=144 cut [(2, 4, 16, 2, 45, 'cut:nodes')] ('noncyclic', 'orb>40')
+N31345 SDS(340,252,108,[340]) n=144 cut [(2, 4, 16, 2, 45, 'cut:nodes')] ('cyclic', 'orb>40')
+N31660 SDS(342,276,80,[3,114]) n=196 cut [(2, 2, 7, 5, 63, 'cut:nodes')] ('noncyclic', 'orb>40')
+N31670 SDS(342,286,90,[3,114]) n=196 cut [(2, 2, 7, 5, 63, 'cut:nodes')] ('noncyclic', 'orb>40')
+N33801 SDS(352,108,8,[2,2,2,44]) n=100 alive [(2, 32, 3, 1, 3, 'X')] ('noncyclic', 'orb<=10')
+N33882 SDS(352,160,16,[4,88]) n=144 alive [(2, 32, 3, 1, 3, 'X')] ('noncyclic', 'orb<=10')
+N34230 SDS(352,324,180,[2,4,44]) n=144 alive [(2, 32, 3, 1, 3, 'X')] ('noncyclic', 'orb<=10')
+N36168 SDS(363,282,39,[363]) n=243 cut [(3, 3, 3, 1, 25, 'cut:nodes')] ('cyclic', 'orb11-40')
+N37869 SDS(372,148,48,[372]) n=100 cut [(2, 4, 32, 2, 62, 'cut:nodes')] ('cyclic', 'orb>40')
+N37914 SDS(372,252,152,[2,186]) n=100 cut [(2, 4, 32, 2, 62, 'cut:nodes')] ('noncyclic', 'orb>40')
+N37915 SDS(372,252,152,[372]) n=100 cut [(2, 4, 32, 2, 62, 'cut:nodes')] ('cyclic', 'orb>40')
+N39199 SDS(378,74,10,[3,3,42]) n=64 cut [(2, 2, 2, 1, 42, 'cut:nodes')] ('noncyclic', 'orb>40')
+N39378 SDS(378,328,264,[378]) n=64 alive [(2, 2, 2, 1, 20, 'X')] ('cyclic', 'orb11-40')
+N39744 SDS(380,316,120,[2,190]) n=196 cut [(2, 4, 49, 1, 21, 'cut:nodes')] ('noncyclic', 'orb11-40')
+N43542 SDS(396,231,6,[3,132]) n=225 cut [(3, 9, 5, 3, 12, 'cut:nodes')] ('noncyclic', 'orb11-40')
+N46875 SDS(408,108,8,[408]) n=100 cut [(2, 8, 4, 2, 15, 'cut:nodes')] ('cyclic', 'orb11-40')
+N47853 SDS(413,337,162,[413]) n=175 cut [(7, 7, 3, 1, 3, 'cut:nodes')] ('cyclic', 'orb<=10')
+N47953 SDS(414,198,2,[3,138]) n=196 cut [(2, 2, 4, 5, 27, 'cut:nodes')] ('noncyclic', 'orb11-40')
+N52053 SDS(432,216,20,[12,36]) n=196 alive [(2, 16, 4, 5, 15, 'X')] ('noncyclic', 'orb11-40')
+N53775 SDS(437,353,146,[437]) n=207 cut [(23, 23, 4, 1, 3, 'cut:value set')] ('cyclic', 'orb<=10')
+N53785 SDS(437,372,4,[437]) n=368 cut [(23, 23, 4, 1, 3, 'cut:value set')] ('cyclic', 'orb<=10')
+N54534 SDS(441,185,41,[21,21]) n=144 alive [(3, 9, 2, 1, 17, 'X')] ('noncyclic', 'orb11-40')
+N55109 SDS(442,72,8,[442]) n=64 dead [(2, 2, 2, 1, [12], 'none')] ('cyclic', 'orb11-40')
+N55154 SDS(442,298,198,[442]) n=100 cut [(2, 2, 118, 2, 117, 'cut:nodes')] ('cyclic', 'orb>40')
+N56819 SDS(448,352,96,[2,224]) n=256 alive [(2, 64, 2, 1, 3, 'X')] ('noncyclic', 'orb<=10')
+N57399 SDS(450,212,16,[3,150]) n=196 cut [(2, 2, 49, 5, 117, 'cut:nodes')] ('noncyclic', 'orb>40')
+N57401 SDS(450,212,16,[15,30]) n=196 cut [(2, 2, 4, 5, 117, 'cut:nodes')] ('noncyclic', 'orb>40')
+N57402 SDS(450,212,16,[450]) n=196 cut [(2, 2, 49, 2, 65, 'cut:nodes')] ('cyclic', 'orb>40')
+N58878 SDS(456,380,184,[2,228]) n=196 cut [(2, 8, 7, 2, 21, 'cut:nodes')] ('noncyclic', 'orb11-40')
+N59645 SDS(459,363,39,[3,3,51]) n=324 alive [(3, 27, 4, 1, 5, 'X')] ('noncyclic', 'orb<=10')
+N60752 SDS(464,232,36,[464]) n=196 alive [(2, 16, 7, 1, 5, 'X')] ('cyclic', 'orb<=10')
+N61675 SDS(468,68,4,[468]) n=64 cut [(2, 4, 2, 1, 12, 'cut:nodes')] ('cyclic', 'orb11-40')
+N61688 SDS(468,108,8,[2,234]) n=100 cut [(2, 4, 8, 1, 32, 'cut:nodes')] ('noncyclic', 'orb11-40')
+N61815 SDS(468,276,80,[468]) n=196 cut [(2, 4, 64, 3, 63, 'cut:nodes')] ('cyclic', 'orb>40')
+N63576 SDS(475,420,320,[475]) n=100 alive [(5, 25, 4, 1, 3, 'X')] ('cyclic', 'orb<=10')
+N64649 SDS(480,180,36,[480]) n=144 alive [(2, 96, 2, 1, 2, 'X'), (3, 96, 4, 1, 3, 'X')] ('cyclic', 'orb<=10')
+N68009 SDS(490,232,88,[7,70]) n=144 cut [(2, 2, 4, 1, 51, 'cut:nodes')] ('noncyclic', 'orb>40')
+N68875 SDS(494,212,16,[494]) n=196 cut [(2, 2, 77, 2, 133, 'cut:nodes')] ('cyclic', 'orb>40')
+N68931 SDS(494,406,6,[494]) n=400 cut [(2, 2, 64, 1, 49, 'cut:nodes')] ('cyclic', 'orb>40')
+N69118 SDS(495,282,3,[495]) n=279 cut [(3, 9, 16, 2, 15, 'cut:nodes')] ('cyclic', 'orb11-40')
+N69340 SDS(495,429,150,[495]) n=279 cut [(3, 9, 16, 2, 15, 'cut:nodes')] ('cyclic', 'orb11-40')
+rows 60 seconds 33.3
+   alive ('cyclic', 'orb11-40') 1
+   alive ('cyclic', 'orb<=10') 4
+   alive ('noncyclic', 'orb11-40') 2
+   alive ('noncyclic', 'orb<=10') 10
+   cut ('cyclic', 'orb11-40') 8
+   cut ('cyclic', 'orb<=10') 4
+   cut ('cyclic', 'orb>40') 10
+   cut ('noncyclic', 'orb11-40') 8
+   cut ('noncyclic', 'orb>40') 10
+   dead ('cyclic', 'orb11-40') 1
+   dead ('cyclic', 'orb<=10') 2

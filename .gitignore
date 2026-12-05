@@ -1,0 +1,22 @@
+# Lean
+.lake/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Rust
+target/
+
+# Secrets / local config
+.env
+
+# Per-problem playground: persists on disk, never committed
+problems/*/scratch/
+
+# Attack checkouts (one worktree per problem)
+.worktrees/
+
+# The user's private notes: local only
+user.md

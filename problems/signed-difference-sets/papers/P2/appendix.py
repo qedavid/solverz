@@ -1,0 +1,301 @@
+"""Writes sections/appendix.tex: every numbered statement of the paper with its Lean names.
+
+A statement's claims are read from the `% C<n>` comment on its \\begin line (or on its \\label line); each claim's Lean names come
+from the Lean column of ../../claims/_claims.md, corrected by RENAME and preceded by the statement's own theorems in CLOSER (not
+repeated; REPLACED: the claims' names are dropped, as they are not this statement's theorem). A remark gets a row only if CLOSER
+lists it; NOTE gives the text of a row without a single Lean name; EXTRA lists the searches of Appendix C, which are not numbered
+statements. Every name is checked to be declared in the Lean library. Run it after a change to the statements or the claims. How the cited Lean relates to each printed statement is
+audited in data/scope.tsv (an internal file, not printed).
+"""
+import re
+from pathlib import Path
+
+HERE = Path(__file__).parent
+PROBLEM = HERE.parents[1]
+LEAN = PROBLEM / "lean" / "SignedDifferenceSets"
+SECTIONS = ["introduction", "preliminaries", "counting", "characters", "primeonce", "fielddescent", "multipliers", "lines", "constructions", "census", "technical"]
+REMARK = "remark"  # listed only when CLOSER names it
+ENVS = ("theorem", "lemma", "proposition", "corollary", "example", "result", REMARK)  # also their dagger forms (a trailing d)
+BEGIN = re.compile(r"\\begin\{(" + "|".join(ENVS) + r")d?\}(?:\[[^\n]*?\])?(?:\\label\{([^}]*)\})?(?:\\label\{[^}]*\})*\s*(?:%\s*(.*))?$")
+GENERAL = "General."  # names of lean/SignedDifferenceSets/General/
+DECL = re.compile(r"^(?:@\[[^\]]*\]\s*)*(?:(?:private|protected|noncomputable|nonrec)\s+)*(?:theorem|lemma|def|abbrev)\s+(\S+)", re.M)
+
+# (claim, name in _claims.md) -> name in the namespace SignedDifferenceSets: ambiguous short names and a module used as namespace
+RENAME = {
+    ("C41", "TomographyQuot.not_hasSDS_grp"): "Tomography.not_hasSDS_grp",
+    ("C44", "not_hasSDS_sq"): "Tomography.not_hasSDS_sq",
+    ("C55", "not_hasSDS_of_quot"): "QuotSplit.not_hasSDS_of_quot",
+    ("C61", "not_hasSDS_of_quot"): "FibreQuot.not_hasSDS_of_quot",
+    ("C83", "not_hasSDS_quot"): "RuleTQuot.not_hasSDS_quot",
+    ("C47", "not_hasSDS_of_modQ"): "ModQSplit.not_hasSDS_of_modQ",
+    ("C62", "not_hasSDS_of_orbLat"): "OrbitLattice.not_hasSDS_of_orbLat",
+    ("C101", "false_of_resSearch_fixed"): "FibreResidue.false_of_resSearch_fixed",
+    ("C86", "not_hasSDS_sc_exempt"): "KroneckerExempt.not_hasSDS_sc_exempt",
+    ("C52", "not_hasSDS_of_cycSearch"): "CyclicSearch.not_hasSDS_of_cycSearch",
+    ("C103", "not_hasSDS_of_lift"): "LiftSearch.not_hasSDS_of_lift",
+}
+# label -> the library theorems that state the statement as printed, the general form first
+CLOSER = {
+    "lem:square": ["IsSDS.sum_sq"],
+    "rem:fold": ["HasDS.hasSDS_fold"],  # Lemma (folding)
+    "res:mcfarland": ["exists_translate_fixed_of_autocorr'"],  # the Result as published; its corollaries follow
+    "lem:translate": ["IsSDS.translate", "IsSDS.neg"],
+    "lem:contraction": ["abs_contract_le", "card_fibre_eq", "sum_fibre", "IsSDS.contract_sq", "IsSDS.contract_autocorr",
+                        "IsSDS.sum_abs_contract_le", "IsSDS.sum_abs_contract_parity"],
+    "thm:turyn": ["IsSDS.contract_congr_pow"],
+    "thm:ma": ["General.ma_dvd_contract_sub", "General.ma_le", "Ma.dvd_contract_sub", "maRule"],
+    "prop:maedge": ["General.ma_dvd_lam_mul", "IsSDS.dvd_lam_mul_of_ma"],  # split off thm:ma (step C3)
+    "ex:ma-noncyclic": ["Tests.sds981_isSDS", "Tests.MaNonCyclic.sds981_ma_noncyclic_fails",
+                        "Tests.MaNonCyclic.sds981_not_modEq_on_coset", "Tests.MaNonCyclic.sds981_chi"],
+    "thm:modq": ["IsSDS.charSum_mul_charSum_neg"],
+    "thm:selfconjvalue": ["ImageSearch.exists_tv_eq"],
+    "thm:descent": ["DividedDescent.IsSDS.isSDS_of_contract_eq", "DividedDescent.IsSDS.isSDS_divided", "IsSDS.hasSDS_divided"],
+    "thm:johnsonA": ["JohnsonA.IsSDS.exists_fixed_of_johnsonM", "JohnsonA.neg_beta_le", "JohnsonA.johnsonM_dvd_W"],
+    "thm:mcfarland": ["IsSDS.exists_translate_fixed'"],
+    "thm:contracted": ["IsSDS.exists_translate_fixed_contract'"],  # numbered in step C5
+    "thm:exempt": ["IsSDS.exists_translate_fixed_contract_selfConj"],
+    "thm:partial": ["MF.exists_multiplier_of_partial"],
+    "thm:fbound": ["IsSDS.totient_mul_le_of_chain"],
+    "thm:kronecker": ["IsSDS.exists_translate_fixed_of_prime"],
+    "thm:wilbrink": ["IsSDS.wilbrink_two"],
+    "rem:wilbrinkquot": ["IsSDS.w2q", "IsSDS.w2q_counts"],  # Remark (Wilbrink on a quotient)
+    "thm:pds": ["IsPDS.isSDS_minusZero", "IsPDS.hasSDS"],
+    # sections 3 and 4
+    "thm:parity": ["IsSDS.exists_zeros_of_parity"],
+    "rem:parity": ["IsSDS.odd_card_zeros_pairs", "IsSDS.existsUnique_zeros_of_planar", "IsSDS.zeros_autocorr"],  # Corollary (the equality case)
+    "thm:complement": ["General.complement_bounds", "IsSDS.compBounds"],
+    "thm:pdsconverse": ["FullWeight.e_neg", "FullWeight.e_add_N"],
+    "cor:fullweight": ["not_hasSDS_of_d2"],
+    "thm:slice": ["General.slice_lemma", "General.slice_lemma_twist", "Slice.slice_congr", "Ramified.slice_congr_twist"],
+    "cor:ruleW": ["General.slice_weights", "General.slice_weight_class", "SliceW.okK_marked"],
+    "thm:ruleR": ["General.ruleR_multiplier", "General.ruleR_slices_fixed", "Ramified.exists_multiplier_ram",
+                  "Ramified.exists_translate_slices_fixed"],
+    "thm:sylow": ["General.sylow_odd_quot", "General.exists_sq_of_two_quot", "General.sylow_two_dvd_quot",
+                  "General.sylow_two_not_dvd_quot"],
+    "thm:cube": ["General.cube_rule"],
+    "thm:inertia": ["General.no_autocorr_inertia", "General.IsSDS.no_contraction_inertia", "InertiaDescent.false_of_inertia"],
+    "thm:confinement": ["Confinement.mul_le_of_confined"],
+    "thm:rigid": ["Rigid.eq_rigid", "FibreBlock.IsSDS.rigid_fibres"],
+    "thm:halving": ["hasSDS_half_of_parity", "halves_of_isSDS", "IsSDS.exists_halving_params", "exists_halves_params"],
+    "prop:divided": ["General.ma_exists_divided", "General.ma_exists_divided2", "General.ma_dvd_contract_quot_sub",
+                     "IsSDS.exists_divided", "IsSDS.exists_divided2", "Ma.dvd_contract_quot_sub", "IsSDS.prod_dvd_divided_sub"],
+    "cor:mod8": ["not_hasSDS_of_maDescent", "DescentCert.not_hasSDS"],  # C26's HalfCert.not_hasSDS is thm:halving's
+    "thm:block": ["FibreBlock.IsSDS.block_cls", "FibreBlock.block"],
+    "rem:defect": ["FibreBlock.sum_prim_sq"],  # Lemma (variation along P)
+    "thm:epattern": ["General.ma_exists_epattern", "IsSDS.exists_epattern_root", "IsSDS.exists_epattern", "EOnlyCert.not_hasSDS"],  # C113, normal form along P
+    "lem:pointmass": ["General.pointmass", "General.exists_multiplier_of_dvd_W"],
+    "thm:defectmult": ["IsSDS.exists_fixed_of_defect"],
+    "thm:ramified": ["RM.pow_dvd_cross_ram", "General.pointmass"],
+    "rem:ramified": ["General.pow_mul_pow_dvd_cross_ram", "General.exists_fixed_of_ramified"],
+    "prop:ruleq": ["RuleQ.mul_le_unforced"],
+    # section 6, new in step C5
+    "ex:fmt": ["Multipliers.N31752.not_isMultiplier_two", "Multipliers.N31752.not_exists_neg_two", "Multipliers.CW91.isSDS",
+               "Multipliers.CW91.not_isMultiplier_two", "Multipliers.CW91.not_exists_neg_two",
+               "Multipliers.CW91.not_isMultiplier_three", "Multipliers.CW91.not_exists_neg_three"],
+    "ex:smt": ["Multipliers.N21455.not_isMultiplier_seven", "Multipliers.N21455.not_exists_neg_seven"],
+    "ex:multconj": ["Multipliers.N11602.not_isMultiplier_two", "Multipliers.N11602.not_exists_neg_two",
+                    "Multipliers.N11602.isMultiplier_five", "Multipliers.N21455.not_isMultiplier_two",
+                    "Multipliers.N21455.not_exists_neg_two"],
+    "ex:johnsen": ["Multipliers.Johnsen.N170.counterexample", "Multipliers.Johnsen.N170.hypotheses",
+                   "Multipliers.Johnsen.N672.counterexample", "Multipliers.Johnsen.N672.hypotheses"],
+    "prop:johnsensigned": ["IsSDS.dvd_card_mul_sub_sum", "IsSDS.dvd_card_and_dvd_sum"],
+    "prop:forced": ["IndexQ.two_mul_le_forced", "IndexQ.two_mul_le_forced_minus", "IndexQ.not_hasSDS_of_forcedRow",
+                    "IndexQ.not_hasSDS_of_forcedSignRow"],
+    "prop:splitsearch": ["IndexQSplit.autocorr_split", "IndexQSplit.abs_shiftDiff_le", "IndexQSplit.shiftDiff_nsmul",
+                         "IndexQSplit.false_of_splitCheck"],
+    "thm:ils": ["TomographyFlat.sum_contract_flat", "Tomography.sum_contract_lines"],
+    "thm:tan": ["IsSDS.exists_channel_twist", "IsSDS.exists_channel_shift"],
+    "thm:signedam": ["ArasuMa.exists_x0_of_a1Base", "ArasuMa.two_mul_sub_le"],
+    "thm:dichotomy": ["CentreDichotomy.dichotomy", "CentreDichotomy.sq_dvd_of_const_mod"],
+    # the technical appendix
+    "prop:exp27": ["not_hasSDS_of_d3"],
+    "thm:edge": ["IsSDS.two_dvd_sub_of_edge", "hasSDS_half_of_parity", "HasSDS.add_le_sq", "EdgeCert.not_hasSDS"],
+    "cor:edgeblocks": ["EdgeBlocks.not_hasSDS_of_blocks", "BlockCert.not_hasSDS"],
+    "thm:rulee": ["RuleE.even_contract"],
+    "prop:blockB": ["false_of_blocking"],
+    "prop:blockM": ["false_of_mass"],
+    "prop:blockZ": ["false_of_count3"],
+    "prop:levels": ["Confinement.exists_level", "Confinement.uniform"],
+    "thm:intchannel": ["IntegerChannel.exists_level_sign", "IntegerChannel.fixed_of_rel", "IntegerChannel.mul_le_of_fixed"],
+    "thm:lineblocks": ["LineBlocks.IsSDS.fibreTypes", "FibreBlock.IsSDS.rigid_fibres"],
+    "prop:join4": ["not_hasSDS_of_kleinJoinRow"],
+    "prop:join8": ["not_hasSDS_of_klein3Row", "not_hasSDS_of_z4z2Row"],
+    "prop:oddfibre": ["not_hasSDS_of_liftJoinRow", "not_hasSDS_of_noTwistRow"],
+    "prop:fibreres": ["FibreResidue.false_of_resSearch_fixed", "FibreResidue.false_of_varCheck"],
+    "prop:orbitfibres": ["OrbitFibres.not_hasSDS_of_row", "OrbitImage.not_hasSDS_of_f2Row"],
+    "prop:ruleD": ["RuleD.not_hasSDS", "RuleD.not_hasSDS_joint", "RuleD.not_hasSDS_vec"],
+    "prop:halvedjoin": ["HalvedJoin.exists_halfPair", "HalfPairCert.not_hasSDS"],
+    "prop:twoadic": ["TwoAdicJoin.exists_normal"],
+    "prop:spike": ["SpikeRule.even_of_spike"],
+    # section 9
+    "res:onezero": ["IsSDS.sum_eq_zero_or", "OneZero.not_hasSDS_of_oneZeroRow"],
+    # constructions
+    "ex:doubling": ["Doubling.N448.hasSDS"],
+    "thm:rdsminus": ["IsRDS.isSDS_rMinusN_affine_sq"],
+    # section 8, new in step C7 (statements without a claim: the Lean names are listed here)
+    "thm:transfer": ["Transfer.card_sq_mul_sum", "Transfer.isSDS_comp_symm", "Transfer.hasSDS_of_quotientEquiv",
+                     "Transfer.hasSDS_of_flat"],
+    "cor:transferbound": ["Transfer.sub_le_card_sq"],
+    "ex:twins": ["Answer.N14602.hasSDS", "Answer.N14600.hasSDS", "Answer.N14599.hasSDS", "Answer.N14598.hasSDS"],
+    "thm:doubling": ["isSDS_double", "isSDS_double_quot", "isSDS_double_prod", "hasSDS_prod_iff", "Doubling.N448.hasSDS"],
+    "prop:skewpds": ["isSDS_skewMinus", "skewMinus_params", "hasSDS_skewMinus"],
+    "ex:skewpds": ["Tests.SkewPdsO64.isSkewHadamard_q", "Tests.SkewPdsO64.isPDS_b", "Tests.SkewPdsO64.skewMinus_eq",
+                   "Tests.SkewPdsO64.isSDS_sds", "Tests.SkewPdsO64.params"],
+    "ex:n49": ["Answer.N49.isSDS", "Answer.N49.hasSDS"],
+    # the examples of sections 3 to 7: the Lean theorem of the case (step C10)
+    "ex:parity": ["ParityRows.parityRows_not_hasSDS"],
+    "ex:complement": ["Answer.N3.not_hasSDS"],
+    "ex:halving": ["HalfRows.n941_not_hasSDS"],
+    "ex:sylow": ["sylowTwoRows1_not_hasSDS"],  # the case of the example, (112,84,20) in Z_2 x Z_56 (N2640)
+    "ex:cube": ["CubeRuleRows.n14422_not_hasSDS", "TomographyFlatRows.N1227.not_hasSDS"],
+    "ex:ruleP": ["G3Rows.n1110_not_hasSDS"],
+    "ex:ruleR": ["G3RRows.n884_not_hasSDS"],
+    "ex:inertia": ["InertiaRows.n473_not_hasSDS"],
+    "ex:tomosq": ["TomographySquareRows.N5091.not_hasSDS"],
+    # the technical appendix, new in step C10
+    "prop:marked": ["not_hasSDS_of_marked", "MarkedCountsInt.not_hasSDS_of_counts"],
+    "rem:matower": ["MaTowerCert.not_hasSDS"],
+    "prop:sc2": ["TwoPowerSlices.level_of_ac", "TwoPowerRing.two_pow_dvd_of_negacyclic", "TwoPowerSlices.one_active"],
+    "prop:klein": ["KleinTomography.klein_demands", "not_hasSDS_of_kleinKills", "KleinCert.not_hasSDS"],
+    "lem:descentbound": ["FieldDescent.totient_mul_le_of_chi"],
+    "ex:unram": ["unramifiedRows1_not_hasSDS"],
+    "ex:forced": ["IndexQSignRows.n63314_not_hasSDS"],
+}
+# label -> the text of a row that has no single Lean name
+NOTE = {
+    "thm:main": r"one theorem for each case: the column \texttt{lean} of \texttt{instances.csv} and of "
+                r"\texttt{papers/P2/data/cases.tsv}",
+    # a Result as published: formalized in the form of the Corollary after it (Section 11.1)
+    "res:turyn": r"in the form of Corollary~\ref{thm:turyn}",
+    "res:selfconjvalue": r"in the form of Corollary~\ref{thm:selfconjvalue}",
+    "res:descent": r"in the form of Corollary~\ref{thm:descent}",
+    "res:ma": r"in the form of Corollary~\ref{thm:ma}",
+    "res:modq": r"in the form of Corollary~\ref{thm:modq}",
+    "res:fbound": r"in the form of Corollary~\ref{thm:fbound}",
+    "res:partial": r"in the form of Corollaries~\ref{thm:exempt} and~\ref{thm:partial}",
+    "res:tan": r"in the form of Corollary~\ref{thm:tan}",
+    # statements with a dagger: not formalized; what the library has of them
+    "rem:pds": r"not formalized; a converse for $k = v-1$ is Theorem~\ref{thm:pdsconverse}",
+    "rem:c7c49": r"not formalized",
+    "rem:nl": r"not formalized; the sets for $m = 3$ and $m = 4$: \lean{Answer.N735.hasSDS}, \lean{Answer.N17201.hasSDS}",
+    "prop:lehmer": r"not formalized; the sets at $p = 601$, $1289$ and $4201$: \lean{BeyondSets.O530.hasSDS}, "
+                   r"\lean{BeyondSets.O531.hasSDS}, \lean{BeyondSets.O532.hasSDS}",
+    "prop:amnoncyclic": r"not formalized; the cyclic forms are Theorems~\ref{thm:signedam}, \ref{thm:intchannel} "
+                        r"and~\ref{thm:confinement}",
+}
+# the searches of Appendix C (paragraphs, not numbered statements): row heading, claim
+EXTRA = [
+    (r"Baumert's method (Appendix~\ref{app:searches})", "C52", ["CyclicSpectrum.prim_descent"]),
+    (r"Contraction, then lift (Appendix~\ref{app:searches})", "C103", []),
+]
+REPLACED = {"ex:fmt", "ex:smt", "ex:multconj", "ex:johnsen", "prop:johnsensigned", "thm:pds", "thm:pdsconverse", "cor:fullweight", "prop:exp27", "thm:edge", "cor:edgeblocks", "thm:slice", "thm:block",
+            "prop:blockB", "prop:blockM", "prop:blockZ", "prop:join4", "prop:join8", "cor:mod8"}
+
+
+def lean_names() -> dict[str, list[str]]:
+    names = {}
+    for line in (PROBLEM / "claims" / "_claims.md").read_text(encoding="utf-8").splitlines():
+        cells = [c.strip() for c in re.split(r"(?<!" + "\\\\" + r")\|", line)]
+        m = re.match(r"\[(C\d+)\]", cells[1]) if len(cells) > 6 else None
+        if m:
+            c = m.group(1)
+            ns = [n.strip().strip("`") for n in cells[5].split(",") if n.strip() and n.strip() != "—"]
+            names[c] = [RENAME.get((c, n), n) for n in ns]
+    return names
+
+
+def declared(rows: bool) -> set[str]:
+    """The last components of every declaration of the library's files (General/ included); the case files only if `rows`."""
+    out = set()
+    for p in LEAN.rglob("*.lean"):
+        if any("Rows" in d for d in p.relative_to(LEAN).parts[:-1]) != rows:
+            continue
+        out.update(n.split(".")[-1] for n in DECL.findall(p.read_text(encoding="utf-8", errors="replace")))
+    return out
+
+
+def statements() -> list[tuple[str, str, list[str]]]:
+    out = []
+    for sec in SECTIONS:
+        lines = (HERE / "sections" / f"{sec}.tex").read_text(encoding="utf-8").splitlines()
+        for i, line in enumerate(lines):
+            m = BEGIN.search(line)
+            if not m:
+                continue
+            env, label, comment = m.group(1), m.group(2), m.group(3) or ""
+            if label is None:  # label on the next line
+                nxt = re.search(r"\\label\{([^}]*)\}\s*(?:%\s*(.*))?", lines[i + 1] if i + 1 < len(lines) else "")
+                if nxt:
+                    label, comment = nxt.group(1), comment or (nxt.group(2) or "")
+            claims = re.findall(r"C\d+", comment)
+            if env == REMARK and label not in CLOSER:
+                continue
+            if label and (claims or label in CLOSER or label in NOTE):  # a statement without a claim has its names in CLOSER
+                out.append((env, label, claims))
+    return out
+
+
+def tex_lean(names: list[str]) -> str:
+    return ", ".join(r"\lean{" + n.replace("_", r"\_\allowbreak ").replace(".", r".\allowbreak ") + "}"
+                     for n in names) or "---"  # breakable after dots and underscores
+
+
+def main() -> None:
+    names, known = lean_names(), declared(rows=False)
+    rows, labels, missing = [], [], []
+    for env, label, claims in statements():
+        ref = {"theorem": "Thm.", "lemma": "Lemma", "proposition": "Prop.", "corollary": "Cor.", "example": "Ex.", "result": "Result",
+               REMARK: "Rem."}[env]
+        if label in NOTE:
+            rows.append(f"{ref}~\\ref{{{label}}} & {NOTE[label]}\\\\")
+            labels.append(label)
+            continue
+        claims = list(dict.fromkeys(claims))
+        groups = [CLOSER[label]] if label in CLOSER else []
+        if label not in REPLACED:
+            for c in claims:  # a claim's names, without those CLOSER already cites
+                rest = [n for n in names.get(c, []) if n not in CLOSER.get(label, [])]
+                if rest or not names.get(c):
+                    groups.append(rest)
+        missing += [(label, n) for g in groups for n in g if n.split(".")[-1] not in known]
+        rows.append(f"{ref}~\\ref{{{label}}} & {'; '.join(tex_lean(g) for g in groups)}\\\\")
+        labels.append(label)
+    for heading, claim, own in EXTRA:
+        group = own + [n for n in names[claim] if n not in own]
+        missing += [(heading, n) for n in group if n.split(".")[-1] not in known]
+        rows.append(f"{{\\raggedright {heading}\\par}} & {tex_lean(group)}\\\\")
+    if missing:  # a name of a single case lives in its case file
+        in_rows = declared(rows=True)
+        missing = [(label, n) for label, n in missing if n.split(".")[-1] not in in_rows]
+    assert not missing, missing
+    assert len(labels) == len(set(labels)), [l for l in labels if labels.count(l) > 1]
+    assert set(CLOSER) | set(NOTE) <= set(labels) and REPLACED <= set(CLOSER), (set(CLOSER) - set(labels), REPLACED - set(CLOSER))
+    body = "\n".join(rows)
+    (HERE / "sections" / "appendix.tex").write_text(r"""\section{Index of Lean names}\label{app:lean}
+
+Every statement of this paper that a case or a set rests on is a theorem of the library in~\repo{} at the tag
+\texttt{\baselineTag}, namespace \lean{SignedDifferenceSets}. The table lists the Lean names of each numbered
+statement: first the theorems that state it as printed, then, after a semicolon, the tests and certificates that apply it to the
+cases. A Result quoted as published is formalized in the form of the Corollary that follows it. A statement with a dagger is
+not formalized; its row says what the library has of it. Names beginning with \lean{General.} are the general
+forms of the main theorems, in the library's folder \texttt{General}. For an Example the table gives the theorem of its case. The
+last rows are the two searches of Appendix~\ref{app:searches} that are not numbered statements. Every settled case is a theorem \lean{¬ HasSDS G k λ} or
+\lean{HasSDS G k λ} in a case file, listed with the case in the repository's table \texttt{instances.csv}; every set is in
+\texttt{objects/}.
+
+\begingroup\small
+\begin{longtable}{@{}p{0.16\textwidth}p{0.80\textwidth}@{}}
+\toprule
+Statement & Lean\\
+\midrule
+\endhead
+""" + body + r"""
+\bottomrule
+\end{longtable}
+\endgroup
+""", encoding="utf-8", newline="\n")
+    print(len(rows), "statements;", sum(1 for l in labels if any(n.startswith(GENERAL) for n in CLOSER.get(l, []))), "cite General/")
+
+
+if __name__ == "__main__":
+    main()

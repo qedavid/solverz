@@ -1,0 +1,160 @@
+\section{Index of Lean names}\label{app:lean}
+
+Every statement of this paper that a case or a set rests on is a theorem of the library in~\repo{} at the tag
+\texttt{\baselineTag}, namespace \lean{SignedDifferenceSets}. The table lists the Lean names of each numbered
+statement: first the theorems that state it as printed, then, after a semicolon, the tests and certificates that apply it to the
+cases. A Result quoted as published is formalized in the form of the Corollary that follows it. A statement with a dagger is
+not formalized; its row says what the library has of it. Names beginning with \lean{General.} are the general
+forms of the main theorems, in the library's folder \texttt{General}. For an Example the table gives the theorem of its case. The
+last rows are the two searches of Appendix~\ref{app:searches} that are not numbered statements. Every settled case is a theorem \lean{¬ HasSDS G k λ} or
+\lean{HasSDS G k λ} in a case file, listed with the case in the repository's table \texttt{instances.csv}; every set is in
+\texttt{objects/}.
+
+\begingroup\small
+\begin{longtable}{@{}p{0.16\textwidth}p{0.80\textwidth}@{}}
+\toprule
+Statement & Lean\\
+\midrule
+\endhead
+Thm.~\ref{thm:main} & one theorem for each case: the column \texttt{lean} of \texttt{instances.csv} and of \texttt{papers/P2/data/cases.tsv}\\
+Result~\ref{lem:square} & \lean{IsSDS.\allowbreak sum\_\allowbreak sq}\\
+Result~\ref{lem:translate} & \lean{IsSDS.\allowbreak translate}, \lean{IsSDS.\allowbreak neg}\\
+Result~\ref{lem:contraction} & \lean{abs\_\allowbreak contract\_\allowbreak le}, \lean{card\_\allowbreak fibre\_\allowbreak eq}, \lean{sum\_\allowbreak fibre}, \lean{IsSDS.\allowbreak contract\_\allowbreak sq}, \lean{IsSDS.\allowbreak contract\_\allowbreak autocorr}, \lean{IsSDS.\allowbreak sum\_\allowbreak abs\_\allowbreak contract\_\allowbreak le}, \lean{IsSDS.\allowbreak sum\_\allowbreak abs\_\allowbreak contract\_\allowbreak parity}\\
+Lemma~\ref{rem:fold} & \lean{HasDS.\allowbreak hasSDS\_\allowbreak fold}\\
+Result~\ref{thm:pds} & \lean{IsPDS.\allowbreak isSDS\_\allowbreak minusZero}, \lean{IsPDS.\allowbreak hasSDS}\\
+Result~\ref{rem:pds} & not formalized; a converse for $k = v-1$ is Theorem~\ref{thm:pdsconverse}\\
+Result~\ref{res:mcfarland} & \lean{exists\_\allowbreak translate\_\allowbreak fixed\_\allowbreak of\_\allowbreak autocorr'}\\
+Cor.~\ref{thm:mcfarland} & \lean{IsSDS.\allowbreak exists\_\allowbreak translate\_\allowbreak fixed'}; \lean{IsSDS.\allowbreak exists\_\allowbreak translate\_\allowbreak fixed}\\
+Cor.~\ref{thm:contracted} & \lean{IsSDS.\allowbreak exists\_\allowbreak translate\_\allowbreak fixed\_\allowbreak contract'}; \lean{IsSDS.\allowbreak exists\_\allowbreak translate\_\allowbreak fixed\_\allowbreak contract}\\
+Thm.~\ref{thm:parity} & \lean{IsSDS.\allowbreak exists\_\allowbreak zeros\_\allowbreak of\_\allowbreak parity}; \lean{not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak supportParity}\\
+Cor.~\ref{rem:parity} & \lean{IsSDS.\allowbreak odd\_\allowbreak card\_\allowbreak zeros\_\allowbreak pairs}, \lean{IsSDS.\allowbreak existsUnique\_\allowbreak zeros\_\allowbreak of\_\allowbreak planar}, \lean{IsSDS.\allowbreak zeros\_\allowbreak autocorr}\\
+Ex.~\ref{ex:parity} & \lean{ParityRows.\allowbreak parityRows\_\allowbreak not\_\allowbreak hasSDS}\\
+Thm.~\ref{thm:complement} & \lean{General.\allowbreak complement\_\allowbreak bounds}, \lean{IsSDS.\allowbreak compBounds}; \lean{CompRow.\allowbreak not\_\allowbreak hasSDS}\\
+Ex.~\ref{ex:complement} & \lean{Answer.\allowbreak N3.\allowbreak not\_\allowbreak hasSDS}\\
+Prop.~\ref{res:onezero} & \lean{IsSDS.\allowbreak sum\_\allowbreak eq\_\allowbreak zero\_\allowbreak or}, \lean{OneZero.\allowbreak not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak oneZeroRow}\\
+Result~\ref{res:turyn} & in the form of Corollary~\ref{thm:turyn}\\
+Cor.~\ref{thm:turyn} & \lean{IsSDS.\allowbreak contract\_\allowbreak congr\_\allowbreak pow}; \lean{not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak selfConj}; \lean{not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak moments}\\
+Lemma~\ref{prop:box} & \lean{not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak box}\\
+Result~\ref{res:selfconjvalue} & in the form of Corollary~\ref{thm:selfconjvalue}\\
+Cor.~\ref{thm:selfconjvalue} & \lean{ImageSearch.\allowbreak exists\_\allowbreak tv\_\allowbreak eq}; \lean{not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak imageSearch}\\
+Result~\ref{res:descent} & in the form of Corollary~\ref{thm:descent}\\
+Cor.~\ref{thm:descent} & \lean{DividedDescent.\allowbreak IsSDS.\allowbreak isSDS\_\allowbreak of\_\allowbreak contract\_\allowbreak eq}, \lean{DividedDescent.\allowbreak IsSDS.\allowbreak isSDS\_\allowbreak divided}, \lean{IsSDS.\allowbreak hasSDS\_\allowbreak divided}; ---\\
+Thm.~\ref{thm:rigid} & \lean{Rigid.\allowbreak eq\_\allowbreak rigid}, \lean{FibreBlock.\allowbreak IsSDS.\allowbreak rigid\_\allowbreak fibres}; \lean{not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak rigidRow}\\
+Result~\ref{res:ma} & in the form of Corollary~\ref{thm:ma}\\
+Cor.~\ref{thm:ma} & \lean{General.\allowbreak ma\_\allowbreak dvd\_\allowbreak contract\_\allowbreak sub}, \lean{General.\allowbreak ma\_\allowbreak le}, \lean{Ma.\allowbreak dvd\_\allowbreak contract\_\allowbreak sub}, \lean{maRule}\\
+Prop.~\ref{cor:macomb} & \lean{maCombRule}\\
+Thm.~\ref{thm:cw195} & \lean{cw195\_\allowbreak 100\_\allowbreak not\_\allowbreak hasSDS}\\
+Prop.~\ref{prop:divided} & \lean{General.\allowbreak ma\_\allowbreak exists\_\allowbreak divided}, \lean{General.\allowbreak ma\_\allowbreak exists\_\allowbreak divided2}, \lean{General.\allowbreak ma\_\allowbreak dvd\_\allowbreak contract\_\allowbreak quot\_\allowbreak sub}, \lean{IsSDS.\allowbreak exists\_\allowbreak divided}, \lean{IsSDS.\allowbreak exists\_\allowbreak divided2}, \lean{Ma.\allowbreak dvd\_\allowbreak contract\_\allowbreak quot\_\allowbreak sub}, \lean{IsSDS.\allowbreak prod\_\allowbreak dvd\_\allowbreak divided\_\allowbreak sub}; \lean{not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak evenContraction}; \lean{IsSDS.\allowbreak false\_\allowbreak of\_\allowbreak maDivided}; \lean{IsSDS.\allowbreak false\_\allowbreak of\_\allowbreak maDivided2}; \lean{IsSDS.\allowbreak false\_\allowbreak of\_\allowbreak maDividedRes}; \lean{DividedDemands.\allowbreak false\_\allowbreak of\_\allowbreak anyCountsMag}\\
+Prop.~\ref{prop:maedge} & \lean{General.\allowbreak ma\_\allowbreak dvd\_\allowbreak lam\_\allowbreak mul}, \lean{IsSDS.\allowbreak dvd\_\allowbreak lam\_\allowbreak mul\_\allowbreak of\_\allowbreak ma}\\
+Cor.~\ref{cor:mod8} & \lean{not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak maDescent}, \lean{DescentCert.\allowbreak not\_\allowbreak hasSDS}\\
+Thm.~\ref{thm:halving} & \lean{hasSDS\_\allowbreak half\_\allowbreak of\_\allowbreak parity}, \lean{halves\_\allowbreak of\_\allowbreak isSDS}, \lean{IsSDS.\allowbreak exists\_\allowbreak halving\_\allowbreak params}, \lean{exists\_\allowbreak halves\_\allowbreak params}; \lean{DescentCert.\allowbreak not\_\allowbreak hasSDS}, \lean{HalfCert.\allowbreak not\_\allowbreak hasSDS}; \lean{n464\_\allowbreak not\_\allowbreak hasSDS}; \lean{HalvingCert.\allowbreak not\_\allowbreak hasSDS}, \lean{not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak kleinJoinRow}\\
+Ex.~\ref{ex:halving} & \lean{HalfRows.\allowbreak n941\_\allowbreak not\_\allowbreak hasSDS}\\
+Lemma~\ref{rem:defect} & \lean{FibreBlock.\allowbreak sum\_\allowbreak prim\_\allowbreak sq}\\
+Thm.~\ref{thm:block} & \lean{FibreBlock.\allowbreak IsSDS.\allowbreak block\_\allowbreak cls}, \lean{FibreBlock.\allowbreak block}\\
+Ex.~\ref{ex:ma-noncyclic} & \lean{Tests.\allowbreak sds981\_\allowbreak isSDS}, \lean{Tests.\allowbreak MaNonCyclic.\allowbreak sds981\_\allowbreak ma\_\allowbreak noncyclic\_\allowbreak fails}, \lean{Tests.\allowbreak MaNonCyclic.\allowbreak sds981\_\allowbreak not\_\allowbreak modEq\_\allowbreak on\_\allowbreak coset}, \lean{Tests.\allowbreak MaNonCyclic.\allowbreak sds981\_\allowbreak chi}\\
+Thm.~\ref{thm:smallexp} & \lean{not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak realChars}; \lean{not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak gaussChars}; \lean{not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak eisensteinChars}\\
+Thm.~\ref{thm:sylow} & \lean{General.\allowbreak sylow\_\allowbreak odd\_\allowbreak quot}, \lean{General.\allowbreak exists\_\allowbreak sq\_\allowbreak of\_\allowbreak two\_\allowbreak quot}, \lean{General.\allowbreak sylow\_\allowbreak two\_\allowbreak dvd\_\allowbreak quot}, \lean{General.\allowbreak sylow\_\allowbreak two\_\allowbreak not\_\allowbreak dvd\_\allowbreak quot}; \lean{not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak sylow}, \lean{not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak sylow\_\allowbreak two}\\
+Ex.~\ref{ex:sylow} & \lean{sylowTwoRows1\_\allowbreak not\_\allowbreak hasSDS}\\
+Thm.~\ref{thm:cube} & \lean{General.\allowbreak cube\_\allowbreak rule}; \lean{IsSDS.\allowbreak cube\_\allowbreak rule}\\
+Ex.~\ref{ex:cube} & \lean{CubeRuleRows.\allowbreak n14422\_\allowbreak not\_\allowbreak hasSDS}, \lean{TomographyFlatRows.\allowbreak N1227.\allowbreak not\_\allowbreak hasSDS}\\
+Result~\ref{res:modq} & in the form of Corollary~\ref{thm:modq}\\
+Cor.~\ref{thm:modq} & \lean{IsSDS.\allowbreak charSum\_\allowbreak mul\_\allowbreak charSum\_\allowbreak neg}; \lean{IsSDS.\allowbreak charSum\_\allowbreak eq\_\allowbreak zero\_\allowbreak or}\\
+Thm.~\ref{thm:wilbrink} & \lean{IsSDS.\allowbreak wilbrink\_\allowbreak two}\\
+Rem.~\ref{rem:wilbrinkquot} & \lean{IsSDS.\allowbreak w2q}, \lean{IsSDS.\allowbreak w2q\_\allowbreak counts}; \lean{not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak w2qRow}\\
+Thm.~\ref{thm:slice} & \lean{General.\allowbreak slice\_\allowbreak lemma}, \lean{General.\allowbreak slice\_\allowbreak lemma\_\allowbreak twist}, \lean{Slice.\allowbreak slice\_\allowbreak congr}, \lean{Ramified.\allowbreak slice\_\allowbreak congr\_\allowbreak twist}\\
+Cor.~\ref{cor:ruleP} & \lean{Slice.\allowbreak not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak large\_\allowbreak prime}\\
+Ex.~\ref{ex:ruleP} & \lean{G3Rows.\allowbreak n1110\_\allowbreak not\_\allowbreak hasSDS}\\
+Cor.~\ref{cor:ruleW} & \lean{General.\allowbreak slice\_\allowbreak weights}, \lean{General.\allowbreak slice\_\allowbreak weight\_\allowbreak class}, \lean{SliceW.\allowbreak okK\_\allowbreak marked}; \lean{not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak wRow}\\
+Thm.~\ref{thm:ruleR} & \lean{General.\allowbreak ruleR\_\allowbreak multiplier}, \lean{General.\allowbreak ruleR\_\allowbreak slices\_\allowbreak fixed}, \lean{Ramified.\allowbreak exists\_\allowbreak multiplier\_\allowbreak ram}, \lean{Ramified.\allowbreak exists\_\allowbreak translate\_\allowbreak slices\_\allowbreak fixed}; \lean{not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak rRow}\\
+Ex.~\ref{ex:ruleR} & \lean{G3RRows.\allowbreak n884\_\allowbreak not\_\allowbreak hasSDS}\\
+Result~\ref{res:fbound} & in the form of Corollary~\ref{thm:fbound}\\
+Lemma~\ref{lem:descentbound} & \lean{FieldDescent.\allowbreak totient\_\allowbreak mul\_\allowbreak le\_\allowbreak of\_\allowbreak chi}\\
+Cor.~\ref{thm:fbound} & \lean{IsSDS.\allowbreak totient\_\allowbreak mul\_\allowbreak le\_\allowbreak of\_\allowbreak chain}; \lean{IsSDS.\allowbreak totient\_\allowbreak mul\_\allowbreak le\_\allowbreak of\_\allowbreak descent}\\
+Thm.~\ref{thm:unram} & \lean{IsSDS.\allowbreak totient\_\allowbreak mul\_\allowbreak le}\\
+Ex.~\ref{ex:unram} & \lean{unramifiedRows1\_\allowbreak not\_\allowbreak hasSDS}\\
+Result~\ref{thm:kronecker} & \lean{IsSDS.\allowbreak exists\_\allowbreak translate\_\allowbreak fixed\_\allowbreak of\_\allowbreak prime}; \lean{not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak rcosetRow}\\
+Thm.~\ref{thm:inertia} & \lean{General.\allowbreak no\_\allowbreak autocorr\_\allowbreak inertia}, \lean{General.\allowbreak IsSDS.\allowbreak no\_\allowbreak contraction\_\allowbreak inertia}, \lean{InertiaDescent.\allowbreak false\_\allowbreak of\_\allowbreak inertia}; \lean{not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak inertiaRow}\\
+Ex.~\ref{ex:inertia} & \lean{InertiaRows.\allowbreak n473\_\allowbreak not\_\allowbreak hasSDS}\\
+Result~\ref{res:partial} & in the form of Corollaries~\ref{thm:exempt} and~\ref{thm:partial}\\
+Cor.~\ref{thm:exempt} & \lean{IsSDS.\allowbreak exists\_\allowbreak translate\_\allowbreak fixed\_\allowbreak contract\_\allowbreak selfConj}\\
+Cor.~\ref{thm:partial} & \lean{MF.\allowbreak exists\_\allowbreak multiplier\_\allowbreak of\_\allowbreak partial}; \lean{not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak mfRow}; \lean{not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak mfgOrbitRow}\\
+Prop.~\ref{ex:fmt} & \lean{Multipliers.\allowbreak N31752.\allowbreak not\_\allowbreak isMultiplier\_\allowbreak two}, \lean{Multipliers.\allowbreak N31752.\allowbreak not\_\allowbreak exists\_\allowbreak neg\_\allowbreak two}, \lean{Multipliers.\allowbreak CW91.\allowbreak isSDS}, \lean{Multipliers.\allowbreak CW91.\allowbreak not\_\allowbreak isMultiplier\_\allowbreak two}, \lean{Multipliers.\allowbreak CW91.\allowbreak not\_\allowbreak exists\_\allowbreak neg\_\allowbreak two}, \lean{Multipliers.\allowbreak CW91.\allowbreak not\_\allowbreak isMultiplier\_\allowbreak three}, \lean{Multipliers.\allowbreak CW91.\allowbreak not\_\allowbreak exists\_\allowbreak neg\_\allowbreak three}\\
+Prop.~\ref{ex:smt} & \lean{Multipliers.\allowbreak N21455.\allowbreak not\_\allowbreak isMultiplier\_\allowbreak seven}, \lean{Multipliers.\allowbreak N21455.\allowbreak not\_\allowbreak exists\_\allowbreak neg\_\allowbreak seven}\\
+Prop.~\ref{ex:multconj} & \lean{Multipliers.\allowbreak N11602.\allowbreak not\_\allowbreak isMultiplier\_\allowbreak two}, \lean{Multipliers.\allowbreak N11602.\allowbreak not\_\allowbreak exists\_\allowbreak neg\_\allowbreak two}, \lean{Multipliers.\allowbreak N11602.\allowbreak isMultiplier\_\allowbreak five}, \lean{Multipliers.\allowbreak N21455.\allowbreak not\_\allowbreak isMultiplier\_\allowbreak two}, \lean{Multipliers.\allowbreak N21455.\allowbreak not\_\allowbreak exists\_\allowbreak neg\_\allowbreak two}\\
+Prop.~\ref{ex:johnsen} & \lean{Multipliers.\allowbreak Johnsen.\allowbreak N170.\allowbreak counterexample}, \lean{Multipliers.\allowbreak Johnsen.\allowbreak N170.\allowbreak hypotheses}, \lean{Multipliers.\allowbreak Johnsen.\allowbreak N672.\allowbreak counterexample}, \lean{Multipliers.\allowbreak Johnsen.\allowbreak N672.\allowbreak hypotheses}\\
+Prop.~\ref{prop:johnsensigned} & \lean{IsSDS.\allowbreak dvd\_\allowbreak card\_\allowbreak mul\_\allowbreak sub\_\allowbreak sum}, \lean{IsSDS.\allowbreak dvd\_\allowbreak card\_\allowbreak and\_\allowbreak dvd\_\allowbreak sum}\\
+Lemma~\ref{lem:pointmass} & \lean{General.\allowbreak pointmass}, \lean{General.\allowbreak exists\_\allowbreak multiplier\_\allowbreak of\_\allowbreak dvd\_\allowbreak W}; \lean{G2Cert.\allowbreak not\_\allowbreak hasSDS}; \lean{not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak rmRow}\\
+Thm.~\ref{thm:defectmult} & \lean{IsSDS.\allowbreak exists\_\allowbreak fixed\_\allowbreak of\_\allowbreak defect}; \lean{G2Cert.\allowbreak not\_\allowbreak hasSDS}\\
+Thm.~\ref{thm:ramified} & \lean{RM.\allowbreak pow\_\allowbreak dvd\_\allowbreak cross\_\allowbreak ram}, \lean{General.\allowbreak pointmass}; \lean{not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak rmRow}\\
+Rem.~\ref{rem:ramified} & \lean{General.\allowbreak pow\_\allowbreak mul\_\allowbreak pow\_\allowbreak dvd\_\allowbreak cross\_\allowbreak ram}, \lean{General.\allowbreak exists\_\allowbreak fixed\_\allowbreak of\_\allowbreak ramified}\\
+Thm.~\ref{thm:johnsonA} & \lean{JohnsonA.\allowbreak IsSDS.\allowbreak exists\_\allowbreak fixed\_\allowbreak of\_\allowbreak johnsonM}, \lean{JohnsonA.\allowbreak neg\_\allowbreak beta\_\allowbreak le}, \lean{JohnsonA.\allowbreak johnsonM\_\allowbreak dvd\_\allowbreak W}; ---\\
+Prop.~\ref{prop:ruleq} & \lean{RuleQ.\allowbreak mul\_\allowbreak le\_\allowbreak unforced}; \lean{not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak qRow}\\
+Prop.~\ref{prop:forced} & \lean{IndexQ.\allowbreak two\_\allowbreak mul\_\allowbreak le\_\allowbreak forced}, \lean{IndexQ.\allowbreak two\_\allowbreak mul\_\allowbreak le\_\allowbreak forced\_\allowbreak minus}, \lean{IndexQ.\allowbreak not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak forcedRow}, \lean{IndexQ.\allowbreak not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak forcedSignRow}\\
+Ex.~\ref{ex:forced} & \lean{IndexQSignRows.\allowbreak n63314\_\allowbreak not\_\allowbreak hasSDS}\\
+Lemma~\ref{thm:ils} & \lean{TomographyFlat.\allowbreak sum\_\allowbreak contract\_\allowbreak flat}, \lean{Tomography.\allowbreak sum\_\allowbreak contract\_\allowbreak lines}; \lean{Tomography.\allowbreak not\_\allowbreak hasSDS}, \lean{Tomography.\allowbreak not\_\allowbreak hasSDS\_\allowbreak prime}; \lean{Tomography.\allowbreak not\_\allowbreak hasSDS\_\allowbreak grp}, \lean{not\_\allowbreak hasSDS\_\allowbreak grp\_\allowbreak nc}; \lean{not\_\allowbreak hasSDS\_\allowbreak flat}, \lean{not\_\allowbreak hasSDS\_\allowbreak flat\_\allowbreak nc}\\
+Thm.~\ref{thm:tomosq} & \lean{Tomography.\allowbreak not\_\allowbreak hasSDS\_\allowbreak sq}, \lean{not\_\allowbreak hasSDS\_\allowbreak grp\_\allowbreak sq}\\
+Ex.~\ref{ex:tomosq} & \lean{TomographySquareRows.\allowbreak N5091.\allowbreak not\_\allowbreak hasSDS}\\
+Thm.~\ref{thm:lineblocks} & \lean{LineBlocks.\allowbreak IsSDS.\allowbreak fibreTypes}, \lean{FibreBlock.\allowbreak IsSDS.\allowbreak rigid\_\allowbreak fibres}; \lean{LineBlocks.\allowbreak not\_\allowbreak hasSDS\_\allowbreak data}\\
+Prop.~\ref{rem:c7c49} & not formalized\\
+Result~\ref{res:tan} & in the form of Corollary~\ref{thm:tan}\\
+Cor.~\ref{thm:tan} & \lean{IsSDS.\allowbreak exists\_\allowbreak channel\_\allowbreak twist}, \lean{IsSDS.\allowbreak exists\_\allowbreak channel\_\allowbreak shift}; \lean{not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak twistRow}; \lean{IsSDS.\allowbreak shiftProfile}; \lean{not\_\allowbreak hasSDS\_\allowbreak sc}, \lean{not\_\allowbreak hasSDS\_\allowbreak nsc}; \lean{IsSDS.\allowbreak shiftProfilePow}; \lean{RuleTQuot.\allowbreak not\_\allowbreak hasSDS\_\allowbreak quot}, \lean{not\_\allowbreak hasSDS\_\allowbreak quot\_\allowbreak sc}\\
+Thm.~\ref{thm:signedam} & \lean{ArasuMa.\allowbreak exists\_\allowbreak x0\_\allowbreak of\_\allowbreak a1Base}, \lean{ArasuMa.\allowbreak two\_\allowbreak mul\_\allowbreak sub\_\allowbreak le}; \lean{not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak a1Row}\\
+Thm.~\ref{thm:transfer} & \lean{Transfer.\allowbreak card\_\allowbreak sq\_\allowbreak mul\_\allowbreak sum}, \lean{Transfer.\allowbreak isSDS\_\allowbreak comp\_\allowbreak symm}, \lean{Transfer.\allowbreak hasSDS\_\allowbreak of\_\allowbreak quotientEquiv}, \lean{Transfer.\allowbreak hasSDS\_\allowbreak of\_\allowbreak flat}\\
+Cor.~\ref{cor:transferbound} & \lean{Transfer.\allowbreak sub\_\allowbreak le\_\allowbreak card\_\allowbreak sq}\\
+Ex.~\ref{ex:twins} & \lean{Answer.\allowbreak N14602.\allowbreak hasSDS}, \lean{Answer.\allowbreak N14600.\allowbreak hasSDS}, \lean{Answer.\allowbreak N14599.\allowbreak hasSDS}, \lean{Answer.\allowbreak N14598.\allowbreak hasSDS}\\
+Cor.~\ref{rem:nl} & not formalized; the sets for $m = 3$ and $m = 4$: \lean{Answer.N735.hasSDS}, \lean{Answer.N17201.hasSDS}\\
+Thm.~\ref{thm:rdsminus} & \lean{IsRDS.\allowbreak isSDS\_\allowbreak rMinusN\_\allowbreak affine\_\allowbreak sq}; \lean{exists\_\allowbreak isSDS\_\allowbreak rMinusN\_\allowbreak affine\_\allowbreak iff\_\allowbreak sq}\\
+Thm.~\ref{thm:rdscomb} & \lean{isSDS\_\allowbreak rMinusN\_\allowbreak semiregular}, \lean{isSDS\_\allowbreak gMinusRMinusN\_\allowbreak semiregular}, \lean{isSDS\_\allowbreak gMinusTwoRMinusN\_\allowbreak sq}, \lean{isSDS\_\allowbreak gMinusRMinusTwoN\_\allowbreak sq}\\
+Thm.~\ref{thm:doubling} & \lean{isSDS\_\allowbreak double}, \lean{isSDS\_\allowbreak double\_\allowbreak quot}, \lean{isSDS\_\allowbreak double\_\allowbreak prod}, \lean{hasSDS\_\allowbreak prod\_\allowbreak iff}, \lean{Doubling.\allowbreak N448.\allowbreak hasSDS}\\
+Ex.~\ref{ex:doubling} & \lean{Doubling.\allowbreak N448.\allowbreak hasSDS}\\
+Prop.~\ref{prop:skewpds} & \lean{isSDS\_\allowbreak skewMinus}, \lean{skewMinus\_\allowbreak params}, \lean{hasSDS\_\allowbreak skewMinus}\\
+Ex.~\ref{ex:skewpds} & \lean{Tests.\allowbreak SkewPdsO64.\allowbreak isSkewHadamard\_\allowbreak q}, \lean{Tests.\allowbreak SkewPdsO64.\allowbreak isPDS\_\allowbreak b}, \lean{Tests.\allowbreak SkewPdsO64.\allowbreak skewMinus\_\allowbreak eq}, \lean{Tests.\allowbreak SkewPdsO64.\allowbreak isSDS\_\allowbreak sds}, \lean{Tests.\allowbreak SkewPdsO64.\allowbreak params}\\
+Prop.~\ref{prop:lehmer} & not formalized; the sets at $p = 601$, $1289$ and $4201$: \lean{BeyondSets.O530.hasSDS}, \lean{BeyondSets.O531.hasSDS}, \lean{BeyondSets.O532.hasSDS}\\
+Ex.~\ref{ex:n49} & \lean{Answer.\allowbreak N49.\allowbreak isSDS}, \lean{Answer.\allowbreak N49.\allowbreak hasSDS}\\
+Thm.~\ref{thm:planar} & \lean{IsSDS.\allowbreak false\_\allowbreak of\_\allowbreak planarZeros}\\
+Thm.~\ref{thm:pdsconverse} & \lean{FullWeight.\allowbreak e\_\allowbreak neg}, \lean{FullWeight.\allowbreak e\_\allowbreak add\_\allowbreak N}\\
+Cor.~\ref{cor:fullweight} & \lean{not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak d2}\\
+Prop.~\ref{prop:exp27} & \lean{not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak d3}\\
+Thm.~\ref{thm:twotorsion} & \lean{TwoTorsion.\allowbreak not\_\allowbreak hasSDS}\\
+Prop.~\ref{prop:marked} & \lean{not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak marked}, \lean{MarkedCountsInt.\allowbreak not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak counts}\\
+Ex.~\ref{ex:n464} & \lean{n464\_\allowbreak not\_\allowbreak hasSDS}\\
+Thm.~\ref{thm:defect} & \lean{IsSDS.\allowbreak false\_\allowbreak of\_\allowbreak cosetWeights}, \lean{MaCosetCert.\allowbreak not\_\allowbreak hasSDS}\\
+Rem.~\ref{rem:matower} & \lean{MaTowerCert.\allowbreak not\_\allowbreak hasSDS}\\
+Thm.~\ref{thm:epattern} & \lean{General.\allowbreak ma\_\allowbreak exists\_\allowbreak epattern}, \lean{IsSDS.\allowbreak exists\_\allowbreak epattern\_\allowbreak root}, \lean{IsSDS.\allowbreak exists\_\allowbreak epattern}, \lean{EOnlyCert.\allowbreak not\_\allowbreak hasSDS}; ---\\
+Prop.~\ref{prop:blockB} & \lean{false\_\allowbreak of\_\allowbreak blocking}\\
+Prop.~\ref{prop:blockM} & \lean{false\_\allowbreak of\_\allowbreak mass}\\
+Prop.~\ref{prop:blockZ} & \lean{false\_\allowbreak of\_\allowbreak count3}\\
+Prop.~\ref{prop:blockquot} & \lean{FibreQuot.\allowbreak not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak quot}, \lean{not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak quotRes}\\
+Thm.~\ref{thm:edge} & \lean{IsSDS.\allowbreak two\_\allowbreak dvd\_\allowbreak sub\_\allowbreak of\_\allowbreak edge}, \lean{hasSDS\_\allowbreak half\_\allowbreak of\_\allowbreak parity}, \lean{HasSDS.\allowbreak add\_\allowbreak le\_\allowbreak sq}, \lean{EdgeCert.\allowbreak not\_\allowbreak hasSDS}\\
+Cor.~\ref{cor:edgeblocks} & \lean{EdgeBlocks.\allowbreak not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak blocks}, \lean{BlockCert.\allowbreak not\_\allowbreak hasSDS}\\
+Thm.~\ref{thm:rulee} & \lean{RuleE.\allowbreak even\_\allowbreak contract}; \lean{RuleECert.\allowbreak not\_\allowbreak hasSDS}\\
+Prop.~\ref{prop:sc2} & \lean{TwoPowerSlices.\allowbreak level\_\allowbreak of\_\allowbreak ac}, \lean{TwoPowerRing.\allowbreak two\_\allowbreak pow\_\allowbreak dvd\_\allowbreak of\_\allowbreak negacyclic}, \lean{TwoPowerSlices.\allowbreak one\_\allowbreak active}; \lean{not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak sc2Row}\\
+Prop.~\ref{prop:modqsplit} & \lean{ModQSplit.\allowbreak not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak modQ}; \lean{QuotSplit.\allowbreak not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak quot}; \lean{OrbitLattice.\allowbreak not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak orbLat}\\
+Thm.~\ref{thm:confinement} & \lean{Confinement.\allowbreak mul\_\allowbreak le\_\allowbreak of\_\allowbreak confined}; \lean{not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak confineRow}\\
+Prop.~\ref{prop:levels} & \lean{Confinement.\allowbreak exists\_\allowbreak level}, \lean{Confinement.\allowbreak uniform}; \lean{not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak confineRow}\\
+Thm.~\ref{thm:intchannel} & \lean{IntegerChannel.\allowbreak exists\_\allowbreak level\_\allowbreak sign}, \lean{IntegerChannel.\allowbreak fixed\_\allowbreak of\_\allowbreak rel}, \lean{IntegerChannel.\allowbreak mul\_\allowbreak le\_\allowbreak of\_\allowbreak fixed}; \lean{not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak channelRow}\\
+Prop.~\ref{prop:fibreres} & \lean{FibreResidue.\allowbreak false\_\allowbreak of\_\allowbreak resSearch\_\allowbreak fixed}, \lean{FibreResidue.\allowbreak false\_\allowbreak of\_\allowbreak varCheck}\\
+Prop.~\ref{prop:crosslink} & \lean{not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak linkRow}\\
+Prop.~\ref{prop:orbitfibres} & \lean{OrbitFibres.\allowbreak not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak row}, \lean{OrbitImage.\allowbreak not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak f2Row}\\
+Thm.~\ref{thm:periodpair} & \lean{PeriodPair.\allowbreak not\_\allowbreak hasSDS\_\allowbreak pair}\\
+Prop.~\ref{prop:splitsearch} & \lean{IndexQSplit.\allowbreak autocorr\_\allowbreak split}, \lean{IndexQSplit.\allowbreak abs\_\allowbreak shiftDiff\_\allowbreak le}, \lean{IndexQSplit.\allowbreak shiftDiff\_\allowbreak nsmul}, \lean{IndexQSplit.\allowbreak false\_\allowbreak of\_\allowbreak splitCheck}; \lean{IndexQRows.\allowbreak not\_\allowbreak hasSDS\_\allowbreak z140}\\
+Thm.~\ref{thm:z3z3} & \lean{LineBudgets.\allowbreak not\_\allowbreak hasSDS\_\allowbreak data}\\
+Prop.~\ref{prop:ownership} & \lean{not\_\allowbreak hasSDS\_\allowbreak pigeon}, \lean{not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak not\_\allowbreak dvd}\\
+Prop.~\ref{prop:ruleD} & \lean{RuleD.\allowbreak not\_\allowbreak hasSDS}, \lean{RuleD.\allowbreak not\_\allowbreak hasSDS\_\allowbreak joint}, \lean{RuleD.\allowbreak not\_\allowbreak hasSDS\_\allowbreak vec}\\
+Thm.~\ref{thm:dichotomy} & \lean{CentreDichotomy.\allowbreak dichotomy}, \lean{CentreDichotomy.\allowbreak sq\_\allowbreak dvd\_\allowbreak of\_\allowbreak const\_\allowbreak mod}; \lean{not\_\allowbreak hasSDS\_\allowbreak dich}\\
+Prop.~\ref{prop:ruleT} & \lean{not\_\allowbreak hasSDS\_\allowbreak sc}, \lean{not\_\allowbreak hasSDS\_\allowbreak nsc}; \lean{RuleTQuot.\allowbreak not\_\allowbreak hasSDS\_\allowbreak quot}, \lean{not\_\allowbreak hasSDS\_\allowbreak quot\_\allowbreak sc}; \lean{KroneckerExempt.\allowbreak not\_\allowbreak hasSDS\_\allowbreak sc\_\allowbreak exempt}\\
+Prop.~\ref{prop:amnoncyclic} & not formalized; the cyclic forms are Theorems~\ref{thm:signedam}, \ref{thm:intchannel} and~\ref{thm:confinement}\\
+Prop.~\ref{prop:klein} & \lean{KleinTomography.\allowbreak klein\_\allowbreak demands}, \lean{not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak kleinKills}, \lean{KleinCert.\allowbreak not\_\allowbreak hasSDS}\\
+Ex.~\ref{ex:twist} & \lean{not\_\allowbreak hasSDS\_\allowbreak 90\_\allowbreak 18\_\allowbreak 2}, \lean{not\_\allowbreak hasSDS\_\allowbreak 90\_\allowbreak 72\_\allowbreak 8}\\
+Prop.~\ref{prop:join2} & \lean{not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak join1Row}\\
+Prop.~\ref{prop:join4} & \lean{not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak kleinJoinRow}\\
+Prop.~\ref{prop:join8} & \lean{not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak klein3Row}, \lean{not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak z4z2Row}\\
+Prop.~\ref{prop:halvedjoin} & \lean{HalvedJoin.\allowbreak exists\_\allowbreak halfPair}, \lean{HalfPairCert.\allowbreak not\_\allowbreak hasSDS}\\
+Prop.~\ref{prop:oddfibre} & \lean{not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak liftJoinRow}, \lean{not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak noTwistRow}\\
+Prop.~\ref{prop:twoadic} & \lean{TwoAdicJoin.\allowbreak exists\_\allowbreak normal}; \lean{TwoAdicJoin.\allowbreak not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak row}\\
+Prop.~\ref{prop:spike} & \lean{SpikeRule.\allowbreak even\_\allowbreak of\_\allowbreak spike}; \lean{not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak spikeNoTRow}\\
+{\raggedright Baumert's method (Appendix~\ref{app:searches})\par} & \lean{CyclicSpectrum.\allowbreak prim\_\allowbreak descent}, \lean{CyclicSearch.\allowbreak not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak cycSearch}\\
+{\raggedright Contraction, then lift (Appendix~\ref{app:searches})\par} & \lean{LiftSearch.\allowbreak not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak lift}\\
+\bottomrule
+\end{longtable}
+\endgroup
