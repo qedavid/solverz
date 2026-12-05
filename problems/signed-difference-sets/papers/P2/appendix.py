@@ -2,18 +2,22 @@
 
 A statement's claims are read from the `% C<n>` comment on its \\begin line (or on its \\label line); each claim's Lean names come
 from the Lean column of ../../claims/_claims.md, corrected by RENAME and preceded by the statement's own theorems in CLOSER (not
-repeated; REPLACED: the claims' names are dropped, as they are not this statement's theorem). A remark gets a row only if CLOSER
-lists it; NOTE gives the text of a row without a single Lean name; CLAUSE adds a remark in brackets after a row's
-names; EXTRA lists the searches of Appendix C, which are not numbered
-statements. Every name is checked to be declared in the Lean library. Run it after a change to the statements or the claims. How the cited Lean relates to each printed statement is
-audited in data/scope.tsv (an internal file, not printed).
+repeated; REPLACED: the claims' names are dropped, as they are not this statement's theorem); TESTS go last, after a semicolon.
+A remark gets a row only if CLOSER lists it; NOTE gives the text of a row without a single Lean name; the remarks in brackets
+after a row's names come from AS_TEST, CYCLO_ROWS, T_ARITH_ROWS and CLAUSE; EXTRA lists the searches of Appendix C, which are
+not numbered statements. Every name is checked to be declared in a git-tracked module of the root's import closure. Run it
+after a change to the statements or the claims. How the cited Lean relates to each printed statement is audited in
+data/scope.tsv (an internal file, not printed).
 """
 import re
+import subprocess
 from pathlib import Path
 
 HERE = Path(__file__).parent
 PROBLEM = HERE.parents[1]
-LEAN = PROBLEM / "lean" / "SignedDifferenceSets"
+ROOT_MODULE = "SignedDifferenceSets"
+LEAN = PROBLEM / "lean" / ROOT_MODULE
+IMPORT = re.compile(r"^(?:public |private )?import (\S+)", re.M)
 SECTIONS = ["introduction", "preliminaries", "counting", "characters", "primeonce", "fielddescent", "multipliers", "lines", "constructions", "census", "technical"]
 REMARK = "remark"  # listed only when CLOSER names it
 ENVS = ("theorem", "lemma", "proposition", "corollary", "example", "result", REMARK)  # also their dagger forms (a trailing d)
@@ -91,10 +95,10 @@ CLOSER = {
     "thm:halving": ["hasSDS_half_of_parity", "halves_of_isSDS", "IsSDS.exists_halving_params", "exists_halves_params"],
     "prop:divided": ["General.ma_exists_divided", "General.ma_exists_divided2", "General.ma_dvd_contract_quot_sub",
                      "IsSDS.exists_divided", "IsSDS.exists_divided2", "Ma.dvd_contract_quot_sub", "IsSDS.prod_dvd_divided_sub"],
-    "cor:mod8": ["General.ma_mod8", "not_hasSDS_of_maDescent", "DescentCert.not_hasSDS"],  # C26's HalfCert.not_hasSDS is thm:halving's
+    "cor:mod8": ["General.ma_mod8"],  # C26's HalfCert.not_hasSDS is thm:halving's
     "thm:block": ["General.block", "FibreBlock.IsSDS.block_cls", "FibreBlock.block"],
     "rem:defect": ["FibreBlock.sum_prim_sq"],  # Lemma (variation along P)
-    "thm:epattern": ["General.ma_exists_epattern", "IsSDS.exists_epattern_root", "IsSDS.exists_epattern", "EOnlyCert.not_hasSDS"],  # C113, normal form along P
+    "thm:epattern": ["General.ma_exists_epattern", "IsSDS.exists_epattern_root", "IsSDS.exists_epattern"],  # C113, normal form along P
     "lem:pointmass": ["General.pointmass", "General.exists_multiplier_of_dvd_W"],
     "thm:defectmult": ["General.exists_fixed_of_defect", "IsSDS.exists_fixed_of_defect"],
     "thm:ramified": ["General.exists_fixed_of_ramified_one", "RM.pow_dvd_cross_ram", "General.pointmass"],
@@ -111,8 +115,7 @@ CLOSER = {
     "ex:johnsen": ["Multipliers.Johnsen.N170.counterexample", "Multipliers.Johnsen.N170.hypotheses",
                    "Multipliers.Johnsen.N672.counterexample", "Multipliers.Johnsen.N672.hypotheses"],
     "prop:johnsensigned": ["IsSDS.dvd_card_mul_sub_sum", "IsSDS.dvd_card_and_dvd_sum"],
-    "prop:forced": ["IndexQ.two_mul_le_forced", "IndexQ.two_mul_le_forced_minus", "IndexQ.not_hasSDS_of_forcedRow",
-                    "IndexQ.not_hasSDS_of_forcedSignRow"],
+    "prop:forced": ["IndexQ.two_mul_le_forced", "IndexQ.two_mul_le_forced_minus"],
     "prop:splitsearch": ["IndexQSplit.autocorr_split", "IndexQSplit.abs_shiftDiff_le", "IndexQSplit.shiftDiff_nsmul",
                          "IndexQSplit.false_of_splitCheck"],
     "thm:ils": ["TomographyFlat.sum_contract_flat", "Tomography.sum_contract_lines"],
@@ -121,8 +124,8 @@ CLOSER = {
     "thm:dichotomy": ["CentreDichotomy.dichotomy", "CentreDichotomy.sq_dvd_of_const_mod"],
     # the technical appendix
     "prop:exp27": ["not_hasSDS_of_d3"],
-    "thm:edge": ["IsSDS.two_dvd_sub_of_edge", "hasSDS_half_of_parity", "HasSDS.add_le_sq", "EdgeCert.not_hasSDS"],
-    "cor:edgeblocks": ["EdgeBlocks.not_hasSDS_of_blocks", "BlockCert.not_hasSDS"],
+    "thm:edge": ["IsSDS.two_dvd_sub_of_edge", "hasSDS_half_of_parity", "HasSDS.add_le_sq"],
+    "cor:edgeblocks": ["EdgeBlocks.not_hasSDS_of_blocks"],
     "thm:rulee": ["RuleE.even_contract"],
     "prop:blockB": ["false_of_blocking"],
     "prop:blockM": ["false_of_mass"],
@@ -136,12 +139,11 @@ CLOSER = {
     "prop:fibreres": ["FibreResidue.false_of_resSearch_fixed", "FibreResidue.false_of_varCheck"],
     "prop:orbitfibres": ["OrbitFibres.not_hasSDS_of_row", "OrbitImage.not_hasSDS_of_f2Row"],
     "prop:ruleD": ["RuleD.not_hasSDS", "RuleD.not_hasSDS_joint", "RuleD.not_hasSDS_vec"],
-    "prop:halvedjoin": ["HalvedJoin.exists_halfPair", "HalfPairCert.not_hasSDS"],
+    "prop:halvedjoin": ["HalvedJoin.exists_halfPair"],
     "prop:twoadic": ["TwoAdicJoin.exists_normal"],
     "prop:spike": ["SpikeRule.even_of_spike"],
     # section 9
-    "res:onezero": ["General.IsSDS.dvd_of_oneZero", "General.IsSDS.skew_of_oneZero", "IsSDS.sum_eq_zero_or",
-                    "OneZero.not_hasSDS_of_oneZeroRow"],
+    "res:onezero": ["General.IsSDS.dvd_of_oneZero", "General.IsSDS.skew_of_oneZero", "IsSDS.sum_eq_zero_or"],
     # constructions
     "ex:doubling": ["Doubling.N448.hasSDS"],
     "thm:rdsminus": ["IsRDS.isSDS_rMinusN_affine_sq"],
@@ -150,7 +152,7 @@ CLOSER = {
                      "Transfer.hasSDS_of_flat"],
     "cor:transferbound": ["Transfer.sub_le_card_sq"],
     "ex:twins": ["Answer.N14602.hasSDS", "Answer.N14600.hasSDS", "Answer.N14599.hasSDS", "Answer.N14598.hasSDS"],
-    "thm:doubling": ["isSDS_double", "isSDS_double_quot", "isSDS_double_prod", "hasSDS_prod_iff", "Doubling.N448.hasSDS"],
+    "thm:doubling": ["isSDS_double", "isSDS_double_quot", "isSDS_double_prod", "hasSDS_prod_iff"],
     "prop:skewpds": ["isSDS_skewMinus", "skewMinus_params", "hasSDS_skewMinus"],
     "ex:skewpds": ["Tests.SkewPdsO64.isSkewHadamard_q", "Tests.SkewPdsO64.isPDS_b", "Tests.SkewPdsO64.skewMinus_eq",
                    "Tests.SkewPdsO64.isSDS_sds", "Tests.SkewPdsO64.params"],
@@ -167,9 +169,13 @@ CLOSER = {
     "ex:tomosq": ["TomographySquareRows.N5091.not_hasSDS"],
     # the technical appendix, new in step C10
     "prop:marked": ["not_hasSDS_of_marked", "not_hasSDS_of_counts"],
+    # the audits of 2026-12-05 (R146 M9, R147 O1, R149 O3)
+    "thm:defect": ["IsSDS.false_of_cosetWeights"],
+    "thm:z3z3": ["LineBudgets.not_hasSDS"],
+    "prop:modqsplit": ["QuotSplit.no_vector_of_split"],
     "rem:matower": ["MaTowerCert.not_hasSDS"],
     "prop:sc2": ["TwoPowerSlices.level_of_ac", "TwoPowerRing.two_pow_dvd_of_negacyclic", "TwoPowerSlices.one_active"],
-    "prop:klein": ["KleinTomography.klein_demands", "not_hasSDS_of_kleinKills", "KleinCert.not_hasSDS"],
+    "prop:klein": ["KleinTomography.klein_demands"],
     "lem:descentbound": ["FieldDescent.totient_mul_le_of_chi"],
     "ex:unram": ["unramifiedRows1_not_hasSDS"],
     "ex:forced": ["IndexQSignRows.n63314_not_hasSDS"],
@@ -196,8 +202,36 @@ NOTE = {
                    r"\lean{BeyondSets.O531.hasSDS}, \lean{BeyondSets.O532.hasSDS}",
     "prop:amnoncyclic": r"not formalized; the cyclic forms are Theorems~\ref{thm:signedam}, \ref{thm:intchannel} "
                         r"and~\ref{thm:confinement}",
+    "rem:leungschmidtAB": r"not formalized; the library has the cyclic cases with a finite check in place of the "
+                          r"descent: Theorems~\ref{thm:confinement} and~\ref{thm:intchannel}, "
+                          r"Proposition~\ref{prop:levels} and Theorem~\ref{thm:inertia}",
 }
-CYCLO = r"the hypothesis \lean{CycloFacts} by {0}"
+# label -> tests and certificates that apply the statement to cases (printed last, after a semicolon)
+TESTS = {
+    "cor:mod8": ["not_hasSDS_of_maDescent", "DescentCert.not_hasSDS"],
+    "thm:epattern": ["EOnlyCert.not_hasSDS"],
+    "prop:forced": ["IndexQ.not_hasSDS_of_forcedRow", "IndexQ.not_hasSDS_of_forcedSignRow"],
+    "thm:edge": ["EdgeCert.not_hasSDS"],
+    "cor:edgeblocks": ["BlockCert.not_hasSDS"],
+    "prop:halvedjoin": ["HalfPairCert.not_hasSDS"],
+    "prop:klein": ["not_hasSDS_of_kleinKills", "KleinCert.not_hasSDS"],
+    "res:onezero": ["OneZero.not_hasSDS_of_oneZeroRow"],
+    "thm:doubling": ["Doubling.N448.hasSDS"],
+    "thm:johnsonA": ["JohnsonARows.n31416_not_hasSDS"],
+}
+# rows whose names are only the soundness of a finite check (R147 O1)
+AS_TEST = {"thm:defect", "rem:matower", "prop:blockquot", "prop:modqsplit", "prop:fibreres", "prop:crosslink",
+           "prop:orbitfibres", "prop:ownership", "prop:ruleD", "prop:join2", "prop:join4", "prop:join8", "prop:oddfibre",
+           "thm:periodpair", "thm:z3z3"}
+AS_TEST_TEXT = "as a test"
+# rows whose theorems assume CycloFacts at a prime and a power of it, which General.cycloFacts_pow proves (R147 O2, R149 O1)
+CYCLO_LEMMA = "General.cycloFacts_pow"
+CYCLO_ROWS = {"thm:lineblocks", "thm:defect", "prop:ruleD", "prop:ruleT", "thm:edge", "cor:edgeblocks", "prop:ownership",
+              "prop:halvedjoin", "prop:blockB", "prop:blockM"}
+# rows whose theorems take the arithmetic of t as hypotheses, checked for each case by the row theorems (R149 O1)
+T_ARITH = r"with the arithmetic of $t$ as hypotheses, checked for each case"
+T_ARITH_ROWS = {"thm:confinement", "prop:levels", "thm:intchannel"}
+CYCLO = r"with the hypothesis \lean{CycloFacts} at a prime and a power of it, which {0} proves"
 # label -> a remark in brackets after the row's names, with {0}, {1}, ... for Lean names (checked like the others)
 CLAUSE = {
     "prop:box": (r"the first with Result~\ref{lem:contraction}, for coset sums that are not all equal, as $n\neq0$ "
@@ -213,6 +247,15 @@ CLAUSE = {
     "ex:twins": (r"the four sets; the pieces and the transfer between them are not formalized", []),
     "ex:skewpds": (r"for the given $Q$ and $B$; that they are Paley's set and the set of Berlekamp, van Lint and Seidel "
                    r"is not formalized", []),
+    "thm:pdsconverse": (r"in the form $E = E^{(-1)}$ and $4(N(g)+e(g)) = \beta$ for $g\neq0$", []),
+    "prop:blockZ": (r"with $B = 27\,\delta_{x,0}$ and the fibre sizes as hypotheses, checked for each group", []),
+    "prop:sc2": (r"the first states it, the other two are its steps", []),
+    "thm:periodpair": (r"with the class data and the certificate {0} as hypotheses; the class data for $r = 7$ and "
+                       r"$r = 11$: {1}, {2}, {3}, {4}",
+                       ["PeriodPair.PairKills", "PeriodPairRows.hM7", "PeriodPairRows.hM7'", "PeriodPairRows.hM11",
+                        "PeriodPairRows.hM11'"]),
+    "thm:dichotomy": (r"with $t\in M(n,r)$ as a hypothesis", []),
+    "prop:spike": (r"with the integer $M$ that is $1$ on $P$ and $0$ on $Q$ as a hypothesis", []),
 }
 # the searches of Appendix C (paragraphs, not numbered statements): row heading, claim
 EXTRA = [
@@ -235,11 +278,35 @@ def lean_names() -> dict[str, list[str]]:
     return names
 
 
+def root_files() -> list[Path]:
+    """The git-tracked files of the modules that the library root imports, transitively (R147 W1): a name in a module
+    outside the root's closure, or in a file that is not committed, does not count."""
+    tracked = set(subprocess.run(["git", "ls-files", "--", "."], cwd=LEAN.parent, capture_output=True, text=True,
+                                 check=True).stdout.splitlines())
+    seen, stack, out = set(), [ROOT_MODULE], []
+    while stack:
+        mod = stack.pop()
+        if mod in seen:
+            continue
+        seen.add(mod)
+        rel = mod.replace(".", "/") + ".lean"
+        if rel not in tracked:
+            continue
+        p = LEAN.parent / rel
+        out.append(p)
+        stack += [m for m in IMPORT.findall(p.read_text(encoding="utf-8", errors="replace")) if m.startswith(ROOT_MODULE)]
+    assert len(out) > 1, "the root's import closure is empty"
+    return out
+
+
+FILES = root_files()
+
+
 def declared(rows: bool) -> set[str]:
-    """The last components of every declaration of the library's files (General/ included); the case files only if `rows`."""
+    """The last components of every declaration of the root's files (General/ included); the case files only if `rows`."""
     out = set()
-    for p in LEAN.rglob("*.lean"):
-        if any("Rows" in d for d in p.relative_to(LEAN).parts[:-1]) != rows:
+    for p in FILES:
+        if any("Rows" in d for d in p.relative_to(LEAN.parent).parts[1:-1]) != rows:
             continue
         out.update(n.split(".")[-1] for n in DECL.findall(p.read_text(encoding="utf-8", errors="replace")))
     return out
@@ -254,9 +321,9 @@ LEAN_REF = re.compile(r"\\lean\{([^}]*)\}")
 
 
 def qualified() -> set[str]:
-    """The full names of the library's declarations, from the namespaces they are declared in (comments skipped)."""
+    """The full names of the root's declarations, from the namespaces they are declared in (comments skipped)."""
     out = set()
-    for p in LEAN.rglob("*.lean"):
+    for p in FILES:
         text = re.sub(r"/-.*?-/", "", p.read_text(encoding="utf-8", errors="replace"), flags=re.S)
         stack: list[list[str]] = []  # one entry per open namespace or section
         for line in text.splitlines():
@@ -321,23 +388,29 @@ def main() -> None:
             continue
         claims = list(dict.fromkeys(claims))
         groups = [[qualify(n) for n in CLOSER[label]]] if label in CLOSER else []
+        tests = [qualify(n) for n in TESTS.get(label, [])]
+        cited = {n for g in groups for n in g} | set(tests)
         if label not in REPLACED:
-            for c in claims:  # a claim's names, without those CLOSER already cites
-                rest = [qualify(n) for n in names.get(c, []) if n not in CLOSER.get(label, [])]
-                if rest or not names.get(c):
+            for c in claims:  # a claim's names, without those CLOSER and TESTS already cite; an empty group is dropped
+                rest = [q for n in names.get(c, []) if (q := qualify(n)) not in cited]
+                if rest:
                     groups.append(rest)
-        clause = ""
-        if label in CLAUSE:
-            text, own = CLAUSE[label]
+        if tests:
+            groups.append(tests)
+        parts = ([(AS_TEST_TEXT, [])] if label in AS_TEST else []) + ([(CYCLO, [CYCLO_LEMMA])] if label in CYCLO_ROWS else []) \
+            + ([(T_ARITH, [])] if label in T_ARITH_ROWS else []) + ([CLAUSE[label]] if label in CLAUSE else [])
+        texts = []
+        for text, own in parts:
             own = [qualify(n) for n in own]
             printed += own + LEAN_REF.findall(text)
             missing += [(label, n) for n in own if n.split(".")[-1] not in known]
             for i, n in enumerate(own):
                 text = text.replace(f"{{{i}}}", tex_lean([n]))
-            clause = f" ({text})"
+            texts.append(text)
+        clause = f" ({'; '.join(texts)})" if texts else ""
         missing += [(label, n) for g in groups for n in g if n.split(".")[-1] not in known]
         printed += [n for g in groups for n in g]
-        rows.append(f"{ref}~\\ref{{{label}}} & {'; '.join(tex_lean(g) for g in groups)}{clause}\\\\")
+        rows.append(f"{ref}~\\ref{{{label}}} & {'; '.join(tex_lean(g) for g in groups) or tex_lean([])}{clause}\\\\")
         labels.append(label)
     for heading, claim, own in EXTRA:
         group = [qualify(n) for n in own + [n for n in names[claim] if n not in own]]
@@ -352,19 +425,22 @@ def main() -> None:
     unresolved = sorted({n for n in printed if "SignedDifferenceSets." + n not in full})
     assert not unresolved, unresolved
     assert len(labels) == len(set(labels)), [l for l in labels if labels.count(l) > 1]
-    assert set(CLOSER) | set(NOTE) | set(CLAUSE) <= set(labels) and REPLACED <= set(CLOSER), (set(CLOSER) - set(labels), REPLACED - set(CLOSER))
+    keyed = set(CLOSER) | set(NOTE) | set(CLAUSE) | set(TESTS) | AS_TEST | CYCLO_ROWS | T_ARITH_ROWS
+    assert keyed <= set(labels) and REPLACED <= set(CLOSER), (keyed - set(labels), REPLACED - set(CLOSER))
     body = "\n".join(rows)
     (HERE / "sections" / "appendix.tex").write_text(r"""\section{Index of Lean names}\label{app:lean}
 
 Every statement of this paper that a case or a set rests on is a theorem of the library in~\repo{} at the tag
 \texttt{\baselineTag}, namespace \lean{SignedDifferenceSets}. The table lists the Lean names of each numbered
 statement: first the theorems that state it as printed, then, after a semicolon, the tests and certificates that apply it to the
-cases. A Result quoted as published is formalized in the form of the Corollary that follows it. A statement with a dagger is
-not formalized; its row says what the library has of it. Names beginning with \lean{General.} are the general
-forms of the main theorems, in the library's folder \texttt{General}. For an Example the table gives the theorem of its case. The
-last rows are the two searches of Appendix~\ref{app:searches} that are not numbered statements. Every settled case is a theorem \lean{¬ HasSDS G k λ} or
-\lean{HasSDS G k λ} in a case file, listed with the case in the repository's table \texttt{instances.csv}; every set is in
-\texttt{objects/}.
+cases. A row marked ``as a test'' formalizes a criterion whose hypothesis is a finite check as the soundness of that check
+(Section~\ref{sec:conventions}); a remark in brackets also names a hypothesis that the theorems have beyond the printed ones,
+and how it is discharged. A Result is formalized as printed, or in the form of the Corollary after it, as its row says. A
+statement with a dagger is not formalized; its row says what the library has of it. Names beginning with \lean{General.} are
+the general forms of the main theorems, in the namespace \lean{General}. For an Example the table gives the theorem of its
+case. The last rows are the two searches of Appendix~\ref{app:searches} that are not numbered statements. Every settled case
+is a theorem \lean{¬ HasSDS G k λ} or \lean{HasSDS G k λ}, or a theorem about a list of rows that contains the case, in a case
+file, listed with the case in the repository's table \texttt{instances.csv}; every set is in \texttt{objects/}.
 
 \begingroup\small
 \begin{longtable}{@{}p{0.16\textwidth}p{0.80\textwidth}@{}}
