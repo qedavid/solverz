@@ -6,10 +6,11 @@ Until 2026-12-04 this file also held the history since 2026-11-09; it is in git:
 `git show 017c771c:problems/signed-difference-sets/state.md`.
 **Next step.** Phase A: round 2 of the clean pass, the two checks, round 3 (the stale records), the new baseline,
 the v1.0 data release; then the audit's wave 1 (`papers/P2/drafts/audit-plan.md`).
-**Running** (night of 2026-12-05, the user's go): the credits agent (Johnson comparison, `papers/P2/drafts/johnson-credits-log.md`),
-the Introduction writer (`papers/P2/drafts/intro-plan.md`), audits F6 (App A first half, R145) and F7 (second half, R146);
-next when a slot frees: O3 (Section 11 and App D). Not tonight: Section 10, 12, App B-C audits and the next baseline
-(the user's points of 2026-12-05 on Section 10, the sieve, 'How to attack', Gordon's v2.0 change them).
+**Running** (night of 2026-12-05): audit O3 (Section 11, App D, `reviews/R147.md`); the fix agent for R149 (App A first
+half), R146 (second half) and R148 (the Introduction), log `papers/P2/drafts/audit2-fixes-log.md`. Done tonight: the
+Johnson credits (`drafts/johnson-credits-log.md`), the Introduction (baf0b8f6), audits R146, R148, R149, Z120.
+**Review IDs:** the user's other session also writes reviews here (R145, the data release). Check `git log -- reviews/R<n>.md`
+before using an ID; the audit of App A's first half moved from R145 to R149.
 **Morning, with the user:** the Introduction; the findings of F6, F7, O3; the user's eight points on Sections 9 to 11.
 Finished this evening: the baseline agent (Z111-Z115, the census class
 "compiled here", the root with 107 more modules, three root builds `--wfail`, axioms clean, 24 candidates in
