@@ -11,6 +11,11 @@ half), R146 (second half) and R148 (the Introduction), log `papers/P2/drafts/aud
 Johnson credits (`drafts/johnson-credits-log.md`), the Introduction (baf0b8f6), audits R146, R148, R149, Z120.
 Also running (the second session, since 2026-12-05 03:25): the refuter's second round on the data release's
 credits and first_public (snapshot 20ac8eed; report `scratch/release-v1.0/round2/report.md`).
+**Night queue (the user, 03:45):** now only light work (15% usage left until 06:50): the Lean agent (App A gaps) and
+refuter R150 (Prop 'levels', R149 U1). After 06:50, at most 3 agents: (1) two small Lean results (Hollon-Rangaswamy-
+Setlur, Result 2.8; the relative difference set fold, Section 10.6), (3) the Klein3Rows 11-14 generator fault and its
+11 cases, (4) a counterexample search for open problem 3 (Ma-Schmidt with coefficients in {0, +-1}). A timer wakes
+the main session at 06:51.
 **Review IDs:** the user's other session also writes reviews here (R145, the data release). Check `git log -- reviews/R<n>.md`
 before using an ID; the audit of App A's first half moved from R145 to R149.
 **Morning, with the user:** the Introduction; the findings of F6, F7, O3; the user's eight points on Sections 9 to 11.
