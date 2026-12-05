@@ -8,7 +8,8 @@ cases. A row marked ``as a test'' formalizes a criterion whose hypothesis is a f
 and how it is discharged. A Result is formalized as printed, or in the form of the Corollary after it, as its row says. A
 statement with a dagger is not formalized; its row says what the library has of it. Names beginning with \lean{General.} are
 the general forms of the main theorems, in the namespace \lean{General}. For an Example the table gives the theorem of its
-case. The last rows are the two searches of Appendix~\ref{app:searches} that are not numbered statements. Every settled case
+case. The first row is the count of settled cases in Section~\ref{sec:intro}, and the last rows are the two searches of
+Appendix~\ref{app:searches}; none of these is a numbered statement. Every settled case
 is a theorem \lean{¬ HasSDS G k λ} or \lean{HasSDS G k λ}, or a theorem about a list of rows that contains the case, in a case
 file, listed with the case in the repository's table \texttt{instances.csv}; every set is in \texttt{objects/}.
 
@@ -18,7 +19,7 @@ file, listed with the case in the repository's table \texttt{instances.csv}; eve
 Statement & Lean\\
 \midrule
 \endhead
-Thm.~\ref{thm:main} & one theorem for each case: the column \texttt{lean} of \texttt{instances.csv} and of \texttt{papers/P2/data/cases.tsv}\\
+{\raggedright The settled cases (Section~\ref{sec:intro})\par} & one theorem for each case: the column \texttt{lean} of \texttt{instances.csv} and of \texttt{papers/P2/data/cases.tsv}\\
 Result~\ref{lem:square} & \lean{IsSDS.\allowbreak sum\_\allowbreak sq}\\
 Result~\ref{lem:translate} & \lean{IsSDS.\allowbreak translate}, \lean{IsSDS.\allowbreak neg}\\
 Result~\ref{lem:contraction} & \lean{abs\_\allowbreak contract\_\allowbreak le}, \lean{card\_\allowbreak fibre\_\allowbreak eq}, \lean{sum\_\allowbreak fibre}, \lean{IsSDS.\allowbreak contract\_\allowbreak sq}, \lean{IsSDS.\allowbreak contract\_\allowbreak autocorr}, \lean{IsSDS.\allowbreak sum\_\allowbreak abs\_\allowbreak contract\_\allowbreak le}, \lean{IsSDS.\allowbreak sum\_\allowbreak abs\_\allowbreak contract\_\allowbreak parity}\\

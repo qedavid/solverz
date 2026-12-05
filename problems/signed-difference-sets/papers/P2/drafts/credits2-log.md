@@ -50,3 +50,32 @@ Rows where methods.tsv and P2 differ and P2 stays (for the release, not changed 
   (1995a, `ma-schmidt-jcta`, Thm 3.2) since R142 W2 (88936513), after the release's snapshot.
 - `defectmult`: methods.tsv "(see Leung, Ma and Schmidt 2014)"; P2 cites Gordon and Schmidt, Result 1.3, since R138
   O3/M7 (618ec493), which found both numbers right and asked for one.
+
+Commit 9d4b31ce.
+
+## 2 and 4. Introduction, abstract, index; Gordon's table
+
+- Lead paragraph: "Of the cases in the table of signed difference sets that Gordon maintains [gordon-db],
+  \openAfterHeWu{} were open after the work of He and Wu. We settle \ourRows{} of them (\ourShare%): we give a set in
+  \ourExists{} of them and prove that the other \ourNone{} have none. Each case is settled by a theorem that the proof
+  assistant Lean 4 has checked, in the library described in Section 11." It carries the count of the former
+  Theorem 1.1 (its share and its pointer to Section 11 included), and is the one full mention of the table (item 4).
+- Section 1.1: "His table [gordon-db] records" -> "Gordon's table records".
+- Theorem 1.1 (`thm:main`) deleted (no theorem environment); the next paragraph "Of the cases that Theorem 1.1 leaves"
+  -> "Of the cases we do not settle". No other reference to `thm:main` in the paper.
+- Section 1.3: "Four results show their kind" -> "Five"; new second item, after CW(195,100): Sylow divisibility
+  (Theorem 4.22), parts (a) and (b) as printed in Section 4 (for p = 2 and w < t the power of 2 in s is exactly
+  2^w), "No self-conjugacy is assumed; the proof extends Turyn's argument [turyn, Lemma 3] to the ramified prime p"
+  (the credit of methods.tsv `sylow`: "extends Turyn 1965"). Corollary 5.7 had already left the list (b9d5dc64).
+- Section 1.3, last sentence: "most were found by searches that the theory guides (Section 10.3, Appendix B.2)" ->
+  "the sets come from searches and constructions (Section 9, Appendix B)".
+- Abstract: not changed. It does not name Corollary 5.7 (removed in b9d5dc64), and it names the table as "Gordon's
+  table of signed difference sets in abelian groups", which stands alone as the abstract must.
+- `appendix.py`: the row of `thm:main` (a NOTE keyed by the label, which the script's check requires to exist) is now
+  the constant `CASES_ROW`, printed first as "The settled cases (Section 1)" with the same text; the lead paragraph
+  says "The first row is the count of settled cases in Section 1, and the last rows are the two searches of
+  Appendix B; none of these is a numbered statement." `python appendix.py` run: 141 rows, the diff is these two places.
+- Item 4 elsewhere: `sections/census.tex` l. 11 still names the table in full ("Gordon's La Jolla Signed Difference
+  Set Repository [gordon-db], which we call Gordon's table") and is left to the census session (listed for the
+  researcher). The other mentions outside the Introduction already say "Gordon's table"; the caption of Figure 1
+  (`figures/open.tex`) says "Gordon's table [gordon-db]", kept.

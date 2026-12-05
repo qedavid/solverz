@@ -1,10 +1,10 @@
 \section{Introduction}\label{sec:intro}
 \hypersetup{pdftitle={Signed difference sets in abelian groups: classical methods, new nonexistence criteria and constructions, formally verified in Lean}}
 
-We settle \ourRows{} of the \openAfterHeWu{} cases of Gordon's table of signed difference sets in abelian groups
-that were open after the work of He and Wu: we give a set in \ourExists{} of them and prove that the other
-\ourNone{} have none. Each case is settled by a theorem that the proof assistant Lean~4~\cite{lean4,mathlib} has
-checked. For \othersFirst{} of these cases, \exFirstOthers{} of them with a set, an earlier public record of the
+Of the cases in the table of signed difference sets that Gordon maintains~\cite{gordon-db}, \openAfterHeWu{} were
+open after the work of He and Wu. We settle \ourRows{} of them (\ourShare\%): we give a set in \ourExists{} of them
+and prove that the other \ourNone{} have none. Each case is settled by a theorem that the proof assistant
+Lean~4~\cite{lean4,mathlib} has checked, in the library described in Section~\ref{sec:method}. For \othersFirst{} of these cases, \exFirstOthers{} of them with a set, an earlier public record of the
 answer is in one of the sources named at the end of Section~\ref{sec:intro-table}.
 
 \subsection{Signed difference sets and Gordon's table}\label{sec:intro-table}
@@ -17,20 +17,14 @@ $G$ is an element $D$ of the group ring $\mathbb{Z}[G]$ with coefficients in $\{
 that is, $D$ has $k$ nonzero coefficients and $\sum_xD(x)D(x+g) = \lambda$ for every $g\neq0$. Gordon~\cite{gordon}
 introduced these objects as a common generalization of difference sets, which have no coefficient $-1$, and of
 circulant weighing matrices, which have $\lambda = 0$ and $G$ cyclic. For cyclic $G$ these are the ternary
-sequences with two-level autocorrelation~\cite{hrs}; constructions are in~\cite{gordon,hcg}. His table~\cite{gordon-db} records, for each
+sequences with two-level autocorrelation~\cite{hrs}; constructions are in~\cite{gordon,hcg}. Gordon's table records, for each
 parameter set in its range and each abelian group of order $v$, whether a signed difference set exists, does not
 exist, or is not known; we call a parameter set with one group a \emph{case}. In the version we start from,
 \sourceOpen{} of the \tableRows{} cases are open. He and Wu~\cite{he-wu} settled \heWuSettled{} of them by four
 nonexistence criteria and by constructions.
 
-\begin{theorem}\label{thm:main}
-Of the \openAfterHeWu{} cases of~\cite{gordon-db} that are open after~\cite{he-wu}, \ourExists{} have a signed
-difference set and \ourNone{} have none. For each of these \ourRows{} cases (\ourShare\% of them) the statement is a
-theorem of the Lean library described in Section~\ref{sec:method}.
-\end{theorem}
-
-Figure~\ref{fig:open} shows the open cases by group order, before and after. Of the cases that Theorem~\ref{thm:main}
-leaves, \sieveElsewhere{} are decided by published results, by version~2.0 of the table or by sets of Johnson's
+Figure~\ref{fig:open} shows the open cases by group order, before and after. Of the cases we do not settle,
+\sieveElsewhere{} are decided by published results, by version~2.0 of the table or by sets of Johnson's
 dataset~\cite{johnson-sds} (Section~\ref{sec:settling}); among them are \correctionsOpen{} that the table lists as
 open although published results decide them (Section~\ref{sec:corrections}). The other \stillOpen{} cases are not
 settled here. Other public sources claim an answer for most of them, and \unionOpen{} are decided in no source we
@@ -119,13 +113,18 @@ Signed combinations of relative difference sets; a skew Hadamard difference set 
 \subsection{New results}\label{sec:intro-new}
 
 Where the classical results did not decide a case, we looked for new criteria, and for constructions where a
-search found a set. Four results show their kind. In each, $D$ is a signed difference set with parameters
+search found a set. Five results show their kind. In each, $D$ is a signed difference set with parameters
 $(v,k,\lambda)$ in $G$.
 
 \begin{itemize}
 \item \emph{A circulant weighing matrix} (Theorem~\ref{thm:cw195}). There is no circulant weighing matrix
   $\mathrm{CW}(195,100)$. Arasu, Gordon and Zhang~\cite[Table~10]{agz} list this case as open. The proof is
   Turyn's argument with the two primes $2$ and $5$, which are self-conjugate modulo $65$ but not modulo $195$.
+\item \emph{Sylow divisibility} (Theorem~\ref{thm:sylow}). Let $G$ have a quotient of order $p^t$ for an odd prime
+  $p$. If $p^e$ divides $n$, then $p^{\min(t,\lceil e/2\rceil)}$ divides the coefficient sum $s$. For $p = 2$ and
+  $t\ge1$, $n = m^2$ is a square, and if $2^w$ is the power of $2$ in $m$ and $w<t$, then $2^w$ is the power of $2$
+  in $s$. No self-conjugacy is assumed; the proof extends Turyn's argument~\cite[Lemma~3]{turyn} to the
+  ramified prime $p$.
 \item \emph{Cube rule} (Theorem~\ref{thm:cube}). Let $n = pm^2$ with a prime $p\equiv1\pmod 3$ and every prime
   divisor of $m$ congruent to $2$ modulo $3$, and write $p = x^2-xy+y^2$. If $G$ has a quotient $\mathbb{Z}_3^r$,
   then $r\le2w+1$, where $3^w$ is the power of $3$ in $xy(x-y)$. The bound depends on $p$ alone.
@@ -141,8 +140,8 @@ $(v,k,\lambda)$ in $G$.
   of~\cite[Table~1]{gordon}.
 \end{itemize}
 
-The \ourExists{} sets have \exTriples{} parameter sets; most were found by searches that the theory guides
-(Section~\ref{sec:setsfound}, Appendix~\ref{app:setsearch}).
+The \ourExists{} sets have \exTriples{} parameter sets; the sets come from searches and constructions
+(Section~\ref{sec:family8}, Appendix~\ref{app:searches}).
 
 \subsection{Formal verification}\label{sec:intro-lean}
 

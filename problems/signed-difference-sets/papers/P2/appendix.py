@@ -193,10 +193,12 @@ CLOSER = {
     "ex:unram": ["unramifiedRows1_not_hasSDS"],
     "ex:forced": ["IndexQSignRows.n63314_not_hasSDS"],
 }
+# the first row: the count of settled cases in the Introduction's prose (no numbered statement since 2026-12-05)
+CASES_ROW = (r"The settled cases (Section~\ref{sec:intro})",
+             r"one theorem for each case: the column \texttt{lean} of \texttt{instances.csv} and of "
+             r"\texttt{papers/P2/data/cases.tsv}")
 # label -> the text of a row that has no single Lean name
 NOTE = {
-    "thm:main": r"one theorem for each case: the column \texttt{lean} of \texttt{instances.csv} and of "
-                r"\texttt{papers/P2/data/cases.tsv}",
     # a Result as published: formalized in the form of the Corollary after it (Section 11.1)
     "res:turyn": r"in the form of Corollary~\ref{thm:turyn}",
     "res:selfconjvalue": r"in the form of Corollary~\ref{thm:selfconjvalue}",
@@ -368,7 +370,7 @@ def tex_lean(names: list[str]) -> str:
 
 def main() -> None:
     names, known, full = lean_names(), declared(rows=False), qualified()
-    rows, labels, missing, printed = [], [], [], []
+    rows, labels, missing, printed = [f"{{\\raggedright {CASES_ROW[0]}\\par}} & {CASES_ROW[1]}\\\\"], [], [], []
 
     def qualify(n: str) -> str:
         """The name as it resolves in the namespace SignedDifferenceSets: given, or the one declaration it ends."""
@@ -436,7 +438,8 @@ cases. A row marked ``as a test'' formalizes a criterion whose hypothesis is a f
 and how it is discharged. A Result is formalized as printed, or in the form of the Corollary after it, as its row says. A
 statement with a dagger is not formalized; its row says what the library has of it. Names beginning with \lean{General.} are
 the general forms of the main theorems, in the namespace \lean{General}. For an Example the table gives the theorem of its
-case. The last rows are the two searches of Appendix~\ref{app:searches} that are not numbered statements. Every settled case
+case. The first row is the count of settled cases in Section~\ref{sec:intro}, and the last rows are the two searches of
+Appendix~\ref{app:searches}; none of these is a numbered statement. Every settled case
 is a theorem \lean{¬ HasSDS G k λ} or \lean{HasSDS G k λ}, or a theorem about a list of rows that contains the case, in a case
 file, listed with the case in the repository's table \texttt{instances.csv}; every set is in \texttt{objects/}.
 
