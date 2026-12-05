@@ -104,14 +104,17 @@ hours of single-process time on one desktop machine, a lower bound for the whole
 one module is \buildPeakGB~GB.
 
 A wrong output of a generator cannot become a false theorem: its file does not compile; a theorem about the wrong
-case is caught by the check of Section~\ref{sec:method-keys}. Lean rejected a generated file twice. A generator
+case is caught by the check of Section~\ref{sec:method-keys}. Lean rejected generated files in two ways. A generator
 closed some cases of Theorem~\ref{thm:halving} by citing an orbit search by its number of leaves, without the search,
 and Lean rejected the file; two of these cases, $(198,148,48)$ and $(198,150,50)$ in
 $\mathbb{Z}_3\times\mathbb{Z}_{66}$, halve to $(99,49,24)$ and $(99,50,25)$, the parameters
-of the twin prime power difference set~\cite[Result~2.1.9]{pott} and its complement, so the search could not have been empty, and both are open. A generated
-file for $(456,116,16)$ in $\mathbb{Z}_2^2\times\mathbb{Z}_{114}$ (Proposition~\ref{prop:join8}(a)) used $5$ as a
-multiplier on $\mathbb{Z}_{57}$, but Corollary~\ref{thm:contracted} needs $5$ to be a power of $2$ modulo $57$, as
-$2\mid n = 100$; the kernel evaluated this hypothesis to false, and the case is open.
+of the twin prime power difference set~\cite[Result~2.1.9]{pott} and its complement, so the search could not have been empty, and both are open. The
+generator for Proposition~\ref{prop:join8}(a) took as multiplier the least prime dividing $\sqrt{n}/2$, but
+Corollary~\ref{thm:contracted} needs a power of every prime dividing $n$, and $2\mid n$. For ten cases this choice
+was wrong; in the two that were built, among them $(456,116,16)$ in $\mathbb{Z}_2^2\times\mathbb{Z}_{114}$ with $5$ on
+$\mathbb{Z}_{57}$, the kernel evaluated this hypothesis to false. The corrected generator checks every hypothesis
+before it writes a case; the ten cases stay open, as their corrected certificates are too large to check on our
+machine.
 
 \subsection{Matching statements to table entries}\label{sec:method-keys}
 
