@@ -190,3 +190,5 @@ with the user's read, refuter, release.
   cyclic factors of order p^2 or more (the sketch stays unreviewed, no theorem claimed).
 - 8a: N37218, N37219 approved as one Solution (Johnson's dataset v1.0 first public record). 8b: the other ten
   Klein3Rows cases go on the later list (a cheaper certificate, after Gordon).
+- Voice: the mathematical "we" throughout, also for a single author; the use-of-AI paragraph says "under the author's
+  direction" (the user, 2026-12-05).
