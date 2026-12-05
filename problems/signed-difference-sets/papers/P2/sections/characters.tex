@@ -184,7 +184,9 @@ make the coset sums congruent modulo $q$, and Result~\ref{lem:contraction} gives
 coefficient sum $s$.
 \end{proof}
 
-For $\lambda = 0$ compare the remark after~\cite[Lemma~2.5]{agz} and~\cite[Thms.~4.6, 4.10]{tan}. If a multiplier
+For $\lambda = 0$ compare the remark after~\cite[Lemma~2.5]{agz} and~\cite[Thms.~4.6, 4.10]{tan}. For signed
+difference sets the form of the contraction was found independently and is first public in Johnson's
+dataset~\cite[function \texttt{square\_pulse}]{johnson-sds}. If a multiplier
 $t$ (Corollaries~\ref{thm:mcfarland} and~\ref{thm:contracted}) fixes a translate $\tilde a$ of the contraction to a
 quotient $\tilde H$ that maps onto $H$, then $t$ fixes $h_0$, since the image of $\tilde a$ in $H$ is
 $bH+\varepsilon q[h_0]$ (not formalized).
@@ -303,7 +305,9 @@ by $p^2$. Part~(c) is Corollary~\ref{thm:turyn} on $\bar H$ for $\bar a = pZ$, a
 For difference sets and weighing matrices the division is the layered form of Ma's lemma of Arasu, Davis, Jedwab
 and Ma (see~\cite[Lemma~2.3]{ma-schmidt-jcta}); compare the repeated descent of Arasu and
 Ma~\cite[Prop.~2.3, Thm.~3.11]{arasu-ma01}. For $p = 2$ and $c = 1$ it is Arasu's reduction
-theorem~\cite[Thm.~4]{arasu98}. The parameters are excluded when no element $Z$ of $\mathbb{Z}[\bar H]$ satisfies the
+theorem~\cite[Thm.~4]{arasu98}. Johnson~\cite[Lemma~3.2, Thm.~3.3]{johnson-p3} carries~(a) and~(b) to every
+level $i\le\min(b,j)$, with a further inequality for $s$ at each level~\cite[Prop.~3.5]{johnson-p3}. The
+parameters are excluded when no element $Z$ of $\mathbb{Z}[\bar H]$ satisfies the
 relations, a finite check (Appendix~\ref{app:searches}), or already when no multiset of $|\bar H|$ integers
 has the required sum, square sum and absolute sum. An exhaustive computation (Appendix~\ref{app:searches}) shows that
 for the contraction $a$ itself the same counts (sum, square sum and absolute sum of $|H|$ integers in $[-c,c]$, in
@@ -340,6 +344,9 @@ $4\sum_yZ(y)^2 = n+2\lambda c = k+\lambda(2c-1)$. As
 \]
 summing over $y$ gives the claim.
 \end{proof}
+
+Johnson~\cite[Thm.~3.3]{johnson-p3} extends Proposition~\ref{prop:maedge} and Corollary~\ref{cor:mod8} to every
+level $i\le\min(b,j)$, the corollary also to odd $p$.
 
 \paragraph{Halving.}
 For $p = 2$ and $H = G$ the divided contraction is itself a signed difference set, and so is the difference of the
@@ -380,7 +387,8 @@ applying $\rho$ to $DD^{(-1)} = n+\lambda G$ gives $4TT^{(-1)} = n$.
 
 In the group ring, (b) reads $D = (1+[h])Z+(1-[h])T$. For circulant weighing matrices this splitting is due to
 Arasu~\cite[Thm.~4]{arasu98}; see also Schmidt and Smith~\cite[proof of Lemma~6.2]{schmidt-smith}
-and~\cite[proof of Thm.~4.22]{tan}. Figure~\ref{fig:halving} shows it for a set with $\lambda\neq0$ and parameters
+and~\cite[proof of Thm.~4.22]{tan}. For~(a) see also Johnson~\cite[Thm.~6.6]{johnson-p2b}, where it is one
+direction of an equivalence. Figure~\ref{fig:halving} shows it for a set with $\lambda\neq0$ and parameters
 \figHalfParams{} in $\mathbb{Z}_3\times\mathbb{Z}_3\times\mathbb{Z}_6\cong\mathbb{Z}_2\times K$, $K = \mathbb{Z}_3^3$,
 where $n = \figHalfN$ and $2$ is self-conjugate modulo $3$. Here $Z$ and $T$ have parameters \figHalfZParams{} and
 \figHalfTParams. The converse construction is Theorem~\ref{thm:doubling}.
@@ -455,6 +463,11 @@ $p^2\sum_xt_x^2-p\ell^2$ is least for $t_x\in\{0,-1\}$, where it is $p\ell(p-\el
 $\ell = 1$ or $\ell = p-1$, that is, for $\eta(1,\dots,1,-(p-1))$ up to order. If they are divisible by $p$, at least two of them are nonzero, and their squares add up to
 at least $2p^2$. So exactly one coset carries $Z$, in the stated form.
 \end{proof}
+
+For $c<p^r$ the theorem is the case $n = p^{2r}$ of Johnson's~\cite[Lemma~4.1]{johnson-p3}; that case was found
+independently and is first public in his dataset~\cite[function \texttt{exponent\_zero\_count}]{johnson-sds}. In the
+setting~(M) with $c<p^b$, the hypothesis of that lemma, he derives a lower bound for the number of zeros, bounds for the support and a
+system of moment conditions~\cite[Thms.~4.2--4.4]{johnson-p3}.
 
 \paragraph{Non-cyclic Sylow subgroups.}
 The cyclic factor in Corollary~\ref{thm:ma} cannot be replaced by a non-cyclic $p$-group.
