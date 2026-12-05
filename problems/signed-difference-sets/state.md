@@ -6,12 +6,11 @@ Until 2026-12-04 this file also held the history since 2026-11-09; it is in git:
 `git show 017c771c:problems/signed-difference-sets/state.md`.
 **Next step.** Phase A: round 2 of the clean pass, the two checks, round 3 (the stale records), the new baseline,
 the v1.0 data release; then the audit's wave 1 (`papers/P2/drafts/audit-plan.md`).
-**Running** (2026-12-04 night): the audit-fix agent (R138-R142 clear fixes, log `papers/P2/drafts/audit1-fixes-log.md`),
-the Lean agent for four statement gaps, (R144 and R143 finished); since 2026-12-05 (the second session) the refuter on
-the data release v1.0 (snapshot af57786f, package `F:\WIN_DATA\Documents\Coding\sds-data-v1.0\`; report
-`scratch/release-v1.0/report.md`).
-**No new agents until the usage window resets (2026-12-05 01:50; the user, 21:22).** Then: F6, F7 (App A); the
-N29069 Lean row (the step m | v; Johnson credited). Done tonight: audits R138-R143, refuter R144.
+**Running** (night of 2026-12-05, the user's go): the credits agent (Johnson comparison, `papers/P2/drafts/johnson-credits-log.md`),
+the Introduction writer (`papers/P2/drafts/intro-plan.md`), audits F6 (App A first half, R145) and F7 (second half, R146);
+next when a slot frees: O3 (Section 11 and App D). Not tonight: Section 10, 12, App B-C audits and the next baseline
+(the user's points of 2026-12-05 on Section 10, the sieve, 'How to attack', Gordon's v2.0 change them).
+**Morning, with the user:** the Introduction; the findings of F6, F7, O3; the user's eight points on Sections 9 to 11.
 Finished this evening: the baseline agent (Z111-Z115, the census class
 "compiled here", the root with 107 more modules, three root builds `--wfail`, axioms clean, 24 candidates in
 `papers/P2/drafts/baseline-candidates.md`, the previewed numbers, the tag patch `scratch/baseline5/tagtime/`, the
