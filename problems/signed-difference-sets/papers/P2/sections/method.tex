@@ -40,7 +40,7 @@ formalized as the soundness of that check: if the check, run by the kernel on a 
 signed difference set. That the check computes the printed condition is by construction, not a theorem; the index
 (Appendix~\ref{app:lean}) marks these statements.
 Other claims rest on programs that Lean does not check: exhaustive computer searches (label \textbf{E},
-Section~\ref{sec:open}), \emph{computational proofs} of entries of other tables, where two independent programs
+Section~\ref{sec:state}), \emph{computational proofs} of entries of other tables, where two independent programs
 checked the hypotheses of a formalized criterion (Section~\ref{sec:dscw}), and counts over the table. A search that
 is not exhaustive proves nothing when it finds no set (label \textbf{N}). Appendix~\ref{app:searches} defines both
 kinds of search.
@@ -138,10 +138,10 @@ $\mathbb{Z}_3\times\mathbb{Z}_{66}$, which Theorem~\ref{thm:johnsonA} decides on
 not formalized (for $(341,21,1)$ in $\mathbb{Z}_{341}$ the search is formalized, and the case is settled here). The
 cases labelled E have no Lean certificate, and Baumert's method
 (Appendix~\ref{app:searches}) is a Lean theorem only for cyclic groups.
-For \openLeanOutside{} cases of Section~\ref{sec:open} the repository has a Lean file that the library root does
+For \openLeanOutside{} cases not settled here the repository has a Lean file that the library root does
 not import (not built, or not compiling), and for \openLeanOutsideUntracked{} more there is only a generated file,
 not in the repository, from the generator whose fault is described above; all of them count as open.
-For the \openClaimLeanCompiled{} cases of Section~\ref{sec:open} with a formal proof in another source, we compiled
+For the \openClaimLeanCompiled{} cases not settled here with a formal proof in another source, we compiled
 that proof in its author's environment (Johnson's~\cite{johnson-sds} with a Lean derivation of our statement,
 4ndrxxs'~\cite{4ndrxxs} with the last step to our definition checked by reading); they are not counted as settled
 here. We have not run the scripts of other sources.

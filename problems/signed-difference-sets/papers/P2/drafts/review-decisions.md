@@ -210,5 +210,5 @@ with the user's read, refuter, release.
   decisions as its evidence; 10.5 keeps only the mathematics of the remaining cases. (B) Table tab:state stays,
   minimal. (C) Version 1.2 stays only as history: Figure 1's caption as the flow (v1.2 open -> He and Wu -> version 2.0
   -> this paper -> others -> open everywhere) and one paragraph in 10.1 (He and Wu's share; our corrections of
-  9 November taken into version 2.0; the 105 cases version 2.0 decides that we settle too, 103 of them public in our
+  9 November taken into version 2.0; the 105 cases version 2.0 decides that we settle too, 60 of them public in our
   repository first); the long comparison paragraph goes; the corrections are stated against version 2.0.
