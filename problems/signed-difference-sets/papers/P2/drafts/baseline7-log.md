@@ -74,6 +74,17 @@ Brief: the researcher's of 2026-12-05 afternoon (seven decisions; data, Section 
   (27 s) sped it up. `AxAll.out` and `scan.out` into `data/method/axioms/`; method.py's `AXIOM_SCAN_TAG` is
   `p2-baseline-7` (was `p2-baseline-2`), so `\axiomScanTag`, `\axiomScanModules` 3,259, `\axiomScanConstants` 133,406.
 - 17:37 Committed 788a76e9 (the Section 10.4 and tab:state wording).
+- 17:43-17:45 latexmk in the worktree (no other LaTeX job running): 124 pages, no warning, no undefined reference.
+  Before: the same tree with the 23 files of the baseline as at 9b38ae0d (baseline 6's generators, data and Section 10
+  / Appendix C text; `scratch/baseline7/make_before.sh`), built in `scratch/baseline7/before-build/`: 125 pages.
+- 17:48 Table tab:methods showed two methods with 0 sets (three-valued Gauss periods, exhaustive search: all their sets
+  left); existence.py drops a method row with no set credited and none found. Rebuilt: 124 pages, no warning.
+  `build/P2-baseline7.pdf`.
+- 17:50 Changed pages (`scratch/baseline7/changed_pages.py`: a word diff of the two PDFs' text, each word's characters
+  sorted against pdftotext's glyph order, page numbers out): 1, 3, 4, 6, 20, 41, 42, 64 to 69, 71 to 73, 75, 97 to 112
+  (33 pages). Left out as no change of content: 88, 90, 94, 96 (pdftotext's order of sub- and superscripts in
+  Appendix A) and 113 to 118 (the Lean index, the same rows broken at other pages). `build/P2-baseline7-changed-pages.pdf`
+  (pdfpages, `build/baseline7-changed.tex`).
 - 17:34 Text in the worktree: 10.4 reworded so that only 10.1 names the snapshot the work began from (10.4 refers to
   "the 134 cases of Section 10.1 that version 2.0 decides"); the FMX sentence; Table tab:state's caption ("cases open in
   version 2.0").

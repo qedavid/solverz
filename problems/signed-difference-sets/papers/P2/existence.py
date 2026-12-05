@@ -219,7 +219,7 @@ def main() -> None:
     for grp in (LEAN, KNOWN, SEARCH):
         body.append(rf"\multicolumn{{3}}{{@{{}}l}}{{\emph{{{GROUP_TITLE[grp]}}}}}\\")
         for c, (g, key, name) in cls.items():
-            if g == grp:
+            if g == grp and (taken[c] or found[c]):  # a method whose sets all left (in print, or in v2.0) goes
                 body.append(f"\\quad {name} & {fmt(taken[c])} & {fmt(found[c])}\\\\")
     body.append(r"\midrule")
     body.append(f"All & {fmt(len(methods))} & \\\\")
