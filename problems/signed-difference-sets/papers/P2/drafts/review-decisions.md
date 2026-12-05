@@ -148,3 +148,17 @@ with the user's read, refuter, release.
   written proofs (a census change); (2) the credits table's 'new here' column for hcg-blocks and hcg-paley ('the
   sets') while first_public.tsv lists Johnson's dataset first; (3) whether citations should name his checker
   functions (e.g. 'function square_pulse') or cite the dataset plainly.
+
+## The user's eight points on Sections 9 to 11 (2026-12-05 early morning)
+
+1. The table: one full mention ("the table of signed difference sets that Gordon maintains [link]"), then "Gordon's table".
+2. Section 10: one credited reason per case and counts per family stay (as experts do); the overlap statistics and the
+   "settled by its tests" columns move to Appendix C as supplementary data; no account of how the work went.
+3. "How to attack a case" is removed (reverses the decision of 2026-12-03).
+4. Gordon's version 2.0 becomes the reference for all counts; one sentence names the earlier snapshot the work started
+   from. The census scripts switch reference, then a new baseline.
+5. "What is really open": no change.
+6. Section 10's compact style is smoothed at the polish (after the v2.0 numbers).
+7. Limitations to remove before Monday: Hollon-Rangaswamy-Setlur (small Lean) and the Klein3Rows 11-14 generator
+   (11 cases, then to the user). The rest stay listed.
+8. C.5 merges into Section 10.6 at the trim.
