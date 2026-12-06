@@ -207,7 +207,7 @@ def sieve_figure(paper: str) -> tuple[str, list[str]]:
     dat = ["row\tlabel\tleft\topen\tsettled\telsewhere"]
     dat += [f"{i}\t{{{r.label}}}\t{r.left}\t{r.open}\t{r.settled}\t{r.elsewhere}" for i, r in enumerate(rows)]
     labels = ",".join(f"{i}/{r.left + r.open}/{{{nb.fmt(r.left + r.open)}}}/{'w' if r.open else 'b'}/{r.end()}/"
-                      f"{{{'-' + nb.fmt(r.step()) if r.step() else ''}}}"
+                      f"{{{'-' + nb.fmt(r.step()) if r.step() else '0' if 1 <= i <= len(sv.Family) else ''}}}"
                       for i, r in enumerate(rows))  # row/open part's end/its count/its text style (white, black)/bar end/the step's count
     return "\n".join(dat) + "\n", [nb.macro("figSieveLabels", labels)]
 
