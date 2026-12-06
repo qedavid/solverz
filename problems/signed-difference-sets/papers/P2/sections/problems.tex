@@ -9,7 +9,8 @@ We end with questions this work leaves open.
   the other three groups have sets built from three pieces on a subgroup of index $3$ (Example~\ref{ex:twins}); for
   $(243,177,96)$ a search for such pieces on $\mathbb{Z}_9^2$ and $\mathbb{Z}_3^2\times\mathbb{Z}_9$, not
   exhaustive, found none. Do $\mathbb{Z}_3^2\times\mathbb{Z}_{27}$, $\mathbb{Z}_3\times\mathbb{Z}_9^2$ and
-  $\mathbb{Z}_9\times\mathbb{Z}_{27}$ have one?
+  $\mathbb{Z}_9\times\mathbb{Z}_{27}$ have one? Johnson's dataset~\cite{johnson-sds} claims, without public
+  evidence, that the first and the last have none.
 \item\label{prob:lander} \emph{Lander's conjecture at $p = 2$.} Leung, Ma and Schmidt~\cite[Thm.~1.3]{lms10} show
   that an abelian difference set with $k<v/2$, order $n = 2^b$ and a cyclic Sylow $2$-subgroup $S$ has $n = 4^t$ and
   $|S| = 2$, so $G = \mathbb{Z}_2\times V$ with $|V|$ odd, and that $v\equiv\lambda\equiv2\pmod 4$ or
@@ -18,23 +19,25 @@ We end with questions this work leaves open.
   $\mathbb{Z}_2\times V$, $|V|$ odd, $n$ even and prime to $|V|$, have fibres $\{(0,x),(1,x)\}$ of even weight? For a
   difference set $D = D_0+[u]D_1$ this would give $D_0 = D_1$, so the fold $D_0-D_1$ would vanish, although it has
   $n\neq0$ nonzero coefficients (Lemma~\ref{rem:fold}); so a positive answer leaves both families empty.
-  Proposition~\ref{prop:spike} gives even fibres under further hypotheses. Partial results on both families (no member
-  with $\lambda = 2$ for $t\le149$ and none of the second form for $t\le84$, in every abelian group; computed, not
-  formalized) will appear separately.
-\item\label{prob:ma} \emph{Ma and Schmidt's lemma.} The lemma of Ma and Schmidt~\cite[Lemma~3.2]{ma-schmidt} for a
-  non-cyclic Sylow $p$-subgroup is proved for subsets of the group. Let $D$ be a signed difference set in $G$ with a
-  non-cyclic Sylow $p$-subgroup and $p^b$ dividing $\chi(D)$ for every $\chi\neq\chi_0$. Is
-  $D = p^bX+\sum_U UX_U$, the sum over the subgroups $U$ of order $p$, with $X$ and the $X_U$ having coefficients in
-  $\{0,\pm1\}$? With integer coefficients the question is a lattice question, trivial on $\mathbb{Z}_3^2$.
-  Computations on all our stored sets and on small groups find no counterexample; the question is open for groups
-  whose Sylow $p$-subgroup has two cyclic factors of order $p^2$ or more.
+  Proposition~\ref{prop:spike} gives even fibres under further hypotheses. Our computations, not formalized and
+  recorded in our repository, find no member with $\lambda = 2$ for $t\le149$ and none of the second form for
+  $3\le t\le84$, in every abelian group.
+\item\label{prob:ma} \emph{Ma and Schmidt's lemma.} The lemma of Ma and Schmidt~\cite[Lemma~3.2]{ma-schmidt} is
+  proved for subsets of the group. For a non-cyclic Sylow $p$-subgroup and an exponent $e$ determined by it, it
+  writes a subset $D$ with $p^e\mid\chi(D)$ for every $\chi\neq\chi_0$ as $\sum_{U\in\mathcal R}UX_U+KY$ with subsets
+  $X_U$ and $Y$, where $\mathcal R$ is a family of subgroups of order $p^e$ and $K$ is an elementary abelian
+  subgroup; each of these subgroups contains one of order $p$. We ask for a coarser form. Let $D$ be a signed
+  difference set in $G$ with a non-cyclic Sylow $p$-subgroup and $p^b$ dividing $\chi(D)$ for every
+  $\chi\neq\chi_0$. Is $D = p^bX+\sum_U UX_U$, the sum over the subgroups $U$ of order $p$, with $X$ and the $X_U$
+  having coefficients in $\{0,\pm1\}$? With integer coefficients the question is a lattice question, trivial on
+  $\mathbb{Z}_3^2$. Computations on all our stored sets and on small groups find no counterexample.
 \item\label{prob:oneminus} \emph{Sets with one coefficient $-1$.} For \oneMinusNotSettled{} of the cases not
-  settled here, \oneMinusOpen{} of them open in every source, $|s| = k-2$, so that up to sign a signed difference
+  settled here, \oneMinusOpen{} of them decided in no source we know, $|s| = k-2$, so that up to sign a signed difference
   set would have exactly one coefficient $-1$. Do the arguments that need nonnegative coefficients, such as the
   lemma of Problem~\ref{prob:ma}, extend to such sets?
 \item\label{prob:twoprimes} \emph{Two primes dividing $\gcd(v,n)$.} Is there a multiplier theorem for signed
   difference sets when two primes divide $\gcd(v,n)$, or a criterion that combines the $p$-local conditions of two
-  primes? This is the type of \opentype{TwoPrimes}{union} of the cases open in every source
+  primes? This is the type of \opentype{TwoPrimes}{union} of the cases decided in no source we know
   (Table~\ref{tab:opentypes}).
 \item\label{prob:nomult} \emph{No multiplier and no self-conjugate prime.} Is there a criterion that works with $D$
   on $G$ itself rather than with its contractions when the multiplier group is trivial and no prime divisor of $n$ is
