@@ -1,7 +1,23 @@
 \section{Preliminaries}\label{sec:prelim}
 
 We fix the notation and recall the facts about group rings, characters, contractions and multipliers that are used
-throughout the paper.
+throughout the paper. First, the conventions on what is checked in Lean (Section~\ref{sec:method}).
+
+\paragraph{What is formalized and what is computed.}\label{sec:conventions}
+Every numbered Theorem, Proposition, Lemma and Corollary is formalized. A \emph{Result} is a known theorem, quoted
+with its source; it is formalized as printed, or in the form of the Corollary after it where the published form
+differs. A statement with a dagger (\textdagger), a Result included, is not formalized and settles no case. This
+covers numbered statements only; where the running text states a result that is not formalized, it says so with
+``(not formalized)''.
+A criterion whose hypothesis is a finite check (Appendix~\ref{app:technical} and Theorem~\ref{thm:smallexp}) is
+formalized as the soundness of that check: if the check, run by the kernel on a case's data, fails, the case has no
+signed difference set. That the check computes the printed condition is by construction, not a theorem; the index
+(Appendix~\ref{app:lean}) marks these statements.
+Other claims rest on programs that Lean does not check: exhaustive computer searches (label \textbf{E}),
+\emph{computational proofs} of entries of other tables, where two independent programs
+checked the hypotheses of a formalized criterion (Section~\ref{sec:dscw}), and counts over the table. A search that
+is not exhaustive proves nothing when it finds no set (label \textbf{N}). Appendix~\ref{app:searches} describes both
+kinds of search.
 
 \subsection{Group rings and characters}\label{sec:notation}
 

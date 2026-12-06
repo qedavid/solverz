@@ -16,10 +16,12 @@ $\sum_xD(x)D(x+g) = \lambda$ for every $g\neq0$.
 
 A case of the table (Section~\ref{sec:gordon-table}) with parameters $(v,k,\lambda)$ and invariant factors
 $m_1\mid\dots\mid m_r$ is the proposition \lean{HasSDS (ZMod m₁ × ⋯ × ZMod mᵣ) k lam}, where \lean{ZMod m} is
-Mathlib's $\mathbb{Z}_m$. It is \emph{settled} when the library proves this proposition or its negation by a theorem
-without hypotheses or by one about every row of a list (Section~\ref{sec:method-case}).
+Mathlib's $\mathbb{Z}_m$. The library decides the case when it proves this proposition or its negation by a theorem
+without hypotheses or by one about every row of a list (Section~\ref{sec:method-case}); the case is then settled
+here when the answer is ours, and verified here when it is another source's set or published result
+(Section~\ref{sec:intro}).
 
-A statement counts as verified only if the library builds with \texttt{lake build --wfail}, which turns every warning
+A statement counts as formalized only if the library builds with \texttt{lake build --wfail}, which turns every warning
 into an error; no proof contains \lean{sorry} or uses \lean{native\_decide}, which would add Lean's compiler to what
 must be trusted; the library declares no axiom; and \lean{\#print axioms} shows for every theorem only
 \lean{propext}, \lean{Classical.choice} and \lean{Quot.sound}, the three axioms of Lean's logic that Mathlib itself
@@ -31,19 +33,7 @@ the Mathlib definitions they use, and that each case's statement names the group
 (Section~\ref{sec:method-keys}); the programs that search and write the case
 files are not trusted.
 
-\paragraph{What is formalized and what is computed.}\label{sec:conventions}
-Every numbered Theorem, Proposition, Lemma and Corollary is formalized, and every Result in the form of the
-Corollary after it where the published form differs; a statement with a dagger is not formalized and settles no case.
-This covers numbered statements only; where the running text states a result that is not formalized, it says so.
-A criterion whose hypothesis is a finite check (Appendix~\ref{app:technical} and Theorem~\ref{thm:smallexp}) is
-formalized as the soundness of that check: if the check, run by the kernel on a case's data, fails, the case has no
-signed difference set. That the check computes the printed condition is by construction, not a theorem; the index
-(Appendix~\ref{app:lean}) marks these statements.
-Other claims rest on programs that Lean does not check: exhaustive computer searches (label \textbf{E},
-Section~\ref{sec:state}), \emph{computational proofs} of entries of other tables, where two independent programs
-checked the hypotheses of a formalized criterion (Section~\ref{sec:dscw}), and counts over the table. A search that
-is not exhaustive proves nothing when it finds no set (label \textbf{N}). Appendix~\ref{app:searches} defines both
-kinds of search.
+Section~\ref{sec:conventions} states what is formalized and what is computed.
 
 \subsection{How a case is certified}\label{sec:method-case}
 
@@ -103,17 +93,10 @@ hours of single-process time on one desktop machine, a lower bound for the whole
 one module is \buildPeakGB~GB.
 
 A wrong output of a generator cannot become a false theorem: its file does not compile; a theorem about the wrong
-case is caught by the check of Section~\ref{sec:method-keys}. Lean rejected generated files in two ways. A generator
-closed some cases of Theorem~\ref{thm:halving} by citing an orbit search by its number of leaves, without the search,
-and Lean rejected the file; two of these cases, $(198,148,48)$ and $(198,150,50)$ in
-$\mathbb{Z}_3\times\mathbb{Z}_{66}$, halve to $(99,49,24)$ and $(99,50,25)$, the parameters
-of the twin prime power difference set~\cite[Result~2.1.9]{pott} and its complement, so the search could not have been empty, and both are open. The
-generator for Proposition~\ref{prop:join8}(a) took as multiplier the least prime dividing $\sqrt{n}/2$, but
-Corollary~\ref{thm:contracted} needs a power of every prime dividing $n$, and $2\mid n$. For ten cases this choice
-was wrong; in the two that were built, among them $(456,116,16)$ in $\mathbb{Z}_2^2\times\mathbb{Z}_{114}$ with $5$ on
-$\mathbb{Z}_{57}$, the kernel evaluated this hypothesis to false. The corrected generator checks every hypothesis
-before it writes a case; the ten cases stay open, as their corrected certificates are too large to check on our
-machine.
+case is caught by the check of Section~\ref{sec:method-keys}. Lean rejected generated files twice: for some cases of
+Theorem~\ref{thm:halving} a generator cited an orbit search by its number of leaves without the search, and for
+Proposition~\ref{prop:join8}(a) one took a multiplier that does not meet the hypothesis of
+Corollary~\ref{thm:contracted}; the cases concerned stay open.
 
 \subsection{Matching statements to table entries}\label{sec:method-keys}
 
@@ -139,12 +122,11 @@ not formalized (for $(341,21,1)$ in $\mathbb{Z}_{341}$ the search is formalized,
 cases labelled E have no Lean certificate, and Baumert's method
 (Appendix~\ref{app:searches}) is a Lean theorem only for cyclic groups.
 For \openLeanOutside{} cases not settled here the repository has a Lean file that the library root does
-not import (not built, or not compiling), and for \openLeanOutsideUntracked{} more there is only a generated file,
-not in the repository, from the generator whose fault is described above; all of them count as open.
+not import (not built, or not compiling); they count as open.
 For the \openClaimLeanCompiled{} cases not settled here with a formal proof in another source, we compiled
 that proof in its author's environment (Johnson's~\cite{johnson-sds} with a Lean derivation of our statement,
-4ndrxxs'~\cite{4ndrxxs} with the last step to our definition checked by reading); they are not counted as settled
-here. We have not run the scripts of other sources.
+4ndrxxs'~\cite{4ndrxxs} with the last step to our definition checked by reading); they count as neither settled nor
+verified here. We have not run the scripts of other sources.
 
 \subsection{Code and data availability}\label{sec:availability}
 
@@ -160,7 +142,7 @@ and Mathlib~\mathlibRev{} are pinned there, and from the repository root
 lake exe cache get
 lake build --wfail SignedDifferenceSets
 \end{Verbatim}
-\noindent fetches the compiled Mathlib and checks every formalized statement and every settled case.
+\noindent fetches the compiled Mathlib and checks every formalized statement and every case settled or verified here.
 \lean{\#print axioms} gives the axioms of any theorem;
 Appendix~\ref{app:lean} gives the Lean name of every formalized statement, and \texttt{papers/P2/data/cases.tsv}
 that of every case with a Lean theorem, including the \sieveElsewhere{} cases we verify.
