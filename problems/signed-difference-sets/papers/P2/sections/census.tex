@@ -44,14 +44,16 @@ Of the \gordonVtwoOpen{} cases open in version~2.0, \ourRows{} (\ourShare\%) are
 signed difference set and \ourExists{} have one. Section~\ref{sec:state} gives the state of the other
 \sieveLeftConstructions: \sieveElsewhere{} verified here and \stillOpen{} not settled here.
 
-\subsection{The new signed difference sets}\label{sec:setsfound}
+\subsection{The signed difference sets of this paper}\label{sec:setsfound}
 
-Our \exSets{} signed difference sets have \exTriples{} parameter sets $(v,k,\lambda)$ (Table~\ref{tab:triples} in
-Appendix~\ref{app:triples}); for \exTriplesNew{} of them version~2.0 of Gordon's table has a set on no group other than
-ours. All have
+The \ourExists{} cases settled here with a set have \exTriples{} parameter sets $(v,k,\lambda)$ (Table~\ref{tab:triples}
+in Appendix~\ref{app:triples}). For \oursSetsFirst{} of these cases our repository was the first public record of a
+set; for \johnsonSetsFirst{} it was Johnson's dataset~\cite{johnson-sds}, for \proofxivASetsFirst{} the ProofXiv
+note~\cite{proofxiv-a} and for \gokanakondaSetsFirst{} Gokanakonda's preprint~\cite{gokanakonda}. For \exTriplesNew{}
+of the parameter sets version~2.0 of Gordon's table has a set on no group other than ours. All have
 $\lambda>0$ and both signs, which the parameters force: none of them satisfies $k(k-1) = \lambda(v-1)$, so none admits a
 difference set or the negative of one. Table~\ref{tab:methods} counts the sets by the method that produced them; the
-searches are described in Appendix~\ref{app:searches}, and each set is verified formally.
+searches are described in Appendix~\ref{app:searches}, and Lean checks each set.
 
 \input{build/existence-methods}
 
@@ -92,6 +94,10 @@ Open in version~2.0 & \gordonVtwoOpen\\
 \bottomrule
 \end{tabular}
 \end{table}
+
+Of the \ourRows{} cases settled here, our repository was the first public record for \oursFirst; for the others it was
+Gokanakonda's preprint~\cite{gokanakonda} (\gokanakondaFirst), Johnson's dataset~\cite{johnson-sds} (\johnsonFirst) or
+another source (Table~\ref{tab:state}).
 
 Version~2.0 lists as open \correctionsOpen{} cases that published results decide (Table~\ref{tab:corrections}): sets
 of Gordon~\cite{gordon}, of He, Chen and Ge~\cite{hcg} and, for the cyclic cases \literatureOpenList, of Feng,
