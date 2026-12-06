@@ -225,3 +225,6 @@ with the user's read, refuter, release.
   the final baseline when the paper is sent (its version DOI can be reserved on Zenodo in advance).
   (4) Johnson's dataset counted in version 1.2 (4 December) in the final baseline: 89 more claims of no set, 933 open
   becomes 924 if nothing else moves.
+  (5) Use of AI, four small changes (applied): the models named (Claude Opus and Claude Fable), "the new nonexistence
+  criteria", "separate AI agents", "I am responsible for the content of this paper." The release README's matching
+  paragraph is the other session's (keep the two in step at v1.1).
