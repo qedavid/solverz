@@ -202,7 +202,7 @@ def sieve_figure(paper: str) -> tuple[str, list[str]]:
         rows.append(SieveRow(sv.FAMILY_TITLE[f], left=left, settled=settled))  # titles only: the sections may renumber
     elsewhere = paper_number(sieve, "sieveElsewhere")
     assert left - elsewhere == still_open
-    rows += [SieveRow("Decided elsewhere", left=still_open, elsewhere=elsewhere),
+    rows += [SieveRow("Verified here", left=still_open, elsewhere=elsewhere),
              SieveRow("Not settled here", open=still_open)]
     dat = ["row\tlabel\tleft\topen\tsettled\telsewhere"]
     dat += [f"{i}\t{{{r.label}}}\t{r.left}\t{r.open}\t{r.settled}\t{r.elsewhere}" for i, r in enumerate(rows)]

@@ -27,13 +27,13 @@
     \edef\figTmp{\noexpand\coordinate (sieveLeft\row) at (axis cs:\lx,\row);}\figTmp
     \edef\figTmp{\noexpand\node[count,anchor=west] at (axis cs:\ex,\row) {$\st$};}\figTmp
   }
-  \legend{left open, not settled here, settled here, decided elsewhere}
+  \legend{left open, not settled here, settled here, verified here}
 \end{axis}
 \foreach \row/\lx/\lt/\ls/\ex/\st in \figSieveLabels \node[count\ls,anchor=east] at (sieveLeft\row) {$\lt$};
 \end{tikzpicture}
 \caption{The \gordonVtwoOpen{} cases open in version~2.0 of Gordon's table~\cite{gordon-db-0363d5b}, family by family,
 down to the \stillOpen{} not settled here. Each case we settle counts for the first family, in section order, that
-settles it, with the direct searches before the constructions; \sieveElsewhere{} are decided elsewhere, by published
-results or by sets of Johnson's dataset.}
+settles it, with the direct searches before the constructions; \sieveElsewhere{} are verified here, decided elsewhere by
+published results or by sets of Johnson's dataset.}
 \label{fig:sieve}
 \end{figure}
