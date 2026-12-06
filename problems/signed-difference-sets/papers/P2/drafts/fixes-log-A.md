@@ -29,3 +29,5 @@ of `review-decisions.md`; findings: R152 to R155. One row per fix: finding, what
 | R155 M5 | Section 8 retitled "Several quotients and twisted contractions"; Appendix A's matching subsection too. | see git log |
 | R154 instance of R148 W1 | Table 1, block New: "(also in [johnson-sds])" on the bounds from G - D, "(in part in [4ndrxxs])" on the slice congruences. | see git log |
 | R154 F4 | After Thm 9.7: at n = 4 sets of (a), (64,18,2) and (64,46,30), are also in ProofXiv note A, on several groups of order 64 (the counts six and four have no macro; written without them). | see git log |
+| Decision 2 (1.1) | 1.1 names the main other first records: Johnson's dataset (\johnsonFirst cases, \johnsonSetsFirst sets), Gokanakonda (\gokanakondaFirst cases, \gokanakondaSetsFirst sets), ProofXiv note A (\proofxivASetsFirst sets); Table tab:state has the rest. | see git log |
+| R155 M2 | Table 1's placement checked in the build: it now prints before the heading of 1.3 (p. 5), no change needed beyond the wording. | (none) |
