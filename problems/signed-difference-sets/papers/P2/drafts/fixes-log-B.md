@@ -29,3 +29,4 @@ errors 0, undefined 0.
 | R154 F8 | C.4 "of Johnson~\cite{johnson-sds} with his preprints~\cite{johnson-p3,johnson-135,johnson-p2b}"; Table 15 "Johnson~\cite{johnson-sds,johnson-135,johnson-p3}" | Johnson's preprints in C.4 and Table 15 |
 | R153 F10 | C.3: "He and Wu's Theorem 5.3 builds sets with parameters (64,22,6) from (64,21,8,6) partial difference sets; our \exHeWuOther{} sets ... come from the methods of Table 4, not from that theorem" (the nonexistence claim dropped) | C.3 drops the undescribed PDS search |
 | R153 F11 (7) | C.4: "The ProofXiv notes and Johnson's preprints were generated with AI tools, as their deposits state." | C.4: what the deposits state about AI |
+| R153 F4 | Table 11 column "Credited"; C.1 defines "settled by proof" (each case once, under one criterion) and says the per-family sums differ from Table 11's credits | Tables 11 and 12 define their counts apart |

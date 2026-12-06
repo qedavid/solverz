@@ -5,7 +5,7 @@ This appendix collects the reference tables of the paper.
 \subsection{The criteria by family}\label{app:reach}
 
 As supplementary data to Section~\ref{sec:settling}, Table~\ref{tab:overlap} gives for each family the cases credited
-to it there (\emph{cases settled}), the cases that it settles wherever it stands in the order, by the criterion of a
+to it there (\emph{credited}), the cases that it settles wherever it stands in the order, by the criterion of a
 formal proof or by a test of one of its criteria (\emph{settled by its tests}), and those of them that no other family
 settles (\emph{settled by no other}).
 
@@ -13,7 +13,7 @@ settles (\emph{settled by no other}).
 \caption{The families of results in the order of Figure~\ref{fig:sieve}.}\label{tab:overlap}
 \begin{tabular}{@{}lrrr@{}}
 \toprule
-Family & \begin{tabular}[b]{@{}r@{}}Cases\\settled\end{tabular}
+Family & Credited
   & \begin{tabular}[b]{@{}r@{}}Settled by\\its tests\end{tabular}
   & \begin{tabular}[b]{@{}r@{}}Settled by\\no other\end{tabular}\\
 \midrule
@@ -36,13 +36,15 @@ computed, not formally verified.
 
 Table~\ref{tab:reach} lists the criteria by family, in the order of Sections~\ref{sec:family3}--\ref{sec:family8} with
 the direct searches of Appendix~\ref{app:searches} before the constructions; within a family the criteria of the
-section come before those of Appendix~\ref{app:technical}. Each row gives three counts: \emph{cases settled}, the
-cases open in version~2.0 whose formal proof uses the criterion; \emph{excluded by its test}, the cases without a set that a test of the
+section come before those of Appendix~\ref{app:technical}. Each row gives three counts: \emph{settled by proof}, the
+cases settled here whose formal proof uses the criterion, each case counted once, under one criterion; \emph{excluded by
+its test}, the cases without a set that a test of the
 criterion rules out; and \emph{excluded by no other}, those of them that the test of no other criterion rules out. Each test
 reproduces every case whose formal proof uses its criterion, with one exception marked in the table, and rules out
 none of the \tableExists{} cases that have a signed difference set where its run finished; the note to the table
-counts the runs that did not. The three counts are computed
-(Section~\ref{sec:conventions}).
+counts the runs that did not. The three counts are computed (Section~\ref{sec:conventions}). Summed over a family,
+the counts settled by proof differ from the credits of Table~\ref{tab:overlap}, which follow the order of
+Figure~\ref{fig:sieve}.
 
 \input{build/reach}
 
