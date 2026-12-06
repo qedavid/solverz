@@ -110,30 +110,3 @@ Johnson~\cite{johnson-sds} & \johnsonDecides & \johnsonOverlap & \johnsonVerifie
 \bottomrule
 \end{tabular}
 \end{table}
-
-\subsection{Other tables}
-
-The exclusions of Table~\ref{tab:crosstables} (Section~\ref{sec:dscw}) are computational proofs: the criterion is
-formalized, and two independent programs checked its hypotheses for the entry; the second, written from the formal
-statements alone, implements part of the criteria, and entries that only one program excludes are given as counts
-only. Gordon's tables are those of 12 November 2026; each entry of the last row stands for one open entry of the table
-of difference sets in a group $\mathbb{Z}_2\times H$.
-
-\begin{table}[ht]\small
-\caption{Open entries of other tables that the criteria exclude.}\label{tab:crosstables}
-\begin{tabular}{@{}p{0.4\textwidth}rrrr@{}}
-\toprule
-Table & Open & Both programs & First only & Second only\\
-\midrule
-Weighing matrices, abelian groups~\cite{arasu-hollon,tan} & \xt{t1.rows.open} & \xt{t1.both} & \xt{t1.pyOnly} &
-\xt{t1.rsOnly}\\
-Circulant weighing matrices~\cite{gordon-cw-db} & \xt{t2.rows.open} & \xt{t2.both} & \xt{t2.pyOnly} & \xt{t2.rsOnly}\\
-Difference sets~\cite{gordon-ds-db}, $v\le\xt{t4.vmax}$ & \xt{t4.rows.open} & \xt{t4.both} & \xt{t4.pyOnly} &
-\xt{t4.rsOnly}\\
-Difference sets in $\mathbb{Z}_2\times H$, folded & \xt{t5.rows.open} & \xt{t5.both} & \xt{t5.pyOnly} &
-\xt{t5.rsOnly}\\
-\midrule
-Total & & \xt{all.both} & \xt{all.pyOnly} & \xt{all.rsOnly}\\
-\bottomrule
-\end{tabular}
-\end{table}

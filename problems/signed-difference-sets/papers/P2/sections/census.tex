@@ -218,7 +218,7 @@ Section~\ref{sec:conventions}.}\label{tab:smallest}
 \input{build/tab-smallest-open}
 \end{table}
 
-\subsection{Difference sets and weighing matrices}\label{sec:beyond}\label{sec:dscw}
+\subsection{Gordon's other tables}\label{sec:beyond}\label{sec:dscw}
 
 Difference sets and group-developed weighing matrices are signed difference sets (Section~\ref{sec:beside}), and a
 difference set in $\mathbb{Z}_2\times H$ folds to one with $\lambda = 0$ in $H$ (Lemma~\ref{rem:fold}). So a criterion of
@@ -233,13 +233,35 @@ sets~\cite{gordon-rds-db} lists these four as open. In the library these are
 \lean{General.\allowbreak IsRDS.\allowbreak isSquare\_\allowbreak card\_\allowbreak of\_\allowbreak cyclic} and
 \lean{General.\allowbreak not\_\allowbreak isRDS\_\allowbreak 469}.
 
-We applied the criteria to the open entries of four tables: the group-developed weighing matrices on
-abelian groups of order below $100$ of Arasu and Hollon~\cite[Table~14]{arasu-hollon}, less those that Tan
+We applied the criteria to the open entries of three tables: the group-developed weighing matrices on abelian groups
+of order below $100$ of Arasu and Hollon~\cite[Table~14]{arasu-hollon}, less those that Tan
 settles~\cite[Table~4]{tan}; Gordon's circulant weighing matrices; and Gordon's difference sets~\cite{gordon-ds-db}
-with $v\le\xt{t4.vmax}$, directly and through the fold. These exclusions are computational: the criterion is
-formalized, and two independent programs checked its hypotheses for the entry. Most follow from published theorems,
-above all Turyn's self-conjugacy theorem~\cite{turyn} applied to a quotient, and we claim none as new;
-Table~\ref{tab:crosstables} in Appendix~\ref{app:tables} gives the counts, lower bounds since the scans are partial.
+with $v\le\xt{t4.vmax}$, directly and through the fold (the four rows of Table~\ref{tab:crosstables}). These exclusions
+are computed, not checked in Lean entry by entry: the criterion is formalized, and two independent programs checked
+its hypotheses for each entry; the second, written from the formal statements alone, implements part of the criteria,
+and entries that only one program excludes are given as counts only. Most follow from published theorems, above all
+Turyn's self-conjugacy theorem~\cite{turyn} applied to a quotient, and we claim none as new. Table~\ref{tab:crosstables}
+gives the counts, lower bounds since the scans are partial. Gordon's tables are those of 12 November 2026; each entry of
+the last row stands for one open entry of the table of difference sets in a group $\mathbb{Z}_2\times H$.
+
+\begin{table}[ht]\small
+\caption{Open entries of other tables that the criteria exclude.}\label{tab:crosstables}
+\begin{tabular}{@{}p{0.4\textwidth}rrrr@{}}
+\toprule
+Table & Open & Both programs & First only & Second only\\
+\midrule
+Weighing matrices, abelian groups~\cite{arasu-hollon,tan} & \xt{t1.rows.open} & \xt{t1.both} & \xt{t1.pyOnly} &
+\xt{t1.rsOnly}\\
+Circulant weighing matrices~\cite{gordon-cw-db} & \xt{t2.rows.open} & \xt{t2.both} & \xt{t2.pyOnly} & \xt{t2.rsOnly}\\
+Difference sets~\cite{gordon-ds-db}, $v\le\xt{t4.vmax}$ & \xt{t4.rows.open} & \xt{t4.both} & \xt{t4.pyOnly} &
+\xt{t4.rsOnly}\\
+Difference sets in $\mathbb{Z}_2\times H$, folded & \xt{t5.rows.open} & \xt{t5.both} & \xt{t5.pyOnly} &
+\xt{t5.rsOnly}\\
+\midrule
+Total & & \xt{all.both} & \xt{all.pyOnly} & \xt{all.rsOnly}\\
+\bottomrule
+\end{tabular}
+\end{table}
 
 Gordon's table of difference sets lists $(4606,1536,512)$, the case $t = 5$ of the second family of Leung, Ma and
 Schmidt~\cite[Thm.~1.3(ii)]{lms10}, as open in
