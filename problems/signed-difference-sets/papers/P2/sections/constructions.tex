@@ -158,9 +158,9 @@ see~\cite[\S1.1]{pott}. In the rest of this subsection $n$ denotes the order of 
 $(|G|/|N|,|N|,|R|,\lambda)$ for the parameters, $R$ is \emph{semiregular} if they are $(n^2,n,n^2,n)$, and we call $R$
 \emph{affine} if they are $(q+1,n,q,\lambda)$, so that $q = n\lambda+1$ if $q>0$; the projections of the affine
 relative difference sets with parameters $(q+1,q-1,q,1)$ have these. No two elements of $R$ lie in the same coset of $N$. So an affine $R$ with $R\cap N = \emptyset$
-meets each of the $q$ other cosets once, and $RN = G-N$. Since $N^2 = nN$, this gives for all integers $b$ and $c$
+meets each of the $q$ other cosets once, and $RN = G-N$. Since $N^2 = nN$, this gives for all integers $b$ and $e$
 \begin{equation}\label{eq:rdscomb}
-  (bR+cN)(bR+cN)^{(-1)} = b^2q+(b^2\lambda+2bc)(G-N)+c^2n\,N .
+  (bR+eN)(bR+eN)^{(-1)} = b^2q+(b^2\lambda+2be)(G-N)+e^2n\,N .
 \end{equation}
 
 \begin{theorem}[$R-N$ for an affine relative difference set]\label{thm:rdsminus} % C18
@@ -172,7 +172,7 @@ $\bigl(n((n+1)^2+1),\ (n+1)^2+n,\ n\bigr)$.
 
 \begin{proof}
 The coefficients of $R-N$ lie in $\{0,\pm1\}$ because $R\cap N = \emptyset$. By~\eqref{eq:rdscomb} with $b = 1$ and
-$c = -1$,
+$e = -1$,
 \[
   (R-N)(R-N)^{(-1)} = q+(\lambda-2)(G-N)+n\,N .
 \]
@@ -214,9 +214,9 @@ $(G-R-N)(G-R-N)^{(-1)} = n^2+(n^3-2(n^2+n)+n+2)\,G$.
 
 (b) By~\eqref{eq:rdscomb},
 \[
-  (G-bR-cN)(G-bR-cN)^{(-1)} = b^2q+\bigl(|G|-2bq-2cn+b^2\lambda+2bc\bigr)G+\bigl(c^2n-b^2\lambda-2bc\bigr)N .
+  (G-bR-eN)(G-bR-eN)^{(-1)} = b^2q+\bigl(|G|-2bq-2en+b^2\lambda+2be\bigr)G+\bigl(e^2n-b^2\lambda-2be\bigr)N .
 \]
-The coefficient of $N$ vanishes for $(b,c) = (2,1)$ if $n = 4\lambda+4$, and for $(b,c) = (1,2)$ if
+The coefficient of $N$ vanishes for $(b,e) = (2,1)$ if $n = 4\lambda+4$, and for $(b,e) = (1,2)$ if
 $4n = \lambda+4$. With $q = n\lambda+1$ these conditions are $4q = (n-2)^2$ and $q = (2n-1)^2$, and the coefficient of
 $G$ becomes $q(n-4)$ and $n(q+1)-2q$.
 \end{proof}
@@ -226,7 +226,9 @@ $G-R-2N$ at $n = 3$ has those of Gordon's sporadic set $(78,53,28)$~\cite[Table~
 difference set with $Q = 9$ in $\mathbb{Z}_{80}$, where $n = 8$ and $q = 9$, the set $G-2R-N$ of~(b) has the
 parameters $(80,72,36)$. For $n = 2^m$ and the
 relative difference set in $\mathrm{GF}(n)^3$ that belongs to a hyperoval of $\mathrm{PG}(2,n)$, the two sets
-of~(a) are in~\cite[Thms.~2.2 and~2.4]{gokanakonda}.
+of~(a) are in~\cite[Thms.~2.2 and~2.4]{gokanakonda}. At $n = 4$ sets of~(a), with the parameters $(64,18,2)$ and
+$(64,46,30)$, are also in the ProofXiv note~\cite{proofxiv-a}, on several groups of order $64$
+(see Appendix~\ref{app:tables}).
 
 \subsection{Doubling}\label{sec:doubling}
 
@@ -306,8 +308,8 @@ $0\notin B$ and $\lambda_B-\mu_B = -1$. Then $Q-B$ is a signed difference set wi
 \[
   \bigl(v,\ |Q|,\ \lambda_Q+\mu_B-|B|\bigr) .
 \]
-Here $|Q| = (v-1)/2$, and if $v>1$ and $r,s$ are integers with $r+s = -1$ and $rs = \mu_B-|B|$, then
-$4n = v+(r-s)^2$.
+Here $|Q| = (v-1)/2$, and if $v>1$ and $\theta_1,\theta_2$ are integers with $\theta_1+\theta_2 = -1$ and
+$\theta_1\theta_2 = \mu_B-|B|$, then $4n = v+(\theta_1-\theta_2)^2$.
 \end{proposition}
 
 \begin{proof}
@@ -318,10 +320,10 @@ $\lambda_B-\mu_B = -1$. Hence
   (Q-B)(Q-B)^{(-1)} = QQ^{(-1)}-B\bigl(Q+Q^{(-1)}\bigr)+B^2 = (|Q|-\lambda_Q+|B|-\mu_B)+(\lambda_Q-|B|+\mu_B)\,G ,
 \]
 and the two coefficients add up to $k = |Q|$. Finally $v = 2|Q|+1 = 4\lambda_Q+3$ for $v>1$, so
-$4n = 4|Q|-4\lambda_Q+4|B|-4\mu_B = v+1-4rs = v+(r-s)^2$.
+$4n = 4|Q|-4\lambda_Q+4|B|-4\mu_B = v+1-4\theta_1\theta_2 = v+(\theta_1-\theta_2)^2$.
 \end{proof}
 
-Such $r$ and $s$ are the eigenvalues of $B$ other than $|B|$. By Arasu, Jungnickel, Ma and
+Such $\theta_1$ and $\theta_2$ are the eigenvalues of $B$ other than $|B|$. By Arasu, Jungnickel, Ma and
 Pott~\cite[Thm.~1.1]{ajmp}, a partial difference set $B$ as in the proposition other than $\emptyset$ and
 $G\setminus\{0\}$, in a group of order $v\equiv3\pmod 4$, has the parameters $(243,22,1,2)$ or $(243,220,199,200)$. So
 apart from $Q$ and $-Q^{(-1)}$ the proposition gives only the parameters $(243,121,40)$ of Example~\ref{ex:skewpds}
@@ -331,11 +333,11 @@ apart from $Q$ and $-Q^{(-1)}$ the proposition gives only the parameters $(243,1
 There is a signed difference set with parameters $(243,121,40)$ in $\mathbb{Z}_3^5$. Let $Q$ be Paley's skew Hadamard
 difference set of $\mathrm{GF}(3^5)$~\cite{paley33}, with $|Q| = 121$ and $\lambda_Q = 60$, and $B$ the partial
 difference set with parameters $(243,22,1,2)$ of Berlekamp, van Lint and Seidel~\cite{bvls73} (not formalized),
-with $r,s = 4,-5$.
+with $\theta_1,\theta_2 = 4,-5$.
 Then $Q-B$ has parameters $(243,121,40)$, and $4n = 243+81$.
 \end{example}
 
-\paragraph{Sets from cyclotomy.}
+\subsection{Sets from cyclotomy}\label{sec:cyclotomy}
 For a prime power $q\equiv1\pmod 3$ let $S$ be a Singer difference set with parameters $(q^2+q+1,q+1,1)$ in
 $\mathbb{Z}_{q^2+q+1}$, let $N = (q^2+q+1)/3$, and let $Y$ be the contraction of $S$ to $G = \mathbb{Z}_N$. If $S$
 contained $x$, $x+N$ and $x+2N$, the difference $N$ would occur twice in $S$, so $Y$ has coefficients in $\{0,1,2\}$.
