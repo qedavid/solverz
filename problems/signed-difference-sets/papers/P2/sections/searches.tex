@@ -61,8 +61,8 @@ Small cases & exhaustion of all sign patterns; contraction, then a lift (below) 
 \endgroup
 
 \paragraph{Baumert's method.}
-On a cyclic group $\mathbb{Z}_v$, Baumert's spectral method~\cite{baumert} decides existence level by level over the
-divisors $d>1$ of $v$, in increasing order. The coset sums $a_d$ on $\mathbb{Z}_d$ split as
+We use Baumert's method~\cite{baumert} in the following form, on cyclic groups; this form is formalized. On
+$\mathbb{Z}_v$ it decides existence level by level over the divisors $d>1$ of $v$, in increasing order. The coset sums $a_d$ on $\mathbb{Z}_d$ split as
 $d\,a_d = \sum_{e\mid d}P_e$, where $P_e$ carries the characters of order $e$; the lower levels fix $P_e$ for $e<d$, so
 level $d$ chooses $P_d$. For $t$ in the decomposition group of every prime ideal above $n$ at level $d$,
 Result~\ref{thm:kronecker} gives $P_d(te) = \varepsilon P_d(e+j)$ for all $e$, with a sign $\varepsilon$ and a shift
@@ -70,7 +70,7 @@ $j$, so along each cycle of $y\mapsto t(y-j)$ one value of $a_d$ determines the 
 conditions of Result~\ref{lem:contraction}, contract to the lower levels and satisfy
 $\sum_h|a(h)|\le k\le\sum_h\bar m(a(h))$ (Proposition~\ref{prop:marked}). If no choice survives the level $d = v$, for
 both signs of $s$ and every pair $(\varepsilon,j)$, then $\mathbb{Z}_v$ has no signed difference set with parameters
-$(v,k,\lambda)$. This is formalized for cyclic groups only.
+$(v,k,\lambda)$.
 
 \paragraph{Contraction, then lift.}
 For the smallest cases the search runs on $G$ itself. It lists, up to translation and negation, the integer vectors $b$
@@ -143,7 +143,7 @@ N & searches stopped at a time or node limit, or searches for a set that found n
 
 The searches are orbit searches over the multipliers of Corollary~\ref{thm:mcfarland}, stopped at a node limit;
 branch searches on the mod-$q$ split (Proposition~\ref{prop:modqsplit}) closed by lattice enumeration, and Baumert's
-method over the quotients of $G$, both in floating point and on part of the cases repeated in exact arithmetic; joins
+method on the cyclic quotients of $G$ (a set on $G$ contracts to each), both in floating point and on part of the cases repeated in exact arithmetic; joins
 of complete lists of channels (Propositions~\ref{prop:join2}--\ref{prop:oddfibre}) and the searches of
 Appendix~\ref{app:tech-characters}, in exact arithmetic; and searches for a set.
 
