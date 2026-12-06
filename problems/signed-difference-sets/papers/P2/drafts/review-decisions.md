@@ -228,3 +228,10 @@ with the user's read, refuter, release.
   (5) Use of AI, four small changes (applied): the models named (Claude Opus and Claude Fable), "the new nonexistence
   criteria", "separate AI agents", "I am responsible for the content of this paper." The release README's matching
   paragraph is the other session's (keep the two in step at v1.1).
+  (6) The cuts, one by one (the user, 2026-12-06 evening): Appendix D (Lean index) stays for good. C.2 (parameters of
+  the sets) to the data release in the next version. C.3 (sources for the sets) stays (credits belong in the paper).
+  R155 L1 (13 small Appendix A statements to a supplementary note): no, results a count rests on stay in the paper.
+  Proposition 8.5 (Z7 x Z49, dagger): stays as it is; it proves the n = 196 cases and a weighing matrix entry, only
+  unformalized; formalize it later (later list). L2 (Table 4, 18 rows): stays. L3 (Section 7.4 reordered, Johnson's
+  Theorem 7.13 first): tonight. L4 (Example 4.20, Figure 3): stays. L5 (nonnegativity principle once) and L6 (11.3's
+  generator faults to two sentences, 11.5's sentence dropped): tonight.
