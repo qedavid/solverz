@@ -452,6 +452,11 @@ def main() -> None:
             m("heWuNone", f(sum(c.verdict == NONE for c in he_wu_claims)))]
 
     # --- the state of the table, per source: the cases open in version 2.0 that it decides
+    # Table tab:state splits them as Table tab:tiers does (decision 1 of 2026-12-06, R153 F1): settled here, verified
+    # here (published results and Johnson's sets), not settled here (the stillOpen cases)
+    verified_keys = {r["key"] for r in split.published} | {by_id[i]["key"] for i in johnson_certified}
+    open_now_keys = {k for _, k in open_now}
+    assert len(verified_keys) == number(sieve_tex, "sieveElsewhere") and not verified_keys & (ours_keys | open_now_keys)
     for s, stem in STATE.items():
         c = claims[s]
         dec = {k: x for k, x in c.items() if x.verdict in DECIDED}
@@ -470,6 +475,11 @@ def main() -> None:
                     m(f"{stem}OurOpen", f(len(our_open))),
                     m(f"{stem}OurOpenExists", f(sum(x.verdict == EXISTS for x in our_open.values()))),
                     m(f"{stem}OurOpenNone", f(sum(x.verdict == NONE for x in our_open.values())))]
+            settled = sum(k in ours_keys for k in dec_open)
+            verified = sum(k in verified_keys for k in dec_open)
+            not_settled = sum(k in open_now_keys for k in dec_open)
+            assert settled + verified + not_settled == len(dec_open), f"{s}: Table tab:state's columns do not add up"
+            out += [m(f"{stem}Verified", f(verified)), m(f"{stem}NotSettled", f(not_settled))]
             out += [m(f"{stem}{EV_MACRO[e]}", f(ev[e])) for e in EVIDENCE]
             out += [m(f"{stem}OurOpen{EV_MACRO[e]}", f(ev_open[e])) for e in EVIDENCE]
             assert sum(dec[k].verdict != by_key[k]["status"] for k in common) == 0, f"{s}: a conflict with our records"
