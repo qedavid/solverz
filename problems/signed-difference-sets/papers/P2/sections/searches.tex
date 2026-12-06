@@ -69,7 +69,7 @@ Result~\ref{thm:kronecker} gives $P_d(te) = \varepsilon P_d(e+j)$ for all $e$, w
 $j$, so along each cycle of $y\mapsto t(y-j)$ one value of $a_d$ determines the others. A level must meet the
 conditions of Result~\ref{lem:contraction}, contract to the lower levels and satisfy
 $\sum_h|a(h)|\le k\le\sum_h\bar m(a(h))$ (Proposition~\ref{prop:marked}). If no choice survives the level $d = v$, for
-both signs of $s$ and every pair $(\varepsilon,j)$, then $\mathbb{Z}_v$ has no signed difference set with parameters
+both signs of $s$ (where $s^2 = n+\lambda v$) and every pair $(\varepsilon,j)$, then $\mathbb{Z}_v$ has no signed difference set with parameters
 $(v,k,\lambda)$.
 
 \paragraph{Contraction, then lift.}
@@ -84,15 +84,17 @@ the method of Gordon~\cite[\S5]{gordon}, after Algorithm~1 of Arasu, Gordon and 
 
 A set needs no certificate: Lean's kernel checks it, however it was found. The methods of Table~\ref{tab:methods} are
 these. A \emph{transfer} carries a set fibre by fibre to another group with the same quotient
-(Section~\ref{sec:transfer}) and keeps it if it is a signed difference set. An \emph{orbit set} is a signed union of the orbits of a prescribed group of
-automorphisms whose nontrivial character values all have absolute value $\sqrt n$, found by meeting in the middle as in Gordon's
+(Section~\ref{sec:transfer}) and keeps it if it is a signed difference set. An \emph{orbit set} is a signed union $D$ of
+the orbits of a prescribed group of automorphisms, with $|\chi(D)| = \sqrt n$ for every nontrivial character $\chi$,
+found by meeting in the middle as in Gordon's
 searches~\cite[\S5]{gordon}; the \emph{search on the orbits of a multiplier group} takes a group of multipliers. A
 \emph{channel join} runs the join~\eqref{eq:join} as a search for a set. \emph{Norm-equation lists} solve
 $\alpha\bar\alpha = n$ in the cyclotomic integers for each character value and decide from the spectrum whether a set
 exists. \emph{Block structures} assemble a set from blocks on the cosets of a subgroup with prescribed character
 values, taken from precomputed lists or found by an integer program.
 
-An \emph{exhaustive search} runs to the first set;
+Some methods produced only sets that another method produced first (column Found of Table~\ref{tab:methods}). An
+\emph{exhaustive search} runs to the first set;
 \emph{spectral annealing} is simulated annealing on the spread of the values $|\chi(D)|^2$; \emph{iterated projections}
 alternate between elements with flat spectrum and signed sets with $k$ nonzero values. A few sets come from others: a
 product with a group-developed weighing matrix, the subtraction of a coset of a subgroup, a transfer of fibres to
@@ -119,8 +121,9 @@ floating-point run was repeated in exact arithmetic by an independent program on
 uses is a formalized theorem, a published result or was examined in a review by an AI agent, recorded with the
 data. A
 search whose candidate lists were enumerated in floating point and not recomputed exactly counts as floating point. A
-searched case has the label E or N of Section~\ref{sec:conventions} as its search is exhaustive or not; neither label
-settles a case. For \openSearchExhReviewOnly{} of the \openSearchExh{} cases labelled E a reduction rests on such a
+searched case has the label E if its search is exhaustive and N if not; neither label
+settles a case. Sections~\ref{sec:state} and~\ref{sec:open} and Table~\ref{tab:smallest} use
+these labels. For \openSearchExhReviewOnly{} of the \openSearchExh{} cases labelled E a reduction rests on such a
 review only, and for \openSearchExhOneProgram{} others the exact recomputation of floating-point lists rests on one
 program, controlled by the symmetries of the lists and by known sets that it finds in lists of the same kind, but not
 repeated by a second program.
@@ -129,14 +132,14 @@ repeated by a second program.
 \caption{Searches on the cases not settled here, by outcome.}\label{tab:searches}
 \begin{tabular}{@{}lp{0.52\textwidth}rr@{}}
 \toprule
-Label & Outcome & Cases & $\gcd(v,n)=1$\\
+Label & Outcome & Cases & \begin{tabular}[b]{@{}r@{}}Of them with\\$\gcd(v,n)=1$\end{tabular}\\
 \midrule
 E & an exhaustive search finds none & \openSearchExh & \openSearchExhCoprime\\
 N & a complete search finds none, but in floating point only or with a reduction not checked & \openSearchNoProof &
 \openSearchNoProofCoprime\\
 N & searches stopped at a time or node limit, or searches for a set that found none & \openSearchCut &
 \openSearchCutCoprime\\
--- & not searched & \openSearchNever & \openSearchNeverCoprime\\
+none & not searched & \openSearchNever & \openSearchNeverCoprime\\
 \bottomrule
 \end{tabular}
 \end{table}
