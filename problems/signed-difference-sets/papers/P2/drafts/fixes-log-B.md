@@ -26,3 +26,4 @@ errors 0, undefined 0.
 | R152 F9 | 10.4: "gives an answer for one of them ... it is that no set exists. Of the \unionOpen{} cases decided in no source we know, \unionOpenSearchExh{} have an exhaustive search of ours." | 10.4: Johnson's answers and our exhaustive searches |
 | R152 F14 | Example 10.1: "(a case that Masselot's dataset decided first and version 2.0 also decides)" | Example 10.1 credits Masselot's dataset |
 | R152 F16 | 10.5 multiplier sentence; "connected" divisible design graphs; Table 8 caption points to Appendix B.3; Figure 5's direct-search row labelled 0 (`figures.py`). Not mine: Problems 4 and 5's wording (A) | Section 10 wording points |
+| R154 F8 | C.4 "of Johnson~\cite{johnson-sds} with his preprints~\cite{johnson-p3,johnson-135,johnson-p2b}"; Table 15 "Johnson~\cite{johnson-sds,johnson-135,johnson-p3}" | Johnson's preprints in C.4 and Table 15 |
