@@ -225,11 +225,11 @@ difference set in $\mathbb{Z}_2\times H$ folds to one with $\lambda = 0$ in $H$ 
 Sections~\ref{sec:family3}--\ref{sec:family7} that excludes the signed difference set excludes the object. For
 circulant weighing matrices, Theorem~\ref{thm:cw195} excludes $\mathrm{CW}(195,100)$, which is listed as open
 in~\cite[Table~10]{agz} and in Gordon's table of circulant weighing matrices~\cite{gordon-cw-db}.
-A relative difference set $R$ in a cyclic group of order $mn$, relative to the subgroup $N$ of order $n$, with
-$m$ odd and $n$ even, behaves the same way under the character $\chi$ of order $2$: $\chi$ is nontrivial on $N$, so
-$\chi(R)^2 = |R|$, and $|R|$ is a square. Hence there is no relative difference set with parameters
-$(m,n,k,\lambda) = (469,n,208,92/n)$ for $n = 2,4,46,92$; Gordon's table of relative difference
-sets~\cite{gordon-rds-db} lists these four as open. In the library these are
+Gordon's table of relative difference sets~\cite{gordon-rds-db} lists $(m,n,k,\lambda) = (469,n,208,92/n)$ for
+$n = 2,4,46,92$ as open. They do not exist, in any group: for $m$ odd and $n$ even, $k$ must be a square by the theorem
+of Bose and Connor~\cite{bose-connor}, \cite[Result~1.1.5(b)]{pott}, as these designs are regular
+($208^2>469\cdot92$); in an abelian group, as $m$ is odd, a character $\chi$ of order $2$ is nontrivial on $N$, so
+$\chi(R)^2 = k$~\cite[Prop.~2.4.2(a)]{pott}. And $208$ is not a square. The library has the cyclic case,
 \lean{General.\allowbreak IsRDS.\allowbreak isSquare\_\allowbreak card\_\allowbreak of\_\allowbreak cyclic} and
 \lean{General.\allowbreak not\_\allowbreak isRDS\_\allowbreak 469}.
 
