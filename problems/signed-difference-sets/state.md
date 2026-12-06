@@ -6,9 +6,7 @@ Until 2026-12-04 this file also held the history since 2026-11-09; it is in git:
 `git show 017c771c:problems/signed-difference-sets/state.md`.
 **Next step.** Phase A: round 2 of the clean pass, the two checks, round 3 (the stale records), the new baseline,
 the v1.0 data release; then the audit's wave 1 (`papers/P2/drafts/audit-plan.md`).
-**Running:** (2026-12-06 12:46, the user's go) audits O2 (Sections 10, 12; `scratch/audit/R152.md`) and O4
-(Appendices B, C; `scratch/audit/R153.md`), Opus xhigh; then the two overall audits of `papers/P2/drafts/overall-audit-plan.md`
-(R154, R155). The user comes back later to fix and finish the paper. Before: the agenda decided (review-decisions.md), baseline 7 at Gordon's version
+**Running:** (2026-12-06 13:17) the two overall audits of `papers/P2/drafts/overall-audit-plan.md`, Opus xhigh: R154 claims and consistency (`scratch/audit/R154.md`), R155 the referee's read (`scratch/audit/R155.md`). Done today: R152 (Sections 10, 12) and R153 (Appendices B, C), both FLAWED, nothing refuted; their fixes wait for the user. Before: the agenda decided (review-decisions.md), baseline 7 at Gordon's version
 2.0 (6da6e65d: 19,012 of 22,325 settled, 457 sets; Z120, Z121), the release's credits and rules, the Introduction and
 end matter in the user's voice, Result 2.8 and the RDS fold in Lean. Evening: Section 10 got "The state of the table"
 (f6a5f7e3; version 1.2 as history; pages on the desktop, `P2-section10-state.pdf`). The paper builds clean, 124 pages.
