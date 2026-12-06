@@ -38,6 +38,7 @@
 \newcommand{\lrows}[1]{\csname lrows#1\endcsname} % rows of a Lean row module (numbers.py)
 \newcommand{\opentype}[2]{\csname opentype#1#2\endcsname} % open cases of one type (opencases.py)
 \newcommand{\todo}[1]{\textbf{[TODO: #1]}}
+\providecommand{\zenodoDOI}{\todo{Zenodo DOI of version 1.0, once published}} % the DOI goes here, as a \href (Section 11.6, end matter)
 
 \numberwithin{theorem}{section} % e-jc.sty defines theorem, lemma, proposition, corollary, definition, example, remark
 \theoremstyle{plain}
@@ -86,13 +87,13 @@ and constructions, formally verified in Lean}
 \input{sections/census}         % Section 10: Application to Gordon's table
 \input{sections/method}         % Section 11: The Lean formalization
 \input{sections/problems}       % Section 12: Open problems
-\input{sections/ai}             % end matter, written with the Introduction (C11): use of AI tools, acknowledgements, availability
 
 \appendix % before the references, as the field does (St10)
 \input{sections/technical}      % Appendix A: Further criteria
 \input{sections/searches}       % Appendix B: Computer searches
 \input{sections/tables}         % Appendix C: Tables (the criteria by family, the new sets, sources)
 \input{sections/appendix}       % Appendix D: Index of Lean names (written by appendix.py)
+\input{sections/ai}             % end matter, after the appendices and before the references (R155 M3): use of AI tools, acknowledgements, availability
 
 \bibliographystyle{amsplain}
 \bibliography{refs}

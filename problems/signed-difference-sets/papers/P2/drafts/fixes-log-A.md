@@ -11,3 +11,4 @@ of `review-decisions.md`; findings: R152 to R155. One row per fix: finding, what
 | R155 U5 | 1.2: for lambda = 0 the transfer is how the weighing-matrix theory was built (arasu-seberry, agz, tan). | see git log |
 | R155 M2 | 1.3: "We single out five." | see git log |
 | R154 F5 | 1.5: "the Lean name of every formalized statement". | see git log |
+| Decision 3; R154 F1, F13; R155 M3 | End matter's Availability and 11.6: everything behind the paper in the repository at \baselineTag; the Lean library and the sets at Zenodo, \zenodoDOI; "will be deposited" and the commit hash of the unpushed tag dropped; instances.csv = cases we settle, cases.tsv = every case with a Lean theorem incl. the \sieveElsewhere verified. The end matter moved after Appendix D, before the references (`main.tex`); \zenodoDOI's placeholder moved to `main.tex` (now used in 11.6 before the end matter), text unchanged. | see git log |
