@@ -158,7 +158,11 @@ cases $(198,148,48)$ and $(198,150,50)$ in $\mathbb{Z}_3\times\mathbb{Z}_{66}$ t
 prime power difference set and of its complement. What is missing in these cases is an element $T$ with
 $TT^{(-1)} = n/4$ on the zeros of some such $Z$, or a proof that there is none.
 
-In the exhaustive search for the difference sets with parameters $(4606,3070,2046)$ of Section~\ref{sec:dscw}, one
-program lists the vectors on $\mathbb{Z}_7\times\mathbb{Z}_{47}$ that are constant on the orbits of $2$ and have the
-required sum and sum of squares, \landerCandidates{} without a bound on the entries, and finds none with the required
-autocorrelation; the other programs agree.
+For the difference sets with parameters $(4606,3070,2046)$ of Section~\ref{sec:dscw}, the contraction to
+$\mathbb{Z}_7\times\mathbb{Z}_{47}$ has its coefficients in $[0,\landerKernel]$, is constant on the \landerOrbits{}
+orbits of $2$, of sizes \landerOrbitSizes, and must have sum $3070$ and sum of squares
+$\landerN+\landerKernel\cdot2046 = \landerSquares$. A search over the pairs (sum, sum of squares) that the orbits
+reach one by one, with each coefficient in $[0,\landerKernel]$, finds no vector that meets both targets; it runs each
+time the numbers of this paper are generated. Without the bound on the coefficients, \landerCandidates{} vectors meet
+both targets; \landerPrograms{} independent programs list them and find none with the required autocorrelation. Both
+computations are exact; neither is formalized.

@@ -496,6 +496,8 @@ def main() -> None:
     out.append(m("oursSetsFirstPaper", f(sets_first[Src.PAPER])))
     assert sum(sets_first.values()) == sum(r["status"] == EXISTS for r in ours)
     assert set(sets_first) <= set(STATE) | {Src.PAPER}, sets_first
+    # Section 10.3 names four first records: ours, Johnson's dataset, ProofXiv note A, Gokanakonda
+    assert set(sets_first) <= {Src.OURS, Src.JOHNSON, Src.PROOFXIV_A, Src.GOKANAKONDA}, sets_first
     assert len(decided_v2) == sum(not gordon[k]["method"].startswith(GORDON_HE_WU) for k in claims[Src.GORDON_V2]
                                   if by_key[k]["source"].startswith(GORDON_V1_OPEN)), "v2.0 and we split He-Wu differently"
     only_ours = [r for r in ours if not any(claims[s].get(r["key"], Claim(OPEN, "")).verdict in DECIDED for s in OTHERS)]
@@ -521,6 +523,10 @@ def main() -> None:
         return min(evs, key=EVIDENCE.index) if evs else None
     best_now = Counter(best(k) for _, k in open_now)
     out += [m(f"openClaim{EV_MACRO[e]}", f(best_now[e])) for e in EVIDENCE]
+    # Tables tab:tiers and tab:state print no row and no evidence kind for sketches (agenda of 2026-12-06)
+    assert best_now[Ev.SKETCH] == 0 and not any(claims[s].get(k, Claim(OPEN, "")).evidence == Ev.SKETCH
+                                                 and claims[s][k].verdict in DECIDED
+                                                 for s in OTHERS for k in reference_keys), "a sketch: tab:tiers needs its row"
     # the sub-class of the Lean class: formal proof elsewhere, compiled here (R130, R131)
     compiled = {r["id"]: r for r in read_tsv(COMPILED_TSV)}
     for i, r in compiled.items():
@@ -572,7 +578,10 @@ def main() -> None:
     assert set(doubling_status) <= {EXISTS, OPEN, "absent"}, doubling_status
     assert doubling_status["absent"] == DOUBLING_TWIN_CASES, doubling_status  # the text names them: (99,49,24), (99,50,25)
     out += [m("doublingCases", f(len(doubling))), m("doublingHalvedExists", f(doubling_status[EXISTS])),
-            m("doublingHalvedOpen", f(doubling_status[OPEN]))]
+            m("doublingHalvedOpen", f(doubling_status[OPEN])),
+            m("doublingHalvedKnown", f(doubling_status[EXISTS] + doubling_status["absent"])),  # B.3: 18 + 2 (R153 F2)
+            m("doublingTwinCases", f(DOUBLING_TWIN_CASES))]
+    assert len(doubling) == doubling_status[OPEN] + doubling_status[EXISTS] + doubling_status["absent"]
     # --- E39 (audit row 2.1), integer counts on the plain contraction: it ran in table order until it stalled, so it
     # covers every case not settled here of order below the smallest it did not reach
     plain = {r["id"]: r["verdict"] for r in read_tsv(PLAIN_COUNTS_TSV)}
@@ -661,6 +670,7 @@ def main() -> None:
     # --- counts taken from a review or a claim (data/census/constants.tsv)
     for r in read_tsv(CONSTANTS_TSV):
         out.append(m(r["name"], f(int(r["value"]))))
+    out += lander_macros(int(next(r["value"] for r in read_tsv(CONSTANTS_TSV) if r["name"] == "landerOrbits")))
 
     # --- earlier public answers among our cases: Gokanakonda's certificates by the sieve's criterion; Masselot's cases
     sieve_label = {r["key"]: r["label"] for r in sieved}
@@ -685,6 +695,44 @@ def main() -> None:
     census = {r["id"]: Census.OURS for r in ours} | {r["id"]: Census.PUBLISHED for r in split.published} \
         | {i: Census.JOHNSON for i in johnson_certified} | {r["id"]: Census.NOT_SETTLED for r in split.still_open}
     write_cases(rows, claims, first, gordon, {r["id"]: r for r in sieved}, certified_lean, compiled, census)
+
+
+LANDER_V, LANDER_K, LANDER_LAM = 4606, 3070, 2046  # Section 10.6 and B.3: the complement of LMS's (4606,1536,512), t = 5
+LANDER_Q = (7, 47)  # the quotient Z7 x Z47 of G = Z2 x Z7^2 x Z47, kernel Z2 x Z7
+LANDER_MULT = 2  # the multiplier: n = 1024 = 2^10, gcd(2, |G/Z2|) = 1
+
+
+def lander_macros(orbits_expected: int) -> list[str]:
+    """The (4606,3070,2046) exclusion of Section 10.6 (decision 7 of 2026-12-06, R153 F3), recomputed: the orbits of
+    y -> 2y on Z7 x Z47, the two targets of Result 2.5 for the contraction (sum k, sum of squares n + |K| lambda) and
+    the check that no vector constant on the orbits with entries in [0, |K|] reaches both (a set over the reachable
+    (sum, sum of squares) pairs, orbit by orbit)."""
+    n, kernel = LANDER_K - LANDER_LAM, LANDER_V // (LANDER_Q[0] * LANDER_Q[1])
+    seen, sizes = set(), []
+    for a in range(LANDER_Q[0]):
+        for b in range(LANDER_Q[1]):
+            if (a, b) in seen:
+                continue
+            orbit, y = set(), (a, b)
+            while y not in orbit:
+                orbit.add(y)
+                y = (LANDER_MULT * y[0] % LANDER_Q[0], LANDER_MULT * y[1] % LANDER_Q[1])
+            seen |= orbit
+            sizes.append(len(orbit))
+    sizes.sort(reverse=True)
+    assert len(sizes) == orbits_expected and sum(sizes) == LANDER_V // kernel, sizes
+    squares = n + kernel * LANDER_LAM
+    reach = {(0, 0)}
+    for size in sizes:  # coefficient c on an orbit of this size adds (size c, size c^2)
+        reach = {(s + size * c, q + size * c * c) for s, q in reach for c in range(kernel + 1)
+                 if s + size * c <= LANDER_K and q + size * c * c <= squares}
+    assert (LANDER_K, squares) not in reach, "a bounded vector meets both targets: Section 10.6 is wrong"
+    counts = Counter(sizes)
+    times = {1: "", 2: " twice", 3: " three times", 4: " four times"}
+    parts = [f"${s}${times[c]}" for s, c in sorted(counts.items(), reverse=True)]
+    m, f = nb.macro, nb.fmt
+    return [m("landerKernel", f(kernel)), m("landerN", f(n)), m("landerSquares", f(squares)),
+            m("landerOrbitSizes", ", ".join(parts[:-1]) + " and " + parts[-1])]
 
 
 def write_cases(rows, claims, first, gordon, sieved, certified_lean, compiled, census) -> None:
