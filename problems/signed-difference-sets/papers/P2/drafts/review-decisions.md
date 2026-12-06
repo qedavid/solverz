@@ -235,3 +235,7 @@ with the user's read, refuter, release.
   unformalized; formalize it later (later list). L2 (Table 4, 18 rows): stays. L3 (Section 7.4 reordered, Johnson's
   Theorem 7.13 first): tonight. L4 (Example 4.20, Figure 3): stays. L5 (nonnegativity principle once) and L6 (11.3's
   generator faults to two sentences, 11.5's sentence dropped): tonight.
+  (7) (4606,3070,2046): tonight the text states the two targets (sum 3070, sum of squares 29,668) and the bound
+  argument (coefficients in [0,14]) instead of the 4,240-candidate search; the Lean theorem goes on the later list.
+  (8) C.5 into Section 10.6 "Gordon's other tables": tonight. (9) The 13 "found independently" credit lines become
+  "also in [x]"; Section 1.1 says once that our results were obtained independently.
