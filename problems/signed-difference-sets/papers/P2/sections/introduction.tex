@@ -3,9 +3,13 @@
 
 Of the cases in the table of signed difference sets that Gordon maintains~\cite{gordon-db}, \openAfterHeWu{} are
 open in its version~2.0~\cite{gordon-db-0363d5b}. We settle \ourRows{} of them (\ourShare\%): we give a set in \ourExists{} of them
-and prove that the other \ourNone{} have none. Each case is settled by a theorem that the proof assistant
-Lean~4~\cite{lean4,mathlib} has checked, in the library described in Section~\ref{sec:method}. For \othersFirst{} of these cases, \exFirstOthers{} of them with a set, an earlier public record of the
-answer is in one of the sources named at the end of Section~\ref{sec:intro-table}.
+and prove that the other \ourNone{} have none. We \emph{settle} a case when our own answer, our set or our proof
+that none exists, is a theorem that the proof assistant Lean~4~\cite{lean4,mathlib} has checked, in the library
+described in Section~\ref{sec:method}; we \emph{verify} a case when Lean checks the set or the published result of
+another source, and credit the case to that source. For \oursFirst{} of the cases we settle, and for
+\oursSetsFirst{} of the \ourExists{} sets, ours is the first public record of the answer that we know. For the
+other \othersFirst{} cases, \exFirstOthers{} of them with a set, an earlier public record is in one of the sources
+named at the end of Section~\ref{sec:intro-table}.
 
 \subsection{Signed difference sets and Gordon's table}\label{sec:intro-table}
 
@@ -19,23 +23,26 @@ introduced these objects as a common generalization of difference sets, which ha
 circulant weighing matrices, which have $\lambda = 0$ and $G$ cyclic. For cyclic $G$ these are the ternary
 sequences with two-level autocorrelation~\cite{hrs}; constructions are in~\cite{gordon,hcg}. Gordon's table records, for each
 parameter set in its range and each abelian group of order $v$, whether a signed difference set exists, does not
-exist, or is not known; we call a parameter set with one group a \emph{case}. In the version our work started from,
-\sourceOpen{} of the \tableRows{} cases were open. He and Wu~\cite{he-wu} settled \heWuSettled{} of them by four
-nonexistence criteria and by constructions; version~2.0, against which we count, lists \openAfterHeWu{} as open.
+exist, or is not known; we call a parameter set with one group a \emph{case}. Version~1.2 of the table lists
+\sourceOpen{} of its \tableRows{} cases as open. He and Wu~\cite{he-wu} settled \heWuSettled{} of them by four
+nonexistence criteria and by constructions, and our work started from the \openSnapshot{} they leave open.
+Version~2.0, against which we count, lists \openAfterHeWu{} as open.
 
 Figure~\ref{fig:open} shows the open cases by group order, before and after. Of the cases we do not settle,
-\sieveElsewhere{} are decided by published results (\correctionsOpen, which the table still lists as open) or by sets
-of Johnson's dataset~\cite{johnson-sds}. The other \stillOpen{} cases are not settled here; other public sources claim
-an answer for most of them, and \unionOpen{} are decided in no source we know. Section~\ref{sec:state} gives the state
-of the table, by the kind of evidence that decides each case.
+\sieveElsewhere{} are decided elsewhere, \correctionsOpen{} by published results and \johnsonCertified{} by sets of
+Johnson's dataset~\cite{johnson-sds}, and we verify all of them (Table~\ref{tab:state}). The other \stillOpen{} cases
+are \emph{not settled here}: we neither settle nor verify them. Other public sources claim an answer for most of
+them, and \unionOpen{} are decided in no source we know. Section~\ref{sec:state} gives the state of the table, by
+the kind of evidence that decides each case.
 
 Besides the literature and the table itself, the public sources that decide cases of the table are the datasets of
 Masselot~\cite{masselot} and Johnson~\cite{johnson-sds}, the
 preprints of Gokanakonda~\cite{gokanakonda} and Johnson~\cite{johnson-method,johnson-p3,johnson-135,johnson-p2b},
 two ProofXiv notes~\cite{proofxiv-a,proofxiv-b} and the repository of 4ndrxxs~\cite{4ndrxxs}.
 Table~\ref{tab:state} in Appendix~\ref{app:tables} counts, for each source, the cases settled here for which it is
-the first public record that we know; the data file gives the source for each case. Where a statement of this paper
-is also in one of these sources, or is contained in a result there, we say so at the statement.
+the first public record that we know; the data file gives the source for each case. Our results were obtained
+independently of these sources. Where a statement of this paper is also in one of them, or is contained in a result
+there, we say so at the statement.
 
 \input{figures/open}
 
