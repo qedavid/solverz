@@ -59,7 +59,9 @@ quotient with fibres of size $c$ lie in $[0,c]$. A signed difference set has the
 it keeps a weaker form: the coset sums lie in $[-c,c]$, and $\chi_0(D)$ is the coefficient sum $s$, which the
 parameters determine only through $s^2 = n+\lambda v$.
 
-So a proof that uses only character values and integrality holds for signed difference sets word for word. Where
+So a proof that uses only character values and integrality holds for signed difference sets word for word. For
+$\lambda = 0$ this is how the theory of circulant and group invariant weighing matrices was built from that of
+difference sets~\cite{arasu-seberry,agz,tan}; here it is carried out for every $\lambda$. Where
 it ends with a bound on coset sums, $2c$ takes the place of $c$: two coset sums that are congruent modulo $m$ are
 equal once $m>2c$, where a difference set needs $m>c$. A step that uses $D\ge0$ does not carry over. Such a step
 ends the proofs of the First and Second Multiplier Theorems, and their analogues for signed difference sets do not
@@ -119,7 +121,7 @@ Signed combinations of relative difference sets; a skew Hadamard difference set 
 \subsection{New results}\label{sec:intro-new}
 
 Where the classical results did not decide a case, we looked for new criteria, and for constructions where a
-search found a set. Five results show their kind. In each, $D$ is a signed difference set with parameters
+search found a set. We single out five. In each, $D$ is a signed difference set with parameters
 $(v,k,\lambda)$ in $G$.
 
 \begin{itemize}
@@ -151,15 +153,22 @@ The \ourExists{} sets have \exTriples{} parameter sets; the sets come from searc
 
 \subsection{Formal verification}\label{sec:intro-lean}
 
-Each criterion is proved once in Lean, for every finite abelian group. A case is settled when the library proves
-that its group has a signed difference set with its parameters, or that it has none, by a theorem about the case,
-or about every case of a list that contains it (Section~\ref{sec:method-case}). For a case without a set the proof applies a criterion to the case; where the
+Each criterion that settles a case is proved once in Lean, in general form; the criteria marked with a dagger are
+not formalized and settle no case, and Baumert's method (Appendix~\ref{app:searches}) is formalized for cyclic groups
+only. The library proves that a case's group has a signed difference set with its parameters, or that it has none,
+by a theorem about the case, or about every case of a list that contains it (Section~\ref{sec:method-case}). For a case without a set the proof applies a criterion to the case; where the
 criterion needs a finite computation, the result of the computation is a certificate that Lean checks. The
 programs that search and write the certificates are not trusted. Section~\ref{sec:conventions} states the
 conventions: every numbered Theorem, Proposition, Lemma and Corollary is formalized, except those marked with a
 dagger; a Result is a known
 theorem, quoted with its source; and claims that rest on a computer search without a Lean certificate are named as
 such and settle no case.
+
+Formal certificates for cases of the table were given before: SAT proofs with DRAT certificates for groups of
+order up to $36$ by Masselot~\cite{masselot}, Lean proofs in the repository of 4ndrxxs~\cite{4ndrxxs} and in Johnson's
+dataset~\cite{johnson-sds}, and formal proofs in the two ProofXiv notes~\cite{proofxiv-a,proofxiv-b}. What this
+paper adds is one library in which each criterion is proved once, in general, and applied to all the cases it
+settles.
 
 \subsection{Organization}\label{sec:intro-outline}
 
@@ -169,4 +178,4 @@ sources, then the new ones. Section~\ref{sec:family8} has the constructions. Sec
 of this to Gordon's table and to tables of difference sets and weighing matrices, and describes the cases not
 settled here. Section~\ref{sec:method} describes the formalization, and Section~\ref{sec:problems} lists open
 problems. The appendices have further criteria (\ref{app:technical}), the computer searches (\ref{app:searches}),
-tables (\ref{app:tables}) and the Lean name of every statement (\ref{app:lean}).
+tables (\ref{app:tables}) and the Lean name of every formalized statement (\ref{app:lean}).
