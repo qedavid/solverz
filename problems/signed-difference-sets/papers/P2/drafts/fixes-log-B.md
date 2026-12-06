@@ -30,3 +30,27 @@ errors 0, undefined 0.
 | R153 F10 | C.3: "He and Wu's Theorem 5.3 builds sets with parameters (64,22,6) from (64,21,8,6) partial difference sets; our \exHeWuOther{} sets ... come from the methods of Table 4, not from that theorem" (the nonexistence claim dropped) | C.3 drops the undescribed PDS search |
 | R153 F11 (7) | C.4: "The ProofXiv notes and Johnson's preprints were generated with AI tools, as their deposits state." | C.4: what the deposits state about AI |
 | R153 F4 | Table 11 column "Credited"; C.1 defines "settled by proof" (each case once, under one criterion) and says the per-family sums differ from Table 11's credits | Tables 11 and 12 define their counts apart |
+| A's items (coordinator, 2026-12-06) | Section 8's new title "Several quotients and twisted contractions" in Table 11 (`tables.tex`), `overview.py` (Table 1 and Table 12 headings) and `sieve.py` (Figure 5's row, `build/sieve.tex`); Example 10.1 points to sec:cyclotomy (9.5) for the cyclotomic classes of order 8 | docs: P2 Section 8's title in the tables; Example 10.1's pointer |
+
+## Checked, no change
+
+- R154 F12 (my side): 10.1 already says "our work began from the 22,459 cases they leave open" and names version 2.0 as the reference.
+- Decision 9 in my files: no "found independently" credit line in `census.tex`, `searches.tex`, `tables.tex`, `data/existence/credits.tsv` or any generated table (the word in `data/crosstables/crosstables.py` is a code comment).
+- Sketch wording: none left in my files (`\openClaimSketch`, `\johnsonSketch` = 0, asserted in `census.py`).
+
+## Skipped, with the reason
+
+- R153 F11 item 8 (letters x, y, a, b in B.2 against w, t, b in Proposition 9.12): the two describe different equations; aligning them is a change to the argument's presentation the auditor calls harmless.
+- R152 F3, the optional "(117 counting the sets of Johnson's dataset)": would need a new count; the sentence now states the definition the macro uses (141).
+- R154 F3 for `zenodo/methods.tsv` (row names in the release): the release is not tonight's work; the paper's tables now use the headings.
+- R153 F4's per-family sums (439, 10,982, ...) are not printed; the text says the sums differ and why.
+
+## For fixer A (A's files)
+
+- R152 F16: Problems 4 and 5 (`problems.tex`) say "open in every source"; Table 5 says "decided in no source we know". Use one phrase.
+- R153 F11 item 1: Section 11.1 (`method.tex`) should point to Appendix B.3 (app:opensearch) or Section 2 for the labels E and N; B.3 now defines them itself and Table 8 points to B.3.
+- R154 F4: the ProofXiv credit for the n = 4 sets of Theorem 9.7(a) at the theorem (`constructions.tex`).
+- R154 F3: Table 1's items now carry the statements' headings (rigidity; several self-conjugate primes; quotients of exponent 2, 4 and 3; the F-bound from multipliers; multipliers at a prime dividing n and dividing v exactly once): any prose that used the old names should follow (none found tonight).
+- `zenodo/methods.tsv` still uses "Combining several quotients" and the old row names (next release).
+
+Last build (after all commits): exit 0, 125 pages, errors 0, undefined 0.

@@ -611,7 +611,7 @@ FAMILIES = (
            fails=(Item("Hall's First Multiplier Theorem", "ex:fmt", ("hall-ryser51",)),
                   Item("Hall's Second Multiplier Theorem", "ex:smt"), Item("the multiplier conjecture", "ex:multconj"),
                   Item("Johnsen's theorem on $-1$", "ex:johnsen", ("johnsen64",)))),
-    Family(7, "Combining several quotients",
+    Family(7, "Several quotients and twisted contractions",
            main=(
                crit("Line tomography", "thm:ils", r"a quotient $\mathbb{Z}_p^2$: one vector per line; a search",
                  ("Z44", "Z90", "Z109", "Z119"), ("TomographyFlat.sum_contract_flat",)),

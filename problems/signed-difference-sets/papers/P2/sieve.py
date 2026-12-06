@@ -48,7 +48,7 @@ FAMILY_TITLE = {
     Family.CHARACTERS: "Self-conjugacy and character values",
     Family.PRIME_ONCE: "Primes dividing $n$ exactly once",
     Family.DESCENT: "Field descent and multipliers",
-    Family.LINES: "Combining several quotients",
+    Family.LINES: "Several quotients and twisted contractions",
     Family.SEARCH: "Direct search",
     Family.CONSTRUCTIONS: "Constructions",
 }
