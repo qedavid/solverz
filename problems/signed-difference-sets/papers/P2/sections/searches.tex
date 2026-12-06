@@ -5,13 +5,13 @@ the searches on the cases not settled here.
 
 \subsection{Searches that certify a case}
 
-A criterion reduces a case to a finite question: is there an integer vector on a quotient $H$ of $G$ that meets the
-conditions of Result~\ref{lem:contraction} and those of the criterion? One search answers it for all criteria. It
+Most criteria reduce a case to a finite question: is there an integer vector on a quotient $H$ of $G$ that meets the
+conditions of Result~\ref{lem:contraction} and those of the criterion? One search answers it for these criteria. It
 assigns the coset sums orbit by orbit, keeps running sums of the values, their squares and absolute values and the
 autocorrelation at every shift, cuts a branch when no completion can meet the targets, and tests what remains by the
-condition of the criterion. A search in which nothing remains proves nonexistence; its tree is the certificate, which
-Lean's kernel checks in parts cut at a fixed depth.
-Table~\ref{tab:tests} lists the tests by criterion.
+condition of the criterion. Other criteria need a test of their own. Table~\ref{tab:tests} lists the tests by
+criterion. Where nothing survives, the search tree or the data of the test (an integer Farkas certificate, a lattice
+enumeration) is the certificate; Lean's kernel checks it, a search tree in parts cut at a fixed depth.
 
 \begingroup\small
 \begin{longtable}{@{}p{0.19\textwidth}p{0.55\textwidth}p{0.2\textwidth}@{}}
