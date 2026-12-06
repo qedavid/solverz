@@ -313,10 +313,11 @@ def unfinished_on_sets(rows: list[dict]) -> int:
 
 def reach_cells(r: dict, notes: list[str]) -> list[str]:
     mark = r"\textsuperscript{$*$}" if r["note"] == TIMEOUTS else ""
-    if r["own"] != r["settled"]:
-        mark += r"\textsuperscript{$\dagger$}"
-        notes.append(rf"$^\dagger$\,The test reproduces {nums.fmt(int(r['own']))} of the {nums.fmt(int(r['settled']))} cases "
-                     "settled by the criterion; the others need an orbit search.")
+    if r["own"] != r["settled"]:  # a letter, not a dagger: the dagger marks statements not formalized (R154 F10)
+        mark += r"\textsuperscript{$a$}"
+        notes.append(rf"$^a$\,The test of {r['name'].split(', ', 1)[-1]} reproduces {nums.fmt(int(r['own']))} of the "
+                     rf"{nums.fmt(int(r['settled']))} cases whose formal proof uses {r['name'].split(', ', 1)[-1]}; the "
+                     rf"other {nums.fmt(int(r['settled']) - int(r['own']))} need an orbit search.")
     return [f"{nums.fmt(int(r['reach']))}{mark}", nums.fmt(int(r["unique"]))]
 
 
@@ -469,7 +470,7 @@ FAMILIES = (
                crit("Turyn's congruence", "thm:turyn", r"$p^{2j}\mid n$, $p$ self-conjugate modulo $\exp H$; moments",
                  ("Z8", "Z9", "TwistSelfConjRows"), ("IsSDS.contract_congr_pow",),
                  tests=(Test("Turyn's congruence; moments"),)),
-               crit("Several self-conjugate primes", "thm:turyn", r"Turyn's congruences combined, with $|a|\le c$",
+               crit("Turyn's congruences combined", "thm:turyn", r"Turyn's congruences combined, with $|a|\le c$",
                  ("Z22",), ("not_hasSDS_of_compositeModulus",), claims=("C23",),
                  tests=(Test("Several self-conjugate primes"),)),
                crit("Interval bound", "prop:box", r"Turyn's congruence modulo $p^j$ with $|a|\le c$",
@@ -479,14 +480,14 @@ FAMILIES = (
                  ("Z62",), ("ImageSearch.exists_tv_eq",)),
                crit("McFarland's descent", "thm:descent", r"$m = q^j$, $q$ self-conjugate, $m^2\mid n$: a smaller set",
                  ("Z61",), ("IsSDS.hasSDS_divided",)),
-               crit("Rigid images", "thm:rigid", r"$n = q^2$, primes of $q$ self-conjugate; a search on a lift",
+               crit("Rigidity", "thm:rigid", r"$n = q^2$, primes of $q$ self-conjugate; a search on a lift",
                  ("Z60", "Z105", "Z118"), ("Rigid.eq_rigid",)),
                crit("Ma's lemma", "thm:ma", r"$\mathbb{Z}_{p^j}\times K$, $p^{2b}\mid n$, $p$ self-conjugate modulo $\exp K$",
                  ("Z24",), ("General.ma_dvd_contract_sub",), tests=(Test("Ma's lemma"),)),
                crit(r"Divisibility $p\mid\lambda c$", "prop:maedge", r"Ma's setting, cyclic Sylow $p$-subgroup of order $\ge p^2$, $p^2\mid n$",
                  ("Z35",), ("General.ma_dvd_lam_mul",),
                  tests=(Test("Ma's lemma at its edge"),)),
-               crit("Ma with self-conjugate moduli", "cor:macomb", r"Ma's setting and self-conjugate $q_i$ with $q_i^{2j_i}\mid n$",
+               crit("Several self-conjugate primes", "cor:macomb", r"Ma's setting and self-conjugate $q_i$ with $q_i^{2j_i}\mid n$",
                  ("Z48",), ("maCombRule",), tests=(Test("Ma's lemma with a second modulus"),)),
                crit("Halving", "thm:halving", r"an involution $h$ with $D(x+h)\equiv D(x)\pmod 2$",
                  ("Z29", "Z37", "Z40", "Z69", "Z32"), ("hasSDS_half_of_parity",), example="ex:halving",
@@ -494,7 +495,7 @@ FAMILIES = (
                crit("Divided contraction", "prop:divided", r"Ma's setting with $b\ge1$: coset sums divided by $p$",
                  ("Z39", "Z42", "Z43", "Z63"), ("General.ma_exists_divided",),
                  tests=(Test("Divided contraction, value counts", "value counts"),)),
-               crit("Characters of small exponent", "thm:smallexp", r"a quotient of exponent $2$, $4$ or $3$",
+               crit(r"Quotients of exponent $2$, $4$ and $3$", "thm:smallexp", r"a quotient of exponent $2$, $4$ or $3$",
                  ("Z17", "Z18", "Z19"),
                  ("not_hasSDS_of_realChars", "not_hasSDS_of_gaussChars", "not_hasSDS_of_eisensteinChars"),
                  tests=(Test("Characters of exponent $2$", "exponent $2$"), Test("Characters of exponent $4$", "exponent $4$"),
@@ -525,11 +526,11 @@ FAMILIES = (
                       Item("self-conjugate values", "thm:selfconjvalue", ("turyn",)),
                       Item("McFarland's descent", "thm:descent", ("mcfarland90",)),
                       Item("Ma's lemma", "thm:ma", ("ma-thesis",)),
-                      Item("Ma with self-conjugate moduli", "cor:macomb", ("turyn",))),
-           signed=(Item("rigid images", "thm:rigid", ("agz",)),
+                      Item("several self-conjugate primes", "cor:macomb", ("turyn",))),
+           signed=(Item("rigidity", "thm:rigid", ("agz",)),
                    Item("halving", "thm:halving", ("arasu98", "schmidt-smith"))),
            new=(Item("interval bound", "prop:box"), Item(r"the divisibility $p\mid\lambda c$", "prop:maedge"),
-                Item("divided contraction", "prop:divided"), Item("characters of small exponent", "thm:smallexp"),
+                Item("divided contraction", "prop:divided"), Item(r"quotients of exponent $2$, $4$ and $3$", "thm:smallexp"),
                 Item("Sylow divisibility", "thm:sylow"), Item("cube rule", "thm:cube"))),
     Family(5, r"Primes dividing $n$ exactly once",
            main=(
@@ -555,7 +556,7 @@ FAMILIES = (
                crit("Schmidt's bound", "thm:fbound", r"a quotient $\mathbb{Z}_u$; field descent along a chain to $F$",
                  ("Z36",), ("IsSDS.totient_mul_le_of_chain",),
                  tests=(Test("Schmidt's bound, one step", "one step"), Test("Schmidt's bound, chains", "chains"))),
-               crit("Unramified descent", "thm:unram", r"a quotient $\mathbb{Z}_u$, $\gcd(u,n) = 1$, multipliers $1+Fj$",
+               crit("The $F$-bound from multipliers", "thm:unram", r"a quotient $\mathbb{Z}_u$, $\gcd(u,n) = 1$, multipliers $1+Fj$",
                  ("Z30",), ("IsSDS.totient_mul_le",), tests=(Test("Unramified field descent"),)),
                crit("Kronecker descent", "thm:kronecker", r"a quotient $\mathbb{Z}_p$; $t$ of odd order, $t\equiv q^f$ for $q\mid n$, $q\neq p$",
                  ("Z75",), ("IsSDS.exists_translate_fixed_of_prime",)),
@@ -571,7 +572,7 @@ FAMILIES = (
                  ("Z52",), ("MF.exists_multiplier_of_partial",)),
                crit("Second multiplier theorem on $G-D$", "thm:defectmult", r"a part $n_1>v-2s+\lambda$ of $n$, $\gcd(v,n_1) = 1$",
                  ("Z54",), ("IsSDS.exists_fixed_of_defect",)),
-               crit("Ramified multipliers", "thm:ramified", r"$q\,\|\,v$, $q^E\,\|\,n$, $q^{E-1}>v-2s+\lambda$",
+               crit(r"Multipliers at a prime dividing $n$ and dividing $v$ exactly once", "thm:ramified", r"$q\,\|\,v$, $q^E\,\|\,n$, $q^{E-1}>v-2s+\lambda$",
                  ("Z53",), ("RM.pow_dvd_cross_ram",)),
                crit("Johnson's theorem", "thm:johnsonA", r"$M_t>\beta$: $t$ a multiplier; orbit exhaustion",
                  ("Z115",), ("JohnsonA.IsSDS.exists_fixed_of_johnsonM",)),
@@ -604,8 +605,8 @@ FAMILIES = (
                       Item("partial multipliers", "thm:partial", ("mcfarland-thesis", "leung-ma-schmidt14"))),
            signed=(Item("point-mass lemma", "lem:pointmass"),
                    Item("second multiplier theorem on $G-D$", "thm:defectmult"),
-                   Item("ramified multipliers", "thm:ramified", ("miller",))),
-           new=(Item("unramified descent", "thm:unram"), Item("inertia", "thm:inertia"), Item("forced cosets", "prop:ruleq"),
+                   Item(r"multipliers at a prime dividing $n$ and dividing $v$ exactly once", "thm:ramified", ("miller",))),
+           new=(Item("the $F$-bound from multipliers", "thm:unram"), Item("inertia", "thm:inertia"), Item("forced cosets", "prop:ruleq"),
                 Item("forced zeros", "prop:forced")),
            fails=(Item("Hall's First Multiplier Theorem", "ex:fmt", ("hall-ryser51",)),
                   Item("Hall's Second Multiplier Theorem", "ex:smt"), Item("the multiplier conjecture", "ex:multconj"),
@@ -631,7 +632,7 @@ FAMILIES = (
                  ("Z85",)),
                crit("Line signs", "prop:ruleD", r"$\mathbb{Z}_p^2\times V$, $n = p^2m^2$; line signs; a search", ("Z86",)),
                crit("Fixed translate or constant residues", "thm:dichotomy", r"a quotient $\mathbb{Z}_p\times\mathbb{Z}_r$, $r\nmid n$", ("Z93",)),
-               crit(r"No channel on $\mathbb{Z}_p\times\mathbb{Z}_r$", "prop:ruleT", r"a quotient $\mathbb{Z}_p\times\mathbb{Z}_r$, $r\nmid n$: no channel; a search",
+               crit(r"Channel differences on $\mathbb{Z}_p\times\mathbb{Z}_r$", "prop:ruleT", r"a quotient $\mathbb{Z}_p\times\mathbb{Z}_r$, $r\nmid n$: no channel; a search",
                  ("Z87",)),
                crit("Join, kernel of order $2$", "prop:join2", r"complete lists of contractions and channels", ("Z99",)),
                crit("Join, kernel $\\mathbb{Z}_2^2$", "prop:join4", r"complete lists; four channels joined", ("Z88", "Z107", "Z114")),
@@ -792,14 +793,14 @@ def reach_table_all(ours: list[dict], rows: list[dict], reach: dict[str, dict], 
                                      *cells, example], REACH_COLS))
                 body += [tex_row([r"\quad " + t.sub, "", "", *reach_cells(reach[t.name], notes), ""], REACH_COLS)
                          for t in c.tests if t.sub]
-    head = (r"Criterion & Hypothesis & \begin{tabular}[b]{@{}r@{}}Cases\\settled\end{tabular} & "
+    head = (r"Criterion & Hypothesis & \begin{tabular}[b]{@{}r@{}}Settled\\by proof\end{tabular} & "
             r"\begin{tabular}[b]{@{}r@{}}Excluded by\\its test\end{tabular} & "
             r"\begin{tabular}[b]{@{}r@{}}Excluded by\\no other\end{tabular} & Example\\")
     cols = r"@{}p{0.23\textwidth}p{0.29\textwidth}rrrp{0.15\textwidth}@{}"
     legend = (NO_TEST + r""": no test that runs on the whole table (a search, or a
 set). Excluded by no other: an upper bound where a test of another criterion did not finish. On the cases that have a
-set, """ + nums.fmt(unfinished_on_sets(rows)) + r""" runs of tests did not finish. Cases settled: among the cases open
-in version~2.0 of Gordon's table. Example: the case of the Example of the criterion, else the smallest case it settles
+set, """ + nums.fmt(unfinished_on_sets(rows)) + r""" runs of tests did not finish. Settled by proof: among the cases
+settled here, those whose formal proof uses the criterion, each case under one criterion. Example: the case of the Example of the criterion, else the smallest case it settles
 (""" + NO_TEST + r""": none).""")
     marks = (r" $^*$\,Lower bound: the scan ran out of time on a few cases." if any("$*$" in b for b in body) else "")
     return (r"""\begingroup\scriptsize\setlength{\tabcolsep}{3pt}
