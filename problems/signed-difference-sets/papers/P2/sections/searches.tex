@@ -115,12 +115,14 @@ powers that are not prime, an exhaustive search over the same elements decides e
 
 We call a search that finds no set \emph{exhaustive} only if it is complete, runs in exact arithmetic or its
 floating-point run was repeated in exact arithmetic by an independent program on the same case, and every reduction it
-uses is a formalized theorem, a published result or was examined in an independent review recorded with the data. A
+uses is a formalized theorem, a published result or was examined in a review by an AI agent, recorded with the
+data. A
 search whose candidate lists were enumerated in floating point and not recomputed exactly counts as floating point. A
 searched case has the label E or N of Section~\ref{sec:conventions} as its search is exhaustive or not; neither label
-settles a case. For some cases labelled E, part of the exact
-recomputation of floating-point lists rests on one program, controlled by the symmetries of the lists and by known
-sets that it finds in lists of the same kind, but not repeated by a second program.
+settles a case. For \openSearchExhReviewOnly{} of the \openSearchExh{} cases labelled E a reduction rests on such a
+review only, and for \openSearchExhOneProgram{} others the exact recomputation of floating-point lists rests on one
+program, controlled by the symmetries of the lists and by known sets that it finds in lists of the same kind, but not
+repeated by a second program.
 
 \begin{table}[ht]\small
 \caption{Searches on the cases not settled here, by outcome.}\label{tab:searches}

@@ -109,6 +109,40 @@ def claims(cell: str) -> dict[str, str]:
     return {src: verdict for src, verdict, _ in (c.split(":") for c in cell.split(";") if c)}
 
 
+REDUCTION_FORMAL = re.compile(r"Lean|published|Tan|\bC\d+")  # a reduction backed by Lean, a claim in Lean, or print
+EVIDENCE_ONE_PROGRAM = "no Review"  # an exact recomputation validated but not repeated by a second program
+EXH_REVIEW_ONLY, EXH_ONE_PROGRAM, UNION_EXH = 114, 138, 12  # R153 F5 and R152 F9 (scratch/audit/R153/e_label.py)
+TWO_PRIMES_SETTLED = 1261  # R152 F6 (scratch/audit/R152/twoprimes.py)
+CENSUS_OURS = "ours"  # data/cases.tsv's census column: settled here
+
+
+def exhaustive_caveats(rows: list[dict], recs: dict[str, list[dict]]) -> list[str]:
+    """The cases labelled E whose every exhaustive record has a reduction supported by a review only (no Lean, no
+    claim in Lean, no print), those whose every exhaustive record is an exact list of one program (Appendix B.3, R153
+    F5), and the cases open in every source with label E (Section 10.4, R152 F9)."""
+    exh = {r["id"]: [x for x in recs[r["id"]] if x["kind"] == EXHAUSTIVE] for r in rows if r["search"] == "exh"}
+    review = {i for i, xs in exh.items() if not any(REDUCTION_FORMAL.search(x["reduction"]) for x in xs)}
+    one = {i for i, xs in exh.items() if all(EVIDENCE_ONE_PROGRAM in x["evidence"] for x in xs)}
+    union = sum(r["union"] and r["search"] == "exh" for r in rows)
+    assert not review & one, "a case labelled E in both caveats: B.3 counts them apart"
+    assert (len(review), len(one), union) == (EXH_REVIEW_ONLY, EXH_ONE_PROGRAM, UNION_EXH), (len(review), len(one), union)
+    return [nb.macro("openSearchExhReviewOnly", nb.fmt(len(review))),
+            nb.macro("openSearchExhOneProgram", nb.fmt(len(one))), nb.macro("unionOpenSearchExh", nb.fmt(union))]
+
+
+def two_primes(rows: list[dict]) -> list[str]:
+    """The cases settled here in which two primes divide gcd(v,n) (Section 10.5, R152 F6); the same test on the open
+    cases must give their type G1."""
+    def many(key: str) -> bool:
+        v, k, lam = (int(x) for x in re.match(r"SDS\((\d+),(\d+),(-?\d+),", key).groups())
+        return len(common.factorint(math.gcd(v, k - lam))) >= 2
+    open_keys = {r["id"]: r["key"] for r in read_tsv(CASES_TSV) if r["id"] in {x["id"] for x in rows}}
+    assert all(many(open_keys[r["id"]]) == (r["type"] == "G1-two-primes-in-gcd") for r in rows), "type G1 is not this test"
+    settled = sum(many(r["key"]) for r in read_tsv(CASES_TSV) if r["census"] == CENSUS_OURS)
+    assert settled == TWO_PRIMES_SETTLED, settled
+    return [nb.macro("twoPrimesSettled", nb.fmt(settled))]
+
+
 def open_macros() -> list[str]:
     open_ids = [r["id"] for r in read_tsv(OPEN_TSV)]
     typology = {r["id"]: r for r in read_tsv(TYPOLOGY)}
@@ -165,6 +199,7 @@ def open_macros() -> list[str]:
     if any(r["search"] == "exh" and r["johnson"] == nb.EXISTS for r in rows):
         raise SystemExit("Johnson gives a set for a case our exhaustive search excludes")
     out.append(m("openSearched", nb.fmt(len(rows) - sc["never"])))
+    out += exhaustive_caveats(rows, recs) + two_primes(rows)
     hours = [r["est_hours"] for r in rows if r["search"] == "exh"]
     bands = Counter("none" if h == "" else "small" if float(h) <= CERT_SMALL_HOURS else
                     "mid" if float(h) <= CERT_LARGE_HOURS else "large" for h in hours)
