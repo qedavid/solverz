@@ -212,3 +212,16 @@ with the user's read, refuter, release.
   -> this paper -> others -> open everywhere) and one paragraph in 10.1 (He and Wu's share; our corrections of
   9 November taken into version 2.0; the 105 cases version 2.0 decides that we settle too, 60 of them public in our
   repository first); the long comparison paragraph goes; the corrections are stated against version 2.0.
+- Fix agenda of 2026-12-06 (R152 to R155), the user's decisions in the evening:
+  (1) Two terms, used the same way everywhere: *settled here* = our own answer (our set or our proof of
+  nonexistence) as a Lean theorem, credited to whoever was public first; *verified here* = another source's set or
+  published result checked in Lean, credited to that source. 19,012 settled, 252 verified, 3,061 neither ("not settled
+  here" means only these). 10.1: "we settle 105 of them as well and verify 23 more".
+  (2) First records said plainly: 10.3 becomes "The signed difference sets of this paper", with one sentence on who was
+  public first for the 457 sets; one sentence after Table 5 for the 19,012 cases; "new" goes from Table 4's caption and
+  Appendix C's headings.
+  (3) Availability: everything behind the paper in the repository at the paper's final tag (pushed with the user's go
+  at sending); Zenodo named for the Lean library and the sets, no remark on version 1.0. The user publishes a v1.1 from
+  the final baseline when the paper is sent (its version DOI can be reserved on Zenodo in advance).
+  (4) Johnson's dataset counted in version 1.2 (4 December) in the final baseline: 89 more claims of no set, 933 open
+  becomes 924 if nothing else moves.
