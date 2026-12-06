@@ -36,7 +36,7 @@ sv = load("p2_sieve", HERE / "sieve.py")
 CENSUS = HERE / "data" / "census"
 REVIEWS = nb.PROBLEM / "reviews"
 GORDON_V2_TSV = CENSUS / "gordon-v2.tsv"
-JOHNSON_TSV = CENSUS / "johnson-v1.1.tsv"
+JOHNSON_TSV = CENSUS / "johnson-v1.2.tsv"
 OPEN_TSV = sv.OPEN_TSV
 SIEVE_TSV = sv.SIEVE_TSV
 GORDON_LOCAL = nb.GORDON_UPDATE  # numbers.py's 105 rows: checked against GORDON_V2_TSV
@@ -107,11 +107,11 @@ class Src:
     PAPER = "this-paper"  # ours, never pushed: first public in this paper
 
 
-# Public dates (SOURCES.md). Johnson: the first version deciding the case (johnson-v1.1.tsv `first_version`).
+# Public dates (SOURCES.md). Johnson: the first version deciding the case (johnson-v1.2.tsv `first_version`).
 DATE = {Src.GORDON_V1: "2026-04-24", Src.MASSELOT: "2026-08-12", Src.HE_WU: "2026-08-24", Src.GOKANAKONDA: "2026-09-13",
         Src.GORDON_V2: "2026-11-12", Src.PROOFXIV_A: "2026-11-16", Src.PROOFXIV_B: "2026-11-19",
         Src.FOURNDRXXS: "2026-11-28", Src.PAPER: "9999"}
-JOHNSON_DATE = {"v1.0": "2026-11-25", "v1.1": "2026-11-29"}
+JOHNSON_DATE = {"v1.0": "2026-11-25", "v1.1": "2026-11-29", "v1.2": "2026-12-04"}
 # Same-day order, as the release's (zenodo/release.py, the user 2026-12-05): ProofXiv B's version 1 (2026-11-19 00:23 UTC)
 # before our push that day; ours before v2.0, ProofXiv A, Johnson and 4ndrxxs
 TIE_ORDER = [Src.LITERATURE, Src.GORDON_V1, Src.MASSELOT, Src.HE_WU, Src.GOKANAKONDA, Src.PROOFXIV_B, Src.OURS,
@@ -440,6 +440,9 @@ def main() -> None:
     assert all(first[r["id"]].src == Src.LITERATURE for r in split.published)
     # our Solutions that v2.0 decides (not counted ours): public in our repository first (Section 10.1's history)
     out.append(m("gordonDecidedOursFirst", f(sum(first[r["id"]].src == Src.OURS for r in decided_ours))))
+    # ... and those of them, not our Solutions, that a Lean theorem here checks: verified here (decision 1, 2026-12-06)
+    out.append(m("gordonVerified", f(sum(r["key"] not in solution_keys and bool(by_id[r["id"]]["lean"])
+                                         for r in decided_v2))))
 
     # --- He and Wu's results, as version 1.2 against them (all of them are in version 2.0)
     he_wu_claims = [claims[Src.HE_WU][by_id[i]["key"]] for i in he_wu]
@@ -477,6 +480,12 @@ def main() -> None:
     assert sum(first_ours.values()) == len(ours) and not set(first_ours) & (IN_REFERENCE | {Src.LITERATURE})
     # the cases settled here for which another public source has the earlier record (the Introduction, R148 O1)
     out.append(m("othersFirst", f(len(ours) - first_ours[Src.OURS] - first_ours[Src.PAPER])))
+    # the same for our sets only (Section 10.3, decision 2 of 2026-12-06): {stem}SetsFirst per source
+    sets_first = Counter(first[r["id"]].src for r in ours if r["status"] == EXISTS)
+    out += [m(f"{stem}SetsFirst", f(sets_first[s])) for s, stem in STATE.items()]
+    out.append(m("oursSetsFirstPaper", f(sets_first[Src.PAPER])))
+    assert sum(sets_first.values()) == sum(r["status"] == EXISTS for r in ours)
+    assert set(sets_first) <= set(STATE) | {Src.PAPER}, sets_first
     assert len(decided_v2) == sum(not gordon[k]["method"].startswith(GORDON_HE_WU) for k in claims[Src.GORDON_V2]
                                   if by_key[k]["source"].startswith(GORDON_V1_OPEN)), "v2.0 and we split He-Wu differently"
     only_ours = [r for r in ours if not any(claims[s].get(r["key"], Claim(OPEN, "")).verdict in DECIDED for s in OTHERS)]
