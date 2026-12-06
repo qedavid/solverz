@@ -6,7 +6,7 @@ Until 2026-12-04 this file also held the history since 2026-11-09; it is in git:
 `git show 017c771c:problems/signed-difference-sets/state.md`.
 **Next step.** Phase A: round 2 of the clean pass, the two checks, round 3 (the stale records), the new baseline,
 the v1.0 data release; then the audit's wave 1 (`papers/P2/drafts/audit-plan.md`).
-**Running:** nothing (2026-12-06 13:41). Today the last audits: R152 (Sections 10, 12), R153 (Appendices B, C), R154 (claims and consistency), R155 (the referee's read), all FLAWED, nothing mathematical refuted; the fix agenda is `papers/P2/drafts/fixes-agenda-2026-12-06.md`. Before: the agenda decided (review-decisions.md), baseline 7 at Gordon's version
+**Running:** (2026-12-06 22:08) two fixer agents, Opus high, applying the decided fixes (review-decisions.md, block 'Fix agenda of 2026-12-06'): A on the abstract, Sections 1-9, 11, 12, end matter, App A (log `papers/P2/drafts/fixes-log-A.md`); B on Section 10, App B, App C, figures, generators (log `fixes-log-B.md`); builds only through `scratch/paper-build.py` (a lock). Done tonight: decisions 1-9 and the cuts; Johnson v1.2 counted (b7e0b310: open 924). After them: R155 U1 (the researcher), then the final build night (baseline 8, full Lean build, axiom scan, outputs at the tag). Before: the agenda decided (review-decisions.md), baseline 7 at Gordon's version
 2.0 (6da6e65d: 19,012 of 22,325 settled, 457 sets; Z120, Z121), the release's credits and rules, the Introduction and
 end matter in the user's voice, Result 2.8 and the RDS fold in Lean. Evening: Section 10 got "The state of the table"
 (f6a5f7e3; version 1.2 as history; pages on the desktop, `P2-section10-state.pdf`). The paper builds clean, 124 pages.
