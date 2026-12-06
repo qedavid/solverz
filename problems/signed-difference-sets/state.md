@@ -10,8 +10,7 @@ the v1.0 data release; then the audit's wave 1 (`papers/P2/drafts/audit-plan.md`
 2.0 (6da6e65d: 19,012 of 22,325 settled, 457 sets; Z120, Z121), the release's credits and rules, the Introduction and
 end matter in the user's voice, Result 2.8 and the RDS fold in Lean. Evening: Section 10 got "The state of the table"
 (f6a5f7e3; version 1.2 as history; pages on the desktop, `P2-section10-state.pdf`). The paper builds clean, 124 pages.
-**Next:** the last audits (Sections 10 and 12; Appendices B and C) on the user's go; then the trim (structure check),
-the polish, Gordon 2023 once the user has it, the user's read, the final build night, sending on Monday.
+**Next:** with the user, the fixes of R152 to R155; then the trim (structure check), the polish, Gordon 2023 once the user has it, the user's read, the final build night, sending on Monday.
 **Review IDs:** the user's other session also writes reviews here (R145, the data release). Check `git log -- reviews/R<n>.md`
 before using an ID; the audit of App A's first half moved from R145 to R149.
 **For the user:** the user reads `papers/P2/build/main.pdf`. Open: the printed sets to the data release at the trim
