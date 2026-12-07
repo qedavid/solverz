@@ -438,11 +438,14 @@ def main() -> None:
     first_ours = Counter(first[r["id"]].src for r in ours)
     assert all(first[r["id"]].src == Src.GORDON_V2 or r["id"] in in_print for r in gordon_first + gordon_own)  # or in print before
     assert all(first[r["id"]].src == Src.LITERATURE for r in split.published)
-    # our Solutions that v2.0 decides (not counted ours): public in our repository first (Section 10.1's history)
-    out.append(m("gordonDecidedOursFirst", f(sum(first[r["id"]].src == Src.OURS for r in decided_ours))))
-    # ... and those of them, not our Solutions, that a Lean theorem here checks: verified here (decision 1, 2026-12-06)
-    out.append(m("gordonVerified", f(sum(r["key"] not in solution_keys and bool(by_id[r["id"]]["lean"])
-                                         for r in decided_v2))))
+    # Section 10.1's history: of the cases v2.0 decides, those a Lean theorem here decides (decision 1, 2026-12-06;
+    # R157 W1): settled here = our own answer (our Solutions, and the rest that is not a published result), verified
+    # here = a published result checked in Lean; and those of the settled for which our repository was first
+    lean_other = [r for r in decided_v2 if r["key"] not in solution_keys and by_id[r["id"]]["lean"]]
+    settled_v2 = decided_ours + [r for r in lean_other if r["id"] not in in_print]
+    out += [m("gordonSettledVtwo", f(len(settled_v2))),
+            m("gordonVerified", f(sum(r["id"] in in_print for r in lean_other))),
+            m("gordonDecidedOursFirst", f(sum(first[r["id"]].src == Src.OURS for r in settled_v2)))]
 
     # --- He and Wu's results, as version 1.2 against them (all of them are in version 2.0)
     he_wu_claims = [claims[Src.HE_WU][by_id[i]["key"]] for i in he_wu]

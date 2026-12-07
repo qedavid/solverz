@@ -78,7 +78,8 @@ def keycheck_macros() -> list[str]:
     kc = json.loads(KEYCHECK.read_text(encoding="utf-8"))
     assert kc["ref"] == nb.BASELINE, "keycheck.json is not from the baseline tag: rerun data/method/keycheck.py"
     rows = list(csv.DictReader(nb.io.StringIO(nb.baseline_text("instances.csv"))))
-    assert kc["cases"] == sum(1 for r in rows if r["lean"]) == kc["direct"] + kc["list"]
+    # every case with a Lean name in instances.csv, and the cases verified with Johnson's sets (R156 F6)
+    assert kc["cases"] == sum(1 for r in rows if r["lean"]) + kc["verified_johnson"] == kc["direct"] + kc["list"]
     assert kc["mismatches"] == len(kc["mismatch_list"])
     assert all(n > 0 for n in kc["controls_rejected"].values())
     return [
