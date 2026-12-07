@@ -14,7 +14,9 @@ covers numbered statements only; where the running text states a result that is 
 A criterion whose hypothesis is a finite check (Appendix~\ref{app:technical} and Theorem~\ref{thm:smallexp}) is
 formalized as the soundness of that check: if the check, run by the kernel on a case's data, fails, the case has no
 signed difference set. That the check computes the printed condition is by construction, not a theorem; the index
-(Appendix~\ref{app:lean}) marks these statements.
+(Appendix~\ref{app:lean}) marks these statements. This bears only on whether the printed criterion is the one
+applied, not on the soundness of a settled case: its Lean theorem states directly that the case has no signed
+difference set.
 Other claims rest on programs that Lean does not check: exhaustive computer searches (label \textbf{E}),
 \emph{computational proofs} of entries of other tables, where a program checked the hypotheses of a formalized
 criterion and a second program checked them again where it applies (Section~\ref{sec:dscw}), and counts over the table. A search that
