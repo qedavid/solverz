@@ -6,7 +6,7 @@ Until 2026-12-04 this file also held the history since 2026-11-09; it is in git:
 `git show 017c771c:problems/signed-difference-sets/state.md`.
 **Next step.** Phase A: round 2 of the clean pass, the two checks, round 3 (the stale records), the new baseline,
 the v1.0 data release; then the audit's wave 1 (`papers/P2/drafts/audit-plan.md`).
-**Running:** (2026-12-07 08:38) the final peer review of the whole paper, Opus xhigh (R158, `scratch/audit/R158.md`; the user's request, report in the morning); the axiom scan at p2-baseline-8 (`scratch/baseline8-axall.log`). Done tonight: R156 (fixer A's changes) and R157 (fixer B's changes and the Johnson v1.2 recount), both FLAWED, nothing mathematical refuted; their fixes wait for the user. Reading guide on the desktop: `P2-reading-guide.md`, `P2-changed-pages.pdf` (55 pages since 5 December), `P2-baseline8.pdf`. Before: the agenda decided (review-decisions.md), baseline 7 at Gordon's version
+**Running:** nothing (2026-12-07 09:00). Night: R156, R157 (the fixes' audits) and R158 (peer review: mathematics SURVIVES; fit to send after five changes); the constant axiom scan rerun at p2-baseline-8 (clean, identical); the tag at 81cd37d0 (local), not to move after sending. Today's list: `papers/P2/drafts/fixes-agenda-2026-12-07.md`. Before: the agenda decided (review-decisions.md), baseline 7 at Gordon's version
 2.0 (6da6e65d: 19,012 of 22,325 settled, 457 sets; Z120, Z121), the release's credits and rules, the Introduction and
 end matter in the user's voice, Result 2.8 and the RDS fold in Lean. Evening: Section 10 got "The state of the table"
 (f6a5f7e3; version 1.2 as history; pages on the desktop, `P2-section10-state.pdf`). The paper builds clean, 124 pages.
