@@ -1,0 +1,23 @@
+rows 22325 22325 20623
+v1.2 verdicts Counter({'no set': 20682, 'open': 942, 'set': 701})
+v1.1 verdicts Counter({'no set': 20593, 'open': 1031, 'set': 701})
+v1.0 verdicts Counter({'none': 19948, 'set': 675})
+v1.2 columns ['key', 'v', 'k', 'lambda', 'group', 'verdict', 'tier', 'record', 'critic', 'also_claimed_by', 'first_recorded_here', 'novelty']
+v1.1 columns ['key', 'v', 'k', 'lambda', 'group', 'verdict', 'tier', 'record', 'critic', 'also_claimed_by', 'first_recorded_here', 'novelty']
+v1.0 columns ['key', 'v', 'k', 'lambda', 'group', 'verdict', 'tier', 'record', 'also_claimed_by']
+non-normal keys v12/v11/v10: 0 0 0
+key sets: v11==v12 True v10<=v12 True
+v1.0,v1.1,v1.2 ('-', 'exists', 'exists') 26
+v1.0,v1.1,v1.2 ('-', 'none', 'none') 645
+v1.0,v1.1,v1.2 ('-', 'open', 'none') 89
+v1.0,v1.1,v1.2 ('-', 'open', 'open') 942
+v1.0,v1.1,v1.2 ('exists', 'exists', 'exists') 675
+v1.0,v1.1,v1.2 ('none', 'none', 'none') 19948
+v1.2 exclusion status Counter({'closed form': 16355, 'needs the repository': 3309, 'bounded programme from the key': 736, 'certificate in the bundle': 181, 'search from the key': 101})
+v1.1 exclusion status Counter({'closed form': 15604, 'needs the repository': 3264, 'bounded programme from the key': 783, 'sketched criterion only': 674, 'certificate in the bundle': 194, 'search from the key': 74})
+v1.2 tier among no set Counter({'lean': 16585, 'single': 2676, 'single route, independently re-derived': 767, 'multiple': 654})
+derived == mine: True diffs: 0
+mine by (verdict, evidence) Counter({('none', 'lean'): 16585, ('none', 'claim'): 3019, ('none', 'replay'): 1078, ('open', ''): 942, ('exists', 'set-verified'): 701})
+mine by (verdict, first) Counter({('none', 'v1.0'): 19948, ('open', ''): 942, ('exists', 'v1.0'): 675, ('none', 'v1.1'): 645, ('none', 'v1.2'): 89, ('exists', 'v1.1'): 26})
+new in v1.2 89 Counter({'claim': 45, 'replay': 44})
+v1.1 sketches 674 -> v1.2 status Counter({'closed form': 674})
