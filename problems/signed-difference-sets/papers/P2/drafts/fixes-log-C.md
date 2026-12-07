@@ -9,3 +9,4 @@ the fixes: exit 0, 125 pages, errors 0, undefined 0. Commits are named by their 
 | R156 F4 = R158 m13 | Table 1's row on the bounds for coefficients $-1$: "(in part in [johnson-sds])", as the body credits one special case | P2 Table 1 credits Johnson's dataset in part |
 | R158 m2 | Section 1.1 names the first records of all cases settled here: adds ProofXiv A's cases, 4ndrxxs, Masselot and ProofXiv B (macros) | P2 Section 1.1 names every first-record source |
 | R158 m3 | Section 1.1: from the 22,459 to the 22,325, version 2.0 decides 134, we settle 124 of them too, 60 first public with us (macros; 124 replaces R158's 105 after R157 W1) | P2 Section 1.1 explains the step to version 2.0 |
+| R158 m10 | Section 1.3's summary of Theorem 4.22(b) adds $2^{\min(t,w)}\mid s$, so it is the full statement | P2 Section 1.3 states Sylow divisibility at p = 2 in full |
