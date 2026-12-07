@@ -31,3 +31,17 @@ the fixes: exit 0, 125 pages, errors 0, undefined 0. Commits are named by their 
 | R158 m14 | 10.6's computed claims name their records: the cross-table counts experiments E20 and E21, the (4606,3070,2046) argument `census.py` (bounded check, rerun at every build) and E23 (the unbounded check), the divisible design graph search E36 | P2 10.6 names the experiments behind its computed claims |
 | R158 m12 | Four dense sentences split, content unchanged: 10.1 (version 2.0 and the 134 cases), 10.4 (label E and Johnson's answers), 11.5 (the compiled formal proofs of others), 4.3 (the plain counts on the contraction) | P2 four dense sentences split |
 | R158 m15 | Bibliography: every unrefereed source already names its kind ("Preprint, arXiv", "Zenodo preprint", "Zenodo dataset", "GitHub repository", "In preparation") except the two ProofXiv entries, now "Note on ProofXiv" (they already say they were generated with AI tools) | P2 the ProofXiv entries say they are notes |
+
+## Skipped, left, or for others
+
+- R158 m9 (the number of parameter sets of the 19,012 settled cases): no macro for it; a count is never typed, so it
+  waits for a generator change (with M2(iii)).
+- R158 m7: done before (803d46db). R158 M1 to M5, R156 F5, the Theorem 4.12 reframing: not in scope (the user's).
+- R156 F7 items 2 to 7 (other wording points) are not on the agenda's "Should" list and were left; F7.8 went in with
+  m8.
+- R158 m6: the journal version of Arasu, Gordon and Zhang is not on disk; the table numbers are given as those of
+  arXiv:1908.08447v3.
+- R157 U4: Ma 1994 Thm. 5.6(b) not on disk, so the parenthesis was dropped rather than restated.
+
+Last build (`python -I scratch/paper-build.py fixerC`): latexmk exit 0, 126 pages, errors 0, undefined 0; 5 overfull
+boxes, the same as before the fixes (the widest, 7.6 pt, in Figure 5).
