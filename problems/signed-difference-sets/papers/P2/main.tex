@@ -38,7 +38,9 @@
 \newcommand{\lrows}[1]{\csname lrows#1\endcsname} % rows of a Lean row module (numbers.py)
 \newcommand{\opentype}[2]{\csname opentype#1#2\endcsname} % open cases of one type (opencases.py)
 \newcommand{\todo}[1]{\textbf{[TODO: #1]}}
-\providecommand{\zenodoDOI}{\todo{Zenodo DOI of version 1.0, once published}} % the DOI goes here, as a \href (Section 11.6, end matter)
+% Zenodo: the version this paper describes and the concept DOI (always the newest); Section 11.6, end matter
+\newcommand{\zenodoDOI}{version~1.1, \href{https://doi.org/10.5281/zenodo.24943140}{doi:10.5281/zenodo.24943140} (all
+versions: \href{https://doi.org/10.5281/zenodo.24845873}{doi:10.5281/zenodo.24845873})}
 
 \numberwithin{theorem}{section} % e-jc.sty defines theorem, lemma, proposition, corollary, definition, example, remark
 \theoremstyle{plain}
