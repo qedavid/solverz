@@ -19,3 +19,4 @@ the fixes: exit 0, 125 pages, errors 0, undefined 0. Commits are named by their 
 | R157 U2 (Section 2) | Section 2's conventions said the same "two independent programs"; now as 10.6 | P2 Section 2 matches 10.6 on the two programs |
 | R158 m11 | Section 2, after "by construction, not a theorem": one sentence that this bears only on whether the printed criterion is the one applied, not on soundness (the Lean theorem states the case's nonexistence directly) | P2 Section 2: by-construction checks do not touch soundness |
 | R157 U3 | 10.6 and B.3: the contraction of a translate of $D$, not of $D$, is constant on the orbits of 2 (R157's words) | P2 the (4606,3070,2046) argument contracts a translate |
+| R157 O1 | B.3: "one program lists them and finds none with the required autocorrelation, and the other programs agree" (R114 lines 112 to 132: only `z329.py` lists the 4,240); `\landerPrograms` no longer printed | P2 B.3: one program lists the 4,240 candidates |
