@@ -96,7 +96,7 @@ A wrong output of a generator cannot become a false theorem: its file does not c
 case is caught by the check of Section~\ref{sec:method-keys}. Lean rejected generated files twice: for some cases of
 Theorem~\ref{thm:halving} a generator cited an orbit search by its number of leaves without the search, and for
 Proposition~\ref{prop:join8}(a) one took a multiplier that does not meet the hypothesis of
-Corollary~\ref{thm:contracted}; the cases concerned stay open.
+Corollary~\ref{thm:contracted}; the cases concerned are not settled here.
 
 \subsection{Matching statements to table entries}\label{sec:method-keys}
 
@@ -122,7 +122,7 @@ not formalized (for $(341,21,1)$ in $\mathbb{Z}_{341}$ the search is formalized,
 cases labelled E have no Lean certificate, and Baumert's method
 (Appendix~\ref{app:searches}) is a Lean theorem only for cyclic groups.
 For \openLeanOutside{} cases not settled here the repository has a Lean file that the library root does
-not import (not built, or not compiling); they count as open.
+not import (not built, or not compiling); they are not settled here.
 For the \openClaimLeanCompiled{} cases not settled here with a formal proof in another source, we compiled
 that proof in its author's environment (Johnson's~\cite{johnson-sds} with a Lean derivation of our statement,
 4ndrxxs'~\cite{4ndrxxs} with the last step to our definition checked by reading); they count as neither settled nor
