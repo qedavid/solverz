@@ -244,7 +244,8 @@ settles~\cite[Table~4]{tan}; Gordon's circulant weighing matrices; and Gordon's 
 with $v\le\xt{t4.vmax}$, directly and through the fold (the four rows of Table~\ref{tab:crosstables}). These exclusions
 are computed, not checked in Lean entry by entry: the criterion is formalized, and a program checked its hypotheses
 for each entry; a second program, written from the formal statements alone, implements part of the criteria and
-checked them again where it applies, and entries that only one program excludes are given as counts only. Most follow from published theorems, above all
+checked them again where it applies, and entries that only one program excludes are given as counts only. The two programs and their outputs are
+experiments \texttt{E20} and \texttt{E21} of our repository. Most follow from published theorems, above all
 Turyn's self-conjugacy theorem~\cite{turyn} applied to a quotient, and we claim none as new. Table~\ref{tab:crosstables}
 gives the counts, lower bounds since the scans are partial. Gordon's tables are those of 12 November 2026; each entry of
 the last row stands for one open entry of the table of difference sets in a group $\mathbb{Z}_2\times H$.
@@ -278,7 +279,7 @@ quotient $\mathbb{Z}_7\times\mathbb{Z}_{47}$, whose kernel has order $\landerKer
 of $A$ sum to $k = 3070$ and their squares to $n+\landerKernel\lambda = \landerSquares$, and as $D$ is a set, each
 coefficient lies in $[0,\landerKernel]$. No vector with entries in $[0,\landerKernel]$ that is constant on the orbits
 reaches both targets (Appendix~\ref{app:opensearch}). So no such difference set exists in $G$ (computed, not
-formalized).
+formalized; \texttt{census.py} in \texttt{papers/P2} and experiment \texttt{E23}).
 
 Panasenko and Shalaginov~\cite{panasenko-shalaginov} enumerated all proper connected divisible design graphs on at most $39$
 vertices except for three parameter sets; two of them are $(32,15,6,7,4,8)$, for which two graphs are known, both
@@ -287,4 +288,4 @@ and $(32,17,8,9,4,8)$, for which no graph is known. By the enumeration of Cayley
 vertices~\cite{goryainov-shalaginov}, no Cayley graph has the latter parameters. An independent exhaustive computer
 search confirms the abelian case: no abelian group of order $32$ has a divisible difference set with parameters
 $(32,15,6,7)$ or $(32,17,8,9)$ relative to a subgroup of order $8$, so no divisible design graph with either parameter
-set is a Cayley graph of an abelian group (computed, not formalized).
+set is a Cayley graph of an abelian group (computed, not formalized; experiment \texttt{E36}).
