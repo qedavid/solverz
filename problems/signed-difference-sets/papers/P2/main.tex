@@ -17,7 +17,13 @@
 \usepackage{booktabs}
 \usepackage{array} % >{\raggedright} columns (Table tab:state)
 \usepackage{longtable}
-\usepackage{placeins} % \FloatBarrier: keeps a subsection's floats out of the next one (Section 10.6)
+% One caption style: small, the full text width, above tables (longtables too) and below figures
+\usepackage{caption}
+\captionsetup{font=small,skip=6pt}
+\captionsetup[table]{position=top}
+\captionsetup[figure]{position=bottom}
+\setlength{\LTcapwidth}{\textwidth}
+\usepackage{placeins} % \FloatBarrier: keeps a subsection's floats out of the next one (Sections 1.2, 10.4, 10.5, 10.6)
 \usepackage{fancyvrb} % the Lean listings of Section 10
 \usepackage{pgfplots} % loads TikZ; the figures in figures/
 \pgfplotsset{compat=1.18}
