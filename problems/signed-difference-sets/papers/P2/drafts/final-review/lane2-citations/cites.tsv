@@ -1,0 +1,374 @@
+census.py	328	CITE[s]		parts.append(rf"\cite{{{CITE[s]}}}: {'set' if c.verdict == EXISTS else 'none'}, {EV_TEXT[c.evidence]}")
+existence.py	66	fmx		(KNOWN, "three-valued Gauss periods (FMX 2015)", "fmx", r"Three-valued Gauss periods~\cite{fmx}"),
+existence.py	232	gordon-db-0363d5b		+ r""" of the sets~\cite{gordon-db-0363d5b}: """ + gordon_note + ".") if gordon else ""
+existence.py	282	gordon-db-0363d5b		(12 November 2026)~\cite{gordon-db-0363d5b}. """ if gordon else "") + r"""Every set is verified formally.}
+existence.py	354	gordon-db-0363d5b		$^\dagger$\,Also decided by version~2.0 of Gordon's table (12 November 2026)~\cite{gordon-db-0363d5b}.""" if gordon else "") + r"""}
+figures\open.tex	30	gordon-db-0363d5b		\caption{The \gordonVtwoOpen{} cases that version~2.0 of Gordon's table~\cite{gordon-db-0363d5b} lists as open, by group
+figures\sieve.tex	34	gordon-db-0363d5b		\caption{The \gordonVtwoOpen{} cases open in version~2.0 of Gordon's table~\cite{gordon-db-0363d5b}, family by family,
+overview.py	381	" + "		body.append(tex_row([name, k.statement, r"\cite{" + ",".join(k.cites) + "}", lean], KNOWN_COLS))
+overview.py	381	".join(k.cites) + "		body.append(tex_row([name, k.statement, r"\cite{" + ",".join(k.cites) + "}", lean], KNOWN_COLS))
+overview.py	830	" + "		out.append(it.name + (r"~\cite{" + ",".join(it.cites) + "}" if it.cites else "")
+overview.py	830	".join(it.cites) + "		out.append(it.name + (r"~\cite{" + ",".join(it.cites) + "}" if it.cites else "")
+sections\census.tex	11	gordon-db		The cases of Gordon's table~\cite{gordon-db,gordon-db-0363d5b} (Section~\ref{sec:intro-table}) are given by the
+sections\census.tex	11	gordon-db-0363d5b		The cases of Gordon's table~\cite{gordon-db,gordon-db-0363d5b} (Section~\ref{sec:intro-table}) are given by the
+sections\census.tex	17	he-wu		difference set, and the others as having one. He and Wu~\cite{he-wu} decided \heWuSettled{} of the open cases,
+sections\census.tex	19	gordon-db-0363d5b		cases they leave open. We call the state of the table on 12 November 2026~\cite{gordon-db-0363d5b}
+sections\census.tex	49	masselot		that Masselot's dataset~\cite{masselot} decided first and version~2.0 also decides), is
+sections\census.tex	75	johnson-sds		\quad by sets of Johnson's dataset~\cite{johnson-sds} & \johnsonCertified\\
+sections\census.tex	89	gordon		of Gordon~\cite{gordon}, of He, Chen and Ge~\cite{hcg} and, for the cyclic cases \literatureOpenList, of Feng,
+sections\census.tex	89	hcg		of Gordon~\cite{gordon}, of He, Chen and Ge~\cite{hcg} and, for the cyclic cases \literatureOpenList, of Feng,
+sections\census.tex	90	fmx	Table~1	Momihara and Xiang~\cite[Table~1]{fmx}, given as three-valued Gauss periods, and a remark of Delsarte, Goethals
+sections\census.tex	91	dgs71	\S2, remark~(ii)	and Seidel~\cite[\S2, remark~(ii)]{dgs71} on matrices with zero diagonal (Proposition~\ref{res:onezero}). We
+sections\census.tex	92	johnson-p2b		verify these results formally, as we do Johnson's sets; for several of his sets his preprint~\cite{johnson-p2b} gives the
+sections\census.tex	103	gordon	Prop.~2.3	with zero~\cite[Prop.~2.3]{gordon}\tabularnewline
+sections\census.tex	104	hcg	Prop.~5.5(2)	$(421,316,25)$, cyclic & \raggedright a set: quartic residue classes~\cite[Prop.~5.5(2)]{hcg}\tabularnewline
+sections\census.tex	105	hcg	Thm.~4.1	$(243,82,1)$ in $\mathbb{Z}_3^5$ & \raggedright a set: \cite[Thm.~4.1]{hcg} at $m = 2$ with $x_1 = 0$ (the printed
+sections\census.tex	107	fmx	Table~1	\raggedright \literatureOpenList, cyclic & \raggedright a set: three-valued Gauss periods~\cite[Table~1]{fmx}\tabularnewline
+sections\census.tex	109	dgs71	\S2, remark~(ii)	$\mathbb{Z}_{244}$ & \raggedright no set:~\cite[\S2, remark~(ii)]{dgs71}, after Bridges and Ryser (Proposition~\ref{res:onezero})\tabularnewline
+sections\census.tex	115	johnson-135	Thms.~A--D	proofs are those of Johnson's preprint~\cite[Thms.~A--D]{johnson-135} for the cases with $v = 135$ and $n = 36$ in
+sections\census.tex	119	johnson-sds		claimed as decided in~\cite{johnson-sds}.
+sections\census.tex	140	he-wu	Thm.~3.2	excluded by~\cite[Thm.~3.2]{he-wu} and occurs in no case here. What is left is a search over the orbits of $M(n,e)$, in the last type a lift from
+sections\census.tex	215	agz	Table~10	in~\cite[Table~10]{agz} and in Gordon's table of circulant weighing matrices~\cite{gordon-cw-db}.
+sections\census.tex	215	gordon-cw-db		in~\cite[Table~10]{agz} and in Gordon's table of circulant weighing matrices~\cite{gordon-cw-db}.
+sections\census.tex	218	gordon-rds-db		Gordon's table of relative difference sets~\cite{gordon-rds-db} lists $(m,\allowbreak n,\allowbreak k,\allowbreak\lambda) = (469,\allowbreak n,\allowbreak 208,\allowbreak 92/n)$ for
+sections\census.tex	220	bose-connor		of Bose and Connor~\cite{bose-connor}, \cite[Result~1.1.5(b)]{pott}, as these designs are regular
+sections\census.tex	220	pott	Result~1.1.5(b)	of Bose and Connor~\cite{bose-connor}, \cite[Result~1.1.5(b)]{pott}, as these designs are regular
+sections\census.tex	222	pott	Prop.~2.4.2(a)	$\chi(R)^2 = k$~\cite[Prop.~2.4.2(a)]{pott}. And $208$ is not a square. The library has the cyclic case,
+sections\census.tex	228	arasu-hollon	Table~14	of order below $100$ of Arasu and Hollon~\cite[Table~14]{arasu-hollon}, less those that Tan
+sections\census.tex	229	tan	Table~4	settles~\cite[Table~4]{tan}; Gordon's circulant weighing matrices; and Gordon's difference sets~\cite{gordon-ds-db}
+sections\census.tex	229	gordon-ds-db		settles~\cite[Table~4]{tan}; Gordon's circulant weighing matrices; and Gordon's difference sets~\cite{gordon-ds-db}
+sections\census.tex	235	turyn		Turyn's self-conjugacy theorem~\cite{turyn} applied to a quotient, and we claim none as new. Table~\ref{tab:crosstables}
+sections\census.tex	245	arasu-hollon		Weighing matrices, abelian groups~\cite{arasu-hollon,tan} & \xt{t1.rows.open} & \xt{t1.both} & \xt{t1.pyOnly} &
+sections\census.tex	245	tan		Weighing matrices, abelian groups~\cite{arasu-hollon,tan} & \xt{t1.rows.open} & \xt{t1.both} & \xt{t1.pyOnly} &
+sections\census.tex	247	gordon-cw-db		Circulant weighing matrices~\cite{gordon-cw-db} & \xt{t2.rows.open} & \xt{t2.both} & \xt{t2.pyOnly} & \xt{t2.rsOnly}\\
+sections\census.tex	248	gordon-ds-db		Difference sets~\cite{gordon-ds-db}, $v\le\xt{t4.vmax}$ & \xt{t4.rows.open} & \xt{t4.both} & \xt{t4.pyOnly} &
+sections\census.tex	260	lms10	Thm.~1.3(ii)	Schmidt~\cite[Thm.~1.3(ii)]{lms10}, as open in
+sections\census.tex	272	panasenko-shalaginov		Panasenko and Shalaginov~\cite{panasenko-shalaginov} enumerated all proper connected divisible design graphs on at most $39$
+sections\census.tex	274	goryainov-shalaginov		Cayley graphs of the non-abelian group $(\mathbb{Z}_4\times\mathbb{Z}_4)\rtimes\mathbb{Z}_2$~\cite{goryainov-shalaginov},
+sections\census.tex	276	goryainov-shalaginov		vertices~\cite{goryainov-shalaginov}, no Cayley graph has the latter parameters. An independent exhaustive computer
+sections\characters.tex	16	turyn		\begin{result}[Turyn~\cite{turyn}; {\cite[Lemma~1.2.15]{pott}}]\label{res:turyn}
+sections\characters.tex	16	pott	Lemma~1.2.15	\begin{result}[Turyn~\cite{turyn}; {\cite[Lemma~1.2.15]{pott}}]\label{res:turyn}
+sections\characters.tex	43	gokanakonda	Thm.~3.1	$y = y^{p^{2i}}$ is a multiple of $y^{p^i+1} = yy^{(-1)} = 0$. For $H = G$ see~\cite[Thm.~3.1]{gokanakonda}. Under
+sections\characters.tex	45	turyn	Lemma~3	Turyn's~\cite[Lemma~3]{turyn} (not formalized).
+sections\characters.tex	49	turyn	Lemma~3, Thm.~6	work~\cite[Lemma~3, Thm.~6]{turyn}.
+sections\characters.tex	79	bhatia-davis		inequality is the variance bound of Bhatia and Davis~\cite{bhatia-davis} for the numbers $y(h)$. It is a test without
+sections\characters.tex	87	tan	Result~2.3	\begin{result}[Kronecker; see {\cite[Result~2.3]{tan}}]\label{res:selfconjvalue}
+sections\characters.tex	113	mcfarland90		\begin{result}[McFarland~\cite{mcfarland90}; see {\cite[\S3]{miller}}]\label{res:descent}
+sections\characters.tex	113	miller	\S3	\begin{result}[McFarland~\cite{mcfarland90}; see {\cite[\S3]{miller}}]\label{res:descent}
+sections\characters.tex	187	agz	Lemma~2.5	For $\lambda = 0$ compare the remark after~\cite[Lemma~2.5]{agz} and~\cite[Thms.~4.6, 4.10]{tan}. For signed
+sections\characters.tex	187	tan	Thms.~4.6, 4.10	For $\lambda = 0$ compare the remark after~\cite[Lemma~2.5]{agz} and~\cite[Thms.~4.6, 4.10]{tan}. For signed
+sections\characters.tex	188	johnson-sds		difference sets the form of the contraction is also in Johnson's dataset~\cite{johnson-sds}, where it was first
+sections\characters.tex	199	ma-thesis		\begin{result}[Ma~\cite{ma-thesis}; see {\cite[Result~2.7]{tan}}, {\cite[Cor.~1.2.14]{pott}}]\label{res:ma}
+sections\characters.tex	199	tan	Result~2.7	\begin{result}[Ma~\cite{ma-thesis}; see {\cite[Result~2.7]{tan}}, {\cite[Cor.~1.2.14]{pott}}]\label{res:ma}
+sections\characters.tex	199	pott	Cor.~1.2.14	\begin{result}[Ma~\cite{ma-thesis}; see {\cite[Result~2.7]{tan}}, {\cite[Cor.~1.2.14]{pott}}]\label{res:ma}
+sections\characters.tex	233	turyn	Thm.~6, Cor.~1; Lemma~5	Turyn's~\cite[Thm.~6, Cor.~1; Lemma~5]{turyn}, and for circulant weighing matrices the bound $p^b\le2c$ is Arasu and
+sections\characters.tex	234	arasu-seberry	Thm.~3	Seberry's (see~\cite[Thm.~3]{arasu-seberry}). For $p = 2$ the bound $p^b\le2c$ is attained, by a trivial set (not formalized): in
+sections\characters.tex	241	turyn	Thm.~6, Lemma~5	\begin{proposition}[several self-conjugate primes; see Turyn~{\cite[Thm.~6, Lemma~5]{turyn}}]\label{cor:macomb} % C29
+sections\characters.tex	267	agz	Table~10	Arasu, Gordon and Zhang list $\mathrm{CW}(195,100)$ as open~\cite[Table~10]{agz}; their Table~9 contracts it to
+sections\characters.tex	269	turyn	Thm.~6	works on $\mathbb{Z}_{65}$ instead. It is Turyn's~\cite[Thm.~6]{turyn} with the bound of his Lemma~5 for coefficients in $[-b,b]$; the case was open because
+sections\characters.tex	271	arasu98	Thm.~4(i)	$\mathrm{CW}(65,25)$, by~\cite[Thm.~4(i)]{arasu98}: by Corollary~\ref{thm:descent} with $m = 2$ and $b = 0$,
+sections\characters.tex	307	ma-schmidt-jcta	Lemma~2.3	and Ma (see~\cite[Lemma~2.3]{ma-schmidt-jcta}); compare the repeated descent of Arasu and
+sections\characters.tex	308	arasu-ma01	Prop.~2.3, Thm.~3.11	Ma~\cite[Prop.~2.3, Thm.~3.11]{arasu-ma01}. For $p = 2$ and $c = 1$ it is Arasu's reduction
+sections\characters.tex	309	arasu98	Thm.~4	theorem~\cite[Thm.~4]{arasu98}. Johnson~\cite[Lemma~3.2, Thm.~3.3]{johnson-p3} carries~(a) and~(b) to every
+sections\characters.tex	309	johnson-p3	Lemma~3.2, Thm.~3.3	theorem~\cite[Thm.~4]{arasu98}. Johnson~\cite[Lemma~3.2, Thm.~3.3]{johnson-p3} carries~(a) and~(b) to every
+sections\characters.tex	310	johnson-p3	Prop.~3.5	level $i\le\min(b,j)$, with a further inequality for $s$ at each level~\cite[Prop.~3.5]{johnson-p3}. The
+sections\characters.tex	332	turyn		Turyn's proof that an abelian Hadamard difference set of even order has no cyclic Sylow $2$-subgroup (\cite{turyn};
+sections\characters.tex	333	pott	Thm.~2.4.11	see~\cite[Thm.~2.4.11]{pott}); see also~\cite[proof of Thm.~5.1, Rem.~5.2]{flss}.
+sections\characters.tex	333	flss	proof of Thm.~5.1, Rem.~5.2	see~\cite[Thm.~2.4.11]{pott}); see also~\cite[proof of Thm.~5.1, Rem.~5.2]{flss}.
+sections\characters.tex	349	johnson-p3	Thm.~3.3	Johnson~\cite[Thm.~3.3]{johnson-p3} extends Proposition~\ref{prop:maedge} and Corollary~\ref{cor:mod8} to every
+sections\characters.tex	390	arasu98	Thm.~4	Arasu~\cite[Thm.~4]{arasu98}; see also Schmidt and Smith~\cite[proof of Lemma~6.2]{schmidt-smith}
+sections\characters.tex	390	schmidt-smith	proof of Lemma~6.2	Arasu~\cite[Thm.~4]{arasu98}; see also Schmidt and Smith~\cite[proof of Lemma~6.2]{schmidt-smith}
+sections\characters.tex	391	tan	proof of Thm.~4.22	and~\cite[proof of Thm.~4.22]{tan}. For~(a) see also Johnson~\cite[Thm.~6.6]{johnson-p2b}, where it is one
+sections\characters.tex	391	johnson-p2b	Thm.~6.6	and~\cite[proof of Thm.~4.22]{tan}. For~(a) see also Johnson~\cite[Thm.~6.6]{johnson-p2b}, where it is one
+sections\characters.tex	436	adj95		Hadamard difference sets the identity is due to Arasu, Davis and Jedwab~\cite{adj95}, who bound the number of these
+sections\characters.tex	437	pott	(2.21)--(2.23)	cosets from below with it; see~\cite[(2.21)--(2.23)]{pott}. For $\lambda = 0$, $c = 1$ and $n = p^{2r}$
+sections\characters.tex	438	arasu-ma01	Thm.~3.1	see~\cite[Thm.~3.1]{arasu-ma01}, and for the identity in another form~\cite[(4.2)--(4.3)]{he-wu}
+sections\characters.tex	438	he-wu	(4.2)--(4.3)	see~\cite[Thm.~3.1]{arasu-ma01}, and for the identity in another form~\cite[(4.2)--(4.3)]{he-wu}
+sections\characters.tex	439	gordon	Lemma~5.2	and~\cite[Lemma~5.2]{gordon}.
+sections\characters.tex	468	johnson-p3	Lemma~4.1	For $c<p^r$ the theorem is the case $n = p^{2r}$ of Johnson's~\cite[Lemma~4.1]{johnson-p3}; that case is first
+sections\characters.tex	469	johnson-sds		public in his dataset~\cite{johnson-sds}. In the
+sections\characters.tex	471	johnson-p3	Thms.~4.2--4.4	system of moment conditions~\cite[Thms.~4.2--4.4]{johnson-p3}.
+sections\characters.tex	487	ma-schmidt	Lemma~3.2	Schmidt~\cite[Lemma~3.2]{ma-schmidt} (see~\cite[Lemma~4.2]{schmidt-jaco}) gives for a non-cyclic Sylow $p$-subgroup.
+sections\characters.tex	487	schmidt-jaco	Lemma~4.2	Schmidt~\cite[Lemma~3.2]{ma-schmidt} (see~\cite[Lemma~4.2]{schmidt-jaco}) gives for a non-cyclic Sylow $p$-subgroup.
+sections\characters.tex	539	he-wu	Thm.~4.2	Part~(a) with $r = 1$ is~\cite[Thm.~4.2]{he-wu}, for difference sets~\cite[Thm.~2]{turyn}. Part~(b) extends Turyn's
+sections\characters.tex	539	turyn	Thm.~2	Part~(a) with $r = 1$ is~\cite[Thm.~4.2]{he-wu}, for difference sets~\cite[Thm.~2]{turyn}. Part~(b) extends Turyn's
+sections\characters.tex	540	turyn	Lemma~8	inversion over the Gaussian integers~\cite[Lemma~8]{turyn} to every quotient with $4H = 0$, and for~(c)
+sections\characters.tex	541	lander	Lemmas~4.35, 4.36	compare~\cite[Lemmas~4.35, 4.36]{lander}.
+sections\characters.tex	584	turyn	Lemma~3	The argument is Turyn's~\cite[Lemma~3]{turyn} at the ramified prime, with the half step for odd $e$ and the case
+sections\characters.tex	585	turyn	p.~334	$p = 2$ added; for difference sets the conclusion follows from~\cite[p.~334]{turyn}.
+sections\constructions.tex	4	davis-jedwab		Davis and Jedwab's covering extended building sets~\cite{davis-jedwab}, carries a signed difference set from one group
+sections\constructions.tex	30	hagita-schmidt	Lemma~4.2	every nontrivial character of $N$ is nonzero on at most one piece (cf.~\cite[Lemma~4.2]{hagita-schmidt}).
+sections\constructions.tex	98	davis-jedwab	pp.~22--23	extended building sets~\cite[pp.~22--23]{davis-jedwab} are families of subsets of $N$ with sizes $a,\dots,a,a\pm m$
+sections\constructions.tex	101	davis-jedwab	Thm.~2.4	index~\cite[Thm.~2.4]{davis-jedwab}; part~(d) is the signed form of this theorem, stated for a set in a group
+sections\constructions.tex	103	davis-jedwab	p.~24	$|N|$~\cite[p.~24]{davis-jedwab}, which contains Corollary~\ref{cor:transferbound} for these difference sets. For
+sections\constructions.tex	104	dillon85	\S4	index $2$, Dillon~\cite[\S4]{dillon85} carries a difference set in the generalized dihedral group of an abelian
+sections\constructions.tex	109	johnson-p2b	Thm.~2.5, Cor.~2.6	also in Johnson~\cite[Thm.~2.5, Cor.~2.6]{johnson-p2b}.
+sections\constructions.tex	123	ebert85	Thm.~3 and \S5	ovoids~\cite[Thm.~3 and \S5]{ebert85}, one for each of two pieces and two for the third (not formalized). By~(d) these pieces also
+sections\constructions.tex	131	he-wu	Thm.~5.3	Besides the sets from spreads of~\cite[Thm.~5.3]{he-wu}, Result~\ref{thm:pds} applies to partial difference sets
+sections\constructions.tex	132	calderbank-kantor		of~\cite{calderbank-kantor,ma94,malandro-smith} (Table~\ref{tab:credits}) and to an infinite family. A partial
+sections\constructions.tex	132	ma94		of~\cite{calderbank-kantor,ma94,malandro-smith} (Table~\ref{tab:credits}) and to an infinite family. A partial
+sections\constructions.tex	132	malandro-smith		of~\cite{calderbank-kantor,ma94,malandro-smith} (Table~\ref{tab:credits}) and to an infinite family. A partial
+sections\constructions.tex	134	polhill09		$(u^2,\ r(u+1),\ -u+r^2+3r,\ r^2+r)$~\cite{polhill09}, so $\lambda_P-\mu_P = 2r-u$, which is $2$ for $r = u/2+1$.
+sections\constructions.tex	145	calderbank-kantor		$\mathbb{Z}_2^{2m}$: for $m = 3$ and $m = 4$ by Calderbank and Kantor~\cite{calderbank-kantor}, and for $m\ge5$ by
+sections\constructions.tex	146	polhill09	Thm.~5.2, Cor.~6.1 and the unions on p.~276	Polhill~\cite[Thm.~5.2, Cor.~6.1 and the unions on p.~276]{polhill09}, who also obtains it in
+sections\constructions.tex	150	gokanakonda	Thm.~2.4	For $m = 3$ a set with these parameters, $(64,46,30)$, is in~\cite[Thm.~2.4]{gokanakonda}.
+sections\constructions.tex	157	pott	\S1.1	see~\cite[\S1.1]{pott}. In the rest of this subsection $n$ denotes the order of $N$. In the notation
+sections\constructions.tex	184	pott	Thm.~2.2.12	with $Q$ elements, forbidden subgroup of order $Q-1$ and $\lambda = 1$, due to Bose~\cite[Thm.~2.2.12]{pott}, and its
+sections\constructions.tex	186	pott	Lemma~1.1.12	set~\cite[Lemma~1.1.12]{pott}. For $Q = (n+1)^2$ with $n\ge2$ a translate of such an image satisfies the hypotheses
+sections\constructions.tex	191	gordon	Table~1	and $(104,29,4)$~\cite[Table~1]{gordon}.
+sections\constructions.tex	224	he-wu	Thm.~5.6	At $n = 5$ the set $R-N$ of~(a) has the parameters $(125,28,3)$ of the set of He and Wu~\cite[Thm.~5.6]{he-wu}, and
+sections\constructions.tex	225	gordon	Table~1	$G-R-2N$ at $n = 3$ has those of Gordon's sporadic set $(78,53,28)$~\cite[Table~1]{gordon}. For Bose's relative
+sections\constructions.tex	229	gokanakonda	Thms.~2.2 and~2.4	of~(a) are in~\cite[Thms.~2.2 and~2.4]{gokanakonda}. At $n = 4$ sets of~(a), with the parameters $(64,18,2)$ and
+sections\constructions.tex	230	proofxiv-a		$(64,46,30)$, are also in the ProofXiv note~\cite{proofxiv-a}, on several groups of order $64$
+sections\constructions.tex	283	almnr06	Thm.~2.3	doubling of weighing matrices of Arasu, Leung, Ma, Nabavi and Ray-Chaudhuri~\cite[Thm.~2.3]{almnr06}, who note that
+sections\constructions.tex	284	arasu-dillon		it was mentioned by Arasu and Dillon~\cite{arasu-dillon}; see also~\cite[Thm.~4]{akks10}. The weaker condition on
+sections\constructions.tex	284	akks10	Thm.~4	it was mentioned by Arasu and Dillon~\cite{arasu-dillon}; see also~\cite[Thm.~4]{akks10}. The weaker condition on
+sections\constructions.tex	286	johnson-p2b	Thm.~6.6	complement of $\langle u\rangle$, where $TT^{(-1)} = n/4$. See also Johnson~\cite[Thm.~6.6]{johnson-p2b}, who
+sections\constructions.tex	327	ajmp	Thm.~1.1	Pott~\cite[Thm.~1.1]{ajmp}, a partial difference set $B$ as in the proposition other than $\emptyset$ and
+sections\constructions.tex	334	paley33		difference set of $\mathrm{GF}(3^5)$~\cite{paley33}, with $|Q| = 121$ and $\lambda_Q = 60$, and $B$ the partial
+sections\constructions.tex	335	bvls73		difference set with parameters $(243,22,1,2)$ of Berlekamp, van Lint and Seidel~\cite{bvls73} (not formalized),
+sections\constructions.tex	350	fmx	\S4.3 with Lemma~2.5	Xiang~\cite[\S4.3 with Lemma~2.5]{fmx}. For $q = 19$ and $q = 25$ these are the parameters $(127,109,90)$ and
+sections\constructions.tex	354	lehmer53		$i\in\mathbb{Z}_8$, the cyclotomic classes of order $8$ in $G = \mathbb{Z}_p$. Lehmer~\cite{lehmer53} determined when
+sections\constructions.tex	355	hcg	\S5	$C_0$ or $C_0+[0]$ is a difference set, and for order $4$ He, Chen and Ge~\cite[\S5]{hcg} classify the signed
+sections\constructions.tex	387	li-momihara	Table~1	the parity of $f$ and to whether $2$ is a fourth power modulo $p$; see~\cite[Table~1]{li-momihara} for $f$ even and
+sections\constructions.tex	388	huczynska-kalayci		the appendix of~\cite{huczynska-kalayci} for $f$ odd. So for each choice of the signs and each case the condition
+sections\constructions.tex	399	lehmer53		Cases (a) and~(b) are Lehmer's~\cite{lehmer53}, with the sets $G-2E$ of a difference set
+sections\constructions.tex	400	gordon	Prop.~2.1	$E$~\cite[Prop.~2.1]{gordon}; in all cases $p\equiv9\pmod{16}$ and $2$ is a fourth power modulo $p$. Family~(c)
+sections\counting.tex	30	wallis-whiteman	\S2	Whiteman~\cite[\S2]{wallis-whiteman}, who credit Geramita, Geramita and Wallis; Arasu and
+sections\counting.tex	31	arasu-seberry	Thm.~1(iii)	Seberry~\cite[Thm.~1(iii)]{arasu-seberry}), and part of the case $d = 1$ is due to He and
+sections\counting.tex	32	he-wu	Cor.~4.5	Wu~\cite[Cor.~4.5]{he-wu}. The hypothesis says only that $v$ and $\lambda$ have opposite parities, because $\lambda$
+sections\counting.tex	35	proofxiv-b	Thm.~1	in~\cite[Thm.~1]{proofxiv-b}, and the case $d = 2$ is in~\cite[Prop.~5.1]{proofxiv-a}.
+sections\counting.tex	35	proofxiv-a	Prop.~5.1	in~\cite[Thm.~1]{proofxiv-b}, and the case $d = 2$ is in~\cite[Prop.~5.1]{proofxiv-a}.
+sections\counting.tex	52	wallis-whiteman	\S2	matrices of odd order, equality needs a projective plane of order $\sqrt k = d-1$~\cite[\S2]{wallis-whiteman},
+sections\counting.tex	53	arasu-seberry	Thm.~1(iv)	\cite[Thm.~1(iv)]{arasu-seberry}; see also~\cite[p.~1]{christian-shader}. For $G$-invariant ones
+sections\counting.tex	53	christian-shader	p.~1	\cite[Thm.~1(iv)]{arasu-seberry}; see also~\cite[p.~1]{christian-shader}. For $G$-invariant ones
+sections\counting.tex	99	abn	Thm.~3.4	counting argument is the proof of Arasu, Bayes and Nabavi~\cite[Thm.~3.4]{abn} that there is no
+sections\counting.tex	104	johnson-sds		It is also in Johnson's dataset~\cite{johnson-sds}, where it was first public. Johnson draws further conditions from $G-D$ modulo $4$: for $n$ even and $\mu'\equiv2\pmod4$ a lower bound for $k_-$~\cite[Prop.~6.2]{johnson-p3}, and for six
+sections\counting.tex	104	johnson-p3	Prop.~6.2	It is also in Johnson's dataset~\cite{johnson-sds}, where it was first public. Johnson draws further conditions from $G-D$ modulo $4$: for $n$ even and $\mu'\equiv2\pmod4$ a lower bound for $k_-$~\cite[Prop.~6.2]{johnson-p3}, and for six
+sections\counting.tex	150	dgs71	Thm.~2.1	For $\lambda\neq0$ the symmetry in~(a) is~\cite[Thm.~2.1]{dgs71}, and part~(b) is the skew case
+sections\counting.tex	151	dgs71	\S2, remark~(ii)	of~\cite[\S2, remark~(ii)]{dgs71}. In~(a) the minus points form a partial difference set by
+sections\counting.tex	154	ajmp	Lemma~2.1, Thm.~1.1	\begin{resultd}[Arasu, Jungnickel, Ma and Pott~{\cite[Lemma~2.1, Thm.~1.1]{ajmp}}]\label{res:ajmp}
+sections\counting.tex	163	hrs	Thm.~4	see also~\cite[Thm.~4]{hrs} and~\cite[\S3]{hcg}. For a signed difference set $D$ with parameters $(v,v-1,\lambda)$ in
+sections\counting.tex	163	hcg	\S3	see also~\cite[Thm.~4]{hrs} and~\cite[\S3]{hcg}. For a signed difference set $D$ with parameters $(v,v-1,\lambda)$ in
+sections\fielddescent.tex	20	schmidt-lnm	Thms.~2.2.8, 2.3.2	\begin{result}[the $F$-bound; Schmidt~{\cite[Thms.~2.2.8, 2.3.2]{schmidt-lnm}}; see {\cite[Result~2.12]{tan}}]\label{res:fbound}
+sections\fielddescent.tex	20	tan	Result~2.12	\begin{result}[the $F$-bound; Schmidt~{\cite[Thms.~2.2.8, 2.3.2]{schmidt-lnm}}; see {\cite[Result~2.12]{tan}}]\label{res:fbound}
+sections\fielddescent.tex	29	tan	Definition~2.10	where, for integers $u,n>1$, $F(u,n)$ is the divisor of $u$ defined in~\cite[Definition~2.10]{tan}.
+sections\fielddescent.tex	84	schmidt-lnm	Thm.~2.2.8	The argument is that of~\cite[Thm.~2.2.8]{schmidt-lnm}, one step for each $i$. If
+sections\fielddescent.tex	129	arasu-ma98	Lemma~1	\begin{result}[see Arasu and Ma~{\cite[Lemma~1]{arasu-ma98}}; {\cite[Result~2.5]{leung-schmidt}}]\label{thm:kronecker} % C51
+sections\fielddescent.tex	129	leung-schmidt	Result~2.5	\begin{result}[see Arasu and Ma~{\cite[Lemma~1]{arasu-ma98}}; {\cite[Result~2.5]{leung-schmidt}}]\label{thm:kronecker} % C51
+sections\fielddescent.tex	135	leung-schmidt	Result~2.5	This is the case of a group of prime order of~\cite[Result~2.5]{leung-schmidt} in the form we use: the odd order of
+sections\fielddescent.tex	218	4ndrxxs		bound $p^2<2n$ of~\cite{4ndrxxs}. Johnson~\cite[Thm.~9.1]{johnson-p3} shows more for signed difference sets:
+sections\fielddescent.tex	218	johnson-p3	Thm.~9.1	bound $p^2<2n$ of~\cite{4ndrxxs}. Johnson~\cite[Thm.~9.1]{johnson-p3} shows more for signed difference sets:
+sections\fielddescent.tex	229	leung-schmidt		Lander's conjecture. Theorems~A and~B of Leung and Schmidt~\cite{leung-schmidt} give, for every element of
+sections\introduction.tex	3	gordon-db		Of the cases in the table of signed difference sets that Gordon maintains~\cite{gordon-db} (a case is a parameter set with one group;
+sections\introduction.tex	4	gordon-db-0363d5b		Section~\ref{sec:intro-table}), \gordonVtwoOpen{} are open in its version~2.0~\cite{gordon-db-0363d5b}. We settle \ourRows{} of them (\ourShare\%): we give a set in \ourExists{} of them
+sections\introduction.tex	6	lean4		that none exists, is a theorem that the proof assistant Lean~4~\cite{lean4,mathlib} has checked, in the library
+sections\introduction.tex	6	mathlib		that none exists, is a theorem that the proof assistant Lean~4~\cite{lean4,mathlib} has checked, in the library
+sections\introduction.tex	18	gordon		that is, $D$ has $k$ nonzero coefficients and $\sum_xD(x)D(x+g) = \lambda$ for every $g\neq0$. Gordon~\cite{gordon}
+sections\introduction.tex	21	hrs		sequences with two-level autocorrelation~\cite{hrs}; constructions are in~\cite{gordon,hcg}. Gordon's table records, for each
+sections\introduction.tex	21	gordon		sequences with two-level autocorrelation~\cite{hrs}; constructions are in~\cite{gordon,hcg}. Gordon's table records, for each
+sections\introduction.tex	21	hcg		sequences with two-level autocorrelation~\cite{hrs}; constructions are in~\cite{gordon,hcg}. Gordon's table records, for each
+sections\introduction.tex	30	masselot		Masselot~\cite{masselot} and Johnson~\cite{johnson-sds}, the
+sections\introduction.tex	30	johnson-sds		Masselot~\cite{masselot} and Johnson~\cite{johnson-sds}, the
+sections\introduction.tex	31	gokanakonda		preprints of Gokanakonda~\cite{gokanakonda} and Johnson~\cite{johnson-method,johnson-p3,johnson-135,johnson-p2b},
+sections\introduction.tex	31	johnson-method		preprints of Gokanakonda~\cite{gokanakonda} and Johnson~\cite{johnson-method,johnson-p3,johnson-135,johnson-p2b},
+sections\introduction.tex	31	johnson-p3		preprints of Gokanakonda~\cite{gokanakonda} and Johnson~\cite{johnson-method,johnson-p3,johnson-135,johnson-p2b},
+sections\introduction.tex	31	johnson-135		preprints of Gokanakonda~\cite{gokanakonda} and Johnson~\cite{johnson-method,johnson-p3,johnson-135,johnson-p2b},
+sections\introduction.tex	31	johnson-p2b		preprints of Gokanakonda~\cite{gokanakonda} and Johnson~\cite{johnson-method,johnson-p3,johnson-135,johnson-p2b},
+sections\introduction.tex	32	proofxiv-a		two ProofXiv notes~\cite{proofxiv-a,proofxiv-b} and the repository of 4ndrxxs~\cite{4ndrxxs}.
+sections\introduction.tex	32	proofxiv-b		two ProofXiv notes~\cite{proofxiv-a,proofxiv-b} and the repository of 4ndrxxs~\cite{4ndrxxs}.
+sections\introduction.tex	32	4ndrxxs		two ProofXiv notes~\cite{proofxiv-a,proofxiv-b} and the repository of 4ndrxxs~\cite{4ndrxxs}.
+sections\introduction.tex	72	johnson-sds		Bounds on the number of coefficients $-1$, from $G-D\ge0$ (in part in~\cite{johnson-sds}) & \S\ref{sec:complement}\\
+sections\introduction.tex	74	4ndrxxs		Slice congruences at a prime that divides $v$ and divides $n$ exactly once (in part in~\cite{4ndrxxs}) &
+sections\introduction.tex	99	arasu-seberry		difference sets~\cite{arasu-seberry,agz,tan}; here it is carried out for every $\lambda$. Where
+sections\introduction.tex	99	agz		difference sets~\cite{arasu-seberry,agz,tan}; here it is carried out for every $\lambda$. Where
+sections\introduction.tex	99	tan		difference sets~\cite{arasu-seberry,agz,tan}; here it is carried out for every $\lambda$. Where
+sections\introduction.tex	120	agz	Table~10	$\mathrm{CW}(195,100)$. Arasu, Gordon and Zhang~\cite[Table~10]{agz} list this case as open. The proof is
+sections\introduction.tex	125	turyn	Lemma~3	moreover $w<t$, then $2^w$ is the power of $2$ in $s$. No self-conjugacy is assumed; the proof extends Turyn's argument~\cite[Lemma~3]{turyn} to the
+sections\introduction.tex	139	gordon	Table~1	of~\cite[Table~1]{gordon}.
+sections\introduction.tex	152	masselot		order up to $36$ by Masselot~\cite{masselot}, Lean proofs in the repository of 4ndrxxs~\cite{4ndrxxs} and in Johnson's
+sections\introduction.tex	152	4ndrxxs		order up to $36$ by Masselot~\cite{masselot}, Lean proofs in the repository of 4ndrxxs~\cite{4ndrxxs} and in Johnson's
+sections\introduction.tex	153	johnson-sds		dataset~\cite{johnson-sds}, and formal proofs in the two ProofXiv notes~\cite{proofxiv-a,proofxiv-b}. What this
+sections\introduction.tex	153	proofxiv-a		dataset~\cite{johnson-sds}, and formal proofs in the two ProofXiv notes~\cite{proofxiv-a,proofxiv-b}. What this
+sections\introduction.tex	153	proofxiv-b		dataset~\cite{johnson-sds}, and formal proofs in the two ProofXiv notes~\cite{proofxiv-a,proofxiv-b}. What this
+sections\lines.tex	18	ils	\S2	\begin{lemma}[the inversion formula; see Iiams, Liebler and Smith~{\cite[\S2]{ils}}, Iiams~{\cite[\S2]{iiams}}]\label{thm:ils} % C40, C41, C43
+sections\lines.tex	18	iiams	\S2	\begin{lemma}[the inversion formula; see Iiams, Liebler and Smith~{\cite[\S2]{ils}}, Iiams~{\cite[\S2]{iiams}}]\label{thm:ils} % C40, C41, C43
+sections\lines.tex	37	johnson-p3	Prop.~10.2	Johnson~\cite[Prop.~10.2]{johnson-p3} adds relations modulo $p$ between the moments $\sum_ii^j\,y(i)$ of the images
+sections\lines.tex	39	johnson-p3	Comp.~10.3	search~\cite[Comp.~10.3]{johnson-p3}.
+sections\lines.tex	165	ma-schmidt-jcta	Thm.~3.2	in the form of Ma and Schmidt~\cite[Thm.~3.2]{ma-schmidt-jcta}, for signed coefficients. For difference sets the
+sections\lines.tex	166	ils		congruence between the sums over parallel lines is in~\cite{ils}.
+sections\lines.tex	192	pott	Result~1.2.7	$2$ has order $21$ modulo $49$~\cite[Result~1.2.7]{pott}. As $\beta\bar\beta = 2$ and neither factor is a unit, these
+sections\lines.tex	261	schmidt-lnm		in Schmidt's field descent~\cite{schmidt-lnm}. In $\mathbb{Z}_7^3$ there are signed difference sets with $n = 196$,
+sections\lines.tex	277	arasu-ma01		We call a twisted contraction a \emph{channel} for short, the name used below; in~\cite{arasu-ma01,tan} the
+sections\lines.tex	277	tan		We call a twisted contraction a \emph{channel} for short, the name used below; in~\cite{arasu-ma01,tan} the
+sections\lines.tex	291	tan	Lemma~3.3, Thm.~3.4	\begin{result}[Tan~{\cite[Lemma~3.3, Thm.~3.4]{tan}}]\label{res:tan}
+sections\lines.tex	306	arasu-ma01	Prop.~2.1	is due to Arasu and Ma~\cite[Prop.~2.1]{arasu-ma01}; Tan extends it to abelian groups. The automorphism
+sections\lines.tex	308	pott	Result~1.2.7	modulo $m$~\cite[Result~1.2.7]{pott}. For a cyclic quotient the theorem takes the following form.
+sections\lines.tex	400	arasu-ma01	Prop.~2.2, Thm.~3.1	up to translation with $X_0X_0^{(-1)} = n$, and for $p>3$ that $A = 0$~\cite[Prop.~2.2, Thm.~3.1]{arasu-ma01};
+sections\lines.tex	402	arasu-ma01	Lemma~3.2	$\gcd(p-1,w)$~\cite[Lemma~3.2]{arasu-ma01}. Our hypothesis on $\mathbb{Z}_w$ holds when $\gcd(p-1,w) = 1$, and the
+sections\method.tex	3	lean4		We state what the proof assistant Lean~4~\cite{lean4} with Mathlib~\cite{mathlib} checks and on what trusted base,
+sections\method.tex	3	mathlib		We state what the proof assistant Lean~4~\cite{lean4} with Mathlib~\cite{mathlib} checks and on what trusted base,
+sections\method.tex	126	johnson-sds		its author's environment. For Johnson's proofs~\cite{johnson-sds} we derived our statement from his in Lean; for
+sections\method.tex	127	4ndrxxs		those of 4ndrxxs~\cite{4ndrxxs} the last step to our definition was checked by reading. These cases count as neither
+sections\multipliers.tex	15	gordon-schmidt	Thm.~3.1	\begin{result}[Gordon and Schmidt~{\cite[Thm.~3.1]{gordon-schmidt}}]\label{res:partial}\label{res:exempt}
+sections\multipliers.tex	23	gordon-schmidt	\S2.3	then $t$ is a multiplier of $D$. Here $M(m,b)$ is the function defined in~\cite[\S2.3]{gordon-schmidt}, and
+sections\multipliers.tex	28	leung-ma-schmidt14	Thm.~1.4	Schmidt~\cite[Thm.~1.4]{leung-ma-schmidt14}. For $n_1 = n$ prime to $v$ it holds trivially.
+sections\multipliers.tex	57	arasu-xiang		For $\lambda = 0$ the corollary is contained in the multiplier theorem of Arasu and Xiang~\cite{arasu-xiang}, as
+sections\multipliers.tex	58	arasu-seberry	Thm.~12	quoted in~\cite[Thm.~12]{arasu-seberry}. Johnson~\cite[Thm.~8.2]{johnson-p3} extends it to a quotient
+sections\multipliers.tex	58	johnson-p3	Thm.~8.2	quoted in~\cite[Thm.~12]{arasu-seberry}. Johnson~\cite[Thm.~8.2]{johnson-p3} extends it to a quotient
+sections\multipliers.tex	66	gordon-schmidt	Results~2.2, 2.3	that $p$ divides $n$ exactly to an even power; see~\cite[Results~2.2, 2.3]{gordon-schmidt}. Corollary~\ref{thm:exempt} can take the place of Corollary~\ref{thm:contracted}, for instance
+sections\multipliers.tex	99	johnson-sds		Prop.~7.6(iii)]{johnson-p3}, first public in his dataset~\cite{johnson-sds}.
+sections\multipliers.tex	101	mcfarland-thesis	Thm.~6	McFarland's multiplier theorem~\cite[Thm.~6]{mcfarland-thesis} in the form quoted
+sections\multipliers.tex	102	gordon-schmidt	Result~1.4	in~\cite[Result~1.4]{gordon-schmidt}, \cite[Result~1.3]{leung-ma-schmidt14} also carries over; its case $\lambda = 0$
+sections\multipliers.tex	102	leung-ma-schmidt14	Result~1.3	in~\cite[Result~1.4]{gordon-schmidt}, \cite[Result~1.3]{leung-ma-schmidt14} also carries over; its case $\lambda = 0$
+sections\multipliers.tex	103	arasu-xiang		is contained in the multiplier theorem of Arasu and Xiang~\cite{arasu-xiang} for elements $R$ of $\mathbb{Z}[G]$ with
+sections\multipliers.tex	104	arasu-seberry	Thm.~12	$RR^{(-1)}$ an integer, as quoted in~\cite[Thm.~12]{arasu-seberry}. Let $D$
+sections\multipliers.tex	106	leung-ma-schmidt14	\S5	$\gcd(v,M'(n_2)) = 1$ for McFarland's function $M'$~\cite[\S5]{leung-ma-schmidt14}. Then $\gcd(v,n) = 1$, because
+sections\multipliers.tex	108	mcfarland-thesis		(McFarland~\cite{mcfarland-thesis}; see~\cite[Thm.~6]{miller}). So hypothesis~(b) of Corollary~\ref{thm:partial}
+sections\multipliers.tex	108	miller	Thm.~6	(McFarland~\cite{mcfarland-thesis}; see~\cite[Thm.~6]{miller}). So hypothesis~(b) of Corollary~\ref{thm:partial}
+sections\multipliers.tex	118	gordon-schmidt	Result~1.3	Menon~\cite[Result~1.3]{gordon-schmidt}: if $n_1$ is a divisor of $n$ with $\gcd(v,n_1) = 1$ and $n_1>\lambda$,
+sections\multipliers.tex	120	hall-ryser51		Multiplier Theorem of Hall and Ryser~\cite{hall-ryser51} (for cyclic groups; in the abelian
+sections\multipliers.tex	121	gordon-schmidt	Result~1.1	form~\cite[Result~1.1]{gordon-schmidt}): every prime
+sections\multipliers.tex	122	gordon-schmidt	Conj.~1.2	$p\mid n$ with $p\nmid v$ and $p>\lambda$ is a multiplier of $D$. The multiplier conjecture~\cite[Conj.~1.2]{gordon-schmidt} asserts the same for
+sections\multipliers.tex	191	arasu-seberry	Cor.~1	Arasu and Seberry~\cite[Cor.~1]{arasu-seberry}. Its factors have the multipliers $2$ and $3$: $A^{(2)} = A$ and
+sections\multipliers.tex	192	johnson-p3	Ex.~7.5(ii)	$B^{(3)} = [12]\,B$. An example with $\lambda\neq0$ and $\gcd(v,n) = 1$ is Johnson's~\cite[Ex.~7.5(ii)]{johnson-p3}:
+sections\multipliers.tex	232	johnson-p3	Ex.~7.5(ii)	the prime $2$; see~\cite[Ex.~7.5(ii)]{johnson-p3}.
+sections\multipliers.tex	249	johnsen64		For an abelian difference set with $0<\lambda<k<v-1$ of which $-1$ is a multiplier, Johnsen~\cite{johnsen64} proves
+sections\multipliers.tex	318	johnsen64	Thm.~3.4	$m\mid\gcd(v,k,\lambda)$~\cite[Thm.~3.4]{johnsen64}. For $\lambda = 0$ and $D^{(-1)} = D$, a symmetric group
+sections\multipliers.tex	319	ang-ma05	Thm.~2.5	weighing matrix, Ang and Ma~\cite[Thm.~2.5]{ang-ma05} prove $2m\mid v$ for $m\ge2$ by the same Fourier inversion.
+sections\multipliers.tex	389	johnson-sds		\begin{theorem}[Johnson~{\cite{johnson-sds}; \cite[Thm.~7.4(a)]{johnson-p3}}]\label{thm:johnsonA} % C116
+sections\multipliers.tex	389	johnson-p3	Thm.~7.4(a)	\begin{theorem}[Johnson~{\cite{johnson-sds}; \cite[Thm.~7.4(a)]{johnson-p3}}]\label{thm:johnsonA} % C116
+sections\multipliers.tex	405	gordon-schmidt	Thm.~3.1	proof of~\cite[Thm.~3.1]{gordon-schmidt}, which uses only $DD^{(-1)} = n+\lambda G$, for the self-conjugate primes
+sections\multipliers.tex	406	miller	Thm.~7	and for $q\nmid v$, and by the argument of Theorem~\ref{thm:ramified} for $q\mid v$; cf.~\cite[Thm.~7]{miller}. So $M_t$ divides $W$, and $M_t$
+sections\multipliers.tex	421	johnson-p3	Thm.~7.4(b), (c)	$g\in G$~\cite[Thm.~7.4(b), (c)]{johnson-p3}. His divisibility lemma gives further divisors of $W$ at primes that
+sections\multipliers.tex	422	johnson-p3	Lemma~7.2(I), (M)	divide $v$, with an exact test when the Sylow subgroup is cyclic~\cite[Lemma~7.2(I), (M)]{johnson-p3}, and a test
+sections\multipliers.tex	423	johnson-p3	Prop.~7.6	that uses the symmetries of $W/B$ is~\cite[Prop.~7.6]{johnson-p3}.
+sections\multipliers.tex	442	gordon-schmidt	Result~1.3	Theorem of Hall and Menon~\cite[Result~1.3]{gordon-schmidt}. Unlike Corollary~\ref{thm:mcfarland}, the theorem
+sections\multipliers.tex	454	johnson-p3	Lemma~7.3, Thm.~7.4(a)	Lemma~\ref{lem:pointmass} is a weaker form of Johnson's~\cite[Lemma~7.3, Thm.~7.4(a)]{johnson-p3}, the divisibility
+sections\multipliers.tex	455	johnson-p3	Lemma~7.2(L)	in Theorem~\ref{thm:ramified} is the case $v_q(v) = 1$ of his divisibility lemma~\cite[Lemma~7.2(L)]{johnson-p3},
+sections\multipliers.tex	457	johnson-sds		are special cases of his Theorem~\ref{thm:johnsonA}, which was first public in his dataset~\cite{johnson-sds}.
+sections\multipliers.tex	460	miller	Thm.~7	self-conjugate, and Miller's multiplier theorem~\cite[Thm.~7]{miller} also allows one of which $t$ is a power modulo
+sections\multipliers.tex	469	gordon20	Lemma~1	fixed by a multiplier (cf.~\cite[Lemma~1]{gordon20}), and the orbits of the coset sums on a quotient are the basis
+sections\multipliers.tex	470	agz	\S2	of the searches of Arasu, Gordon and Zhang~\cite[\S2]{agz} and Gordon~\cite[\S5]{gordon}. Two counts bound $n$
+sections\multipliers.tex	470	gordon	\S5	of the searches of Arasu, Gordon and Zhang~\cite[\S2]{agz} and Gordon~\cite[\S5]{gordon}. Two counts bound $n$
+sections\multipliers.tex	502	gordon	(8) in Lemma~5.2	Identity~\eqref{eq:cosetcount} is the count of~\cite[(8) in Lemma~5.2]{gordon}. Counts over pairs of orbits are
+sections\multipliers.tex	503	arasu89		Arasu's~\cite{arasu89}, in general form~\cite[Thm.~2]{gordon20}.
+sections\multipliers.tex	503	gordon20	Thm.~2	Arasu's~\cite{arasu89}, in general form~\cite[Thm.~2]{gordon20}.
+sections\multipliers.tex	547	arasu-ma01	Prop.~2.3	translate that is fixed by $t$, and so is a union of cosets of $P$ outside $K$~\cite[Prop.~2.3]{arasu-ma01}. For a
+sections\multipliers.tex	548	arasu-ma-jspi01	Thm.~2	difference set the coefficients of $DD^{(-1)}$ on $P$ then give $|D\cap K|\ge n$; see~\cite[Thm.~2]{arasu-ma-jspi01}
+sections\multipliers.tex	549	miller	proof of Thm.~1	and~\cite[proof of Thm.~1]{miller}. That count uses nonnegative coefficients. Proposition~\ref{prop:forced} uses
+sections\preliminaries.tex	32	pott	\S1.1	$\sum_x A(x+g)B(x)$. For group rings and characters see~\cite[\S1.1]{pott}.
+sections\preliminaries.tex	34	gordon		\begin{definition}[Gordon~\cite{gordon}]\label{def:sds}
+sections\preliminaries.tex	43	hrs		which~\cite{hrs} constructs them. Comparing the coefficients of $[0]$ in~\eqref{eq:sds} shows that $D$ has exactly $k$
+sections\preliminaries.tex	67	turyn		\emph{self-conjugate modulo} $e$ if $-1$ does (Turyn~\cite{turyn}).
+sections\preliminaries.tex	71	gordon	Lemma~1.1	\begin{result}[{\cite[Lemma~1.1]{gordon}}]\label{lem:square} % C1
+sections\preliminaries.tex	75	he-wu	Thm.~4.4	\begin{result}[see the proof of {\cite[Thm.~4.4]{he-wu}}]\label{lem:translate} % C2
+sections\preliminaries.tex	81	gordon	\S1	Gordon does~\cite[\S1]{gordon}.
+sections\preliminaries.tex	86	lander		\emph{coset sums} (the intersection numbers of~\cite{lander,agz})
+sections\preliminaries.tex	86	agz		\emph{coset sums} (the intersection numbers of~\cite{lander,agz})
+sections\preliminaries.tex	94	he-wu	Lemma~4.1	\begin{result}[the contraction lemma; {\cite[Lemma~4.1]{he-wu}}; see also {\cite[Lemma~5.2]{gordon}}]\label{lem:contraction} % C3, C4
+sections\preliminaries.tex	94	gordon	Lemma~5.2	\begin{result}[the contraction lemma; {\cite[Lemma~4.1]{he-wu}}; see also {\cite[Lemma~5.2]{gordon}}]\label{lem:contraction} % C3, C4
+sections\preliminaries.tex	103	arasu-hollon	Thm.~2.1	For difference sets and weighing matrices the lemma is classical; see~\cite[Thm.~2.1]{arasu-hollon}
+sections\preliminaries.tex	104	agz	Lemma~2.5	and~\cite[Lemma~2.5]{agz}.
+sections\preliminaries.tex	130	gordon	\S1	$-1$~\cite[\S1]{gordon}, and for them $s = k$.
+sections\preliminaries.tex	139	gordon	\S1	weight $k$ exactly if $D$ is a signed difference set with parameters $(v,k,0)$~\cite[\S1]{gordon}; see
+sections\preliminaries.tex	140	arasu-hollon		also~\cite{arasu-hollon,tan}, and for the same objects as perfect ternary arrays~\cite{arasu-dillon}. In this case $k = s^2$ by Result~\ref{lem:square}.
+sections\preliminaries.tex	140	tan		also~\cite{arasu-hollon,tan}, and for the same objects as perfect ternary arrays~\cite{arasu-dillon}. In this case $k = s^2$ by Result~\ref{lem:square}.
+sections\preliminaries.tex	140	arasu-dillon		also~\cite{arasu-hollon,tan}, and for the same objects as perfect ternary arrays~\cite{arasu-dillon}. In this case $k = s^2$ by Result~\ref{lem:square}.
+sections\preliminaries.tex	161	arasu-hollon		We call $D_0-D_1$ the \emph{fold} of $D$; in~\cite{arasu-hollon,agz} folding means the contraction. The same
+sections\preliminaries.tex	161	agz		We call $D_0-D_1$ the \emph{fold} of $D$; in~\cite{arasu-hollon,agz} folding means the contraction. The same
+sections\preliminaries.tex	163	pott	Lemma~3.3.1	forbidden subgroup contains $u$ to a group-invariant weighing matrix on $H$; see~\cite[Lemma~3.3.1]{pott}
+sections\preliminaries.tex	164	almnr06	Thm.~2.1	and~\cite[Thm.~2.1]{almnr06}. Gordon~\cite[Thm.~12]{gordon-rdscw} states the cyclic case: a cyclic
+sections\preliminaries.tex	164	gordon-rdscw	Thm.~12	and~\cite[Thm.~2.1]{almnr06}. Gordon~\cite[Thm.~12]{gordon-rdscw} states the cyclic case: a cyclic
+sections\preliminaries.tex	171	ma94		$\mu_P$ ways otherwise; see Ma's survey~\cite{ma94}. For two values of $\lambda_P-\mu_P$ it gives a signed
+sections\preliminaries.tex	174	he-wu	proof of Thm.~5.3	\begin{result}[{\cite[proof of Thm.~5.3]{he-wu}}]\label{thm:pds} % C11, C68 (D)
+sections\preliminaries.tex	179	hrs	Thm.~4	\begin{result}[Hollon, Rangaswamy and Setlur~{\cite[Thm.~4]{hrs}}; {\cite[Lemma~3.1]{hcg}}]\label{rem:pds}
+sections\preliminaries.tex	179	hcg	Lemma~3.1	\begin{result}[Hollon, Rangaswamy and Setlur~{\cite[Thm.~4]{hrs}}; {\cite[Lemma~3.1]{hcg}}]\label{rem:pds}
+sections\preliminaries.tex	194	lander		The first notion is the numerical multiplier of difference sets~\cite{lander}; the second is Tan's multiplier up to
+sections\preliminaries.tex	195	tan	Def.~3.1	sign~\cite[Def.~3.1]{tan} without the root of unity.
+sections\preliminaries.tex	203	mcfarland-thesis		\begin{result}[McFarland~\cite{mcfarland-thesis}; see {\cite[Thm.~5.1]{gordon}}, {\cite[Result~3.2]{tan}}]\label{res:mcfarland}
+sections\preliminaries.tex	203	gordon	Thm.~5.1	\begin{result}[McFarland~\cite{mcfarland-thesis}; see {\cite[Thm.~5.1]{gordon}}, {\cite[Result~3.2]{tan}}]\label{res:mcfarland}
+sections\preliminaries.tex	203	tan	Result~3.2	\begin{result}[McFarland~\cite{mcfarland-thesis}; see {\cite[Thm.~5.1]{gordon}}, {\cite[Result~3.2]{tan}}]\label{res:mcfarland}
+sections\preliminaries.tex	210	lander	Thm.~5.10	translate is fixed by all these multipliers at once; for difference sets compare~\cite[Thm.~5.10]{lander}.
+sections\preliminaries.tex	227	lander	Thm.~5.6	\begin{corollary}[contractions; cf.\ {\cite[Thm.~5.6]{lander}}, {\cite[Thm.~4.1]{agz}}]\label{thm:contracted} % C10, C16
+sections\preliminaries.tex	227	agz	Thm.~4.1	\begin{corollary}[contractions; cf.\ {\cite[Thm.~5.6]{lander}}, {\cite[Thm.~4.1]{agz}}]\label{thm:contracted} % C10, C16
+sections\primeonce.tex	18	pott	\S6.3, p.~160	\begin{result}[{\cite[\S6.3, p.~160]{pott}}; cf.\ {\cite[\S4.2]{lander}}]\label{res:modq}
+sections\primeonce.tex	18	lander	\S4.2	\begin{result}[{\cite[\S6.3, p.~160]{pott}}; cf.\ {\cite[\S4.2]{lander}}]\label{res:modq}
+sections\primeonce.tex	32	pott		As in~\cite{pott}, apply $\psi$ to $DD^{(-1)} = n+\lambda G$, and use $\psi(G) = 0$.
+sections\primeonce.tex	55	arasu-wilbrink		For difference sets the theorem is Arasu's~\cite{arasu-wilbrink}, and Wilbrink~\cite{wilbrink} treated planar
+sections\primeonce.tex	55	wilbrink		For difference sets the theorem is Arasu's~\cite{arasu-wilbrink}, and Wilbrink~\cite{wilbrink} treated planar
+sections\primeonce.tex	56	pott	Prop.~6.3.6	difference sets. The proof follows~\cite[Prop.~6.3.6]{pott}. For the translate with $D^{(2)} = D$ of
+sections\primeonce.tex	60	pott		by~\eqref{eq:lift} that would give $4\mid n$; this replaces the rank hypothesis of~\cite{pott}. Fourier inversion
+sections\primeonce.tex	84	4ndrxxs		No signed difference set with $p\,\|\,n$, $p\mid v$ and $v>p$ is known, and by~\cite{4ndrxxs} there is none with
+sections\primeonce.tex	85	johnson-p3	Thm.~9.1	$n/p\le30$. For $n = p$, Johnson~\cite[Thm.~9.1]{johnson-p3} shows that $v = p$ and that $D$ is, up to sign and
+sections\primeonce.tex	157	pott	Result~6.3.1	rank theorem of Bridges, Hall and Hayden; see~\cite[Result~6.3.1]{pott}. Theorem~\ref{thm:slice} is its analogue for
+sections\primeonce.tex	159	4ndrxxs		also in~\cite{4ndrxxs}.
+sections\primeonce.tex	190	4ndrxxs		By~\cite{4ndrxxs}, a signed difference set with $p\,\|\,n$ in a group of order $pw$ with $w>1$ has $p<w$ and
+sections\primeonce.tex	211	4ndrxxs		also in~\cite{4ndrxxs}, gives the congruence modulo $p$. The other statements hold because $D(x)^2 = |D(x)|\equiv D(x)\pmod 2$. If $p$ is odd, then
+sections\primeonce.tex	243	gordon	Thm.~5.1	divides $W$ as in the proof of Result~\ref{res:mcfarland}; see~\cite[Thm.~5.1]{gordon}. Hence $n$ divides $W$. Since
+sections\primeonce.tex	256	miller	Thm.~7	contractions alike. Miller's multiplier theorem for difference sets~\cite[Thm.~7]{miller} also allows primes
+sections\primeonce.tex	263	4ndrxxs		form~\eqref{eq:ramhyp} is also in~\cite{4ndrxxs}. For signed difference sets and their contractions, part~(a) is
+sections\primeonce.tex	264	johnson-p3	Prop.~8.6	also in Johnson~\cite[Prop.~8.6]{johnson-p3}, as its case $t\equiv1\pmod p$ (see
+sections\primeonce.tex	265	johnson-p3	Thm.~8.2(b)	also~\cite[Thm.~8.2(b)]{johnson-p3} and~\cite{johnson-sds}). His
+sections\primeonce.tex	265	johnson-sds		also~\cite[Thm.~8.2(b)]{johnson-p3} and~\cite{johnson-sds}). His
+sections\problems.tex	12	johnson-sds		$\mathbb{Z}_9\times\mathbb{Z}_{27}$ have one? Johnson's dataset~\cite{johnson-sds} claims, without public
+sections\problems.tex	14	lms10	Thm.~1.3	\item\label{prob:lander} \emph{Lander's conjecture at $p = 2$.} Leung, Ma and Schmidt~\cite[Thm.~1.3]{lms10} show
+sections\problems.tex	18	gordon20	\S4	gives the parameters $(1+k(k-1)/2,\,4^t+2,\,2)$; Gordon~\cite[\S4]{gordon20} excludes them in cyclic groups for
+sections\problems.tex	26	ma-schmidt	Lemma~3.2	\item\label{prob:ma} \emph{Ma and Schmidt's lemma.} The lemma of Ma and Schmidt~\cite[Lemma~3.2]{ma-schmidt} is
+sections\searches.tex	67	baumert		We use Baumert's method~\cite{baumert} in the following form, on cyclic groups; this form is formalized. On
+sections\searches.tex	84	gordon	\S5	the method of Gordon~\cite[\S5]{gordon}, after Algorithm~1 of Arasu, Gordon and Zhang~\cite{agz}.
+sections\searches.tex	84	agz		the method of Gordon~\cite[\S5]{gordon}, after Algorithm~1 of Arasu, Gordon and Zhang~\cite{agz}.
+sections\searches.tex	93	gordon	\S5	searches~\cite[\S5]{gordon}; the \emph{search on the orbits of a multiplier group} takes a group of multipliers. A
+sections\tables.tex	61	fmx		stands, with what this paper adds. The sets of Feng, Momihara and Xiang~\cite{fmx} that we verify are published, and
+sections\tables.tex	63	proofxiv-a		ProofXiv note~\cite{proofxiv-a} on six groups and its $(64,46,30)$ sets on four; on $\mathbb{Z}_2^6$ Gokanakonda's
+sections\tables.tex	64	gokanakonda		families~\cite{gokanakonda} gave them before. He and Wu's Theorem~5.3~\cite{he-wu} builds sets with parameters $(64,22,6)$ from $(64,21,8,6)$ partial difference
+sections\tables.tex	64	he-wu		families~\cite{gokanakonda} gave them before. He and Wu's Theorem~5.3~\cite{he-wu} builds sets with parameters $(64,22,6)$ from $(64,21,8,6)$ partial difference
+sections\tables.tex	83	johnson-p3		preprints~\cite{johnson-p3,johnson-135,johnson-p2b} were generated with AI tools, as their deposits state. Johnson
+sections\tables.tex	83	johnson-135		preprints~\cite{johnson-p3,johnson-135,johnson-p2b} were generated with AI tools, as their deposits state. Johnson
+sections\tables.tex	83	johnson-p2b		preprints~\cite{johnson-p3,johnson-135,johnson-p2b} were generated with AI tools, as their deposits state. Johnson
+sections\tables.tex	84	johnson-method		describes the evidence and provenance of his dataset in~\cite{johnson-method}.
+sections\tables.tex	85	johnson-p2b		Johnson's preprint~\cite{johnson-p2b} gives constructions for several sets of his dataset: $(125,32,7)$ in
+sections\tables.tex	86	johnson-p2b	Thm.~5.5	$\mathbb{Z}_5^3$ and $(343,58,9)$ in $\mathbb{Z}_7^3$~\cite[Thm.~5.5]{johnson-p2b}, $(63,39,3)$ in
+sections\tables.tex	87	johnson-p2b	Thm.~6.1	$\mathbb{Z}_3\times\mathbb{Z}_{21}$ and the $(432,360,36)$ sets~\cite[Thm.~6.1]{johnson-p2b}, and $(208,108,8)$ in
+sections\tables.tex	88	johnson-p2b	Cor.~6.8	$\mathbb{Z}_{208}$ and $(312,112,12)$ in $\mathbb{Z}_{312}$~\cite[Cor.~6.8]{johnson-p2b}.
+sections\tables.tex	99	masselot		Masselot~\cite{masselot} & \masselotDecides & \masselotOverlap & \masselotVerified & \masselotNotSettled & \raggedright searches and SAT
+sections\tables.tex	101	gokanakonda		Gokanakonda~\cite{gokanakonda} & \gokanakondaDecides & \gokanakondaOverlap & \gokanakondaVerified & \gokanakondaNotSettled & \raggedright
+sections\tables.tex	105	proofxiv-a		ProofXiv note~\cite{proofxiv-a} & \proofxivADecides & \proofxivAOverlap & \proofxivAVerified & \proofxivANotSettled & \raggedright formal
+sections\tables.tex	107	proofxiv-b		ProofXiv note~\cite{proofxiv-b} & \proofxivBDecides & \proofxivBOverlap & \proofxivBVerified & \proofxivBNotSettled & \raggedright formal
+sections\tables.tex	109	johnson-sds		Johnson~\cite{johnson-sds,johnson-135,johnson-p3} & \johnsonDecides & \johnsonOverlap & \johnsonVerified & \johnsonNotSettled & \raggedright sets, checked here
+sections\tables.tex	109	johnson-135		Johnson~\cite{johnson-sds,johnson-135,johnson-p3} & \johnsonDecides & \johnsonOverlap & \johnsonVerified & \johnsonNotSettled & \raggedright sets, checked here
+sections\tables.tex	109	johnson-p3		Johnson~\cite{johnson-sds,johnson-135,johnson-p3} & \johnsonDecides & \johnsonOverlap & \johnsonVerified & \johnsonNotSettled & \raggedright sets, checked here
+sections\tables.tex	113	4ndrxxs		4ndrxxs~\cite{4ndrxxs} & \fourndrxxsDecides & \fourndrxxsOverlap & \fourndrxxsVerified & \fourndrxxsNotSettled & formal proofs
+sections\technical.tex	30	baumert	Thm.~4.3	see~\cite[Thm.~4.3]{baumert}. For $v = 343$ and $d = 19$, which gives the cases $(343,324,128)$ in
+sections\technical.tex	32	proofxiv-b	Cor.~2	in~\cite[Cor.~2]{proofxiv-b}, from the nonexistence of an abelian planar difference set of order $18$.
+sections\technical.tex	88	bvls73		Proposition~\ref{prop:exp27} treats the last parameters, which occur in $\mathbb{Z}_3^5$~\cite{bvls73}.
+sections\technical.tex	141	he-wu	Lemma~4.1	$\sum_hm_h = k$~\cite[Lemma~4.1]{he-wu}. So
+sections\technical.tex	216	johnson-p3	Thm.~4.4	For $c<p^b$ see also Johnson's system of moment conditions~\cite[Thm.~4.4]{johnson-p3}.
+sections\technical.tex	252	arasu-ma01	Thm.~3.1	the proof of~\cite[Thm.~3.1]{arasu-ma01}.
+sections\technical.tex	337	adj95		Jedwab~\cite{adj95}; see~\cite[Thm.~2.4.12]{pott}.
+sections\technical.tex	337	pott	Thm.~2.4.12	Jedwab~\cite{adj95}; see~\cite[Thm.~2.4.12]{pott}.
+sections\technical.tex	407	ma-schmidt		sign $\varepsilon$ satisfy this. The use of two cyclic quotients follows Ma and Schmidt~\cite{ma-schmidt}.
+sections\technical.tex	463	leung-schmidt	Thms.~A, B	\begin{resultd}[Leung and Schmidt~{\cite[Thms.~A, B]{leung-schmidt}}]\label{rem:leungschmidtAB}
+sections\technical.tex	467	leung-schmidt	Def.~2.6	$F_{u_0} = \gcd(u_0,F(u_0w,n))$ with $F$ as in~\cite[Def.~2.6]{leung-schmidt}. Theorem~A gives $g\in G$,
+sections\technical.tex	531	leung-schmidt	Def.~2.6	gives $p^2\nmid F(p^2w,n)$ in the notation of~\cite[Def.~2.6]{leung-schmidt}, and Theorem~A of
+sections\technical.tex	573	arasu-ma01	Lemma~3.2	for the first statement of Theorem~\ref{thm:intchannel} with $n$ a power of $p$ compare~\cite[Lemma~3.2]{arasu-ma01}.
+sections\technical.tex	586	gordon20	Lemma~1	cf.~\cite[Lemma~1]{gordon20}. For $S = G$ and the functions $D$, $D^2$ and $x\mapsto D(x)D(x+y)$ with $y\in F_t$ the
+sections\technical.tex	709	baumert		back to Mann; see~\cite{baumert}.
+sections\technical.tex	776	johnson-p3	Thm.~5.1	Johnson~\cite[Thm.~5.1]{johnson-p3} proves $6|s|+k\le3v+4\lambda$ for the groups whose Sylow $3$-subgroup is
+sections\technical.tex	778	johnson-sds		count on the cosets of $\mathbb{Z}_3^2$; it first appeared in his dataset~\cite{johnson-sds}. For $e = 1$ the conditions of Theorem~\ref{thm:z3z3} imply it.
+sections\technical.tex	888	johnson-p3	Thm.~8.2	(Appendix~\ref{app:searches}). The theorem is also in Johnson~\cite[Thm.~8.2]{johnson-p3}, as the case of the
+sections\technical.tex	890	johnson-sds		dataset~\cite{johnson-sds}.
+sections\technical.tex	911	tan	Thm.~3.4	(Tan's~\cite[Thm.~3.4]{tan}) needs no condition on $t$ at these ideals, as in~\cite[proof of Thm.~3.1,
+sections\technical.tex	912	miller	Thm.~7	(9)(ii)]{gordon-schmidt} and Miller's~\cite[Thm.~7]{miller} for difference sets. In general form, for every quotient
+sections\technical.tex	913	johnson-p3	Lemma~8.1, Thm.~8.2(a)	and every character of its part at the primes of $n$, this is Johnson's~\cite[Lemma~8.1, Thm.~8.2(a)]{johnson-p3},
+sections\technical.tex	914	johnson-sds		first public in his dataset~\cite{johnson-sds}. A different finite system on such quotients is
+sections\technical.tex	915	johnson-p3	Cor.~8.7	Johnson's~\cite[Cor.~8.7]{johnson-p3}.
+sections\technical.tex	947	arasu-ma01	Prop.~2.3	(b) By~\cite[Prop.~2.3]{arasu-ma01}, which we quoted in Section~\ref{sec:orbits}, a translate of $D$ is constant on
+sections\technical.tex	952	arasu-ma01	Prop.~2.2, Thm.~3.1	For $\lambda = 0$, $n = p^{2r}$ and $\gcd(p(p-1),|H|) = 1$, part~(a) is~\cite[Prop.~2.2, Thm.~3.1]{arasu-ma01},
+sections\technical.tex	954	arasu-ma01	Lemma~3.2	dividing $\gcd(p-1,\exp H)$~\cite[Lemma~3.2]{arasu-ma01}. Part~(b) is~\cite[Prop.~2.3]{arasu-ma01} with the
+sections\technical.tex	954	arasu-ma01	Prop.~2.3	dividing $\gcd(p-1,\exp H)$~\cite[Lemma~3.2]{arasu-ma01}. Part~(b) is~\cite[Prop.~2.3]{arasu-ma01} with the
+sections\technical.tex	955	tan	Thm.~4.3	count~\eqref{eq:pcount}. For cyclic $G$ compare~\cite[Thm.~4.3]{tan}.
+sections\technical.tex	985	iiams	\S2, Thm.~4.8	form. For difference sets the relations of~(a) are in~\cite[\S2, Thm.~4.8]{iiams}, and the first of them also
+sections\technical.tex	986	tan26	Lemma~2.5	in~\cite[Lemma~2.5]{tan26}; for Hadamard difference sets the coset sums on a quotient of order $4$ are
+sections\technical.tex	987	turyn	Lemma~8	Turyn's~\cite[Lemma~8]{turyn}.
+sections\technical.tex	1076	tan26	Thm.~4.3	For a kernel $\mathbb{Z}_4$ see Tan~\cite[Thm.~4.3]{tan26}.
