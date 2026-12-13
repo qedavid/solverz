@@ -172,7 +172,8 @@ def main() -> int:
                 break
         lands, defd = names.get(f.lands, f.lands), names.get(f.defined, f.defined)
         faults = []
-        if f.lands != f.defined:
+        # a float at the top of the page after its reference may sit under the next heading (Table 1; the user, 2026-12-13)
+        if f.lands != f.defined and not (f.ref_page is not None and 0 <= f.page - f.ref_page <= 1):
             faults.append("other section")
         if f.ref_page is None:
             faults.append("no ref")
