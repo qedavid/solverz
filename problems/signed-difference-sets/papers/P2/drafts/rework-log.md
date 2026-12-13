@@ -76,3 +76,40 @@ Build: `python -I scratch/paper-build.py rework` from the problem folder, after 
 - `sections/method.tex` 11.1: "settled here when the answer is ours, and verified here when it is another source's set
   or published result (Section 1)" -> "settled or verified here (Section 1)".
 - Left: C.4's column legend ("split as in Table 5 ...") and 11.5's "neither settled nor verified here" (R6).
+- Commit: efccfd1e.
+
+### R3c The state in 10.4, first records in C.4 and Table 16; the Introduction's short overview
+
+- `sections/introduction.tex` head: deleted the first-record sentences (\oursFirst{} cases and \oursSetsFirst{} sets
+  first in our repository; \othersFirst{} cases, \exFirstOthers{} with a set, first elsewhere). Home: Table 16 (cases and,
+  new, sets columns; the two "others" counts are its column sums less our row). The headline (\openAfterHeWu{} /
+  \ourRows{} / \ourExists{} / \ourNone{}) and the definitions stay.
+- 1.1: the state paragraph (\sieveElsewhere{} decided elsewhere, \correctionsOpen{} by published results, \johnsonCertified{}
+  by Johnson's sets, all verified; \stillOpen{} not settled here; other sources claim most of them; \unionOpen{} open in
+  every source) -> one sentence: Figure 1 by group order, Section 10.4 for the state by kind of evidence. All counts
+  are in Table 5.
+- 1.1, sources paragraph: the list of sources stays; deleted the per-source first-record counts (cases and sets; Table
+  16). "the data file gives the source for each case, and for our own records the date and commit (Section 11.6)" ->
+  MOVED to C.4 (now: cases.tsv names the first public record of each case with its date; Section 11.6 also gives the
+  commit of ours; cases.tsv has no commit column, 11.6's our-records.tsv has). Pointer to Table 16 kept, now naming
+  cases and sets; "Where a statement ... we say so at the statement" kept.
+- `sections/census.tex` 10.2: closing paragraph deleted (\ourRows{}, \ourShare\%, \ourNone{}/\ourExists{}, the other
+  \sieveLeftConstructions{} = \sieveElsewhere{} + \stillOpen{}): all in the Introduction's headline, Table 5 and Figure
+  6's caption.
+- 10.3: the per-source first records of the sets (\oursSetsFirst{}, \johnsonSetsFirst{}, \proofxivASetsFirst{},
+  \gokanakondaSetsFirst{}) -> pointer "Table 16 gives the first public record of these sets by source" (the new sets
+  column carries every count).
+- 10.4: the first-record paragraph after Table 5 (\oursFirst{}, \gokanakondaFirst{}, \johnsonFirst{}) deleted (Table
+  16); the closing paragraph "Table 16 lists the public sources one by one ...; wherever one of them and our results
+  both decide a case, they agree" deleted (C.4 says both). 10.4's opening now also points to Table 16 ("and Table 16 by
+  source").
+- `sections/tables.tex` C.4: the second list of sources ("Besides the literature and version 2.0 ..., public sources
+  decide cases: ...") deleted; C.4 now refers to the sources named in 1.1. What only that list said is kept in C.4:
+  Masselot's dataset covers orders at most 36; 4ndrxxs's formal proofs cover p | v, p || n, n/p <= 30; the ProofXiv
+  notes, Johnson's dataset and preprints were generated with AI tools; Johnson describes his evidence in
+  [johnson-method]. Table 16: a "sets" column from census.py's {stem}SetsFirst macros under a "First record" header
+  (with "cases"); caption names the first records; \tabcolsep 4pt and the Evidence column narrowed to fit (no new
+  overfull box; the one at "Gokanakonda [33]" was there before).
+- Left: the abstract (headline and first records); Figure 6 (sieve) caption; the statement-level credits ("first public
+  in his dataset") at Johnson's results; 10.4's "Lean does not check these searches, so none of these cases counts as
+  settled here" (a fact about these cases).

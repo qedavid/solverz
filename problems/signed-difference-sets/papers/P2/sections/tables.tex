@@ -69,47 +69,49 @@ Table~\ref{tab:methods}, not from that theorem.
 
 \subsection{Other public sources}
 
-Besides the literature and version~2.0 of Gordon's table, public sources decide cases of the table: the datasets of
-Masselot~\cite{masselot}, for order at most $36$, and of Johnson~\cite{johnson-sds} with his
-preprints~\cite{johnson-p3,johnson-135,johnson-p2b}, Gokanakonda's
-preprint~\cite{gokanakonda}, two ProofXiv notes~\cite{proofxiv-a,proofxiv-b}, and the repository of
-4ndrxxs~\cite{4ndrxxs}, with formal proofs for $p\mid v$, $p\,\|\,n$, $n/p\le 30$. The ProofXiv notes, Johnson's
-dataset and his preprints were generated with AI tools, as their deposits state. Johnson describes the evidence and provenance of his
-dataset in~\cite{johnson-method}. Table~\ref{tab:state} gives for each source the cases open in version~2.0 that it
-decides, split as in Table~\ref{tab:tiers} into those settled here, those verified here (decided by published
-results or by Johnson's sets) and those not settled here, its evidence by kind (\emph{checked here}: by a program of ours; the formal
-proofs of other sources for the cases not settled here (Section~\ref{sec:state}) we compiled in their authors' environments), and the
-cases settled here for which it is, as far as we know, the first public record of the answer: the earliest public statement
-of the answer, where ours is the first state of our public repository that states it, in the table of cases or in a
-Lean theorem. Wherever a source and our results both decide a case, they agree.
+Table~\ref{tab:state} gives for each public source named in Section~\ref{sec:intro-table} the cases open in
+version~2.0 that it decides, split as in Table~\ref{tab:tiers} into those settled here, those verified here (decided by
+published results or by Johnson's sets) and those not settled here, its evidence by kind (\emph{checked here}: by a
+program of ours; the formal proofs of other sources for the cases not settled here (Section~\ref{sec:state}) we
+compiled in their authors' environments), and the cases settled here, and the sets among them, for which it is, as far
+as we know, the first public record of the answer: the earliest public statement of the answer, where ours is the
+first state of our public repository that states it, in the table of cases or in a Lean theorem. The file
+\texttt{papers/P2/data/cases.tsv} names the first public record of each case, with its date; for our own records
+Section~\ref{sec:availability} also gives the commit. Wherever a source and our results both decide a case, they
+agree. Masselot's dataset covers the groups of order at most $36$, and the formal proofs of 4ndrxxs the cases with
+$p\mid v$, $p\,\|\,n$ and $n/p\le 30$. The ProofXiv notes, Johnson's dataset and his
+preprints~\cite{johnson-p3,johnson-135,johnson-p2b} were generated with AI tools, as their deposits state. Johnson
+describes the evidence and provenance of his dataset in~\cite{johnson-method}.
 Johnson's preprint~\cite{johnson-p2b} gives constructions for several sets of his dataset: $(125,32,7)$ in
 $\mathbb{Z}_5^3$ and $(343,58,9)$ in $\mathbb{Z}_7^3$~\cite[Thm.~5.5]{johnson-p2b}, $(63,39,3)$ in
 $\mathbb{Z}_3\times\mathbb{Z}_{21}$ and the $(432,360,36)$ sets~\cite[Thm.~6.1]{johnson-p2b}, and $(208,108,8)$ in
 $\mathbb{Z}_{208}$ and $(312,112,12)$ in $\mathbb{Z}_{312}$~\cite[Cor.~6.8]{johnson-p2b}.
 
-\begin{table}[ht]\footnotesize
-\caption{Public sources that decide cases open in version~2.0 of Gordon's table.}\label{tab:state}
-\begin{tabular}{@{}p{0.16\textwidth}rrrrp{0.3\textwidth}r@{}}
+\begin{table}[ht]\footnotesize\setlength{\tabcolsep}{4pt}
+\caption{Public sources that decide cases open in version~2.0 of Gordon's table, and the first public records of the
+cases and sets settled here.}\label{tab:state}
+\begin{tabular}{@{}p{0.16\textwidth}rrrrp{0.28\textwidth}rr@{}}
 \toprule
+& & & & & & \multicolumn{2}{c@{}}{First record}\\\cmidrule(l){7-8}
 Source & Decides & \begin{tabular}[b]{@{}r@{}}Settled\\here\end{tabular} & \begin{tabular}[b]{@{}r@{}}Verified\\here\end{tabular}
-  & \begin{tabular}[b]{@{}r@{}}Not settled\\here\end{tabular} & Evidence & First\\
+  & \begin{tabular}[b]{@{}r@{}}Not settled\\here\end{tabular} & Evidence & cases & sets\\
 \midrule
 Masselot~\cite{masselot} & \masselotDecides & \masselotOverlap & \masselotVerified & \masselotNotSettled & \raggedright searches and SAT
-  proofs (\masselotComputed) & \masselotFirst\tabularnewline
+  proofs (\masselotComputed) & \masselotFirst & \masselotSetsFirst\tabularnewline
 Gokanakonda~\cite{gokanakonda} & \gokanakondaDecides & \gokanakondaOverlap & \gokanakondaVerified & \gokanakondaNotSettled & \raggedright
   a theorem with proof (\gokanakondaPaper); sets, checked here (\gokanakondaSetVerified) &
-  \gokanakondaFirst\tabularnewline
-This paper & \ourRows & \ourRows & -- & -- & formal proofs & \oursFirst\tabularnewline
+  \gokanakondaFirst & \gokanakondaSetsFirst\tabularnewline
+This paper & \ourRows & \ourRows & -- & -- & formal proofs & \oursFirst & \oursSetsFirst\tabularnewline
 ProofXiv note~\cite{proofxiv-a} & \proofxivADecides & \proofxivAOverlap & \proofxivAVerified & \proofxivANotSettled & \raggedright formal
-  proofs (\proofxivALean); searches (\proofxivAComputed) & \proofxivAFirst\tabularnewline
+  proofs (\proofxivALean); searches (\proofxivAComputed) & \proofxivAFirst & \proofxivASetsFirst\tabularnewline
 ProofXiv note~\cite{proofxiv-b} & \proofxivBDecides & \proofxivBOverlap & \proofxivBVerified & \proofxivBNotSettled & \raggedright formal
-  proofs (\proofxivBLean); published results (\proofxivBPaper) & \proofxivBFirst\tabularnewline
+  proofs (\proofxivBLean); published results (\proofxivBPaper) & \proofxivBFirst & \proofxivBSetsFirst\tabularnewline
 Johnson~\cite{johnson-sds,johnson-135,johnson-p3} & \johnsonDecides & \johnsonOverlap & \johnsonVerified & \johnsonNotSettled & \raggedright sets, checked here
   (\johnsonSetVerified); formal proofs (\johnsonLean); scripts that recompute the case, not run here
   (\johnsonReplay); written proofs, not checked here (\johnsonWritten); claimed, no public evidence (\johnsonClaim) &
-  \johnsonFirst\tabularnewline
+  \johnsonFirst & \johnsonSetsFirst\tabularnewline
 4ndrxxs~\cite{4ndrxxs} & \fourndrxxsDecides & \fourndrxxsOverlap & \fourndrxxsVerified & \fourndrxxsNotSettled & formal proofs
-  (\fourndrxxsLean) & \fourndrxxsFirst\tabularnewline
+  (\fourndrxxsLean) & \fourndrxxsFirst & \fourndrxxsSetsFirst\tabularnewline
 \bottomrule
 \end{tabular}
 \end{table}

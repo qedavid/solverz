@@ -34,16 +34,10 @@ family and each criterion settles wherever it stands, and the overlaps of the fa
 
 \input{figures/sieve}
 
-Of the \gordonVtwoOpen{} cases open in version~2.0, \ourRows{} (\ourShare\%) are settled here: \ourNone{} have no
-signed difference set and \ourExists{} have one. Section~\ref{sec:state} gives the state of the other
-\sieveLeftConstructions: \sieveElsewhere{} verified here and \stillOpen{} not settled here.
-
 \subsection{The signed difference sets of this paper}\label{sec:setsfound}
 
 The \ourExists{} cases settled here with a set have \exTriples{} parameter sets $(v,k,\lambda)$ (Table~\ref{tab:triples}
-in Appendix~\ref{app:triples}). For \oursSetsFirst{} of these cases our repository was the first public record of a
-set; for \johnsonSetsFirst{} it was Johnson's dataset~\cite{johnson-sds}, for \proofxivASetsFirst{} the ProofXiv
-note~\cite{proofxiv-a} and for \gokanakondaSetsFirst{} Gokanakonda's preprint~\cite{gokanakonda}. For \exTriplesNew{}
+in Appendix~\ref{app:triples}); Table~\ref{tab:state} gives the first public record of these sets by source. For \exTriplesNew{}
 of the \exTriples{} parameter sets, no set with these parameters on another group is in version~2.0 of Gordon's
 table or in the literature (Johnson's dataset not counted). All have
 $\lambda>0$ and both signs, which the parameters force: none of them satisfies $k(k-1) = \lambda(v-1)$, so none admits a
@@ -67,8 +61,8 @@ map it is a signed union of four cyclotomic classes of order~$8$ in $\mathrm{GF}
 
 Table~\ref{tab:tiers} gives the state of the \gordonVtwoOpen{} cases open in version~2.0 after this paper, by the kind
 of evidence that decides them, with \emph{settled}, \emph{verified} and \emph{not settled here} as in
-Section~\ref{sec:intro}. For the evidence of other sources on the cases not settled here we record its kind and
-do not vouch for it.
+Section~\ref{sec:intro}, and Table~\ref{tab:state} in Appendix~\ref{app:tables} by source. For the evidence of other
+sources on the cases not settled here we record its kind and do not vouch for it.
 
 \begin{table}[ht]\small
 \caption{The cases open in version~2.0 of Gordon's table after this paper.}\label{tab:tiers}
@@ -89,10 +83,6 @@ Open in version~2.0 & \gordonVtwoOpen\\
 \bottomrule
 \end{tabular}
 \end{table}
-
-Of the \ourRows{} cases settled here, our repository was the first public record for \oursFirst; for the others it was
-Gokanakonda's preprint~\cite{gokanakonda} (\gokanakondaFirst), Johnson's dataset~\cite{johnson-sds} (\johnsonFirst) or
-another source (Table~\ref{tab:state}).
 
 Version~2.0 lists as open \correctionsOpen{} cases that published results decide (Table~\ref{tab:corrections}): sets
 of Gordon~\cite{gordon}, of He, Chen and Ge~\cite{hcg} and, for the cyclic cases \literatureOpenList, of Feng,
@@ -132,10 +122,6 @@ with $\gcd(v,n) = 1$. For \openSearchExh{} of these the search is exhaustive (la
 Lean does not check these searches, so none of these cases counts as settled here. Johnson's dataset gives an answer
 for \openSearchExhJohnsonNone{} of them, each time that no set exists. Of the \unionOpen{} cases decided
 in no source we know, \unionOpenSearchExh{} have an exhaustive search of ours.
-
-Table~\ref{tab:state} in Appendix~\ref{app:tables} lists the public sources one by one, with the cases each decides
-and those for which it was the first public record; wherever one of them and our results both decide a case, they
-agree.
 
 \subsection{The cases not settled here}\label{sec:open}
 
