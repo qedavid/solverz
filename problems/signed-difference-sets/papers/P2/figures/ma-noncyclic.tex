@@ -22,7 +22,7 @@
   }
   \node[idx] at (-1.15,-.9) {$x_1$};
   \node[idx] at (.9,1.1) {$x_2$};
-  \node[font=\small] at (.9,-3.05) {(a) $D$ and the cosets of $\langle(1,1)\rangle$};
+  \node[font=\small,align=center,anchor=north] at (.9,-2.6) {(a) $D$ and the cosets\\of $\langle(1,1)\rangle$};
   % (b) D as a signed sum of four shifted subgroups
   \begin{scope}[shift={(4.2,-.9)}]
     \node[font=\small] at (-.1,0) {$D\;=$};
@@ -36,7 +36,8 @@
       \end{scope}
     }
     \foreach \t/\r/\c in \figMaCells \node[smon] at (1.75*\t+.65+.3*\c,.3-.3*\r) {};
-    \node[font=\small] at (3.25,-2.15) {(b) four cosets, one of each subgroup of order $3$};
+    % centred under the four grids (x from .65 to 1.75*3+.65+.6)
+    \node[font=\small,align=center,anchor=north] at (3.575,-1.7) {(b) four cosets, one of each\\subgroup of order $3$};
   \end{scope}
 \end{tikzpicture}
 \caption{The signed difference set $D$ with parameters $(9,8,-1)$ in $\mathbb{Z}_3^2$ of Example~\ref{ex:ma-noncyclic},
