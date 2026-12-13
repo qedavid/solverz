@@ -267,3 +267,9 @@ with the user's read, refuter, release.
   (R9) Printed sets: only those that prove or illustrate something (Section 7's counterexamples, Figure 3, Example
   10.1; Section 9's constructions by their construction); all 457 in the release. C.2 moves to the release in the next
   version.
+- Layout (the user, 2026-12-13, after the check of the rendered pages): L-a Figure 1 removed (it says little beyond
+  Table 5), with the sentence that mentions it. L-b Table 1 stays inside 1.2, caption above. L-c Figure 3's two
+  sub-labels on separate lines. L-d Tables 6 and 7 pinned to 10.4 and 10.5. L-e one pointer each in the text for
+  Tables 8 and 11. L-f nothing past the right margin: break points in 10.6's two formulas (no rewording), column
+  widths of Tables 13 and 16. L-g one caption style everywhere. Deferred to the very end, when the text is final (page
+  breaks move with every edit): tables cut across pages (Tables 4 and 10), the heading of Section 12 at a page bottom.
