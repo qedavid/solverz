@@ -19,3 +19,32 @@ Build: `python -I scratch/paper-build.py rework` from the problem folder, after 
 - `latexmkrc`: comment only (figures.py now also reads build/census.tex; it already ran after census.py).
 - `sections/introduction.tex`: "shows the open cases by group order, before and after" -> "shows these cases by group
   order" (the figure no longer shows a before).
+- Commit: ecb20669 (map: 9b7065d9).
+
+## R2 Conventions, one home
+
+- `sections/introduction.tex` 1.4: kept "Each criterion that settles a case is proved once in Lean, in general form",
+  then one sentence pointing to Section 2 (`sec:conventions`) and Section 11; the paragraph on others' formal
+  certificates unchanged. Deleted, each with its home:
+  - daggered criteria not formalized, settle no case -> Section 2 (already there);
+  - Baumert's method formalized for cyclic groups only -> 11.5 (already there; R6 leaves 11.5 unchanged);
+  - the library decides a case by a theorem about it or about a list -> 11.1 (already there);
+  - a finite computation's result is a certificate Lean checks -> 11.2 and B.1 (already there);
+  - programs untrusted -> 11.1 (already there);
+  - the restated conventions (numbered statements, Result) -> Section 2 (already there);
+  - "claims that rest on a computer search without a Lean certificate are named as such and settle no case": Section 2
+    did not say "settle no case" for computed claims -> MOVED: Section 2 now says "They are named as such where they are
+    made and settle no case."
+- `appendix.py` (and regenerated `sections/appendix.tex`): D's intro only says how to read the table. Deleted:
+  "Every statement ... that a case or a set rests on is a theorem of the library" (Section 2, 11.1); "A Result is
+  formalized as printed, or in the form of the Corollary after it" (Section 2; the intro keeps "the row of a Result says
+  in which form"); "A statement with a dagger is not formalized" (Section 2; keeps "the row ... says what the library
+  has of it"); "Every settled or verified case is a theorem ... or about a list ..., listed with the case in cases.tsv"
+  (11.1, 11.6 and the table's first row). "every set is in objects/" was found nowhere else -> MOVED to 11.6's list
+  (`sections/method.tex`: "the sets (\texttt{objects})"). The tag and namespace stay, with a pointer to 11.6.
+- `sections/census.tex` 10.6: "computed, not checked in Lean entry by entry: the criterion is formalized, and a program
+  checked its hypotheses" -> "computed (Section 2), not checked in Lean entry by entry: a program checked the hypotheses
+  of the formalized criterion". Same content, pointer added.
+- Left as they are: 11.1 (home of the trust statement; already points to Section 2); 11.5 (R6); B.3's definition of
+  exhaustive and of the labels (R7: B unchanged); the end matter "Use of AI" (the author's own words, kept in step with
+  the release README); C.1's "computed (Section 2)" (already a pointer); the "(not formalized)" marks at statements.

@@ -160,16 +160,9 @@ The \ourExists{} sets have \exTriples{} parameter sets; the sets come from searc
 
 \subsection{Formal verification}\label{sec:intro-lean}
 
-Each criterion that settles a case is proved once in Lean, in general form; the criteria marked with a dagger are
-not formalized and settle no case, and Baumert's method (Appendix~\ref{app:searches}) is formalized for cyclic groups
-only. The library proves that a case's group has a signed difference set with its parameters, or that it has none,
-by a theorem about the case, or about every case of a list that contains it (Section~\ref{sec:method-case}). For a case without a set the proof applies a criterion to the case; where the
-criterion needs a finite computation, the result of the computation is a certificate that Lean checks. The
-programs that search and write the certificates are not trusted. Section~\ref{sec:conventions} states the
-conventions: every numbered Theorem, Proposition, Lemma and Corollary is formalized, except those marked with a
-dagger; a Result is a known
-theorem, quoted with its source; and claims that rest on a computer search without a Lean certificate are named as
-such and settle no case.
+Each criterion that settles a case is proved once in Lean, in general form. Section~\ref{sec:conventions} states
+which statements are formalized and which claims are computed, and Section~\ref{sec:method} what Lean checks and what
+a reader has to trust.
 
 Formal certificates for cases of the table were given before: SAT proofs with DRAT certificates for groups of
 order up to $36$ by Masselot~\cite{masselot}, Lean proofs in the repository of 4ndrxxs~\cite{4ndrxxs} and in Johnson's

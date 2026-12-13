@@ -1,17 +1,14 @@
 \section{Index of Lean names}\label{app:lean}
 
-Every statement of this paper that a case or a set rests on is a theorem of the library in~\repo{} at the tag
-\texttt{\baselineTag}, namespace \lean{SignedDifferenceSets}. The table lists the Lean names of each numbered
-statement: first the theorems that state it as printed, then, after a semicolon, the tests and certificates that apply it to the
-cases. A row marked ``as a test'' formalizes a criterion whose hypothesis is a finite check as the soundness of that check
-(Section~\ref{sec:conventions}); a remark in brackets also names a hypothesis that the theorems have beyond the printed ones,
-and how it is discharged. A Result is formalized as printed, or in the form of the Corollary after it, as its row says. A
-statement with a dagger is not formalized; its row says what the library has of it. Names beginning with \lean{General.} are
-the general forms of the main theorems, in the namespace \lean{General}. For an Example the table gives the theorem of its
-case. The first row is the count of settled and verified cases in Section~\ref{sec:intro}, and the last rows are the two searches of
-Appendix~\ref{app:searches}; none of these is a numbered statement. Every settled or verified case
-is a theorem \lean{¬ HasSDS G k λ} or \lean{HasSDS G k λ}, or a theorem about a list of rows that contains the case, in a case
-file, listed with the case in \texttt{papers/P2/data/cases.tsv}; every set is in \texttt{objects/}.
+The table lists the Lean names of each numbered statement, in the namespace \lean{SignedDifferenceSets} of the library
+at the tag \texttt{\baselineTag} (Section~\ref{sec:availability}): first the theorems that state it as printed, then,
+after a semicolon, the tests and certificates that apply it to the cases. A row marked ``as a test'' is a criterion
+formalized as the soundness of its finite check (Section~\ref{sec:conventions}); a remark in brackets names a hypothesis
+that the theorems have beyond the printed ones, and how it is discharged. The row of a Result says in which form it is
+formalized, and the row of a statement with a dagger what the library has of it. Names beginning with \lean{General.}
+are the general forms of the main theorems, in the namespace \lean{General}. For an Example the table gives the theorem
+of its case. The first row is the count of settled and verified cases in Section~\ref{sec:intro}, and the last rows are
+the two searches of Appendix~\ref{app:searches}; none of these is a numbered statement.
 
 \begingroup\small
 \begin{longtable}{@{}p{0.16\textwidth}p{0.80\textwidth}@{}}
