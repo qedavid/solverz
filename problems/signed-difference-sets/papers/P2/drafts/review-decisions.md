@@ -260,3 +260,10 @@ with the user's read, refuter, release.
   (R5) 10.6: four paragraphs with headings, tables next to their text; content unchanged (no shortening).
   (R6) 11.5 unchanged. Next version: resolve limitations (the 12 unbuilt Lean files, (198,150,50), the cheap E cases,
   Proposition 8.5).
+  (R7) Appendix B stays whole; a short opening says what each part is for (B.1 part of the proofs, B.2 how the sets
+  were found, B.3 information on the cases not settled here, settles nothing).
+  (R8) Figure 1 (overview by group order, Introduction) and Table 5 (detail by kind of evidence, 10.4) both stay; the
+  repeated prose around them goes (R3).
+  (R9) Printed sets: only those that prove or illustrate something (Section 7's counterexamples, Figure 3, Example
+  10.1; Section 9's constructions by their construction); all 457 in the release. C.2 moves to the release in the next
+  version.

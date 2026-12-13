@@ -9,7 +9,9 @@ Decisions taken: `review-decisions.md`, last block.
 1. No reply to Gordon before Monday (the user, 2026-12-13).
 2. Small fixes: R156 F7.2 to F7.7 (wording), F8, F9 (Appendix D), the 7.4 lead-in (decision 1), R157 M6, X1
    (bibliography).
-3. Your read of the fresh PDF; your changes go in.
+3. Your read (done 2026-12-13): the rework R1 to R9 of `review-decisions.md` (Figure 1 from v2.0; one home for the
+   conventions, the state of the table, history and credits; 10.6 with headings; Appendix B's opening), then a
+   check of the reworked text and the PDF for your second look.
 4. Final state: tag `signed-difference-sets/P2-v1` set; `numbers.py`, `keycheck.py`, `method.py` and the
    Availability text name it; at it: root Lean build, size, key check, source and constant axiom scans; rebuild;
    status files (`_papers.md`, README, state, journal).
