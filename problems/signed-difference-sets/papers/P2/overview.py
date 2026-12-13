@@ -796,7 +796,7 @@ def reach_table_all(ours: list[dict], rows: list[dict], reach: dict[str, dict], 
     head = (r"Criterion & Hypothesis & \begin{tabular}[b]{@{}r@{}}Settled\\by proof\end{tabular} & "
             r"\begin{tabular}[b]{@{}r@{}}Excluded by\\its test\end{tabular} & "
             r"\begin{tabular}[b]{@{}r@{}}Excluded by\\no other\end{tabular} & Example\\")
-    cols = r"@{}p{0.23\textwidth}p{0.29\textwidth}rrrp{0.15\textwidth}@{}"
+    cols = r"@{}p{0.23\textwidth}p{0.28\textwidth}rrrp{0.15\textwidth}@{}"  # fits the text width at \scriptsize
     legend = (NO_TEST + r""": no test that runs on the whole table (a search, or a
 set). Excluded by no other: an upper bound where a test of another criterion did not finish. On the cases that have a
 set, """ + nums.fmt(unfinished_on_sets(rows)) + r""" runs of tests did not finish. Settled by proof: among the cases
