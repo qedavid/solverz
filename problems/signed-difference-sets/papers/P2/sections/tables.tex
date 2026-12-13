@@ -69,7 +69,7 @@ Table~\ref{tab:methods}, not from that theorem.
 
 \subsection{Other public sources}
 
-Table~\ref{tab:state} gives for each public source named in Section~\ref{sec:intro-table} the cases open in
+Table~\ref{tab:state} gives, for this paper and for each public source named in Section~\ref{sec:intro-table}, the cases open in
 version~2.0 that it decides, split as in Table~\ref{tab:tiers} into those settled here, those verified here (decided by
 published results or by Johnson's sets) and those not settled here, its evidence by kind (\emph{checked here}: by a
 program of ours; the formal proofs of other sources for the cases not settled here (Section~\ref{sec:state}) we
@@ -77,7 +77,7 @@ compiled in their authors' environments), and the cases settled here, and the se
 as we know, the first public record of the answer: the earliest public statement of the answer, where ours is the
 first state of our public repository that states it, in the table of cases or in a Lean theorem. The file
 \texttt{papers/P2/data/cases.tsv} names the first public record of each case, with its date; for our own records
-Section~\ref{sec:availability} also gives the commit. Wherever a source and our results both decide a case, they
+\texttt{papers/P2/zenodo/our-records.tsv} (Section~\ref{sec:availability}) also gives the commit. Wherever a source and our results both decide a case, they
 agree. Masselot's dataset covers the groups of order at most $36$, and the formal proofs of 4ndrxxs the cases with
 $p\mid v$, $p\,\|\,n$ and $n/p\le 30$. The ProofXiv notes, Johnson's dataset and his
 preprints~\cite{johnson-p3,johnson-135,johnson-p2b} were generated with AI tools, as their deposits state. Johnson
@@ -94,7 +94,7 @@ cases and sets settled here.}\label{tab:state}
 \toprule
 & & & & & & \multicolumn{2}{c@{}}{First record}\\\cmidrule(l){7-8}
 Source & Decides & \begin{tabular}[b]{@{}r@{}}Settled\\here\end{tabular} & \begin{tabular}[b]{@{}r@{}}Verified\\here\end{tabular}
-  & \begin{tabular}[b]{@{}r@{}}Not settled\\here\end{tabular} & Evidence & cases & sets\\
+  & \begin{tabular}[b]{@{}r@{}}Not settled\\here\end{tabular} & Evidence & Cases & Sets\\
 \midrule
 Masselot~\cite{masselot} & \masselotDecides & \masselotOverlap & \masselotVerified & \masselotNotSettled & \raggedright searches and SAT
   proofs (\masselotComputed) & \masselotFirst & \masselotSetsFirst\tabularnewline

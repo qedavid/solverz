@@ -24,10 +24,10 @@
   \foreach \i/\t/\o in \figOpenLabels {
     \edef\figTmp{\noexpand\node[openlabel] at (axis cs:\i,\t) {$\o$};}\figTmp
   }
-  \legend{not settled here, settled here, verified here}
+  \legend{not settled here (\stillOpen), settled here (\ourRows), verified here (\sieveElsewhere)}
 \end{axis}
 \end{tikzpicture}
-\caption{The \openAfterHeWu{} cases that version~2.0 of Gordon's table~\cite{gordon-db-0363d5b} lists as open, by group
+\caption{The \gordonVtwoOpen{} cases that version~2.0 of Gordon's table~\cite{gordon-db-0363d5b} lists as open, by group
 order $v$: settled here, verified here and not settled here. The number above each bar counts the cases of the bar that
 are decided in no source we know (Section~\ref{sec:state}).}
 \label{fig:open}

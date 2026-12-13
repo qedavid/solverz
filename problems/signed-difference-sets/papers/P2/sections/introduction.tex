@@ -1,11 +1,11 @@
 \section{Introduction}\label{sec:intro}
 
-Of the cases in the table of signed difference sets that Gordon maintains~\cite{gordon-db}, \openAfterHeWu{} are
-open in its version~2.0~\cite{gordon-db-0363d5b}. We settle \ourRows{} of them (\ourShare\%): we give a set in \ourExists{} of them
+Of the cases in the table of signed difference sets that Gordon maintains~\cite{gordon-db} (a case is a parameter set with one group;
+Section~\ref{sec:intro-table}), \gordonVtwoOpen{} are open in its version~2.0~\cite{gordon-db-0363d5b}. We settle \ourRows{} of them (\ourShare\%): we give a set in \ourExists{} of them
 and prove that the other \ourNone{} have none. We \emph{settle} a case when our own answer, our set or our proof
 that none exists, is a theorem that the proof assistant Lean~4~\cite{lean4,mathlib} has checked, in the library
-described in Section~\ref{sec:method}, and credit it to whoever stated the answer in public first; we \emph{verify} a
-case when Lean checks the set or the published result of another source, and credit the case to that source. A case
+described in Section~\ref{sec:method}; we credit a settled case to whoever stated its answer in public first
+(Table~\ref{tab:state}). We \emph{verify} a case when Lean checks the set or the published result of another source, and credit the case to that source. A case
 open in version~2.0 that we neither settle nor verify is \emph{not settled here}.
 
 \subsection{Signed difference sets and Gordon's table}\label{sec:intro-table}
@@ -151,8 +151,7 @@ a reader has to trust.
 Formal certificates for cases of the table were given before: SAT proofs with DRAT certificates for groups of
 order up to $36$ by Masselot~\cite{masselot}, Lean proofs in the repository of 4ndrxxs~\cite{4ndrxxs} and in Johnson's
 dataset~\cite{johnson-sds}, and formal proofs in the two ProofXiv notes~\cite{proofxiv-a,proofxiv-b}. What this
-paper adds is one library in which each criterion is proved once, in general, and applied to all the cases it
-settles.
+paper adds is one library that applies each criterion to all the cases it settles.
 
 \subsection{Organization}\label{sec:intro-outline}
 
