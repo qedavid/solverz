@@ -18,8 +18,7 @@ A case of the table (Section~\ref{sec:intro-table}) with parameters $(v,k,\lambd
 $m_1\mid\dots\mid m_r$ is the proposition \lean{HasSDS (ZMod m₁ × ⋯ × ZMod mᵣ) k lam}, where \lean{ZMod m} is
 Mathlib's $\mathbb{Z}_m$. The library decides the case when it proves this proposition or its negation by a theorem
 without hypotheses or by one about every row of a list (Section~\ref{sec:method-case}); the case is then settled
-here when the answer is ours, and verified here when it is another source's set or published result
-(Section~\ref{sec:intro}).
+or verified here (Section~\ref{sec:intro}).
 
 A statement counts as formalized only if the library builds with \texttt{lake build --wfail}, which turns every warning
 into an error; no proof contains \lean{sorry} or uses \lean{native\_decide}, which would add Lean's compiler to what

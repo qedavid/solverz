@@ -64,3 +64,15 @@ Build: `python -I scratch/paper-build.py rework` from the problem folder, after 
   set" means a signed difference set. Heading "The table and conventions" -> "The table and its versions" (its
   conventions now live in 1.1 and Section 2; label `sec:gordon-table` kept).
 - `sections/method.tex` 11.1: "A case of the table (Section 10.1)" -> (Section 1.1), the home of the definition.
+- Commit: 7d6b63d5.
+
+### R3b Settled / verified / not settled here, defined once (Introduction)
+
+- `sections/introduction.tex` head: the home. MOVED in from 10.1: "and credit it to whoever stated the answer in public
+  first" (settle) and the definition of "not settled here" (a case open in v2.0 that we neither settle nor verify),
+  which 1.1 had as "we neither settle nor verify them"; 1.1 now just says "are not settled here".
+- `sections/census.tex` 10.1: deleted its definitions of settle, verify and not settled here (all now in the
+  Introduction; the pointer "(Section 11)" there added nothing). 10.4: "as in Section 10.1" -> "as in Section 1".
+- `sections/method.tex` 11.1: "settled here when the answer is ours, and verified here when it is another source's set
+  or published result (Section 1)" -> "settled or verified here (Section 1)".
+- Left: C.4's column legend ("split as in Table 5 ...") and 11.5's "neither settled nor verified here" (R6).
