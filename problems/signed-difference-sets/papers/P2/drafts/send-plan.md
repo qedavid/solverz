@@ -6,7 +6,7 @@ set of order 4^t with lambda = 2 and Sylow 2-subgroup Z2 for t <= 149; none in L
 Decisions taken: `review-decisions.md`, last block.
 
 ## P2
-1. Optional: a short reply to Gordon now (paper next Monday, the note after it).
+1. No reply to Gordon before Monday (the user, 2026-12-13).
 2. Small fixes: R156 F7.2 to F7.7 (wording), F8, F9 (Appendix D), the 7.4 lead-in (decision 1), R157 M6, X1
    (bibliography).
 3. Your read of the fresh PDF; your changes go in.
@@ -19,7 +19,8 @@ Decisions taken: `review-decisions.md`, last block.
 7. The clean snapshot of the problem folder (no history, no third-party texts), tagged P2-v1, pushed with your go;
    Zenodo v1.1 published.
 8. The email to Gordon: P2-v1.pdf; one sentence on why the counts differ from 4 December (counted against his
-   version 2.0 and Johnson's newest data: 19,012 of 22,325, 457 sets, 924 open everywhere); the note will follow.
+   version 2.0 and Johnson's newest data: 19,012 of 22,325, 457 sets, 924 open everywhere); the note will follow;
+   a short apology for the delay (much going on at work; this is not the author's main work).
 
 ## Lander (overnight, agents; nothing here blocks P2)
 9. Record: the reviewed results (R114, R133 to R136) as claims in `../lander-lms`, the scripts they rest on as
