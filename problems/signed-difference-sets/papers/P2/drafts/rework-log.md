@@ -94,8 +94,8 @@ Build: `python -I scratch/paper-build.py rework` from the problem folder, after 
   commit of ours; cases.tsv has no commit column, 11.6's our-records.tsv has). Pointer to Table 16 kept, now naming
   cases and sets; "Where a statement ... we say so at the statement" kept.
 - `sections/census.tex` 10.2: closing paragraph deleted (\ourRows{}, \ourShare\%, \ourNone{}/\ourExists{}, the other
-  \sieveLeftConstructions{} = \sieveElsewhere{} + \stillOpen{}): all in the Introduction's headline, Table 5 and Figure
-  6's caption.
+  \sieveLeftConstructions{} = \sieveElsewhere{} + \stillOpen{}): all in the Introduction's headline, Table 5 and the sieve
+  figure's caption.
 - 10.3: the per-source first records of the sets (\oursSetsFirst{}, \johnsonSetsFirst{}, \proofxivASetsFirst{},
   \gokanakondaSetsFirst{}) -> pointer "Table 16 gives the first public record of these sets by source" (the new sets
   column carries every count).
@@ -110,6 +110,21 @@ Build: `python -I scratch/paper-build.py rework` from the problem folder, after 
   [johnson-method]. Table 16: a "sets" column from census.py's {stem}SetsFirst macros under a "First record" header
   (with "cases"); caption names the first records; \tabcolsep 4pt and the Evidence column narrowed to fit (no new
   overfull box; the one at "Gokanakonda [33]" was there before).
-- Left: the abstract (headline and first records); Figure 6 (sieve) caption; the statement-level credits ("first public
+- Left: the abstract (headline and first records); the sieve figure's caption; the statement-level credits ("first public
   in his dataset") at Johnson's results; 10.4's "Lean does not check these searches, so none of these cases counts as
   settled here" (a fact about these cases).
+- Commit: 28f00a86.
+
+## R4 The 532 E cases
+
+- No change in this version (they stay computed; Lean certificates for the cheap ones come in the next version).
+
+## R5 10.6 in four paragraphs
+
+- `sections/census.tex` 10.6: four `\paragraph` headings (Relative difference sets; Weighing matrices and difference
+  sets; A difference set of Lander's family; Divisible design graphs). The section's opening (difference sets and
+  weighing matrices are signed difference sets, the fold, CW(195,100)) stays before the first heading. No sentence
+  moved, shortened or reworded.
+- Floats: `\FloatBarrier` (package `placeins`, in TeX Live; added to `main.tex`) before 10.6, so Tables 7 and 8 of 10.5
+  cannot land inside 10.6, and at the end of 10.6, so Table 9 stays in it. Table 9 follows its paragraph on the same
+  page.

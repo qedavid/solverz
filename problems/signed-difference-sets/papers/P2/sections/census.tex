@@ -203,6 +203,7 @@ Appendix~\ref{app:opensearch}.}\label{tab:smallest}
 \input{build/tab-smallest-open}
 \end{table}
 
+\FloatBarrier
 \subsection{Gordon's other tables}\label{sec:beyond}\label{sec:dscw}
 
 Difference sets and group-developed weighing matrices are signed difference sets (Section~\ref{sec:beside}), and a
@@ -210,6 +211,8 @@ difference set in $\mathbb{Z}_2\times H$ folds to one with $\lambda = 0$ in $H$ 
 Sections~\ref{sec:family3}--\ref{sec:family7} that excludes the signed difference set excludes the object. For
 circulant weighing matrices, Theorem~\ref{thm:cw195} excludes $\mathrm{CW}(195,100)$, which is listed as open
 in~\cite[Table~10]{agz} and in Gordon's table of circulant weighing matrices~\cite{gordon-cw-db}.
+
+\paragraph{Relative difference sets.}
 Gordon's table of relative difference sets~\cite{gordon-rds-db} lists $(m,n,k,\lambda) = (469,n,208,92/n)$ for
 $n = 2,4,46,92$ as open. They do not exist, in any group: for $m$ odd and $n$ even, $k$ must be a square by the theorem
 of Bose and Connor~\cite{bose-connor}, \cite[Result~1.1.5(b)]{pott}, as these designs are regular
@@ -218,6 +221,7 @@ $\chi(R)^2 = k$~\cite[Prop.~2.4.2(a)]{pott}. And $208$ is not a square. The libr
 \lean{General.\allowbreak IsRDS.\allowbreak isSquare\_\allowbreak card\_\allowbreak of\_\allowbreak cyclic} and
 \lean{General.\allowbreak not\_\allowbreak isRDS\_\allowbreak 469}.
 
+\paragraph{Weighing matrices and difference sets.}
 We applied the criteria to the open entries of three tables: the group-developed weighing matrices on abelian groups
 of order below $100$ of Arasu and Hollon~\cite[Table~14]{arasu-hollon}, less those that Tan
 settles~\cite[Table~4]{tan}; Gordon's circulant weighing matrices; and Gordon's difference sets~\cite{gordon-ds-db}
@@ -249,6 +253,7 @@ Total & & \xt{all.both} & \xt{all.pyOnly} & \xt{all.rsOnly}\\
 \end{tabular}
 \end{table}
 
+\paragraph{A difference set of Lander's family.}
 Gordon's table of difference sets lists $(4606,1536,512)$, the case $t = 5$ of the second family of Leung, Ma and
 Schmidt~\cite[Thm.~1.3(ii)]{lms10}, as open in
 $G = \mathbb{Z}_7\times\mathbb{Z}_{658}\cong\mathbb{Z}_2\times\mathbb{Z}_7^2\times\mathbb{Z}_{47}$. Let $D$ be a
@@ -261,6 +266,7 @@ coefficient lies in $[0,\landerKernel]$. No vector with entries in $[0,\landerKe
 reaches both targets (Appendix~\ref{app:opensearch}). So no such difference set exists in $G$ (computed, not
 formalized; \texttt{census.py} in \texttt{papers/P2} and experiment \texttt{E23}).
 
+\paragraph{Divisible design graphs.}
 Panasenko and Shalaginov~\cite{panasenko-shalaginov} enumerated all proper connected divisible design graphs on at most $39$
 vertices except for three parameter sets; two of them are $(32,15,6,7,4,8)$, for which two graphs are known, both
 Cayley graphs of the non-abelian group $(\mathbb{Z}_4\times\mathbb{Z}_4)\rtimes\mathbb{Z}_2$~\cite{goryainov-shalaginov},
@@ -269,3 +275,4 @@ vertices~\cite{goryainov-shalaginov}, no Cayley graph has the latter parameters.
 search confirms the abelian case: no abelian group of order $32$ has a divisible difference set with parameters
 $(32,15,6,7)$ or $(32,17,8,9)$ relative to a subgroup of order $8$, so no divisible design graph with either parameter
 set is a Cayley graph of an abelian group (computed, not formalized; experiment \texttt{E36}).
+\FloatBarrier
