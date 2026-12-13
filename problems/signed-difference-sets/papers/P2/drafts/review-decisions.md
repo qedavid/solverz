@@ -245,3 +245,18 @@ with the user's read, refuter, release.
   and the approved PDF; never moved after sending; the p2-baseline-* tags stay internal. (4) Public as a clean snapshot
   (one commit, no history, no third-party texts) tagged P2-v1 and pushed, as data-v1.0. (5) Zenodo v1.0 is published;
   v1.1 (DOI 10.5281/zenodo.24943140) is built from P2-v1 and published at sending.
+- The user's read, 2026-12-13 (whole-paper repetition map in the session; points one by one):
+  (R1) Figure 1 from version 2.0: bars = the 22,325 cases open in v2.0 (settled here / verified here / not settled
+  here, the open-everywhere count above each bar); v1.2 and He and Wu only in 10.1's history.
+  (R2) Conventions, one home: the rules (dagger, Result, E/N, finite checks) in Section 2; the trust statement in
+  11.1; 1.4 keeps "each criterion proved once in Lean", a pointer to Sections 2 and 11 and the paragraph on others'
+  formal certificates; Appendix D's intro only how to read the table; 10.6 points to Section 2.
+  (R3) The state of the table, one home each: numbers and tiers in 10.4 (Table 5); history in 10.1; settled/verified
+  defined once in the Introduction; first-public credits in C.4 and Table 16 (with a sets column). The Introduction
+  keeps a short overview (headline, Figure 1, one sentence pointing to 10.4); 10.2's closing, the repeated credit
+  paragraphs of 10.3/10.4 and C.4's second source list go.
+  (R4) The 532 E cases stay computed, not settled; the cheap ones (about 300) get Lean certificates in the next
+  version and then count.
+  (R5) 10.6: four paragraphs with headings, tables next to their text; content unchanged (no shortening).
+  (R6) 11.5 unchanged. Next version: resolve limitations (the 12 unbuilt Lean files, (198,150,50), the cheap E cases,
+  Proposition 8.5).
