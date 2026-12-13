@@ -91,7 +91,7 @@ and Seidel~\cite[\S2, remark~(ii)]{dgs71} on matrices with zero diagonal (Propos
 verify these results formally, as we do Johnson's sets; for several of his sets his preprint~\cite{johnson-p2b} gives the
 construction (Appendix~\ref{app:tables}).
 
-\begin{table}[ht]\small
+\begin{table}[!ht]\small
 \caption{Cases open in version~2.0 of Gordon's table that published results decide.}\label{tab:corrections}
 \begin{tabular}{@{}p{0.52\textwidth}p{0.42\textwidth}@{}}
 \toprule
@@ -123,6 +123,7 @@ Lean does not check these searches, so none of these cases counts as settled her
 for \openSearchExhJohnsonNone{} of them, each time that no set exists. Of the \unionOpen{} cases decided
 in no source we know, \unionOpenSearchExh{} have an exhaustive search of ours.
 
+\FloatBarrier
 \subsection{The cases not settled here}\label{sec:open}
 
 The \stillOpen{} cases not settled here have \openTriples{} parameter sets and $v\le\openVmax$; \openNonCyclic{} are
@@ -154,7 +155,7 @@ In \openSamePrime{} of the cases not settled here $G$ is a $p$-group and $n$ is 
 criteria have no second prime to work with, and several of the constructions of Section~\ref{sec:family8}
 are of this kind; for these cases the question is rather one of construction.
 
-\begin{table}[ht]\small
+\begin{table}[!ht]\small
 \caption{The cases not settled here, by type. In the lower block $p$ is a prime dividing $\gcd(v,n)$.}\label{tab:opentypes}
 \begin{tabular}{@{}lrrrl@{}}
 \toprule
@@ -176,7 +177,7 @@ Type & Cases & Cyclic & Open & Smallest case\\
 \end{table}
 
 \paragraph{\texorpdfstring{An example: $(\wkV,\wkK,\wkLam)$ in $\wkGroup$.}{An example.}}\label{sec:open-worked}
-In this smallest case not settled here, $n = \wkN$ is prime, $e = \exp G = \wkExp$ and $\gcd(v,n) = 1$. Since $\wkN\equiv1\pmod{\wkExp}$,
+In this smallest case not settled here (Table~\ref{tab:smallest}), $n = \wkN$ is prime, $e = \exp G = \wkExp$ and $\gcd(v,n) = 1$. Since $\wkN\equiv1\pmod{\wkExp}$,
 $M(n,e)$ is trivial modulo $e$, and $\wkN$ is self-conjugate modulo no divisor $w>2$ of $e$. So Corollary~\ref{thm:turyn}, Lemma~\ref{prop:box} and Theorem~\ref{thm:rigid}, which need a self-conjugate prime, do
 not apply, nor does Corollary~\ref{thm:selfconjvalue}, which needs $n$ to be a square. No prime divides both $v$ and
 $n$, so Ma's lemma and the results built on such a prime do not apply; Theorem~\ref{thm:wilbrink} needs
