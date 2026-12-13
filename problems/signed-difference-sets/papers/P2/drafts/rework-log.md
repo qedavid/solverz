@@ -128,3 +128,15 @@ Build: `python -I scratch/paper-build.py rework` from the problem folder, after 
 - Floats: `\FloatBarrier` (package `placeins`, in TeX Live; added to `main.tex`) before 10.6, so Tables 7 and 8 of 10.5
   cannot land inside 10.6, and at the end of 10.6, so Table 9 stays in it. Table 9 follows its paragraph on the same
   page.
+- Commit: fac2242c.
+
+## R6 11.5
+
+- Unchanged (the R2 and R3 edits in `sections/method.tex` are in 11.1 and 11.6 only).
+
+## R7 Appendix B opening
+
+- `sections/searches.tex`: the one-sentence opening -> four lines saying what each part is for: B.1 decides cases for
+  the criteria, Lean checks the certificates, part of the proofs; B.2 how the sets were found, Lean checks each set; B.3
+  information on the cases not settled here, settles none. B.1 got the label `app:certsearch` for the reference. The
+  rest of B unchanged (including B.3's definitions of exhaustive and of the labels E and N).
