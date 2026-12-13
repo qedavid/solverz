@@ -1,46 +1,37 @@
-# P2: the plan to send (replaces plan.md's remaining steps; inventory of 2026-12-13)
+# The plan to Monday: P2 sent, the Lander note prepared (2026-12-13)
 
-Nothing changed since 2026-12-07 (no other session committed). The paper is done and builds clean (126 pages); what
-is left is your read, a few decisions, the tag, the release and the send.
+Gordon (email of 2026-12-09) looks forward to P2 and would like a note on the Lander results (no abelian difference
+set of order 4^t with lambda = 2 and Sylow 2-subgroup Z2 for t <= 149; none in Leung-Ma-Schmidt's family (ii) for
+3 <= t <= 84). Two lines: P2 (the researcher in this worktree) and Lander (agents, overnight, in `../lander-lms`).
+Decisions taken: `review-decisions.md`, last block.
 
-## A. Decisions (the user, one at a time)
-1. **Section 7.4:** our Theorem 7.10 and Remark 7.12 stayed full statements after Johnson's Theorem 7.13 (both have
-   Lean names, a table counts cases for 7.10). Accept, with a reworded lead-in (R156 F1)?
-2. **Problem 3's closing clause** (rested on an unreviewed sketch) stays dropped (R156 F5)?
-3. **The final tag:** decided: `signed-difference-sets/P2-v1` (state, checks and PDF; never moved).
-4. **Publishing the repository:** the paper cites github.com/qedavid/solverz at the tag, but this branch's history
-   holds third-party texts (state.md: "a public push needs a clean snapshot"). Push a clean snapshot with the tag
-   (like data-v1.0), or cite only Zenodo v1.1 for Gordon's copy.
-5. **Zenodo v1.0:** was it published? (v1.1 must follow it; the paper prints the v1.1 DOI 10.5281/zenodo.24943140.)
+## P2
+1. Optional: a short reply to Gordon now (paper next Monday, the note after it).
+2. Small fixes: R156 F7.2 to F7.7 (wording), F8, F9 (Appendix D), the 7.4 lead-in (decision 1), R157 M6, X1
+   (bibliography).
+3. Your read of the fresh PDF; your changes go in.
+4. Final state: tag `signed-difference-sets/P2-v1` set; `numbers.py`, `keycheck.py`, `method.py` and the
+   Availability text name it; at it: root Lean build, size, key check, source and constant axiom scans; rebuild;
+   status files (`_papers.md`, README, state, journal).
+5. Zenodo v1.1 from P2-v1 (your release session): counts 19,012 settled + 252 verified, Johnson v1.2, the AI paragraph
+   as in the paper, DOI 10.5281/zenodo.24943140.
+6. Your approval: `P2-v1.pdf` committed with the tag on that commit; never moved after.
+7. The clean snapshot of the problem folder (no history, no third-party texts), tagged P2-v1, pushed with your go;
+   Zenodo v1.1 published.
+8. The email to Gordon: P2-v1.pdf; one sentence on why the counts differ from 4 December (counted against his
+   version 2.0 and Johnson's newest data: 19,012 of 22,325, 457 sets, 924 open everywhere); the note will follow.
 
-## B. Small fixes for Gordon's copy (the researcher; clear, from R156/R157)
-6. Wording: "He and Wu settled" (settle is our term); "every numbered Theorem is formalized" adds "without a dagger";
-   "first public record ... that we know" tidied; 1.1 points to Table 5, not Table 16; "Where such a proof ends";
-   "also called a channel" (R156 F7.2 to F7.7).
-7. Appendix D: the 7.4 rows in order; its opening mentions the 252 verified cases and `cases.tsv` (R156 F8, F9).
-8. 7.4's lead-in (after decision 1).
-9. Bibliography: Bose-Connor DOI, Baumert's chapter if checkable (R157 M6, X1).
+## Lander (overnight, agents; nothing here blocks P2)
+9. Record: the reviewed results (R114, R133 to R136) as claims in `../lander-lms`, the scripts they rest on as
+   validated experiments; `instances.csv` filled from the round-2 table.
+10. Check: a refuter on the reduction (Leung-Ma-Schmidt Thm 1.3 to one family after complementing), on the unreviewed
+    round COMPUTE2, and an audit of the Lean goal `LanderLms.Goal`; you approve the statement.
+11. Lean: first a feasibility plan (which criteria, how big the certificates are for t up to 149 and 84), then the
+    criteria and the cases, smallest t first; every case a theorem, `lake build --wfail`, standard axioms only.
+12. After P2 is sent: the note (problem, reduction, method, ranges, what Lean checks, credits), its own audit, your
+    approval, to Gordon.
 
-## C. Your read
-10. Read `P2-baseline8.pdf` (a fresh copy and reading guide after step 9); your changes go in.
-
-## D. Final tag and checks (the researcher)
-11. Tag the final commit (decision 3); point `numbers.py`, `keycheck.py`, `method.py` to it.
-12. At the tag: root Lean build, `size.py`, `keycheck.py` (json ref and commit agree), source and constant axiom
-    scans; commit the outputs, the tag on that commit; rebuild the paper; the tag never moves after sending.
-13. Status files current: `_papers.md`, README, state.md, journal.md, plan.md.
-
-## E. Release v1.1 (your Zenodo session, from the final tag)
-14. `zenodo/release.py`: BASE_TAG the final tag, DOI 24943140, counts 19,012 settled + 252 verified, Johnson v1.2,
-    the AI paragraph as in `sections/ai.tex`, `methods.tsv` row names as in the paper.
-15. Build, check, publish v1.1 (and v1.0 first if it never was).
-
-## F. Approval and send
-16. Your approval: `P2-v1.pdf` committed, tag `signed-difference-sets/P2-v1`, `_papers.md` approved and shared.
-17. The push (your go, per decision 4); the merge into main (your go).
-18. The email to Gordon with P2-v1.pdf.
-
-## G. Next version (not before sending)
-Trim to about 100 pages and C.2 to the release; the count of cases that need the new criteria (R155 U1); the
-journal route (split, Theorem 4.12 reframed, EJC's AI policy, R158 M3 to M5); Lean: (4606,3070,2046), Proposition 8.5
-(Z7 x Z49), Lehmer, Klein3Rows' ten cases, E40, Johnson's Theorem A; the 27 sources (PDS reach sentence); Lander.
+## Next version of P2 (not before sending)
+Trim to about 100 pages and C.2 to the release; the count of cases that need the new criteria (R155 U1); the journal
+route (split, Theorem 4.12 reframed, EJC's AI policy, R158 M3 to M5); Lean: (4606,3070,2046), Proposition 8.5
+(Z7 x Z49), Lehmer, Klein3Rows' ten cases, E40, Johnson's Theorem A; the 27 sources (PDS reach sentence).
