@@ -140,3 +140,19 @@ Build: `python -I scratch/paper-build.py rework` from the problem folder, after 
   the criteria, Lean checks the certificates, part of the proofs; B.2 how the sets were found, Lean checks each set; B.3
   information on the cases not settled here, settles none. B.1 got the label `app:certsearch` for the reference. The
   rest of B unchanged (including B.3's definitions of exhaustive and of the labels E and N).
+- Commit: e9dd6239.
+
+## R8 Figure 1 and Table 5
+
+- Both stay; the prose that repeated their numbers went in R3 (1.1's state paragraph, 10.2's closing, the figure's old
+  caption). What remains of those counts in prose: the Introduction's headline, the abstract, 10.4's own text (Table 6,
+  the open cases' parameter sets, our searches), 10.5's opening and 11.6's count of verified cases with a Lean theorem.
+
+## R9 Printed sets
+
+- No change (C.2 stays in this version).
+
+## End state
+
+- Last build: exit 0, errors 0, undefined 0, 126 pages (125 before R7's opening; 126 at the start).
+- Nothing left undone from R1 to R9. Not touched: `lean/`, `papers/P2/zenodo/`, numbered statements, printed sets.
