@@ -40,32 +40,7 @@ Most of the nonexistence results are the classical theory of difference sets and
 for signed difference sets. One principle decides most of these questions. It is a guide to the proofs and not a
 theorem; each result it leads to is proved in its place.
 
-A proof about a difference set $D$ uses three kinds of facts:
-\begin{enumerate}
-\item the equation $DD^{(-1)} = n+\lambda G$, that is, $|\chi(D)|^2 = n$ for every character $\chi\neq\chi_0$;
-\item the integrality of the coefficients of $D$ and of its contractions to quotients of $G$;
-\item that $D$ is a set, so that $D\ge0$, $\chi_0(D) = k$, and the coset sums on a quotient with fibres of size $c$
-  lie in $[0,c]$.
-\end{enumerate}
-A signed difference set has (1) and (2) unchanged. Of (3) it keeps a weaker form: the coset sums lie in $[-c,c]$, and $\chi_0(D)$ is the coefficient sum $s$, which the
-parameters determine only through $s^2 = n+\lambda v$.
-
-So a proof that uses only character values and integrality holds for signed difference sets word for word. For
-$\lambda = 0$ this is how the theory of circulant and group invariant weighing matrices was built from that of
-difference sets~\cite{arasu-seberry,agz,tan}; here it is carried out for every $\lambda$. Where
-such a proof ends with a bound on coset sums, $2c$ takes the place of $c$: two coset sums that are congruent modulo $m$ are
-equal once $m>2c$, where a difference set needs $m>c$. A step that uses $D\ge0$ does not carry over. Such a step
-ends the proofs of the First and Second Multiplier Theorems, and their analogues for signed difference sets do not
-hold. Nonnegativity is left only for the elements $G-D$ and $G+D$, which have coefficients in $\{0,1,2\}$ and
-satisfy
-\[
-  (G\mp D)(G\mp D)^{(-1)} = n+\mu'G,\qquad \mu' = v\mp2s+\lambda ,
-\]
-see~\eqref{eq:complement}. A step that needs a divisor $n_1>\lambda$ of $n$ for a difference set therefore needs
-$n_1>\mu'$ here, and $\mu'$ is small only when most coefficients of $D$ have the same sign.
-Table~\ref{tab:carryover} lists the classical results by what becomes of them.
-
-\begin{table}[!ht]\small
+\begin{table}[!t]\small
 \centering
 \caption{The classical theory for signed difference sets, and what is added here.}\label{tab:carryover}
 \begin{tabular}{@{}p{0.76\textwidth}l@{}}
@@ -107,6 +82,32 @@ Signed combinations of relative difference sets; a skew Hadamard difference set 
 \bottomrule
 \end{tabular}
 \end{table}
+
+\needspace{4\baselineskip}
+A proof about a difference set $D$ uses three kinds of facts:
+\begin{enumerate}
+\item the equation $DD^{(-1)} = n+\lambda G$, that is, $|\chi(D)|^2 = n$ for every character $\chi\neq\chi_0$;
+\item the integrality of the coefficients of $D$ and of its contractions to quotients of $G$;
+\item that $D$ is a set, so that $D\ge0$, $\chi_0(D) = k$, and the coset sums on a quotient with fibres of size $c$
+  lie in $[0,c]$.
+\end{enumerate}
+A signed difference set has (1) and (2) unchanged. Of (3) it keeps a weaker form: the coset sums lie in $[-c,c]$, and $\chi_0(D)$ is the coefficient sum $s$, which the
+parameters determine only through $s^2 = n+\lambda v$.
+
+So a proof that uses only character values and integrality holds for signed difference sets word for word. For
+$\lambda = 0$ this is how the theory of circulant and group invariant weighing matrices was built from that of
+difference sets~\cite{arasu-seberry,agz,tan}; here it is carried out for every $\lambda$. Where
+such a proof ends with a bound on coset sums, $2c$ takes the place of $c$: two coset sums that are congruent modulo $m$ are
+equal once $m>2c$, where a difference set needs $m>c$. A step that uses $D\ge0$ does not carry over. Such a step
+ends the proofs of the First and Second Multiplier Theorems, and their analogues for signed difference sets do not
+hold. Nonnegativity is left only for the elements $G-D$ and $G+D$, which have coefficients in $\{0,1,2\}$ and
+satisfy
+\[
+  (G\mp D)(G\mp D)^{(-1)} = n+\mu'G,\qquad \mu' = v\mp2s+\lambda ,
+\]
+see~\eqref{eq:complement}. A step that needs a divisor $n_1>\lambda$ of $n$ for a difference set therefore needs
+$n_1>\mu'$ here, and $\mu'$ is small only when most coefficients of $D$ have the same sign.
+Table~\ref{tab:carryover} lists the classical results by what becomes of them.
 
 \subsection{New results}\label{sec:intro-new}
 
