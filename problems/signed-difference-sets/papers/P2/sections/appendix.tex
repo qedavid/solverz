@@ -8,10 +8,10 @@ cases. A row marked ``as a test'' formalizes a criterion whose hypothesis is a f
 and how it is discharged. A Result is formalized as printed, or in the form of the Corollary after it, as its row says. A
 statement with a dagger is not formalized; its row says what the library has of it. Names beginning with \lean{General.} are
 the general forms of the main theorems, in the namespace \lean{General}. For an Example the table gives the theorem of its
-case. The first row is the count of settled cases in Section~\ref{sec:intro}, and the last rows are the two searches of
-Appendix~\ref{app:searches}; none of these is a numbered statement. Every settled case
+case. The first row is the count of settled and verified cases in Section~\ref{sec:intro}, and the last rows are the two searches of
+Appendix~\ref{app:searches}; none of these is a numbered statement. Every settled or verified case
 is a theorem \lean{¬ HasSDS G k λ} or \lean{HasSDS G k λ}, or a theorem about a list of rows that contains the case, in a case
-file, listed with the case in the repository's table \texttt{instances.csv}; every set is in \texttt{objects/}.
+file, listed with the case in \texttt{papers/P2/data/cases.tsv}; every set is in \texttt{objects/}.
 
 \begingroup\small
 \begin{longtable}{@{}p{0.16\textwidth}p{0.80\textwidth}@{}}
@@ -19,7 +19,7 @@ file, listed with the case in the repository's table \texttt{instances.csv}; eve
 Statement & Lean\\
 \midrule
 \endhead
-{\raggedright The settled cases (Section~\ref{sec:intro})\par} & one theorem for each case: the column \texttt{lean} of \texttt{instances.csv} and of \texttt{papers/P2/data/cases.tsv}\\
+{\raggedright The settled and verified cases (Section~\ref{sec:intro})\par} & one theorem for each case: the column \texttt{lean} of \texttt{papers/P2/data/cases.tsv}, and of \texttt{instances.csv} for the cases settled here\\
 Result~\ref{lem:square} & \lean{IsSDS.\allowbreak sum\_\allowbreak sq}\\
 Result~\ref{lem:translate} & \lean{IsSDS.\allowbreak translate}, \lean{IsSDS.\allowbreak neg}\\
 Result~\ref{lem:contraction} & \lean{abs\_\allowbreak contract\_\allowbreak le}, \lean{card\_\allowbreak fibre\_\allowbreak eq}, \lean{sum\_\allowbreak fibre}, \lean{IsSDS.\allowbreak contract\_\allowbreak sq}, \lean{IsSDS.\allowbreak contract\_\allowbreak autocorr}, \lean{IsSDS.\allowbreak sum\_\allowbreak abs\_\allowbreak contract\_\allowbreak le}, \lean{IsSDS.\allowbreak sum\_\allowbreak abs\_\allowbreak contract\_\allowbreak parity}\\
@@ -88,10 +88,10 @@ Prop.~\ref{ex:multconj} & \lean{Answer.\allowbreak N11602.\allowbreak isSDS}, \l
 Prop.~\ref{ex:johnsen} & \lean{Multipliers.\allowbreak Johnsen.\allowbreak N170.\allowbreak counterexample}, \lean{Multipliers.\allowbreak Johnsen.\allowbreak N170.\allowbreak hypotheses}, \lean{Multipliers.\allowbreak Johnsen.\allowbreak N672.\allowbreak counterexample}, \lean{Multipliers.\allowbreak Johnsen.\allowbreak N672.\allowbreak hypotheses}\\
 Prop.~\ref{prop:johnsensigned} & \lean{IsSDS.\allowbreak dvd\_\allowbreak card\_\allowbreak mul\_\allowbreak sub\_\allowbreak sum}, \lean{IsSDS.\allowbreak dvd\_\allowbreak card\_\allowbreak and\_\allowbreak dvd\_\allowbreak sum}\\
 Lemma~\ref{lem:pointmass} & \lean{General.\allowbreak pointmass}, \lean{General.\allowbreak exists\_\allowbreak multiplier\_\allowbreak of\_\allowbreak dvd\_\allowbreak W}; \lean{FixedFibre.\allowbreak G2Cert.\allowbreak not\_\allowbreak hasSDS}; \lean{RM.\allowbreak not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak rmRow}\\
-Thm.~\ref{thm:defectmult} & \lean{General.\allowbreak exists\_\allowbreak fixed\_\allowbreak of\_\allowbreak defect}, \lean{IsSDS.\allowbreak exists\_\allowbreak fixed\_\allowbreak of\_\allowbreak defect}; \lean{FixedFibre.\allowbreak G2Cert.\allowbreak not\_\allowbreak hasSDS}\\
 Thm.~\ref{thm:ramified} & \lean{General.\allowbreak exists\_\allowbreak fixed\_\allowbreak of\_\allowbreak ramified\_\allowbreak one}, \lean{RM.\allowbreak pow\_\allowbreak dvd\_\allowbreak cross\_\allowbreak ram}, \lean{General.\allowbreak pointmass}; \lean{RM.\allowbreak not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak rmRow}\\
-Rem.~\ref{rem:ramified} & \lean{General.\allowbreak pow\_\allowbreak mul\_\allowbreak pow\_\allowbreak dvd\_\allowbreak cross\_\allowbreak ram}, \lean{General.\allowbreak exists\_\allowbreak fixed\_\allowbreak of\_\allowbreak ramified}\\
 Thm.~\ref{thm:johnsonA} & \lean{JohnsonA.\allowbreak IsSDS.\allowbreak exists\_\allowbreak fixed\_\allowbreak of\_\allowbreak johnsonM}, \lean{JohnsonA.\allowbreak neg\_\allowbreak beta\_\allowbreak le}, \lean{JohnsonA.\allowbreak johnsonM\_\allowbreak dvd\_\allowbreak W}; \lean{JohnsonARows.\allowbreak n31416\_\allowbreak not\_\allowbreak hasSDS}\\
+Thm.~\ref{thm:defectmult} & \lean{General.\allowbreak exists\_\allowbreak fixed\_\allowbreak of\_\allowbreak defect}, \lean{IsSDS.\allowbreak exists\_\allowbreak fixed\_\allowbreak of\_\allowbreak defect}; \lean{FixedFibre.\allowbreak G2Cert.\allowbreak not\_\allowbreak hasSDS}\\
+Rem.~\ref{rem:ramified} & \lean{General.\allowbreak pow\_\allowbreak mul\_\allowbreak pow\_\allowbreak dvd\_\allowbreak cross\_\allowbreak ram}, \lean{General.\allowbreak exists\_\allowbreak fixed\_\allowbreak of\_\allowbreak ramified}\\
 Prop.~\ref{prop:ruleq} & \lean{RuleQ.\allowbreak mul\_\allowbreak le\_\allowbreak unforced}; \lean{RuleQ.\allowbreak not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak qRow}\\
 Prop.~\ref{prop:forced} & \lean{IndexQ.\allowbreak two\_\allowbreak mul\_\allowbreak le\_\allowbreak forced}, \lean{IndexQ.\allowbreak two\_\allowbreak mul\_\allowbreak le\_\allowbreak forced\_\allowbreak minus}; \lean{IndexQ.\allowbreak not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak forcedRow}, \lean{IndexQ.\allowbreak not\_\allowbreak hasSDS\_\allowbreak of\_\allowbreak forcedSignRow}\\
 Ex.~\ref{ex:forced} & \lean{IndexQSignRows.\allowbreak n63314\_\allowbreak not\_\allowbreak hasSDS}\\

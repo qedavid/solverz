@@ -194,9 +194,9 @@ CLOSER = {
     "ex:forced": ["IndexQSignRows.n63314_not_hasSDS"],
 }
 # the first row: the count of settled cases in the Introduction's prose (no numbered statement since 2026-12-05)
-CASES_ROW = (r"The settled cases (Section~\ref{sec:intro})",
-             r"one theorem for each case: the column \texttt{lean} of \texttt{instances.csv} and of "
-             r"\texttt{papers/P2/data/cases.tsv}")
+CASES_ROW = (r"The settled and verified cases (Section~\ref{sec:intro})",
+             r"one theorem for each case: the column \texttt{lean} of \texttt{papers/P2/data/cases.tsv}, and of "
+             r"\texttt{instances.csv} for the cases settled here")
 # label -> the text of a row that has no single Lean name
 NOTE = {
     # a Result as published: formalized in the form of the Corollary after it (Section 11.1)
@@ -438,10 +438,10 @@ cases. A row marked ``as a test'' formalizes a criterion whose hypothesis is a f
 and how it is discharged. A Result is formalized as printed, or in the form of the Corollary after it, as its row says. A
 statement with a dagger is not formalized; its row says what the library has of it. Names beginning with \lean{General.} are
 the general forms of the main theorems, in the namespace \lean{General}. For an Example the table gives the theorem of its
-case. The first row is the count of settled cases in Section~\ref{sec:intro}, and the last rows are the two searches of
-Appendix~\ref{app:searches}; none of these is a numbered statement. Every settled case
+case. The first row is the count of settled and verified cases in Section~\ref{sec:intro}, and the last rows are the two searches of
+Appendix~\ref{app:searches}; none of these is a numbered statement. Every settled or verified case
 is a theorem \lean{¬ HasSDS G k λ} or \lean{HasSDS G k λ}, or a theorem about a list of rows that contains the case, in a case
-file, listed with the case in the repository's table \texttt{instances.csv}; every set is in \texttt{objects/}.
+file, listed with the case in \texttt{papers/P2/data/cases.tsv}; every set is in \texttt{objects/}.
 
 \begingroup\small
 \begin{longtable}{@{}p{0.16\textwidth}p{0.80\textwidth}@{}}

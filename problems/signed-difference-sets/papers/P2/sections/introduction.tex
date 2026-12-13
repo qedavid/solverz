@@ -6,7 +6,7 @@ and prove that the other \ourNone{} have none. We \emph{settle} a case when our 
 that none exists, is a theorem that the proof assistant Lean~4~\cite{lean4,mathlib} has checked, in the library
 described in Section~\ref{sec:method}; we \emph{verify} a case when Lean checks the set or the published result of
 another source, and credit the case to that source. For \oursFirst{} of the cases we settle, and for
-\oursSetsFirst{} of the \ourExists{} sets, ours is the first public record of the answer that we know. For the
+\oursSetsFirst{} of the \ourExists{} sets, ours is, as far as we know, the first public record of the answer. For the
 other \othersFirst{} cases, \exFirstOthers{} of them with a set, an earlier public record is in one of the sources
 named at the end of Section~\ref{sec:intro-table}.
 
@@ -23,7 +23,7 @@ circulant weighing matrices, which have $\lambda = 0$ and $G$ cyclic. For cyclic
 sequences with two-level autocorrelation~\cite{hrs}; constructions are in~\cite{gordon,hcg}. Gordon's table records, for each
 parameter set in its range and each abelian group of order $v$, whether a signed difference set exists, does not
 exist, or is not known; we call a parameter set with one group a \emph{case}. Version~1.2 of the table lists
-\sourceOpen{} of its \tableRows{} cases as open. He and Wu~\cite{he-wu} settled \heWuSettled{} of them by four
+\sourceOpen{} of its \tableRows{} cases as open. He and Wu~\cite{he-wu} decided \heWuSettled{} of them by four
 nonexistence criteria and by constructions, and our work started from the \openSnapshot{} they leave open.
 Version~2.0, against which we count, decides \gordonVtwoDecidedAfterHeWu{} of these, \gordonSettledVtwo{} of which
 we settle as well (\gordonDecidedOursFirst{} of them first public in our repository;
@@ -31,7 +31,7 @@ Section~\ref{sec:gordon-table}), and lists the other \openAfterHeWu{} as open.
 
 Figure~\ref{fig:open} shows the open cases by group order, before and after. Of the cases we do not settle,
 \sieveElsewhere{} are decided elsewhere, \correctionsOpen{} by published results and \johnsonCertified{} by sets of
-Johnson's dataset~\cite{johnson-sds}, and we verify all of them (Table~\ref{tab:state}). The other \stillOpen{} cases
+Johnson's dataset~\cite{johnson-sds}, and we verify all of them (Table~\ref{tab:tiers}). The other \stillOpen{} cases
 are \emph{not settled here}: we neither settle nor verify them. Other public sources claim an answer for most of
 them, and \unionOpen{} are decided in no source we know. Section~\ref{sec:state} gives the state of the table, by
 the kind of evidence that decides each case.
@@ -40,13 +40,13 @@ Besides the literature and the table itself, the public sources that decide case
 Masselot~\cite{masselot} and Johnson~\cite{johnson-sds}, the
 preprints of Gokanakonda~\cite{gokanakonda} and Johnson~\cite{johnson-method,johnson-p3,johnson-135,johnson-p2b},
 two ProofXiv notes~\cite{proofxiv-a,proofxiv-b} and the repository of 4ndrxxs~\cite{4ndrxxs}.
-The first public record that we know is Johnson's dataset for \johnsonFirst{} of the cases we settle and for
+As far as we know, the first public record is Johnson's dataset for \johnsonFirst{} of the cases we settle and for
 \johnsonSetsFirst{} of the \ourExists{} sets, Gokanakonda's preprint for \gokanakondaFirst{} cases and \gokanakondaSetsFirst{}
 sets, and the ProofXiv note~\cite{proofxiv-a} for \proofxivAFirst{} cases and \proofxivASetsFirst{} sets; for the
 remaining cases it is the repository of 4ndrxxs (\fourndrxxsFirst), Masselot's dataset (\masselotFirst) or the other
 ProofXiv note~\cite{proofxiv-b} (\proofxivBFirst).
-Table~\ref{tab:state} in Appendix~\ref{app:tables} counts, for each source, the cases settled here for which it is
-the first public record that we know; the data file gives the source for each case, and for our own records the date
+Table~\ref{tab:state} in Appendix~\ref{app:tables} counts, for each source, the cases settled here for which, as far as
+we know, it is the first public record; the data file gives the source for each case, and for our own records the date
 and commit of the first state of the repository that names the answer (Section~\ref{sec:availability}). Where a
 statement of this paper is also in one of them, or is contained in a result there, we say so at the statement.
 
@@ -68,7 +68,7 @@ parameters determine only through $s^2 = n+\lambda v$.
 So a proof that uses only character values and integrality holds for signed difference sets word for word. For
 $\lambda = 0$ this is how the theory of circulant and group invariant weighing matrices was built from that of
 difference sets~\cite{arasu-seberry,agz,tan}; here it is carried out for every $\lambda$. Where
-it ends with a bound on coset sums, $2c$ takes the place of $c$: two coset sums that are congruent modulo $m$ are
+such a proof ends with a bound on coset sums, $2c$ takes the place of $c$: two coset sums that are congruent modulo $m$ are
 equal once $m>2c$, where a difference set needs $m>c$. A step that uses $D\ge0$ does not carry over. Such a step
 ends the proofs of the First and Second Multiplier Theorems, and their analogues for signed difference sets do not
 hold. Nonnegativity is left only for the elements $G-D$ and $G+D$, which have coefficients in $\{0,1,2\}$ and
