@@ -1,8 +1,8 @@
 # Final review of paper P2: instructions for Adrian's Claude
 
 Thank you for helping. This file is an order for five independent reviews of one paper. Each review is one lane:
-run each lane as its own agent (or its own session), so that no lane sees another's findings. Use the strongest
-model you have at high effort. The reviews only report; nobody edits the paper.
+run each lane as its own agent (or its own session), so that no lane sees another's findings. Use Opus
+at high effort. The reviews only report; nobody edits the paper.
 
 ## The paper
 
