@@ -239,3 +239,9 @@ with the user's read, refuter, release.
   argument (coefficients in [0,14]) instead of the 4,240-candidate search; the Lean theorem goes on the later list.
   (8) C.5 into Section 10.6 "Gordon's other tables": tonight. (9) The 13 "found independently" credit lines become
   "also in [x]"; Section 1.1 says once that our results were obtained independently.
+- Send plan, decisions of 2026-12-13 (the user): (1) Section 7.4 as the fixer left it (Johnson's Theorem 7.13 first,
+  7.10 and 7.12 as its special cases, kept for their Lean names and counts), the lead-in reworded. (2) Problem 3's
+  closing clause stays dropped. (3) One final tag `signed-difference-sets/P2-v1`: the state behind the paper, its checks
+  and the approved PDF; never moved after sending; the p2-baseline-* tags stay internal. (4) Public as a clean snapshot
+  (one commit, no history, no third-party texts) tagged P2-v1 and pushed, as data-v1.0. (5) Zenodo v1.0 is published;
+  v1.1 (DOI 10.5281/zenodo.24943140) is built from P2-v1 and published at sending.

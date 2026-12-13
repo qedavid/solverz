@@ -7,7 +7,7 @@ is left is your read, a few decisions, the tag, the release and the send.
 1. **Section 7.4:** our Theorem 7.10 and Remark 7.12 stayed full statements after Johnson's Theorem 7.13 (both have
    Lean names, a table counts cases for 7.10). Accept, with a reworded lead-in (R156 F1)?
 2. **Problem 3's closing clause** (rested on an unreviewed sketch) stays dropped (R156 F5)?
-3. **The final tag:** a new tag `p2-baseline-9` at the final commit (recommended: 8 was already moved twice), or move 8.
+3. **The final tag:** decided: `signed-difference-sets/P2-v1` (state, checks and PDF; never moved).
 4. **Publishing the repository:** the paper cites github.com/qedavid/solverz at the tag, but this branch's history
    holds third-party texts (state.md: "a public push needs a clean snapshot"). Push a clean snapshot with the tag
    (like data-v1.0), or cite only Zenodo v1.1 for Gordon's copy.
