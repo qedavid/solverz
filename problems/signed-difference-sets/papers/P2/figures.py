@@ -1,8 +1,8 @@
-"""Writes the data of the figures in figures/: build/fig-open.dat (the open cases by v, before and after), build/fig-sieve.dat
-(the census by family) and build/figures.tex (macros), from instances.csv, the Lean sources and objects/ at numbers.py's
-baseline tag with numbers.py's definitions, and from build/sieve.tex. latexmk runs it after numbers.py and sieve.py; it
-checks its totals against build/numbers.tex and every set it draws against its definition, so the figures agree with the
-text."""
+"""Writes the data of the figures in figures/: build/fig-open.dat (the cases open in version 2.0 by v, by what this paper
+does with them), build/fig-sieve.dat (the census by family) and build/figures.tex (macros), from instances.csv, the Lean
+sources and objects/ at numbers.py's baseline tag with numbers.py's definitions, and from build/sieve.tex and
+build/census.tex. latexmk runs it after numbers.py, sieve.py and census.py; it checks its totals against their macros and
+every set it draws against its definition, so the figures agree with the text."""
 import csv
 import importlib.util
 import io
@@ -21,26 +21,21 @@ _spec.loader.exec_module(sv)
 
 BANDS = [(0, 100), (100, 200), (200, 300), (300, 400), (400, 500)]  # as numbers.py's openBand A-E (Section 7's table)
 BAND_MACROS = ["openBandA", "openBandB", "openBandC", "openBandD", "openBandE"]
+UNION_BAND_MACROS = ["unionOpenBandA", "unionOpenBandB", "unionOpenBandC", "unionOpenBandD", "unionOpenBandE"]  # census.py
+OPEN_YMAX_STEP = 1000  # Figure 1's y-axis ends at the next multiple of this above the highest bar plus its label
+OPEN_YMAX_ROOM = 500
 BAND_LABELS = ["$<100$", "$100$--$199$", "$200$--$299$", "$300$--$399$", "$400$--$499$"]
 KEY = re.compile(r"SDS\((\d+),")
 
 
 class Fate:
-    """What became of a case listed as open in Gordon's table (numbers.py's split of `opened`)."""
-    HE_WU = "heWu"    # settled by He and Wu (heWuSettled)
-    OURS = "ours"     # settled here (ourRows: numbers.split)
-    OTHER = "other"   # decided in version 2.0 (also where we settle it), by published results or by Johnson's sets
-    OPEN = "open"     # still open (stillOpen)
+    """What this paper does with a case open in version 2.0 (numbers.split's parts)."""
+    OURS = "ours"          # settled here (ourRows)
+    VERIFIED = "verified"  # verified here: published results or Johnson's sets (sieveElsewhere)
+    OPEN = "open"          # not settled here (stillOpen)
 
 
-COLUMNS = [Fate.OPEN, Fate.OURS, Fate.OTHER, Fate.HE_WU]  # stacking order, bottom to top
-
-
-@dataclass(frozen=True)
-class SplitIds:
-    """The ids of numbers.split's parts that fate() needs."""
-    ours_ids: set[str]
-    open_ids: set[str]
+COLUMNS = [Fate.OPEN, Fate.OURS, Fate.VERIFIED]  # stacking order, bottom to top
 
 # Figure of the contraction (Section 2): a real signed difference set on Z_6, contracted to Z_3 by x -> x mod 3.
 CONTR_V, CONTR_H = 6, 3
@@ -91,15 +86,12 @@ class Part:
     T = 1
 
 
-def fate(r: dict, split) -> str:
-    """numbers.py's definitions (numbers.split for the cases open in version 2.0); one per opened case."""
-    if not r["lean"] and any(m in r["evidence"] for m in nb.HE_WU_MARKS):
-        return Fate.HE_WU
-    if r["id"] in split.ours_ids:
-        return Fate.OURS
-    if r["id"] in split.open_ids:
-        return Fate.OPEN
-    return Fate.OTHER
+def fates(split) -> dict[str, str]:
+    """numbers.split's parts of the cases open in version 2.0: case id -> Fate."""
+    out = {r["id"]: Fate.OURS for r in split.ours} | {r["id"]: Fate.OPEN for r in split.still_open}
+    out |= {r["id"]: Fate.VERIFIED for r in split.published} | {i: Fate.VERIFIED for i in split.johnson}
+    assert len(out) == len(split.reference), "numbers.split's parts overlap"
+    return out
 
 
 def paper_number(numbers_tex: str, name: str) -> int:
@@ -214,33 +206,40 @@ def sieve_figure(paper: str) -> tuple[str, list[str]]:
 
 def main() -> None:
     rows = list(csv.DictReader(io.StringIO(nb.baseline_text("instances.csv"))))
-    opened = [r for r in rows if r["source"].startswith(nb.OPEN_IN_SOURCE)]
     split = nb.split(rows)
-    parts = SplitIds({r["id"] for r in split.ours}, {r["id"] for r in split.still_open})
+    fate = fates(split)
     by_band = [Counter() for _ in BANDS]
-    for r in opened:
+    reference_by_band = Counter()  # the cases open in version 2.0 per band, counted apart from their fates
+    for r in split.reference:
         v = int(KEY.match(r["key"]).group(1))
         (i,) = [i for i, (lo, hi) in enumerate(BANDS) if lo <= v < hi]
-        by_band[i][fate(r, parts)] += 1
+        by_band[i][fate[r["id"]]] += 1
+        reference_by_band[i] += 1
     total = sum(by_band, Counter())
 
     paper = (nb.BUILD / "numbers.tex").read_text(encoding="utf-8")
-    assert sum(total.values()) == paper_number(paper, "sourceOpen")
-    assert total[Fate.HE_WU] == paper_number(paper, "heWuSettled")
+    sieve = (nb.BUILD / "sieve.tex").read_text(encoding="utf-8")
+    census = (nb.BUILD / "census.tex").read_text(encoding="utf-8")
+    assert sum(total.values()) == paper_number(paper, "openAfterHeWu") == paper_number(census, "gordonVtwoOpen")
     assert total[Fate.OURS] == paper_number(paper, "ourRows")
+    assert total[Fate.VERIFIED] == paper_number(sieve, "sieveElsewhere") == (
+        paper_number(paper, "correctionsOpen") + paper_number(paper, "johnsonCertified"))
     assert total[Fate.OPEN] == paper_number(paper, "stillOpen")
-    assert total[Fate.OTHER] == (paper_number(paper, "openSnapshot") - paper_number(paper, "openAfterHeWu")
-                                 + paper_number(paper, "correctionsOpen") + paper_number(paper, "johnsonCertified"))
-    for band, name in zip(by_band, BAND_MACROS):
+    union = [paper_number(census, name) for name in UNION_BAND_MACROS]
+    assert sum(union) == paper_number(census, "unionOpen")
+    for i, (band, name) in enumerate(zip(by_band, BAND_MACROS)):
+        assert sum(band[col] for col in COLUMNS) == reference_by_band[i], f"band {i}: segments miss open cases of v2.0"
         assert band[Fate.OPEN] == paper_number(paper, name), name
+        assert union[i] <= band[Fate.OPEN], f"band {i}: more open everywhere than not settled here"
 
     lines = ["band\tlabel\t" + "\t".join(COLUMNS) + "\ttotal"]
     lines += [f"{i}\t{{{label}}}\t" + "\t".join(str(b[col]) for col in COLUMNS) + f"\t{sum(b.values())}"
               for i, (label, b) in enumerate(zip(BAND_LABELS, by_band))]
+    top = max(sum(b.values()) for b in by_band) + OPEN_YMAX_ROOM
     a = contraction()
-    macros = [nb.macro("figOpenOther", nb.fmt(total[Fate.OTHER])),
-              nb.macro("figOpenLabels", ",".join(f"{i}/{sum(b.values())}/{{{nb.fmt(b[Fate.OPEN])}}}"
-                                                 for i, b in enumerate(by_band))),  # band/bar height/open count
+    macros = [nb.macro("figOpenYmax", str(-(-top // OPEN_YMAX_STEP) * OPEN_YMAX_STEP)),
+              nb.macro("figOpenLabels", ",".join(f"{i}/{sum(b.values())}/{{{nb.fmt(u)}}}"
+                                                 for i, (b, u) in enumerate(zip(by_band, union)))),  # band/bar height/open everywhere
               nb.macro("figContrD", ",".join(f"{x}/{d}" for x, d in enumerate(CONTR_D))),
               nb.macro("figContrA", ",".join(f"{h}/{x}" for h, x in enumerate(a)))]
     sieve_dat, sieve_macros = sieve_figure(paper)

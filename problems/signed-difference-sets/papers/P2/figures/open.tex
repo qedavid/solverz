@@ -1,12 +1,12 @@
-% Figure (revision decision 40, item 5): the open cases of Gordon's table by v, before and after; data build/fig-open.dat
-% from figures.py (totals asserted against numbers.py). Placed at the end of Section 3 for now; it may move to the introduction.
+% Figure 1 (the user's read R1, 2026-12-13): the cases open in version 2.0 by v, settled / verified / not settled here, the
+% cases open in every source above each bar; data build/fig-open.dat from figures.py (totals and bands asserted).
 \begin{figure}[htbp]
 \centering
 \begin{tikzpicture}[openlabel/.style={font=\scriptsize,anchor=south}]
 \begin{axis}[
     width=0.96\linewidth, height=6.2cm, % the width includes the tick labels only approximately
     ybar stacked, bar width=0.62,
-    xmin=-0.6, xmax=4.6, ymin=0, ymax=31000, % room for the label of the highest bar
+    xmin=-0.6, xmax=4.6, ymin=0, ymax=\figOpenYmax, % room for the label of the highest bar
     xtick=data, xticklabels from table={build/fig-open.dat}{label},
     xlabel={group order $v$}, ylabel={cases},
     scaled y ticks=false,
@@ -18,21 +18,17 @@
   ]
   \addplot[fill=black!85,draw=black] table[x=band,y=open] {build/fig-open.dat};
   \addplot[fill=figBlue,draw=black!70] table[x=band,y=ours] {build/fig-open.dat};
-  \addplot[fill=figOrange,draw=black!70] table[x=band,y=other] {build/fig-open.dat};
-  \addplot[fill=black!12,draw=black!70] table[x=band,y=heWu] {build/fig-open.dat};
-  % the open count above each bar (stacked nodes near coords would sit at a segment's centre); \edef as nodes in an axis
+  \addplot[fill=figOrange,draw=black!70] table[x=band,y=verified] {build/fig-open.dat};
+  % the count open in every source above each bar (stacked nodes near coords would sit at a segment's centre); \edef as nodes in an axis
   % are deferred, with the font in a style (\edef would expand a font command and hang)
   \foreach \i/\t/\o in \figOpenLabels {
     \edef\figTmp{\noexpand\node[openlabel] at (axis cs:\i,\t) {$\o$};}\figTmp
   }
-  \legend{not settled here, settled here, decided elsewhere, decided by He and Wu}
+  \legend{not settled here, settled here, verified here}
 \end{axis}
 \end{tikzpicture}
-\caption{The \sourceOpen{} cases that version~1.2 of Gordon's table~\cite{gordon-db} lists as open, by group order $v$:
-the full bars, and the dark parts (numbers above the bars) the \stillOpen{} not settled here. He and Wu~\cite{he-wu}
-decided \heWuSettled{} of them; version~2.0 decides \gordonVtwoDecidedAfterHeWu{} more and lists \gordonVtwoOpen{} as
-open. Of these, this paper settles \ourRows{} and verifies \sieveElsewhere{} that published results or sets of
-Johnson's dataset~\cite{johnson-sds} decide; of the \stillOpen{} left, \unionOpen{} are decided in no source we know
-(Section~\ref{sec:state}).}
+\caption{The \openAfterHeWu{} cases that version~2.0 of Gordon's table~\cite{gordon-db-0363d5b} lists as open, by group
+order $v$: settled here, verified here and not settled here. The number above each bar counts the cases of the bar that
+are decided in no source we know (Section~\ref{sec:state}).}
 \label{fig:open}
 \end{figure}
