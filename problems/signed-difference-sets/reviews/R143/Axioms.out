@@ -1,0 +1,44 @@
+'SignedDifferenceSets.IsSDS.charSum_mul_charSum_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.IsSDS.charSum_eq_zero_or' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.IsSDS.wilbrink_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+F:/WIN_DATA/Documents/Coding/solverz/.worktrees/signed-difference-sets/problems/signed-difference-sets/reviews/R143/Axioms.lean:21:14: error(lean.unknownIdentifier): Unknown constant `IsSDS.w2q`
+F:/WIN_DATA/Documents/Coding/solverz/.worktrees/signed-difference-sets/problems/signed-difference-sets/reviews/R143/Axioms.lean:22:14: error(lean.unknownIdentifier): Unknown constant `IsSDS.w2q_counts`
+F:/WIN_DATA/Documents/Coding/solverz/.worktrees/signed-difference-sets/problems/signed-difference-sets/reviews/R143/Axioms.lean:23:14: error(lean.unknownIdentifier): Unknown constant `not_hasSDS_of_w2qRow`
+'SignedDifferenceSets.General.slice_lemma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.General.slice_lemma_twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.Slice.slice_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.Ramified.slice_congr_twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.Slice.not_hasSDS_of_large_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.G3Rows.n1110_not_hasSDS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.General.slice_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.General.slice_weight_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.SliceW.okK_marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.not_hasSDS_of_wRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.General.ruleR_multiplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.General.ruleR_slices_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.Ramified.exists_multiplier_ram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.Ramified.exists_translate_slices_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.not_hasSDS_of_rRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.G3RRows.n884_not_hasSDS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.FieldDescent.totient_mul_le_of_chi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.IsSDS.totient_mul_le_of_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.IsSDS.totient_mul_le_of_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.IsSDS.totient_mul_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.unramifiedRows1_not_hasSDS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.IsSDS.exists_translate_fixed_of_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.not_hasSDS_of_rcosetRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.General.no_autocorr_inertia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.General.IsSDS.no_contraction_inertia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.InertiaDescent.false_of_inertia' depends on axioms: [propext, Classical.choice, Quot.sound]
+F:/WIN_DATA/Documents/Coding/solverz/.worktrees/signed-difference-sets/problems/signed-difference-sets/reviews/R143/Axioms.lean:50:14: error(lean.unknownIdentifier): Unknown constant `not_hasSDS_of_inertiaRow`
+'SignedDifferenceSets.InertiaRows.n473_not_hasSDS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.WilbrinkQuot.IsSDS.w2q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.WilbrinkQuot.IsSDS.w2q_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.WilbrinkQuot.not_hasSDS_of_w2qRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.InertiaDescent.not_hasSDS_of_inertiaRow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m33.665s
+user	0m0.155s
+sys	0m0.171s

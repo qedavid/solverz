@@ -1,7 +1,26 @@
 \section{Preliminaries}\label{sec:prelim}
 
 We fix the notation and recall the facts about group rings, characters, contractions and multipliers that are used
-throughout the paper.
+throughout the paper. First, the conventions on what is checked in Lean (Section~\ref{sec:method}).
+
+\paragraph{What is formalized and what is computed.}\label{sec:conventions}
+Every numbered Theorem, Proposition, Lemma and Corollary without a dagger is formalized. A \emph{Result} is a known theorem, quoted
+with its source; it is formalized as printed, or in the form of the Corollary after it where the published form
+differs. A theorem from an unrefereed source that we formalize, such as Johnson's Theorem~\ref{thm:johnsonA}, is a
+Theorem with its author in the heading. A statement with a dagger (\textdagger), a Result included, is not
+formalized and settles no case. This
+covers numbered statements only; where the running text states a result that is not formalized, it says so with
+``(not formalized)''.
+A criterion whose hypothesis is a finite check (Appendix~\ref{app:technical} and Theorem~\ref{thm:smallexp}) is
+formalized as the soundness of that check: if the check, run by the kernel on a case's data, fails, the case has no
+signed difference set. That the check computes the printed condition is by construction, not a theorem; the index
+(Appendix~\ref{app:lean}) marks these statements. This bears only on whether the printed criterion is the one
+applied, not on the soundness of a settled case: its Lean theorem states directly that the case has no signed
+difference set.
+Other claims rest on programs that Lean does not check: exhaustive computer searches (label \textbf{E}),
+\emph{computational proofs} of entries of other tables (Section~\ref{sec:dscw}), and counts over the table.
+They are named as such where they are made and settle no case. A search that is not exhaustive proves nothing when it
+finds no set (label \textbf{N}). Appendix~\ref{app:searches} describes both kinds of search.
 
 \subsection{Group rings and characters}\label{sec:notation}
 
@@ -10,7 +29,7 @@ order $m$. The group ring $\mathbb{Z}[G]$ has the basis $[x]$, $x\in G$, and $[x
 $A\colon G\to\mathbb{Z}$ with the element $\sum_x A(x)[x]$ of $\mathbb{Z}[G]$, a subset $S\subseteq G$ with
 $\sum_{x\in S}[x]$, and an integer $m$ with $m[0]$. For an integer $t$ we write $A^{(t)} = \sum_x A(x)[tx]$, and
 $A\ge0$ means that every coefficient of $A$ is nonnegative. The coefficient of $[g]$ in $AB^{(-1)}$ is
-$\sum_x A(x+g)B(x)$.
+$\sum_x A(x+g)B(x)$. For group rings and characters see~\cite[\S1.1]{pott}.
 
 \begin{definition}[Gordon~\cite{gordon}]\label{def:sds}
 A \emph{signed difference set} with parameters $(v,k,\lambda)$ in $G$ is an element $D$ of $\mathbb{Z}[G]$ with
@@ -20,7 +39,9 @@ coefficients in $\{0,\pm1\}$ such that
 \end{equation}
 \end{definition}
 
-Comparing the coefficients of $[0]$ in~\eqref{eq:sds} shows that $D$ has exactly $k$ nonzero coefficients. We write
+For cyclic $G$ a signed difference set is a ternary sequence with two-level periodic autocorrelation, the form in
+which~\cite{hrs} constructs them. Comparing the coefficients of $[0]$ in~\eqref{eq:sds} shows that $D$ has exactly $k$
+nonzero coefficients. We write
 $s = \sum_x D(x)$ for the sum of the coefficients of $D$. More generally, for a finite abelian group $H$, an element
 $a$ of $\mathbb{Z}[H]$ and integers $n$ and $\mu$, the equation $aa^{(-1)} = n+\mu H$ says that
 \[
@@ -41,9 +62,9 @@ so two elements of $\mathbb{Z}[G]$ are equal if all their character values agree
   |\chi(D)|^2 = n \quad\text{for all } \chi\neq\chi_0, \qquad \chi_0(D)^2 = s^2 = n+\lambda v .
 \end{equation}
 
-Let $q$ be a prime, $e$ a positive integer and $e'$ the largest divisor of $e$ prime to $q$. An integer $t$ lies in
-the \emph{decomposition group} of $q$ modulo $e$ if $t\equiv q^f\pmod{e'}$ for some $f\ge0$, and $q$ is
-\emph{self-conjugate modulo} $e$ if $-1$ does.
+Let $q$ be a prime, $e$ a positive integer and $e'$ the largest divisor of $e$ prime to $q$. An integer $t$ prime
+to $e$ lies in the \emph{decomposition group} of $q$ modulo $e$ if $t\equiv q^f\pmod{e'}$ for some $f\ge0$, and $q$ is
+\emph{self-conjugate modulo} $e$ if $-1$ does (Turyn~\cite{turyn}).
 
 \subsection{Basic identities and contractions}\label{sec:basics}
 
@@ -51,21 +72,26 @@ the \emph{decomposition group} of $q$ modulo $e$ if $t\equiv q^f\pmod{e'}$ for s
 If $D$ is a signed difference set with parameters $(v,k,\lambda)$, then $s^2 = k+\lambda(v-1)$.
 \end{result}
 
-\begin{result}[{\cite[\S1]{gordon}}; see the proof of {\cite[Thm.~4.4]{he-wu}}]\label{lem:translate} % C2
+\begin{result}[see the proof of {\cite[Thm.~4.4]{he-wu}}]\label{lem:translate} % C2
 If $D$ is a signed difference set, then so are $[g]D$ for every $g\in G$ and $-D$.
 \end{result}
 
 The elements $[g]D$ are the \emph{translates} of $D$. By Result~\ref{lem:translate} the sign of $s$ is not
-determined by the parameters, and we may take $s\ge0$.
+determined by the parameters, and we may take $s\ge0$, that is, at least as many coefficients $1$ as $-1$, as
+Gordon does~\cite[\S1]{gordon}.
 
-A surjective homomorphism $\pi\colon G\to H$ extends to a ring homomorphism $\mathbb{Z}[G]\to\mathbb{Z}[H]$. The
-image $\pi(D)$ is the \emph{contraction} of $D$ to $H$. Its coefficients are the \emph{coset sums}
+\begin{definition}\label{def:contraction}
+Let $\pi\colon G\to H$ be a surjective homomorphism, extended to a ring homomorphism $\mathbb{Z}[G]\to\mathbb{Z}[H]$.
+The image $\pi(D)$ of $D\in\mathbb{Z}[G]$ is the \emph{contraction} of $D$ to $H$. Its coefficients are the
+\emph{coset sums} (the intersection numbers of~\cite{lander,agz})
 \[
-  \pi(D)(h) = \sum_{\pi(x)=h}D(x),\qquad h\in H,
+  \pi(D)(h) = \sum_{\pi(x)=h}D(x),\qquad h\in H.
 \]
-and the fibres of $\pi$ have size $c = v/|H|$.
+\end{definition}
 
-\begin{result}[the contraction lemma; {\cite[Lemma~4.1]{he-wu}}, {\cite[Lemma~5.2]{gordon}}]\label{lem:contraction} % C3, C4
+We write $c = v/|H|$ for the size of the fibres of $\pi$.
+
+\begin{result}[the contraction lemma; {\cite[Lemma~4.1]{he-wu}}; see also {\cite[Lemma~5.2]{gordon}}]\label{lem:contraction} % C3, C4
 Let $D$ be a signed difference set with parameters $(v,k,\lambda)$ in $G$, let $\pi\colon G\to H$ be a surjective
 homomorphism with fibres of size $c$, and let $a = \pi(D)$. Then
 \[
@@ -73,6 +99,9 @@ homomorphism with fibres of size $c$, and let $a = \pi(D)$. Then
 \]
 and $\sum_h|a(h)|\le k$ with $k-\sum_h|a(h)|$ even.
 \end{result}
+
+For difference sets and weighing matrices the lemma is classical; see~\cite[Thm.~2.1]{arasu-hollon}
+and~\cite[Lemma~2.5]{agz}.
 
 Most of our nonexistence proofs end in the same way: the conditions of Result~\ref{lem:contraction}, together with
 those of a criterion from the later sections, are shown to have no solution $a\in\mathbb{Z}[H]$.
@@ -101,14 +130,14 @@ equation~\eqref{eq:sds}. So the difference sets are the signed difference sets w
 $-1$~\cite[\S1]{gordon}, and for them $s = k$.
 
 \paragraph{Weighing matrices.}
-A \emph{weighing matrix} of order $v$ and weight $k$ is a $v\times v$ matrix $W$ with entries in $\{0,\pm1\}$ and
-$WW^{\mathsf T} = kI$. It is \emph{$G$-invariant} if its rows and columns are indexed by $G$ and
+A \emph{weighing matrix} of order $v$ and weight $k$ is a $v\times v$ matrix $M$ with entries in $\{0,\pm1\}$ and
+$MM^{\mathsf T} = kI$. It is \emph{$G$-invariant} if its rows and columns are indexed by $G$ and
 \[
-  W_{x,y} = D(y-x)\qquad\text{for some } D\colon G\to\{0,\pm1\} ;
+  M_{x,y} = D(y-x)\qquad\text{for some } D\colon G\to\{0,\pm1\} ;
 \]
-for cyclic $G$ it is a \emph{circulant} weighing matrix $\mathrm{CW}(v,k)$. Such a matrix $W$ is a weighing matrix of
+for cyclic $G$ it is a \emph{circulant} weighing matrix $\mathrm{CW}(v,k)$. Such a matrix $M$ is a weighing matrix of
 weight $k$ exactly if $D$ is a signed difference set with parameters $(v,k,0)$~\cite[\S1]{gordon}; see
-also~\cite{arasu-hollon,tan}. In this case $k = s^2$ by Result~\ref{lem:square}.
+also~\cite{arasu-hollon,tan}, and for the same objects as perfect ternary arrays~\cite{arasu-dillon}. In this case $k = s^2$ by Result~\ref{lem:square}.
 
 A difference set in a group with a direct factor $\mathbb{Z}_2$ gives a signed difference set with $\lambda = 0$,
 and so a weighing matrix, in the complementary factor.
@@ -129,26 +158,30 @@ and $\rho$ commutes with $A\mapsto A^{(-1)}$ because $-u = u$. Applying $\rho$ t
 $(D_0-D_1)(D_0-D_1)^{(-1)} = n$. The coefficients of $D_0-D_1$ lie in $\{0,\pm1\}$ since $D_0$ and $D_1$ are sets.
 \end{proof}
 
-We call $D_0-D_1$ the \emph{fold} of $D$. The same homomorphism takes a relative difference set in $G$ whose
+We call $D_0-D_1$ the \emph{fold} of $D$; in~\cite{arasu-hollon,agz} folding means the contraction. The same
+homomorphism takes a relative difference set in $G$ whose
 forbidden subgroup contains $u$ to a group-invariant weighing matrix on $H$; see~\cite[Lemma~3.3.1]{pott}
-and~\cite[Thm.~2.1]{almnr06}.
+and~\cite[Thm.~2.1]{almnr06}. Gordon~\cite[Thm.~12]{gordon-rdscw} states the cyclic case: a cyclic
+$(m,2n,k,\lambda)$ relative difference set with $m$ and $n$ odd gives a proper circulant weighing matrix of order $mn$
+and weight $k$.
 
 \paragraph{Partial difference sets.}
 A \emph{partial difference set} with parameters $(v,k_P,\lambda_P,\mu_P)$ is a subset $P$ of $G$ with $k_P$ elements
 such that every $g\neq0$ is a difference of two elements of $P$ in exactly $\lambda_P$ ways if $g\in P$ and in exactly
-$\mu_P$ ways otherwise. For two values of $\lambda_P-\mu_P$ it gives a signed difference set.
+$\mu_P$ ways otherwise; see Ma's survey~\cite{ma94}. For two values of $\lambda_P-\mu_P$ it gives a signed
+difference set that is not a difference set.
 
 \begin{result}[{\cite[proof of Thm.~5.3]{he-wu}}]\label{thm:pds} % C11, C68 (D)
 Let $P$ be a partial difference set in $G$ with parameters $(v,k_P,\lambda_P,\mu_P)$ such that $P = P^{(-1)}$ and
 $0\notin P$. If $\lambda_P-\mu_P = 2$, then $P-[0]$ is a signed difference set with parameters $(v,k_P+1,\mu_P)$.
 \end{result}
 
-\begin{resultd}[Hollon, Rangaswamy and Setlur~{\cite[Thm.~4]{hrs}}; {\cite[Lemma~3.1]{hcg}}]\label{rem:pds}
+\begin{result}[Hollon, Rangaswamy and Setlur~{\cite[Thm.~4]{hrs}}; {\cite[Lemma~3.1]{hcg}}]\label{rem:pds}
 Let $P$ be as in Result~\ref{thm:pds}. If $\lambda_P-\mu_P = -1$, then $2P-G+[0]$, which is $1$ on $P$ and $-1$ on
 the other nonzero elements of $G$, is a signed difference set with parameters $(v,v-1,v-4k_P+4\mu_P-2)$.
-\end{resultd}
+\end{result}
 
-A converse of Result~\ref{rem:pds} for $k = v-1$ is Theorem~\ref{thm:pdsconverse}.
+A converse of Result~\ref{rem:pds} for $k = v-1$ and $n\equiv1\pmod 4$ is Theorem~\ref{thm:pdsconverse}.
 
 \subsection{Multipliers}\label{sec:prelimmult}
 
@@ -158,6 +191,9 @@ $D^{(t)} = [g]D$ for some $g\in G$, and a \emph{multiplier up to sign} if $D^{(t
 translate $D'$ of $D$ is \emph{fixed} by $t$ if $D'^{(t)} = D'$.
 \end{definition}
 
+The first notion is the numerical multiplier of difference sets~\cite{lander}; the second is Tan's multiplier up to
+sign~\cite[Def.~3.1]{tan} without the root of unity.
+
 McFarland's multiplier theorem produces multipliers from the prime divisors of $n$. For a nonzero integer $n$ and a
 positive integer $e$ let
 \begin{equation}\label{eq:mset}
@@ -165,13 +201,13 @@ positive integer $e$ let
 \end{equation}
 
 \begin{result}[McFarland~\cite{mcfarland-thesis}; see {\cite[Thm.~5.1]{gordon}}, {\cite[Result~3.2]{tan}}]\label{res:mcfarland}
-Let $D\in\mathbb{Z}[G]$ satisfy $DD^{(-1)} = n+\mu G$ for integers $n\ge1$ and $\mu$ with $\gcd(v,n) = 1$. Then every
+Let $D\in\mathbb{Z}[G]$ satisfy $DD^{(-1)} = n+\mu G$ for integers $n\neq0$ and $\mu$ with $\gcd(v,n) = 1$. Then every
 $t\in M(n,\exp G)$ prime to $v$ is a multiplier of $D$, and some translate of $D$ is fixed by $t$.
 \end{result}
 
 The theorem is stated for all elements of the group ring that satisfy an equation of the form~\eqref{eq:sds}, so it
 holds for signed difference sets and for their contractions. We use it in the following two forms, in which one
-translate is fixed by all these multipliers at once; for difference sets this is~\cite[Thm.~5.10]{lander}.
+translate is fixed by all these multipliers at once; for difference sets compare~\cite[Thm.~5.10]{lander}.
 
 \begin{corollary}\label{thm:mcfarland} % C9, C15
 Let $D$ be a signed difference set in $G$ with $n\neq0$ and $\gcd(v,n) = 1$. Then some translate of $D$ is fixed by
@@ -179,7 +215,7 @@ every $t\in M(n,\exp G)$ prime to $v$.
 \end{corollary}
 
 \begin{proof}
-Here $n\ge1$ by~\eqref{eq:sdschar}, so by Result~\ref{res:mcfarland} every such $t$ is a multiplier of $D$. Since $s^2 = n+\lambda v$, the integers $s$ and
+By Result~\ref{res:mcfarland} every such $t$ is a multiplier of $D$. Since $s^2 = n+\lambda v$, the integers $s$ and
 $v$ are coprime, so $g\mapsto sg$ is a bijection of $G$. For the translate $D' = [g]D$,
 \[
   \sum_x D'(x)\,x = \sum_x D(x)\,x+sg ,
@@ -194,7 +230,8 @@ $\gcd(|H|,n) = 1$. Then some translate of $a$ is fixed by every $t\in M(n,\exp H
 \end{corollary}
 
 \begin{proof}
-By Result~\ref{lem:contraction}, $aa^{(-1)} = n+\lambda cH$, and the coefficient sum $s$ of $a$ is prime to $|H|$.
+By Result~\ref{lem:contraction}, $aa^{(-1)} = n+\lambda cH$, and the coefficient sum $s$ of $a$ is prime to $|H|$,
+since $s^2 = n+\lambda c|H|$ and $\gcd(|H|,n) = 1$.
 Apply Result~\ref{res:mcfarland} to $a\in\mathbb{Z}[H]$ and argue as in the proof of Corollary~\ref{thm:mcfarland}.
 \end{proof}
 
@@ -204,6 +241,7 @@ through the element
   W = D^{(t)}D^{(-1)}-\lambda G ,
 \end{equation}
 for which $t$ is a multiplier of $D$ exactly if $W = n[g]$ for some $g\in G$. Result~\ref{res:mcfarland} obtains this
-from the character values of $W$ alone. The First and Second Multiplier Theorems for difference sets put their condition
-on a divisor of $n$ only, and use in addition that $D^{(t)}D^{(-1)}\ge0$; what becomes of them for signed difference sets is the subject of
-Section~\ref{sec:multipliers}.
+from the character values of $W$ alone. The First and Second Multiplier Theorems for difference sets ask the
+congruence $t\equiv p^f$ only for the primes $p$ of a divisor $n_1>\lambda$ of $n$ (in the First, $t = p$ with
+$p>\lambda$), and use in addition that $D^{(t)}D^{(-1)}\ge0$; Section~\ref{sec:multipliers} treats them for signed
+difference sets.

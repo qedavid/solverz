@@ -1,0 +1,60 @@
+== numbered statements without a row (remarks listed separately) ==
+
+== daggered statements and their rows ==
+preliminaries 158 result rem:pds Result~\ref{rem:pds} & not formalized; a converse for $k = v-1$ and $n\equiv1\pmod 4$ is Theorem~\ref{thm:pdsconverse}\\
+counting 155 result res:ajmp Result~\ref{res:ajmp} & not formalized\\
+lines 173 proposition rem:c7c49 Prop.~\ref{rem:c7c49} & not formalized\\
+constructions 136 corollary rem:nl Cor.~\ref{rem:nl} & not formalized; the sets for $m = 3$ and $m = 4$: \lean{Answer.N735.hasSDS}, \lean{Answer.N17201.hasSDS}\\
+constructions 356 proposition prop:lehmer Prop.~\ref{prop:lehmer} & not formalized; the sets at $p = 601$, $1289$ and $4201$: \lean{BeyondSets.O530.hasSDS}, \lean{BeyondSets.O531.hasSDS}, \lean{BeyondSe
+technical 882 proposition prop:amnoncyclic Prop.~\ref{prop:amnoncyclic} & not formalized; the cyclic forms are Theorems~\ref{thm:signedam}, \ref{thm:intchannel} and~\ref{thm:confinement}\\
+
+== rows whose label is not a statement ==
+
+== remarks without a row ==
+technical 455 rem:leungschmidtAB
+
+== 'not formalized' / 'formalized' / 'Lean' in the running text (not method.tex, appendix.tex) ==
+introduction.tex:2: \hypersetup{pdftitle={Signed difference sets in abelian groups: classical methods, new nonexistence criteria and constructions, formally verified in Lean}}
+introduction.tex:6: \ourNone{} have none. Each case is settled by a theorem that the proof assistant Lean~4~\cite{lean4,mathlib} has
+introduction.tex:27: theorem of the Lean library described in Section~\ref{sec:method}.
+introduction.tex:142: Each criterion is proved once in Lean, for every finite abelian group. A case is settled when the library proves
+introduction.tex:145: criterion needs a finite computation, the result of the computation is a certificate that Lean checks. The
+introduction.tex:147: conventions: every numbered statement is formalized, except those marked with a dagger; a Result is a known
+introduction.tex:148: theorem, quoted with its source; and claims that rest on a computer search without a Lean certificate are named as
+introduction.tex:163: settled here. Section~\ref{sec:method} describes the formalization, and Section~\ref{sec:problems} lists open
+introduction.tex:165: tables (\ref{app:tables}) and the Lean name of every statement (\ref{app:lean}).
+counting.tex:168: $(v,v-1,\lambda) = (243,242,161)$ (not formalized).
+characters.tex:45: Turyn's~\cite[Lemma~3]{turyn} (not formalized).
+characters.tex:151: powers for distinct primes with $m^2\mid n$ (not formalized).
+characters.tex:192: $bH+\varepsilon q[h_0]$ (not formalized).
+characters.tex:232: For a difference set the coset sums lie in $[0,c]$, and the same proof gives $p^b\le c$ (not formalized); this bound is
+characters.tex:234: Seberry's (see~\cite[Thm.~3]{arasu-seberry}). For $p = 2$ the bound $p^b\le2c$ is attained, by a trivial set (not formalized): in
+characters.tex:434: formalized). For
+characters.tex:645: $\mathrm{GF}(243)$, where $n = 61 = 9^2-9\cdot4+4^2$, $w = 2$ and $r = 5$ (not formalized).
+primeonce.tex:87: be self-conjugate modulo any divisor $d>1$ of $\exp V$ (not formalized): otherwise $n$ is a square, by the element
+primeonce.tex:154: above $p$ (not formalized).
+fielddescent.tex:69: in place of $F(u,n)$, which is the end of such a chain by Schmidt's proof (not formalized).
+fielddescent.tex:96: root of unity times $X$ lies in $\mathbb{Q}(\zeta_2) = \mathbb{Q}$ (not formalized). Whether the bound itself holds
+fielddescent.tex:114: every $t\equiv1\pmod{d_i}$ in $M(n,u)$, by induction on $i$ (not formalized). It needs no condition on the steps: one translate is
+fielddescent.tex:217: Corollary~\ref{cor:ruleP}, since $n = p$ forces $3\le w\le p-2$ (not formalized), and it is the case $n = p$ of the
+multipliers.tex:112: step is formalized from the property of the $X$ with $XX^{(-1)} = n_2^2$; McFarland's theorem that $M'$ gives this
+multipliers.tex:455: of the table (Appendix~\ref{app:searches}); only those whose search is formalized count as settled here.
+lines.tex:405: formalized). By Result~\ref{res:mcfarland} a translate of $X_0$ is fixed by $p$, and so is
+constructions.tex:188: parameters of the theorem whenever $n+1$ is a prime power (not formalized; the set for $n = 6$ is checked
+constructions.tex:328: (not formalized).
+constructions.tex:345: so $G-Y$ is a signed difference set with parameters $\bigl(N,\ (q-1)^2/3+1,\ (q-1)(q-4)/3\bigr)$ (not formalized).
+census.tex:5: by a formalized theorem, and the literature corrects the table in a few places. We classify the cases not settled here
+census.tex:21: He and Wu}, are those this paper starts from; we \emph{settle} a case when a formalized theorem decides it
+census.tex:223: Proposition~\ref{rem:c7c49}, which is not formalized, excludes the \sevenFortyNineCases{} cases with $n = 196$ in
+census.tex:244: sets~\cite{gordon-rds-db} lists these four as open. This argument is not formalized.
+census.tex:250: formalized, and two independent programs checked its hypotheses for the entry. Most follow from published theorems,
+problems.tex:23: formalized) will appear separately.
+searches.tex:13: Lean's kernel checks in parts cut at a fixed depth.
+searches.tex:73: $(v,k,\lambda)$. This is formalized for cyclic groups only.
+searches.tex:85: A set needs no certificate: Lean's kernel checks it, however it was found. The methods of Table~\ref{tab:methods} are
+searches.tex:118: uses is a formalized theorem, a published result or was examined in an independent review recorded with the data. A
+tables.tex:87: formalized, and two independent programs checked its hypotheses for the entry; the second, written from the formal
+ai.tex:5: The searches, proofs and Lean formalization were produced with AI assistance (Anthropic's Claude) under the
+ai.tex:6: author's direction; every result counted here is checked by Lean, and separate AI reviews tried to refute each
+ai.tex:14: The Lean library, the programs, the data for every case and the scripts behind every number of this paper are
+abstract.tex:9: case we settle is a theorem checked by the Lean~4 proof assistant.

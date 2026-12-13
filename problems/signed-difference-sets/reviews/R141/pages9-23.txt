@@ -1,0 +1,856 @@
+Proof. For g  G let u(g) be the number of x with x, x + g  Z, which is the coefficient
+
+of [g] in ZZ(-1). Let g = 0. The product D(x)D(x + g) is odd exactly when x and x + g
+
+both lie outside Z, and by inclusion and exclusion this holds for v - 2d + u(g) elements
+
+x. Hence           
+               = D(x)D(x + g)  v - 2d + u(g)  1 + u(g) (mod 2),
+
+                    x
+
+so  u(g)  is  odd,  hence  at  least  1.  Therefore  d(d - 1)  =            u(g)    v  - 1.
+
+                                                                      g= 0
+
+    For  = 0 this is the classical bound for weighing matrices of odd order (Wallis and
+Whiteman [82, §2], who credit Geramita, Geramita and Wallis; Arasu and Seberry [17,
+Thm. 1(iii)]), and part of the case d = 1 is due to He and Wu [44, Cor. 4.5]. The
+hypothesis says only that v and  have opposite parities, because  is even whenever v
+is: if g has order 2, then x  x + g pairs up the x with x, x + g  Z, so u(g) is even, and
+  v - 2d + u(g) is even. The theorem and Corollary 3.2 below are also in [73, Thm. 1],
+and the case d = 2 is in [72, Prop. 5.1].
+
+Corollary 3.2 (the equality case). Let D be a signed difference set with parameters
+(v, k, ), where v is odd and  is even. Then every g = 0 is a difference of two elements
+of Z in an odd number of ways. If d(d - 1) = v - 1, then Z is a planar difference set:
+
+                                          ZZ(-1) = (d - 1) + G.
+
+Proof. In the proof of Theorem 3.1, u(g) is odd for every g = 0. If d(d - 1) = v - 1,
+then these v - 1 positive integers have the sum v - 1, so u(g) = 1 for every g = 0, while
+u(0) = d.
+
+                                                                                      
+    For  = 0 and v > 1 the bound of Theorem 3.1 reads v  k + k + 1. For weighing
+matrices of odd order, equality is known to hold only if there is a projective plane of order
+  k = d - 1; see [22, p. 1].
+
+Example 3.3. There is no signed difference set with parameters (47, 41, 20) in Z47: here
+d = 6 and d(d - 1) = 30 < 46.
+
+3.2 Complement bounds
+
+Theorem 3.4 (complement bounds). Let D be a signed difference set with parameters
+
+(v, k, ), let µ = v - 2s + , and let E be a subgroup of G of order e with 2x = 0 for all
+
+x  E. Then                                            µ                      µ 
+
+                           k-(k- - 1)  (v - e) 4          + 2(e - 1)                         (3.1)
+                                                                         8
+
+and, for every integer r,
+
+                                                                        µ                    (3.2)
+                               2r e k- - v r(r + 1)  2e(e - 1) 8 .
+
+                                                     9
+Proof. For g  G let c-(g) be the number of x such that x and x + g are minus points.
+The coefficients of X = G - D are 1 - D(x)  {0, 1, 2}, and they are 2 exactly at the
+minus points. By (2.3), for g = 0,
+
+                                    X(x)X(x + g) = µ,
+
+                                     x
+
+where every term is nonnegative and exactly c-(g) terms are equal to 4. Hence 4c-(g) 
+
+µ, that is, c-(g)  µ/4. If 2g = 0, then x  x + g pairs up the x counted by c-(g),
+
+so  c-(g)  is  even  and  c-(g)    2µ/8.       Since           c-  (g)  =  k-(k-  - 1),    splitting  this  sum
+
+                                                          g=0
+
+into g / E and g  E \ {0} gives (3.1).
+
+    For  (3.2),  let  fy  be  the  number  of  minus  points       in   y  + E,  so  that          fy  =    e k-.
+
+                                                                                               yG
+
+Since fy - r is an integer, (fy - r)(fy - r - 1)  0, that is, fy2  (2r + 1)fy - r(r + 1).
+
+Counting the pairs of minus points with difference in E in two ways therefore gives
+
+                          e  c-(g) =  fy2  (2r + 1) e k- - v r(r + 1).
+
+                          gE       yG
+
+On the other side, c-(0) = k- and c-(g)  2µ/8 for g  E \ {0}, which gives (3.2).
+
+    The theorem does not assume s  0, and it is strong when s > 0 is large, so that µ is
+small. A related counting argument is the proof of Arasu, Bayes and Nabavi [6, Thm. 3.4]
+that there is no CW(88, 81): it contracts to Z44 and counts how the zeros pair up under
+the multiplier orbits, and it does not use G - D.
+
+Example 3.5. There is no signed difference set with parameters (9, 8, 1) in Z32. Here
+s2 = 16, and we may take s = 4. Then k- = 2 and µ = 2, so that (3.1) with E = 0 reads
+
+2  0.
+
+3.3 Signed difference sets with one zero
+
+Proposition 3.6 (after Delsarte, Goethals and Seidel, and Arasu, Jungnickel, Ma and
+Pott). Let D be a signed difference set with parameters (v, v - 1, ) such that n = v - 1 - 
+is positive and n  1 (mod 4). Then s = 0, or n = m2 for an integer m that divides s.
+
+    Such a D has one zero. For n  1 (mod 4) it is symmetric up to a translate [25,
+Thm. 2.1 and §2, remark (ii)], its minus points form a partial difference set [11], and the
+integrality of the eigenvalue multiplicities gives the conclusion.
+
+    Further criteria of this kind are in Appendix A: for the equality case of Corollary 3.2
+(Theorem A.1), for k = v - 1 (Theorem A.2, Corollary A.3, Proposition A.4) and for the
+parameters (256, 246, 182) (Theorem A.5).
+
+4 Self-conjugacy and character values
+
+For a contraction a of a signed difference set and a prime p with p2 | n, the criteria of this
+section read the equation |(a)|2 = n in a ring of cyclotomic integers. If p is self-conjugate,
+
+                                                       10
+a power of p divides (a), and Fourier inversion gives congruences between the coset
+sums: between all of them when p does not divide the order of the quotient (Section 4.1),
+and along the subgroup of order p when the Sylow p-subgroup of the quotient is cyclic
+(Section 4.2). These are character arguments and hold for signed difference sets as for
+difference sets, with coset sums in [-c, c] instead of [0, c]. On a quotient of prime-power
+order the character values are restricted without self-conjugacy (Section 4.3).
+
+    Throughout this section D is a signed difference set in G with parameters (v, k, ),
+and a is its contraction to a quotient H of order N with fibres of size c = v/N .
+
+4.1 Turyn's congruence
+
+Result 4.1 (Turyn [81]; [71, Lemma 1.2.15]). Let A  Z[G], and let  be a character of
+G of order w. If (A)(A)  0 (mod p2i) for a prime p that is self-conjugate modulo w,
+then (A)  0 (mod pi).
+
+Corollary 4.2 (Turyn's congruence). Let D be a signed difference set in G, p a prime
+with p2j | n, and H = 0 a quotient of G with p  |H| such that p is self-conjugate modulo
+
+exp H. Then the coset sums a on H satisfy
+
+                     a(h)  a(h) (mod pj) for all h, h  H.
+
+Proof. Let  = 0 be a character of H. Its order divides exp H, so p is self-conjugate
+modulo it, and (a)(a) = n  0 (mod p2j) by Result 2.5. Hence (a)  0 (mod pj) by
+
+Result 4.1, and Fourier inversion gives
+
+                                                           (mod pj)         for all h  H.
+     N a(h) = s + (a) (h)  s
+
+                               =0
+
+Since p  N , the coset sums lie in one residue class modulo pj.
+
+     For j = 1 the hypothesis p2 | n can be weakened to p | n. Indeed, let pi  -1
+(mod exp H) with i  1, let t = s/N in Fp, and let y = a - tH in Fp[H]. Then ypi = y(-1)
+
+by the Frobenius map, and yy(-1) = 0 because p | n and s2 = n + cN . So y = yp2i is a
+multiple of ypi+1 = yy(-1) = 0. For H = G this case is in [31, Thm. 3.1].
+     For distinct primes p1, . . . , p that satisfy the hypotheses of Corollary 4.2 with pi2ji | n,
+                                                   piji ,
+the  congruences  combine  to  one  modulo                 as  in  Turyn's  work  [81,   Lemma  3,  Thm.  6].
+
+                                                i
+
+The interval bound. Coset sums that are congruent modulo q and lie in [-c, c] have
+a bounded second moment.
+
+Lemma 4.3 (interval bound). Let D be a signed difference set with parameters (v, k, )
+and n = 0, and let a be its contraction to a quotient H of order N with fibres of size c.
+Suppose that the coset sums are congruent modulo an integer q  1, and let t0 be their
+common residue, 0  t0 < q. Then
+
+     S1           =  s  - N t0      and     S2     =       k   +   (c  -  1) -  2t0s  +  N t20
+                          q                                                 q2
+
+                                                   11
+are integers, and
+
+        S2  (- + +) S1 - N -+, - = -(c + t0)/q, + = (c - t0)/q.
+
+Proof.  Write  a(h) = t0 + q y(h).     By   Result  2.5,            a(h)  =  s  and         a(h)2        = n + c =
+
+                                                                 h                       h
+                                                          y(h)2.
+k + (c - 1),   so  S1  =         y(h)  and  S2  =                   Since    |a(h)|  c,     every        y(h) lies  in
+                              h                        h
+
+[-, +], so
+
+                                 (y(h) - -)(+ - y(h))  0,
+
+and summing over h gives the inequality.
+
+By      Corollary  4.2  the  lemma     applies     with   q  =    pj ,  and  with    q  =          pjii  for  several
+
+                                                                                                i
+
+primes. The inequality is the variance bound of Bhatia and Davis [20] for the numbers
+
+y(h). It is a test without a search: if no sign of s and no residue t0 make S1 and S2
+
+integers that satisfy it, then no signed difference set exists.
+
+Character values. If n = m2 and every prime divisor of m is self-conjugate, the
+character values are known up to a sign and a root of unity.
+
+Result 4.4 (Kronecker; see [78, Result 2.3]). An algebraic integer all of whose conjugates
+have absolute value 1 is a root of unity.
+
+Corollary 4.5 (character values). Let D be a signed difference set in G with n = m2,
+m  1, let a be its contraction to a quotient Q, and let  : Q  Zd be a surjective
+homomorphism with d > 1 such that every prime divisor of m is self-conjugate modulo d.
+Then there are   {±1} and i  Zd such that
+
+                                                (a) =  m i
+
+for every primitive d-th root of unity  and the character  = (·) of Q.
+
+Proof. Fix . The character  has order d and (a)(a) = m2, so Result 4.1, applied
+to the prime powers that divide m exactly, shows that m divides (a) in Z[]. The
+conjugates of (a)/m are its values for the other primitive d-th roots of unity, and all
+have absolute value 1. By Result 4.4, (a)/m is a root of unity in Q(), that is, i, and
+the automorphism    t gives the same  and i for t.
+
+Descent. If the coset sums are congruent to b modulo m and stay within m of b, then
+a - bH can be divided by m.
+
+Result 4.6 (McFarland [66]; see [67, §3]). Let H and K be abelian groups of relatively
+prime orders such that |H| is even and every prime divisor of |K| is self-conjugate modulo
+exp H. If there is a Hadamard difference set in H × K, then there is one in H. More
+generally, if D is a difference set in H × K whose image under the projection Z[H × K] 
+Z[H] is E + (H - E) for a subset E of H and integers , , then E is a difference set
+in H.
+
+                                                   12
+    For signed difference sets the second statement reads as follows; part (b) obtains its
+hypothesis from the congruence of Corollary 4.2.
+
+Corollary 4.7 (descent). Let a be the contraction of a signed difference set with param-
+eters (v, k, ) to a quotient H = 0 with fibres of size c.
+
+  (a) If a = bH +mE with integers b and m = 0 and an element E  Z[H] with coefficients
+       in {0, ±1}, then m2 divides n and c + |H|b2 - 2bs, and E is a signed difference set
+       in H with parameters (|H|, n/m2 + , ), where  = (c + |H|b2 - 2bs)/m2.
+
+  (b) Let q be a prime with q  |H| that is self-conjugate modulo exp H, and let m = qj
+       with m2 | n. If b is an integer with m | s - |H|b such that every integer y with
+       |y|  c and y  b (mod m) satisfies |y - b|  m, then a = bH + mE as in (a).
+
+Proof. (a) Since aa(-1) = n + c H and aH = sH,
+
+                m2EE(-1) = (a - bH)(a - bH)(-1) = n + (c - 2bs + |H|b2)H.
+
+Comparing the coefficients at some h = 0 and at 0 shows that m2 divides c - 2bs + |H|b2
+and n, and then EE(-1) = n/m2 + H.
+
+    (b) By the proof of Corollary 4.2, |H| a(h)  s  |H|b (mod m), so a(h)  b (mod m)
+for all h, and E = (a - bH)/m has coefficients in {0, ±1} by the condition on b.
+
+Rigidity at n = q2. When n = q2 and the coset sums are congruent modulo q, their
+moments leave a single shape.
+
+Theorem 4.8 (rigidity). Let H be a finite abelian group of order N  2, and let a  Z[H]
+satisfy aa(-1) = q2 + µH with integers q = 0 and µ. If all coefficients of a are congruent
+modulo q, then
+
+                                              a = bH + q [h0]
+
+for some b  Z, h0  H and   {±1}. In particular, if D is a signed difference set with
+n = q2, q  1, and H is a quotient of G with |H|  2 and gcd(|H|, q) = 1 such that every
+prime divisor of q is self-conjugate modulo exp H, then the contraction of D to H has this
+form, with N b + q = s.
+
+Proof. Write a = a0H + qT with a0  Z and T  Z[H]. Since aH is a multiple of H,
+
+                         q2 T T (-1) = (a - a0H)(a - a0H)(-1) = q2 + µH
+
+for  an  integer µ,  so  T T (-1)  =  1+H  with    =   µ/q2.  Let    =         T  (h)  and  S  =         T  (h)2.
+
+                                                                            h                         h
+The coefficient of [0] gives S = 1 +  and the trivial character gives  2 = 1 + N , so
+
+                          (T (h) - T (h))2 = N S -  2 = N - 1,
+
+                         {h,h}
+
+the sum over the unordered pairs. Hence T is not constant. The pairs with T (h) = T (h)
+number at least N - 1, with equality only if one value is taken exactly once, and each
+
+                                                   13
+contributes at least 1. So T is constant except at one point h0, where it differs by ±1,
+and a = bH + q[h0].
+
+    For a signed difference set, Corollary 4.2 for each prime divisor of q and the Chinese
+remainder theorem make the coset sums congruent modulo q, and Result 2.5 gives aa(-1) =
+q2 + cH and the coefficient sum s.
+
+    For  = 0 compare the remark after [9, Lemma 2.5] and [78, Thms. 4.6, 4.10]. If
+multipliers fix a translate of the contraction to a larger quotient H~  H (Corollaries 2.11
+and 2.12), they fix the point h0 of its image, and the contraction to H~ has the fibre sums
+bH + q[h0] with this h0 (Appendix B).
+
+4.2 Ma's lemma
+
+Turyn's congruence needs p  |H|. Ma's lemma allows a cyclic Sylow p-subgroup, and
+gives a congruence along the subgroup of order p.
+
+Result 4.9 (Ma [59]; see [78, Result 2.7], [71, Cor. 1.2.14]). Let p be a prime and H
+a finite abelian group with a cyclic Sylow p-subgroup. If z  Z[H] satisfies (z)  0
+(mod pb) for all nontrivial characters  of H, then
+
+                                              z = pbX1 + P X2
+
+for some X1, X2  Z[H], where P is the unique subgroup of order p of H.
+
+Several statements of this subsection share one setting.
+
+(M) D is a signed difference set in G with parameters (v, k, ), p is a prime with p2b | n
+      for an integer b  0, and H = Zpj × K is a quotient of G with fibres of size c, where
+      j  1, p  |K| and p is self-conjugate modulo exp K (K may be trivial). Further a is
+      the contraction of D to H, P is the subgroup of order p of H, and u is a generator
+      of P .
+
+Corollary 4.10 (Ma's lemma for coset sums). In the setting (M), the coset sums on H
+
+satisfy
+
+                      a(h + u)  a(h) (mod pb) for all h  H,
+
+and pb  2c if n = 0.
+
+Proof. Every character  = 0 of H has order pew with w | exp K, so p is self-conjugate
+modulo it, and (a)(a) = n  0 (mod p2b). Hence (a)  0 (mod pb) by Result 4.1,
+and a = pbX1 + P X2 by Result 4.9. The coefficients of P X2 are constant on the cosets of
+P , which gives the congruence. If pb > 2c, then |a(h + u) - a(h)|  2c makes a constant
+
+on the cosets of P , so (a) = 0 for every character  that is nontrivial on P , against
+|(a)|2 = n = 0.
+
+    For a difference set the coset sums lie in [0, c], and the bound is pb  c. The bound
+pb  2c is attained: in G = Z2j the signed difference set G - 2[0], with parameters
+(2j, 2j, 2j - 4), has n = 4, so b = 1, and H = G has c = 1.
+
+                      14
+Several self-conjugate primes. Corollaries 4.2 and 4.10 combine over coprime moduli.
+
+Proposition 4.11 (several self-conjugate primes; see Turyn [81, Thm. 6, Lemma 5]).
+In the setting (M) with n = 0, let q1, . . . , q be distinct primes not dividing |H|, each
+self-conjugate modulo exp H, with qi2ji | n. Then
+
+                                                pb  qiji  2c.
+
+                                                                               i
+
+Proof. By Corollary 4.10, pb divides a(h+u)-a(h), and by Corollary 4.2 so does every qiji.
+As |a(h + u) - a(h)|  2c, a product larger than 2c makes a constant on the cosets of P .
+Then (a) = 0 for every character  that is nontrivial on P , against |(a)|2 = n = 0.
+
+Theorem 4.12 (a circulant weighing matrix). There is no circulant weighing matrix
+CW(195, 100), that is, no signed difference set with parameters (195, 100, 0) in Z195.
+
+Proof. Here n = 100, and H = Z5 × Z13 is a quotient of Z195 with fibres of size 3. As
+52  -1 (mod 13) and 26  -1 (mod 65), Proposition 4.11 applies with p = 5, b = 1
+and q1 = 2, j1 = 1, and gives 10  6.
+
+    Arasu, Gordon and Zhang list CW(195, 100) as open [9, Table 10]. The theorem also
+follows from the nonexistence of a CW(65, 25) [5, Thm. 4]: by Corollary 4.7 with m = 2
+and b = 0, half of the contraction of a CW(195, 100) to Z65 would be one.
+
+The contraction to H/P divided by p. When Corollary 4.10 applies with b  1,
+the contraction to H/P is divisible by p, and its quotient by p has known moments.
+
+Proposition 4.13 (the divided contraction). In the setting (M) with b  1, let a¯ be the
+contraction of D to H¯ = H/P = Zpj-1 × K, with fibres of size pc.
+
+  (a) For h  H with image h¯  H¯ we have a¯(h¯)  p a(h) (mod pb). So Z = a¯/p lies in
+       Z[H¯ ], and
+
+p2ZZ(-1) = n + pc H¯ ,                                                      |Z(y)|  c for all y  H¯ ,
+                                                 p Z(y) = s,
+
+                                                      y
+
+while  p         |Z (y )|      k  and  k   -  p         |Z (y)|  is  even.
+
+              y                                      y
+
+(b) If b  2 and j  2, then there is an element Z2 of Z[Zpj-2 × K] that satisfies the
+     relations of (a) with p2 in place of p.
+
+(c) If q1, . . . , q = p are distinct primes not dividing |H¯ |, each self-conjugate modulo
+exp H¯ ,         qi2ji                                                                              qiji
+          with          |  n,  then  al l  coefficients  of      Z   are  congruent  modulo               .
+
+                                                                                                 i
+
+Proof. The fibre of h¯ in H is h + P , so by Corollary 4.10
+
+                           a¯(h¯) =  a(h + e)  p a(h) (mod pb).
+
+                                         eP
+
+                                                   15
+As b  1, p divides a¯, and the relations are those of Result 2.5 for a¯, divided by p and p2.
+For (b), H¯ is again a quotient as in Corollary 4.10. Applying (a) twice, the contraction
+two levels down is congruent to p2a(h) modulo pb, hence divisible by p2, and Z2 is its
+quotient by p2. Part (c) is Corollary 4.2 on H¯ for a¯ = pZ, as qi = p.
+
+    For difference sets and weighing matrices the division is the layered form of Ma's
+lemma by Ma and Schmidt [62, Lemma 2.3] and the repeated descent of Arasu and
+Ma [16, Prop. 2.3, Thm. 3.11]; for p = 2 and c = 1 it is Arasu's reduction theorem [5,
+Thm. 4]. The parameters are excluded when no element Z of Z[H¯ ] satisfies the relations,
+a finite check (Appendix B), or already when no multiset of |H¯ | integers has the required
+sum, square sum and absolute sum. A computation shows that on the contraction itself
+such counts, with the residue class of Corollary 4.2, exclude none of the 1,764 cases not
+settled here with v < 384, on any proper quotient of G. Two consequences need no search.
+
+Proposition 4.14 (the divisibility p | c). In the setting (M) with b  1, if H = Zp,
+then p | c.
+
+Proof. In Proposition 4.13(a) the group H¯ has an element g = 0, and the coefficient of
+[g] in p2ZZ(-1) = n + pc H¯ is pc. So p2 | pc.
+
+    In particular, if the Sylow p-subgroup of G is cyclic of order pj  p2 and p2 | n, then
+p | : take H = Zpj , for which c is prime to p. For  = 0 its conclusion holds trivially. Its
+argument, Ma's lemma followed by the passage to H/P and the autocorrelation there, is
+that of Turyn's proof that an abelian Hadamard difference set of even order has no cyclic
+Sylow 2-subgroup ([81]; see [71, Thm. 2.4.11]); see also [29, proof of Thm. 5.1, Rem. 5.2].
+
+Corollary 4.15 (the condition modulo 8). In the setting (M) with p = 2 and b  1, that
+is, with 4 | n, the integer 2s - (k + (2c - 1)) is divisible by 8.
+
+Proof. By Proposition 4.13(a) with p = 2, the element Z = a¯/2 is integral, with
+
+2         Z  (y)  =  s  and  4         Z  (y)2  =  n + 2c  =  k  + (2c - 1).  As
+
+       y                            y
+
+                        4Z(y) - 4Z(y)2 = -4Z(y)(Z(y) - 1)  0 (mod 8),
+
+summing over y gives the claim.
+
+Halving. For p = 2 and H = G the divided contraction is itself a signed difference set,
+and so is the difference of the two halves of D.
+
+Theorem 4.16 (halving). Let D be a signed difference set in G with parameters (v, k, ).
+
+   (a) Let h  G be an element of order 2 with D(x + h)  D(x) (mod 2) for all x  G.
+        Then  is even, 4 divides k+, and G/h has a signed difference set with parameters
+        (v/2, (k + )/4, /2).
+
+                                                           16
+(b) Let G = Z2 × K with |K| odd, 4 | n and 2 self-conjugate modulo exp K. Then (a)
+     applies to h = (1, 0), and there are signed difference sets Z with parameters (v/2, (k+
+     )/4, /2) and T with parameters (v/2, n/4, 0) in K, with disjoint supports, such
+     that
+
+            D(0, y) = Z(y) + T (y), D(1, y) = Z(y) - T (y) for all y  K.
+
+Proof. (a) Let a¯ be the contraction of D to G¯ = G/h, whose fibres {x, x + h} have size
+2. Its coefficients D(x) + D(x + h) are even and at most 2 in absolute value, so Z = a¯/2
+has coefficients in {0, ±1}. By Result 2.5,
+
+                                            4ZZ(-1) = n + 2 G¯,
+
+so  Z  has  (n + 2)/4  = (k + )/4  nonzero  coefficients.  Further  =         D(x)D(x  +  h)  is
+
+                                                                           x
+even, since the terms at x and at x + h are equal. Hence ZZ(-1) = n/4 + (/2)G¯, and Z
+
+is a signed difference set with the stated parameters.
+
+    (b) Corollary 4.10 with p = 2, b = 1 and H = G gives the parity condition for
+
+h = (1, 0). Let T (y) = (D(0, y) - D(1, y))/2. Then Z + T and Z - T have coefficients
+
+in {0, ±1}, so Z(y) = 0 or T (y) = 0 for every y. Let  : Z[G]  Z[K] be the ring
+
+homomorphism with ([h]) = -1 and ([y]) = [y] for y  K, as in the proof of Lemma 2.6.
+
+Then (D) = 2T and (G) = 0, so applying  to DD(-1) = n + G gives 4T T (-1) = n.
+
+    In the group ring, (b) reads D = (1 + [h])Z + (1 - [h])T . For circulant weighing
+matrices this splitting is due to Arasu [5, Thm. 4]; see also Schmidt and Smith [76, proof
+of Lemma 6.2] and [78, proof of Thm. 4.22]. Figure 1 shows it for a set with  = 0
+and parameters (54, 38, 2) in Z3 × Z3 × Z6 = Z2 × K, K = Z33, where n = 36 and 2 is
+self-conjugate modulo 3. Here Z and T have parameters (27, 10, 1) and (27, 9, 0). The
+converse construction is Theorem 9.8.
+
+                       D(0, y)                             D(1, y)
+
+            +++ +                  -            +-- -               +
+
+            +-+ +                  +-+          -+- -               +-+
+
+            -          ++- +++                  +          ++- +++
+
+                                halving         doubling
+                       Z (y )                               T (y)
+
+            +                                      ++ +             -
+
+                                   +-+          +-+ +
+
+                       ++- +++                  -
+
+Figure 1: Halving (Theorem 4.16) and doubling (Theorem 9.8) for a signed difference set
+D with parameters (54, 38, 2) in Z2 × K, K = Z33. Each block is K as three 3 × 3 grids
+(grid y1, row y2, column y3); empty cells are 0. Grey cells come from Z and agree on the
+
+two layers; white cells come from T and are opposite.
+
+                                            17
+Example 4.17. There is no signed difference set with parameters (72, 48, 12) in Z72 =
+Z8 × Z9. Here n = 36 and 23  -1 (mod 9), so Corollary 4.10 gives the parity condition
+for the element of order 2, and Theorem 4.16 gives a signed difference set with parameters
+(36, 15, 6) in Z36. For that set n = 9 and 3  -1 (mod 4), so Corollary 4.10 with p = 3,
+b = 1 and c = 1 would give 3  2.
+
+Non-constant cosets and the block structure at n = p2a. The cosets of P on
+which the coset sums are not constant share a fixed total.
+
+Lemma 4.18 (variation along P ). Let p be a prime, H = Zpj × K with j  1 and
+
+a finite abelian group K, and P the subgroup of order p of Zpj . Let a  Z[H] satisfy
+
+aa(-1)  = n + µH,   and  let  S(h)    =          a(h + e).  Then
+
+                                             eP
+
+                                 (p a(h) - S(h))2 = p(p - 1) n.
+
+                                 hH
+
+Proof. In Z[H] we have pa - S = (p - P )a, and (p - P )(p - P )(-1) = p(p - P ) because
+P (-1) = P and P 2 = pP . Hence
+
+                    (pa - S)(pa - S)(-1) = p(p - P )(n + µH) = pn(p - P ),
+
+as P H = pH. The coefficient of [0] is p(p - 1)n.
+
+    Let a be the contraction of a signed difference set as in Corollary 4.10. On a coset C
+of P the terms of the lemma add up to p (C), where
+
+        (C) =  (a(x) - a(y))2,                           so that    
+                                                                        (C) = (p - 1) n.
+                       {x,y}C
+                                                                      C
+
+Every difference is a multiple of pb, and if a is not constant on C, then at least p - 1 of the
+pairs differ. So (C) is 0 or at least (p-1)p2b, and a is not constant on at most n/p2b cosets
+
+of P . For Hadamard difference sets the identity is due to Arasu, Davis and Jedwab [7],
+
+who bound the number of these cosets from below with it; see [71, (2.21)­(2.23)]. For
+ = 0, c = 1 and n = p2r see [16, Thm. 3.1], and for the identity in another form [44,
+
+(4.2)­(4.3)] and [38, Lemma 5.2].
+
+Theorem 4.19 (block structure at n = p2a). Let D be a signed difference set in G with
+
+n = p2a for a prime p, and let H = Zpj × K be a quotient of G, where j  1, p  |K|
+
+and p is self-conjugate modulo exp K. Let P be the subgroup of order p of H, let a be the
+
+contraction  of  D  to  H,  and  let  S(h) =             a(h + e).  Then
+
+                                                     eP
+
+                                      p a - S =  pa (P - p) [h0]
+
+for some h0  H and   {±1}.
+
+    So pa - S is supported on the coset h0 + P , which lies in one fibre of H  K, and
+there it is pa except at h0. We use this in Section 8.1.
+
+                                                 18
+Proof. By Corollary 4.10 with b = a, the coset sums on a coset h+P are congruent modulo
+
+pa.  Hence  p a(h) - S(h)  =          (a(h)  -  a(h  +  e))  is  divisible  by  pa.  Let  Z  =  (pa - S)/pa.
+
+                                  eP
+
+Then Z sums to 0 on each coset of P , its coefficients on a coset are congruent modulo p,
+
+and
+                                             Z(h)2 = p(p - 1)
+
+                                      h
+
+by Lemma 4.18. Consider a coset on which Z = 0. If its coefficients are not divisible by p,
+then all of them are nonzero, and their squares add up to at least (p-1)+(p-1)2 = p(p-1),
+
+with equality only for (1, . . . , 1, -(p - 1)). If they are divisible by p, at least two of them
+are nonzero, and their squares add up to at least 2p2. So exactly one coset carries Z, in
+
+the stated form.
+
+Non-cyclic Sylow subgroups. The cyclic factor in Corollary 4.10 cannot be replaced
+by a non-cyclic p-group.
+
+Example 4.20. Let D be the signed difference set with parameters (9, 8, -1) in Z23 whose
+coefficients D(x1, x2) form the rows (-1, -1, 1), (-1, -1, 1), (1, 1, 0) for x1 = 0, 1, 2. Here
+n = 9, and (D) = ±3i for every  = 0, with  a primitive cube root of unity,
+so 3 divides (D). But for each of the four subgroups P of order 3, every coset of P
+contains two coefficients of D that are not congruent modulo 3 (Figure 2). So neither the
+congruence of Corollary 4.10 nor the decomposition of Result 4.9 holds for any subgroup
+of order 3. Instead,
+
+            D = (0, 1)[(2, 0)] + (1, 0)[(0, 2)] - (1, 1)[(2, 2)] - (1, 2)[(2, 2)],
+
+a sum over all four subgroups of order 3. This is the form that the lemma of Ma and
+Schmidt [61, Lemma 3.2] (see [74, Lemma 4.2]) gives for a non-cyclic Sylow p-subgroup.
+
+    The lemma of Ma and Schmidt is proved for elements with nonnegative coefficients,
+and we do not know whether its conclusion holds for signed difference sets (Section 12).
+
+4.3 Characters of p-group quotients
+
+On a quotient H of order pt and exponent pJ the character values of the contraction lie in
+Z[pJ ], and the factorization of n in that ring restricts them. No self-conjugacy is assumed.
+For the contraction a of D to a quotient H of order N , Result 2.5 gives |(a)|2 = n for
+every character  = 0 of H, and Fourier inversion at 0 gives
+
+                                                                                                (4.1)
+                                      N a(0) = s + (a).
+
+                                                                =0
+
+Quotients of exponent 2, 3 and 4. Here the values (a) lie in Z, Z[] or Z[i], with
+ a primitive cube root of unity, and (4.1) leaves finitely many choices.
+
+Theorem 4.21 (quotients of exponent 2, 4 and 3). Let D be a signed difference set in
+G and H a quotient of G of order N .
+
+                                                19
+   x2
+
+0  1   2
+
+0 -1 -1 1
+
+x1 1 -1 -1 1  D=            +             -            -
+
+21 1 0            (0, 1)       (1, 0)        (1, 1)       (1, 2)
+                  [(2, 0)]     [(0, 2)]      [(2, 2)]     [(2, 2)]
+
+(a) D and the cosets of (1, 1)(b) four cosets, one of each subgroup of order 3
+
+Figure 2: The signed difference set D with parameters (9, 8, -1) in Z32 of Example 4.20,
+with D(x1, x2) in row x1, column x2. (a) The three cosets of (1, 1), marked by circle,
+square and triangle. (b) D as a signed sum of four cosets x + U , one of each subgroup U
+of order 3 (filled cells).
+
+(a) If H = Z2r with r  1 and n = m2, then N divides s + mT for some odd integer T
+     with |T |  2r - 1.
+
+(b) If 4H = 0 and n = m2 with m  0, then N divides
+
+              R-1           (N -R)/2
+
+                               
+
+              s + m j + 2             xj
+
+              j=1              j=1
+
+for some R with 1  R  N and N - R even, some j  {±1} and some integers
+xj such that each n - x2j is a square.
+
+  (c) If 3H = 0, then N divides s + j(N=1-1)/2(2Aj - Bj) for some integers Aj, Bj with
+       Aj2 - AjBj + Bj2 = n.
+
+Proof. In each part the number is N a(0), written by (4.1). In (a) every (a) is an integer
+with (a)2 = n, so (a) = ±m, and the 2r - 1 signs add up to an odd T . In (b) let
+R be the number of characters of H with values in {±1}. Such a character  = 0 has
+(a) = ±m. The other characters pair off with their conjugates, and (a) = A + Bi with
+A2 +B2 = n gives (a)+(a) = 2A. In (c) no character  = 0 is real, and (a) = A+B
+with norm A2 - AB + B2 = n gives (a) + (a) = 2A - B.
+
+    Part (a) with r = 1 is [44, Thm. 4.2], for difference sets [81, Thm. 2]. Part (b) extends
+Turyn's inversion over the Gaussian integers [81, Lemma 8] to every quotient with 4H = 0,
+and for (c) compare [81, Lemma 3] and [53, Lemmas 4.35, 4.36].
+
+Sylow divisibility. At the prime p, which is totally ramified in Z[pJ ], the equation
+|(a)|2 = n bounds the valuation of every (a), and (4.1) carries the bound to s.
+
+Theorem 4.22 (Sylow divisibility). Let D be a signed difference set in G, p a prime and
+H a quotient of G of order pt.
+
+                  20
+  (a) If p is odd and pe | n, then pmin(t,e/2) | s.
+
+  (b) If p = 2 and t  1, then n = m2 for an integer m. If 2w | m, then 2min(t,w) | s, and
+       if 2w  m and w < t, then 2w+1  s.
+
+Proof. Let pJ = exp H, let  be a primitive pJ -th root of unity, O = Z[],  = 1 -  and
+ = (pJ ), so that (p) = () in O and every character of H takes values in O. Complex
+conjugation  maps  to 1 - -1 = --1, so it preserves the -adic valuation v. For
+ = 0, the equation (a) ((a)) = n gives
+
+                                         2v((a)) = v(n)  e.
+
+    (a) For p odd,  is even, so v((a))  e/2   + 1 with  = e/2 - 1. By (4.1)
+the integer pta(0) - s lies in +1O, so its p-adic valuation is at least  + 1/, hence at
+least  + 1 = e/2. So pmin(t,e/2) divides s.
+
+    (b) For p = 2 and t  1 there is a character of order 2, whose value is an integer with
+square n, so n = m2. The argument of (a) with e = 2w and  = w - 1, where again
+e/2   + 1, gives 2min(t,w) | s. Now let 2w  m and w < t. The characters with values
+in {±1} other than 0 are odd in number, namely 2t - 1 if H has 2t elements of order at
+most 2, and each has the value ±m; let mT be the sum of these values, with T odd. The
+other characters pair off with their conjugates. Write (a) = w with   O. Then
+()w = (--1)ww with --1  1 (mod ), and ()   (mod ) because  acts
+trivially on O/O = F2. So
+
+                            (a) + ((a))  2w  0 (mod w+1),
+
+and the integer 2ta(0) - s - mT has 2-adic valuation at least w + 1. As t  w + 1 and
+mT  2w (mod 2w+1), we get s  2w (mod 2w+1).
+
+    The argument is Turyn's [81, Lemma 3] at the ramified prime, with the half step for
+odd e and the case p = 2 added; for difference sets the conclusion follows from [81, p. 334].
+
+Example 4.23. There is no signed difference set with parameters (112, 84, 20) in Z2×Z56.
+Here n = 64, so m = 8 and w = 3, and the Sylow 2-subgroup Z2 × Z8 is a quotient with
+t = 4 > w. So 16  s by Theorem 4.22(b), but s2 = 84 + 20 · 111 = 482.
+
+Elementary abelian 3-quotients. On an elementary abelian 3-group the cubes of the
+character values are determined up to conjugation, and this bounds the rank. We call the
+bound the cube rule.
+
+Theorem 4.24 (cube rule). Let D be a signed difference set in G with n = pm2, where
+p  1 (mod 3) is a prime and every prime divisor of m is  2 (mod 3), and write
+p = x2 - xy + y2 with integers x, y. If G has a quotient isomorphic to Z3r, then
+
+                                  r  2w + 1, w = v3(xy(x - y)).
+
+                                                       21
+Proof. Let H = Z3r be the quotient, a the contraction of D to H,  = e2i/3 and  = x+y,
+so that p = ¯. For  = 0 the value (a)  Z[] has norm pm2. The prime divisors of m
+
+are inert in Z[], so (a) = u m  or u m ¯ with a unit u. As u3 = ±1, we get (a)3 = ±
+
+or ±¯ with  = m33. Now
+
+                                  3 = (x3 + y3 - 3xy2) + 3xy(x - y) ,
+
+so  = 0 + 1 with v3(1) = w + 1 and 0  m3(x + y)  0 (mod 3), since p  (x + y)2
+
+(mod 3) and 3  m.
+    One sign. Modulo 3 we have (A + B)3  A3 + B3  A + B, and A + B  s (mod 3)
+
+for A + B = (a), because (a)  s (mod 1 - ). Also   ¯  0 (mod 3). So
+(a)3 =  or ¯ with one sign  for all  = 0, namely the one with 0  s (mod 3).
+
+Let  () = 1 in the first case and -1 in the second; then  () = - ().
+
+    Frobenius. Let g be the coefficient of [g] in the cube a3 of a in Z[H]. Modulo 3,
+
+a3           a(h)3  [3h],  which  is   a  multiple  of  [0]  since  3H  =  0.  So  g    0  (mod  3)  for  g  =  0.
+
+          h
+
+    Inversion.      We     have  3r g  =        (a)3    (g).  In    3r(g - -g)     the  trivial  character   and
+
+                                              
+
+the terms with 0 cancel, and pairing  with  gives
+
+                                          3r(g - -g) = 3  1 g
+
+with an integer g that is a sum of ±1 over the 3r-1 pairs with (g) = 1. So g is odd for
+g = 0, and 0 = 0. By the Frobenius step 3r+1 divides the left side, so 3r-w-1 | g.
+
+    Parseval. The function g   g is ( - 2)-1 times a sum of the (3r - 1)/2 orthogonal
+
+functions  - , one for each pair. Hence
+
+                                          3  g2 = 3r(3r - 1).
+
+                                               g
+
+As g2  9r-w-1 for the 3r -1 elements g = 0, we get 3·9r-w-1  3r, that is, r  2w+1.
+
+    The bound uses neither k nor . It is attained by the Paley difference sets in the
+additive groups of GF(27), where n = 7 = 32 - 3 · 1 + 12, w = 1 and r = 3, and of
+GF(243), where n = 61 = 92 - 9 · 4 + 42, w = 2 and r = 5.
+
+Example 4.25. There is no signed difference set with parameters (243, 45, 2) in Z35: here
+n = 43 = 72 - 7 · 1 + 12 and xy(x - y) = 42, so w = 1 and r  3. Likewise there is none
+with parameters (81, 20, 1) in Z43, where n = 19 = 52 - 5 · 2 + 22 and w = 1.
+
+    Further criteria of this family are in Appendix A: a count of the nonzero coefficients
+in each coset under Turyn's congruence, the cosets of P counted by type and arguments
+on the block structure under Ma's lemma, two criteria for a non-cyclic Sylow 2-subgroup,
+and the slice profiles of 2-groups at n = 4e.
+
+                                                        22
+5 Primes dividing n exactly once
+
+The congruences of Section 4 come from a prime p with p2 | n and give no condition
+at a prime that divides n exactly once, written p  n. Two classical tools remain: the
+vanishing of character values in characteristic p (Corollary 5.2) and, for p = 2, Wilbrink's
+theorem (Theorem 5.3). The new result of this section, Theorem 5.6, treats a prime
+p  n that divides v, where McFarland's theorem does not apply: it gives congruences
+modulo p between the restrictions of D to the cosets of the subgroup of index p. Its
+consequences are the nonexistence of signed difference sets with p  n in groups of order
+pw with 3  w  p - 2 (Corollary 5.7), congruences for the number of nonzero coefficients
+of D on each coset (Corollary 5.9), and a multiplier theorem at the prime p (Theorem 5.10).
+
+5.1 Vanishing modulo p and Wilbrink's theorem
+
+For  a  field  F,  a  homomorphism  :  G    F×  and  A    Z[G]  let  (A)  =         A(x)(x).
+
+                                                                                 x
+
+Result 5.1 ([71, §6.3, p. 160]; cf. [53, §4.2]). Let D be a difference set in G, let p be a
+
+prime dividing n, and let  be a nontrivial character of G into a field of characteristic p.
+Then at least one of (D) and (D(-1)) is 0.
+
+Corollary 5.2. Let D be a signed difference set in G, p a prime dividing n, F a field of
+characteristic p, and  : G  F× a homomorphism with (G) = 0. Then
+
+                      (D) (D(-1)) = 0 in F.
+
+Proof. As in [71], apply  to DD(-1) = n + G.
+
+    Every  = 1 has (G) = 0, so one of (D) and (D(-1)) = -1(D) vanishes, and
+each alternative is a system of linear congruences modulo p on the coefficients of D. The
+proofs below decide between the two through complex characters.
+
+Lifting characters. Let p be a prime, H a finite abelian group with p  |H| and e =
+
+exp H, let p be a prime ideal of Z[e] above p, and let F = Z[e]/p. Every homomorphism
+ : H  F× is the reduction modulo p of exactly one complex character  of H, and for
+
+A  Z[H]
+
+                      (A) = (A) + p, (A(-1)) = (A) + p.                                       (5.1)
+
+Fourier inversion holds over F: two elements of F[H] are equal if all  agree on them.
+Since p is unramified in Q(e), an integer in p2 is divisible by p2.
+
+Theorem 5.3 (Wilbrink [84], Arasu [3]; for difference sets). Let D be a signed difference
+set with parameters (v, k, ) in G such that v is odd, n  2 (mod 4), gcd(v, n) = 1 and
+2  M (n, exp G). Then k = (v - 1)/2 or k = (v + 1)/2.
+
+    The proof of [71, Prop. 6.3.6] for difference sets applies, with a translate D(2) = D from
+Corollary 2.11; for n  2 (mod 4) the theorem is Arasu's [3], and Wilbrink [84] treated
+
+                                            23
+

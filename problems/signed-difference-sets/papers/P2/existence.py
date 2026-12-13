@@ -2,17 +2,25 @@
 p2-baseline-4 with the four Z110 sets, drafts/c7-log.md) and data/gordon-0363d5b.tsv: build/existence.tex (macros),
 build/existence-methods.tex (sets per method), build/existence-credits.tex (known constructions behind our sets),
 build/existence-triples.tex (the parameter triples with their groups), build/existence-nonmult.tex (the sets with a
-non-multiplier). latexmk runs it after numbers.py, whose count of our sets it checks. The structure counts are computed
-here, not Lean-checked. Every table and list is written in a fixed order."""
+non-multiplier). Our sets are those numbers.split counts as ours (open in version 2.0 of Gordon's table, not in print);
+data/existence/ keeps every set we verified, and the sets v2.0 or print decides leave the tables. The first public
+record of each set is census.py's (data/cases.tsv). latexmk runs it after census.py; it checks numbers.py's count of our
+sets. The structure counts are computed here, not Lean-checked. Every table and list is written in a fixed order."""
 import collections
 import csv
+import importlib.util
+import io
 import math
 import re
 from pathlib import Path
 
 HERE = Path(__file__).parent
+_spec = importlib.util.spec_from_file_location("p2_numbers", HERE / "numbers.py")  # not `numbers`: a stdlib module
+nb = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(nb)
 DATA = HERE / "data" / "existence"
 GORDON_UPDATE = HERE / "data" / "gordon-0363d5b.tsv"
+CASES_TSV = HERE / "data" / "cases.tsv"  # census.py's output: the first public record of every case
 BUILD = HERE / "build"
 
 EXISTS = "exists"
@@ -33,13 +41,17 @@ FIRST_MASSELOT, FIRST_GOKANAKONDA = "masselot", "gokanakonda"  # R121: Masselot 
 # a triple goes to the first source in this order that has a set of it: Masselot, Gokanakonda, ours (public 2026-11-05 to
 # 11-19; ranked before [A] as in drafts/c7-log.md), ProofXiv A (2026-11-16), Johnson (2026-11-25)
 FIRST_FMX = "fmx"  # Feng, Momihara and Xiang 2016, Table 1 and Section 4.3 (drafts/source-check.md X1, X2, X4; the user's decision)
-FIRST_ORDER = (FIRST_FMX, FIRST_MASSELOT, FIRST_GOKANAKONDA, FIRST_OURS, FIRST_A, FIRST_JOHNSON)
+FIRST_ORDER = (FIRST_FMX, FIRST_MASSELOT, FIRST_GOKANAKONDA, FIRST_OURS, FIRST_A, FIRST_JOHNSON)  # same-day order
+# census.py's first-public sources (data/cases.tsv) -> the words above
+FIRST_OF_CENSUS = {"literature": FIRST_FMX, "masselot": FIRST_MASSELOT, "gokanakonda": FIRST_GOKANAKONDA,
+                   "ours": FIRST_OURS, "this-paper": FIRST_OURS, "proofxiv-a": FIRST_A, "johnson": FIRST_JOHNSON}
+PAPER_DATE = "9999"  # a set first public in this paper
 
 # method class in methods.tsv -> (macro key, table name); grouped as in the table
 LEAN, KNOWN, SEARCH = "lean", "known", "search"
 GROUP_TITLE = {
-    LEAN: "Constructions (general theorems in Lean)",
-    KNOWN: "Known constructions and frameworks, applied or carried over (Lean checks each set)",
+    LEAN: "Constructions (general theorems)",
+    KNOWN: "Known constructions and frameworks, applied or carried over",
     SEARCH: "Searches",
 }
 CLASSES = [
@@ -75,6 +87,9 @@ CLASSES = [
     (SEARCH, "inertia descent (weighing circulant + coset lift)", "inertia", "Inertia descent"),
     (SEARCH, "fibre transfer to another complement of the same order", "fibre", "Fibre transfer to another complement"),
 ]
+# the methods' names in the note of tab:methods on the sets that Gordon's table also decides (by table key)
+GORDON_NOTE_NAME = {"hcg": "He, Chen and Ge's product construction", "exhaustive": "exhaustive search",
+                    "multorbit": "the search on the orbits of a multiplier group"}
 # sub-counts of the transfer class, by the quotient named in the method text
 TRANSFER_KINDS = [("transferTwo", "cyclic quotient of order 2"), ("transferThree", "cyclic quotient of order 3"),
                   ("transferFour", "cyclic quotient of order 4"), ("transferNoncyclic", "non-cyclic quotient"),
@@ -138,20 +153,26 @@ def by_params(r: dict) -> tuple:
 
 
 def main() -> None:
-    methods = read(DATA / "methods.tsv")
+    rows = list(csv.DictReader(io.StringIO(nb.baseline_text("instances.csv"))))
+    status = {r["id"]: r["status"] for r in rows}
+    ours = {r["id"] for r in nb.split(rows).ours if r["status"] == EXISTS}
+    stored = read(DATA / "methods.tsv")  # every set we verified
+    assert ours <= {r["id"] for r in stored}, "our sets without a row in data/existence/methods.tsv"
+    methods = [r for r in stored if r["id"] in ours]
     triples = read(DATA / "triples.tsv")
     structure = {r["object"]: r for r in read(DATA / "structure.tsv")}
     primes = read(DATA / "prime_detail.tsv")
     credits = read(DATA / "credits.tsv")
-    gordon_rows = [r for r in read(GORDON_UPDATE) if r["our_status"] == EXISTS]
-    gordon = {r["id"] for r in gordon_rows}
+    gordon_rows = [r for r in read(GORDON_UPDATE) if r["our_status"] == EXISTS and r["id"] in ours]
+    gordon = {r["id"] for r in gordon_rows}  # empty: version 2.0's decisions are not ours (kept for the notes)
     by_id = {r["id"]: r for r in methods}
     cls = {c: (grp, key, name) for grp, c, key, name in CLASSES}
     unknown = {r["method_class"] for r in methods} - set(cls)
     assert not unknown, f"method classes without a table row: {unknown}"
-    assert gordon <= set(by_id), "Gordon-decided rows that are not our sets"
     assert len(methods) == len(by_id) == baseline_sets(), "data/existence/ is not at the baseline of numbers.py"
-    first = {r["id"]: r["first_public"] for r in read(DATA / "first_public.tsv")}
+    census = {r["id"]: r for r in read(CASES_TSV) if r["id"] in ours}
+    first = {i: FIRST_OF_CENSUS[r["first_public"]] for i, r in census.items()}
+    first_date = {i: r["first_public_date"] or PAPER_DATE for i, r in census.items()}
     assert set(first) == set(by_id) and set(first.values()) <= set(FIRST_ORDER)
     BUILD.mkdir(exist_ok=True)
     out = []
@@ -172,7 +193,8 @@ def main() -> None:
             macro("exFirstFmx", fmt(sum(w == FIRST_FMX for w in first.values()))),
             macro("exFirstJohnson", fmt(sum(w == FIRST_JOHNSON for w in first.values()))),
             macro("exFirstMasselot", fmt(sum(w == FIRST_MASSELOT for w in first.values()))),
-            macro("exFirstGokanakonda", fmt(sum(w == FIRST_GOKANAKONDA for w in first.values())))]
+            macro("exFirstGokanakonda", fmt(sum(w == FIRST_GOKANAKONDA for w in first.values()))),
+            macro("exFirstOthers", fmt(sum(w != FIRST_OURS for w in first.values())))]  # another source first (R148 O1)
     assert TRANSFER_EXPLAINS <= sum(cls[r["method_class"]][1] == "transfer" for r in methods)
     out += [macro("exTransferReach", fmt(TRANSFER_REACH)), macro("exTransferExplains", fmt(TRANSFER_EXPLAINS))]
     out += [macro("exSets", fmt(len(methods))),
@@ -195,29 +217,35 @@ def main() -> None:
 
     body = []
     for grp in (LEAN, KNOWN, SEARCH):
-        body.append(rf"\multicolumn{{4}}{{@{{}}l}}{{\emph{{{GROUP_TITLE[grp]}}}}}\\")
+        body.append(rf"\multicolumn{{3}}{{@{{}}l}}{{\emph{{{GROUP_TITLE[grp]}}}}}\\")
         for c, (g, key, name) in cls.items():
-            if g == grp:
-                body.append(f"\\quad {name} & {fmt(taken[c])} & {fmt(found[c])} & {fmt(gordon_by[c]) if gordon_by[c] else ''}\\\\")
+            if g == grp and (taken[c] or found[c]):  # a method whose sets all left (in print, or in v2.0) goes
+                body.append(f"\\quad {name} & {fmt(taken[c])} & {fmt(found[c])}\\\\")
     body.append(r"\midrule")
-    body.append(f"All & {fmt(len(methods))} & & {fmt(len(gordon))}\\\\")
+    body.append(f"All & {fmt(len(methods))} & \\\\")
+    missing_note = [cls[c][1] for c in gordon_by if cls[c][1] not in GORDON_NOTE_NAME]
+    assert not missing_note, f"methods with sets that Gordon's table decides, without a name for the note: {missing_note}"
+    gordon_note = [f"{fmt(gordon_by[c])} from {GORDON_NOTE_NAME[key]}" for c, (g, key, name) in cls.items() if gordon_by[c]]
+    gordon_note = (", ".join(gordon_note[:-1]) + " and " + gordon_note[-1] if len(gordon_note) > 1
+                   else gordon_note[0] if gordon_note else "")
+    gordon_note = (r""" Version~2.0 of Gordon's table (12 November 2026) also decides """ + fmt(len(gordon))
+                   + r""" of the sets~\cite{gordon-db-0363d5b}: """ + gordon_note + ".") if gordon else ""
     (BUILD / "existence-methods.tex").write_text(r"""% generated by existence.py from data/existence/methods.tsv; do not edit
 \begingroup\small
-\begin{longtable}{@{}p{0.7\textwidth}rrr@{}}
-\caption{The new sets by method.}\label{tab:methods}\\
+\begin{longtable}{@{}p{0.7\textwidth}rr@{}}
+\caption{The sets of this paper by method.}\label{tab:methods}\\
 \toprule
-Method & Sets & Found & Gordon\\
+Method & Sets & Found\\
 \midrule
 \endfirsthead
 \toprule
-Method & Sets & Found & Gordon\\
+Method & Sets & Found\\
 \midrule
 \endhead
 """ + "\n".join(body) + r"""
 \bottomrule
-\multicolumn{4}{@{}p{0.95\textwidth}@{}}{\footnotesize Sets: the sets credited to the method. Found: the sets the method
-produced, including those another method produced first. Gordon: sets of the first column that version~2.0 of
-Gordon's table (12 November 2026) also decides~\cite{gordon-db-0363d5b}.}
+\multicolumn{3}{@{}p{0.95\textwidth}@{}}{\footnotesize Sets: the sets credited to the method. Found: the sets the method
+produced, including those another method produced first.""" + gordon_note + r"""}
 \end{longtable}
 \endgroup
 """, encoding="utf-8", newline="\n")
@@ -225,6 +253,7 @@ Gordon's table (12 November 2026) also decides~\cite{gordon-db-0363d5b}.}
     # --- credits
     rows, credited = [], set()
     for c in credits:
+        assert not c["construction"].lower().startswith("the same"), f"credit {c['key']}: name the construction (R153 F12)"
         ids = c["ids"].split()
         missing = [i for i in ids if i not in by_id]
         assert not missing, f"credit {c['key']}: not our sets {missing}"
@@ -238,19 +267,19 @@ Gordon's table (12 November 2026) also decides~\cite{gordon-db-0363d5b}.}
     (BUILD / "existence-credits.tex").write_text(r"""% generated by existence.py from data/existence/credits.tsv and methods.tsv; do not edit
 \begingroup\small
 \begin{longtable}{@{}p{0.24\textwidth}p{0.41\textwidth}p{0.28\textwidth}@{}}
-\caption{Constructions in print behind the new sets.}\label{tab:credits}\\
+\caption{Constructions in print behind the sets of this paper.}\label{tab:credits}\\
 \toprule
-Sets & Construction & New here\\
+Sets & Construction & In this paper\\
 \midrule
 \endfirsthead
 \toprule
-Sets & Construction & New here\\
+Sets & Construction & In this paper\\
 \midrule
 \endhead
 """ + "\n\\addlinespace\n".join(rows) + r"""
 \bottomrule
-\multicolumn{3}{@{}p{0.95\textwidth}@{}}{\footnotesize $^\dagger$\,Also decided by version~2.0 of Gordon's table
-(12 November 2026)~\cite{gordon-db-0363d5b}. Every set is verified formally.}
+\multicolumn{3}{@{}p{0.95\textwidth}@{}}{\footnotesize """ + (r"""$^\dagger$\,Also decided by version~2.0 of Gordon's table
+(12 November 2026)~\cite{gordon-db-0363d5b}. """ if gordon else "") + r"""Every set is verified formally.}
 \end{longtable}
 \endgroup
 """, encoding="utf-8", newline="\n")
@@ -263,20 +292,26 @@ Sets & Construction & New here\\
     trows, elsewhere = [], []
     first_by = {w: [] for w in FIRST_ORDER}  # triples without a set elsewhere in the table, by the first public source
     assert triples == sorted(triples, key=lambda t: (int(t["v"]), int(t["k"]), int(t["lambda"])))
-    for t in triples:
-        ours = groups_of(t["our_groups (row)"])
-        other = groups_of(t["exists_not_ours_on (row: status exists, no Solution of ours)"])
-        assert all(i in by_id for _, i in ours), t
+    OUR_COL, OTHER_COL = "our_groups (row)", "exists_not_ours_on (row: status exists, no Solution of ours)"
+    kept = []
+    for t in triples:  # triples.tsv lists every set we verified: the sets not ours move to the other column
+        listed = groups_of(t[OUR_COL])
+        assert all(status[i] == EXISTS for _, i in listed), t
+        ours_t = [(s, i) for s, i in listed if i in by_id]
+        if ours_t:
+            kept.append((t, ours_t, groups_of(t[OTHER_COL]) + [(s, i) for s, i in listed if i not in by_id]))
+    for t, ours_t, other in kept:
         if other:
             elsewhere.append(t)
-        else:  # no set in the table: whose set was public first, in the order FIRST_ORDER
-            who = {first[i] for _, i in ours}
-            first_by[next(w for w in FIRST_ORDER if w in who)].append(t)
-        gs = ", ".join(group_tex(s) + (DAGGER if i in gordon else "") for s, i in ours)
+        else:  # no set in the table: whose set was public first (the earliest record; same day in the order FIRST_ORDER)
+            i = min((i for _, i in ours_t), key=lambda i: (first_date[i], FIRST_ORDER.index(first[i])))
+            first_by[first[i]].append(t)
+        gs = ", ".join(group_tex(s) + (DAGGER if i in gordon else "") for s, i in ours_t)
         trows.append(f"{t['v']} & {t['k']} & {t['lambda']}{STAR if other else ''} & {t['n']} & {gs}\\\\")
-    assert sum(len(groups_of(t["our_groups (row)"])) for t in triples) == len(methods)
-    new_gordon = sum(not groups_of(t["exists_not_ours_on (row: status exists, no Solution of ours)"])
-                     and any(i in gordon for _, i in groups_of(t["our_groups (row)"])) for t in triples)
+    assert sum(len(ours_t) for _, ours_t, _ in kept) == len(methods)
+    new_gordon = sum(not other and any(i in gordon for _, i in ours_t) for _, ours_t, other in kept)
+    triples = [t for t, ours_t, _ in kept]
+    cyclic_among = {id(t): any(len(s) == 1 for s, _ in ours_t) for t, ours_t, _ in kept}
     lam_neg = sum(int(t["lambda"]) < 0 for t in triples)
     admits_ds = sum(int(t["k"]) * (int(t["k"]) - 1) == int(t["lambda"]) * (int(t["v"]) - 1) for t in triples)
     out += [macro("exTriples", fmt(len(triples))),
@@ -296,7 +331,7 @@ Sets & Construction & New here\\
             macro("exTriplesFirstJohnson", fmt(len(first_by[FIRST_JOHNSON]))),
             macro("exTriplesElsewhere", fmt(len(elsewhere))),
             macro("exTriplesElsewhereList", ", ".join(triple_tex(t["v"], t["k"], t["lambda"]) for t in elsewhere)),
-            macro("exTriplesCyclic", fmt(sum(t["cyclic_among_ours"] == YES for t in triples))),
+            macro("exTriplesCyclic", fmt(sum(cyclic_among[id(t)] for t in triples))),
             macro("exTriplesNegLam", fmt(lam_neg)),
             macro("exTriplesAdmitDS", fmt(admits_ds))]
     assert admits_ds == 0 and lam_neg == 0, "the text says no triple admits an ordinary DS or has lambda < 0"
@@ -304,7 +339,7 @@ Sets & Construction & New here\\
     (BUILD / "existence-triples.tex").write_text(r"""% generated by existence.py from data/existence/triples.tsv; do not edit
 \begingroup\footnotesize
 \begin{longtable}{@{}rrrrp{0.72\textwidth}@{}}
-\caption{Parameters of the new sets and the groups that carry them.}\label{tab:triples}\\
+\caption{Parameters of the sets of this paper and the groups that carry them.}\label{tab:triples}\\
 \toprule
 $v$ & $k$ & $\lambda$ & $n$ & Groups\\
 \midrule
@@ -315,8 +350,8 @@ $v$ & $k$ & $\lambda$ & $n$ & Groups\\
 \endhead
 """ + "\n".join(trows) + r"""
 \bottomrule
-\multicolumn{5}{@{}p{0.95\textwidth}@{}}{$^\ast$\,A set with these parameters is also known on another group.
-$^\dagger$\,Also decided by version~2.0 of Gordon's table (12 November 2026)~\cite{gordon-db-0363d5b}.}
+\multicolumn{5}{@{}p{0.95\textwidth}@{}}{$^\ast$\,A set with these parameters is also known on another group.""" + (r"""
+$^\dagger$\,Also decided by version~2.0 of Gordon's table (12 November 2026)~\cite{gordon-db-0363d5b}.""" if gordon else "") + r"""}
 \end{longtable}
 \endgroup
 """, encoding="utf-8", newline="\n")
@@ -400,7 +435,7 @@ $^\dagger$\,Also decided by version~2.0 of Gordon's table (12 November 2026)~\ci
     (BUILD / "existence-nonmult.tex").write_text(r"""% generated by existence.py from data/existence/structure.tsv, prime_detail.tsv; do not edit
 \begingroup\small
 \begin{longtable}{@{}rrrlrrl@{}}
-\caption{The new sets with a prime $p\mid n$, $p\nmid v$, that is not a multiplier up to sign.}\label{tab:nonmult}\\
+\caption{The stored sets with a prime $p\mid n$, $p\nmid v$, that is not a multiplier up to sign.}\label{tab:nonmult}\\
 \toprule
 $v$ & $k$ & $\lambda$ & Group & $n$ & $\gcd(v,n)$ & $p$\\
 \midrule

@@ -1,0 +1,115 @@
+===== General.IsSDS.dvd_of_oneZero
+lean/SignedDifferenceSets/General/OneZeroDvd.lean:107
+/-- Prop. onezero (a) with `m ∣ v` (R144 F4): an SDS `(v, v − 1, λ)` with `v ≥ 2` and
+`n = v − 1 − λ = m² ≡ 1 (mod 4)` has `m ∣ s` and `m ∣ v`. -/
+theorem IsSDS.dvd_of_oneZero (hD : IsSDS (Fintype.card G - 1) lam D) (hv : 2 ≤ Fintype.card G)
+    {m : ℤ} (hm : m * m = (Fintype.card G : ℤ) - 1 - lam)
+    (h4 : ((Fintype.card G : ℤ) - 1 - lam) % 4 = 1) :
+    m ∣ ∑ x, (D x : ℤ) ∧ m ∣ (Fintype.card G : ℤ) := by
+===== General.IsSDS.skew_of_oneZero
+lean/SignedDifferenceSets/General/OneZeroSkew.lean:58
+/-- Prop. onezero (b): an SDS `(v, v − 1, λ)` with `v ≥ 2` and `n = v − 1 − λ ≡ 3 (mod 4)` has
+`v` odd and `λ = −1`, and its translate `D'` with `D'(0) = 0` is skew: `D'(−x) = −D'(x)`. -/
+theorem IsSDS.skew_of_oneZero (hD : IsSDS (Fintype.card G - 1) lam D) (hv : 2 ≤ Fintype.card G)
+    (h4 : ((Fintype.card G : ℤ) - 1 - lam) % 4 = 3) :
+    Odd (Fintype.card G) ∧ lam = -1 ∧ ∀ z, D z = 0 → ∀ x, D (-x + z) = -D (x + z) := by
+===== IsSDS.sum_eq_zero_or
+NOT FOUND
+===== General.ma_comb
+lean/SignedDifferenceSets/General/MaRules.lean:38
+/-- Prop. macomb (C29): in the setting (M) with `n ≠ 0`, distinct primes `q ∈ qs` with
+`q ∤ |H|`, `q` self-conjugate modulo `exp H` and `q^(2 j_q) ∣ n` give `p^b ∏ q^(j_q) ≤ 2c`. -/
+theorem ma_comb [Fintype K] [hp : Fact p.Prime] {φ : G →+ ZMod (p ^ J * p) × K}
+    (hφ : Function.Surjective φ)
+    (hcard : Fintype.card G = c * Fintype.card (ZMod (p ^ J * p) × K)) (hi : 0 < i)
+    (hc : ∀ x : K, p ^ i • x = -x) (hn : (p : ℤ) ^ (2 * b) ∣ (k : ℤ) - lam) (hk : (k : ℤ) ≠ lam)
+    {D : G → SignType} (hD : IsSDS k lam D) (qs : Finset ℕ) (j : ℕ → ℕ)
+    (hqs : ∀ q ∈ qs, q.Prime ∧ ¬ q ∣ Fintype.card (ZMod (p ^ J * p) × K) ∧
+      (∃ iq, 0 < iq ∧ ∀ x : ZMod (p ^ J * p) × K, q ^ iq • x = -x) ∧
+      (q : ℤ) ^ (2 * j q) ∣ (k : ℤ) - lam) :
+    p ^ b * ∏ q ∈ qs, q ^ j q ≤ 2 * c := by
+===== General.ma_mod8
+lean/SignedDifferenceSets/General/MaRules.lean:64
+/-- Cor. mod8 (C26): in the setting (M) with `p = 2` and `4 ∣ n`,
+`8 ∣ 2s − (k + λ(2c − 1))` for `s = Σ D`. -/
+theorem ma_mod8 [Fintype K] {φ : G →+ ZMod (2 ^ J * 2) × K} (hφ : Function.Surjective φ)
+    (hcard : Fintype.card G = c * Fintype.card (ZMod (2 ^ J * 2) × K)) (hi : 0 < i)
+    (hc : ∀ x : K, 2 ^ i • x = -x) (hn : (4 : ℤ) ∣ (k : ℤ) - lam) {D : G → SignType}
+    (hD : IsSDS k lam D) :
+    (8 : ℤ) ∣ 2 * ∑ x, (D x : ℤ) - (k + lam * (2 * (c : ℤ) - 1)) := by
+===== General.block
+lean/SignedDifferenceSets/General/MaRules.lean:93
+`p a − S = η p^a (P − p)[h₀]`, with `S(z) = Σ_{t < p} a(z + t (p^J, 0))`. -/
+theorem block [Finite K] [Fact p.Prime] [DecidableEq K] {a : ℕ} {φ : G →+ ZMod (p ^ J * p) × K}
+    (hφ : Function.Surjective φ) (hi : 0 < i) (hc : ∀ x : K, p ^ i • x = -x)
+    (hn : (k : ℤ) - lam = (p : ℤ) ^ (2 * a)) {D : G → SignType} (hD : IsSDS k lam D) :
+    ∃ h₀ : ZMod (p ^ J * p) × K, ∃ η : ℤ, (η = 1 ∨ η = -1) ∧ ∀ z,
+      (p : ℤ) * contract φ D z -
+          ∑ t ∈ Finset.range p, contract φ D (z + t • (((p ^ J : ℕ) : ZMod (p ^ J * p)), 0)) =
+        (p : ℤ) ^ a * if p • (z - h₀) = 0 then η * (1 - p * if z = h₀ then 1 else 0) else 0 := by
+===== General.exists_fixed_of_defect
+lean/SignedDifferenceSets/General/Defect.lean:29
+`g ∈ (t − 1) G`) and a translate of `D` is fixed by `x ↦ t x`. -/
+theorem exists_fixed_of_defect (hD : IsSDS k lam D) {n₁ m : ℤ} (hnm : (k : ℤ) - lam = n₁ * m)
+    (hn₁ : 0 < n₁) (hm : 0 < m) (hcop : IsCoprime (Fintype.card G : ℤ) n₁) {t : ℕ}
+    (htv : Nat.Coprime t (Fintype.card G))
+    (ht : ∀ p : ℕ, p.Prime → (p : ℤ) ∣ n₁ → ∃ f : ℕ, ∀ x : G, t • x = p ^ f • x)
+    (hL : (Fintype.card G : ℤ) - 2 * |∑ x, (D x : ℤ)| + lam < n₁) :
+    (∃ g : G, (∃ x₀ : G, g = t • x₀ - x₀) ∧ ∀ x, D x = D (t • x - g)) ∧
+      ∃ c : G, ∀ x, D (t • x + c) = D (x + c) := by
+===== General.exists_fixed_of_ramified_one
+lean/SignedDifferenceSets/General/RamifiedOne.lean:26
+`D` is fixed by `x ↦ t x`. -/
+theorem exists_fixed_of_ramified_one (hD : IsSDS k lam D) {q E f t v' : ℕ} (hq : q.Prime)
+    {n' : ℤ} (hn : (k : ℤ) - lam = (q : ℤ) ^ E * n') (hn' : ¬ (q : ℤ) ∣ n')
+    (hv : Fintype.card G = q * v') (hqv : ¬ q ∣ v') (htv : Nat.Coprime t (Fintype.card G))
+    (htf : t % v' = q ^ f % v')
+    (hL : (Fintype.card G : ℤ) - 2 * ∑ x, (D x : ℤ) + lam < (q : ℤ) ^ (E - 1)) :
+    (∃ g : G, (∃ x₀ : G, g = t • x₀ - x₀) ∧ ∀ x, D x = D (t • x - g)) ∧
+      ∃ c : G, ∀ x, D (t • x + c) = D (x + c) := by
+===== General.IsSDS.k_eq_of_lineBlocks
+lean/SignedDifferenceSets/General/LineBlocks.lean:31
+/-- Thm. lineblocks (C64), "Moreover": with `|V| ≥ 2` the fibre sums are
+`Σ_(ρ x = y) D x = p (b + ε [y = y₀])` (`ε = ±1`) and `k = p² + |V| b² + 2 ε b`. -/
+theorem IsSDS.k_eq_of_lineBlocks {p k i : ℕ} {lam : ℤ} [hp : Fact p.Prime] (hodd : p % 2 = 1)
+    {D : G → SignType} (hD : IsSDS k lam D) (hn : (k : ℤ) - lam = (p : ℤ) ^ 2)
+    (hi : 0 < i) (hc : ∀ x : V, p ^ i • x = -x) (cls : Fin (p + 1) → Cls G V p)
+    (hr : ∀ j, (cls j).r = 1) (hψ : ∀ j, Function.Surjective (cls j).ψ)
+    (ρ : G →+ V) (hρ : ∀ j y, ((cls j).ψ y).2 = ρ y) (hρs : Function.Surjective ρ)
+    (hId : ∀ y, ρ y = 0 → bracket cls y = ((p : ℤ) * p) * if y = 0 then 1 else 0)
+    (hcard : Fintype.card G = p * p * Fintype.card V) (hV : 2 ≤ Fintype.card V) :
+    ∃ b ε : ℤ, ∃ y₀ : V, (ε = 1 ∨ ε = -1) ∧
+      (∀ y, contract ρ D y = p * (b + if y = y₀ then ε else 0)) ∧
+      (k : ℤ) = p ^ 2 + Fintype.card V * b ^ 2 + 2 * ε * b := by
+===== General.exists_x0
+lean/SignedDifferenceSets/General/ArasuMa.lean:26
+/-- Thm. signedam (C88) as printed, with `t`, `t'`, `K`, `b₀` constructed. -/
+theorem exists_x0 {p w e k : ℕ} {lam : ℤ} [NeZero w] [NeZero (p * w)] (hp : p.Prime)
+    (hpw : ¬ p ∣ w) (hn : (k : ℤ) - lam = (p : ℤ) ^ e) (h4 : p ^ e / p % 4 = 3)
+    (htw : ∀ δ : ZMod w, δ ≠ 0 → (p - 1) • δ = 0 →
+      ∃ x : ZMod w, 4 • x = 0 ∧ addOrderOf (x * δ) = 2)
+    {D : ZMod (p * w) → SignType} (hD : IsSDS k lam D) :
+    ∃ X A : ZMod w → ℤ, (∀ j, (A j = -1 ∨ A j = 0 ∨ A j = 1) ∧
+      (A j + X j = -1 ∨ A j + X j = 0 ∨ A j + X j = 1)) ∧ (∀ j, |X j| ≤ 2) ∧
+      (∀ g, ∑ j, X j * X (j + g) = if g = 0 then (p : ℤ) ^ e else 0) ∧
+      (p : ℤ) * ∑ j, A j * A j + 2 * ∑ j, A j * X j = lam ∧
+      (11 ≤ p → 2 * (p : ℤ) ^ e - 2 * w ≤ lam) := by
+===== General.IsSDS.exists_translate_fixed_contract_selfConj
+lean/SignedDifferenceSets/General/SelfConjEven.lean:151
+satisfies `t x = p^f x` on `H` or is self-conjugate on `H` (the even power is automatic). -/
+theorem IsSDS.exists_translate_fixed_contract_selfConj [DecidableEq H] (hD : IsSDS k lam D)
+    (φ : G →+ H)
+    (hφ : Function.Surjective φ) {c : ℕ} (hcard : Fintype.card G = c * Fintype.card H)
+    (hn0 : (k : ℤ) - lam ≠ 0) (hcop : IsCoprime (Fintype.card H : ℤ) ((k : ℤ) - lam)) :
+    ∃ b : H, ∀ t : ℕ, Nat.Coprime t (Fintype.card H) →
+      (∀ p : ℕ, p.Prime → (p : ℤ) ∣ (k : ℤ) - lam →
+        (∃ f : ℕ, ∀ x : H, t • x = p ^ f • x) ∨ ∃ i : ℕ, 0 < i ∧ ∀ x : H, p ^ i • x = -x) →
+        ∀ h, contract φ D (t • h + b) = contract φ D (h + b) := by
+===== General.IsSDS.selfConjEven_contract
+lean/SignedDifferenceSets/General/SelfConjEven.lean:128
+/-- Turyn's parity for an SDS on a nontrivial quotient `H`: if `p` is self-conjugate on `H` and
+`n = k − λ ≠ 0`, then `p^(2j) ∥ n` for some `j`. -/
+theorem IsSDS.selfConjEven_contract (hD : IsSDS k lam D) {φ : G →+ H}
+    (hφ : Function.Surjective φ) {c : ℕ} (hcard : Fintype.card G = c * Fintype.card H) {p i : ℕ}
+    (hp : p.Prime) (hi : 0 < i) (hc : ∀ x : H, p ^ i • x = -x) (hH1 : ∃ g : H, g ≠ 0)
+    (hn0 : (k : ℤ) - lam ≠ 0) : SelfConjEven H p ((k : ℤ) - lam) := by

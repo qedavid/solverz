@@ -1,12 +1,16 @@
-"""The census of Section 9 against every source: Gordon's update (v2.0), the state of the table per source, the first
-public record of each case, the cases open in every source, the smallest open cases and, for 'How to attack a case', the
-reach of each sieve family. Writes build/census.tex (macros), build/tab-smallest-open.tex (Table tab:smallest) and
+"""The census of Section 10 against every source, with version 2.0 of Gordon's table as the reference (numbers.split):
+the step from the snapshot the work started from to v2.0, the state of the table per source, the first public record of
+each case, the cases open in every source, the smallest open cases and, for Appendix C, the reach of each sieve family
+and their overlaps. Writes build/census.tex (macros), build/tab-smallest-open.tex (Table tab:smallest) and
 data/cases.tsv (one row per case of Gordon's table). latexmk runs it after sieve.py: it reads the sieve's output
 (data/sieve.tsv, data/census/open.tsv) and checks its totals against build/numbers.tex and build/sieve.tex.
-Inputs: the derived source tables of data/census/ (SOURCES.md), the reviews' committed TSVs (R118, R119, R121), and
-data/existence/first_public.tsv as it is when this runs (the first public record of each of our sets), and two small
-committed files for what Section 9 names case by case: data/census/lists.tsv (the cases of C112, of Johnson's Theorem A,
-the open twins) and data/census/constants.tsv (counts taken from a review or a claim, each with its source)."""
+Inputs: the derived source tables of data/census/ (SOURCES.md), the reviews' committed TSVs (R118, R119, R121),
+data/existence/first_public.tsv as it is when this runs (which sources have each of our sets), our public records
+(papers/P2/zenodo/our-records.tsv at the baseline tag: the release's rule, the user 2026-12-05), and small committed
+files for what Section 10 names case by case: data/census/lists.tsv (the cases of C112, of Johnson's Theorem A, the
+open twins), data/census/constants.tsv (counts taken from a review or a claim, each with its source),
+data/census/compiled.tsv (the cases whose formal proof elsewhere was compiled here, R130, R131) and
+data/census/written.tsv (the cases with a written proof elsewhere that we have not checked)."""
 import csv
 import importlib.util
 import io
@@ -32,7 +36,7 @@ sv = load("p2_sieve", HERE / "sieve.py")
 CENSUS = HERE / "data" / "census"
 REVIEWS = nb.PROBLEM / "reviews"
 GORDON_V2_TSV = CENSUS / "gordon-v2.tsv"
-JOHNSON_TSV = CENSUS / "johnson-v1.1.tsv"
+JOHNSON_TSV = CENSUS / "johnson-v1.2.tsv"
 OPEN_TSV = sv.OPEN_TSV
 SIEVE_TSV = sv.SIEVE_TSV
 GORDON_LOCAL = nb.GORDON_UPDATE  # numbers.py's 105 rows: checked against GORDON_V2_TSV
@@ -43,11 +47,13 @@ MASSELOT_TSV = REVIEWS / "R121" / "masselot-cases.tsv"
 GOKANAKONDA_TSV = REVIEWS / "R121" / "gokanakonda-cases.tsv"
 GOKANAKONDA_CERTS_TSV = REVIEWS / "R121" / "tsv" / "gokanakonda-certificates.tsv"
 FOURNDRXXS_TSV = REVIEWS / "R121" / "4ndrxxs-cases.tsv"
-OUR_PUSHES_TSV = REVIEWS / "R121" / "firstpub.tsv"  # per case: our first push with today's verdict
+OUR_RECORDS = "papers/P2/zenodo/our-records.tsv"  # at the baseline: per key our first push that states its answer (ours.py)
 TYPOLOGY_TSV = HERE / "data" / "open" / "typology.tsv"
 SEARCHES_TSV = HERE / "data" / "open" / "searches.tsv"
 LISTS_TSV = CENSUS / "lists.tsv"  # list, id, source: the open cases Section 9 names (C112, Theorem A, the twins)
 CONSTANTS_TSV = CENSUS / "constants.tsv"  # name, value, source: counts from a review or a claim, not recomputed here
+COMPILED_TSV = CENSUS / "compiled.tsv"  # id, key, source, review, how: another source's Lean proof, compiled here
+WRITTEN_TSV = CENSUS / "written.tsv"  # id, key, source, cite, where: a written proof elsewhere, not checked by us
 CASES_TSV = HERE / "data" / "cases.tsv"
 LITERATURE_TSV = HERE / "data" / "census" / "literature.tsv"  # sets in print before every repository (id, year, source)
 SMALLEST_TEX = nb.BUILD / "tab-smallest-open.tex"
@@ -59,10 +65,10 @@ GORDON_VERDICT = {"Yes": EXISTS, "All": EXISTS, "No": NONE, "Open": OPEN}
 GORDON_V1_OPEN = "Open"  # instances.csv `source`: "<status>@e3bf810"
 GORDON_HE_WU = "He-Wu"  # v2.0's method of the rows it takes from He and Wu
 GORDON_CHARACTER_SEARCH = "Character search (Gordon 2026)"  # numbers.py's gordonOwn rows
+GORDON_SINGER = "Singer projection"  # data/gordon-0363d5b.tsv's comment on the sets v2.0 builds from Singer difference sets
 KEY = re.compile(r"SDS\((\d+),(-?\d+),(-?\d+),\[([\d,]+)\]\)")
 SMALLEST_COUNT = 15  # decision D5
 BANDS = [("A", 0, 100), ("B", 100, 200), ("C", 200, 300), ("D", 300, 400), ("E", 400, 500)]  # as numbers.py's openBand
-LAST_PUSH = "2026-11-19"  # our last push before the paper (R119, R121)
 PROOFXIV_A_LEAN = "Lean"  # in a tier of claude_cases.tsv
 PROOFXIV_B_LITERATURE = {"eq343", "c99"}  # B's rows that rest on published nonexistence results (R118 B2)
 CORRECTION_ROW = re.compile(r"^\| (N\d[^|]*)\| ([^|]*)\| ([^|]*)\| ([^|]*)\|", re.M)
@@ -77,6 +83,7 @@ class Lst:
 
 
 DOUBLING_TWIN_CASES = 2  # halved parameters of the twin prime power difference set and its complement: not in the table
+PLAIN_COUNTS_TSV = nb.PROBLEM / "experiments" / "E39" / "counts.tsv"  # integer counts on the plain contraction, per case
 LIST_MACRO = {Lst.C112: "sevenFortyNine", Lst.THEOREM_A: "theoremA", Lst.TWINS: "twins"}
 C112_GROUP, C112_ORDER = [7, 49], 196
 TWINS_PARAMS = (243, 177, 96)
@@ -100,22 +107,25 @@ class Src:
     PAPER = "this-paper"  # ours, never pushed: first public in this paper
 
 
-# Public dates (SOURCES.md). Johnson: the first version deciding the case (johnson-v1.1.tsv `first_version`).
+# Public dates (SOURCES.md). Johnson: the first version deciding the case (johnson-v1.2.tsv `first_version`).
 DATE = {Src.GORDON_V1: "2026-04-24", Src.MASSELOT: "2026-08-12", Src.HE_WU: "2026-08-24", Src.GOKANAKONDA: "2026-09-13",
         Src.GORDON_V2: "2026-11-12", Src.PROOFXIV_A: "2026-11-16", Src.PROOFXIV_B: "2026-11-19",
         Src.FOURNDRXXS: "2026-11-28", Src.PAPER: "9999"}
-JOHNSON_DATE = {"v1.0": "2026-11-25", "v1.1": "2026-11-29"}
-# Same-day order: our push of 2026-11-19 (02:16 UTC) before B's posting that day
-TIE_ORDER = [Src.LITERATURE, Src.GORDON_V1, Src.MASSELOT, Src.HE_WU, Src.GOKANAKONDA, Src.OURS, Src.GORDON_V2,
-             Src.PROOFXIV_A, Src.PROOFXIV_B, Src.JOHNSON, Src.FOURNDRXXS, Src.PAPER]
+JOHNSON_DATE = {"v1.0": "2026-11-25", "v1.1": "2026-11-29", "v1.2": "2026-12-04"}
+# Same-day order, as the release's (zenodo/release.py, the user 2026-12-05): ProofXiv B's version 1 (2026-11-19 00:23 UTC)
+# before our push that day; ours before v2.0, ProofXiv A, Johnson and 4ndrxxs
+TIE_ORDER = [Src.LITERATURE, Src.GORDON_V1, Src.MASSELOT, Src.HE_WU, Src.GOKANAKONDA, Src.PROOFXIV_B, Src.OURS,
+             Src.GORDON_V2, Src.PROOFXIV_A, Src.JOHNSON, Src.FOURNDRXXS, Src.PAPER]
 LITERATURE_YEAR = {"Gordon's paper": "2023", "He–Chen–Ge": "2024", CORRECTION_RULE: "1994"}  # gordon, hcg, dgs71 + ajmp94
 FIRST_PUBLIC_SRC = {"fmx": {Src.LITERATURE}, "ours": {Src.OURS, Src.PAPER}, "masselot": {Src.MASSELOT}, "gokanakonda": {Src.GOKANAKONDA},
                     "proofxiv-a": {Src.PROOFXIV_A}, "johnson": {Src.JOHNSON}}  # data/existence/first_public.tsv's words
-# The sources of the state table, in its order, with their macro stems
-STATE = {Src.OURS: "ours", Src.HE_WU: "heWu", Src.GORDON_V2: "gordonVtwo", Src.MASSELOT: "masselot",
-         Src.GOKANAKONDA: "gokanakonda", Src.PROOFXIV_A: "proofxivA", Src.PROOFXIV_B: "proofxivB",
-         Src.JOHNSON: "johnson", Src.FOURNDRXXS: "fourndrxxs"}
-OTHERS = [s for s in STATE if s != Src.OURS]
+# The sources that claim verdicts, with their macro stems; the state table has those that decide cases open in v2.0
+SOURCES = {Src.OURS: "ours", Src.HE_WU: "heWu", Src.GORDON_V2: "gordonVtwo", Src.MASSELOT: "masselot",
+           Src.GOKANAKONDA: "gokanakonda", Src.PROOFXIV_A: "proofxivA", Src.PROOFXIV_B: "proofxivB",
+           Src.JOHNSON: "johnson", Src.FOURNDRXXS: "fourndrxxs"}
+OTHERS = [s for s in SOURCES if s != Src.OURS]
+IN_REFERENCE = {Src.HE_WU, Src.GORDON_V2}  # version 2.0 holds their verdicts: they decide no case open there
+STATE = {s: stem for s, stem in SOURCES.items() if s not in IN_REFERENCE}
 CITE = {Src.HE_WU: "he-wu", Src.GORDON_V2: "gordon-db-0363d5b", Src.MASSELOT: "masselot", Src.GOKANAKONDA: "gokanakonda",
         Src.PROOFXIV_A: "proofxiv-a", Src.PROOFXIV_B: "proofxiv-b", Src.JOHNSON: "johnson-sds",
         Src.FOURNDRXXS: "4ndrxxs"}
@@ -128,16 +138,18 @@ class Ev:
     SET = "set"  # a set given, not checked here
     REPLAY = "replay"  # a replay script from the case's key (not run here)
     PAPER = "paper"  # a proof on paper
+    WRITTEN = "written"  # a written proof, not checked by us (data/census/written.tsv; the user, 2026-12-05)
     COMPUTED = "computed"  # a computer search or solver proof (not checked here)
     SKETCH = "sketch"  # a sketched criterion only
     CLAIM = "claim"  # no public evidence
 
 
-EVIDENCE = [Ev.LEAN, Ev.SET_VERIFIED, Ev.SET, Ev.REPLAY, Ev.PAPER, Ev.COMPUTED, Ev.SKETCH, Ev.CLAIM]
+EVIDENCE = [Ev.LEAN, Ev.SET_VERIFIED, Ev.SET, Ev.REPLAY, Ev.PAPER, Ev.WRITTEN, Ev.COMPUTED, Ev.SKETCH, Ev.CLAIM]
 EV_MACRO = {Ev.LEAN: "Lean", Ev.SET_VERIFIED: "SetVerified", Ev.SET: "Set", Ev.REPLAY: "Replay", Ev.PAPER: "Paper",
-            Ev.COMPUTED: "Computed", Ev.SKETCH: "Sketch", Ev.CLAIM: "Claim"}
+            Ev.WRITTEN: "Written", Ev.COMPUTED: "Computed", Ev.SKETCH: "Sketch", Ev.CLAIM: "Claim"}
 EV_TEXT = {Ev.LEAN: "Lean", Ev.SET_VERIFIED: "set, checked here", Ev.SET: "set", Ev.REPLAY: "replay script",
-           Ev.PAPER: "proof on paper", Ev.COMPUTED: "computation", Ev.SKETCH: "sketch", Ev.CLAIM: "no public evidence"}
+           Ev.PAPER: "proof on paper", Ev.WRITTEN: "written proof, not checked here", Ev.COMPUTED: "computation",
+           Ev.SKETCH: "sketch", Ev.CLAIM: "no public evidence"}
 # typology.py's structural types: short text for Table tab:smallest
 TYPE_TEXT = {
     "L1-trivial-multiplier": "trivial multiplier group",
@@ -152,8 +164,17 @@ TYPE_TEXT = {
 }
 SEARCH_EXHAUSTIVE = "exhaustive"  # searches.tsv: kind
 SEARCH_LABEL_E, SEARCH_LABEL_N, SEARCH_LABEL_NONE = "E", "N", "--"
-# State-table cells that numbers.py already prints: not written again (checked equal)
-DUPLICATE_OF = {"heWuCovers": "heWuSettled", "heWuDecides": "heWuSettled", "heWuCommon": "heWuSettled", "heWuPaper": "heWuSettled", "gordonVtwoOverlap": "gordonDecided"}
+# Cells that numbers.py already prints: not written again (checked equal)
+DUPLICATE_OF: dict[str, str] = {}
+
+
+class Census:
+    """data/cases.tsv's `census`: where a case stands against version 2.0."""
+    OURS = "ours"  # settled here (numbers.split)
+    PUBLISHED = "published"  # decided by published results
+    JOHNSON = "johnson"  # decided by Johnson's sets, certified here
+    NOT_SETTLED = "not-settled"  # not settled here
+    DECIDED_V2 = "decided-v2.0"  # decided in version 2.0
 
 
 @dataclass(frozen=True)
@@ -196,7 +217,7 @@ def size_order(key: str) -> tuple:
 
 def claims_by_source(rows: list[dict], he_wu: set[str]) -> dict[str, dict[str, Claim]]:
     """Source -> key -> its claim. Ours: our Solution cases; He-Wu: numbers.py's heWuSettled cases."""
-    out: dict[str, dict[str, Claim]] = {s: {} for s in STATE}
+    out: dict[str, dict[str, Claim]] = {s: {} for s in SOURCES}
     for r in rows:
         if r["lean"] and r["solution"]:
             out[Src.OURS][r["key"]] = Claim(r["status"], Ev.LEAN)
@@ -217,6 +238,10 @@ def claims_by_source(rows: list[dict], he_wu: set[str]) -> dict[str, dict[str, C
     for r in read_tsv(JOHNSON_TSV):
         if r["verdict"] != OPEN:
             out[Src.JOHNSON][r["key"]] = Claim(r["verdict"], r["evidence"])
+    for r in read_tsv(WRITTEN_TSV):  # a written proof in a preprint of the source: the kind of evidence, not its correctness
+        c = out[r["source"]].get(r["key"])
+        assert c and c.evidence == Ev.CLAIM, (r["id"], c)
+        out[r["source"]][r["key"]] = Claim(c.verdict, Ev.WRITTEN)
     for r in read_tsv(MASSELOT_TSV):  # R121: their 16 sets checked; 52 exclusions by DRAT/searches, not checked
         out[Src.MASSELOT][r["key"]] = Claim(r["their_status"], Ev.SET_VERIFIED if r["their_status"] == EXISTS
                                             else Ev.COMPUTED)
@@ -241,9 +266,16 @@ def corrections() -> dict[str, str]:
     return out
 
 
-def first_public(r: dict, claims: dict[str, dict[str, Claim]], pushes: dict[str, str], literature: dict[str, str],
+def our_records() -> dict[str, str]:
+    """Key -> the date of our first push whose state names the case's answer, by the case table or any Lean theorem
+    stating it (zenodo/ours.py, as the release; at the baseline)."""
+    return {r["key"]: r["date"] for r in csv.DictReader(io.StringIO(nb.baseline_text(OUR_RECORDS)), delimiter="\t")}
+
+
+def first_public(r: dict, claims: dict[str, dict[str, Claim]], ours: dict[str, str], literature: dict[str, str],
                  johnson_version: dict[str, str], set_first: dict[str, set[str]]) -> Record | None:
-    """The earliest public record of the case's verdict in our records (a decided case), or of any claim (an open one)."""
+    """The earliest public record of the case's verdict in our records (a decided case), or of any claim (an open one).
+    Ours: our first push that states the answer (our_records), else this paper; same day as TIE_ORDER (the release's rule)."""
     key, status = r["key"], r["status"]
     recs = []
     if r["source"].split("@")[0] != GORDON_V1_OPEN and GORDON_VERDICT[r["source"].split("@")[0]] == status:
@@ -251,9 +283,7 @@ def first_public(r: dict, claims: dict[str, dict[str, Claim]], pushes: dict[str,
     if r["id"] in literature:
         recs.append(Record(literature[r["id"]], Src.LITERATURE, status))
     if r["lean"] and r["solution"]:
-        pushed = pushes.get(r["id"], "")
-        recs.append(Record(pushed, Src.OURS, status) if pushed and pushed <= LAST_PUSH
-                    else Record(DATE[Src.PAPER], Src.PAPER, status))
+        recs.append(Record(ours[key], Src.OURS, status) if key in ours else Record(DATE[Src.PAPER], Src.PAPER, status))
     for s in OTHERS:
         c = claims[s].get(key)
         if c and c.verdict in DECIDED:
@@ -261,9 +291,9 @@ def first_public(r: dict, claims: dict[str, dict[str, Claim]], pushes: dict[str,
             recs.append(Record(date, s, c.verdict))
     if status in DECIDED:
         recs = [x for x in recs if x.verdict == status]
-    if r["id"] in set_first and status == EXISTS:  # the first public record of our sets, as data/existence keeps it
-        recs = [x for x in recs if x.src in set_first[r["id"]]]
-        assert recs, f"{r['id']}: first_public.tsv names a source with no record of this set"
+    if r["id"] in set_first and status == EXISTS:  # our sets: the sources data/existence names as having it, and ours
+        recs = [x for x in recs if x.src in set_first[r["id"]] | {Src.OURS, Src.PAPER}]
+        assert any(x.src in set_first[r["id"]] for x in recs), f"{r['id']}: first_public.tsv names a source with no record of this set"
     return min(recs, key=lambda x: (x.date, TIE_ORDER.index(x.src))) if recs else None
 
 
@@ -318,10 +348,14 @@ def main() -> None:
     by_key = {r["key"]: r for r in rows}
     opened = [r for r in rows if r["source"].startswith(GORDON_V1_OPEN)]
     he_wu = {r["id"] for r in opened if not r["lean"] and any(m in r["evidence"] for m in nb.HE_WU_MARKS)}
-    ours = [r for r in opened if r["lean"] and r["solution"]]
+    split = nb.split(rows)  # version 2.0's open cases: ours, published, Johnson's, not settled here
+    ours = split.ours
     ours_keys = {r["key"] for r in ours}
-    johnson_certified = nb.johnson_certified(opened)
+    solutions = [r for r in rows if r["lean"] and r["solution"]]  # all our Solutions, also where v2.0 or print decides
+    reference_keys = {r["key"] for r in split.reference}
+    johnson_certified = split.johnson
     open_now = [(r["id"], r["key"]) for r in read_tsv(OPEN_TSV)]  # the sieve's output: open after the flow
+    assert [i for i, _ in open_now] == [r["id"] for r in split.still_open]
     open_before = {i for i, _ in open_now} | johnson_certified  # open here before Johnson's sets entered the flow
     open_before_keys = {by_id[i]["key"] for i in open_before}
     claims = claims_by_source(rows, he_wu)
@@ -353,45 +387,83 @@ def main() -> None:
             m("gordonVtwoOpen", f(v2["Open"])), m("gordonVtwoNo", f(v2["No"])), m("gordonVtwoYes", f(v2["Yes"])),
             m("gordonVtwoAll", f(v2["All"]))]
     v2_verdict = {k: GORDON_VERDICT[r["status"]] for k, r in gordon.items()}
+    assert len(split.reference) == v2["Open"] == number(paper, "openAfterHeWu")
     after_he_wu = [r for r in opened if r["id"] not in he_wu]
+    assert len(after_he_wu) == number(paper, "openSnapshot")
     decided_v2 = [r for r in after_he_wu if v2_verdict[r["key"]] in DECIDED]
+    assert len(after_he_wu) - len(decided_v2) == len(split.reference), "the snapshot less v2.0's decisions is not v2.0's open cases"
     lean_other = [r for r in after_he_wu if r["lean"] and not r["solution"] and r["id"] not in johnson_certified]
     gordon_own = [r for r in after_he_wu if r["status"] in DECIDED and not r["lean"]]
     corr = corrections()
-    assert len(corr) == number(paper, "correctionsOpen") and set(corr) <= {r["id"] for r in lean_other}
+    assert len(corr) == number(paper, "correctionsVoneOpen") and set(corr) <= {r["id"] for r in lean_other}
     gordon_first = [r for r in lean_other if r["id"] not in corr]
     assert len(lean_other) == number(paper, "leanOther") and len(gordon_own) == number(paper, "gordonOwn")
     for r in gordon_first + gordon_own:  # decided first (or only) in v2.0, with v2.0's verdict
         assert v2_verdict[r["key"]] == r["status"], r["id"]
     assert all(gordon[r["key"]]["method"] == GORDON_CHARACTER_SEARCH for r in gordon_own)
-    decided_ours = [r for r in decided_v2 if r["key"] in ours_keys]
+    solution_keys = {r["key"] for r in solutions}
+    decided_ours = [r for r in decided_v2 if r["key"] in solution_keys]  # our Solutions that v2.0 decides: not counted ours
     local = {r["id"]: r for r in read_tsv(GORDON_LOCAL)}
     assert set(local) == {r["id"] for r in decided_ours}, "data/gordon-0363d5b.tsv is not v2.0's decided cases of ours"
     corr_decided = [i for i in corr if v2_verdict[by_id[i]["key"]] in DECIDED]
     rule = [i for i, y in corr.items() if y == LITERATURE_YEAR[CORRECTION_RULE]]
+    literature = {r["id"]: r["year"] for r in read_tsv(LITERATURE_TSV)}
+    lit_decided = [i for i in literature if by_id[i]["lean"] and by_id[i]["solution"] and v2_verdict[by_id[i]["key"]] in DECIDED]
     # (v2.0 against our verdict on every case both decide: \gordonVtwoCommon, \gordonVtwoConflicts below)
     out += [m("gordonVtwoDecidedAfterHeWu", f(len(decided_v2))),
             m("gordonFirst", f(len(gordon_first))),
             m("correctionsConstr", f(len(corr) - len(rule))), m("correctionsRule", f(len(rule))),
             m("correctionsVtwoDecided", f(len(corr_decided))),
-            m("correctionsStillOpen", f(len(corr) - len(corr_decided)))]
+            m("correctionsStillOpen", f(len(corr) - len(corr_decided))),
+            m("literatureVtwoDecided", f(len(lit_decided)))]  # sets in print among our Solutions that v2.0 also decides
+    lit_open = sorted((r for r in split.published if r["id"] in literature), key=lambda r: size_order(r["key"]))
+    def triples_tex(rs: list[dict]) -> str:
+        items = [f"$({v},{k},{lam})$" for v, k, lam, _ in (parse(r["key"]) for r in rs)]
+        return ", ".join(items[:-1]) + (" and " if len(items) > 1 else "") + (items[-1] if items else "")
+    assert all(len(parse(r["key"])[3]) == 1 for r in lit_open), "the text says the open sets in print are cyclic"
+    out += [m("literatureOpenList", triples_tex(lit_open)),
+            m("literatureVtwoDecidedList", triples_tex(sorted((by_id[i] for i in lit_decided),
+                                                              key=lambda r: size_order(r["key"])))),
+            m("gordonDecidedSinger", f(sum(GORDON_SINGER in r["gordon_comment"] for r in local.values())))]
     assert len(decided_v2) == len(decided_ours) + len(gordon_first) + len(gordon_own) + len(corr_decided), \
         "a case decided in v2.0 after He and Wu is neither ours, Gordon's first, Gordon's own nor a correction"
+    assert number(paper, "correctionsOpen") == len(corr) - len(corr_decided) + number(paper, "literatureOpen")
 
-    # --- the first public record of every case
-    pushes = {r["id"]: r["first_push_date"][:10] for r in read_tsv(OUR_PUSHES_TSV) if r["first_push_date"]}
+    # --- the first public record of every case (the release's rule: zenodo/ours.py, release.py)
     johnson_version = {r["key"]: r["first_version"] for r in read_tsv(JOHNSON_TSV)}
     set_first = {r["id"]: FIRST_PUBLIC_SRC[r["first_public"]] for r in read_tsv(FIRST_PUBLIC)}
-    in_print = corr | {r["id"]: r["year"] for r in read_tsv(LITERATURE_TSV)}
-    first = {r["id"]: first_public(r, claims, pushes, in_print, johnson_version, set_first) for r in rows}
+    in_print = corr | literature
+    mine = our_records()
+    first = {r["id"]: first_public(r, claims, mine, in_print, johnson_version, set_first) for r in rows}
     first_ours = Counter(first[r["id"]].src for r in ours)
     assert all(first[r["id"]].src == Src.GORDON_V2 or r["id"] in in_print for r in gordon_first + gordon_own)  # or in print before
+    assert all(first[r["id"]].src == Src.LITERATURE for r in split.published)
+    # Section 10.1's history: of the cases v2.0 decides, those a Lean theorem here decides (decision 1, 2026-12-06;
+    # R157 W1): settled here = our own answer (our Solutions, and the rest that is not a published result), verified
+    # here = a published result checked in Lean; and those of the settled for which our repository was first
+    lean_other = [r for r in decided_v2 if r["key"] not in solution_keys and by_id[r["id"]]["lean"]]
+    settled_v2 = decided_ours + [r for r in lean_other if r["id"] not in in_print]
+    out += [m("gordonSettledVtwo", f(len(settled_v2))),
+            m("gordonVerified", f(sum(r["id"] in in_print for r in lean_other))),
+            m("gordonDecidedOursFirst", f(sum(first[r["id"]].src == Src.OURS for r in settled_v2)))]
 
-    # --- the state of the table, per source
+    # --- He and Wu's results, as version 1.2 against them (all of them are in version 2.0)
+    he_wu_claims = [claims[Src.HE_WU][by_id[i]["key"]] for i in he_wu]
+    assert not reference_keys & set(claims[Src.HE_WU]) and not reference_keys & {
+        k for k, c in claims[Src.GORDON_V2].items() if c.verdict in DECIDED}
+    out += [m("heWuExists", f(sum(c.verdict == EXISTS for c in he_wu_claims))),
+            m("heWuNone", f(sum(c.verdict == NONE for c in he_wu_claims)))]
+
+    # --- the state of the table, per source: the cases open in version 2.0 that it decides
+    # Table tab:state splits them as Table tab:tiers does (decision 1 of 2026-12-06, R153 F1): settled here, verified
+    # here (published results and Johnson's sets), not settled here (the stillOpen cases)
+    verified_keys = {r["key"] for r in split.published} | {by_id[i]["key"] for i in johnson_certified}
+    open_now_keys = {k for _, k in open_now}
+    assert len(verified_keys) == number(sieve_tex, "sieveElsewhere") and not verified_keys & (ours_keys | open_now_keys)
     for s, stem in STATE.items():
         c = claims[s]
         dec = {k: x for k, x in c.items() if x.verdict in DECIDED}
-        dec_open = {k: x for k, x in dec.items() if by_key[k]["source"].startswith(GORDON_V1_OPEN)}
+        dec_open = {k: x for k, x in dec.items() if k in reference_keys}
         common = [k for k in dec if by_key[k]["status"] in DECIDED]
         our_open = {k: x for k, x in dec.items() if k in open_before_keys}
         ev = Counter(x.evidence for x in dec_open.values())
@@ -406,12 +478,29 @@ def main() -> None:
                     m(f"{stem}OurOpen", f(len(our_open))),
                     m(f"{stem}OurOpenExists", f(sum(x.verdict == EXISTS for x in our_open.values()))),
                     m(f"{stem}OurOpenNone", f(sum(x.verdict == NONE for x in our_open.values())))]
+            settled = sum(k in ours_keys for k in dec_open)
+            verified = sum(k in verified_keys for k in dec_open)
+            not_settled = sum(k in open_now_keys for k in dec_open)
+            assert settled + verified + not_settled == len(dec_open), f"{s}: Table tab:state's columns do not add up"
+            out += [m(f"{stem}Verified", f(verified)), m(f"{stem}NotSettled", f(not_settled))]
             out += [m(f"{stem}{EV_MACRO[e]}", f(ev[e])) for e in EVIDENCE]
             out += [m(f"{stem}OurOpen{EV_MACRO[e]}", f(ev_open[e])) for e in EVIDENCE]
             assert sum(dec[k].verdict != by_key[k]["status"] for k in common) == 0, f"{s}: a conflict with our records"
+            if s == Src.MASSELOT:  # Table tab:state names only searches and SAT proofs for Masselot
+                assert set(ev) <= {Ev.COMPUTED}, ev
         out.append(m(f"{stem}First", f(first_ours[s])))
     out.append(m("oursFirstPaper", f(first_ours[Src.PAPER])))
-    assert sum(first_ours.values()) == len(ours)
+    assert sum(first_ours.values()) == len(ours) and not set(first_ours) & (IN_REFERENCE | {Src.LITERATURE})
+    # the cases settled here for which another public source has the earlier record (the Introduction, R148 O1)
+    out.append(m("othersFirst", f(len(ours) - first_ours[Src.OURS] - first_ours[Src.PAPER])))
+    # the same for our sets only (Section 10.3, decision 2 of 2026-12-06): {stem}SetsFirst per source
+    sets_first = Counter(first[r["id"]].src for r in ours if r["status"] == EXISTS)
+    out += [m(f"{stem}SetsFirst", f(sets_first[s])) for s, stem in STATE.items()]
+    out.append(m("oursSetsFirstPaper", f(sets_first[Src.PAPER])))
+    assert sum(sets_first.values()) == sum(r["status"] == EXISTS for r in ours)
+    assert set(sets_first) <= set(STATE) | {Src.PAPER}, sets_first
+    # Section 10.3 names four first records: ours, Johnson's dataset, ProofXiv note A, Gokanakonda
+    assert set(sets_first) <= {Src.OURS, Src.JOHNSON, Src.PROOFXIV_A, Src.GOKANAKONDA}, sets_first
     assert len(decided_v2) == sum(not gordon[k]["method"].startswith(GORDON_HE_WU) for k in claims[Src.GORDON_V2]
                                   if by_key[k]["source"].startswith(GORDON_V1_OPEN)), "v2.0 and we split He-Wu differently"
     only_ours = [r for r in ours if not any(claims[s].get(r["key"], Claim(OPEN, "")).verdict in DECIDED for s in OTHERS)]
@@ -437,6 +526,22 @@ def main() -> None:
         return min(evs, key=EVIDENCE.index) if evs else None
     best_now = Counter(best(k) for _, k in open_now)
     out += [m(f"openClaim{EV_MACRO[e]}", f(best_now[e])) for e in EVIDENCE]
+    # Tables tab:tiers and tab:state print no row and no evidence kind for sketches (agenda of 2026-12-06)
+    assert best_now[Ev.SKETCH] == 0 and not any(claims[s].get(k, Claim(OPEN, "")).evidence == Ev.SKETCH
+                                                 and claims[s][k].verdict in DECIDED
+                                                 for s in OTHERS for k in reference_keys), "a sketch: tab:tiers needs its row"
+    # the sub-class of the Lean class: formal proof elsewhere, compiled here (R130, R131)
+    compiled = {r["id"]: r for r in read_tsv(COMPILED_TSV)}
+    for i, r in compiled.items():
+        assert by_id[i]["key"] == r["key"] and claims[r["source"]].get(r["key"], Claim(OPEN, "")).evidence == Ev.LEAN, i
+        assert i in open_before or by_id[i]["solution"], f"{i}: compiled here, but neither open here nor ours"
+    lean_now = [i for i, k in open_now if best(k) == Ev.LEAN]
+    out += [m("openClaimLeanCompiled", f(sum(i in compiled for i in lean_now))),
+            m("openClaimLeanNotCompiled", f(sum(i not in compiled for i in lean_now))),
+            m("compiledCases", f(len(compiled))),
+            m("compiledOurs", f(sum(bool(by_id[i]["solution"]) for i in compiled)))]
+    out += [m(f"{STATE[s]}OpenLeanCompiled", f(sum(compiled[i]["source"] == s for i in lean_now if i in compiled)))
+            for s in (Src.JOHNSON, Src.FOURNDRXXS)]
     union = sorted(((i, k) for i, k in open_now if best(k) is None), key=lambda t: size_order(t[1]))
     out += [m("unionOpen", f(len(union))),
             m("unionOpenTriples", f(len({parse(k)[:3] for _, k in union}))),
@@ -476,7 +581,17 @@ def main() -> None:
     assert set(doubling_status) <= {EXISTS, OPEN, "absent"}, doubling_status
     assert doubling_status["absent"] == DOUBLING_TWIN_CASES, doubling_status  # the text names them: (99,49,24), (99,50,25)
     out += [m("doublingCases", f(len(doubling))), m("doublingHalvedExists", f(doubling_status[EXISTS])),
-            m("doublingHalvedOpen", f(doubling_status[OPEN]))]
+            m("doublingHalvedOpen", f(doubling_status[OPEN])),
+            m("doublingHalvedKnown", f(doubling_status[EXISTS] + doubling_status["absent"])),  # B.3: 18 + 2 (R153 F2)
+            m("doublingTwinCases", f(DOUBLING_TWIN_CASES))]
+    assert len(doubling) == doubling_status[OPEN] + doubling_status[EXISTS] + doubling_status["absent"]
+    # --- E39 (audit row 2.1), integer counts on the plain contraction: it ran in table order until it stalled, so it
+    # covers every case not settled here of order below the smallest it did not reach
+    plain = {r["id"]: r["verdict"] for r in read_tsv(PLAIN_COUNTS_TSV)}
+    assert all(verdict == OPEN for verdict in plain.values()), "E39: integer counts on the plain contraction exclude a case"
+    plain_bound = min(parse(k)[0] for i, k in open_now if i not in plain)
+    out += [m("plainCountsCases", f(sum(parse(k)[0] < plain_bound for _, k in open_now))),
+            m("plainCountsBound", str(plain_bound))]
     out += [m("oneMinusNotSettled", f(sum(one_minus(k) for _, k in open_now))),
             m("oneMinusOpen", f(sum(one_minus(k) for _, k in union))),
             m("openSamePrime", f(sum(same_prime(k) for _, k in open_now))),
@@ -494,7 +609,8 @@ def main() -> None:
                             newline="\n")
     out.append(m("smallestOpenCount", str(SMALLEST_COUNT)))
 
-    # --- How to attack a case: per family in sieve order, its reach and the cases only it settles (data/sieve.tsv)
+    # --- Appendix C (supplementary): per family in sieve order, the cases its tests settle wherever it stands and those
+    # no other family settles; the overlaps of the families (data/sieve.tsv)
     section_family = {sec: fam for fam, sec in sv.FAMILY_SECTION.items()}
     sieved = read_tsv(SIEVE_TSV)
     assert len(sieved) == len(ours)
@@ -504,7 +620,7 @@ def main() -> None:
         out += [m(f"sieveReach{sv.FAMILY_MACRO[fam]}", f(reach[fam])), m(f"sieveOnly{sv.FAMILY_MACRO[fam]}", f(only[fam]))]
         assert number(sieve_tex, f"sieve{sv.FAMILY_MACRO[fam]}") <= reach[fam]
     out.append(m("sieveOnlyOne", f(sum(only.values()))))
-    # the overlap of the families (9.2): reached by a family but credited to an earlier one; reached by several; the pairs
+    # the overlap of the families: reached by a family but credited to an earlier one; reached by several; the pairs
     credited = {fam: number(sieve_tex, f"sieve{sv.FAMILY_MACRO[fam]}") for fam in sv.Family}
     out += [m(f"sieveEarlier{sv.FAMILY_MACRO[fam]}", f(reach[fam] - credited[fam])) for fam in sv.Family]
     reached = [sorted({section_family[x] for x in r["reach_families"].split(",")}) for r in sieved]
@@ -512,18 +628,12 @@ def main() -> None:
     assert sum(len(x) > 1 for x in reached) + sum(only.values()) == len(ours) and max(map(len, reached)) <= 3
     both = {(a, b): sum(a in x and b in x for x in reached) for a in sv.Family for b in sv.Family if a < b}
     out += [m(f"sieveBoth{sv.FAMILY_MACRO[a]}{sv.FAMILY_MACRO[b]}", f(n)) for (a, b), n in both.items()]
-    # what 9.2 says in words: the three largest overlaps, who loses most to earlier families, the reach order
+    # what Appendix C says in words: the largest overlap
     F = sv.Family
-    assert sorted(both, key=both.get, reverse=True)[:3] == [(F.CHARACTERS, F.DESCENT), (F.PRIME_ONCE, F.DESCENT),
-                                                            (F.COUNTING, F.CHARACTERS)]
-    earlier = sorted(F, key=lambda fam: reach[fam] - credited[fam], reverse=True)
-    assert earlier[:2] == [F.DESCENT, F.CHARACTERS]
-    assert sorted(F, key=reach.get, reverse=True)[:2] == [F.CHARACTERS, F.DESCENT]
-    cheap = credited[sv.Family.COUNTING] + credited[sv.Family.CHARACTERS]
-    out.append(m("sieveCheapShare", str(round(100 * cheap / len(ours)))))
+    assert max(both, key=both.get) == (F.CHARACTERS, F.DESCENT)
 
     # --- the parts of the cases decided elsewhere (Figure fig:sieve's orange bar)
-    assert number(sieve_tex, "sieveElsewhere") == len(corr) + len(gordon_first) + len(gordon_own) + len(johnson_certified)
+    assert number(sieve_tex, "sieveElsewhere") == len(split.published) + len(johnson_certified)
     # text that depends on whether Johnson's sets are in the flow: \ifJohnsonCertified{yes}{no}
     out.append(r"\newcommand{\ifJohnsonCertified}[2]{" + ("#1" if johnson_certified else "#2") + "}\n")
 
@@ -548,7 +658,7 @@ def main() -> None:
         stem = LIST_MACRO[name]
         jc = Counter(claims[Src.JOHNSON][by_id[i]["key"]].evidence if by_id[i]["key"] in claims[Src.JOHNSON] else OPEN
                      for i in ids)
-        assert set(jc) <= {Ev.REPLAY, Ev.CLAIM, Ev.LEAN, Ev.SKETCH, OPEN}, (name, jc)
+        assert set(jc) <= {Ev.REPLAY, Ev.CLAIM, Ev.LEAN, Ev.SKETCH, Ev.WRITTEN, OPEN}, (name, jc)
         out += [m(f"{stem}Cases", f(len(ids))), m(f"{stem}JohnsonReplay", f(jc[Ev.REPLAY])),
                 m(f"{stem}JohnsonClaim", f(jc[Ev.CLAIM])), m(f"{stem}JohnsonLean", f(jc[Ev.LEAN] + jc[Ev.SKETCH])),
                 m(f"{stem}UnionOpen", f(sum(best(by_id[i]["key"]) is None for i in ids)))]
@@ -563,6 +673,7 @@ def main() -> None:
     # --- counts taken from a review or a claim (data/census/constants.tsv)
     for r in read_tsv(CONSTANTS_TSV):
         out.append(m(r["name"], f(int(r["value"]))))
+    out += lander_macros(int(next(r["value"] for r in read_tsv(CONSTANTS_TSV) if r["name"] == "landerOrbits")))
 
     # --- earlier public answers among our cases: Gokanakonda's certificates by the sieve's criterion; Masselot's cases
     sieve_label = {r["key"]: r["label"] for r in sieved}
@@ -583,14 +694,55 @@ def main() -> None:
         else:
             kept.append(line)
     CENSUS_TEX.write_text("".join(kept), encoding="utf-8", newline="\n")
-    certified_lean = {r["id"]: r["lean"] for r in read_tsv(nb.JOHNSON_CERTIFIED)}
-    write_cases(rows, claims, first, gordon, {r["id"]: r for r in sieved}, certified_lean)
+    certified_lean = {r["id"]: r["lean"] for r in read_tsv(nb.JOHNSON_CERTIFIED) if r["id"] in johnson_certified}
+    census = {r["id"]: Census.OURS for r in ours} | {r["id"]: Census.PUBLISHED for r in split.published} \
+        | {i: Census.JOHNSON for i in johnson_certified} | {r["id"]: Census.NOT_SETTLED for r in split.still_open}
+    write_cases(rows, claims, first, gordon, {r["id"]: r for r in sieved}, certified_lean, compiled, census)
 
 
-def write_cases(rows, claims, first, gordon, sieved, certified_lean) -> None:
-    """data/cases.tsv (D8): one row per case of Gordon's table, in our id order."""
+LANDER_V, LANDER_K, LANDER_LAM = 4606, 3070, 2046  # Section 10.6 and B.3: the complement of LMS's (4606,1536,512), t = 5
+LANDER_Q = (7, 47)  # the quotient Z7 x Z47 of G = Z2 x Z7^2 x Z47, kernel Z2 x Z7
+LANDER_MULT = 2  # the multiplier: n = 1024 = 2^10, gcd(2, |G/Z2|) = 1
+
+
+def lander_macros(orbits_expected: int) -> list[str]:
+    """The (4606,3070,2046) exclusion of Section 10.6 (decision 7 of 2026-12-06, R153 F3), recomputed: the orbits of
+    y -> 2y on Z7 x Z47, the two targets of Result 2.5 for the contraction (sum k, sum of squares n + |K| lambda) and
+    the check that no vector constant on the orbits with entries in [0, |K|] reaches both (a set over the reachable
+    (sum, sum of squares) pairs, orbit by orbit)."""
+    n, kernel = LANDER_K - LANDER_LAM, LANDER_V // (LANDER_Q[0] * LANDER_Q[1])
+    seen, sizes = set(), []
+    for a in range(LANDER_Q[0]):
+        for b in range(LANDER_Q[1]):
+            if (a, b) in seen:
+                continue
+            orbit, y = set(), (a, b)
+            while y not in orbit:
+                orbit.add(y)
+                y = (LANDER_MULT * y[0] % LANDER_Q[0], LANDER_MULT * y[1] % LANDER_Q[1])
+            seen |= orbit
+            sizes.append(len(orbit))
+    sizes.sort(reverse=True)
+    assert len(sizes) == orbits_expected and sum(sizes) == LANDER_V // kernel, sizes
+    squares = n + kernel * LANDER_LAM
+    reach = {(0, 0)}
+    for size in sizes:  # coefficient c on an orbit of this size adds (size c, size c^2)
+        reach = {(s + size * c, q + size * c * c) for s, q in reach for c in range(kernel + 1)
+                 if s + size * c <= LANDER_K and q + size * c * c <= squares}
+    assert (LANDER_K, squares) not in reach, "a bounded vector meets both targets: Section 10.6 is wrong"
+    counts = Counter(sizes)
+    times = {1: "", 2: " twice", 3: " three times", 4: " four times"}
+    parts = [f"${s}${times[c]}" for s, c in sorted(counts.items(), reverse=True)]
+    m, f = nb.macro, nb.fmt
+    return [m("landerKernel", f(kernel)), m("landerN", f(n)), m("landerSquares", f(squares)),
+            m("landerOrbitSizes", ", ".join(parts[:-1]) + " and " + parts[-1])]
+
+
+def write_cases(rows, claims, first, gordon, sieved, certified_lean, compiled, census) -> None:
+    """data/cases.tsv (D8): one row per case of Gordon's table, in our id order. `census`: where the case stands against
+    version 2.0 (Census; empty where v2.0 lists it as decided and version 1.2 did too)."""
     cols = ["id", "key", "gordon_v1.2", "gordon_v2.0", "status", "lean", "solution", "sieve_family", "sieve_criterion",
-            "first_public", "first_public_date", "claims"]
+            "first_public", "first_public_date", "claims", "compiled_here", "census"]
     lines = ["\t".join(cols)]
     for r in rows:
         s = sieved.get(r["id"])
@@ -598,9 +750,11 @@ def write_cases(rows, claims, first, gordon, sieved, certified_lean) -> None:
         status, lean = (EXISTS, certified_lean[r["id"]]) if r["id"] in certified_lean else (r["status"], r["lean"])
         cl = ";".join(f"{src}:{claims[src][r['key']].verdict}:{claims[src][r['key']].evidence}"
                       for src in OTHERS if r["key"] in claims[src])
+        where = census.get(r["id"], Census.DECIDED_V2 if r["source"].startswith(GORDON_V1_OPEN) else "")
         lines.append("\t".join([r["id"], r["key"], r["source"].split("@")[0], gordon[r["key"]]["status"], status, lean,
             r["solution"], s["family"] if s else "",
-            s["criterion"] if s else "", fp.src if fp else "", fp.date if fp and fp.src != Src.PAPER else "", cl]))
+            s["criterion"] if s else "", fp.src if fp else "", fp.date if fp and fp.src != Src.PAPER else "", cl,
+            f"{compiled[r['id']]['source']}:{compiled[r['id']]['review']}" if r["id"] in compiled else "", where]))
     CASES_TSV.write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
 
 

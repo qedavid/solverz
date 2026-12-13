@@ -25,7 +25,7 @@ SIZE = METHOD / "size.json"
 KEYCHECK = METHOD / "keycheck.json"
 TIMES = METHOD / "build_times.tsv"
 AXIOM_SCAN = METHOD / "axioms" / "AxAll.out"
-AXIOM_SCAN_TAG = "signed-difference-sets/p2-baseline-2"  # the tag AxAll.out was run at (commit 75e4ef29)
+AXIOM_SCAN_TAG = "signed-difference-sets/p2-baseline-8"  # the tag AxAll.out was run at (2026-12-07; same output as at p2-baseline-7)
 EXAMPLE_OUT = METHOD / "example.out"  # Lean's output for data/method/example.lean
 ROOT_MODULE = "SignedDifferenceSets"
 STANDARD_AXIOMS = ["propext", "Classical.choice", "Quot.sound"]
@@ -78,7 +78,8 @@ def keycheck_macros() -> list[str]:
     kc = json.loads(KEYCHECK.read_text(encoding="utf-8"))
     assert kc["ref"] == nb.BASELINE, "keycheck.json is not from the baseline tag: rerun data/method/keycheck.py"
     rows = list(csv.DictReader(nb.io.StringIO(nb.baseline_text("instances.csv"))))
-    assert kc["cases"] == sum(1 for r in rows if r["lean"]) == kc["direct"] + kc["list"]
+    # every case with a Lean name in instances.csv, and the cases verified with Johnson's sets (R156 F6)
+    assert kc["cases"] == sum(1 for r in rows if r["lean"]) + kc["verified_johnson"] == kc["direct"] + kc["list"]
     assert kc["mismatches"] == len(kc["mismatch_list"])
     assert all(n > 0 for n in kc["controls_rejected"].values())
     return [

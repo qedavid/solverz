@@ -1,0 +1,93 @@
+===== IsRDS.isSDS_rMinusN_affine_sq
+lean/SignedDifferenceSets/RdsSds.lean:201
+/-- C18 with the claim's parameters: `q = (n + 1)²` gives an SDS
+(n((n + 1)² + 1), (n + 1)² + n, n). -/
+theorem isSDS_rMinusN_affine_sq (hR : IsRDS R N lam) (hRc : R.card = (n + 1) ^ 2)
+    (hNc : N.card = n) (hG : Fintype.card G = n * ((n + 1) ^ 2 + 1)) (hdisj : Disjoint R N)
+    (hn : 2 ≤ n) : IsSDS ((n + 1) ^ 2 + n) (n : ℤ) (rMinusN R N) := by
+===== IsRDS.exists_isSDS_rMinusN_affine_iff_sq
+lean/SignedDifferenceSets/RdsSds.lean:186
+/-- C18 in terms of `q`: for `n ≥ 2`, `R − N` is an SDS iff `q = (n + 1)²`. -/
+theorem exists_isSDS_rMinusN_affine_iff_sq (hR : IsRDS R N lam) (hRc : R.card = q)
+    (hNc : N.card = n) (hG : Fintype.card G = n * (q + 1)) (hdisj : Disjoint R N)
+    (hn : 2 ≤ n) (hq : 0 < q) :
+    (∃ mu : ℤ, IsSDS (q + n) mu (rMinusN R N)) ↔ q = (n + 1) ^ 2 := by
+===== IsRDS.isSDS_rMinusN_semiregular
+lean/SignedDifferenceSets/RdsSds.lean:79
+/-- C30(1): `R` a semiregular (n², n, n², n) RDS with `R ∩ N = {0}`: `R − N` is an SDS
+(n³, n² + n − 2, n − 2). -/
+theorem isSDS_rMinusN_semiregular (hR : IsRDS R N n) (hRc : R.card = n ^ 2)
+    (hNc : N.card = n) (hG : Fintype.card G = n ^ 3) (hRN : R ∩ N = {0}) :
+    IsSDS (n ^ 2 + n - 2) ((n : ℤ) - 2) (rMinusN R N) := by
+===== IsRDS.isSDS_gMinusRMinusN_semiregular
+lean/SignedDifferenceSets/RdsSds.lean:100
+/-- C30(1): `R` a semiregular (n², n, n², n) RDS with `R ∩ N = {0}`: `G − R − N` is an SDS
+(n³, n³ − n² − n + 2, n³ − 2n² − n + 2). -/
+theorem isSDS_gMinusRMinusN_semiregular (hR : IsRDS R N n) (hRc : R.card = n ^ 2)
+    (hNc : N.card = n) (hG : Fintype.card G = n ^ 3) (hRN : R ∩ N = {0}) :
+    IsSDS (n ^ 3 + 2 - n ^ 2 - n) ((n : ℤ) ^ 3 - 2 * n ^ 2 - n + 2) (gMinusRMinusN R N) := by
+===== IsRDS.isSDS_gMinusTwoRMinusN_sq
+lean/SignedDifferenceSets/RdsSds.lean:232
+/-- C30(2)(a) in terms of `q`: `q = (n/2 − 1)²`, i.e. `4q = (n − 2)²` (with `q > 0`). -/
+theorem isSDS_gMinusTwoRMinusN_sq (hR : IsRDS R N lam) (hRc : R.card = q) (hNc : N.card = n)
+    (hG : Fintype.card G = n * (q + 1)) (hdisj : Disjoint R N) (hq0 : 0 < q)
+    (hq : 4 * (q : ℤ) = ((n : ℤ) - 2) ^ 2) :
+    IsSDS (n * q) ((q : ℤ) * (n - 4)) (gMinusTwoRMinusN R N) := by
+===== IsRDS.isSDS_gMinusRMinusTwoN_sq
+lean/SignedDifferenceSets/RdsSds.lean:273
+/-- C30(2)(b) in terms of `q`: `q = (2n − 1)²`. -/
+theorem isSDS_gMinusRMinusTwoN_sq (hR : IsRDS R N lam) (hRc : R.card = q) (hNc : N.card = n)
+    (hG : Fintype.card G = n * (q + 1)) (hdisj : Disjoint R N)
+    (hq : (q : ℤ) = (2 * (n : ℤ) - 1) ^ 2) :
+    IsSDS (n * (q + 1) - q) ((n : ℤ) * (q + 1) - 2 * q) (gMinusRMinusTwoN R N) := by
+===== isSDS_double
+lean/SignedDifferenceSets/Doubling/General.lean:68
+`D = (1 + u) Z + (1 − u) T`, `D g = Z g + Z (g + u) + T g − T (g + u)`, is an SDS `(k, λ)`. -/
+theorem isSDS_double {G H : Type*} [AddCommGroup G] [Fintype G] [DecidableEq G] [AddCommGroup H]
+    [Fintype H] {k k' : ℕ} {lam lam' k'' : ℤ} (hk' : 4 * (k' : ℤ) = k + lam)
+    (hl' : 2 * lam' = lam) (hk'' : 4 * k'' = k - lam) {u : G} (hu0 : u ≠ 0) (hu2 : u + u = 0)
+    (φ : G →+ H) (hφ : Function.Surjective φ) (hker : ∀ g, φ g = 0 ↔ g = 0 ∨ g = u)
+    {Z T : G → SignType}
+    (hdisj : ∀ g, (Z g = 0 ∨ Z (g + u) = 0) ∧ (Z g = 0 ∨ T g = 0) ∧
+      (Z g = 0 ∨ T (g + u) = 0) ∧ (Z (g + u) = 0 ∨ T g = 0) ∧
+      (Z (g + u) = 0 ∨ T (g + u) = 0) ∧ (T g = 0 ∨ T (g + u) = 0))
+    {Zbar : H → SignType} (hZbar : ∀ g, (Zbar (φ g) : ℤ) = Z g + Z (g + u))
+    (hZ : IsSDS k' lam' Zbar)
+    (hT : ∀ g, ∑ x, (T x : ℤ) * T (x + g) - ∑ x, (T x : ℤ) * T (x + (g + u)) =
+      k'' * ((if g = 0 then 1 else 0) - (if g = u then 1 else 0))) :
+    ∃ D : G → SignType, IsSDS k lam D ∧
+      ∀ g, (D g : ℤ) = Z g + Z (g + u) + T g - T (g + u) := by
+===== isSDS_double_quot
+lean/SignedDifferenceSets/Doubling/General.lean:178
+/-- The doubling with `ρ` the projection to the quotient `G ⧸ ⟨u⟩`. -/
+theorem isSDS_double_quot {G : Type*} [AddCommGroup G] [Fintype G] [DecidableEq G]
+    {k k' : ℕ} {lam lam' k'' : ℤ} (hk' : 4 * (k' : ℤ) = k + lam)
+    (hl' : 2 * lam' = lam) (hk'' : 4 * k'' = k - lam) {u : G} (hu0 : u ≠ 0) (hu2 : u + u = 0)
+    [Fintype (G ⧸ AddSubgroup.zmultiples u)] {Z T : G → SignType}
+    (hdisj : ∀ g, (Z g = 0 ∨ Z (g + u) = 0) ∧ (Z g = 0 ∨ T g = 0) ∧
+      (Z g = 0 ∨ T (g + u) = 0) ∧ (Z (g + u) = 0 ∨ T g = 0) ∧
+      (Z (g + u) = 0 ∨ T (g + u) = 0) ∧ (T g = 0 ∨ T (g + u) = 0))
+    {Zbar : G ⧸ AddSubgroup.zmultiples u → SignType}
+    (hZbar : ∀ g : G, (Zbar g : ℤ) = Z g + Z (g + u)) (hZ : IsSDS k' lam' Zbar)
+    (hT : ∀ g, ∑ x, (T x : ℤ) * T (x + g) - ∑ x, (T x : ℤ) * T (x + (g + u)) =
+      k'' * ((if g = 0 then 1 else 0) - (if g = u then 1 else 0))) :
+    ∃ D : G → SignType, IsSDS k lam D ∧
+      ∀ g, (D g : ℤ) = Z g + Z (g + u) + T g - T (g + u) := by
+===== isSDS_double_prod
+lean/SignedDifferenceSets/Doubling/General.lean:209
+`D(0, y) = Z y + T y` and `D(1, y) = Z y − T y`. -/
+theorem isSDS_double_prod {K : Type} [AddCommGroup K] [Fintype K]
+    {k k' k'' : ℕ} {lam lam' : ℤ}
+    (hk' : 4 * (k' : ℤ) = k + lam) (hl' : 2 * lam' = lam) (hk'' : 4 * (k'' : ℤ) = k - lam)
+    {Z T : K → SignType} (hZ : IsSDS k' lam' Z) (hT : IsSDS k'' 0 T)
+    (hdisj : ∀ y, Z y = 0 ∨ T y = 0) :
+    ∃ D : ZMod 2 × K → SignType, IsSDS k lam D ∧
+      ∀ y, (D (0, y) : ℤ) = Z y + T y ∧ (D (1, y) : ℤ) = Z y - T y := by
+===== hasSDS_prod_iff
+lean/SignedDifferenceSets/Doubling/General.lean:269
+exactly when `K` has disjointly supported SDSs `(k', λ')` and `(k'', 0)`. -/
+theorem hasSDS_prod_iff {K : Type} [AddCommGroup K] [Fintype K] {i k k' k'' : ℕ}
+    {lam lam' : ℤ} (hi : 0 < i) (hc : ∀ x : K, 2 ^ i • x = -x) (hk' : 4 * (k' : ℤ) = k + lam)
+    (hl' : 2 * lam' = lam) (hk'' : 4 * (k'' : ℤ) = k - lam) :
+    HasSDS (ZMod 2 × K) k lam ↔
+      ∃ Z T : K → SignType, IsSDS k' lam' Z ∧ IsSDS k'' 0 T ∧ ∀ y, Z y = 0 ∨ T y = 0 := by

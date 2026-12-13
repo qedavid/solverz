@@ -1,0 +1,14 @@
+formula |chi(W)|^2 = ((2X)^2 + 11 T^2)/4 agrees with the DFT on 20 random W x 120 characters
+control SDS(121, 120, -1), c = 1, s = 0:
+  w0 = 0: sum S = 0, allowed S_m -> |T_m| = {-2: 0, 2: 0}
+  w0 = 0: 924 S-vectors searched
+  found 924 W, exact autocorrelation check passes on 924; expected C(12,6) = 924
+N36257: SDS(363, 333, 54) -> Z11^2, c = 3, s = 141, n = 279, lambda c = 162:
+  w0 = 1: sum S = 28, allowed S_m -> |T_m| = {1: 9, 2: 10, 5: 5}
+  w0 = 1: 31185 S-vectors searched
+  found 0 W, exact autocorrelation check passes on 0
+verdict: no W: KILLED
+
+real	0m41.541s
+user	0m0.015s
+sys	0m0.031s

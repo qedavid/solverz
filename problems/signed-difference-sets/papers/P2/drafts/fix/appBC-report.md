@@ -1,5 +1,7 @@
 # Report appBC: Appendix B (Computer searches) and Appendix C (Tables)
 
+**Status 2026-12-04 (round 3 of the clean pass): history.** Every open item here was merged into `drafts/audit/README.md` (2026-12-03) and is done, decided (`drafts/review-decisions.md`) or a step of `drafts/plan.md`; e.g. Johnson's Theorem A is a theorem in Section 7 with its Lean, the doubling reach and RDS(469) paragraphs are written, the validation sentence of C.1 is audit row 1.15.
+
 Outputs: `sections/new/searches.tex`, `sections/new/tables.tex` (2026-12-02). Frozen material read from the tag
 `signed-difference-sets/P2-pre-fix`: `sections/data.tex`, `sections/reach.tex`, `sections/census.tex`,
 `sections/constructions.tex` l. 294–370; moved-out material from `s09-report.md` (part 6), `s10-report.md` (part 3 A–E),

@@ -1,4 +1,4 @@
-"""The census sieve (Section 9): each case we settle is credited to the first method family, in section order (§3 → §7, then
+"""The census sieve (Section 10): each case we settle (among those open in version 2.0 of Gordon's table, numbers.split) is credited to the first method family, in section order (§3 → §7, then
 the direct searches of App. C, then §8), that settles it, counting both the family of its Lean proof and every family whose complete reach scan
 (data/reach-scan/matrix) kills it. Exists cases go to §8. Writes data/sieve.tsv (one row per case) and build/sieve.tex
 (macros, the waterfall table, the flow). latexmk runs it after numbers.py; its totals are checked against build/numbers.tex.
@@ -48,7 +48,7 @@ FAMILY_TITLE = {
     Family.CHARACTERS: "Self-conjugacy and character values",
     Family.PRIME_ONCE: "Primes dividing $n$ exactly once",
     Family.DESCENT: "Field descent and multipliers",
-    Family.LINES: "Combining several quotients",
+    Family.LINES: "Several quotients and twisted contractions",
     Family.SEARCH: "Direct search",
     Family.CONSTRUCTIONS: "Constructions",
 }
@@ -79,6 +79,7 @@ class Criterion:
 CRITERIA = [Criterion(*c) for c in [
     ("parity", "thm:parity", Family.COUNTING),
     ("complement", "thm:complement", Family.COUNTING),
+    ("onezero", "res:onezero", Family.COUNTING),  # k = v - 1 (C107; Z120)
     ("planar", "thm:planar", Family.COUNTING),
     ("fullweight", "cor:fullweight", Family.COUNTING),
     ("twotorsion", "thm:twotorsion", Family.COUNTING),
@@ -109,6 +110,7 @@ CRITERIA = [Criterion(*c) for c in [
     ("edge", "thm:edge", Family.CHARACTERS),
     ("sc2", "prop:sc2", Family.CHARACTERS),
     ("matower", "rem:matower", Family.CHARACTERS),
+    ("epattern", "thm:epattern", Family.CHARACTERS),  # C113, the E-only end
     ("modqsplit", "prop:modqsplit", Family.PRIME_ONCE),
     ("wilbrink", "thm:wilbrink", Family.PRIME_ONCE),
     ("ruleP", "cor:ruleP", Family.PRIME_ONCE),
@@ -126,6 +128,7 @@ CRITERIA = [Criterion(*c) for c in [
     ("partial", "thm:partial", Family.DESCENT),
     ("defectmult", "thm:defectmult", Family.DESCENT),
     ("ramified", "thm:ramified", Family.DESCENT),
+    ("johnsonA", "thm:johnsonA", Family.DESCENT),  # C116, with the orbit exhaustion
     ("ruleqplain", "prop:ruleq", Family.DESCENT),  # the plain bound L0, as scanned
     ("ruleq", "prop:ruleq", Family.DESCENT),  # signed, relaxed, bitset, Q2 forms
     ("forcedzeros", "C104", Family.DESCENT),  # C104 and C105 (frame: §6 beside rule Q)
@@ -207,32 +210,32 @@ SCANS = {
 # The criterion of each Solution's Lean proof (solutions.md, claims/); a dict splits a Solution by its Lean row module.
 LEAN = {
     "Z1": "exhaustive", "Z2": "contraction", "Z26": "contraction", "Z41": "contraction", "Z33": "lift",
-    "Z11": "parity", "Z97": "planar", "Z67": "fullweight", "Z104": "splitsearch",
+    "Z11": "parity", "Z120": "onezero", "Z97": "planar", "Z67": "fullweight", "Z104": "splitsearch",
     "Z47": {"ComplementRows": "complement", "TwoTorsionRows": "twotorsion"},
     "Z8": "turyn", "Z9": "turyn", "Z22": "composite", "Z10": "box", "Z62": "selfconjvalue", "Z61": "descent",
-    "Z60": "rigid", "Z105": "rigid", "Z24": "ma", "Z35": "maedge", "Z48": "macomb",
+    "Z60": "rigid", "Z105": "rigid", "Z118": "rigid", "Z24": "ma", "Z35": "maedge", "Z48": "macomb",
     "Z29": {"HalfRows": "halving", "descentRows": "mod8"}, "Z37": "halvingother", "Z40": "halvingother",
     "Z69": "halvingother", "Z32": "even", "Z39": "divided", "Z42": "divided",
     "Z43": {"MaCountRows": "dividedcounts", "MaDividedResRows": "divided"}, "Z63": "divided",
     "Z17": "smallexp2", "Z18": "smallexp4", "Z19": "smallexp3", "Z25": "sylow", "Z74": "cube",
     "Z16": "marked", "Z38": "marked", "Z46": "defect", "Z65": "block", "Z68": "rulee", "Z66": "edge", "Z73": "sc2",
-    "Z64": "matower",
-    "Z79": "modqsplit", "Z80": "modqsplit", "Z81": "modqsplit", "Z106": "modqsplit", "Z82": "wilbrink",
+    "Z64": "matower", "Z112": "epattern",
+    "Z79": "modqsplit", "Z80": "modqsplit", "Z81": "modqsplit", "Z106": "modqsplit", "Z117": "modqsplit", "Z82": "wilbrink",
     "Z92": {"G3Rows": "ruleP", "G3WRows": "ruleW", "G3RRows": "ruleR"},
     "Z36": {"fieldDescentRows": "fboundstep", "fieldDescentChainRows": "fboundchain"}, "Z30": "unram",
     "Z75": "kronecker", "Z77": "inertia", "Z76": "baumert", "Z15": "mcfarland", "Z27": "mcfarland", "Z108": "mcfarland",
-    "Z28": "contracted", "Z51": "contracted", "Z31": "exempt", "Z52": "partial", "Z54": "defectmult", "Z53": "ramified",
+    "Z28": "contracted", "Z51": "contracted", "Z113": "contracted", "Z115": "johnsonA", "Z31": "exempt", "Z52": "partial", "Z54": "defectmult", "Z53": "ramified",
     "Z57": {"RuleQRows": "ruleqplain", "RuleQRamRows": "ruleqplain", "RuleQSignRows": "ruleq", "RuleQSignNarrowRows": "ruleq",
             "RuleQSignBitsRows": "ruleq", "RuleQRelaxRows": "ruleq", "RuleQ2Rows": "ruleq"},
     "Z102": "forcedzeros", "Z103": "forcedzeros",
     "Z78": {"ConfinementRows": "confinement", "IntegerChannelRows": "intchannel"}, "Z59": "fibreres",
     "Z55": "crosslink", "Z56": "orbitfibres", "Z58": "periodpair",
     "Z44": {"KleinTomographyRows": "klein", "TomographyRows": "ils", "TomographyQuotRows": "ils",
-            "TomographyFlatRows": "ils"}, "Z90": "ils", "Z109": "ils", "Z45": {"TomographySquareRows": "tomosq", "TwistSelfConjRows": "twist"},
+            "TomographyFlatRows": "ils"}, "Z90": "ils", "Z109": "ils", "Z119": "ils", "Z45": {"TomographySquareRows": "tomosq", "TwistSelfConjRows": "twist"},
     "Z83": "lineblocks", "Z84": "z3z3", "Z85": "ownership", "Z86": "ruleD", "Z91": "tan", "Z98": "tan",
-    "Z94": "signedam", "Z93": "dichotomy", "Z87": "ruleT", "Z99": "join2", "Z88": "join4", "Z107": "join4",
-    "Z95": "join8", "Z70": "halvedjoin", "Z71": "oddfibre", "Z89": "twoadic", "Z72": "spike",
-    "Z14": "pds", "Z21": "rdsminus", "Z23": "rdscomb",
+    "Z94": "signedam", "Z93": "dichotomy", "Z87": "ruleT", "Z99": "join2", "Z88": "join4", "Z107": "join4", "Z114": "join4",
+    "Z95": "join8", "Z116": "join8", "Z121": "join8", "Z70": "halvedjoin", "Z71": "oddfibre", "Z89": "twoadic", "Z72": "spike",
+    "Z14": "pds", "Z111": "pds", "Z21": "rdsminus", "Z23": "rdscomb",
     **{z: "sets" for z in ["Z3", "Z4", "Z5", "Z6", "Z7", "Z12", "Z13", "Z20", "Z34", "Z49", "Z50", "Z96", "Z101", "Z110"]},
 }
 
@@ -301,7 +304,7 @@ def tsv_line(r: dict, s: dict, scanned: bool) -> str:
 
 def waterfall(start: int, settled: dict[Family, int], elsewhere: int) -> str:
     lines = [r"\begin{tabular}{@{}lrr@{}}", r"\toprule", r"Family & Settled here & Remaining after \\", r"\midrule",
-             rf"Open after He and Wu & & {nb.fmt(start)} \\"]
+             rf"Open in version 2.0 & & {nb.fmt(start)} \\"]
     left = start
     for f in Family:
         left -= settled[f]
@@ -314,8 +317,8 @@ def waterfall(start: int, settled: dict[Family, int], elsewhere: int) -> str:
 
 def main() -> None:
     rows = list(csv.DictReader(io.StringIO(nb.baseline_text("instances.csv"))))
-    opened = [r for r in rows if r["source"].startswith(nb.OPEN_IN_SOURCE)]
-    ours = sorted((r for r in opened if r["lean"] and r["solution"]), key=lambda r: int(r["id"][1:]))  # numbers.py's ourRows
+    split = nb.split(rows)
+    ours = sorted(split.ours, key=lambda r: int(r["id"][1:]))  # numbers.py's ourRows
     assert set(LEAN) >= {r["solution"] for r in ours}, {r["solution"] for r in ours} - set(LEAN)
     kills, universe = scan_kills(), scan_universe()
     sieved = {r["id"]: sieve(r, kills.get(r["id"], set())) for r in ours}
@@ -329,14 +332,13 @@ def main() -> None:
     paper = (nb.BUILD / "numbers.tex").read_text(encoding="utf-8")
     number = lambda name: int(re.search(r"\\newcommand\{\\" + name + r"\}\{([\d{},]+)\}$", paper, re.M)  # noqa: E731
                                .group(1).replace("{,}", ""))
-    start, elsewhere = number("openAfterHeWu"), number("leanOther") + number("gordonOwn") + number("johnsonCertified")
+    start, elsewhere = number("openAfterHeWu"), number("correctionsOpen") + number("johnsonCertified")  # v2.0's open cases
     assert sum(settled.values()) == len(ours) == number("ourRows")
     assert settled[Family.CONSTRUCTIONS] == by_basis[Basis.SET] == number("ourExists")
     assert by_basis[Basis.BOTH] + by_basis[Basis.SCAN] + by_basis[Basis.LEAN] == number("ourNone")
     assert start - len(ours) - elsewhere == number("stillOpen")
 
-    johnson = nb.johnson_certified(opened)
-    still_open = [r for r in opened if r["status"] == "open" and r["id"] not in johnson]
+    still_open = split.still_open
     assert len(still_open) == number("stillOpen")
     OPEN_TSV.write_text("\n".join(["id\tkey"] + [f"{r['id']}\t{r['key']}" for r in still_open]) + "\n",
                         encoding="utf-8", newline="\n")

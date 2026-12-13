@@ -7,6 +7,7 @@ Lean certificate; nothing decides it). Inputs are re-read on every run, so the c
 import collections
 import glob
 import os
+import re
 import statistics
 
 import common as c
@@ -16,6 +17,8 @@ UNBUILT = os.path.join(c.PROB, "scratch", "unbuilt", "inventory.tsv")
 DECIDED = os.path.join(c.MAIN, "scratch", "ideator", "merge", "decided.tsv")
 COST = os.path.join(c.PROB, "scratch", "kernel-cost", "cost.tsv")
 ROUND4 = os.path.join(c.MAIN, "scratch", "parallel", "round4", "kills-union.tsv")
+ROOT_MODULE = "SignedDifferenceSets"
+IMPORT = re.compile(r"^(?:public\s+)?import\s+(SignedDifferenceSets[A-Za-z0-9_.]*)", re.M)
 CERT_SMALL_HOURS = 1.0  # kernel-cost estimate at or below which a certificate is "small"
 
 # Structural types (code -> the hypothesis our verified tools miss)
@@ -104,9 +107,27 @@ def partial_rules(R, done):
     return out
 
 
+def root_closure():
+    """The modules the library root imports, directly or not (the root build checks exactly these)."""
+    lean = os.path.join(c.PROB, "lean")
+    seen, stack = set(), [ROOT_MODULE]
+    while stack:
+        m = stack.pop()
+        f = os.path.join(lean, *m.split(".")) + ".lean"
+        if m in seen or not os.path.exists(f):
+            continue
+        seen.add(m)
+        stack += IMPORT.findall(open(f, encoding="utf-8").read())
+    return seen
+
+
 def unbuilt_rows(open_ids):
+    """Open case -> the modules of the 2026-11-28 inventory with its row theorem, minus those the root now imports."""
     out = collections.defaultdict(set)
+    in_root = root_closure()
     for r in c.read_tsv(UNBUILT):
+        if r["module"] in in_root:
+            continue
         for i in r["row_cases"].split(","):
             if i.strip() in open_ids:
                 out[i.strip()].add(r["module"].replace("SignedDifferenceSets.", ""))

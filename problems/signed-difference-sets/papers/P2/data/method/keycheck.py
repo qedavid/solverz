@@ -30,10 +30,11 @@ sys.path.insert(0, str(HERE))
 import stats  # noqa: E402  (git helpers: tree, blobs, closure)
 
 OUT = HERE / "keycheck.json"
-BASELINE_DEFAULT = "signed-difference-sets/p2-baseline-4"
+BASELINE_DEFAULT = "signed-difference-sets/p2-baseline-8"
 ROOT = stats.ROOT
 NONE, EXISTS = "none", "exists"
 DIRECT, LISTED = "direct", "list"
+JOHNSON_CERTIFIED = "papers/P2/data/census/johnson_certified.tsv"  # relative to the problem folder
 
 KEY = re.compile(r"SDS\((\d+),(-?\d+),(-?\d+),\[([\d,]+)\]\)")
 COMMENT_BLOCK = re.compile(r"/-.*?-/", re.S)
@@ -96,6 +97,13 @@ def main() -> None:
     commit = stats.git("rev-parse", ref + "^{commit}").strip()
     inst = list(csv.DictReader(io.StringIO(stats.git("show", f"{commit}:./instances.csv"))))
     cases = [r for r in inst if r["lean"]]
+    # the cases verified with Johnson's sets (data/census/johnson_certified.tsv: id, lean): a set, so status exists
+    # (R156 F6: the paper calls them Lean theorems, so their statements are checked against their keys too)
+    by_id = {r["id"]: r for r in inst}
+    certified = list(csv.DictReader(io.StringIO(stats.git("show", f"{commit}:./{JOHNSON_CERTIFIED}")), delimiter="\t"))
+    ours = {r["id"] for r in cases}  # a certified case that is also ours (N28227, Z111) is checked under its own name
+    verified_johnson = [{**by_id[r["id"]], "lean": r["lean"], "status": "exists"} for r in certified if r["id"] not in ours]
+    cases += verified_johnson
     files, by_sha = stats.imports_of(commit)
     imports, thm, lists, texts = {}, {}, {}, {}
     for sha, raw in stats.blobs(list(by_sha)):
@@ -185,7 +193,7 @@ def main() -> None:
         controls[label] = rejected
     out = {
         "ref": ref, "commit": commit,
-        "cases": len(cases), "direct": forms[DIRECT], "list": forms[LISTED],
+        "cases": len(cases), "verified_johnson": len(verified_johnson), "direct": forms[DIRECT], "list": forms[LISTED],
         "theorems": len({r["lean"] for r in cases}),
         "lists": len(row_cache), "controls_rejected": controls,
         "mismatches": len(mismatches), "mismatch_list": mismatches,

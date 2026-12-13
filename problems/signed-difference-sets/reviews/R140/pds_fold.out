@@ -1,0 +1,13 @@
+Res 2.7  m=2: P is PDS (k, lam, mu) = (3, 2, 0); P - [0] is SDS (k, lam) = (4, 0); expected (4, 0)
+Res 2.7  m=3: P is PDS (k, lam, mu) = (21, 8, 6); P - [0] is SDS (k, lam) = (22, 6); expected (22, 6)
+Res 2.8  q=5: P PDS (2, 0, 1); 2P - G + [0] SDS (4, -1); expected (4, -1)
+Res 2.8  q=9: P PDS (4, 1, 2); 2P - G + [0] SDS (8, -1); expected (8, -1)
+Res 2.8  q=13: P PDS (6, 2, 3); 2P - G + [0] SDS (12, -1); expected (12, -1)
+Res 2.8  q=17: P PDS (8, 3, 4); 2P - G + [0] SDS (16, -1); expected (16, -1)
+Res 2.8  q=25: P PDS (12, 5, 6); 2P - G + [0] SDS (24, -1); expected (24, -1)
+Res 2.8  q=29: P PDS (14, 6, 7); 2P - G + [0] SDS (28, -1); expected (28, -1)
+Lemma 2.6 C2xC8: 72 (16,6,2) difference sets through 0, folds that are SDS (8,4,0): 72
+Lemma 2.6 C2xC2xC4: 168 (16,6,2) difference sets through 0, folds that are SDS (8,4,0): 168
+Lemma 2.6 C2xC2xC2xC2: 168 (16,6,2) difference sets through 0, folds that are SDS (8,4,0): 168
+RDS sentence: 16 relative difference sets with u in the forbidden subgroup, all map to SDS (|H|, k, 0): True
+all checks pass: True

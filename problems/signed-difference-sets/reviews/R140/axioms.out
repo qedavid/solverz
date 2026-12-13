@@ -1,0 +1,57 @@
+@General.complement_bounds : ∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G] {k : ℕ} {lam : ℤ}
+  {D : G → SignType},
+  IsSDS k lam D →
+    ∀ (E : AddSubgroup G),
+      (∀ x ∈ E, 2 • x = 0) →
+        ∀ (a : ℤ),
+          have v := ↑(Fintype.card G);
+          have s := ∑ x, ↑(D x);
+          have m := (↑k - s) / 2;
+          have μ := v - 2 * s + lam;
+          have e := ↑(Nat.card ↥E);
+          m * (m - 1) ≤ (v - e) * (μ / 4) + (e - 1) * (2 * (μ / 8)) ∧
+            2 * a * e * m - v * a * (a + 1) ≤ e * (e - 1) * (2 * (μ / 8))
+@IsSDS.sum_eq_zero_or : ∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G] {lam : ℤ} {D : G → SignType},
+  IsSDS (Fintype.card G - 1) lam D →
+    0 < ↑(Fintype.card G) - 1 - lam →
+      (↑(Fintype.card G) - 1 - lam) % 4 = 1 →
+        ∑ x, ↑(D x) = 0 ∨ ∃ m, m * m = ↑(Fintype.card G) - 1 - lam ∧ m ∣ ∑ x, ↑(D x)
+@FullWeight.e_neg : ∀ {G : Type} [inst : AddCommGroup G] [inst_1 : Fintype G] {lam : ℤ} {D : G → SignType},
+  IsSDS (Fintype.card G - 1) lam D →
+    D 0 = 0 → 4 ∣ lam - ↑(Fintype.card G) + 2 → ∀ (g : G), FullWeight.e D (-g) = FullWeight.e D g
+Answer.N3.not_hasSDS : ¬HasSDS (ZMod 3 × ZMod 3) 8 1
+'SignedDifferenceSets.IsSDS.sum_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.IsSDS.translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.IsSDS.neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.abs_contract_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.card_fibre_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.sum_fibre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.IsSDS.contract_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.IsSDS.contract_autocorr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.IsSDS.sum_abs_contract_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.IsSDS.sum_abs_contract_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.HasDS.hasSDS_fold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.IsDS.isSDS_fold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.IsPDS.isSDS_minusZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.exists_translate_fixed_of_autocorr'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.IsSDS.exists_translate_fixed'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.IsSDS.exists_translate_fixed_contract'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.IsSDS.exists_zeros_of_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.not_hasSDS_of_supportParity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.IsSDS.odd_card_zeros_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.IsSDS.existsUnique_zeros_of_planar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.IsSDS.zeros_autocorr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.General.complement_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.IsSDS.compBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.IsSDS.sum_eq_zero_or' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.FullWeight.e_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.FullWeight.e_add_N' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.Answer.N3.not_hasSDS' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m29.379s
+user	0m0.093s
+sys	0m0.216s
+
+real	0m30.903s
+user	0m0.245s
+sys	0m0.537s

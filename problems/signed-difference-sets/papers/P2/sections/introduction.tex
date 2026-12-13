@@ -1,67 +1,164 @@
 \section{Introduction}\label{sec:intro}
-\label{sec:carryover} % until C11: the transfer overview of the old Section 2.4 moves here (drafts/fix/intro-material.tex)
 
-Let $G$ be a finite abelian group of order $v$. A \emph{signed difference set} (SDS) with parameters
-$(v,k,\lambda)$ is a map $D\colon G\to\{0,\pm1\}$ with exactly $k$ nonzero values such that
+Of the cases in the table of signed difference sets that Gordon maintains~\cite{gordon-db} (a case is a parameter set with one group;
+Section~\ref{sec:intro-table}), \gordonVtwoOpen{} are open in its version~2.0~\cite{gordon-db-0363d5b}. We settle \ourRows{} of them (\ourShare\%): we give a set in \ourExists{} of them
+and prove that the other \ourNone{} have none. We \emph{settle} a case when our own answer, our set or our proof
+that none exists, is a theorem that the proof assistant Lean~4~\cite{lean4,mathlib} has checked, in the library
+described in Section~\ref{sec:method}; we credit a settled case to whoever stated its answer in public first
+(Table~\ref{tab:state}). We \emph{verify} a case when Lean checks the set or the published result of another source, and credit the case to that source. A case
+open in version~2.0 that we neither settle nor verify is \emph{not settled here}.
+
+\subsection{Signed difference sets and Gordon's table}\label{sec:intro-table}
+
+Let $G$ be a finite abelian group of order $v$. A \emph{signed difference set} with parameters $(v,k,\lambda)$ in
+$G$ is an element $D$ of the group ring $\mathbb{Z}[G]$ with coefficients in $\{0,\pm1\}$ such that
 \[
-  \sum_{x\in G} D(x)\,D(x+g) = \lambda \qquad\text{for every } g\neq 0;
+  DD^{(-1)} = n+\lambda G,\qquad n = k-\lambda ;
 \]
-equivalently, $DD^{(-1)} = n + \lambda G$ in the group ring $\mathbb{Z}[G]$, where $n = k-\lambda$.
-Gordon~\cite{gordon} introduced them as a common generalization of difference sets (all signs
-positive) and circulant weighing matrices ($\lambda = 0$, $G$ cyclic). His repository~\cite{gordon-db}
-lists, for each admissible parameter set and each abelian group of order $v$ in its range, whether a
-signed difference set exists, does not exist, or is open. In the version we started from, \sourceOpen{}
-of its \tableRows{} cases were open. He and Wu~\cite{he-wu} settled \heWuSettled{} of them with four
-general obstructions and three constructions, leaving \openAfterHeWu{} open.
+that is, $D$ has $k$ nonzero coefficients and $\sum_xD(x)D(x+g) = \lambda$ for every $g\neq0$. Gordon~\cite{gordon}
+introduced these objects as a common generalization of difference sets, which have no coefficient $-1$, and of
+circulant weighing matrices, which have $\lambda = 0$ and $G$ cyclic. For cyclic $G$ these are the ternary
+sequences with two-level autocorrelation~\cite{hrs}; constructions are in~\cite{gordon,hcg}. Gordon's table records, for each
+parameter set in its range and each abelian group of order $v$, whether a signed difference set exists, does not
+exist, or is not known; we call a parameter set with one group a \emph{case}. Section~\ref{sec:gordon-table} gives
+the history of the table up to version~2.0, against which we count.
 
-\begin{theorem}\label{thm:main}
-Of the \openAfterHeWu{} cases of~\cite{gordon-db} that remain open after~\cite{he-wu}, \ourRows{}
-(\ourShare\%) are settled here: \ourNone{} admit no signed difference set and \ourExists{} admit one.
-Every one of them is settled by a theorem of the Lean~4 proof assistant~\cite{lean4,mathlib}.
-\end{theorem}
+Section~\ref{sec:state} gives the state
+of the table after this paper, by the kind of evidence that decides each case.
 
-Further, \correctionsOpen{} cases listed as open are already settled by published constructions; we
-list them as corrections to the repository, with Lean checks of the sets
-(Section~\ref{sec:tables}). The same methods also show that no circulant weighing matrix
-$\mathrm{CW}(195,100)$ exists, a case listed as open by Arasu, Gordon and Zhang~\cite{agz}
-(Theorem~\ref{thm:cw195}). \stillOpen{} cases remain open (Section~\ref{sec:open}); Figure~\ref{fig:open}
-shows the open cases by order, before and after.
+Besides the literature and the table itself, the public sources that decide cases of the table are the datasets of
+Masselot~\cite{masselot} and Johnson~\cite{johnson-sds}, the
+preprints of Gokanakonda~\cite{gokanakonda} and Johnson~\cite{johnson-method,johnson-p3,johnson-135,johnson-p2b},
+two ProofXiv notes~\cite{proofxiv-a,proofxiv-b} and the repository of 4ndrxxs~\cite{4ndrxxs}.
+Table~\ref{tab:state} in Appendix~\ref{app:tables} gives, for each of them, the cases it decides and the cases and sets
+settled here for which, as far as we know, it is the first public record of the answer. Where a statement of this
+paper is also in one of them, or is contained in a result there, we say so at the statement.
 
-\subsection*{How the cases are settled}
-Most of the nonexistence results apply the established tools of the field to signed difference sets:
-self-conjugacy and Turyn's congruences, Ma's lemma, multiplier theorems, field descent, tomography
-along subgroups, and Tan's multiplier theorem for twisted contractions. We state these with their sources in Section~\ref{sec:prelim}, tomography
-and Tan's theorem next to their use in Section~\ref{sec:family7};
-for most of them the extension from difference sets or weighing matrices to signed difference sets is
-immediate, and we say where it is not. They reduce a case to the question whether an integer vector
-on a quotient of $G$ with prescribed bounds, sums, autocorrelation and symmetries exists; a computer
-search answers it, and its answer is a certificate that Lean checks (Section~\ref{sec:method}).
+\subsection{What carries over from the classical theory}\label{sec:carryover}
 
-Where the known tools did not decide a case, we found new criteria (Sections~\ref{sec:family3}--\ref{sec:family7}).
-Three of them illustrate their kind:
+Most of the nonexistence results are the classical theory of difference sets and weighing matrices, asked again
+for signed difference sets. One principle decides most of these questions. It is a guide to the proofs and not a
+theorem; each result it leads to is proved in its place.
+
+\begin{table}[!t]\small
+\centering
+\caption{The classical theory for signed difference sets, and what is added here.}\label{tab:carryover}
+\begin{tabular}{@{}p{0.76\textwidth}l@{}}
+\toprule
+\multicolumn{2}{@{}l}{\emph{Carries over}, with coset sums in $[-c,c]$ and $s$ in place of $k$}\\
+\midrule
+Turyn's congruence, self-conjugate character values, McFarland's descent & \S\ref{sec:turyn}\\
+Ma's lemma for a cyclic Sylow $p$-subgroup, with $p^b\le2c$ in place of $p^b\le c$ & \S\ref{sec:ma}\\
+Vanishing modulo $p$ and Wilbrink's theorem & \S\ref{sec:primeonce-classical}\\
+Schmidt's field descent and the $F$-bound & \S\ref{sec:fielddescent}\\
+McFarland's multiplier theorem; Gordon and Schmidt's exemption of self-conjugate primes &
+  \S\ref{sec:prelimmult}, \S\ref{sec:carry}\\
+The inversion formula of Iiams, Liebler and Smith; Tan's multiplier theorem & \S\ref{sec:lines}, \S\ref{sec:channels}\\
+The zero-count bound for weighing matrices of odd order, for $v$ odd and $\lambda$ even & \S\ref{sec:parity}\\
+\midrule
+\multicolumn{2}{@{}l}{\emph{Carries over at a cost}: $\mu'$ in place of $\lambda$}\\
+\midrule
+The Second Multiplier Theorem and Miller's theorem at a prime dividing $v$, for $G-D$ &
+  \S\ref{sec:viacomplement}\\
+\midrule
+\multicolumn{2}{@{}l}{\emph{Does not hold, or is open}}\\
+\midrule
+The First and Second Multiplier Theorems, the multiplier conjecture: explicit sets & \S\ref{sec:fmtsmt}\\
+Two of Johnsen's four conditions for the multiplier $-1$: explicit sets & \S\ref{sec:minusone}\\
+Ma and Schmidt's lemma for a non-cyclic Sylow $p$-subgroup: open & \S\ref{sec:problems}\\
+\midrule
+\multicolumn{2}{@{}l}{\emph{New}}\\
+\midrule
+Bounds on the number of coefficients $-1$, from $G-D\ge0$ (in part in~\cite{johnson-sds}) & \S\ref{sec:complement}\\
+Character values on quotients of prime-power order, without self-conjugacy & \S\ref{sec:pgroup}\\
+Slice congruences at a prime that divides $v$ and divides $n$ exactly once (in part in~\cite{4ndrxxs}) &
+  \S\ref{sec:slice}\\
+The $F$-bound from multipliers & \S\ref{sec:fielddescent}\\
+Orbit counting with forced cosets and forced zeros & \S\ref{sec:orbits}\\
+Line sums and line blocks at $n = p^2$; a theorem of Arasu and Ma extended to $\lambda\neq0$ &
+  \S\ref{sec:family7}\\
+Signed combinations of relative difference sets; a skew Hadamard difference set minus a partial difference set &
+  \S\ref{sec:pdsrds}, \S\ref{sec:skewpds}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\needspace{4\baselineskip}
+A proof about a difference set $D$ uses three kinds of facts:
+\begin{enumerate}
+\item the equation $DD^{(-1)} = n+\lambda G$, that is, $|\chi(D)|^2 = n$ for every character $\chi\neq\chi_0$;
+\item the integrality of the coefficients of $D$ and of its contractions to quotients of $G$;
+\item that $D$ is a set, so that $D\ge0$, $\chi_0(D) = k$, and the coset sums on a quotient with fibres of size $c$
+  lie in $[0,c]$.
+\end{enumerate}
+A signed difference set has (1) and (2) unchanged. Of (3) it keeps a weaker form: the coset sums lie in $[-c,c]$, and $\chi_0(D)$ is the coefficient sum $s$, which the
+parameters determine only through $s^2 = n+\lambda v$.
+
+So a proof that uses only character values and integrality holds for signed difference sets word for word. For
+$\lambda = 0$ this is how the theory of circulant and group invariant weighing matrices was built from that of
+difference sets~\cite{arasu-seberry,agz,tan}; here it is carried out for every $\lambda$. Where
+such a proof ends with a bound on coset sums, $2c$ takes the place of $c$: two coset sums that are congruent modulo $m$ are
+equal once $m>2c$, where a difference set needs $m>c$. A step that uses $D\ge0$ does not carry over. Such a step
+ends the proofs of the First and Second Multiplier Theorems, and their analogues for signed difference sets do not
+hold. Nonnegativity is left only for the elements $G-D$ and $G+D$, which have coefficients in $\{0,1,2\}$ and
+satisfy
+\[
+  (G\mp D)(G\mp D)^{(-1)} = n+\mu'G,\qquad \mu' = v\mp2s+\lambda ,
+\]
+see~\eqref{eq:complement}. A step that needs a divisor $n_1>\lambda$ of $n$ for a difference set therefore needs
+$n_1>\mu'$ here, and $\mu'$ is small only when most coefficients of $D$ have the same sign.
+Table~\ref{tab:carryover} lists the classical results by what becomes of them.
+
+\subsection{New results}\label{sec:intro-new}
+
+Where the classical results did not decide a case, we looked for new criteria, and for constructions where a
+search found a set. We single out five. In each, $D$ is a signed difference set with parameters
+$(v,k,\lambda)$ in $G$.
+
 \begin{itemize}
-\item If $G$ has a quotient that is a $p$-group of order $p^t$ for an odd prime $p$, then
-  $p^{\min(t,\lceil e/2\rceil)}$ divides the sum $s$ of $D$, where $e$ is the exponent of $p$ in $n$
-  (Theorem~\ref{thm:sylow}).
-\item If $|G| = pm$ with $p\nmid m$, $p$ divides $n$ exactly once, $m\ge 3$ and $m+2\le p$, then no
-  signed difference set exists (Corollary~\ref{cor:ruleP}).
-\item If $n = pm^2$ with a prime $p\equiv 1 \pmod 3$ and every prime factor of $m$ congruent to
-  $2 \pmod 3$, then the $3$-rank of every elementary abelian quotient of $G$ is bounded by a number
-  that depends only on $p$ (Theorem~\ref{thm:cube}); neither $k$ nor $\lambda$ enters.
+\item \emph{A circulant weighing matrix} (Theorem~\ref{thm:cw195}). There is no circulant weighing matrix
+  $\mathrm{CW}(195,100)$. Arasu, Gordon and Zhang~\cite[Table~10]{agz} list this case as open. The proof is
+  Turyn's argument with the two primes $2$ and $5$, which are self-conjugate modulo $65$ but not modulo $195$.
+\item \emph{Sylow divisibility} (Theorem~\ref{thm:sylow}). Let $G$ have a quotient of order $p^t$ for an odd prime
+  $p$. If $p^e$ divides $n$, then $p^{\min(t,\lceil e/2\rceil)}$ divides the coefficient sum $s$. For $p = 2$ and
+  $t\ge1$, $n = m^2$ is a square, and if $2^w$ is the power of $2$ in $m$, then $2^{\min(t,w)}$ divides $s$; if
+  moreover $w<t$, then $2^w$ is the power of $2$ in $s$. No self-conjugacy is assumed; the proof extends Turyn's argument~\cite[Lemma~3]{turyn} to the
+  ramified prime $p$.
+\item \emph{Cube rule} (Theorem~\ref{thm:cube}). Let $n = pm^2$ with a prime $p\equiv1\pmod 3$ and every prime
+  divisor of $m$ congruent to $2$ modulo $3$, and write $p = x^2-xy+y^2$. If $G$ has a quotient $\mathbb{Z}_3^r$,
+  then $r\le2w+1$, where $3^w$ is the power of $3$ in $xy(x-y)$. The bound depends on $p$ alone.
+\item \emph{The $F$-bound from multipliers} (Theorem~\ref{thm:unram}). Let $\mathbb{Z}_u$ be a quotient of $G$
+  with fibres of size $c$ and $\gcd(u,n) = 1$, and let $u = Fd$ be such that every $t = 1+Fj$ with $0\le j<d$ is
+  prime to $u$ and lies in the set $M(n,u)$ of~\eqref{eq:mset}. Then $\phi(u)\,n\le uFc^2$. Here McFarland's
+  multipliers take the place of the field descent.
+\item \emph{A construction} (Theorem~\ref{thm:rdsminus}). Let $R$ be a relative difference set in $G$ relative to
+  a subgroup $N$ of order $m\ge2$, with $q>0$ elements, one in each coset of $N$ other than $N$ itself. Then
+  $R-N$ is a signed difference set if and only if $q = (m+1)^2$, and its parameters are then
+  $\bigl(m((m+1)^2+1),\,(m+1)^2+m,\,m\bigr)$. Such $R$ exist in cyclic groups whenever $m+1$ is a prime
+  power (Bose; Section~\ref{sec:pdsrds}). For $m = 2,3,4$ these are the parameters of three of the sporadic sets
+  of~\cite[Table~1]{gordon}.
 \end{itemize}
 
-The \ourExists{} signed difference sets are given explicitly (Section~\ref{sec:family8}), with
-the construction or search that found each.
+The \ourExists{} sets have \exTriples{} parameter sets; the sets come from searches and constructions
+(Section~\ref{sec:family8}, Appendix~\ref{app:searches}).
 
-\subsection*{What is verified}
-Each nonexistence criterion is proved once in Lean for every finite abelian group, and each settled
-case is a Lean theorem whose statement names its group and parameters, for example
-\lean{¬ HasSDS (ZMod 140) 80 16}. Lean checks the proofs and the certificates; the only
-axioms used are the three standard ones of Lean's logic. Section~\ref{sec:method} explains what this
-covers and what it does not, and the appendix maps every statement of this paper to its Lean name.
+\subsection{Formal verification}\label{sec:intro-lean}
 
-\subsection*{Organization}
-Section~\ref{sec:prelim} fixes notation and collects the known results we use.
-Sections~\ref{sec:family3}--\ref{sec:family7} prove the new criteria. Section~\ref{sec:method} describes the searches and
-how Lean checks a case, Section~\ref{sec:family8} the new sets, and Section~\ref{sec:tables} the
-counts per criterion. Section~\ref{sec:open} lists what remains open.
+Each criterion that settles a case is proved once in Lean, in general form. Section~\ref{sec:conventions} states
+which statements are formalized and which claims are computed, and Section~\ref{sec:method} what Lean checks and what
+a reader has to trust.
+
+Formal certificates for cases of the table were given before: SAT proofs with DRAT certificates for groups of
+order up to $36$ by Masselot~\cite{masselot}, Lean proofs in the repository of 4ndrxxs~\cite{4ndrxxs} and in Johnson's
+dataset~\cite{johnson-sds}, and formal proofs in the two ProofXiv notes~\cite{proofxiv-a,proofxiv-b}. What this
+paper adds is one library that applies each criterion to all the cases it settles.
+
+\subsection{Organization}\label{sec:intro-outline}
+
+Section~\ref{sec:prelim} fixes the notation. Sections~\ref{sec:family3} to~\ref{sec:family7} give the nonexistence
+criteria by method; each states the known results it uses with their
+sources, then the new ones. Section~\ref{sec:family8} has the constructions. Section~\ref{sec:census} applies all
+of this to Gordon's table and to tables of difference sets and weighing matrices, and describes the cases not
+settled here. Section~\ref{sec:method} describes the formalization, and Section~\ref{sec:problems} lists open
+problems. The appendices have further criteria (\ref{app:technical}), the computer searches (\ref{app:searches}),
+tables (\ref{app:tables}) and the Lean name of every formalized statement (\ref{app:lean}).

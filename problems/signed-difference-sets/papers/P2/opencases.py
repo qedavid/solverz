@@ -14,7 +14,9 @@ sys.path[:] = [p for p in sys.path if Path(p or ".").resolve() != HERE.resolve()
 import csv  # noqa: E402
 import importlib.util  # noqa: E402
 import math  # noqa: E402
+import re  # noqa: E402
 import statistics  # noqa: E402
+import subprocess  # noqa: E402
 from collections import Counter  # noqa: E402
 
 DATA = HERE / "data" / "open"
@@ -58,6 +60,20 @@ def read_tsv(path: Path) -> list[dict]:
         return list(csv.DictReader(f, delimiter="\t"))
 
 
+LEAN_DIR = HERE.parents[1] / "lean"
+# the library's files in the repository (git-tracked); generated files that were never committed do not count
+TRACKED_LEAN = set(subprocess.run(["git", "ls-files", "--", "."], cwd=LEAN_DIR, capture_output=True, text=True,
+                                  check=True).stdout.splitlines())
+LEAN_DETAIL = re.compile(r"\blean ([^;]+)")
+
+
+def lean_files(detail: str) -> list[str]:
+    """The files of the Lean modules named in a typology detail ("lean A.B,C.D; ..."), relative to lean/."""
+    m = LEAN_DETAIL.search(detail)
+    mods = [s.strip() for s in m.group(1).split(",")] if m else []
+    return [f"SignedDifferenceSets/{mod.replace('.', '/')}.lean" for mod in mods if mod]
+
+
 def invariants(group: str) -> list[int]:
     return [int(x) for x in group.replace("Z", "").split("x")]
 
@@ -91,6 +107,40 @@ def search_class(recs: list[dict]) -> str:
 def claims(cell: str) -> dict[str, str]:
     """data/cases.tsv's claims cell -> source -> verdict."""
     return {src: verdict for src, verdict, _ in (c.split(":") for c in cell.split(";") if c)}
+
+
+REDUCTION_FORMAL = re.compile(r"Lean|published|Tan|\bC\d+")  # a reduction backed by Lean, a claim in Lean, or print
+EVIDENCE_ONE_PROGRAM = "no Review"  # an exact recomputation validated but not repeated by a second program
+EXH_REVIEW_ONLY, EXH_ONE_PROGRAM, UNION_EXH = 114, 138, 12  # R153 F5 and R152 F9 (scratch/audit/R153/e_label.py)
+TWO_PRIMES_SETTLED = 1261  # R152 F6 (scratch/audit/R152/twoprimes.py)
+CENSUS_OURS = "ours"  # data/cases.tsv's census column: settled here
+
+
+def exhaustive_caveats(rows: list[dict], recs: dict[str, list[dict]]) -> list[str]:
+    """The cases labelled E whose every exhaustive record has a reduction supported by a review only (no Lean, no
+    claim in Lean, no print), those whose every exhaustive record is an exact list of one program (Appendix B.3, R153
+    F5), and the cases open in every source with label E (Section 10.4, R152 F9)."""
+    exh = {r["id"]: [x for x in recs[r["id"]] if x["kind"] == EXHAUSTIVE] for r in rows if r["search"] == "exh"}
+    review = {i for i, xs in exh.items() if not any(REDUCTION_FORMAL.search(x["reduction"]) for x in xs)}
+    one = {i for i, xs in exh.items() if all(EVIDENCE_ONE_PROGRAM in x["evidence"] for x in xs)}
+    union = sum(r["union"] and r["search"] == "exh" for r in rows)
+    assert not review & one, "a case labelled E in both caveats: B.3 counts them apart"
+    assert (len(review), len(one), union) == (EXH_REVIEW_ONLY, EXH_ONE_PROGRAM, UNION_EXH), (len(review), len(one), union)
+    return [nb.macro("openSearchExhReviewOnly", nb.fmt(len(review))),
+            nb.macro("openSearchExhOneProgram", nb.fmt(len(one))), nb.macro("unionOpenSearchExh", nb.fmt(union))]
+
+
+def two_primes(rows: list[dict]) -> list[str]:
+    """The cases settled here in which two primes divide gcd(v,n) (Section 10.5, R152 F6); the same test on the open
+    cases must give their type G1."""
+    def many(key: str) -> bool:
+        v, k, lam = (int(x) for x in re.match(r"SDS\((\d+),(\d+),(-?\d+),", key).groups())
+        return len(common.factorint(math.gcd(v, k - lam))) >= 2
+    open_keys = {r["id"]: r["key"] for r in read_tsv(CASES_TSV) if r["id"] in {x["id"] for x in rows}}
+    assert all(many(open_keys[r["id"]]) == (r["type"] == "G1-two-primes-in-gcd") for r in rows), "type G1 is not this test"
+    settled = sum(many(r["key"]) for r in read_tsv(CASES_TSV) if r["census"] == CENSUS_OURS)
+    assert settled == TWO_PRIMES_SETTLED, settled
+    return [nb.macro("twoPrimesSettled", nb.fmt(settled))]
 
 
 def open_macros() -> list[str]:
@@ -149,6 +199,7 @@ def open_macros() -> list[str]:
     if any(r["search"] == "exh" and r["johnson"] == nb.EXISTS for r in rows):
         raise SystemExit("Johnson gives a set for a case our exhaustive search excludes")
     out.append(m("openSearched", nb.fmt(len(rows) - sc["never"])))
+    out += exhaustive_caveats(rows, recs) + two_primes(rows)
     hours = [r["est_hours"] for r in rows if r["search"] == "exh"]
     bands = Counter("none" if h == "" else "small" if float(h) <= CERT_SMALL_HOURS else
                     "mid" if float(h) <= CERT_LARGE_HOURS else "large" for h in hours)
@@ -156,7 +207,10 @@ def open_macros() -> list[str]:
             m("openExhCertSmall", nb.fmt(bands["small"])), m("openExhCertMid", nb.fmt(bands["mid"])),
             m("openExhCertLarge", nb.fmt(bands["large"])), m("openExhCertUnmeasured", nb.fmt(bands["none"]))]
     stage = Counter(r["stage"] for r in rows)
-    out += [m("openRuleFires", nb.fmt(stage[STAGE_RULE])), m("openLeanOutside", nb.fmt(stage[STAGE_LEAN]))]
+    outside = [r for r in rows if r["stage"] == STAGE_LEAN]
+    tracked = sum(any(f in TRACKED_LEAN for f in lean_files(r["detail"])) for r in outside)  # R147 O3
+    out += [m("openRuleFires", nb.fmt(stage[STAGE_RULE])), m("openLeanOutside", nb.fmt(tracked)),
+            m("openLeanOutsideUntracked", nb.fmt(len(outside) - tracked))]
     return out + worked_macros(rows)
 
 

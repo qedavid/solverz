@@ -2,15 +2,16 @@
 
 Which ±1 patterns with perfectly flat autocorrelation exist? Settling open entries of
 Gordon's table of signed difference sets, circulant weighing matrices included.
-**Status:** 19,086 open entries settled: 481 sets found, 18,605 proved impossible; 95% of
-Gordon's table settled, counting results from the literature (3,330 open).
+**Status:** 19,121 open entries settled: 482 sets found, 18,639 proved impossible; 95.7% of
+Gordon's table settled, counting results from the literature and other sources (3,064 not settled here; baseline
+`signed-difference-sets/p2-baseline-6`, 2026-12-04).
 
 ## Solutions
-[solutions.md](solutions.md) (Z1–Z110); entries the table lists as open although published work
+[solutions.md](solutions.md) (Z1–Z121); entries the table lists as open although published work
 settles them: [corrections.md](corrections.md); papers: [papers](papers/_papers.md).
 Check it yourself: `lake exe cache get`, then `lake build --wfail SignedDifferenceSets`.
-A fresh build compiles about 360 modules, about 12 hours of single-process time on an 8-core
-desktop; single modules need up to 12.3 GB of RAM. Lake runs several modules at once and has no
+A fresh build compiles 3,218 modules, about 108 hours of single-process time on an 8-core desktop
+(measured on 2,652 of them); single modules need up to 12.3 GB of RAM. Lake runs several modules at once and has no
 option to limit that, so with less than 32 GB build the heaviest ones first, one at a time; the
 others we measured need under 8 GB each:
 ```

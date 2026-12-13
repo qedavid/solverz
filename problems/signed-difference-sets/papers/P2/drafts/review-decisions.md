@@ -96,3 +96,180 @@ with the user's read, refuter, release.
   slice congruences; the Bose family; McFarland's M' theorem; the MFGRows modules that do not fit this PC.
 - The main folder's setup of circulant-weighing-matrices: committed on main.
 
+
+## Decisions of 2026-12-04 evening
+
+- Round 1 of the clean pass (`P2-round1-changed-pages.pdf`): the user read it, "looks good".
+- The 27 sources: the user fetches them later; the comparison (plan step 2) waits.
+- Solutions: the about 22 cases newly checked in Lean are listed with the baseline (`drafts/baseline-candidates.md`)
+  and approved by the user before the tag; the baseline and the v1.0 data package draft are prepared by an agent
+  (running since 2026-12-04 18:05), nothing published.
+- The Lander goal `LanderLms.Goal`: a refuter audits it before approval, when the Lander work resumes.
+- Open problem 2 gets one sentence on the Lander partial results, marked not formalized (done, 4ba31b4b).
+- Section 4's three skippable blocks: decided at the trim.
+- The two model papers (Leung-Schmidt 2016, Nelson-Swartz 2025): used at the polish; added to the user's fetch list.
+- Audit row 2.3: one sentence in Section 9 on the partial-difference-set construction's reach (2 with a set, 43
+  impossible, 13 unknown), numbers as macros from the data; given to the round-2 fix agent.
+- Check 2 (`thm:epattern` vs Lean): close the gap in Lean (a certificate-free corollary and the explicit alpha);
+  check 1 (`rem:ramified`): formalized, gets its own index row.
+- Round 2, question 1: the PDS sentence (row 2.3) waits for the source step (plan step 12): the verdicts become a
+  committed data file read by a generator, each of the 43 cited from a source we read.
+- Round 2, question 2: row 2.1 (five clauses on what does not work): an agent re-derives the three counts as
+  recorded experiments, then writes all five clauses.
+- Round 2, question 3: McFarland's thesis is cited "Thm. 6, as quoted in Gordon-Schmidt" (multipliers.tex).
+- Round 2, question 4: Panasenko-Shalaginov's journal version goes on the user's fetch list; arXiv until then.
+- Round 2, question 5: keep overview.py's reading of E27/E28 (the "14 runs" from data) and the agent's five
+  judgment calls (s >= 0; the period d; 10.5's computation named; the date form; the table note's method names).
+- The baseline's candidate Solutions (2026-12-04 evening): the user approves 23 of the 24 in
+  `drafts/baseline-candidates.md` (14 by C90, 7 by C55, 2 by C54); N36257 (C41) after a short refuter check of
+  its row, then to the user again. The tag waits only for the 23.
+- Row 1.21 (the line-by-line read of Appendices B and C) is folded into the audit's O4 (wave 2), which reads them
+  with the four checks; the findings go through with the user.
+- Row 2.1 (the agent's report, `drafts/row21-log.md`): clauses (1) (plain contraction, limited to v < 384: kept),
+  (3) (field descent at p = 2 needs 8 | d) and (5) (p^b <= 2c is attained) written; (2) was false (E40 excludes 4
+  open cases on Z9 x Z3: N8521, N23592, N33274, N33715, by computation only) and (4) out of date: both dropped.
+  The 4 cases go on the later list (Lean rows and a refuter, then Solutions in a later version).
+
+## Decisions on the audit's wave 1 (2026-12-04 night)
+
+- The clear fixes of R138, R139, R141, R142 and R140 are applied by one agent, checked by the researcher; the
+  changed pages go to the user.
+- The four statements printed more generally than Lean (Thm 7.10's strong form, three Section 4 results with a
+  certificate hypothesis, Cor 7.2's parity clause, Thm 8.9's primitive-root data): closed in Lean (an agent).
+- N29069 and Proposition 3.6(b) (R140 U1): a refuter checks the argument with Arasu-Jungnickel-Ma-Pott first (R144);
+  if it survives, part (b), an AJMP Result with a dagger, and N29069 to "settled by published work".
+- Arasu-Xiang 1995 credited "as quoted in Arasu-Seberry, Thm. 12" (on the fetch list); Proposition 9.10 stays,
+  with a sentence that its only instance is (243,121,40) by AJMP Thm 1.1.
+- R144 SURVIVES: Proposition 3.6 gets v >= 2, part (b) (n = 3 mod 4 gives a skew set, lambda = -1) and the AJMP
+  classification as a Result with a dagger (given to the fix agent). N29069: a small Lean row after the usage reset
+  (the step m | v), then to the user as a Solution credited to Johnson (v1.0, 2026-11-25) as first public record.
+- Johnson credits applied (2026-12-05 night, `drafts/johnson-credits-log.md`). Open for the user: (1) the 15 order-135
+  rows (N4089 to N4242) are still counted 'claimed without public evidence' though Johnson's preprint P1 now gives
+  written proofs (a census change); (2) the credits table's 'new here' column for hcg-blocks and hcg-paley ('the
+  sets') while first_public.tsv lists Johnson's dataset first; (3) whether citations should name his checker
+  functions (e.g. 'function square_pulse') or cite the dataset plainly.
+
+## The user's eight points on Sections 9 to 11 (2026-12-05 early morning)
+
+1. The table: one full mention ("the table of signed difference sets that Gordon maintains [link]"), then "Gordon's table".
+2. Section 10: one credited reason per case and counts per family stay (as experts do); the overlap statistics and the
+   "settled by its tests" columns move to Appendix C as supplementary data; no account of how the work went.
+3. "How to attack a case" is removed (reverses the decision of 2026-12-03).
+4. Gordon's version 2.0 becomes the reference for all counts; one sentence names the earlier snapshot the work started
+   from. The census scripts switch reference, then a new baseline.
+5. "What is really open": no change.
+6. Section 10's compact style is smoothed at the polish (after the v2.0 numbers).
+7. Limitations to remove before Monday: Hollon-Rangaswamy-Setlur (small Lean) and the Klein3Rows 11-14 generator
+   (11 cases, then to the user). The rest stay listed.
+8. C.5 merges into Section 10.6 at the trim.
+
+## The morning agenda, items 2 and 3 (2026-12-05 afternoon)
+
+- 2a: Theorem 4.22 (Sylow divisibility) replaces Corollary 5.7 among the Introduction's main new results.
+- 2b: Theorem 1.1 becomes prose (no theorem environment); the index row that refers to `thm:main` is adjusted.
+- 2c: the use-of-AI statement takes the audit's wording (R148 O3): the mathematics, searches, Lean and text produced
+  with AI assistance; every settled case and every numbered statement without a dagger checked by Lean; daggered
+  statements and computed claims not; AI reviews; the author takes responsibility.
+- 2d: the acknowledgement thanks Gordon for the table and its data "and for helpful correspondence", without quoting
+  the email.
+- 2e: "found by searches that the theory guides" becomes "the sets come from searches and constructions".
+- 3a: the ten Feng-Momihara-Xiang 2016 sets move to "decided by published work", like the 17 corrections (our sets
+  482 -> 472 at the next baseline).
+- 3b: the 15 order-135 cases with a written proof in Johnson's preprint P1 get the census class "written proof, not
+  checked by us" (still not settled here). The census records the kind of public evidence, not its correctness.
+- Open: 3c (the credits table's "new here" for hcg-blocks, hcg-paley; citing Johnson's checker functions by name).
+- From the data release (the user, 2026-12-05: "take the fixes"), on top of the above: (1) the first-public-record
+  rule of `papers/P2/zenodo/ours.py` / `our-records.tsv` (ours = the first push whose state names the answer by the
+  case table or any Lean theorem stating it; the same rule as for other sources) also for P2's census; (2) the
+  credits per method of `papers/P2/zenodo/methods.tsv` for P2's statements and credits table; (3) sources cited by
+  author and year, first public records by author and DOI, no function names (settles 3c); (4) the use of AI in the
+  user's own wording of the release README (replaces 2c).
+- 4: Proposition 'levels' stays as Lean has it; a remark (not formalized) says the condition always holds for
+  gcd(n, w) = 1 by Leung-Schmidt Theorem A (R150).
+- 7: open problem 3 gets one sentence: no counterexample in all stored sets and small groups; open in groups with two
+  cyclic factors of order p^2 or more (the sketch stays unreviewed, no theorem claimed).
+- 8a: N37218, N37219 approved as one Solution (Johnson's dataset v1.0 first public record). 8b: the other ten
+  Klein3Rows cases go on the later list (a cheaper certificate, after Gordon).
+- Voice: the mathematical "we" throughout, also for a single author; the use-of-AI paragraph says "under the author's
+  direction" (the user, 2026-12-05).
+- The end matter's AI paragraph becomes "About this work", in the user's first person (his own words, 2026-12-05):
+  not a mathematician; the mathematics produced by AI under his direction; Lean checks every settled case; AI reviewers
+  checked each result and its credits before he approved it; what Lean does not check (that statements say what the
+  paper says; definitions printed in Section 11; the key check); daggers and computed claims not formalized.
+- The AI paragraph, final (the user, 2026-12-05): "Use of AI", the user's Zenodo wording adapted to the paper (adds
+  constructions, "this text", and that daggered statements and computed claims are not formalized); replaces the
+  "About this work" version.
+- Voice, final: the body and proofs say "we"; the end matter (use of AI, acknowledgement) is in the author's "I".
+- C.5 into Section 10.6 (the user, 2026-12-05 evening; sharpens decision 8): at the trim, 10.6 takes C.5's table of
+  open entries of Gordon's other tables (weighing matrices, circulant weighing matrices, difference sets) and its
+  explanation, and is retitled "Gordon's other tables"; C.5 goes. The text keeps saying that these exclusions are
+  computed (criterion formalized, hypotheses checked per entry by two independent programs), not Lean-checked per entry.
+- Section 10's frame (the user, 2026-12-05 evening): (A) a new 10.4 "The state of the table" replaces today's 10.4: one
+  table of tiers (settled here / decided elsewhere: 21 published, 231 Johnson's sets / others' evidence for the cases
+  not settled here, by kind / open in every source), our exhaustive searches as one line, the list of published
+  decisions as its evidence; 10.5 keeps only the mathematics of the remaining cases. (B) Table tab:state stays,
+  minimal. (C) Version 1.2 stays only as history: Figure 1's caption as the flow (v1.2 open -> He and Wu -> version 2.0
+  -> this paper -> others -> open everywhere) and one paragraph in 10.1 (He and Wu's share; our corrections of
+  9 November taken into version 2.0; the 105 cases version 2.0 decides that we settle too, 60 of them public in our
+  repository first); the long comparison paragraph goes; the corrections are stated against version 2.0.
+- Fix agenda of 2026-12-06 (R152 to R155), the user's decisions in the evening:
+  (1) Two terms, used the same way everywhere: *settled here* = our own answer (our set or our proof of
+  nonexistence) as a Lean theorem, credited to whoever was public first; *verified here* = another source's set or
+  published result checked in Lean, credited to that source. 19,012 settled, 252 verified, 3,061 neither ("not settled
+  here" means only these). 10.1: "we settle 105 of them as well and verify 23 more".
+  (2) First records said plainly: 10.3 becomes "The signed difference sets of this paper", with one sentence on who was
+  public first for the 457 sets; one sentence after Table 5 for the 19,012 cases; "new" goes from Table 4's caption and
+  Appendix C's headings.
+  (3) Availability: everything behind the paper in the repository at the paper's final tag (pushed with the user's go
+  at sending); Zenodo named for the Lean library and the sets, no remark on version 1.0. The user publishes a v1.1 from
+  the final baseline when the paper is sent (its version DOI can be reserved on Zenodo in advance).
+  (4) Johnson's dataset counted in version 1.2 (4 December) in the final baseline: 89 more claims of no set, 933 open
+  becomes 924 if nothing else moves.
+  (5) Use of AI, four small changes (applied): the models named (Claude Opus and Claude Fable), "the new nonexistence
+  criteria", "separate AI agents", "I am responsible for the content of this paper." The release README's matching
+  paragraph is the other session's (keep the two in step at v1.1).
+  (6) The cuts, one by one (the user, 2026-12-06 evening): Appendix D (Lean index) stays for good. C.2 (parameters of
+  the sets) to the data release in the next version. C.3 (sources for the sets) stays (credits belong in the paper).
+  R155 L1 (13 small Appendix A statements to a supplementary note): no, results a count rests on stay in the paper.
+  Proposition 8.5 (Z7 x Z49, dagger): stays as it is; it proves the n = 196 cases and a weighing matrix entry, only
+  unformalized; formalize it later (later list). L2 (Table 4, 18 rows): stays. L3 (Section 7.4 reordered, Johnson's
+  Theorem 7.13 first): tonight. L4 (Example 4.20, Figure 3): stays. L5 (nonnegativity principle once) and L6 (11.3's
+  generator faults to two sentences, 11.5's sentence dropped): tonight.
+  (7) (4606,3070,2046): tonight the text states the two targets (sum 3070, sum of squares 29,668) and the bound
+  argument (coefficients in [0,14]) instead of the 4,240-candidate search; the Lean theorem goes on the later list.
+  (8) C.5 into Section 10.6 "Gordon's other tables": tonight. (9) The 13 "found independently" credit lines become
+  "also in [x]"; Section 1.1 says once that our results were obtained independently.
+- Send plan, decisions of 2026-12-13 (the user): (1) Section 7.4 as the fixer left it (Johnson's Theorem 7.13 first,
+  7.10 and 7.12 as its special cases, kept for their Lean names and counts), the lead-in reworded. (2) Problem 3's
+  closing clause stays dropped. (3) One final tag `signed-difference-sets/P2-v1`: the state behind the paper, its checks
+  and the approved PDF; never moved after sending; the p2-baseline-* tags stay internal. (4) Public as a clean snapshot
+  (one commit, no history, no third-party texts) tagged P2-v1 and pushed, as data-v1.0. (5) Zenodo v1.0 is published;
+  v1.1 (DOI 10.5281/zenodo.24943140) is built from P2-v1 and published at sending.
+- The user's read, 2026-12-13 (whole-paper repetition map in the session; points one by one):
+  (R1) Figure 1 from version 2.0: bars = the 22,325 cases open in v2.0 (settled here / verified here / not settled
+  here, the open-everywhere count above each bar); v1.2 and He and Wu only in 10.1's history.
+  (R2) Conventions, one home: the rules (dagger, Result, E/N, finite checks) in Section 2; the trust statement in
+  11.1; 1.4 keeps "each criterion proved once in Lean", a pointer to Sections 2 and 11 and the paragraph on others'
+  formal certificates; Appendix D's intro only how to read the table; 10.6 points to Section 2.
+  (R3) The state of the table, one home each: numbers and tiers in 10.4 (Table 5); history in 10.1; settled/verified
+  defined once in the Introduction; first-public credits in C.4 and Table 16 (with a sets column). The Introduction
+  keeps a short overview (headline, Figure 1, one sentence pointing to 10.4); 10.2's closing, the repeated credit
+  paragraphs of 10.3/10.4 and C.4's second source list go.
+  (R4) The 532 E cases stay computed, not settled; the cheap ones (about 300) get Lean certificates in the next
+  version and then count.
+  (R5) 10.6: four paragraphs with headings, tables next to their text; content unchanged (no shortening).
+  (R6) 11.5 unchanged. Next version: resolve limitations (the 12 unbuilt Lean files, (198,150,50), the cheap E cases,
+  Proposition 8.5).
+  (R7) Appendix B stays whole; a short opening says what each part is for (B.1 part of the proofs, B.2 how the sets
+  were found, B.3 information on the cases not settled here, settles nothing).
+  (R8) Figure 1 (overview by group order, Introduction) and Table 5 (detail by kind of evidence, 10.4) both stay; the
+  repeated prose around them goes (R3).
+  (R9) Printed sets: only those that prove or illustrate something (Section 7's counterexamples, Figure 3, Example
+  10.1; Section 9's constructions by their construction); all 457 in the release. C.2 moves to the release in the next
+  version.
+- Layout (the user, 2026-12-13, after the check of the rendered pages): L-a Figure 1 removed (it says little beyond
+  Table 5), with the sentence that mentions it. L-b Table 1 stays inside 1.2, caption above. L-c Figure 3's two
+  sub-labels on separate lines. L-d Tables 6 and 7 pinned to 10.4 and 10.5. L-e one pointer each in the text for
+  Tables 8 and 11. L-f nothing past the right margin: break points in 10.6's two formulas (no rewording), column
+  widths of Tables 13 and 16. L-g one caption style everywhere. Deferred to the very end, when the text is final (page
+  breaks move with every edit): tables cut across pages (Tables 4 and 10), the heading of Section 12 at a page bottom.

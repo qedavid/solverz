@@ -1,16 +1,17 @@
 {
- "ref": "signed-difference-sets/p2-baseline-4",
- "commit": "172c03938b235eef65e793248fb6064b84116ef7",
- "cases": 19124,
- "direct": 8069,
+ "ref": "signed-difference-sets/p2-baseline-8",
+ "commit": "803d46db301e69fb151f67c744f0c511e094cbac",
+ "cases": 19393,
+ "verified_johnson": 231,
+ "direct": 8338,
  "list": 11055,
- "theorems": 8128,
+ "theorems": 8397,
  "lists": 59,
  "controls_rejected": {
-  "k": 19124,
-  "lambda": 19124,
-  "group": 9040,
-  "status": 19124
+  "k": 19393,
+  "lambda": 19393,
+  "group": 9294,
+  "status": 19393
  },
  "mismatches": 0,
  "mismatch_list": []

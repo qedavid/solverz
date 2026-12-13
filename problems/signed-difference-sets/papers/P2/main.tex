@@ -15,7 +15,16 @@
 \usepackage{fontspec}
 \setmonofont{DejaVu Sans Mono}[Scale=MatchLowercase]
 \usepackage{booktabs}
+\usepackage{array} % >{\raggedright} columns (Table tab:state)
 \usepackage{longtable}
+% One caption style: small, the full text width, above tables (longtables too) and below figures
+\usepackage{caption}
+\captionsetup{font=small,skip=6pt}
+\captionsetup[table]{position=top}
+\captionsetup[figure]{position=bottom}
+\setlength{\LTcapwidth}{\textwidth}
+\usepackage{placeins} % \FloatBarrier: keeps a subsection's floats out of the next one (Sections 1.2, 10.4, 10.5, 10.6)
+\usepackage{needspace} % keeps a lead-in on the page of what it introduces (Section 1.2)
 \usepackage{fancyvrb} % the Lean listings of Section 10
 \usepackage{pgfplots} % loads TikZ; the figures in figures/
 \pgfplotsset{compat=1.18}
@@ -38,11 +47,14 @@
 \newcommand{\lrows}[1]{\csname lrows#1\endcsname} % rows of a Lean row module (numbers.py)
 \newcommand{\opentype}[2]{\csname opentype#1#2\endcsname} % open cases of one type (opencases.py)
 \newcommand{\todo}[1]{\textbf{[TODO: #1]}}
+% Zenodo: the version this paper describes and the concept DOI (always the newest); Section 11.6, end matter
+\newcommand{\zenodoDOI}{version~1.1, \href{https://doi.org/10.5281/zenodo.24943140}{doi:10.5281/zenodo.24943140} (all
+versions: \href{https://doi.org/10.5281/zenodo.24845873}{doi:10.5281/zenodo.24845873})}
 
 \numberwithin{theorem}{section} % e-jc.sty defines theorem, lemma, proposition, corollary, definition, example, remark
 \theoremstyle{plain}
 \newtheorem{result}[theorem]{Result} % a known result, quoted as published; its heading gives the source
-% The dagger marks a statement that is not formalized in Lean (the convention is stated in the Introduction).
+% The dagger marks a statement that is not formalized in Lean (the convention is stated in Section 2, sec:conventions).
 \newtheorem{theoremd}[theorem]{Theorem\textsuperscript{\textdagger}}
 \newtheorem{propositiond}[theorem]{Proposition\textsuperscript{\textdagger}}
 \newtheorem{lemmad}[theorem]{Lemma\textsuperscript{\textdagger}}
@@ -50,8 +62,10 @@
 \newtheorem{resultd}[theorem]{Result\textsuperscript{\textdagger}}
 \numberwithin{equation}{section}
 
-\MSC{05B10, 05B20, 68V20}
-% Keywords (EJC takes them as metadata on submission): signed difference sets, difference sets, weighing matrices, multipliers, formal verification, Lean.
+\MSC{Primary 05B10; Secondary 05B20, 11R18, 68V20}
+% Keywords (EJC takes them as metadata on submission): signed difference sets, difference sets, weighing matrices, circulant weighing matrix, multipliers, multiplier theorem, formal verification, Lean.
+\hypersetup{pdfauthor={David Schneider},
+  pdftitle={Signed difference sets in abelian groups: classical methods, new nonexistence criteria and constructions, formally verified in Lean}}
 \title{Signed difference sets in abelian groups:\\
 classical methods, new nonexistence criteria\\
 and constructions, formally verified in Lean}
@@ -85,13 +99,13 @@ and constructions, formally verified in Lean}
 \input{sections/census}         % Section 10: Application to Gordon's table
 \input{sections/method}         % Section 11: The Lean formalization
 \input{sections/problems}       % Section 12: Open problems
-\input{sections/ai}             % end matter, written with the Introduction (C11): use of AI tools, acknowledgements, availability
 
 \appendix % before the references, as the field does (St10)
 \input{sections/technical}      % Appendix A: Further criteria
 \input{sections/searches}       % Appendix B: Computer searches
 \input{sections/tables}         % Appendix C: Tables (the criteria by family, the new sets, sources)
 \input{sections/appendix}       % Appendix D: Index of Lean names (written by appendix.py)
+\input{sections/ai}             % end matter, after the appendices and before the references (R155 M3): use of AI tools, acknowledgements, availability
 
 \bibliographystyle{amsplain}
 \bibliography{refs}

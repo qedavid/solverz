@@ -5,7 +5,7 @@
 \begin{tikzpicture}[count/.style={font=\scriptsize},countw/.style={font=\scriptsize,text=white},
     countb/.style={font=\scriptsize,text=black}]
 \begin{axis}[
-    width=0.62\linewidth, height=7.6cm, % the family names to the left take the remaining width
+    width=0.60\linewidth, height=7.6cm, % the family names to the left take the remaining width (0.62 overran the margin)
     xbar stacked, bar width=0.62,
     xmin=0, xmax=25500, ymin=-0.6, ymax=9.6, y dir=reverse,
     axis x line*=bottom, axis y line*=left, % no frame: the counts after the bars stay clear
@@ -27,12 +27,13 @@
     \edef\figTmp{\noexpand\coordinate (sieveLeft\row) at (axis cs:\lx,\row);}\figTmp
     \edef\figTmp{\noexpand\node[count,anchor=west] at (axis cs:\ex,\row) {$\st$};}\figTmp
   }
-  \legend{left open, not settled here, settled here, decided elsewhere}
+  \legend{left open, not settled here, settled here, verified here}
 \end{axis}
 \foreach \row/\lx/\lt/\ls/\ex/\st in \figSieveLabels \node[count\ls,anchor=east] at (sieveLeft\row) {$\lt$};
 \end{tikzpicture}
-\caption{The \openAfterHeWu{} cases left open after He and Wu~\cite{he-wu}, family by family, down to the \stillOpen{} not
-settled here. Each case we settle counts for the first family, in section order, that settles it, with the direct
-searches before the constructions; \sieveElsewhere{} were decided elsewhere.}
+\caption{The \gordonVtwoOpen{} cases open in version~2.0 of Gordon's table~\cite{gordon-db-0363d5b}, family by family,
+down to the \stillOpen{} not settled here. Each case we settle counts for the first family, in section order, that
+settles it, with the direct searches before the constructions; field descent (Section~\ref{sec:family6}) and
+multipliers (Section~\ref{sec:multipliers}) form one family. The \sieveElsewhere{} cases verified here are decided elsewhere (Table~\ref{tab:tiers}).}
 \label{fig:sieve}
 \end{figure}

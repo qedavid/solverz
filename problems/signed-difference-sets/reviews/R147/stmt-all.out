@@ -1,0 +1,2897 @@
+===== IsSDS.sum_sq
+lean/SignedDifferenceSets/Square.lean:19
+/-- C1: the sum of an SDS squares to `k + λ (v − 1)`. -/
+theorem IsSDS.sum_sq (hD : IsSDS k lam D) :
+    (∑ x, (D x : ℤ)) ^ 2 = k + lam * ((Fintype.card G : ℤ) - 1) := by
+===== IsSDS.translate
+lean/SignedDifferenceSets/Symmetry.lean:18
+/-- C2: a translate of an SDS is an SDS with the same parameters. -/
+theorem IsSDS.translate (h : IsSDS k lam D) (t : G) : IsSDS k lam (fun x => D (x + t)) := by
+===== IsSDS.neg
+lean/SignedDifferenceSets/Symmetry.lean:28
+/-- C2: the negation of an SDS is an SDS with the same parameters. -/
+theorem IsSDS.neg (h : IsSDS k lam D) : IsSDS k lam (fun x => -D x) := by
+===== abs_contract_le
+lean/SignedDifferenceSets/Contraction.lean:28
+theorem abs_contract_le (φ : G →+ H) (D : G → SignType) (h : H) :
+    |contract φ D h| ≤ (fibre φ h).card := by
+===== card_fibre_eq
+lean/SignedDifferenceSets/Contraction.lean:97
+/-- The fibres of a surjective homomorphism have `|G| / |H|` elements. -/
+theorem card_fibre_eq {φ : G →+ H} (hφ : Function.Surjective φ) {c : ℕ}
+    (hc : Fintype.card G = c * Fintype.card H) (h : H) : (fibre φ h).card = c := by
+===== sum_fibre
+lean/SignedDifferenceSets/Contraction.lean:117
+theorem sum_fibre (φ : G →+ H) (f : G → ℤ) : ∑ h, ∑ x ∈ fibre φ h, f x = ∑ x, f x :=
+===== IsSDS.contract_sq
+lean/SignedDifferenceSets/Contraction.lean:66
+/-- C3 at shift `0`: the coset sums have square sum `k + λ (#ker φ − 1)`. -/
+theorem IsSDS.contract_sq {k : ℕ} {lam : ℤ} {D : G → SignType} (hD : IsSDS k lam D)
+    (φ : G →+ H) :
+    ∑ h, contract φ D h * contract φ D h = k + lam * ((fibre φ 0).card - 1 : ℕ) := by
+===== IsSDS.contract_autocorr
+lean/SignedDifferenceSets/Contraction.lean:57
+/-- C3: the autocorrelation of the coset sums at `g' ≠ 0` is `λ` times the fibre size. -/
+theorem IsSDS.contract_autocorr {k : ℕ} {lam : ℤ} {D : G → SignType} (hD : IsSDS k lam D)
+    (φ : G →+ H) (g' : H) (hg' : g' ≠ 0) :
+    ∑ h, contract φ D h * contract φ D (h + g') = lam * (fibre φ g').card := by
+===== IsSDS.sum_abs_contract_le
+lean/SignedDifferenceSets/Contraction.lean:121
+/-- The coset sums' absolute values add up to at most `k`. -/
+theorem IsSDS.sum_abs_contract_le {k : ℕ} {lam : ℤ} {D : G → SignType} (hD : IsSDS k lam D)
+    (φ : G →+ H) : ∑ h, |contract φ D h| ≤ k := by
+===== IsSDS.sum_abs_contract_parity
+lean/SignedDifferenceSets/Contraction.lean:129
+/-- `k` and the coset sums' absolute values have the same parity. -/
+theorem IsSDS.sum_abs_contract_parity {k : ℕ} {lam : ℤ} {D : G → SignType} (hD : IsSDS k lam D)
+    (φ : G →+ H) : ((k : ℤ) - ∑ h, |contract φ D h|) % 2 = 0 := by
+===== IsDS.isSDS_fold
+lean/SignedDifferenceSets/Fold.lean:102
+/-- **The fold**: a difference set with parameters `(2|H|, k, λ)` on `ZMod 2 × H` folds to an SDS
+with parameters `(|H|, k − λ, 0)` on `H`. -/
+theorem IsDS.isSDS_fold {D : ZMod 2 × H → SignType} (hD : IsDS k lam D) :
+    IsSDS (k - lam).toNat 0 (fold D) := by
+===== HasDS.hasSDS_fold_of_addEquiv
+lean/SignedDifferenceSets/Fold.lean:131
+/-- The fold on any group `G ≃+ ZMod 2 × H`. -/
+theorem HasDS.hasSDS_fold_of_addEquiv {G : Type*} [AddCommGroup G] [Fintype G]
+    (e : G ≃+ ZMod 2 × H) (h : HasDS G k lam) : HasSDS H (k - lam).toNat 0 :=
+===== HasDS.hasSDS_fold
+lean/SignedDifferenceSets/Fold.lean:119
+/-- The fold, existence form: a difference set on `ZMod 2 × H` gives an SDS `(k − λ, 0)` on `H`. -/
+theorem HasDS.hasSDS_fold (h : HasDS (ZMod 2 × H) k lam) : HasSDS H (k - lam).toNat 0 :=
+===== IsPDS.isSDS_minusZero
+lean/SignedDifferenceSets/Pds.lean:57
+/-- C11: if `P` is a PDS with λ′ − μ = 2, then `P − {0}` is an SDS with parameters
+(|G|, |P| + 1, μ). -/
+theorem IsPDS.isSDS_minusZero {P : Finset G} {lam' mu : ℕ} (hP : IsPDS P lam' mu)
+    (hdiff : lam' = mu + 2) : IsSDS (P.card + 1) mu (minusZero P) := by
+===== IsPDS.hasSDS
+lean/SignedDifferenceSets/Pds.lean:97
+/-- C11: a PDS `P` in `G` with λ′ − μ = 2 gives an SDS with parameters (|G|, |P| + 1, μ). -/
+theorem IsPDS.hasSDS {P : Finset G} {lam' mu : ℕ} (hP : IsPDS P lam' mu)
+    (hdiff : lam' = mu + 2) : HasSDS G (P.card + 1) mu :=
+===== exists_translate_fixed_of_autocorr'
+lean/SignedDifferenceSets/MultiplierWitt.lean:462
+/-- C9 with a fixed translate (integer vectors): one translate `x ↦ a (x + c)` is fixed by
+every multiplier `t` of `exists_multiplier_of_autocorr'` at once. -/
+theorem exists_translate_fixed_of_autocorr' {a : G → ℤ} {n μ : ℤ}
+    (ha : ∀ g, ∑ h, a h * a (h + g) = (if g = 0 then n else 0) + μ)
+    (hn0 : n ≠ 0) (hcop : IsCoprime (Fintype.card G : ℤ) n) :
+    ∃ c : G, ∀ t : ℕ, Nat.Coprime t (Fintype.card G) →
+      (∀ p : ℕ, p.Prime → (p : ℤ) ∣ n → ∃ f : ℕ, ∀ x : G, t • x = p ^ f • x) →
+        ∀ x, a (t • x + c) = a (x + c) := by
+===== IsSDS.exists_translate_fixed'
+lean/SignedDifferenceSets/MultiplierWitt.lean:538
+/-- C9 with a fixed translate: some translate `x ↦ D (x + a)` of an SDS with `n = k − λ ≠ 0`
+prime to `v` is fixed by every such multiplier `t` at once. -/
+theorem IsSDS.exists_translate_fixed' (hD : IsSDS k lam D) (hn0 : (k : ℤ) - lam ≠ 0)
+    (hcop : IsCoprime (Fintype.card G : ℤ) ((k : ℤ) - lam)) :
+    ∃ a : G, ∀ t : ℕ, Nat.Coprime t (Fintype.card G) →
+      (∀ p : ℕ, p.Prime → (p : ℤ) ∣ (k : ℤ) - lam → ∃ f : ℕ, ∀ x : G, t • x = p ^ f • x) →
+        ∀ x, D (t • x + a) = D (x + a) := by
+===== IsSDS.exists_translate_fixed
+lean/SignedDifferenceSets/Multiplier.lean:485
+/-- C9 with a fixed translate: some translate `x ↦ D (x + a)` of an SDS with `n = k − λ`
+squarefree and prime to `v` is fixed by every such multiplier `t` at once. -/
+theorem IsSDS.exists_translate_fixed (hD : IsSDS k lam D) (hsq : Squarefree ((k : ℤ) - lam))
+    (hcop : IsCoprime (Fintype.card G : ℤ) ((k : ℤ) - lam)) :
+    ∃ a : G, ∀ t : ℕ, Nat.Coprime t (Fintype.card G) →
+      (∀ p : ℕ, p.Prime → (p : ℤ) ∣ (k : ℤ) - lam → ∃ f : ℕ, ∀ x : G, t • x = p ^ f • x) →
+        ∀ x, D (t • x + a) = D (x + a) := by
+===== IsSDS.exists_translate_fixed_contract'
+lean/SignedDifferenceSets/MultiplierWitt.lean:549
+/-- C10: on a quotient `H` (fibres of size `c`) with `|H|` prime to `n = k − λ ≠ 0`,
+some translate of the coset sums is fixed by every multiplier `t` of `H` at once. -/
+theorem IsSDS.exists_translate_fixed_contract' {H : Type*} [AddCommGroup H] [Fintype H]
+    [DecidableEq H] (hD : IsSDS k lam D) (φ : G →+ H) (hφ : Function.Surjective φ) {c : ℕ}
+    (hcard : Fintype.card G = c * Fintype.card H) (hn0 : (k : ℤ) - lam ≠ 0)
+    (hcop : IsCoprime (Fintype.card H : ℤ) ((k : ℤ) - lam)) :
+    ∃ b : H, ∀ t : ℕ, Nat.Coprime t (Fintype.card H) →
+      (∀ p : ℕ, p.Prime → (p : ℤ) ∣ (k : ℤ) - lam → ∃ f : ℕ, ∀ x : H, t • x = p ^ f • x) →
+        ∀ h, contract φ D (t • h + b) = contract φ D (h + b) := by
+===== IsSDS.exists_translate_fixed_contract
+lean/SignedDifferenceSets/Multiplier.lean:496
+/-- C10: on a quotient `H` (fibres of size `c`) with `|H|` prime to the squarefree `n = k − λ`,
+some translate of the coset sums is fixed by every multiplier `t` of `H` at once. -/
+theorem IsSDS.exists_translate_fixed_contract {H : Type*} [AddCommGroup H] [Fintype H]
+    [DecidableEq H] (hD : IsSDS k lam D) (φ : G →+ H) (hφ : Function.Surjective φ) {c : ℕ}
+    (hcard : Fintype.card G = c * Fintype.card H) (hsq : Squarefree ((k : ℤ) - lam))
+    (hcop : IsCoprime (Fintype.card H : ℤ) ((k : ℤ) - lam)) :
+    ∃ b : H, ∀ t : ℕ, Nat.Coprime t (Fintype.card H) →
+      (∀ p : ℕ, p.Prime → (p : ℤ) ∣ (k : ℤ) - lam → ∃ f : ℕ, ∀ x : H, t • x = p ^ f • x) →
+        ∀ h, contract φ D (t • h + b) = contract φ D (h + b) := by
+===== IsSDS.exists_zeros_of_parity
+lean/SignedDifferenceSets/Parity.lean:31
+/-- With `v` odd and `λ` even, every `g ≠ 0` joins two unmarked elements. -/
+theorem IsSDS.exists_zeros_of_parity (hD : IsSDS k lam D) (hv : Odd (Fintype.card G))
+    (hlam : Even lam) {g : G} (hg : g ≠ 0) : ∃ x, D x = 0 ∧ D (x + g) = 0 := by
+===== not_hasSDS_of_supportParity
+lean/SignedDifferenceSets/Parity.lean:106
+/-- C8 (rule A3): no SDS when `v` is odd, `λ` even and `d (d − 1) < v − 1`, `d = v − k`. -/
+theorem not_hasSDS_of_supportParity {v : ℕ} (hG : Fintype.card G = v)
+    (h : SupportParity v k lam) : ¬ HasSDS G k lam := by
+===== IsSDS.odd_card_zeros_pairs
+lean/SignedDifferenceSets/Parity.lean:63
+/-- rem:parity: with `v` odd and `λ` even, every `g ≠ 0` is a difference of two unmarked elements
+an odd number of times. -/
+theorem IsSDS.odd_card_zeros_pairs (hD : IsSDS k lam D) (hv : Odd (Fintype.card G))
+    (hlam : Even lam) {g : G} (hg : g ≠ 0) :
+    Odd (Finset.univ.filter fun x => D x = 0 ∧ D (x + g) = 0).card := by
+===== IsSDS.existsUnique_zeros_of_planar
+lean/SignedDifferenceSets/PlanarZeros.lean:57
+/-- rem:parity at equality: with `v` odd, `λ` even and `d (d − 1) = v − 1`, the zero set is a planar
+difference set: each `g ≠ 0` is a difference of two unmarked elements exactly once. -/
+theorem IsSDS.existsUnique_zeros_of_planar (hD : IsSDS k lam D) (hv : Odd (Fintype.card G))
+    (hlam : Even lam)
+    (hd : (Fintype.card G - k) * (Fintype.card G - k - 1) = Fintype.card G - 1) {g : G}
+    (hg : g ≠ 0) : ∃! x, D x = 0 ∧ D (x + g) = 0 := by
+===== IsSDS.zeros_autocorr
+lean/SignedDifferenceSets/PlanarZeros.lean:65
+/-- At equality the zero set's indicator has autocorrelation `(d − 1) [g = 0] + 1`. -/
+theorem IsSDS.zeros_autocorr [DecidableEq G] (hD : IsSDS k lam D) (hv : Odd (Fintype.card G))
+    (hlam : Even lam)
+    (hd : (Fintype.card G - k) * (Fintype.card G - k - 1) = Fintype.card G - 1) (g : G) :
+    ∑ h, (if D h = 0 then (1 : ℤ) else 0) * (if D (h + g) = 0 then 1 else 0) =
+      (if g = 0 then ((Fintype.card G - k : ℕ) : ℤ) - 1 else 0) + 1 := by
+===== ParityRows.parityRows_not_hasSDS
+NOT FOUND
+===== General.complement_bounds
+lean/SignedDifferenceSets/General/Complement.lean:22
+/-- Thm. complement (C48). `Int` division by `4`, `8` is the floor. -/
+theorem complement_bounds (hD : IsSDS k lam D) (E : AddSubgroup G)
+    (hE : ∀ x ∈ E, 2 • x = 0) (a : ℤ) :
+    let v : ℤ := Fintype.card G
+===== IsSDS.compBounds
+lean/SignedDifferenceSets/Complement.lean:238
+/-- An SDS with sum `σ` meets both bounds for `m = (k − σ)/2`, `μ = v − 2σ + λ` and any subgroup
+`E` of involutions. -/
+theorem IsSDS.compBounds (hD : IsSDS k lam D) {E : Finset G} (h0 : (0 : G) ∈ E)
+    (hadd : ∀ x ∈ E, ∀ y ∈ E, x + y ∈ E) (h2 : ∀ x ∈ E, x + x = 0) (a : ℤ) :
+    CompBounds (Fintype.card G) E.card ((k - ∑ x, (D x : ℤ)) / 2)
+      (Fintype.card G - 2 * ∑ x, (D x : ℤ) + lam) a := by
+===== CompRow.not_hasSDS
+lean/SignedDifferenceSets/Complement.lean:310
+/-- A row the rule kills has no SDS, whatever `Fintype` instance its group carries. -/
+theorem CompRow.not_hasSDS {r : CompRow} (h : r.Kills) (inst : Fintype (Grp r.ms)) :
+    ¬ @HasSDS (Grp r.ms) _ inst r.k r.lam := by
+===== ComplementRows.N469.not_hasSDS
+NOT FOUND
+===== ComplementRows.N470.not_hasSDS
+NOT FOUND
+===== General.IsSDS.dvd_of_oneZero
+lean/SignedDifferenceSets/General/OneZeroDvd.lean:107
+/-- Prop. onezero (a) with `m ∣ v` (R144 F4): an SDS `(v, v − 1, λ)` with `v ≥ 2` and
+`n = v − 1 − λ = m² ≡ 1 (mod 4)` has `m ∣ s` and `m ∣ v`. -/
+theorem IsSDS.dvd_of_oneZero (hD : IsSDS (Fintype.card G - 1) lam D) (hv : 2 ≤ Fintype.card G)
+    {m : ℤ} (hm : m * m = (Fintype.card G : ℤ) - 1 - lam)
+    (h4 : ((Fintype.card G : ℤ) - 1 - lam) % 4 = 1) :
+    m ∣ ∑ x, (D x : ℤ) ∧ m ∣ (Fintype.card G : ℤ) := by
+===== General.IsSDS.skew_of_oneZero
+lean/SignedDifferenceSets/General/OneZeroSkew.lean:58
+/-- Prop. onezero (b): an SDS `(v, v − 1, λ)` with `v ≥ 2` and `n = v − 1 − λ ≡ 3 (mod 4)` has
+`v` odd and `λ = −1`, and its translate `D'` with `D'(0) = 0` is skew: `D'(−x) = −D'(x)`. -/
+theorem IsSDS.skew_of_oneZero (hD : IsSDS (Fintype.card G - 1) lam D) (hv : 2 ≤ Fintype.card G)
+    (h4 : ((Fintype.card G : ℤ) - 1 - lam) % 4 = 3) :
+    Odd (Fintype.card G) ∧ lam = -1 ∧ ∀ z, D z = 0 → ∀ x, D (-x + z) = -D (x + z) := by
+===== IsSDS.sum_eq_zero_or
+NOT FOUND
+===== OneZero.not_hasSDS_of_oneZeroRow
+lean/SignedDifferenceSets/OneZero.lean:312
+/-- No SDS on a group of order `v` for a row meeting `OneZeroRow`. -/
+theorem not_hasSDS_of_oneZeroRow {G : Type*} [AddCommGroup G] [Fintype G] {k : ℕ} {lam : ℤ}
+    {s : ℕ} (h : OneZeroRow (Fintype.card G) lam s) (hk : k + 1 = Fintype.card G) :
+    ¬ HasSDS G k lam := by
+===== IsSDS.contract_congr_pow
+lean/SignedDifferenceSets/SelfConjugacy.lean:214
+/-- C5: the coset sums of an SDS on a self-conjugate quotient agree mod `p^j` when
+`p^(2j) ∣ k − λ`. -/
+theorem IsSDS.contract_congr_pow {k : ℕ} {lam : ℤ} {D : G → SignType} (hD : IsSDS k lam D)
+    (φ : G →+ H) (hφ : Function.Surjective φ) {c : ℕ} (hcard : Fintype.card G = c * Fintype.card H)
+    {p i j : ℕ} [Fact p.Prime] (hi : 0 < i) (hc : ∀ h : H, p ^ i • h = -h)
+    (hH : (Fintype.card H : ZMod p) ≠ 0) (hH1 : ∃ g : H, g ≠ 0)
+    (hn : (p : ℤ) ^ (2 * j) ∣ k - lam) (h h' : H) :
+    contract φ D h ≡ contract φ D h' [ZMOD (p : ℤ) ^ j] := by
+===== not_hasSDS_of_selfConj
+lean/SignedDifferenceSets/SelfConjugacy.lean:231
+/-- Rule SC (C5): no SDS when `p^(2j) ∣ k − λ ≠ 0` for a prime `p` self-conjugate on a
+nontrivial quotient `H` of order prime to `p` whose fibres `c` satisfy `2c < p^j`. -/
+theorem not_hasSDS_of_selfConj (φ : G →+ H) (hφ : Function.Surjective φ) {c : ℕ}
+    (hcard : Fintype.card G = c * Fintype.card H) {p i j : ℕ} [Fact p.Prime] (hi : 0 < i)
+    (hc : ∀ h : H, p ^ i • h = -h) (hH : (Fintype.card H : ZMod p) ≠ 0) (hH1 : ∃ g : H, g ≠ 0)
+    {k : ℕ} {lam : ℤ} (hn : (p : ℤ) ^ (2 * j) ∣ k - lam) (hk : (k : ℤ) ≠ lam) (hp : 2 * c < p ^ j) :
+    ¬ HasSDS G k lam := by
+===== not_hasSDS_of_moments
+lean/SignedDifferenceSets/Moments.lean:133
+/-- C6, arithmetic part: no SDS when, under C5's hypotheses without `2c < p^j`, every sign
+sum `s' = ±s` and residue `0 ≤ t₀ < p^j` fails the moments test. -/
+theorem not_hasSDS_of_moments (φ : G →+ H) (hφ : Function.Surjective φ) {c : ℕ}
+    (hcard : Fintype.card G = c * Fintype.card H) {p i j : ℕ} [Fact p.Prime] (hi : 0 < i)
+    (hc : ∀ h : H, p ^ i • h = -h) (hH : (Fintype.card H : ZMod p) ≠ 0) (hH1 : ∃ g : H, g ≠ 0)
+    {k : ℕ} {lam : ℤ} (hn : (p : ℤ) ^ (2 * j) ∣ k - lam) (hk : (k : ℤ) ≠ lam) {s : ℤ}
+    (hs : s ^ 2 = k + lam * ((c : ℤ) * Fintype.card H - 1))
+    (hfail : ∀ s' ∈ [s, -s], ∀ t0 ∈ Finset.Ico (0 : ℤ) ((p : ℤ) ^ j),
+      ¬ MomentsOk (Fintype.card H) ((p : ℤ) ^ j) s' (k + lam * ((c : ℤ) - 1)) t0) :
+    ¬ HasSDS G k lam := by
+===== boxOk_of_congr
+lean/SignedDifferenceSets/Box.lean:34
+/-- Integer vectors in `[−c, c]`, in one residue class mod `q`, not all equal, pass the box
+test. -/
+theorem boxOk_of_congr (a : H → ℤ) {q t0 c : ℤ} (hq : 0 < q) (ht : ∀ h, q ∣ a h - t0)
+    (hne : ∃ h h', a h ≠ a h') (hc : ∀ h, |a h| ≤ c) :
+    BoxOk (Fintype.card H) q (∑ h, a h) (∑ h, a h * a h) t0 c := by
+===== not_hasSDS_of_compositeModulus
+lean/SignedDifferenceSets/CompositeModulus.lean:71
+/-- C23: no SDS when, for primes `L` each meeting C5's hypotheses on `H` and `q` the product
+of their `p ^ j`, every sign sum `s' = ±s` and residue `0 ≤ t₀ < q` fails C14's box test. -/
+theorem not_hasSDS_of_compositeModulus (φ : G →+ H) (hφ : Function.Surjective φ) {c : ℕ}
+    (hcard : Fintype.card G = c * Fintype.card H) (hH1 : ∃ g : H, g ≠ 0) {k : ℕ} {lam : ℤ}
+    (hk : (k : ℤ) ≠ lam) {L : List (ℕ × ℕ × ℕ)} (hL : ∀ x ∈ L, SelfConjOn H k lam x)
+    (hpw : L.Pairwise fun x y => x.1 ≠ y.1) {s : ℤ}
+    (hs : s ^ 2 = k + lam * ((c : ℤ) * Fintype.card H - 1))
+    (hfail : ∀ s' ∈ [s, -s], ∀ t0 ∈ Finset.Ico (0 : ℤ) (modulusProd L),
+      ¬ BoxOk (Fintype.card H) (modulusProd L) s' (k + lam * ((c : ℤ) - 1)) t0 c) :
+    ¬ HasSDS G k lam := by
+===== IsSDS.modulusProd_dvd
+lean/SignedDifferenceSets/CompositeModulus.lean:50
+/-- C23's congruence: the coset sums agree mod the product of C5's moduli. -/
+theorem IsSDS.modulusProd_dvd {k : ℕ} {lam : ℤ} {D : G → SignType} (hD : IsSDS k lam D)
+    (φ : G →+ H) (hφ : Function.Surjective φ) {c : ℕ}
+    (hcard : Fintype.card G = c * Fintype.card H) (hH1 : ∃ g : H, g ≠ 0) (h h' : H) :
+    ∀ L : List (ℕ × ℕ × ℕ), (∀ x ∈ L, SelfConjOn H k lam x) →
+      L.Pairwise (fun x y => x.1 ≠ y.1) → modulusProd L ∣ contract φ D h - contract φ D h'
+  | [], _, _ => by simp [modulusProd]
+  | x :: L, hL, hpw => by
+    obtain ⟨hp, hi, hc, hH, hn⟩ := hL x List.mem_cons_self
+===== SelfConjValue.exists_prim_eq_ram
+lean/SignedDifferenceSets/SelfConjValue.lean:54
+/-- The self-conjugate value lemma: `prim f d = ε m · ram d i`. -/
+theorem exists_prim_eq_ram (hd : 1 < d) {f : ZMod d → ℤ} {m : ℕ} {μ : ℤ} (hm : m ≠ 0)
+    (hf : ∀ g, ∑ h, f h * f (h + g) = (if g = 0 then ((m * m : ℕ) : ℤ) else 0) + μ)
+    (hq : ∀ q : ℕ, q.Prime → q ∣ m * m →
+      ∃ a e : ℕ, q ^ a ∣ d ∧ d - 1 ≡ q ^ e [MOD d / q ^ a]) :
+    ∃ ε : ℤ, (ε = 1 ∨ ε = -1) ∧ ∃ i : ZMod d, ∀ z, prim f d z = ε * m * ram d i z := by
+===== ImageSearch.exists_tv_eq
+lean/SignedDifferenceSets/ImageSearch.lean:837
+/-- The value lemma for a class: `tv c Y = ε m c_d(ψ · − i)`. -/
+theorem exists_tv_eq {D : G → SignType} (hD : IsSDS k lam D) (π : G →+ Q)
+    (hπ : Function.Surjective π) {m : ℕ} (hm : ((m * m : ℕ) : ℤ) = k - lam) (hm0 : m ≠ 0)
+    {c : Cls} [NeZero c.d] (hc1 : 1 < c.d)
+    (hh : HomOK (Indexed.size Q) c.d (Indexed.addIdx Q) c.tab = true)
+    (hone : c.one < Indexed.size Q) (h1 : c.tab.getD c.one 0 = 1) (hct : c.ct = cTab c.d)
+    (hdec : CyclicSearch.DecompTD (m * m) c.d (c.d - 1)) :
+    ∃ ε : ℤ, (ε = 1 ∨ ε = -1) ∧ ∃ i : ZMod c.d, ∀ x,
+      tvF c (contract π D) x = ε * m * ram c.d i (psiHom c.d c.tab hh x) := by
+===== ImageSearch.not_hasSDS_of_imageSearch
+lean/SignedDifferenceSets/ImageSearch.lean:1325
+/-- No SDS when the image search on `Q` finds no path (every class self-conjugate). -/
+theorem not_hasSDS_of_imageSearch (π : G →+ Q) (hπ : Function.Surjective π) {w m : ℕ} {s : ℤ}
+    {K sN Ks : ℕ} (cls : List Cls) (hcard : Fintype.card G = w * Indexed.size Q)
+    (hm : ((m * m : ℕ) : ℤ) = k - lam) (hm0 : m ≠ 0)
+    (hs : s * s = k + lam * (((w * Indexed.size Q : ℕ) : ℤ) - 1)) (hsN : (sN : ℤ) = s + Ks)
+    (hall : allOK (Indexed.size Q) w m (m * m) K (Indexed.addIdx Q) [] cls = true)
+    (hfin : finalOK (Indexed.size Q) (finalStack [] cls) = true)
+    (hgoN : goN sN Ks K (Indexed.size Q) w k (w * Indexed.size Q - k) (List.range cls.length)
+      (cls.map fun c => (c.candsN, c.chks)) [] = true) :
+    ¬ HasSDS G k lam := by
+===== DividedDescent.IsSDS.isSDS_of_contract_eq
+lean/SignedDifferenceSets/DescentStandard.lean:27
+`(|H|, n₁ + λ', λ')`. -/
+theorem IsSDS.isSDS_of_contract_eq [DecidableEq H] (hD : IsSDS k lam D) (φ : G →+ H)
+    (hφ : Function.Surjective φ) {c : ℕ} (hcard : Fintype.card G = c * Fintype.card H)
+    (hH1 : ∃ g : H, g ≠ 0) {E : H → SignType} {b m : ℤ} (hm : m ≠ 0)
+    (hE : ∀ x, contract φ D x = b + m * E x) :
+    ∃ n₁ lam' : ℤ, (k : ℤ) - lam = m ^ 2 * n₁ ∧
+      lam * c + Fintype.card H * b ^ 2 - 2 * b * ∑ x, (D x : ℤ) = m ^ 2 * lam' ∧
+      ∃ k' : ℕ, (k' : ℤ) = n₁ + lam' ∧ IsSDS k' lam' E := by
+===== DividedDescent.IsSDS.isSDS_divided
+lean/SignedDifferenceSets/DescentStandard.lean:76
+(quotient `λ'`), and `E` is an SDS `(|H|, n₁ + λ', λ')`. -/
+theorem IsSDS.isSDS_divided [DecidableEq H] (hD : IsSDS k lam D) (φ : G →+ H)
+    (hφ : Function.Surjective φ) {c : ℕ} (hcard : Fintype.card G = c * Fintype.card H)
+    {q i j : ℕ} [Fact q.Prime]
+    (hi : 0 < i) (hc : ∀ h : H, q ^ i • h = -h) (hH : (Fintype.card H : ZMod q) ≠ 0)
+    (hH1 : ∃ g : H, g ≠ 0) {n₁ : ℤ} (hn : (k : ℤ) - lam = ((q : ℤ) ^ j) ^ 2 * n₁) {s b : ℤ}
+    (hs : ∑ x, (D x : ℤ) = s) (hsb : (q : ℤ) ^ j ∣ s - Fintype.card H * b)
+    (hbox : ∀ y : ℤ, |y| ≤ c → (q : ℤ) ^ j ∣ y - b → |y - b| ≤ (q : ℤ) ^ j) :
+    ∃ E : H → SignType, (∀ x, contract φ D x = b + (q : ℤ) ^ j * E x) ∧
+      ∃ lam' : ℤ, lam * c + Fintype.card H * b ^ 2 - 2 * b * s = ((q : ℤ) ^ j) ^ 2 * lam' ∧
+        ∃ k' : ℕ, (k' : ℤ) = n₁ + lam' ∧ IsSDS k' lam' E := by
+===== DividedDescent.IsSDS.hasSDS_divided
+lean/SignedDifferenceSets/DividedDescent.lean:155
+`(|H|, k', λ')` with `k' = n₁ + λ'`, `m² λ' = λc + |H| b² − 2 b s`. -/
+theorem IsSDS.hasSDS_divided (hD : IsSDS k lam D) (φ : G →+ H) (hφ : Function.Surjective φ)
+    {c : ℕ} (hcard : Fintype.card G = c * Fintype.card H) {q i j : ℕ} [Fact q.Prime]
+    (hi : 0 < i) (hc : ∀ h : H, q ^ i • h = -h) (hH : (Fintype.card H : ZMod q) ≠ 0)
+    (hH1 : ∃ g : H, g ≠ 0) {n₁ : ℤ} (hn : (k : ℤ) - lam = ((q : ℤ) ^ j) ^ 2 * n₁) {s b : ℤ}
+    (hs : ∑ x, (D x : ℤ) = s) (hsb : (q : ℤ) ^ j ∣ s - Fintype.card H * b)
+    (hbox : ∀ y : ℤ, |y| ≤ c → (q : ℤ) ^ j ∣ y - b → |y - b| ≤ (q : ℤ) ^ j) {k' : ℕ}
+    {lam' : ℤ} (hk' : (k' : ℤ) = n₁ + lam')
+    (hl' : ((q : ℤ) ^ j) ^ 2 * lam' = lam * c + Fintype.card H * b ^ 2 - 2 * b * s) :
+    HasSDS H k' lam' := by
+===== Rigid.eq_rigid
+lean/SignedDifferenceSets/Rigid.lean:127
+/-- The rigidity lemma for integer vectors: autocorrelation `q²·[g = 0] + μ`, constant mod
+`q ≠ 0`, `|H| ≥ 2` give `a = b + ε q [h]`. -/
+theorem eq_rigid {a : H → ℤ} {q μ : ℤ} (hq0 : q ≠ 0)
+    (ha : ∀ g, ∑ h, a h * a (h + g) = (if g = 0 then q * q else 0) + μ)
+    (hcong : ∀ x, a x ≡ a 0 [ZMOD q]) (hN : 2 ≤ Fintype.card H) :
+    ∃ b : ℤ, ∃ h : H, ∃ ε : ℤ, (ε = 1 ∨ ε = -1) ∧
+      ∀ x, a x = b + if x = h then ε * q else 0 := by
+===== FibreBlock.IsSDS.rigid_fibres
+lean/SignedDifferenceSets/FibreRules.lean:94
+/-- Rigid fibre sums: `t = b + ε q [c₀]` with `|V| b + ε q = Σ D` (`Rigid.eq_rigid`). -/
+theorem IsSDS.rigid_fibres {q k : ℕ} {lam : ℤ} {D : G → SignType} (hD : IsSDS k lam D)
+    {ρ : G →+ V} (hρ : Function.Surjective ρ) (hq : (k : ℤ) - lam = q * q) (hq0 : q ≠ 0)
+    (hsc : ∀ p : ℕ, p.Prime → (p : ℤ) ∣ q → ∃ i : ℕ, 0 < i ∧ ∀ x : V, p ^ i • x = -x)
+    (hcop : IsCoprime (Fintype.card V : ℤ) q) (hV : 2 ≤ Fintype.card V) :
+    ∃ b : ℤ, ∃ c₀ : V, ∃ ε : ℤ, (ε = 1 ∨ ε = -1) ∧
+      (∀ c, contract ρ D c = b + if c = c₀ then ε * q else 0) ∧
+      (Fintype.card V : ℤ) * b + ε * q = ∑ x, (D x : ℤ) := by
+===== not_hasSDS_of_rigidRow
+lean/SignedDifferenceSets/RigidLift.lean:229
+/-- An RL row has no SDS: the coset sums on `Grp ds` are rigid, the fixed translate on `Grp hs`
+has them (translated) as fibre sums, and every job (`rigidCover`, `JobsPass`) is empty. -/
+theorem not_hasSDS_of_rigidRow {ms hs ds : List ℕ} {c ct k : ℕ} {lam : ℤ} {q t : ℕ} {s : ℤ}
+    {js : List ℕ} {jobs : List (ℕ × ℤ × ℤ)} (h : RigidRow ms hs ds c ct k lam q t s)
+    (hc : rigidCover ds q t s jobs = true) (hj : JobsPass hs ds js ct k lam t s jobs)
+    (inst : Fintype (Grp ms)) : ¬ @HasSDS (Grp ms) _ inst k lam := by
+===== General.ma_dvd_contract_sub
+lean/SignedDifferenceSets/General/Ma.lean:64
+/-- Thm. ma (C21's step): `p^b ∣ a(h + u) − a(h)` for the coset sums `a` on `ZMod (p^J * p) × K`,
+`u = (p^J, 0)`. -/
+theorem ma_dvd_contract_sub [DecidableEq K] {φ : G →+ ZMod (p ^ J * p) × K}
+    (hφ : Function.Surjective φ)
+    (hcard : Fintype.card G = c * Fintype.card (ZMod (p ^ J * p) × K)) (hi : 0 < i)
+    (hc : ∀ x : K, p ^ i • x = -x) (hn : (p : ℤ) ^ e ∣ (k : ℤ) - lam) (hb : 2 * b ≤ e)
+    {D : G → SignType} (hD : IsSDS k lam D) (x : ZMod (p ^ J * p)) (kk : K) :
+    (p : ℤ) ^ b ∣
+      contract φ D (x + ((p ^ J : ℕ) : ZMod (p ^ J * p)), kk) - contract φ D (x, kk) :=
+===== General.ma_le
+lean/SignedDifferenceSets/General/Ma.lean:74
+/-- Thm. ma (C21): `p^b ≤ 2c` if `n ≠ 0`. -/
+theorem ma_le {φ : G →+ ZMod (p ^ J * p) × K} (hφ : Function.Surjective φ)
+    (hcard : Fintype.card G = c * Fintype.card (ZMod (p ^ J * p) × K)) (hi : 0 < i)
+    (hc : ∀ x : K, p ^ i • x = -x) (hn : (p : ℤ) ^ e ∣ (k : ℤ) - lam) (hk : (k : ℤ) ≠ lam)
+    (hb : 2 * b ≤ e) (hsds : HasSDS G k lam) : p ^ b ≤ 2 * c := by
+===== Ma.dvd_contract_sub
+lean/SignedDifferenceSets/MaDescent.lean:29
+/-- C21's divisibility step: `p^b ∣ Y(x + r, k) − Y(x, k)` for the coset sums `Y` on
+`ZMod (r p) × K`. -/
+theorem Ma.dvd_contract_sub {G K : Type} [AddCommGroup G] [Fintype G] [AddCommGroup K] [Fintype K]
+    [DecidableEq K] {p r i e b c k : ℕ} {lam : ℤ} [hp : Fact p.Prime] [NeZero (r * p)]
+    {φ : G →+ ZMod (r * p) × K} (hφ : Function.Surjective φ)
+    (hcard : Fintype.card G = c * Fintype.card (ZMod (r * p) × K)) (hr : 0 < r) (hi : 0 < i)
+    (hc : ∀ x : K, p ^ i • x = -x) (hn : (p : ℤ) ^ e ∣ (k : ℤ) - lam) (hb : 2 * b ≤ e)
+    (hcert : CycloFacts p r) {D : G → SignType} (hD : IsSDS k lam D) (x : ZMod (r * p)) (kk : K) :
+    (p : ℤ) ^ b ∣ contract φ D (x + (r : ZMod (r * p)), kk) - contract φ D (x, kk) := by
+===== maRule
+lean/SignedDifferenceSets/MaLemma.lean:572
+/-- C21 (Ma's lemma on a mixed quotient). -/
+theorem maRule : MaRule := by
+===== General.ma_comb
+lean/SignedDifferenceSets/General/MaRules.lean:38
+/-- Prop. macomb (C29): in the setting (M) with `n ≠ 0`, distinct primes `q ∈ qs` with
+`q ∤ |H|`, `q` self-conjugate modulo `exp H` and `q^(2 j_q) ∣ n` give `p^b ∏ q^(j_q) ≤ 2c`. -/
+theorem ma_comb [Fintype K] [hp : Fact p.Prime] {φ : G →+ ZMod (p ^ J * p) × K}
+    (hφ : Function.Surjective φ)
+    (hcard : Fintype.card G = c * Fintype.card (ZMod (p ^ J * p) × K)) (hi : 0 < i)
+    (hc : ∀ x : K, p ^ i • x = -x) (hn : (p : ℤ) ^ (2 * b) ∣ (k : ℤ) - lam) (hk : (k : ℤ) ≠ lam)
+    {D : G → SignType} (hD : IsSDS k lam D) (qs : Finset ℕ) (j : ℕ → ℕ)
+    (hqs : ∀ q ∈ qs, q.Prime ∧ ¬ q ∣ Fintype.card (ZMod (p ^ J * p) × K) ∧
+      (∃ iq, 0 < iq ∧ ∀ x : ZMod (p ^ J * p) × K, q ^ iq • x = -x) ∧
+      (q : ℤ) ^ (2 * j q) ∣ (k : ℤ) - lam) :
+    p ^ b * ∏ q ∈ qs, q ^ j q ≤ 2 * c := by
+===== maCombRule
+lean/SignedDifferenceSets/MaComb.lean:96
+/-- C29 (C21 × C5). -/
+theorem maCombRule : MaCombRule := by
+===== cw195_100_not_hasSDS
+lean/SignedDifferenceSets/CirculantWeighing.lean:20
+/-- No SDS (195, 100, 0) in `ZMod 195`, i.e. no CW(195, 100). -/
+theorem cw195_100_not_hasSDS : ¬ HasSDS (ZMod 195) 100 0 :=
+===== General.ma_exists_divided
+lean/SignedDifferenceSets/General/Ma.lean:108
+/-- Prop. divided (1), C34: with `b ≥ 1`, `p` divides the coset sums on `ZMod (p^J) × K` and
+`Z = W / p` meets `DividedDemands p c`. -/
+theorem ma_exists_divided [DecidableEq K] {φ : G →+ ZMod (p ^ J * p) × K}
+    (hφ : Function.Surjective φ)
+    (hcard : Fintype.card G = c * Fintype.card (ZMod (p ^ J * p) × K)) (hi : 0 < i)
+    (hc : ∀ x : K, p ^ i • x = -x) (hn : (p : ℤ) ^ e ∣ (k : ℤ) - lam) (hb : 2 * b ≤ e)
+    (hb1 : 0 < b) {D : G → SignType} (hD : IsSDS k lam D) :
+    ∃ Z : ZMod (p ^ J) × K → ℤ, (∀ y, contract ((maQuot K (p ^ J) p).comp φ) D y = p * Z y) ∧
+      DividedDemands p c k lam (Fintype.card G) Z :=
+===== General.ma_exists_divided2
+lean/SignedDifferenceSets/General/Ma.lean:119
+/-- Prop. divided (2), C36: with `b ≥ 2`, two levels below `ZMod (p^J * p * p) × K` some `Z` on
+`ZMod (p^J) × K` meets `DividedDemands (p * p) c`. -/
+theorem ma_exists_divided2 {φ : G →+ ZMod (p ^ J * p * p) × K} (hφ : Function.Surjective φ)
+    (hcard : Fintype.card G = c * Fintype.card (ZMod (p ^ J * p * p) × K)) (hi : 0 < i)
+    (hc : ∀ x : K, p ^ i • x = -x) (hn : (p : ℤ) ^ e ∣ (k : ℤ) - lam) (hb : 2 * b ≤ e)
+    (hb2 : 2 ≤ b) {D : G → SignType} (hD : IsSDS k lam D) :
+    ∃ Z : ZMod (p ^ J) × K → ℤ, DividedDemands (p * p) c k lam (Fintype.card G) Z :=
+===== General.ma_dvd_contract_quot_sub
+lean/SignedDifferenceSets/General/Ma.lean:96
+/-- Prop. divided (C34's step): one level below `ZMod (p^J * p) × K`, the coset sum below `h` is `p`
+times the coset sum at `h`, mod `p^b`. -/
+theorem ma_dvd_contract_quot_sub [DecidableEq K] {φ : G →+ ZMod (p ^ J * p) × K}
+    (hφ : Function.Surjective φ)
+    (hcard : Fintype.card G = c * Fintype.card (ZMod (p ^ J * p) × K)) (hi : 0 < i)
+    (hc : ∀ x : K, p ^ i • x = -x) (hn : (p : ℤ) ^ e ∣ (k : ℤ) - lam) (hb : 2 * b ≤ e)
+    {D : G → SignType} (hD : IsSDS k lam D) (h : ZMod (p ^ J * p) × K) :
+    (p : ℤ) ^ b ∣ contract ((maQuot K (p ^ J) p).comp φ) D (maQuot K (p ^ J) p h) -
+      p * contract φ D h :=
+===== IsSDS.exists_divided
+lean/SignedDifferenceSets/MaDividedCounts.lean:114
+/-- One level below a C21 quotient `ZMod (r p) × K` with `b ≥ 1` (any prime `p`): `p` divides the
+coset sums `W` on `ZMod r × K` (C34's step) and `Z = W / p` meets `DividedDemands p c`. -/
+theorem IsSDS.exists_divided {G K : Type} [AddCommGroup G] [Fintype G] [AddCommGroup K]
+    [Fintype K] [DecidableEq K] {p r i e b c k : ℕ} {lam : ℤ} [hp : Fact p.Prime]
+    [NeZero (r * p)] [NeZero r] {φ : G →+ ZMod (r * p) × K} (hφ : Function.Surjective φ)
+    (hcard : Fintype.card G = c * Fintype.card (ZMod (r * p) × K)) (hr : 0 < r) (hi : 0 < i)
+    (hc : ∀ x : K, p ^ i • x = -x) (hn : (p : ℤ) ^ e ∣ (k : ℤ) - lam) (hb : 2 * b ≤ e)
+    (hb1 : 0 < b) (hcert : CycloFacts p r) {D : G → SignType} (hD : IsSDS k lam D) :
+    ∃ Z : ZMod r × K → ℤ, (∀ y, contract ((maQuot K r p).comp φ) D y = p * Z y) ∧
+      DividedDemands p c k lam (Fintype.card G) Z := by
+===== IsSDS.exists_divided2
+lean/SignedDifferenceSets/MaDividedCounts.lean:132
+`DividedDemands (p p) c`. -/
+theorem IsSDS.exists_divided2 {G K : Type} [AddCommGroup G] [Fintype G] [AddCommGroup K]
+    [Fintype K] {p r i e b c k : ℕ} {lam : ℤ} [hp : Fact p.Prime]
+    [NeZero (r * p * p)] [NeZero (r * p)] [NeZero r] {φ : G →+ ZMod (r * p * p) × K}
+    (hφ : Function.Surjective φ) (hcard : Fintype.card G = c * Fintype.card (ZMod (r * p * p) × K))
+    (hr : 0 < r) (hi : 0 < i) (hc : ∀ x : K, p ^ i • x = -x) (hn : (p : ℤ) ^ e ∣ (k : ℤ) - lam)
+    (hb : 2 * b ≤ e) (hb2 : 2 ≤ b) (hcert1 : CycloFacts p (r * p)) (hcert2 : CycloFacts p r)
+    {D : G → SignType} (hD : IsSDS k lam D) :
+    ∃ Z : ZMod r × K → ℤ, DividedDemands (p * p) c k lam (Fintype.card G) Z := by
+===== Ma.dvd_contract_quot_sub
+lean/SignedDifferenceSets/MaDivided2.lean:27
+/-- C21's step one level down: on a C21 quotient, the coset sum below `h` is `p` times the coset
+sum at `h`, mod `p^b`. -/
+theorem Ma.dvd_contract_quot_sub {G K : Type} [AddCommGroup G] [Fintype G] [AddCommGroup K]
+    [Fintype K] [DecidableEq K] {p r i e b c k : ℕ} {lam : ℤ} [hp : Fact p.Prime]
+    [NeZero (r * p)] [NeZero r] {φ : G →+ ZMod (r * p) × K} (hφ : Function.Surjective φ)
+    (hcard : Fintype.card G = c * Fintype.card (ZMod (r * p) × K)) (hr : 0 < r) (hi : 0 < i)
+    (hc : ∀ x : K, p ^ i • x = -x) (hn : (p : ℤ) ^ e ∣ (k : ℤ) - lam) (hb : 2 * b ≤ e)
+    (hcert : CycloFacts p r) {D : G → SignType} (hD : IsSDS k lam D) (h : ZMod (r * p) × K) :
+    (p : ℤ) ^ b ∣ contract ((maQuot K r p).comp φ) D (maQuot K r p h) - p * contract φ D h := by
+===== IsSDS.prod_dvd_divided_sub
+lean/SignedDifferenceSets/MaDividedRes.lean:192
+/-- C5 on the divided vector: if `W = p Z` are the coset sums along `χ`, then for primes `q ≠ p`
+with `q ∤ |H|`, `q^i h = −h` on `H` and `q^(2j) ∣ k − λ`, `Z` is constant mod `∏ q^j`. -/
+theorem IsSDS.prod_dvd_divided_sub {G H : Type*} [AddCommGroup G] [Fintype G] [AddCommGroup H]
+    [Fintype H] [DecidableEq H] {k : ℕ} {lam : ℤ} {D : G → SignType} (hD : IsSDS k lam D)
+    {χ : G →+ H} (hχ : Function.Surjective χ) {c : ℕ} (hcard : Fintype.card G = c * Fintype.card H)
+    {p : ℕ} (hp : p.Prime) {Z : H → ℤ} (hWZ : ∀ y, contract χ D y = p * Z y)
+    (qs : List (ℕ × ℕ × ℕ)) (hnd : (qs.map Prod.fst).Nodup)
+    (hqs : ∀ u ∈ qs, u.1.Prime ∧ u.1 ≠ p ∧ ¬ u.1 ∣ Fintype.card H ∧ 0 < u.2.1 ∧
+      (∀ x : H, u.1 ^ u.2.1 • x = -x) ∧ (u.1 : ℤ) ^ (2 * u.2.2) ∣ (k : ℤ) - lam) (y y' : H) :
+    (((qs.map fun u => u.1 ^ u.2.2).prod : ℕ) : ℤ) ∣ Z y - Z y' := by
+===== not_hasSDS_of_evenContraction
+lean/SignedDifferenceSets/EvenContraction.lean:145
+/-- C28: no SDS on `G` when `noVector` rules out the halved coset sums on `ZMod r × K`. -/
+theorem not_hasSDS_of_evenContraction {G K : Type} [AddCommGroup G] [Fintype G]
+    [AddCommGroup K] [Fintype K] {r i c k : ℕ} {lam : ℤ} [NeZero (r * 2)] [NeZero r]
+    [Indexed (ZMod r × K)] {φ : G →+ ZMod (r * 2) × K} (hφ : Function.Surjective φ)
+    (hcard : Fintype.card G = c * Fintype.card (ZMod (r * 2) × K)) (hr : 0 < r) (hi : 0 < i)
+    (hc : ∀ x : K, 2 ^ i • x = -x) (hn : (2 : ℤ) ^ 2 ∣ (k : ℤ) - lam) (hcert : CycloFacts 2 r)
+    {s s₂ Q t K' : ℤ} (hs : s * s = k + lam * ((Fintype.card G : ℤ) - 1)) (hs₂ : s = 2 * s₂)
+    (hQ : 4 * Q = k + lam * (2 * c - 1)) (ht : 2 * t = lam * c) (hK₁ : (K' - s₂) % 2 = 0)
+    (hK₂ : (k : ℤ) < 2 * K' + 4)
+    (hnv : noVector (Indexed.size (ZMod r × K)) (Indexed.addIdx (ZMod r × K)) c Q t K' s₂ = true) :
+    ¬ HasSDS G k lam := by
+===== IsSDS.false_of_maDivided
+lean/SignedDifferenceSets/MaDivided.lean:212
+/-- C34: for odd `p`, `Z = W / p` meets `DemandsQ c Q t k'` with `(Σ Z)² = s'²`, so a
+`noVector` check with those demands on `ZMod r × K` leaves no SDS. -/
+theorem IsSDS.false_of_maDivided {G K : Type} [AddCommGroup G] [Fintype G] [AddCommGroup K]
+    [Fintype K] {p r i e b c k k' : ℕ} {lam Q t s' : ℤ} [Indexed (ZMod r × K)]
+    [hp : Fact p.Prime] [NeZero (r * p)] [NeZero r] {φ : G →+ ZMod (r * p) × K}
+    (hφ : Function.Surjective φ) (hcard : Fintype.card G = c * Fintype.card (ZMod (r * p) × K))
+    (hr : 0 < r) (hi : 0 < i) (hc : ∀ x : K, p ^ i • x = -x) (hn : (p : ℤ) ^ e ∣ (k : ℤ) - lam)
+    (hb : 2 * b ≤ e) (hb1 : 0 < b) (hcert : CycloFacts p r) (hp2 : p ≠ 2)
+    (hQ : (p : ℤ) ^ 2 * Q = k + lam * ((p * c : ℕ) - 1)) (ht : (p : ℤ) * t = lam * c)
+    (hs : ((p : ℤ) * s') * ((p : ℤ) * s') = k + lam * ((Fintype.card G : ℤ) - 1))
+    (hk : k < p * (k' + 2)) (hkk : ((k : ℤ) - k') % 2 = 0)
+    (hnv : noVector (Indexed.size (ZMod r × K)) (Indexed.addIdx (ZMod r × K)) c Q t k' s' = true)
+    {D : G → SignType} (hD : IsSDS k lam D) : False := by
+===== IsSDS.false_of_maDivided2
+lean/SignedDifferenceSets/MaDivided2.lean:86
+each bound leaves no SDS. -/
+theorem IsSDS.false_of_maDivided2 {G K : Type} [AddCommGroup G] [Fintype G] [AddCommGroup K]
+    [Fintype K] {p r i e b c k : ℕ} {lam Q t s' : ℤ} {bounds : List ℕ} [Indexed (ZMod r × K)]
+    [hp : Fact p.Prime] [NeZero (r * p * p)] [NeZero (r * p)] [NeZero r]
+    {φ : G →+ ZMod (r * p * p) × K} (hφ : Function.Surjective φ)
+    (hcard : Fintype.card G = c * Fintype.card (ZMod (r * p * p) × K)) (hr : 0 < r) (hi : 0 < i)
+    (hc : ∀ x : K, p ^ i • x = -x) (hn : (p : ℤ) ^ e ∣ (k : ℤ) - lam) (hb : 2 * b ≤ e)
+    (hb2 : 2 ≤ b) (hcert1 : CycloFacts p (r * p)) (hcert2 : CycloFacts p r)
+    (hQ : (p : ℤ) ^ 4 * Q = k + lam * ((p * p * c : ℕ) - 1)) (ht : (p : ℤ) ^ 2 * t = lam * c)
+    (hs : ((p : ℤ) ^ 2 * s') * ((p : ℤ) ^ 2 * s') = k + lam * ((Fintype.card G : ℤ) - 1))
+    (hbounds : ∀ A ∈ List.range (k + 1), p * p * A ≤ k → (k - p * p * A) % 2 = 0 →
+      ∃ k' ∈ bounds, A ≤ k' ∧ (k' - A) % 2 = 0)
+    (hnv : ∀ k' ∈ bounds,
+      noVector (Indexed.size (ZMod r × K)) (Indexed.addIdx (ZMod r × K)) c Q t k' s' = true)
+    {D : G → SignType} (hD : IsSDS k lam D) : False := by
+===== IsSDS.false_of_maDividedRes
+lean/SignedDifferenceSets/MaDividedRes.lean:219
+constant mod `M = ∏ q^j` over `qs`; a `noVectorRes` check with each bound leaves no SDS. -/
+theorem IsSDS.false_of_maDividedRes {G K : Type} [AddCommGroup G] [Fintype G] [AddCommGroup K]
+    [Fintype K] {p r i e b c k : ℕ} {lam Q t s' : ℤ} {bounds : List ℕ}
+    {qs : List (ℕ × ℕ × ℕ)} [Indexed (ZMod r × K)] [hp : Fact p.Prime] [NeZero (r * p)]
+    [NeZero r] {φ : G →+ ZMod (r * p) × K} (hφ : Function.Surjective φ)
+    (hcard : Fintype.card G = c * Fintype.card (ZMod (r * p) × K)) (hr : 0 < r) (hi : 0 < i)
+    (hc : ∀ x : K, p ^ i • x = -x) (hn : (p : ℤ) ^ e ∣ (k : ℤ) - lam) (hb : 2 * b ≤ e)
+    (hb1 : 0 < b) (hcert : CycloFacts p r)
+    (hQ : (p : ℤ) ^ 2 * Q = k + lam * ((p * c : ℕ) - 1)) (ht : (p : ℤ) * t = lam * c)
+    (hs : ((p : ℤ) * s') * ((p : ℤ) * s') = k + lam * ((Fintype.card G : ℤ) - 1))
+    (hbounds : ∀ A ∈ List.range (k + 1), p * A ≤ k → (k - p * A) % 2 = 0 →
+      ∃ k' ∈ bounds, A ≤ k' ∧ (k' - A) % 2 = 0)
+    (hnd : (qs.map Prod.fst).Nodup)
+    (hqs : ∀ u ∈ qs, u.1.Prime ∧ u.1 ≠ p ∧ ¬ u.1 ∣ Fintype.card (ZMod r × K) ∧ 0 < u.2.1 ∧
+      (∀ x : ZMod r × K, u.1 ^ u.2.1 • x = -x) ∧ (u.1 : ℤ) ^ (2 * u.2.2) ∣ (k : ℤ) - lam)
+    (hnv : ∀ k' ∈ bounds, noVectorRes (Indexed.size (ZMod r × K)) (Indexed.addIdx (ZMod r × K))
+      c Q t k' s' (((qs.map fun u => u.1 ^ u.2.2).prod : ℕ) : ℤ) = true)
+    {D : G → SignType} (hD : IsSDS k lam D) : False := by
+===== DividedDemands.false_of_anyCountsMag
+lean/SignedDifferenceSets/MaDividedCounts.lean:429
+negation if need be; when `anyCountsMag` finds none, there is no such vector. -/
+theorem DividedDemands.false_of_anyCountsMag {q c k : ℕ} {lam : ℤ} {v : ℕ} {Z : H → ℤ}
+    (hZ : DividedDemands q c k lam v Z) (hq : 0 < q) {Q s' : ℤ} {A : ℕ}
+    (hQ : (q : ℤ) ^ 2 * Q = k + lam * ((q * c : ℕ) - 1))
+    (hs : ((q : ℤ) * s') * ((q : ℤ) * s') = k + lam * ((v : ℤ) - 1)) (hA : k < q * (A + 1))
+    (hnc : anyCountsMag c (Fintype.card H) s' Q A = false) : False := by
+===== General.ma_dvd_lam_mul
+lean/SignedDifferenceSets/General/Ma.lean:85
+/-- Thm. ma (C33): `p ∣ λ c` if `b ≥ 1` and `H ≠ ZMod p`, i.e. `ZMod (p^J) × K` has an element
+`g ≠ 0`. -/
+theorem ma_dvd_lam_mul {φ : G →+ ZMod (p ^ J * p) × K} (hφ : Function.Surjective φ)
+    (hcard : Fintype.card G = c * Fintype.card (ZMod (p ^ J * p) × K)) (hi : 0 < i)
+    (hc : ∀ x : K, p ^ i • x = -x) (hn : (p : ℤ) ^ e ∣ (k : ℤ) - lam) (hb : 2 * b ≤ e)
+    (hb1 : 0 < b) {D : G → SignType} (hD : IsSDS k lam D) {g : ZMod (p ^ J) × K} (hg : g ≠ 0) :
+    (p : ℤ) ∣ lam * c := by
+===== IsSDS.dvd_lam_mul_of_ma
+lean/SignedDifferenceSets/MaEdge.lean:25
+/-- C33: on a C21 quotient with `b ≥ 1`, `p` divides `λ c` (`c` the fibre size), given a nonzero
+element of `ZMod r × K`. -/
+theorem IsSDS.dvd_lam_mul_of_ma {G K : Type} [AddCommGroup G] [Fintype G] [AddCommGroup K]
+    [Fintype K] {p r i e b c k : ℕ} {lam : ℤ} [hp : Fact p.Prime]
+    [NeZero (r * p)] [NeZero r] {φ : G →+ ZMod (r * p) × K} (hφ : Function.Surjective φ)
+    (hcard : Fintype.card G = c * Fintype.card (ZMod (r * p) × K)) (hr : 0 < r) (hi : 0 < i)
+    (hc : ∀ x : K, p ^ i • x = -x) (hn : (p : ℤ) ^ e ∣ (k : ℤ) - lam) (hb : 2 * b ≤ e)
+    (hb1 : 0 < b) (hcert : CycloFacts p r) {D : G → SignType} (hD : IsSDS k lam D)
+    {g : ZMod r × K} (hg : g ≠ 0) : (p : ℤ) ∣ lam * c := by
+===== General.IsSDS.prime_dvd_lam_of_cyclic_sylow
+lean/SignedDifferenceSets/MaEdgeCyclic.lean:76
+/-- `p ∣ λ` if the Sylow `p`-subgroup of `G` is cyclic of order `p^j ≥ p²` (`|G| = p^j m`,
+`p ∤ m`, an element of order `p^j`) and `p² ∣ n`. -/
+theorem IsSDS.prime_dvd_lam_of_cyclic_sylow {k : ℕ} {lam : ℤ} {D : G → SignType}
+    (hp : p.Prime) (hD : IsSDS k lam D) (hj : 2 ≤ j) (hcard : Fintype.card G = p ^ j * m)
+    (hm : ¬ p ∣ m) (hg : ∃ g : G, addOrderOf g = p ^ j) (hn : (p : ℤ) ^ 2 ∣ (k : ℤ) - lam) :
+    (p : ℤ) ∣ lam := by
+===== General.ma_mod8
+lean/SignedDifferenceSets/General/MaRules.lean:64
+/-- Cor. mod8 (C26): in the setting (M) with `p = 2` and `4 ∣ n`,
+`8 ∣ 2s − (k + λ(2c − 1))` for `s = Σ D`. -/
+theorem ma_mod8 [Fintype K] {φ : G →+ ZMod (2 ^ J * 2) × K} (hφ : Function.Surjective φ)
+    (hcard : Fintype.card G = c * Fintype.card (ZMod (2 ^ J * 2) × K)) (hi : 0 < i)
+    (hc : ∀ x : K, 2 ^ i • x = -x) (hn : (4 : ℤ) ∣ (k : ℤ) - lam) {D : G → SignType}
+    (hD : IsSDS k lam D) :
+    (8 : ℤ) ∣ 2 * ∑ x, (D x : ℤ) - (k + lam * (2 * (c : ℤ) - 1)) := by
+===== not_hasSDS_of_maDescent
+lean/SignedDifferenceSets/MaDescent.lean:86
+/-- C26: on a quotient `ZMod (2r) × K` (`2^i ≡ −1` on `K`, `c = |G| / (2r |K|)`) with `4 ∣ k − λ`,
+`8 ∣ 2s' − (k + λ(2c − 1))` for `s' = ±s`. -/
+theorem not_hasSDS_of_maDescent {G K : Type} [AddCommGroup G] [Fintype G] [AddCommGroup K]
+    [Fintype K] {r i c k : ℕ} {lam : ℤ} [NeZero (r * 2)]
+    {φ : G →+ ZMod (r * 2) × K} (hφ : Function.Surjective φ)
+    (hcard : Fintype.card G = c * Fintype.card (ZMod (r * 2) × K)) (hr : 0 < r) (hi : 0 < i)
+    (hc : ∀ x : K, 2 ^ i • x = -x) (hn : (2 : ℤ) ^ 2 ∣ (k : ℤ) - lam) (hcert : CycloFacts 2 r)
+    {s : ℤ} (hs : s ^ 2 = k + lam * ((Fintype.card G : ℤ) - 1))
+    (hkill : ¬ (8 : ℤ) ∣ 2 * s - (k + lam * (2 * (c : ℤ) - 1)) ∧
+      ¬ (8 : ℤ) ∣ -2 * s - (k + lam * (2 * (c : ℤ) - 1))) :
+    ¬ HasSDS G k lam := by
+===== DescentCert.not_hasSDS
+lean/SignedDifferenceSets/MaDescent.lean:181
+/-- A row C26 kills has no SDS, whatever `Fintype` instance its group carries. -/
+theorem DescentCert.not_hasSDS {w : Row} {c : DescentCert} (h : c.Kills w)
+    (inst : Fintype (Grp w.ms)) : ¬ @HasSDS (Grp w.ms) _ inst w.k w.lam := by
+===== hasSDS_half_of_parity
+lean/SignedDifferenceSets/EdgeSplit.lean:108
+/-- Halving along `χ : G → H` with kernel `{0, h}` when `D(x + h) ≡ D(x)` mod 2: an SDS
+`(v/2, (k + λ)/4, λ/2)` on `H`. -/
+theorem hasSDS_half_of_parity {G H : Type} [AddCommGroup G] [Fintype G] [AddCommGroup H]
+    [Fintype H] {k k' : ℕ} {lam lam' : ℤ} {χ : G →+ H}
+    (hχ : Function.Surjective χ) (hcard : Fintype.card G = 2 * Fintype.card H) {h : G}
+    (hh0 : h ≠ 0) (hχh : χ h = 0) {D : G → SignType} (hD : IsSDS k lam D)
+    (hpar : ∀ x, (2 : ℤ) ∣ D (x + h) - D x) (hk' : 4 * (k' : ℤ) = k + lam)
+    (hl' : 2 * lam' = lam) : HasSDS H k' lam' := by
+===== halves_of_isSDS
+lean/SignedDifferenceSets/Doubling.lean:54
+`D(1, y) = Z y − T y`. -/
+theorem halves_of_isSDS {K : Type} [AddCommGroup K] [Fintype K] {i k k' k'' : ℕ} {lam lam' : ℤ}
+    (hi : 0 < i)
+    (hc : ∀ x : K, 2 ^ i • x = -x) (hn : (2 : ℤ) ^ 2 ∣ (k : ℤ) - lam)
+    (hk' : 4 * (k' : ℤ) = k + lam) (hl' : 2 * lam' = lam) (hk'' : 4 * (k'' : ℤ) = k - lam)
+    {D : ZMod 2 × K → SignType} (hD : IsSDS k lam D) :
+    ∃ Z T : K → SignType, IsSDS k' lam' Z ∧ IsSDS k'' 0 T ∧ (∀ y, Z y = 0 ∨ T y = 0) ∧
+      ∀ y, (D (0, y) : ℤ) = Z y + T y ∧ (D (1, y) : ℤ) = Z y - T y := by
+===== IsSDS.exists_halving_params
+lean/SignedDifferenceSets/HalvingParams.lean:67
+/-- rem:halving, first part: under thm:halving's hypotheses (`h` of order 2,
+`D(x + h) ≡ D(x)` mod 2) there are integers `k' ≥ 0` and `λ'` with `4k' = k + λ` and `2λ' = λ`. -/
+theorem IsSDS.exists_halving_params {k : ℕ} {lam : ℤ} {D : G → SignType} (hD : IsSDS k lam D)
+    {h : G} (hh0 : h ≠ 0) (hh2 : h + h = 0) (hpar : ∀ x, (2 : ℤ) ∣ D (x + h) - D x) :
+    ∃ (k' : ℕ) (lam' : ℤ), 4 * (k' : ℤ) = k + lam ∧ 2 * lam' = lam := by
+===== exists_halves_params
+lean/SignedDifferenceSets/HalvingParams.lean:97
+`2λ' = λ` and `4k'' = k − λ`. -/
+theorem exists_halves_params {K : Type} [AddCommGroup K] [Fintype K] {i k : ℕ} {lam : ℤ}
+    (hi : 0 < i) (hc : ∀ x : K, 2 ^ i • x = -x) (hn : (2 : ℤ) ^ 2 ∣ (k : ℤ) - lam)
+    {D : ZMod 2 × K → SignType} (hD : IsSDS k lam D) :
+    ∃ (k' k'' : ℕ) (lam' : ℤ),
+      4 * (k' : ℤ) = k + lam ∧ 2 * lam' = lam ∧ 4 * (k'' : ℤ) = k - lam := by
+===== HalfCert.not_hasSDS
+lean/SignedDifferenceSets/MaDescentFull.lean:182
+/-- C26 at `c = 1`: if the halved row has no SDS, neither has the row. -/
+theorem HalfCert.not_hasSDS {w : Row} {c : HalfCert} (h : c.Ok w)
+    (inst' : Fintype (Grp c.ms')) (hred : ¬ @HasSDS (Grp c.ms') _ inst' c.k' c.lam')
+    (inst : Fintype (Grp w.ms)) : ¬ @HasSDS (Grp w.ms) _ inst w.k w.lam := by
+===== PairRows.N464.n464_not_hasSDS
+lean/SignedDifferenceSets/PairRows/N464.lean:67
+/-- N464: C₃ × C₁₈ has no SDS with parameters (54, 46, 10). -/
+theorem n464_not_hasSDS : ¬ HasSDS (ZMod 3 × ZMod 18) 46 10 := by
+===== HalvingCert.not_hasSDS
+lean/SignedDifferenceSets/Halving.lean:450
+/-- A row the halving rule kills has no SDS, whatever `Fintype` instance its group carries. -/
+theorem HalvingCert.not_hasSDS {w : Row} {h : HalvingCert} (hok : h.Ok w)
+    (hnv : h.search w = true) (inst : Fintype (Grp w.ms)) :
+    ¬ @HasSDS (Grp w.ms) _ inst w.k w.lam := by
+===== not_hasSDS_of_kleinJoinRow
+lean/SignedDifferenceSets/KleinJoin.lean:478
+`cosetListCheck`, `VL0`, `VL1` are their vectors and `kleinJoinV` finds no choice. -/
+theorem not_hasSDS_of_kleinJoinRow {ms ds as₁ as₂ us₁ us₂ : List ℕ} {c k n t : ℕ}
+    {lam s s₂ : ℤ} {L0 L1 : List (List ℕ)} {VL0 VL1 : List (List ℤ)} (hdv : Dvds ds ms)
+    (hF₁ : FormOk 2 as₁ ms) (hF₂ : FormOk 2 as₂ ms)
+    (hu₁ : quot ms ds hdv (Grp.ofList ms us₁) = 0) (hu₂ : quot ms ds hdv (Grp.ofList ms us₂) = 0)
+    (h₁₁ : form 2 as₁ ms hF₁ (Grp.ofList ms us₁) = 1)
+    (h₂₁ : form 2 as₂ ms hF₂ (Grp.ofList ms us₁) = 0)
+    (h₁₂ : form 2 as₁ ms hF₁ (Grp.ofList ms us₂) = 0)
+    (h₂₂ : form 2 as₂ ms hF₂ (Grp.ofList ms us₂) = 1)
+    (hn : (n : ℤ) = k - lam) (hlam : 0 ≤ lam) (hrow : CosetRow ms ds (4 * c) k lam t s)
+    (hrow₂ : CosetRow ms ds (4 * c) n 0 t s₂)
+    (hc : onGrp ds (fun v add => cosetListCheck v add (4 * c) k lam t s L0) = true)
+    (hx : onGrp ds (fun v add => cosetListCheck v add (4 * c) n 0 t s₂ L1) = true)
+    (hv0 : onGrp ds (fun v add => decide (L0.map (vecOf v add t (4 * c)) = VL0)) = true)
+    (hv1 : onGrp ds (fun v add => decide (L1.map (vecOf v add t (4 * c)) = VL1)) = true)
+    (hj : onGrp ds (fun v add => kleinJoinV v add c VL0 VL1) = true)
+    (inst : Fintype (Grp ms)) : ¬ @HasSDS (Grp ms) _ inst k lam := by
+===== HalfRows.n941_not_hasSDS
+NOT FOUND
+===== FibreBlock.sum_prim_sq
+lean/SignedDifferenceSets/FibreBlock.lean:329
+/-- The autocorrelation at the subgroup `P`: `Σ (p Y − S)² = p (p − 1) n`. -/
+theorem sum_prim_sq {r p : ℕ} [NeZero (r * p)] (hr : 0 < r) (hp : 0 < p) {n μ : ℤ}
+    {Y : ZMod (r * p) × K → ℤ}
+    (hY : ∀ g, ∑ h, Y h * Y (h + g) = (if g = 0 then n else 0) + μ) :
+    ∑ z, prim r p Y z ^ 2 = (p : ℤ) * ((p : ℤ) - 1) * n := by
+===== General.block
+lean/SignedDifferenceSets/General/MaRules.lean:93
+`p a − S = η p^a (P − p)[h₀]`, with `S(z) = Σ_{t < p} a(z + t (p^J, 0))`. -/
+theorem block [Finite K] [Fact p.Prime] [DecidableEq K] {a : ℕ} {φ : G →+ ZMod (p ^ J * p) × K}
+    (hφ : Function.Surjective φ) (hi : 0 < i) (hc : ∀ x : K, p ^ i • x = -x)
+    (hn : (k : ℤ) - lam = (p : ℤ) ^ (2 * a)) {D : G → SignType} (hD : IsSDS k lam D) :
+    ∃ h₀ : ZMod (p ^ J * p) × K, ∃ η : ℤ, (η = 1 ∨ η = -1) ∧ ∀ z,
+      (p : ℤ) * contract φ D z -
+          ∑ t ∈ Finset.range p, contract φ D (z + t • (((p ^ J : ℕ) : ZMod (p ^ J * p)), 0)) =
+        (p : ℤ) ^ a * if p • (z - h₀) = 0 then η * (1 - p * if z = h₀ then 1 else 0) else 0 := by
+===== FibreBlock.IsSDS.block_cls
+lean/SignedDifferenceSets/FibreRules.lean:66
+/-- The block lemma for a class of an SDS. -/
+theorem IsSDS.block_cls {p a k i : ℕ} {lam : ℤ} [Finite V] [hp : Fact p.Prime] {D : G → SignType}
+    (hD : IsSDS k lam D) (hn : (k : ℤ) - lam = (p : ℤ) ^ (2 * a)) (hi : 0 < i)
+    (hc : ∀ x : V, p ^ i • x = -x) (c : Cls G V p) (hr : 0 < c.r) (hcert : CycloFacts p c.r)
+    (hψ : Function.Surjective c.ψ) :
+    ∃ h₀ : ZMod (c.r * p) × V, ∃ η : ℤ, (η = 1 ∨ η = -1) ∧
+      ∀ z, prim c.r p (icontract c.ψ fun x => (D x : ℤ)) z = (p : ℤ) ^ a *
+        if p • (z - h₀) = 0 then η * (1 - p * if z = h₀ then 1 else 0) else 0 := by
+===== FibreBlock.block
+lean/SignedDifferenceSets/FibreBlock.lean:372
+/-- The block lemma: under Ma's hypotheses with `n = p^(2a)`, `p Y − S = p^a η (1_{h₀ + P} −
+p [h₀])` for one point `h₀` and one sign `η`. -/
+theorem block {p r i a : ℕ} {μ : ℤ} [hp : Fact p.Prime] [NeZero (r * p)] (hr : 0 < r)
+    (hi : 0 < i) (hc : ∀ x : K, p ^ i • x = -x) (hcert : CycloFacts p r)
+    {Y : ZMod (r * p) × K → ℤ}
+    (hY : ∀ g, ∑ h, Y h * Y (h + g) = (if g = 0 then (p : ℤ) ^ (2 * a) else 0) + μ) :
+    ∃ h₀ : ZMod (r * p) × K, ∃ η : ℤ, (η = 1 ∨ η = -1) ∧ ∀ z, prim r p Y z =
+      (p : ℤ) ^ a * if p • (z - h₀) = 0 then η * (1 - p * if z = h₀ then 1 else 0) else 0 := by
+===== Tests.sds981_isSDS
+lean/SignedDifferenceSets/Tests/Statement.lean:41
+theorem sds981_isSDS : IsSDS 8 (-1) sds981 := by decide
+===== Tests.MaNonCyclic.sds981_ma_noncyclic_fails
+lean/SignedDifferenceSets/Tests/MaNonCyclic.lean:32
+/-- Ma's conclusion `3^b ∣ a(h + u) − a(h)` (`b = 1`, `a` the coset sums on `H = G = ℤ₃²`) fails for
+every `u ≠ 0`. -/
+theorem sds981_ma_noncyclic_fails (u : ZMod 3 × ZMod 3) (hu : u ≠ 0) :
+    ¬ ∀ h, (3 : ℤ) ^ 1 ∣
+      contract (AddMonoidHom.id _) sds981 (h + u) - contract (AddMonoidHom.id _) sds981 h := by
+===== Tests.MaNonCyclic.sds981_not_modEq_on_coset
+lean/SignedDifferenceSets/Tests/MaNonCyclic.lean:57
+/-- Every coset `x + ⟨u⟩` of every subgroup of order 3 carries a value not congruent to `D(x)`
+mod 3, so no form `D = 3X₁ + PX₂` exists. -/
+theorem sds981_not_modEq_on_coset :
+    ∀ u : ZMod 3 × ZMod 3, u ≠ 0 → ∀ x, ∃ m : ZMod 3,
+      ¬ (sds981 (x + m • u) : ℤ) ≡ sds981 x [ZMOD 3] := by
+===== Tests.MaNonCyclic.sds981_chi
+lean/SignedDifferenceSets/Tests/MaNonCyclic.lean:126
+/-- `χ(D) = ±3ω^i` for every nontrivial character `χ` of `ℤ₃²`, in any commutative ring with
+`ω² + ω + 1 = 0`. -/
+theorem sds981_chi {R : Type*} [CommRing R] {ω : R} (hω : ω ^ 2 + ω + 1 = 0)
+    (s : ZMod 3 × ZMod 3) (hs : s ≠ 0) : ∃ i : ℕ, i < 3 ∧
+      (chi ω s (fun x => sds981 x) = 3 * ω ^ i ∨ chi ω s (fun x => sds981 x) = -(3 * ω ^ i)) := by
+===== Tests.MaNonCyclic.sds981_eq_subgroup_sum
+lean/SignedDifferenceSets/Tests/MaNonCyclic.lean:68
+/-- Ma and Schmidt's form holds for `sds981`:
+`D = ⟨(0,1)⟩[(2,0)] + ⟨(1,0)⟩[(0,2)] − ⟨(1,1)⟩[(2,2)] − ⟨(1,2)⟩[(2,2)]`. -/
+theorem sds981_eq_subgroup_sum (y : ZMod 3 × ZMod 3) :
+    (sds981 y : ℤ) = shiftedSubgroup (0, 1) (2, 0) y + shiftedSubgroup (1, 0) (0, 2) y -
+      shiftedSubgroup (1, 1) (2, 2) y - shiftedSubgroup (1, 2) (2, 2) y := by
+===== not_hasSDS_of_realChars
+lean/SignedDifferenceSets/RealChars.lean:116
+`|T| ≤ 2^r − 1`. -/
+theorem not_hasSDS_of_realChars [Fintype H] {r : ℕ} {φ : G →+ H}
+    (hφ : Function.Surjective φ) (hH : ∀ h : H, h + h = 0) (hr : 0 < r)
+    (hcard : Fintype.card H = 2 ^ r) {m s : ℤ}
+    (hm : m ^ 2 = k - lam) (hs : s ^ 2 = k + lam * ((Fintype.card G : ℤ) - 1))
+    (hkill : ∀ s' ∈ [s, -s], ∀ T : ℤ, Odd T → |T| ≤ 2 ^ r - 1 → ¬ (2 : ℤ) ^ r ∣ s' + m * T) :
+    ¬ HasSDS G k lam := by
+===== not_hasSDS_of_gaussChars
+lean/SignedDifferenceSets/GaussChars.lean:278
+/-- C19: no SDS when `k − λ = m²`, `s² = k + λ(v − 1)` and a quotient of exponent 4 passes
+`GaussKills`. -/
+theorem not_hasSDS_of_gaussChars [Fintype H] {φ : G →+ H}
+    (hφ : Function.Surjective φ) (h4 : ∀ h : H, 4 • h = 0) {m s : ℤ} (hm : m ^ 2 = k - lam)
+    (hs : s ^ 2 = k + lam * ((Fintype.card G : ℤ) - 1))
+    (hkill : GaussKills (Fintype.card H) m s) : ¬ HasSDS G k lam := by
+===== not_hasSDS_of_eisensteinChars
+lean/SignedDifferenceSets/EisensteinChars.lean:243
+/-- C20: no SDS when `s² = k + λ(v − 1)` and a quotient of exponent 3 passes `EisKills`. -/
+theorem not_hasSDS_of_eisensteinChars [Fintype H] {φ : G →+ H}
+    (hφ : Function.Surjective φ) (h3 : ∀ h : H, 3 • h = 0) {s : ℤ}
+    (hs : s ^ 2 = k + lam * ((Fintype.card G : ℤ) - 1))
+    (hkill : EisKills (Fintype.card H) s (k - lam)) : ¬ HasSDS G k lam := by
+===== General.exists_sq_of_two_quot
+lean/SignedDifferenceSets/General/SylowQuot.lean:101
+/-- Thm. sylow (2), first claim: a quotient of order `2^t`, `t ≥ 1`, makes `n` a square. -/
+theorem exists_sq_of_two_quot (hD : IsSDS k lam D) {H : Type*}
+    [AddCommGroup H] [Fintype H] (φ : G →+ H) (hφ : Function.Surjective φ) {t : ℕ}
+    (ht : Fintype.card H = 2 ^ t) (ht1 : 1 ≤ t) : ∃ m : ℤ, (k : ℤ) - lam = m ^ 2 := by
+===== General.sylow_odd_quot
+lean/SignedDifferenceSets/General/SylowQuot.lean:74
+/-- Thm. sylow (1) (C22) for any quotient `H` of order `p^t`, `p` odd, `p^e ∣ n`:
+`p^min(t, ⌈e/2⌉) ∣ s`. -/
+theorem sylow_odd_quot (hD : IsSDS k lam D) {p : ℕ} (hp : p.Prime) (hp2 : p ≠ 2)
+    {H : Type*} [AddCommGroup H] [Fintype H] (φ : G →+ H) (hφ : Function.Surjective φ)
+    {t e : ℕ} (ht : Fintype.card H = p ^ t) (hn : (p : ℤ) ^ e ∣ (k : ℤ) - lam) :
+    (p : ℤ) ^ min t ((e + 1) / 2) ∣ ∑ x, (D x : ℤ) := by
+===== General.sylow_two_dvd_quot
+lean/SignedDifferenceSets/General/SylowQuot.lean:82
+/-- Thm. sylow (2), divisibility, for any quotient `H` of order `2^t`. -/
+theorem sylow_two_dvd_quot (hD : IsSDS k lam D) {H : Type*} [AddCommGroup H] [Fintype H]
+    (φ : G →+ H) (hφ : Function.Surjective φ) {t : ℕ} (ht : Fintype.card H = 2 ^ t) {m : ℤ}
+    (hm : (k : ℤ) - lam = m ^ 2) {w : ℕ} (hw : (2 : ℤ) ^ w ∣ m) :
+    (2 : ℤ) ^ min t w ∣ ∑ x, (D x : ℤ) := by
+===== General.sylow_two_not_dvd_quot
+lean/SignedDifferenceSets/General/SylowQuot.lean:91
+/-- Thm. sylow (2), the equality, for any quotient `H` of order `2^t`: `w = v₂(m) < t` gives
+`2^(w+1) ∤ s`. -/
+theorem sylow_two_not_dvd_quot (hD : IsSDS k lam D) {H : Type*} [AddCommGroup H] [Fintype H]
+    (φ : G →+ H) (hφ : Function.Surjective φ) {t : ℕ} (ht : Fintype.card H = 2 ^ t) {m : ℤ}
+    (hm : (k : ℤ) - lam = m ^ 2) {w : ℕ} (hw : (2 : ℤ) ^ w ∣ m)
+    (hw1 : ¬ (2 : ℤ) ^ (w + 1) ∣ m) (hwt : w < t) :
+    ¬ (2 : ℤ) ^ (w + 1) ∣ ∑ x, (D x : ℤ) := by
+===== not_hasSDS_of_sylow
+lean/SignedDifferenceSets/SylowTrace.lean:384
+`φ = (p − 1) r`, `p^e ∣ k − λ`. -/
+theorem not_hasSDS_of_sylow {G : Type*} [AddCommGroup G] [Fintype G] (ds : List ℕ)
+    [Fintype (Grp ds)] {p r : ℕ} [hp : Fact p.Prime] [NeZero (r * p)] (hd : PPowers p (r * p) ds)
+    (φ : G →+ Grp ds) (hφ : Function.Surjective φ) {c : ℕ}
+    (hcard : Fintype.card G = c * Fintype.card (Grp ds)) {k : ℕ} {lam : ℤ} {e q t : ℕ}
+    (hn : (p : ℤ) ^ e ∣ (k : ℤ) - lam) (hq : 2 * (q * ((p - 1) * r) + 1) ≤ e * ((p - 1) * r))
+    (ht : Fintype.card (Grp ds) = p ^ t) {s : ℤ}
+    (hs : s ^ 2 = k + lam * ((c : ℤ) * Fintype.card (Grp ds) - 1))
+    (hkill : ¬ (p : ℤ) ^ min t (q + 1) ∣ s)
+    (hcert : ∀ (S : Type) [CommRing S] (x : S), ∑ l ∈ Finset.range p, (x ^ r) ^ l = 0 →
+      ∃ y z : S, (p : S) = (x - 1) ^ ((p - 1) * r) * y ∧ (x - 1) ^ ((p - 1) * r) = p * z) :
+    ¬ HasSDS G k lam := by
+===== not_hasSDS_of_sylow_two
+lean/SignedDifferenceSets/SylowTwo.lean:179
+/-- C22 at `p = 2`, the equality part: with `n = m²`, `w = v₂(m) < t`, `2^(w+1) ∤ s`. -/
+theorem not_hasSDS_of_sylow_two {G : Type*} [AddCommGroup G] [Fintype G] (ds : List ℕ)
+    [Fintype (Grp ds)] {r : ℕ} [NeZero (r * 2)] (hd : PPowers 2 (r * 2) ds)
+    (φ : G →+ Grp ds) (hφ : Function.Surjective φ) {c : ℕ}
+    (hcard : Fintype.card G = c * Fintype.card (Grp ds)) {k : ℕ} {lam : ℤ} {m : ℤ} {w t : ℕ}
+    (hm : (k : ℤ) - lam = m ^ 2) (hw : (2 : ℤ) ^ w ∣ m) (hw1 : ¬ (2 : ℤ) ^ (w + 1) ∣ m)
+    (hwt : w < t) (ht : Fintype.card (Grp ds) = 2 ^ t) {s : ℤ}
+    (hs : s ^ 2 = k + lam * ((c : ℤ) * Fintype.card (Grp ds) - 1))
+    (hkill : (2 : ℤ) ^ (w + 1) ∣ s)
+    (hcert : ∀ (S : Type) [CommRing S] (x : S), ∑ l ∈ Finset.range 2, (x ^ r) ^ l = 0 →
+      ∃ y z : S, (2 : S) = (x - 1) ^ ((2 - 1) * r) * y ∧ (x - 1) ^ ((2 - 1) * r) = 2 * z) :
+    ¬ HasSDS G k lam := by
+===== sylowTwoRows1_not_hasSDS
+NOT FOUND
+===== General.cube_rule
+lean/SignedDifferenceSets/General/Cube.lean:233
+`w = v₃(ab(a − b))`. -/
+theorem cube_rule (hD : IsSDS k lam D) {p m : ℕ} (hp : p.Prime) (hp3 : p % 3 = 1)
+    (hm : ∀ q : ℕ, q.Prime → q ∣ m → q % 3 = 2) (hn : (k : ℤ) - lam = p * (m : ℤ) ^ 2)
+    {a b : ℤ} (hab : (p : ℤ) = a ^ 2 - a * b + b ^ 2) {r : ℕ} (φ : G →+ (Fin r → ZMod 3))
+    (hφ : Function.Surjective φ) : r ≤ 2 * padicValInt 3 (a * b * (a - b)) + 1 := by
+===== IsSDS.cube_rule
+lean/SignedDifferenceSets/CubeRule.lean:288
+/-- The cube rule: a group with a quotient `H ≅ Z₃^r` and the cube data of `n = k − λ` with
+`3^r < 3 · 9^(r − j)` carries no SDS. -/
+theorem IsSDS.cube_rule [Fintype H] (hD : IsSDS k lam D) {φ : G →+ H}
+    (hφ : Function.Surjective φ) (h3 : ∀ h : H, 3 • h = 0) {r j : ℕ}
+    (hcard : Fintype.card H = 3 ^ r) (hj : 1 ≤ j) (hjr : j ≤ r) {x u : ℤ}
+    (hx : ¬ (3 : ℤ) ∣ x) (hu : Int.gcd u 3 = 1)
+    (hcube : ∀ A B : ℤ, A ^ 2 - A * B + B ^ 2 = k - lam → CubeIn x (3 ^ j * u) A B)
+    (hr : 3 ^ r < 3 * 9 ^ (r - j)) : False := by
+===== CubeRuleRows.n14422_not_hasSDS
+NOT FOUND
+===== TomographyFlatRows.N1227.not_hasSDS
+lean/SignedDifferenceSets/TomographyFlatRows/N1227.lean:175
+/-- N1227: `ZMod 3 × ZMod 3 × ZMod 3 × ZMod 3` has no signed difference set
+with parameters (81, 20, 1). -/
+theorem not_hasSDS : ¬ HasSDS (ZMod 3 × ZMod 3 × ZMod 3 × ZMod 3) 20 1 :=
+===== IsSDS.charSum_mul_charSum_neg
+lean/SignedDifferenceSets/ModQ.lean:24
+/-- C24: `ψ(D) ψ(D^(−1)) = 0` when `q ∣ k − λ`, `K` has characteristic `q` and `Σ ψ = 0`. -/
+theorem IsSDS.charSum_mul_charSum_neg {k : ℕ} {lam : ℤ} {D : G → SignType}
+    (hD : IsSDS k lam D) (q : ℕ) [CharP K q] (hq : (q : ℤ) ∣ (k : ℤ) - lam)
+    (ψ : Multiplicative G →* K) (hψ : ∑ x : G, ψ (Multiplicative.ofAdd x) = 0) :
+    charSumMod ψ D * charSumMod ψ (fun x => D (-x)) = 0 := by
+===== IsSDS.charSum_eq_zero_or
+lean/SignedDifferenceSets/ModQ.lean:65
+/-- C24 as a split: `ψ(D) = 0` or `ψ(D^(−1)) = 0`. -/
+theorem IsSDS.charSum_eq_zero_or {k : ℕ} {lam : ℤ} {D : G → SignType}
+    (hD : IsSDS k lam D) (q : ℕ) [CharP K q] (hq : (q : ℤ) ∣ (k : ℤ) - lam)
+    (ψ : Multiplicative G →* K) (hψ : ∑ x : G, ψ (Multiplicative.ofAdd x) = 0) :
+    charSumMod ψ D = 0 ∨ charSumMod ψ (fun x => D (-x)) = 0 :=
+===== IsSDS.wilbrink_two
+lean/SignedDifferenceSets/WilbrinkTwo.lean:238
+/-- W2: an SDS with `v` odd, `n = k − λ ≡ 2 (mod 4)` prime to `v` and `2 ≡ p^f` on `G` for every
+prime `p ∣ n` has `2k = v ± 1`. -/
+theorem IsSDS.wilbrink_two (hD : IsSDS k lam D) (hv : Odd (Fintype.card G))
+    (hn : (k : ℤ) - lam ≡ 2 [ZMOD 4]) (hcop : IsCoprime (Fintype.card G : ℤ) ((k : ℤ) - lam))
+    (h2 : ∀ p : ℕ, p.Prime → (p : ℤ) ∣ (k : ℤ) - lam → ∃ f : ℕ, ∀ x : G, 2 • x = p ^ f • x) :
+    2 * k + 1 = Fintype.card G ∨ 2 * k = Fintype.card G + 1 := by
+===== WilbrinkQuot.IsSDS.w2q
+lean/SignedDifferenceSets/WilbrinkQuot.lean:172
+every `g ≠ 0`. -/
+theorem IsSDS.w2q (hD : IsSDS k lam D) (φ : G →+ H) (hφ : Function.Surjective φ) {c : ℕ}
+    (hcard : Fintype.card G = c * Fintype.card H) (hodd : Odd (Fintype.card H))
+    (hn : (k : ℤ) - lam ≡ 2 [ZMOD 4]) (hcop : IsCoprime (Fintype.card H : ℤ) ((k : ℤ) - lam))
+    (h2 : ∀ p : ℕ, p.Prime → (p : ℤ) ∣ (k : ℤ) - lam →
+      (∃ f : ℕ, ∀ x : H, 2 • x = p ^ f • x) ∨ SelfConjEven H p ((k : ℤ) - lam)) :
+    ∃ b : H, ∀ g, g ≠ 0 → (2 : ℤ) ∣ contract φ D (g + b) + contract φ D (-g + b) - 1 := by
+===== WilbrinkQuot.IsSDS.w2q_counts
+lean/SignedDifferenceSets/WilbrinkQuot.lean:193
+/-- W2Q's counts, with `ω = Σ (F y mod 2)` the number of odd coset sums, `δ ∈ {0, 1}`. -/
+theorem IsSDS.w2q_counts (hD : IsSDS k lam D) (φ : G →+ H) (hφ : Function.Surjective φ)
+    {c : ℕ} (hcard : Fintype.card G = c * Fintype.card H) (hodd : Odd (Fintype.card H))
+    (hn : (k : ℤ) - lam ≡ 2 [ZMOD 4]) (hcop : IsCoprime (Fintype.card H : ℤ) ((k : ℤ) - lam))
+    (h2 : ∀ p : ℕ, p.Prime → (p : ℤ) ∣ (k : ℤ) - lam →
+      (∃ f : ℕ, ∀ x : H, 2 • x = p ^ f • x) ∨ SelfConjEven H p ((k : ℤ) - lam)) :
+    ∃ δ : ℤ, (δ = 0 ∨ δ = 1) ∧
+      2 * ∑ y, contract φ D y % 2 = (Fintype.card H : ℤ) - 1 + 2 * δ ∧
+      (2 : ℤ) ∣ ∑ y, contract φ D y % 2 - k ∧
+      ∑ y, contract φ D y % 2 ≤ (k : ℤ) - lam + lam * c ∧
+      (4 : ℤ) ∣ (k : ℤ) - lam + lam * c - ∑ y, contract φ D y % 2 ∧
+      ∑ y, contract φ D y % 2 ≤ k ∧
+      (c % 2 = 1 → (Fintype.card H : ℤ) - ∑ y, contract φ D y % 2 ≤
+        (Fintype.card G : ℤ) - k) := by
+===== WilbrinkQuot.not_hasSDS_of_w2qRow
+lean/SignedDifferenceSets/WilbrinkQuot.lean:292
+/-- A row meeting `W2QHyp` and `W2QFails` has no SDS. -/
+theorem not_hasSDS_of_w2qRow {ms ds : List ℕ} {A P : List (List ℕ)} {c k : ℕ} {lam : ℤ}
+    (h : W2QHyp ms ds A P c k lam) (hf : W2QFails ds.prod c k lam) (inst : Fintype (Grp ms))
+    (inst' : Fintype (Grp ds)) : ¬ @HasSDS (Grp ms) _ inst k lam := by
+===== General.slice_lemma
+lean/SignedDifferenceSets/General/Slice.lean:32
+/-- Thm. slice (C69): `|V| ∑_y a_i (y + g) a_j y ≡ z_i z_j (mod p)` when `a` on `ZMod p × V`
+has autocorrelation `n [g = 0] + μ`, `p ∣ n`, `p² ∤ n` and `p ∤ |V|`. -/
+theorem slice_lemma [DecidableEq V] (hpV : ¬ p ∣ Fintype.card V)
+    {a : ZMod p × V → ℤ} {n μ : ℤ}
+    (ha : ∀ g, ∑ h, a h * a (h + g) = (if g = 0 then n else 0) + μ)
+    (hpn : (p : ℤ) ∣ n) (hpn2 : ¬ (p : ℤ) ^ 2 ∣ n) (i j : ZMod p) (g : V) :
+    (Fintype.card V : ℤ) * ∑ y, a (i, y + g) * a (j, y) ≡
+      (∑ y, a (i, y)) * ∑ y, a (j, y) [ZMOD p] :=
+===== General.slice_lemma_twist
+lean/SignedDifferenceSets/General/Slice.lean:42
+/-- Thm. slice, second sentence: the same for `a_i ∘ σ⁻¹`, `σ` the automorphism `y ↦ p^f y`. -/
+theorem slice_lemma_twist [DecidableEq V] (hpV : ¬ p ∣ Fintype.card V)
+    {a : ZMod p × V → ℤ} {n μ : ℤ}
+    (ha : ∀ g, ∑ h, a h * a (h + g) = (if g = 0 then n else 0) + μ)
+    (hpn : (p : ℤ) ∣ n) (hpn2 : ¬ (p : ℤ) ^ 2 ∣ n) (σ : V ≃+ V) {f : ℕ}
+    (hσ : ∀ y, σ y = p ^ f • y) (i j : ZMod p) (g : V) :
+    (Fintype.card V : ℤ) * ∑ y, a (i, σ.symm (y + g)) * a (j, y) ≡
+      (∑ y, a (i, y)) * ∑ y, a (j, y) [ZMOD p] :=
+===== Slice.slice_congr
+lean/SignedDifferenceSets/SliceLemma.lean:273
+/-- S (the slice lemma): `|V| · ∑_y a_i (y + g) a_j y ≡ z_i z_j (mod p)` when `p ∥ n` and
+`p ∤ |V|`. -/
+theorem slice_congr {a : ZMod p × V → ℤ} {n μ : ℤ}
+    (ha : ∀ g, ∑ h, a h * a (h + g) = (if g = 0 then n else 0) + μ)
+    (hpn : (p : ℤ) ∣ n) (hpn2 : ¬ (p : ℤ) ^ 2 ∣ n) (hpV : ¬ (p : ℤ) ∣ Fintype.card V)
+    (i j : ZMod p) (g : V) :
+    (p : ℤ) ∣ Fintype.card V * ∑ y, a (i, y + g) * a (j, y) -
+      (∑ y, a (i, y)) * ∑ y, a (j, y) := by
+===== Ramified.slice_congr_twist
+lean/SignedDifferenceSets/Ramified.lean:112
+/-- S′: `|V| · ∑_y a_i (σ⁻¹ (y + g)) a_j y ≡ z_i z_j (mod p)` for `σ y = p^f y`, `p ∥ n`,
+`p ∤ |V|`. -/
+theorem slice_congr_twist {a : ZMod p × V → ℤ} {n μ : ℤ}
+    (ha : ∀ g, ∑ h, a h * a (h + g) = (if g = 0 then n else 0) + μ)
+    (hpn : (p : ℤ) ∣ n) (hpn2 : ¬ (p : ℤ) ^ 2 ∣ n) (hpV : ¬ (p : ℤ) ∣ Fintype.card V)
+    (σ : V ≃+ V) {f : ℕ} (hσ : ∀ y, σ y = p ^ f • y) (i j : ZMod p) (g : V) :
+    (p : ℤ) ∣ Fintype.card V * ∑ y, a (i, σ.symm (y + g)) * a (j, y) -
+      (∑ y, a (i, y)) * ∑ y, a (j, y) := by
+===== Slice.not_hasSDS_of_large_prime
+lean/SignedDifferenceSets/SliceRules.lean:323
+/-- Rule P: no SDS when `p ∥ n`, `|G| = p m`, `p ∤ m`, `m ≥ 3` and `p ≥ m + 2`. -/
+theorem not_hasSDS_of_large_prime {G : Type*} [AddCommGroup G] [Fintype G] {k : ℕ} {lam : ℤ}
+    (p m : ℕ) (hpp : p.Prime) (hcard : Fintype.card G = p * m) (hpm : ¬ p ∣ m)
+    (hpn : (p : ℤ) ∣ k - lam) (hpn2 : ¬ (p : ℤ) ^ 2 ∣ k - lam) (hm : 3 ≤ m)
+    (hlarge : m + 2 ≤ p) : ¬ HasSDS G k lam := by
+===== G3Rows.n1110_not_hasSDS
+NOT FOUND
+===== General.slice_weights
+lean/SignedDifferenceSets/General/Slice.lean:67
+and `k = ∑_j κ_j`. -/
+theorem slice_weights {k : ℕ} {lam : ℤ} {D : ZMod p × V → SignType} (hD : IsSDS k lam D)
+    (hpV : ¬ p ∣ Fintype.card V) (hpn : (p : ℤ) ∣ k - lam) (hpn2 : ¬ (p : ℤ) ^ 2 ∣ k - lam) :
+    (∀ j : ZMod p,
+      let z : ℤ := ∑ y, (D (j, y) : ℤ)
+===== General.slice_weight_class
+lean/SignedDifferenceSets/General/Slice.lean:97
+/-- Cor. ruleW, "one class": for `p` odd, `p ∤ m`, two weights admissible for the same `|z|`
+(`κ ≡ z (mod 2)`, `m κ ≡ z² (mod p)`) are congruent mod `2p`. -/
+theorem slice_weight_class (hp2 : p ≠ 2) {m : ℕ} (hpm : ¬ p ∣ m) {z z' κ κ' : ℤ}
+    (hz : |z| = |z'|) (h2 : κ ≡ z [ZMOD 2]) (h2' : κ' ≡ z' [ZMOD 2])
+    (hq : (m : ℤ) * κ ≡ z ^ 2 [ZMOD p]) (hq' : (m : ℤ) * κ' ≡ z' ^ 2 [ZMOD p]) :
+    κ ≡ κ' [ZMOD 2 * p] := by
+===== SliceW.okK_marked
+lean/SignedDifferenceSets/SliceWeights.lean:474
+/-- S at `i = j`, `g = 0`: the slice `j` (marked count `κ`, sum `z`) has an admissible weight. -/
+theorem okK_marked {k : ℕ} {lam : ℤ} {D : ZMod p × V → SignType} (hD : IsSDS k lam D)
+    (hpn : (p : ℤ) ∣ k - lam) (hpn2 : ¬ (p : ℤ) ^ 2 ∣ k - lam) (hpV : ¬ p ∣ Fintype.card V)
+    (j : ZMod p) :
+    okK p (Fintype.card V) (contract (AddMonoidHom.fst (ZMod p) V) D j).natAbs
+      (marked (AddMonoidHom.fst (ZMod p) V) D j) = true := by
+===== not_hasSDS_of_wRow
+lean/SignedDifferenceSets/SliceWeights.lean:662
+negating turns `−s` into `s`. -/
+theorem not_hasSDS_of_wRow {G : Type*} [AddCommGroup G] [Fintype G] {p m k : ℕ} {lam : ℤ}
+    {t r : ℕ} {s : ℤ} (hcard : Fintype.card G = p * m) (h : WRow p m k lam t r s)
+    (hs : wSearch p m k lam t s = true) : ¬ HasSDS G k lam := by
+===== General.ruleR_multiplier
+lean/SignedDifferenceSets/General/Slice.lean:129
+`q ≠ p` dividing `n`, where `q ∤ p |V|`. Then `a x = a (t x − g)` for some `g`. -/
+theorem ruleR_multiplier [DecidableEq V] (hpV : ¬ p ∣ Fintype.card V)
+    {a : ZMod p × V → ℤ} {n μ : ℤ}
+    (ha : ∀ g, ∑ h, a h * a (h + g) = (if g = 0 then n else 0) + μ)
+    (hpn : (p : ℤ) ∣ n) (hpn2 : ¬ (p : ℤ) ^ 2 ∣ n) (hn0 : n ≠ 0) {t : ℕ}
+    (htv : Nat.Coprime t (p * Fintype.card V)) (ht1 : t ≡ 1 [MOD p])
+    (htV : ∃ f : ℕ, ∀ y : V, t • y = p ^ f • y)
+    (htq : ∀ q : ℕ, q.Prime → (q : ℤ) ∣ n → q ≠ p →
+      ¬ q ∣ p * Fintype.card V ∧ ∃ f : ℕ, ∀ x : ZMod p × V, t • x = q ^ f • x) :
+    ∃ g : ZMod p × V, ∀ x, a x = a (t • x - g) := by
+===== General.ruleR_slices_fixed
+lean/SignedDifferenceSets/General/Slice.lean:149
+/-- Thm. ruleR, second sentence: if `∑ a` is prime to `|V|`, one translate of `a` along `V` has
+every slice fixed by `y ↦ t y`, for all `t` of `ruleR_multiplier` at once. -/
+theorem ruleR_slices_fixed [DecidableEq V] (hpV : ¬ p ∣ Fintype.card V)
+    {a : ZMod p × V → ℤ} {n μ : ℤ}
+    (ha : ∀ g, ∑ h, a h * a (h + g) = (if g = 0 then n else 0) + μ)
+    (hpn : (p : ℤ) ∣ n) (hpn2 : ¬ (p : ℤ) ^ 2 ∣ n) (hn0 : n ≠ 0)
+    (hsV : IsCoprime (∑ x, a x) (Fintype.card V : ℤ)) :
+    ∃ c : V, ∀ t : ℕ, Nat.Coprime t (p * Fintype.card V) → t ≡ 1 [MOD p] →
+      (∃ f : ℕ, ∀ y : V, t • y = p ^ f • y) →
+      (∀ q : ℕ, q.Prime → (q : ℤ) ∣ n → q ≠ p →
+        ¬ q ∣ p * Fintype.card V ∧ ∃ f : ℕ, ∀ x : ZMod p × V, t • x = q ^ f • x) →
+      ∀ j y, a (j, t • y + c) = a (j, y + c) := by
+===== Ramified.exists_multiplier_ram
+lean/SignedDifferenceSets/Ramified.lean:358
+`t = q^f` on `G`. Then `a x = a (t x − g)`. -/
+theorem exists_multiplier_ram {a : ZMod p × V → ℤ} {n μ : ℤ}
+    (ha : ∀ g, ∑ h, a h * a (h + g) = (if g = 0 then n else 0) + μ) (hn0 : n ≠ 0)
+    (hpn : (p : ℤ) ∣ n) (hpn2 : ¬ (p : ℤ) ^ 2 ∣ n) (hpV : ¬ (p : ℤ) ∣ Fintype.card V)
+    {t : ℕ} (htv : Nat.Coprime t (Fintype.card (ZMod p × V))) (ht1 : (t : ZMod p) = 1)
+    (htV : ∃ f : ℕ, ∀ y : V, t • y = p ^ f • y)
+    (htq : ∀ q : ℕ, q.Prime → (q : ℤ) ∣ n → q ≠ p →
+      ¬ (q : ℤ) ∣ Fintype.card (ZMod p × V) ∧ ∃ f : ℕ, ∀ x : ZMod p × V, t • x = q ^ f • x) :
+    ∃ g : ZMod p × V, ∀ x, a x = a (t • x - g) := by
+===== Ramified.exists_translate_slices_fixed
+lean/SignedDifferenceSets/Ramified.lean:383
+/-- R-fix: if `∑ a` is prime to `|V|`, one translate along `V` has every slice fixed by
+`y ↦ t y` for every `t` of `exists_multiplier_ram`. -/
+theorem exists_translate_slices_fixed {a : ZMod p × V → ℤ} {n μ : ℤ}
+    (ha : ∀ g, ∑ h, a h * a (h + g) = (if g = 0 then n else 0) + μ) (hn0 : n ≠ 0)
+    (hpn : (p : ℤ) ∣ n) (hpn2 : ¬ (p : ℤ) ^ 2 ∣ n) (hpV : ¬ (p : ℤ) ∣ Fintype.card V)
+    (hsV : IsCoprime (∑ x, a x) (Fintype.card V : ℤ)) :
+    ∃ c : V, ∀ t : ℕ, Nat.Coprime t (Fintype.card (ZMod p × V)) → (t : ZMod p) = 1 →
+      (∃ f : ℕ, ∀ y : V, t • y = p ^ f • y) →
+      (∀ q : ℕ, q.Prime → (q : ℤ) ∣ n → q ≠ p →
+        ¬ (q : ℤ) ∣ Fintype.card (ZMod p × V) ∧ ∃ f : ℕ, ∀ x : ZMod p × V, t • x = q ^ f • x) →
+      ∀ j y, a (j, t • y + c) = a (j, y + c) := by
+===== not_hasSDS_of_rRow
+lean/SignedDifferenceSets/SliceOrbits.lean:527
+their marked counts pass `okT` (`okT_slice`); then the proof of `not_hasSDS_of_wRow`. -/
+theorem not_hasSDS_of_rRow {ms : List ℕ} {p m k : ℕ} {lam : ℤ} {t r : ℕ} {s : ℤ} {u f : ℕ}
+    (h : RRow ms p m k lam t r s u f) (hs : rSearch ms p m k lam t s u = true)
+    (inst : Fintype (Grp ms)) : ¬ HasSDS (Grp ms) k lam := by
+===== G3RRows.n884_not_hasSDS
+NOT FOUND
+===== FieldDescent.totient_mul_le_of_chi
+lean/SignedDifferenceSets/FieldDescent.lean:497
+/-- S8, the bound: `f` with autocorrelation `n [g = 0] + μ`, `|f| ≤ c`, and every `χ_a(f)`
+(`a` a unit) invariant under `a ↦ a (1 + F u)`, `u < d`, `F d = m`, has `φ(m) n ≤ m F c²`. -/
+theorem totient_mul_le_of_chi {f : ZMod m → ℤ} {n μ : ℤ} {c F d : ℕ} (hm : 1 < m)
+    (hf : ∀ g, ∑ h, f h * f (h + g) = (if g = 0 then n else 0) + μ) (hc : ∀ h, |f h| ≤ c)
+    (hFd : F * d = m)
+    (hfix : ∀ a : (ZMod m)ˣ, ∀ u < d,
+      chi ((a : ZMod m) * ((1 + F * u : ℕ) : ZMod m)) f = chi a f) :
+    (Nat.totient m : ℤ) * n ≤ m * F * c ^ 2 := by
+===== IsSDS.totient_mul_le_of_chain
+lean/SignedDifferenceSets/FieldDescentChain.lean:381
+/-- P18 M2: an SDS with a cyclic quotient `ZMod m` (fibres of size `c`), `n = k − λ > 0`, and a
+valid descent chain `m → … → F` for `n` (`DescentChain`) has `φ(m) n ≤ m F c²`. -/
+theorem IsSDS.totient_mul_le_of_chain {G : Type*} [AddCommGroup G] [Fintype G] {k : ℕ}
+    {lam : ℤ} {D : G → SignType} (hD : IsSDS k lam D) {m c : ℕ} [NeZero m] (hm : 1 < m)
+    (φ : G →+ ZMod m) (hφ : Function.Surjective φ) (hcard : Fintype.card G = c * m)
+    (hn : 0 < (k : ℤ) - lam) (ps : List ℕ) (hps : DescentChain m ((k : ℤ) - lam).toNat m ps) :
+    (Nat.totient m : ℤ) * ((k : ℤ) - lam) ≤ m * ps.foldl (· / ·) m * c ^ 2 := by
+===== IsSDS.totient_mul_le_of_descent
+lean/SignedDifferenceSets/FieldDescent.lean:667
+`1 + m/p ≡ q^e` modulo the `q`-free part of `m`, has `φ(m) n ≤ m (m/p) c²`. -/
+theorem IsSDS.totient_mul_le_of_descent {G : Type*} [AddCommGroup G] [Fintype G] {k : ℕ}
+    {lam : ℤ} {D : G → SignType} (hD : IsSDS k lam D) {m c p : ℕ} [NeZero m] (hm : 1 < m)
+    (φ : G →+ ZMod m) (hφ : Function.Surjective φ) (hcard : Fintype.card G = c * m)
+    (hn : 0 < (k : ℤ) - lam) (hp : p.Prime) (hp2 : p ≠ 2) (hpm : p ^ 2 ∣ m)
+    (hq : ∀ q : ℕ, q.Prime → (q : ℤ) ∣ (k : ℤ) - lam →
+      ∃ e : ℕ, 1 + m / p ≡ q ^ e [MOD ordCompl[q] m]) :
+    (Nat.totient m : ℤ) * ((k : ℤ) - lam) ≤ m * (m / p) * c ^ 2 := by
+===== IsSDS.totient_mul_le
+lean/SignedDifferenceSets/UnramifiedDescent.lean:200
+`φ(m) n ≤ m F c²`. -/
+theorem IsSDS.totient_mul_le {G : Type*} [AddCommGroup G] [Fintype G] {k : ℕ}
+    {lam : ℤ} {D : G → SignType} (hD : IsSDS k lam D) {m c F d : ℕ} [NeZero m] (hm : 1 < m)
+    (φ : G →+ ZMod m) (hφ : Function.Surjective φ) (hcard : Fintype.card G = c * m)
+    (hn0 : (k : ℤ) - lam ≠ 0) (hcop : IsCoprime (m : ℤ) ((k : ℤ) - lam)) (hFd : F * d = m)
+    (hmul : ∀ u < d, Nat.Coprime (1 + F * u) m ∧ ∀ p : ℕ, p.Prime → (p : ℤ) ∣ (k : ℤ) - lam →
+      ∃ e : ℕ, (1 + F * u) % m = p ^ e % m) :
+    (Nat.totient m : ℤ) * ((k : ℤ) - lam) ≤ m * F * c ^ 2 := by
+===== unramifiedRows1_not_hasSDS
+NOT FOUND
+===== IsSDS.exists_translate_fixed_of_prime
+lean/SignedDifferenceSets/KroneckerDescent.lean:256
+has a translate of its coset sums fixed by `x ↦ t x`. -/
+theorem IsSDS.exists_translate_fixed_of_prime {G : Type*} [AddCommGroup G] [Fintype G] {k : ℕ}
+    {lam : ℤ} {D : G → SignType} (hD : IsSDS k lam D) {p c : ℕ} [hp : Fact p.Prime] (hp2 : p ≠ 2)
+    (φ : G →+ ZMod p) (hφ : Function.Surjective φ) (hcard : Fintype.card G = c * p)
+    (hn : 0 < (k : ℤ) - lam) {t : ZMod p} (ht1 : t ≠ 1) {r : ℕ} (hr : t ^ r = 1) (hro : Odd r)
+    (hq : ∀ q : ℕ, q.Prime → (q : ℤ) ∣ (k : ℤ) - lam → q = p ∨ ∃ e : ℕ, t = (q : ZMod p) ^ e) :
+    ∃ b : ZMod p, ∀ h, contract φ D (t * h + b) = contract φ D (h + b) := by
+===== not_hasSDS_of_rcosetRow
+lean/SignedDifferenceSets/KroneckerDescent.lean:296
+sum is `±s` (C1), and negating turns `−s` into `s`. -/
+theorem not_hasSDS_of_rcosetRow {ms A P : List ℕ} {M c k : ℕ} {lam : ℤ} {t r : ℕ} {s : ℤ}
+    (h : RCosetRow ms A P M c k lam t r s) (hs : cosetSearch [M] c k lam t s = true)
+    (inst : Fintype (Grp ms)) : ¬ @HasSDS (Grp ms) _ inst k lam := by
+===== General.no_autocorr_inertia
+lean/SignedDifferenceSets/General/Inertia.lean:87
+/-- Thm. inertia (C56): for odd primes `p ≠ e`, no `f : ZMod (p e) → ℤ` has autocorrelation
+`p [g = 0] + μ`. -/
+theorem no_autocorr_inertia {p e : ℕ} [NeZero (p * e)] (hp : p.Prime) (he : e.Prime)
+    (hp2 : p ≠ 2) (he2 : e ≠ 2) (hpe : p ≠ e) (f : ZMod (p * e) → ℤ) (μ : ℤ) :
+    ¬ ∀ g, ∑ h, f h * f (h + g) = (if g = 0 then (p : ℤ) else 0) + μ := by
+===== General.IsSDS.no_contraction_inertia
+lean/SignedDifferenceSets/General/Inertia.lean:95
+/-- Thm. inertia, second sentence: no SDS with `n = p` has a contraction onto `ZMod (p e)`. -/
+theorem IsSDS.no_contraction_inertia {G : Type*} [AddCommGroup G] [Fintype G]
+    {k : ℕ} {lam : ℤ} {D : G → SignType} (hD : IsSDS k lam D) {p e : ℕ} [NeZero (p * e)]
+    (hp : p.Prime)
+    (he : e.Prime) (hp2 : p ≠ 2) (he2 : e ≠ 2) (hpe : p ≠ e) (hn : (k : ℤ) - lam = p)
+    (φ : G →+ ZMod (p * e)) (hφ : Function.Surjective φ) : False := by
+===== InertiaDescent.false_of_inertia
+lean/SignedDifferenceSets/InertiaDescent.lean:604
+unit mod `p` a power of `t`) and `w` with `(t − 1) w ≡ 1 (mod p)`. -/
+theorem false_of_inertia {p e m : ℕ} [NeZero m] (hm : m = p * e) (hp : p.Prime) (he : e.Prime)
+    (hp2 : p ≠ 2) (he2 : e ≠ 2) (hpe : p ≠ e) {f : ZMod m → ℤ} {μ : ℤ}
+    (hf : ∀ g, ∑ h, f h * f (h + g) = (if g = 0 then (p : ℤ) else 0) + μ) {t w : ℕ}
+    (hte : t % e = 1) (htm : t ^ (p - 1) % m = 1) (htw : (t - 1) * w % p = 1)
+    (hgen : ∀ a : ZMod p, a ≠ 0 → ∃ i : ℕ, (t : ZMod p) ^ i = a) : False := by
+===== InertiaDescent.not_hasSDS_of_inertiaRow
+lean/SignedDifferenceSets/InertiaDescent.lean:811
+/-- A row meeting `InertiaRow` has no SDS: its coset sums on `ZMod M` would be an `f` as in
+`false_of_inertia`. -/
+theorem not_hasSDS_of_inertiaRow {ms A P : List ℕ} {M c k : ℕ} {lam : ℤ} {p e t w : ℕ}
+    (h : InertiaRow ms A P M c k lam p e t w) (inst : Fintype (Grp ms)) :
+    ¬ @HasSDS (Grp ms) _ inst k lam := by
+===== InertiaRows.n473_not_hasSDS
+NOT FOUND
+===== General.IsSDS.exists_translate_fixed_contract_selfConj
+lean/SignedDifferenceSets/General/SelfConjEven.lean:151
+satisfies `t x = p^f x` on `H` or is self-conjugate on `H` (the even power is automatic). -/
+theorem IsSDS.exists_translate_fixed_contract_selfConj [DecidableEq H] (hD : IsSDS k lam D)
+    (φ : G →+ H)
+    (hφ : Function.Surjective φ) {c : ℕ} (hcard : Fintype.card G = c * Fintype.card H)
+    (hn0 : (k : ℤ) - lam ≠ 0) (hcop : IsCoprime (Fintype.card H : ℤ) ((k : ℤ) - lam)) :
+    ∃ b : H, ∀ t : ℕ, Nat.Coprime t (Fintype.card H) →
+      (∀ p : ℕ, p.Prime → (p : ℤ) ∣ (k : ℤ) - lam →
+        (∃ f : ℕ, ∀ x : H, t • x = p ^ f • x) ∨ ∃ i : ℕ, 0 < i ∧ ∀ x : H, p ^ i • x = -x) →
+        ∀ h, contract φ D (t • h + b) = contract φ D (h + b) := by
+===== General.IsSDS.selfConjEven_contract
+lean/SignedDifferenceSets/General/SelfConjEven.lean:128
+/-- Turyn's parity for an SDS on a nontrivial quotient `H`: if `p` is self-conjugate on `H` and
+`n = k − λ ≠ 0`, then `p^(2j) ∥ n` for some `j`. -/
+theorem IsSDS.selfConjEven_contract (hD : IsSDS k lam D) {φ : G →+ H}
+    (hφ : Function.Surjective φ) {c : ℕ} (hcard : Fintype.card G = c * Fintype.card H) {p i : ℕ}
+    (hp : p.Prime) (hi : 0 < i) (hc : ∀ x : H, p ^ i • x = -x) (hH1 : ∃ g : H, g ≠ 0)
+    (hn0 : (k : ℤ) - lam ≠ 0) : SelfConjEven H p ((k : ℤ) - lam) := by
+===== IsSDS.exists_translate_fixed_contract_selfConj
+lean/SignedDifferenceSets/MultiplierSelfConj.lean:287
+prime `p ∣ n` except those self-conjugate on `H` with `p^(2j) ∥ n`. -/
+theorem IsSDS.exists_translate_fixed_contract_selfConj {H : Type*} [AddCommGroup H] [Fintype H]
+    [DecidableEq H] (hD : IsSDS k lam D) (φ : G →+ H) (hφ : Function.Surjective φ) {c : ℕ}
+    (hcard : Fintype.card G = c * Fintype.card H) (hn0 : (k : ℤ) - lam ≠ 0)
+    (hcop : IsCoprime (Fintype.card H : ℤ) ((k : ℤ) - lam)) :
+    ∃ b : H, ∀ t : ℕ, Nat.Coprime t (Fintype.card H) →
+      (∀ p : ℕ, p.Prime → (p : ℤ) ∣ (k : ℤ) - lam →
+        (∃ f : ℕ, ∀ x : H, t • x = p ^ f • x) ∨ SelfConjEven H p ((k : ℤ) - lam)) →
+        ∀ h, contract φ D (t • h + b) = contract φ D (h + b) := by
+===== MF.exists_multiplier_of_partial
+lean/SignedDifferenceSets/MultiplierPartial.lean:62
+/-- MF for integer vectors: `t` is a multiplier, `a x = a (t x − g)`. -/
+theorem exists_multiplier_of_partial {a : G → ℤ} {n μ : ℤ}
+    (ha : ∀ g, ∑ h, a h * a (h + g) = (if g = 0 then n else 0) + μ) (hn0 : n ≠ 0)
+    (hcop : IsCoprime (Fintype.card G : ℤ) n) {n₁ m : ℤ} (hnm : n = n₁ * m) (hn₁ : 0 < n₁)
+    {c : ℕ} (hb : ∀ x, |a x| ≤ c) {s : ℤ} (hs : ∑ x, a x = s) {L : ℤ}
+    (hL : (c : ℤ) * c * Fintype.card G - 2 * c * s + μ < n₁ * (L + 1))
+    (hpt : PointMass G m L) {t : ℕ} (htv : Nat.Coprime t (Fintype.card G))
+    (ht : ∀ p : ℕ, p.Prime → (p : ℤ) ∣ n₁ → ∃ f : ℕ, ∀ x : G, t • x = p ^ f • x) :
+    ∃ g : G, ∀ x, a x = a (t • x - g) := by
+===== not_hasSDS_of_mfRow
+lean/SignedDifferenceSets/MultiplierPartial.lean:613
+there finds nothing. -/
+theorem not_hasSDS_of_mfRow {ms ds es : List ℕ} {c c₂ k : ℕ} {lam : ℤ} {n₁ L t t' : ℕ}
+    {s : ℤ} (h : MFRow ms ds es c c₂ k lam n₁ L t t' s)
+    (hp : pointSearch ds t' L (mfM k lam n₁) = true)
+    (hs : cosetSearch es c₂ k lam t s = true) (inst : Fintype (Grp ms)) :
+    ¬ @HasSDS (Grp ms) _ inst k lam := by
+===== MFG.not_hasSDS_of_mfgOrbitRow
+lean/SignedDifferenceSets/MultiplierPartialG.lean:124
+/-- An `MFGOrbitRow` has no SDS: MF's translate is fixed by `t`, and the exhaust finds none. -/
+theorem not_hasSDS_of_mfgOrbitRow {ms : List ℕ} {k : ℕ} {lam : ℤ} {n₁ L t' t : ℕ} {s : ℤ}
+    (h : MFGOrbitRow ms k lam n₁ L t' t s) (inst : Fintype (Grp ms)) :
+    ¬ @HasSDS (Grp ms) _ inst k lam := by
+===== SetRows.N31752.isSDS
+NOT FOUND
+===== Multipliers.N31752.not_isMultiplier_two
+lean/SignedDifferenceSets/Multipliers/N31752.lean:20
+theorem not_isMultiplier_two : ¬ IsMultiplier sds 2 :=
+===== Multipliers.N31752.not_exists_neg_two
+lean/SignedDifferenceSets/Multipliers/N31752.lean:24
+theorem not_exists_neg_two : ¬ ∃ g : ZMod 7 × ZMod 49, ∀ x, sds x = -sds (2 • x - g) :=
+===== Multipliers.CW91.isSDS
+lean/SignedDifferenceSets/Multipliers/CW91.lean:40
+theorem isSDS : IsSDS 36 0 sds := isSDS_of_checkSet (by decide +kernel)
+===== Multipliers.CW91.not_isMultiplier_two
+lean/SignedDifferenceSets/Multipliers/CW91.lean:53
+theorem not_isMultiplier_two : ¬ IsMultiplier sds 2 :=
+===== Multipliers.CW91.not_exists_neg_two
+lean/SignedDifferenceSets/Multipliers/CW91.lean:57
+theorem not_exists_neg_two : ¬ ∃ g : ZMod 7 × ZMod 13, ∀ x, sds x = -sds (2 • x - g) :=
+===== Multipliers.CW91.not_isMultiplier_three
+lean/SignedDifferenceSets/Multipliers/CW91.lean:61
+theorem not_isMultiplier_three : ¬ IsMultiplier sds 3 :=
+===== Multipliers.CW91.not_exists_neg_three
+lean/SignedDifferenceSets/Multipliers/CW91.lean:65
+theorem not_exists_neg_three : ¬ ∃ g : ZMod 7 × ZMod 13, ∀ x, sds x = -sds (3 • x - g) :=
+===== SetRows.N21455.isSDS
+NOT FOUND
+===== Multipliers.N21455.not_isMultiplier_seven
+lean/SignedDifferenceSets/Multipliers/N21455.lean:28
+theorem not_isMultiplier_seven : ¬ IsMultiplier sds 7 :=
+===== Multipliers.N21455.not_exists_neg_seven
+lean/SignedDifferenceSets/Multipliers/N21455.lean:32
+theorem not_exists_neg_seven : ¬ ∃ g : ZMod 285, ∀ x, sds x = -sds (7 • x - g) :=
+===== Answer.N11602.isSDS
+lean/SignedDifferenceSets/Answer/N11602.lean:53
+theorem isSDS : IsSDS 112 12 sds := by
+===== Multipliers.N11602.not_isMultiplier_two
+lean/SignedDifferenceSets/Multipliers/N11602.lean:20
+theorem not_isMultiplier_two : ¬ IsMultiplier sds 2 :=
+===== Multipliers.N11602.not_exists_neg_two
+lean/SignedDifferenceSets/Multipliers/N11602.lean:24
+theorem not_exists_neg_two : ¬ ∃ g : ZMod 217, ∀ x, sds x = -sds (2 • x - g) :=
+===== Multipliers.N11602.isMultiplier_five
+lean/SignedDifferenceSets/Multipliers/N11602.lean:29
+/-- Control: `5` is a multiplier, `D x = D (5x)`. -/
+theorem isMultiplier_five : IsMultiplier sds 5 :=
+===== Multipliers.N21455.not_isMultiplier_two
+lean/SignedDifferenceSets/Multipliers/N21455.lean:20
+theorem not_isMultiplier_two : ¬ IsMultiplier sds 2 :=
+===== Multipliers.N21455.not_exists_neg_two
+lean/SignedDifferenceSets/Multipliers/N21455.lean:24
+theorem not_exists_neg_two : ¬ ∃ g : ZMod 285, ∀ x, sds x = -sds (2 • x - g) :=
+===== Multipliers.Johnsen.N170.counterexample
+lean/SignedDifferenceSets/Multipliers/Johnsen.lean:77
+/-- O22: an SDS with `−1` a multiplier for which Thm 3.4 and Thm 3.5 fail. -/
+theorem counterexample : IsSDS 11 2 sds ∧ (∃ g, ∀ x, sds x = sds (-x - g)) ∧
+    ¬ 3 ∣ Nat.gcd (Fintype.card (ZMod 6 × ZMod 6)) (Nat.gcd 11 2) ∧
+    twoTorsionCard (ZMod 6 × ZMod 6) * 2 < 11 + 2 :=
+===== Multipliers.Johnsen.N170.hypotheses
+lean/SignedDifferenceSets/Multipliers/Johnsen.lean:59
+/-- Johnsen's hypotheses and parity conditions hold: `0 < λ < k < v − 1`, `v`, `λ` even. -/
+theorem hypotheses : 0 < 2 ∧ 2 < 11 ∧ 11 < Fintype.card (ZMod 6 × ZMod 6) - 1 ∧
+    2 ∣ Fintype.card (ZMod 6 × ZMod 6) ∧ 2 ∣ 2 := by
+===== Multipliers.Johnsen.N672.counterexample
+lean/SignedDifferenceSets/Multipliers/Johnsen.lean:122
+/-- O26: an SDS with `−1` a multiplier for which Thm 3.4 fails and Thm 3.5 holds. -/
+theorem counterexample : IsSDS 22 6 sds ∧ (∃ g, ∀ x, sds x = sds (-x - g)) ∧
+    ¬ 4 ∣ Nat.gcd (Fintype.card (ZMod 2 × ZMod 2 × ZMod 4 × ZMod 4)) (Nat.gcd 22 6) ∧
+    22 + 6 ≤ twoTorsionCard (ZMod 2 × ZMod 2 × ZMod 4 × ZMod 4) * 6 :=
+===== Multipliers.Johnsen.N672.hypotheses
+lean/SignedDifferenceSets/Multipliers/Johnsen.lean:104
+/-- Johnsen's hypotheses and parity conditions hold: `0 < λ < k < v − 1`, `v`, `λ` even. -/
+theorem hypotheses : 0 < 6 ∧ 6 < 22 ∧ 22 < Fintype.card (ZMod 2 × ZMod 2 × ZMod 4 × ZMod 4) - 1 ∧
+    2 ∣ Fintype.card (ZMod 2 × ZMod 2 × ZMod 4 × ZMod 4) ∧ 2 ∣ 6 := by
+===== IsSDS.dvd_card_mul_sub_sum
+NOT FOUND
+===== IsSDS.dvd_card_and_dvd_sum
+NOT FOUND
+===== General.pointmass
+lean/SignedDifferenceSets/General/PointMass.lean:151
+fixed by `x ↦ t x`. -/
+theorem pointmass (hD : IsSDS k lam D) {n₁ m : ℤ} (hnm : (k : ℤ) - lam = n₁ * m) {t : ℕ}
+    (htv : Nat.Coprime t (Fintype.card G))
+    (hW : ∀ g, n₁ ∣ ∑ x, (D x : ℤ) * D (t • x - g) - lam)
+    (hL : (Fintype.card G : ℤ) - 2 * ∑ x, (D x : ℤ) + lam < n₁) :
+    (∃ g : G, (∃ x₀ : G, g = t • x₀ - x₀) ∧ ∀ x, D x = D (t • x - g)) ∧
+      ∃ c : G, ∀ x, D (t • x + c) = D (x + c) := by
+===== General.exists_multiplier_of_dvd_W
+lean/SignedDifferenceSets/General/PointMass.lean:27
+/-- The positivity step: `n₁ ∣ W` and `v − 2s + μ < n₁` give `a x = a (t x − g)`. -/
+theorem exists_multiplier_of_dvd_W {a : G → ℤ} {n μ : ℤ}
+    (ha : ∀ g, ∑ h, a h * a (h + g) = (if g = 0 then n else 0) + μ) (hn0 : n ≠ 0)
+    {n₁ m : ℤ} (hnm : n = n₁ * m) (hn₁ : 0 < n₁) (hm : 0 < m)
+    (hb : ∀ x, |a x| ≤ 1) {s : ℤ} (hs : ∑ x, a x = s)
+    (hL : (Fintype.card G : ℤ) - 2 * s + μ < n₁) {t : ℕ} (htv : Nat.Coprime t (Fintype.card G))
+    (hW : ∀ g, n₁ ∣ ∑ x, a x * a (t • x - g) - μ) :
+    ∃ g : G, ∀ x, a x = a (t • x - g) := by
+===== FixedFibre.G2Cert.not_hasSDS
+lean/SignedDifferenceSets/FixedFibre.lean:300
+check rules that out. -/
+theorem G2Cert.not_hasSDS {C : G2Cert} (h : C.Ok) (inst : Fintype (Grp C.ms)) :
+    ¬ @HasSDS (Grp C.ms) _ inst C.k C.lam := by
+===== RM.not_hasSDS_of_rmRow
+lean/SignedDifferenceSets/MultiplierRam.lean:796
+/-- An `RMRow` has no SDS. -/
+theorem not_hasSDS_of_rmRow {ms : List ℕ} {k : ℕ} {lam : ℤ} {q E n' v' f q₂ E₂ f₂ m t : ℕ}
+    {s : ℤ} {ord : List ℕ} (h : RMRow ms k lam q E n' v' f q₂ E₂ f₂ m t s ord)
+    (inst : Fintype (Grp ms)) : ¬ @HasSDS (Grp ms) _ inst k lam :=
+===== General.exists_fixed_of_defect
+lean/SignedDifferenceSets/General/Defect.lean:29
+`g ∈ (t − 1) G`) and a translate of `D` is fixed by `x ↦ t x`. -/
+theorem exists_fixed_of_defect (hD : IsSDS k lam D) {n₁ m : ℤ} (hnm : (k : ℤ) - lam = n₁ * m)
+    (hn₁ : 0 < n₁) (hm : 0 < m) (hcop : IsCoprime (Fintype.card G : ℤ) n₁) {t : ℕ}
+    (htv : Nat.Coprime t (Fintype.card G))
+    (ht : ∀ p : ℕ, p.Prime → (p : ℤ) ∣ n₁ → ∃ f : ℕ, ∀ x : G, t • x = p ^ f • x)
+    (hL : (Fintype.card G : ℤ) - 2 * |∑ x, (D x : ℤ)| + lam < n₁) :
+    (∃ g : G, (∃ x₀ : G, g = t • x₀ - x₀) ∧ ∀ x, D x = D (t • x - g)) ∧
+      ∃ c : G, ∀ x, D (t • x + c) = D (x + c) := by
+===== IsSDS.exists_fixed_of_defect
+lean/SignedDifferenceSets/MultiplierDefect.lean:252
+for every `t` prime to `|G|` that is a power of each prime of `n₁` on `G`. -/
+theorem IsSDS.exists_fixed_of_defect (hD : IsSDS k lam D) {n₁ m : ℤ}
+    (hnm : (k : ℤ) - lam = n₁ * m) (hn₁ : 0 < n₁) (hm : 0 < m)
+    (hcop : IsCoprime (Fintype.card G : ℤ) n₁) {s : ℤ}
+    (hss : s * s = k + lam * ((Fintype.card G : ℤ) - 1))
+    (hL : (Fintype.card G : ℤ) - 2 * s + lam < n₁) {t : ℕ} (htv : Nat.Coprime t (Fintype.card G))
+    (ht : ∀ p : ℕ, p.Prime → (p : ℤ) ∣ n₁ → ∃ f : ℕ, ∀ x : G, t • x = p ^ f • x) :
+    ∃ D' : G → SignType, IsSDS k lam D' ∧ ∀ x, D' (t • x) = D' x := by
+===== General.exists_fixed_of_ramified_one
+lean/SignedDifferenceSets/General/RamifiedOne.lean:26
+`D` is fixed by `x ↦ t x`. -/
+theorem exists_fixed_of_ramified_one (hD : IsSDS k lam D) {q E f t v' : ℕ} (hq : q.Prime)
+    {n' : ℤ} (hn : (k : ℤ) - lam = (q : ℤ) ^ E * n') (hn' : ¬ (q : ℤ) ∣ n')
+    (hv : Fintype.card G = q * v') (hqv : ¬ q ∣ v') (htv : Nat.Coprime t (Fintype.card G))
+    (htf : t % v' = q ^ f % v')
+    (hL : (Fintype.card G : ℤ) - 2 * ∑ x, (D x : ℤ) + lam < (q : ℤ) ^ (E - 1)) :
+    (∃ g : G, (∃ x₀ : G, g = t • x₀ - x₀) ∧ ∀ x, D x = D (t • x - g)) ∧
+      ∃ c : G, ∀ x, D (t • x + c) = D (x + c) := by
+===== RM.pow_dvd_cross_ram
+lean/SignedDifferenceSets/MultiplierRam.lean:347
+/-- RM-div at one prime `q ∥ |G|`: `n = q^E n'`, `q ∤ n'`, `t ≡ q^f (mod v')` with
+`|G| = q v'`: `q^(E−1) ∣ W(g)` for `W = a^(t) a^(−1) − μ`. -/
+theorem pow_dvd_cross_ram {a : G → ℤ} {n μ : ℤ}
+    (ha : ∀ g, ∑ h, a h * a (h + g) = (if g = 0 then n else 0) + μ) {q E f t v' : ℕ}
+    (hq : q.Prime) {n' : ℤ} (hn : n = (q : ℤ) ^ E * n') (hn' : ¬ (q : ℤ) ∣ n')
+    (hv : Fintype.card G = q * v') (hqv : ¬ q ∣ v') (htv : Nat.Coprime t (Fintype.card G))
+    (htf : t % v' = q ^ f % v') (σ : G ≃+ G) (hσ : ∀ x, σ x = t • x) (g : G) :
+    (q : ℤ) ^ (E - 1) ∣ ∑ h, a (σ.symm (h + g)) * a h - μ := by
+===== General.pow_mul_pow_dvd_cross_ram
+lean/SignedDifferenceSets/General/RamifiedTwo.lean:40
+/-- Remark ramified, the divisibility: `q^(E−1) r^e ∣ W(g)` for a second prime `r ∤ |G|` with
+`r^e ∣ n'` and `t ≡ r^f' (mod exp G)`. -/
+theorem pow_mul_pow_dvd_cross_ram {a : G → ℤ} {n μ : ℤ}
+    (ha : ∀ g, ∑ h, a h * a (h + g) = (if g = 0 then n else 0) + μ) {q E f t v' r e f' : ℕ}
+    (hq : q.Prime) {n' : ℤ} (hn : n = (q : ℤ) ^ E * n') (hn' : ¬ (q : ℤ) ∣ n')
+    (hv : Fintype.card G = q * v') (hqv : ¬ q ∣ v') (htv : Nat.Coprime t (Fintype.card G))
+    (htf : t % v' = q ^ f % v') (hr : r.Prime) (hrv : ¬ r ∣ Fintype.card G)
+    (hre : (r : ℤ) ^ e ∣ n') (htr : t ≡ r ^ f' [MOD AddMonoid.exponent G]) (g : G) :
+    (q : ℤ) ^ (E - 1) * (r : ℤ) ^ e ∣ ∑ x, a x * a (t • x - g) - μ := by
+===== General.exists_fixed_of_ramified
+lean/SignedDifferenceSets/General/RamifiedTwo.lean:68
+`x ↦ t x`. -/
+theorem exists_fixed_of_ramified (hD : IsSDS k lam D) {q E f t v' r e f' : ℕ}
+    (hq : q.Prime) {n' : ℤ} (hn : (k : ℤ) - lam = (q : ℤ) ^ E * n') (hn' : ¬ (q : ℤ) ∣ n')
+    (hv : Fintype.card G = q * v') (hqv : ¬ q ∣ v') (htv : Nat.Coprime t (Fintype.card G))
+    (htf : t % v' = q ^ f % v') (hr : r.Prime) (hrv : ¬ r ∣ Fintype.card G)
+    (hre : (r : ℤ) ^ e ∣ n') (htr : t ≡ r ^ f' [MOD AddMonoid.exponent G])
+    (hL : (Fintype.card G : ℤ) + lam - 2 * |∑ x, (D x : ℤ)| < (q : ℤ) ^ (E - 1) * (r : ℤ) ^ e) :
+    (∃ g : G, (∃ x₀ : G, g = t • x₀ - x₀) ∧ ∀ x, D x = D (t • x - g)) ∧
+      ∃ c : G, ∀ x, D (t • x + c) = D (x + c) := by
+===== JohnsonA.IsSDS.exists_fixed_of_johnsonM
+lean/SignedDifferenceSets/JohnsonA.lean:893
+translate of `D` is fixed by `x ↦ t x`. -/
+theorem IsSDS.exists_fixed_of_johnsonM (hD : IsSDS k lam D) {t : ℕ}
+    (htv : Nat.Coprime t (Fintype.card G))
+    (hM : beta (Fintype.card G) k lam (∑ x, (D x : ℤ)) <
+      johnsonM (Fintype.card G) (AddMonoid.exponent G) ((k : ℤ) - lam).toNat t) :
+    (∃ g : G, (∃ x₀ : G, g = t • x₀ - x₀) ∧ ∀ x, D x = D (t • x - g)) ∧
+      ∃ c : G, ∀ x, D (t • x + c) = D (x + c) := by
+===== JohnsonA.neg_beta_le
+lean/SignedDifferenceSets/JohnsonA.lean:58
+gives the bound `2|s| − v` of `G − D`. -/
+theorem neg_beta_le (D : G → SignType) {k : ℕ} {lam : ℤ}
+    (hk : ∑ x, |(D x : ℤ)| = k) {σ : G → G} (hσ : Function.Bijective σ) :
+    -beta (Fintype.card G) k lam (∑ x, (D x : ℤ)) ≤ ∑ x, (D x : ℤ) * D (σ x) - lam := by
+===== JohnsonA.johnsonM_dvd_W
+lean/SignedDifferenceSets/JohnsonA.lean:873
+/-- The divisibility step of Gordon and Schmidt: `M_t` divides every coefficient of
+`a^(t) a^(−1) − μ G`. -/
+theorem johnsonM_dvd_W {a : G → ℤ} {n : ℕ} {μ : ℤ}
+    (ha : ∀ g, ∑ h, a h * a (h + g) = (if g = 0 then (n : ℤ) else 0) + μ) (hn : n ≠ 0) {t : ℕ}
+    (htv : Nat.Coprime t (Fintype.card G)) (g : G) :
+    (johnsonM (Fintype.card G) (AddMonoid.exponent G) n t : ℤ) ∣
+      ∑ x, a x * a (t • x - g) - μ := by
+===== RuleQ.mul_le_unforced
+lean/SignedDifferenceSets/RuleQ.lean:122
+/-- Rule Q's plain bound: `m (m − 1) n ≤ #{x not forced} (m² − 1)` for odd `m`. -/
+theorem mul_le_unforced [Fintype G] [DecidableEq G] (hD : IsSDS k lam D) {g : G} {m : ℕ}
+    (hm : m • g = 0)
+    (hord : ∀ i, 0 < i → i < m → i • g ≠ 0) (hodd : Odd m) (us : List ℕ)
+    (hfix : ∀ u ∈ us, ∀ x, D (u • x) = D x) :
+    (m : ℤ) * ((m - 1) * ((k : ℤ) - lam)) ≤
+      ((univ.filter fun x : G => ¬ Forced us g m x).card : ℤ) * ((m : ℤ) * m - 1) := by
+===== RuleQ.not_hasSDS_of_qRow
+lean/SignedDifferenceSets/RuleQ.lean:248
+/-- Rule Q, L0: a row meeting `QRow` has no SDS. C9 gives a translate fixed by every
+`u ∈ us`, which breaks `mul_le_unforced`. -/
+theorem not_hasSDS_of_qRow {ms : List ℕ} {k : ℕ} {lam : ℤ} {us : List ℕ} {g m : ℕ}
+    (h : QRow ms k lam us g m) (inst : Fintype (Grp ms)) : ¬ @HasSDS (Grp ms) _ inst k lam := by
+===== IndexQ.two_mul_le_forced
+lean/SignedDifferenceSets/IndexQ.lean:49
+/-- The forced-zero bound: `2 n ≤ 4 · #{x : t x ≠ x + p₀ for every t ∈ T}`. -/
+theorem two_mul_le_forced [DecidableEq G] (hD : IsSDS k lam D) {p : G} (hp : p ≠ 0)
+    (ts : List ℕ) (hfix : ∀ t ∈ ts, ∀ x, D (t • x) = D x) :
+    2 * ((k : ℤ) - lam) ≤
+      4 * ((Finset.univ.filter fun x : G => ∀ t ∈ ts, t • x ≠ x + p).card : ℤ) := by
+===== IndexQ.two_mul_le_forced_minus
+lean/SignedDifferenceSets/IndexQSign.lean:32
+/-- The signed forced-zero bound: `2 n ≤ #{x free} + 3 (k − ∑ D)`. -/
+theorem two_mul_le_forced_minus [DecidableEq G] (hD : IsSDS k lam D) {p : G} (hp : p ≠ 0)
+    (ts : List ℕ) (hfix : ∀ t ∈ ts, ∀ x, D (t • x) = D x) :
+    2 * ((k : ℤ) - lam) ≤
+      ((Finset.univ.filter fun x : G => ∀ t ∈ ts, t • x ≠ x + p).card : ℤ) +
+        3 * ((k : ℤ) - ∑ x, (D x : ℤ)) := by
+===== IndexQ.not_hasSDS_of_forcedRow
+lean/SignedDifferenceSets/IndexQ.lean:171
+/-- A row meeting `ForcedRow` has no SDS: C9 gives a translate fixed by every `t ∈ ts`, which
+breaks the forced-zero bound. -/
+theorem not_hasSDS_of_forcedRow {ms : List ℕ} {k : ℕ} {lam : ℤ} {ts : List ℕ} {p : ℕ}
+    (h : ForcedRow ms k lam ts p) (inst : Fintype (Grp ms)) : ¬ @HasSDS (Grp ms) _ inst k lam := by
+===== IndexQ.not_hasSDS_of_forcedSignRow
+lean/SignedDifferenceSets/IndexQSign.lean:79
+/-- A row meeting `ForcedSignRow` has no SDS: C9's translate (negated if its sign sum is `−s`)
+breaks the signed forced-zero bound. -/
+theorem not_hasSDS_of_forcedSignRow {ms : List ℕ} {k : ℕ} {lam : ℤ} {ts : List ℕ} {p s : ℕ}
+    (h : ForcedSignRow ms k lam ts p s) (inst : Fintype (Grp ms)) :
+    ¬ @HasSDS (Grp ms) _ inst k lam := by
+===== IndexQSignRows.n63314_not_hasSDS
+NOT FOUND
+===== TomographyFlat.sum_contract_flat
+lean/SignedDifferenceSets/TomographyFlat.lean:126
+/-- The incidence identity: when at every `z` either all of `hs` or exactly `α < |hs|` vanish,
+`Σ_{h ∈ hs} Y_h(h q₀) = α Σ D + (|hs| − α) Z(q₀)`. -/
+theorem sum_contract_flat (φ : G →+ Q) (D : G → SignType) {hs : List (Q →+ ZMod p)} {α : ℕ}
+    (hα : α ≤ hs.length) (hinc : ∀ z : Q, hs.countP (fun h => h z = 0) = hs.length ∨
+      hs.countP (fun h => h z = 0) = α) (q₀ : Q) :
+    (hs.map fun h => contract (h.comp φ) D (h q₀)).sum =
+      α * ∑ x, (D x : ℤ) + ((hs.length - α : ℕ) : ℤ) *
+        ∑ x ∈ Finset.univ.filter (fun x => ∀ h ∈ hs, h (φ x - q₀) = 0), (D x : ℤ) := by
+===== Tomography.sum_contract_lines
+lean/SignedDifferenceSets/Tomography.lean:83
+/-- The lines' coset sums at `g` add up to `p D(g) + Σ D`. -/
+theorem sum_contract_lines (D : ZMod p × ZMod p → SignType) (g : ZMod p × ZMod p) :
+    ∑ j ∈ Finset.range (p + 1), contract (lineMap p j) D (lineMap p j g) =
+      p * (D g : ℤ) + ∑ y, (D y : ℤ) := by
+===== Tomography.not_hasSDS
+lean/SignedDifferenceSets/Tomography.lean:381
+choice from `W`. -/
+theorem not_hasSDS (p : ℕ) [Fact p.Prime] {k : ℕ} {lam s : ℤ}
+    (hs : s * s = k + lam * ((p : ℤ) * p - 1)) (hsp : (s : ZMod p) ≠ 0)
+    {V0 W : List (List ℤ)} {ws : List (List (List ℤ))} {R : List (List Row)}
+    (hV : inSearch (Indexed.size (ZMod p)) (Indexed.addIdx (ZMod p)) p
+      (k + lam * ((p : ℤ) - 1)) (lam * p) k s V0 = true)
+    (hW : rotOK p V0 W = true) (hc : certOK p ws = true) (hR : certRows p s ws = R)
+    (h : tomoGo p s W R [] = true) : ¬ HasSDS (ZMod p × ZMod p) k lam :=
+===== Tomography.not_hasSDS_prime
+lean/SignedDifferenceSets/TomographyOrbit.lean:231
+`tomoGo` with the certificate `ws` finds no choice from `W`. -/
+theorem not_hasSDS_prime (p : ℕ) [Fact p.Prime] {k : ℕ} {lam s : ℤ} (n : ℕ) (hn : n.Prime)
+    (hk : (k : ℤ) - lam = n) (hn0 : (n : ZMod p) ≠ 0) (hn1 : (n : ZMod p) ≠ 1)
+    (hs : s * s = k + lam * ((p : ℤ) * p - 1)) (hsp : (s : ZMod p) ≠ 0)
+    {fr ex : List ℕ} (hfr : frOK p n fr ex = true)
+    {W : List (List ℤ)} {ws : List (List (List ℤ))} {R : List (List Row)}
+    (hV : fixSearch (Indexed.size (ZMod p)) (Indexed.addIdx (ZMod p)) p
+      (k + lam * ((p : ℤ) - 1)) (lam * p) k s fr W = true)
+    (hc : certOK p ws = true) (hR : certRows p s ws = R) (h : tomoGo p s W R [] = true) :
+    ¬ HasSDS (ZMod p × ZMod p) k lam :=
+===== Tomography.not_hasSDS_grp
+lean/SignedDifferenceSets/TomographyQuot.lean:449
+/-- `not_hasSDS_quot` on the table's group `Grp ms`, with `φ` given by the forms `A` (onto by the
+preimages `P`) and the multiplier `t = 1` or C10' data. -/
+theorem not_hasSDS_grp {ms : List ℕ} (p : ℕ) [hp : Fact p.Prime] {A P : List (List ℕ)}
+    (hmap : MapOk ms [p, p] A) (hsurj : SurjCert ms [p, p] A P) (inst : Fintype (Grp ms))
+    {c k : ℕ} {lam s : ℤ} (hcard : ms.prod = c * (p * p))
+    (hs : s * s = k + lam * ((c : ℤ) * p * p - 1)) (hsp : (s : ZMod p) ≠ 0) {t : ℕ}
+    (hmult : t = 1 ∨ ∃ (n : ℕ) (fs : List (ℕ × ℕ × ℕ)), (k : ℤ) - lam = n ∧ MultOK p t n fs)
+    {W : List (List ℤ)}
+    (hW : ∀ b : ZMod p → ℤ, Demands (c * p) k lam b → ∑ h, b h = s →
+      ∑ x, ((b x : ℤ) : ZMod p) * x = 0 → (∀ h, b ((t : ZMod p) * h) = b h) → vecOf p b ∈ W)
+    (hC : ∀ ys : List (List ℤ), ys.length = p + 1 → (∀ y ∈ ys, y ∈ W) →
+      leafQ p s c ys = true → False) :
+    ¬ @HasSDS (Grp ms) _ inst k lam := by
+===== Tomography.not_hasSDS_grp_nc
+lean/SignedDifferenceSets/TomographyQuotNC.lean:95
+/-- `not_hasSDS_quot_nc` on the table's group `Grp ms`, with `φ` given by the forms `A` (onto by
+the preimages `P`). -/
+theorem not_hasSDS_grp_nc {ms : List ℕ} (p : ℕ) [Fact p.Prime] {A P : List (List ℕ)}
+    (hmap : MapOk ms [p, p] A) (hsurj : SurjCert ms [p, p] A P) (inst : Fintype (Grp ms))
+    {c k : ℕ} {lam s : ℤ} (hcard : ms.prod = c * (p * p))
+    (hs : s * s = k + lam * ((c : ℤ) * p * p - 1)) {W : List (List ℤ)}
+    (hW : ∀ b : ZMod p → ℤ, Demands (c * p) k lam b → ∑ h, b h = s → vecOf p b ∈ W)
+    (hC : ∀ ys : List (List ℤ), ys.length = p + 1 → (∀ y ∈ ys, y ∈ W) →
+      leafQ p s c ys = true → False) :
+    ¬ @HasSDS (Grp ms) _ inst k lam := by
+===== TomographyFlat.not_hasSDS_flat
+lean/SignedDifferenceSets/TomographyFlat.lean:952
+`boundsOK`, and `flatKill` passes. -/
+theorem not_hasSDS_flat {ms : List ℕ} (hds : ∀ d ∈ ds, d = p) {A P : List (List ℕ)}
+    (hmap : MapOk ms ds A) (hsurj : SurjCert ms ds A P) (inst : Fintype (Grp ms))
+    {c C k : ℕ} {lam s : ℤ} (hc : ms.prod = c * ds.prod) (hC : ms.prod = C * p)
+    (hs : s * s = k + lam * ((ms.prod : ℤ) - 1)) (hsp : (s : ZMod p) ≠ 0) {W : List (List ℤ)}
+    (hW : ∀ b : ZMod p → ℤ, Demands C k lam b → ∑ h, b h = s →
+      ∑ x, ((b x : ℤ) : ZMod p) * x = 0 → vecOf p b ∈ W)
+    {fs : List (List ℕ)} {flats : List Flat} {cps : List (ℕ × List ℕ)}
+    {cs : List (ℤ × ℤ × ℤ)} {lv : List Level} {L H : List ℤ} {m : ℕ}
+    (hcert : certOK p ds s c fs flats cps cs lv L H m = true)
+    (hb : boundsOK W W 0 lv L H = true) (hkill : flatKill k m cs W W 0 L H lv = true) :
+    ¬ @HasSDS (Grp ms) _ inst k lam := by
+===== TomographyFlat.not_hasSDS_flat_nc
+lean/SignedDifferenceSets/TomographyFlat.lean:1007
+and `flatKill` there is no SDS. -/
+theorem not_hasSDS_flat_nc {ms : List ℕ} (hds : ∀ d ∈ ds, d = p) {A P : List (List ℕ)}
+    (hmap : MapOk ms ds A) (hsurj : SurjCert ms ds A P) (inst : Fintype (Grp ms))
+    {c C k : ℕ} {lam s : ℤ} (hc : ms.prod = c * ds.prod) (hC : ms.prod = C * p)
+    (hs : s * s = k + lam * ((ms.prod : ℤ) - 1)) {U W : List (List ℤ)}
+    (hU : ∀ b : ZMod p → ℤ, Demands C k lam b → ∑ h, b h = s → (∀ h, |b h| ≤ |b 0|) →
+      vecOf p b ∈ U)
+    (hW : ∀ b : ZMod p → ℤ, Demands C k lam b → ∑ h, b h = s → vecOf p b ∈ W)
+    {fs : List (List ℕ)} {flats : List Flat} {cps : List (ℕ × List ℕ)}
+    {cs : List (ℤ × ℤ × ℤ)} {lv : List Level} {L H : List ℤ} {m r : ℕ} (hr : r ≤ ds.length)
+    (hunit : ∀ j < r, fs.getD j [] = unitL j)
+    (hcert : certOK p ds s c fs flats cps cs lv L H m = true)
+    (hb : boundsOK U W r lv L H = true) (hkill : flatKill k m cs U W r L H lv = true) :
+    ¬ @HasSDS (Grp ms) _ inst k lam := by
+===== Tomography.not_hasSDS_sq
+lean/SignedDifferenceSets/TomographySquare.lean:255
+/-- No SDS on `G` when `φ : G → ZMod p × ZMod p` is onto with fibres of `c`, `k − λ = p²`,
+`s = p q` (`s² = k + λ (v − 1)`), `c p < q + p − 1` and `p ∤ q + 1`. -/
+theorem not_hasSDS_sq (p : ℕ) [hp : Fact p.Prime] {c k : ℕ} {lam s q : ℤ}
+    (φ : G →+ ZMod p × ZMod p) (hφ : Function.Surjective φ)
+    (hcard : Fintype.card G = c * (p * p)) (hs : s * s = k + lam * ((c : ℤ) * p * p - 1))
+    (hn : (k : ℤ) - lam = p ^ 2) (hq : s = p * q) (hbox : (c : ℤ) * p < q + p - 1)
+    (hq1 : ¬ (p : ℤ) ∣ q + 1) : ¬ HasSDS G k lam := by
+===== Tomography.not_hasSDS_grp_sq
+lean/SignedDifferenceSets/TomographySquare.lean:318
+/-- `not_hasSDS_sq` on the table's group `Grp ms`, with `φ` given by the forms `A` (onto by the
+preimages `P`). -/
+theorem not_hasSDS_grp_sq {ms : List ℕ} (p : ℕ) [Fact p.Prime] {A P : List (List ℕ)}
+    (hmap : MapOk ms [p, p] A) (hsurj : SurjCert ms [p, p] A P) (inst : Fintype (Grp ms))
+    {c k : ℕ} {lam s q : ℤ} (hcard : ms.prod = c * (p * p))
+    (hs : s * s = k + lam * ((c : ℤ) * p * p - 1)) (hn : (k : ℤ) - lam = p ^ 2)
+    (hq : s = p * q) (hbox : (c : ℤ) * p < q + p - 1) (hq1 : ¬ (p : ℤ) ∣ q + 1) :
+    ¬ @HasSDS (Grp ms) _ inst k lam := by
+===== TomographySquareRows.N5091.not_hasSDS
+lean/SignedDifferenceSets/TomographySquareRows/N5091.lean:25
+/-- N5091: `ZMod 7 × ZMod 21` has no signed difference set
+with parameters (147, 134, 85). -/
+theorem not_hasSDS : ¬ HasSDS (ZMod 7 × ZMod 21) 134 85 :=
+===== General.IsSDS.k_eq_of_lineBlocks
+lean/SignedDifferenceSets/General/LineBlocks.lean:31
+/-- Thm. lineblocks (C64), "Moreover": with `|V| ≥ 2` the fibre sums are
+`Σ_(ρ x = y) D x = p (b + ε [y = y₀])` (`ε = ±1`) and `k = p² + |V| b² + 2 ε b`. -/
+theorem IsSDS.k_eq_of_lineBlocks {p k i : ℕ} {lam : ℤ} [hp : Fact p.Prime] (hodd : p % 2 = 1)
+    {D : G → SignType} (hD : IsSDS k lam D) (hn : (k : ℤ) - lam = (p : ℤ) ^ 2)
+    (hi : 0 < i) (hc : ∀ x : V, p ^ i • x = -x) (cls : Fin (p + 1) → Cls G V p)
+    (hr : ∀ j, (cls j).r = 1) (hψ : ∀ j, Function.Surjective (cls j).ψ)
+    (ρ : G →+ V) (hρ : ∀ j y, ((cls j).ψ y).2 = ρ y) (hρs : Function.Surjective ρ)
+    (hId : ∀ y, ρ y = 0 → bracket cls y = ((p : ℤ) * p) * if y = 0 then 1 else 0)
+    (hcard : Fintype.card G = p * p * Fintype.card V) (hV : 2 ≤ Fintype.card V) :
+    ∃ b ε : ℤ, ∃ y₀ : V, (ε = 1 ∨ ε = -1) ∧
+      (∀ y, contract ρ D y = p * (b + if y = y₀ then ε else 0)) ∧
+      (k : ℤ) = p ^ 2 + Fintype.card V * b ^ 2 + 2 * ε * b := by
+===== LineBlocks.IsSDS.fibreTypes
+lean/SignedDifferenceSets/LineBlocks.lean:195
+/-- The fibre types of an SDS under S8's hypotheses (`r = 1` classes, bracket `q² [y = 0]`). -/
+theorem IsSDS.fibreTypes {q k i : ℕ} {lam : ℤ} [hq : Fact q.Prime] (hodd : q % 2 = 1)
+    {D : G → SignType} (hD : IsSDS k lam D) (hn : (k : ℤ) - lam = (q : ℤ) ^ (2 * 1))
+    (hi : 0 < i) (hc : ∀ x : V, q ^ i • x = -x) (cls : Fin (q + 1) → Cls G V q)
+    (hr : ∀ j, (cls j).r = 1) (hcert : CycloFacts q 1) (hψ : ∀ j, Function.Surjective (cls j).ψ)
+    (ρ : G →+ V) (hρ : ∀ j y, ((cls j).ψ y).2 = ρ y) (hρs : Function.Surjective ρ)
+    (hId : ∀ y, ρ y = 0 → bracket cls y = ((q : ℤ) * q) * if y = 0 then 1 else 0)
+    (hcard : Fintype.card G = q * q * Fintype.card V) :
+    ∃ Δ : V → ℤ, ∃ a b : V → ℕ, (∀ c, TypeOk q (Δ c) (a c) (b c)) ∧
+      ∑ c, (a c + b c) = q + 1 ∧ (k : ℤ) = ∑ c, kOf q (Δ c) (a c + b c) ∧
+      ∀ c, contract ρ D c = q * Δ c := by
+===== LineBlocks.not_hasSDS_data
+lean/SignedDifferenceSets/LineBlocks.lean:617
+/-- S8 on a row given as data (`FibreData`): the `q + 1` classes with `r = 1`, `ρ`, the
+bracket `q² [y = 0]` on `ker ρ`, and the row check. -/
+theorem not_hasSDS_data {k : ℕ} {lam : ℤ} {q i c : ℕ} [hq : Fact q.Prime] (hodd : q % 2 = 1)
+    (data : Fin (q + 1) → ClsData) (vA Pρ : List (List ℕ)) (hρ : MapOk ms (v :: vs) vA)
+    (hρs : SurjCert ms (v :: vs) vA Pρ) (hok : ∀ j, (data j).Ok ms v vs vA q)
+    (hr : ∀ j, (data j).r = 1) (hn : (k : ℤ) - lam = (q : ℤ) ^ (2 * 1)) (hi : 0 < i)
+    (hc : ∀ x : Grp (v :: vs), q ^ i • x = -x)
+    (hId : ∀ y, linMap ms (v :: vs) vA hρ y = 0 →
+      bracket (fun j => (data j).toCls (hok j)) y = ((q : ℤ) * q) * if y = 0 then 1 else 0)
+    (hcV : Fintype.card (Grp (v :: vs)) = c) (hcard : Fintype.card (Grp ms) = q * q * c)
+    (hcop : IsCoprime (c : ℤ) q) (hV : 2 ≤ c) (hex : excluded q c k = true) :
+    ¬ HasSDS (Grp ms) k lam := by
+===== IsSDS.exists_channel_twist
+lean/SignedDifferenceSets/ChannelMultiplierPow.lean:682
+`s`-periodic: its channel `X ∈ ℤ[ζ_q][ZMod w]` has `X^(T) = ± ζ_q^e [g] X`. -/
+theorem IsSDS.exists_channel_twist (hD : IsSDS k lam D) {p b w c m s : ℕ} [Fact p.Prime]
+    [NeZero m] (hm : m = p * s) (hs : s = p ^ b * w) (φ : G →+ ZMod m)
+    (hφ : Function.Surjective φ) (hcard : Fintype.card G = c * m) (hn : 0 < (k : ℤ) - lam)
+    (hnw : Nat.Coprime ((k : ℤ) - lam).toNat w) (T : (ZMod m)ˣ)
+    (hq : ∀ q : ℕ, q.Prime → (q : ℤ) ∣ (k : ℤ) - lam →
+      ∃ a e : ℕ, q ^ a ∣ m ∧ (T : ZMod m).val ≡ q ^ e [MOD m / q ^ a]) :
+    ∃ (k' : ZMod m) (ε : ℤ), (ε = 1 ∨ ε = -1) ∧ ∃ C : ZMod m → ℤ, (∀ x, C (x + s) = C x) ∧
+      ∀ x, contract φ D (T * x) = ε * contract φ D (x - k') + C x := by
+===== IsSDS.exists_channel_shift
+lean/SignedDifferenceSets/ChannelMultiplier.lean:887
+`r`-periodic: the channel `X = ∑ F(j, ·) ζ^j ∈ ℤ[ζ_p][ZMod r]` has `X^(T) = [g] X`. -/
+theorem IsSDS.exists_channel_shift (hD : IsSDS k lam D) {p r c m : ℕ} [Fact p.Prime] [NeZero m]
+    (hm : m = p * r) (hr : r.Prime) (hpr : p ≠ r) (φ : G →+ ZMod m) (hφ : Function.Surjective φ)
+    (hcard : Fintype.card G = c * m) (hn : 0 < (k : ℤ) - lam) (hnr : ¬ (r : ℤ) ∣ (k : ℤ) - lam)
+    (T : (ZMod m)ˣ) (hT : (r : ZMod m) * T = r)
+    (hq : ∀ q : ℕ, q.Prime → (q : ℤ) ∣ (k : ℤ) - lam →
+      ∃ a e : ℕ, q ^ a ∣ m ∧ (T : ZMod m).val ≡ q ^ e [MOD m / q ^ a]) :
+    ∃ g : ZMod m, (r : ZMod m) * g = 0 ∧ ∃ C : ZMod m → ℤ, (∀ x, C (x + r) = C x) ∧
+      ∀ x, contract φ D (T * x) = contract φ D (x - g) + C x := by
+===== not_hasSDS_of_twistRow
+lean/SignedDifferenceSets/Channel.lean:148
+and sum `s = √n`, and the coset search with these parameters is empty. -/
+theorem not_hasSDS_of_twistRow {ms ds as us : List ℕ} {c k n t : ℕ} {lam : ℤ} {s : ℤ}
+    (hdv : Dvds ds ms) (hF : FormOk 2 as ms) (hu : quot ms ds hdv (Grp.ofList ms us) = 0)
+    (hεu : form 2 as ms hF (Grp.ofList ms us) = 1) (hn : (n : ℤ) = k - lam) (hlam : 0 ≤ lam)
+    (h : CosetRow ms ds c n 0 t s) (hs : cosetSearch ds c n 0 t s = true)
+    (inst : Fintype (Grp ms)) : ¬ @HasSDS (Grp ms) _ inst k lam := by
+===== IsSDS.shiftProfile
+lean/SignedDifferenceSets/ChannelMultiplier.lean:914
+/-- The row form: under `IsSDS.exists_channel_shift`'s hypotheses the contraction has the
+decidable `ShiftProfile`. -/
+theorem IsSDS.shiftProfile (hD : IsSDS k lam D) {p r c m : ℕ} [Fact p.Prime] [NeZero m]
+    (hm : m = p * r) (hr : r.Prime) (hpr : p ≠ r) (φ : G →+ ZMod m) (hφ : Function.Surjective φ)
+    (hcard : Fintype.card G = c * m) (hn : 0 < (k : ℤ) - lam) (hnr : ¬ (r : ℤ) ∣ (k : ℤ) - lam)
+    (T : (ZMod m)ˣ) (hT : (r : ZMod m) * T = r)
+    (hq : ∀ q : ℕ, q.Prime → (q : ℤ) ∣ (k : ℤ) - lam →
+      ∃ a e : ℕ, q ^ a ∣ m ∧ (T : ZMod m).val ≡ q ^ e [MOD m / q ^ a]) :
+    ShiftProfile (contract φ D) T r p := by
+===== RuleT.not_hasSDS_sc
+lean/SignedDifferenceSets/RuleT.lean:757
+/-- Rule T, `p` self-conjugate on `ZMod r` (`p^i ≡ −1`): Ma's step gives `q = p`, `B = 2`. -/
+theorem not_hasSDS_sc {k n' i M t : ℕ} {lam : ℤ} {reps lab : List ℕ} (hr : r.Prime)
+    (hpr : p ≠ r) (hn : (k : ℤ) - lam = p ^ 2 * n') (hn' : 0 < n')
+    (hnr : ¬ (r : ℤ) ∣ (k : ℤ) - lam) (ht : Nat.Coprime t (p * r))
+    (hT : (r : ZMod (p * r)) * t = r) (htan : TanOK (p * r) t (p ^ 2 * n'))
+    (ht1 : (t : ZMod r) ≠ 1) (hi : 0 < i) (hc : ∀ x : ZMod r, p ^ i • x = -x)
+    (hcert : CycloFacts p 1) (hM : M = n') (hlab : LabOK r t reps lab)
+    (hs : SearchOK p r M 2 reps lab) :
+    ¬ HasSDS ((ZMod p × ZMod p) × ZMod r) k lam :=
+===== RuleT.not_hasSDS_nsc
+lean/SignedDifferenceSets/RuleT.lean:769
+/-- Rule T without Ma's step: `q = 1`, `B = 2p`. -/
+theorem not_hasSDS_nsc {k n' M B t : ℕ} {lam : ℤ} {reps lab : List ℕ} (hr : r.Prime)
+    (hpr : p ≠ r) (hn : (k : ℤ) - lam = p ^ 2 * n') (hn' : 0 < n')
+    (hnr : ¬ (r : ℤ) ∣ (k : ℤ) - lam) (ht : Nat.Coprime t (p * r))
+    (hT : (r : ZMod (p * r)) * t = r) (htan : TanOK (p * r) t (p ^ 2 * n'))
+    (ht1 : (t : ZMod r) ≠ 1) (hB : B = 2 * p) (hM : M = p ^ 2 * n')
+    (hlab : LabOK r t reps lab) (hs : SearchOK p r M B reps lab) :
+    ¬ HasSDS ((ZMod p × ZMod p) × ZMod r) k lam :=
+===== IsSDS.shiftProfilePow
+lean/SignedDifferenceSets/ChannelMultiplierPow.lean:722
+/-- The row form of `IsSDS.exists_channel_shift_pow`: the decidable `ShiftProfilePow`. -/
+theorem IsSDS.shiftProfilePow (hD : IsSDS k lam D) {p b w c m s : ℕ} [Fact p.Prime]
+    [NeZero m] (hm : m = p * s) (hs : s = p ^ b * w) (hpw : Nat.Coprime p w) (φ : G →+ ZMod m)
+    (hφ : Function.Surjective φ) (hcard : Fintype.card G = c * m) (hn : 0 < (k : ℤ) - lam)
+    (hnw : Nat.Coprime ((k : ℤ) - lam).toNat w) (T : (ZMod m)ˣ) (hT : (w : ZMod m) * T = w)
+    (hq : ∀ q : ℕ, q.Prime → (q : ℤ) ∣ (k : ℤ) - lam →
+      ∃ a e : ℕ, q ^ a ∣ m ∧ (T : ZMod m).val ≡ q ^ e [MOD m / q ^ a]) :
+    ShiftProfilePow (contract φ D) T s w := by
+===== RuleTQuot.not_hasSDS_quot
+lean/SignedDifferenceSets/RuleTQuot.lean:241
+on the orbits of `t` finds no channel. -/
+theorem not_hasSDS_quot {k n c q M B t : ℕ} {lam : ℤ} {reps lab : List ℕ} (hr : r.Prime)
+    (hpr : p ≠ r) (ψ : G →+ ZMod p × ZMod r) (hψ : Function.Surjective ψ)
+    (hcard : Fintype.card G = c * (p * r)) (hn : (k : ℤ) - lam = n) (hn0 : 0 < n)
+    (hnr : ¬ (r : ℤ) ∣ (k : ℤ) - lam) (ht : Nat.Coprime t (p * r))
+    (hT : (r : ZMod (p * r)) * t = r) (htan : TanOK (p * r) t n)
+    (ht1 : (t : ZMod r) ≠ 1) (hq0 : 0 < q) (hqB : 2 * c < q * (B + 1)) (hM : q ^ 2 * M = n)
+    (hcong : ∀ D : G → SignType, IsSDS k lam D →
+      ∀ w a, (q : ℤ) ∣ contract ψ D (a, w) - contract ψ D (0, w))
+    (hlab : LabOK r t reps lab) (hs : SearchOK p r M B reps lab) :
+    ¬ HasSDS G k lam := by
+===== RuleTQuot.not_hasSDS_quot_sc
+lean/SignedDifferenceSets/RuleTQuot.lean:288
+/-- Rule T on a quotient, `p` self-conjugate on `ZMod r` (`p^i ≡ −1`): Ma's step gives `q = p`. -/
+theorem not_hasSDS_quot_sc {k n c i M B t : ℕ} {lam : ℤ} {reps lab : List ℕ} (hr : r.Prime)
+    (hpr : p ≠ r) (ψ : G →+ ZMod p × ZMod r) (hψ : Function.Surjective ψ)
+    (hcard : Fintype.card G = c * (p * r)) (hn : (k : ℤ) - lam = n) (hn0 : 0 < n)
+    (hnr : ¬ (r : ℤ) ∣ (k : ℤ) - lam) (ht : Nat.Coprime t (p * r))
+    (hT : (r : ZMod (p * r)) * t = r) (htan : TanOK (p * r) t n)
+    (ht1 : (t : ZMod r) ≠ 1) (hi : 0 < i) (hc : ∀ x : ZMod r, p ^ i • x = -x)
+    (hcert : CycloFacts p 1) (hqB : 2 * c < p * (B + 1)) (hM : p ^ 2 * M = n)
+    (hlab : LabOK r t reps lab) (hs : SearchOK p r M B reps lab) :
+    ¬ HasSDS G k lam :=
+===== General.exists_x0
+lean/SignedDifferenceSets/General/ArasuMa.lean:26
+/-- Thm. signedam (C88) as printed, with `t`, `t'`, `K`, `b₀` constructed. -/
+theorem exists_x0 {p w e k : ℕ} {lam : ℤ} [NeZero w] [NeZero (p * w)] (hp : p.Prime)
+    (hpw : ¬ p ∣ w) (hn : (k : ℤ) - lam = (p : ℤ) ^ e) (h4 : p ^ e / p % 4 = 3)
+    (htw : ∀ δ : ZMod w, δ ≠ 0 → (p - 1) • δ = 0 →
+      ∃ x : ZMod w, 4 • x = 0 ∧ addOrderOf (x * δ) = 2)
+    {D : ZMod (p * w) → SignType} (hD : IsSDS k lam D) :
+    ∃ X A : ZMod w → ℤ, (∀ j, (A j = -1 ∨ A j = 0 ∨ A j = 1) ∧
+      (A j + X j = -1 ∨ A j + X j = 0 ∨ A j + X j = 1)) ∧ (∀ j, |X j| ≤ 2) ∧
+      (∀ g, ∑ j, X j * X (j + g) = if g = 0 then (p : ℤ) ^ e else 0) ∧
+      (p : ℤ) * ∑ j, A j * A j + 2 * ∑ j, A j * X j = lam ∧
+      (11 ≤ p → 2 * (p : ℤ) ^ e - 2 * w ≤ lam) := by
+===== ArasuMa.exists_x0_of_a1Base
+lean/SignedDifferenceSets/ArasuMa.lean:758
+autocorrelation `n [g = 0]`, and the count `p Σ A² + 2 Σ A X₀ = λ`. -/
+theorem exists_x0_of_a1Base {m : ℕ} [NeZero m] {k : ℕ} {lam : ℤ} {n p w e t t' K b0 : ℕ}
+    [NeZero w] (h : A1Base m k lam n p w e t t' K b0) {D : ZMod m → SignType} (hD : IsSDS k lam D) :
+    ∃ X A : ZMod w → ℤ, (∀ j, (A j = -1 ∨ A j = 0 ∨ A j = 1) ∧
+      (A j + X j = -1 ∨ A j + X j = 0 ∨ A j + X j = 1)) ∧ (∀ j, |X j| ≤ 2) ∧
+      (∀ g, ∑ j, X j * X (j + g) = if g = 0 then (n : ℤ) else 0) ∧
+      (p : ℤ) * ∑ j, A j * A j + 2 * ∑ j, A j * X j = lam := by
+===== ArasuMa.two_mul_sub_le
+lean/SignedDifferenceSets/ArasuMa.lean:633
+/-- The count (`p ≥ 10`): per point of `ZMod w`, `p A² + 2 A X₀ ≥ 2 X₀² − 2` over the nine
+classes of `(A + X₀, A)`, so `μ ≥ 2 n − 2 w`. -/
+theorem two_mul_sub_le {p w : ℕ} [NeZero w] (hp : 10 ≤ p) (A X : ZMod w → ℤ)
+    (hA : ∀ j, (A j = -1 ∨ A j = 0 ∨ A j = 1) ∧
+      (A j + X j = -1 ∨ A j + X j = 0 ∨ A j + X j = 1)) :
+    2 * ∑ j, X j * X j - 2 * (w : ℤ) ≤ (p : ℤ) * ∑ j, A j * A j + 2 * ∑ j, A j * X j := by
+===== ArasuMa.not_hasSDS_of_a1Row
+lean/SignedDifferenceSets/ArasuMa.lean:815
+/-- **Arasu–Ma (A1), the `X₀` search.** A row meeting `A1Row` has no SDS on `ZMod m`
+(`exists_x0_of_a1Base`, then S5: `false_of_x0`). -/
+theorem not_hasSDS_of_a1Row {m : ℕ} [NeZero m] {k : ℕ} {lam : ℤ} {n p w e t t' K b0 s : ℕ}
+    (h : A1Row m k lam n p w e t t' K b0 s) : ¬ HasSDS (ZMod m) k lam := by
+===== Transfer.card_sq_mul_sum
+lean/SignedDifferenceSets/Transfer/Basic.lean:65
+/-- The coset reduction: for `τ` commuting with `N` and leaving every coset,
+`|N|² ∑ₓ D(x) D(τ x) = ∑ₓ σ(x) σ(τ x)`. -/
+theorem card_sq_mul_sum {D : G → SignType} (hC : CrossConst N D) (τ : G → G)
+    (hτ : ∀ x, ∀ a ∈ N, τ (x + a) = τ x + a) (hout : ∀ x, τ x - x ∉ N) :
+    (Fintype.card N : ℤ) ^ 2 * ∑ x, (D x : ℤ) * D (τ x) =
+      ∑ x, cosetSum N D x * cosetSum N D (τ x) := by
+===== Transfer.isSDS_comp_symm
+lean/SignedDifferenceSets/Transfer/Basic.lean:108
+Then `D ∘ β⁻¹` is an SDS (|H|, k, λ) in `H`. -/
+theorem isSDS_comp_symm {k : ℕ} {lam : ℤ} {D : G → SignType}
+    (hk : (univ.filter fun x => D x ≠ 0).card = k)
+    (hN : ∀ m ∈ N, m ≠ 0 → ∑ x, (D x : ℤ) * D (x + m) = lam)
+    (hC : CrossConst N D) (β : G ≃ H) (φ : G → H)
+    (hβ : ∀ x, ∀ m ∈ N, β (x + m) = β x + φ m)
+    (hW : ∀ h : H, (∀ m ∈ N, φ m ≠ h) →
+      ∑ u, cosetSum N D (β.symm u) * cosetSum N D (β.symm (u + h)) =
+        lam * (Fintype.card N : ℤ) ^ 2) :
+    IsSDS k lam (D ∘ β.symm) := by
+===== Transfer.hasSDS_of_quotientEquiv
+lean/SignedDifferenceSets/Transfer/Basic.lean:253
+/-- An SDS that is cross-constant over `N` gives one in every `H` with `N' ≃+ N` and
+`H ⧸ N' ≃+ G ⧸ N`: the SDS sees only the two groups, never the extension. -/
+theorem hasSDS_of_quotientEquiv {k : ℕ} {lam : ℤ} {D : G → SignType} (hD : IsSDS k lam D)
+    (hC : CrossConst N D) (N' : AddSubgroup H) (e : G ⧸ N ≃+ H ⧸ N') (φ : N ≃+ N') :
+    HasSDS H k lam := by
+===== Transfer.hasSDS_of_flat
+lean/SignedDifferenceSets/Transfer/Basic.lean:333
+/-- The flat transfer: an SDS cross-constant over `N` whose coset sums take one value `b` on
+every coset but `x₀ + N` gives one in every `H` of the same order with a subgroup `N' ≃+ N`. -/
+theorem hasSDS_of_flat {k : ℕ} {lam : ℤ} {D : G → SignType} (hD : IsSDS k lam D)
+    (hC : CrossConst N D) (N' : AddSubgroup H) (φ : N ≃+ N')
+    (hcard : Fintype.card G = Fintype.card H) (x₀ : G) (b : ℤ)
+    (hflat : ∀ x, x - x₀ ∉ N → cosetSum N D x = b) : HasSDS H k lam := by
+===== Transfer.sub_le_card_sq
+lean/SignedDifferenceSets/Transfer/Bound.lean:217
+/-- **`n ≤ |N|²`.** An SDS (v, k, λ) cross-constant over a subgroup `N ≠ 0` has
+`k − λ ≤ |N|²`. -/
+theorem sub_le_card_sq {k : ℕ} {lam : ℤ} {D : G → SignType} (hD : IsSDS k lam D)
+    (hC : CrossConst N D) (hN : N ≠ ⊥) : (k : ℤ) - lam ≤ (Fintype.card N : ℤ) ^ 2 := by
+===== Answer.N14602.hasSDS
+lean/SignedDifferenceSets/Answer/N14602.lean:88
+/-- N14602: C₉ × C₂₇ has a signed difference set with
+parameters (243, 121, 40). -/
+theorem hasSDS :
+    HasSDS (ZMod 9 × ZMod 27) 121 40 :=
+===== Answer.N14600.hasSDS
+lean/SignedDifferenceSets/Answer/N14600.lean:88
+/-- N14600: C₃ × C₉ × C₉ has a signed difference set with
+parameters (243, 121, 40). -/
+theorem hasSDS :
+    HasSDS (ZMod 3 × ZMod 9 × ZMod 9) 121 40 :=
+===== Answer.N14599.hasSDS
+lean/SignedDifferenceSets/Answer/N14599.lean:88
+/-- N14599: C₃ × C₃ × C₂₇ has a signed difference set with
+parameters (243, 121, 40). -/
+theorem hasSDS :
+    HasSDS (ZMod 3 × ZMod 3 × ZMod 27) 121 40 :=
+===== Answer.N14598.hasSDS
+lean/SignedDifferenceSets/Answer/N14598.lean:88
+/-- N14598: C₃ × C₃ × C₃ × C₉ has a signed difference set with
+parameters (243, 121, 40). -/
+theorem hasSDS :
+    HasSDS (ZMod 3 × ZMod 3 × ZMod 3 × ZMod 9) 121 40 :=
+===== Answer.N735.hasSDS
+lean/SignedDifferenceSets/Answer/N735.lean:36
+/-- N735: C₂ × C₂ × C₂ × C₂ × C₂ × C₂ has a signed difference set with parameters (64, 46, 30). -/
+theorem hasSDS : HasSDS (ZMod 2 × ZMod 2 × ZMod 2 × ZMod 2 × ZMod 2 × ZMod 2) 46 30 := ⟨sds, isSDS⟩
+===== Answer.N17201.hasSDS
+lean/SignedDifferenceSets/Answer/N17201.lean:37
+/-- N17201: C₂ × C₂ × C₂ × C₂ × C₂ × C₂ × C₂ × C₂ has a signed difference set with
+parameters (256, 154, 90). -/
+theorem hasSDS :
+    HasSDS (ZMod 2 × ZMod 2 × ZMod 2 × ZMod 2 × ZMod 2 × ZMod 2 × ZMod 2 × ZMod 2) 154 90 :=
+===== IsRDS.isSDS_rMinusN_affine_sq
+lean/SignedDifferenceSets/RdsSds.lean:201
+/-- C18 with the claim's parameters: `q = (n + 1)²` gives an SDS
+(n((n + 1)² + 1), (n + 1)² + n, n). -/
+theorem isSDS_rMinusN_affine_sq (hR : IsRDS R N lam) (hRc : R.card = (n + 1) ^ 2)
+    (hNc : N.card = n) (hG : Fintype.card G = n * ((n + 1) ^ 2 + 1)) (hdisj : Disjoint R N)
+    (hn : 2 ≤ n) : IsSDS ((n + 1) ^ 2 + n) (n : ℤ) (rMinusN R N) := by
+===== IsRDS.exists_isSDS_rMinusN_affine_iff_sq
+lean/SignedDifferenceSets/RdsSds.lean:186
+/-- C18 in terms of `q`: for `n ≥ 2`, `R − N` is an SDS iff `q = (n + 1)²`. -/
+theorem exists_isSDS_rMinusN_affine_iff_sq (hR : IsRDS R N lam) (hRc : R.card = q)
+    (hNc : N.card = n) (hG : Fintype.card G = n * (q + 1)) (hdisj : Disjoint R N)
+    (hn : 2 ≤ n) (hq : 0 < q) :
+    (∃ mu : ℤ, IsSDS (q + n) mu (rMinusN R N)) ↔ q = (n + 1) ^ 2 := by
+===== IsRDS.isSDS_rMinusN_semiregular
+lean/SignedDifferenceSets/RdsSds.lean:79
+/-- C30(1): `R` a semiregular (n², n, n², n) RDS with `R ∩ N = {0}`: `R − N` is an SDS
+(n³, n² + n − 2, n − 2). -/
+theorem isSDS_rMinusN_semiregular (hR : IsRDS R N n) (hRc : R.card = n ^ 2)
+    (hNc : N.card = n) (hG : Fintype.card G = n ^ 3) (hRN : R ∩ N = {0}) :
+    IsSDS (n ^ 2 + n - 2) ((n : ℤ) - 2) (rMinusN R N) := by
+===== IsRDS.isSDS_gMinusRMinusN_semiregular
+lean/SignedDifferenceSets/RdsSds.lean:100
+/-- C30(1): `R` a semiregular (n², n, n², n) RDS with `R ∩ N = {0}`: `G − R − N` is an SDS
+(n³, n³ − n² − n + 2, n³ − 2n² − n + 2). -/
+theorem isSDS_gMinusRMinusN_semiregular (hR : IsRDS R N n) (hRc : R.card = n ^ 2)
+    (hNc : N.card = n) (hG : Fintype.card G = n ^ 3) (hRN : R ∩ N = {0}) :
+    IsSDS (n ^ 3 + 2 - n ^ 2 - n) ((n : ℤ) ^ 3 - 2 * n ^ 2 - n + 2) (gMinusRMinusN R N) := by
+===== IsRDS.isSDS_gMinusTwoRMinusN_sq
+lean/SignedDifferenceSets/RdsSds.lean:232
+/-- C30(2)(a) in terms of `q`: `q = (n/2 − 1)²`, i.e. `4q = (n − 2)²` (with `q > 0`). -/
+theorem isSDS_gMinusTwoRMinusN_sq (hR : IsRDS R N lam) (hRc : R.card = q) (hNc : N.card = n)
+    (hG : Fintype.card G = n * (q + 1)) (hdisj : Disjoint R N) (hq0 : 0 < q)
+    (hq : 4 * (q : ℤ) = ((n : ℤ) - 2) ^ 2) :
+    IsSDS (n * q) ((q : ℤ) * (n - 4)) (gMinusTwoRMinusN R N) := by
+===== IsRDS.isSDS_gMinusRMinusTwoN_sq
+lean/SignedDifferenceSets/RdsSds.lean:273
+/-- C30(2)(b) in terms of `q`: `q = (2n − 1)²`. -/
+theorem isSDS_gMinusRMinusTwoN_sq (hR : IsRDS R N lam) (hRc : R.card = q) (hNc : N.card = n)
+    (hG : Fintype.card G = n * (q + 1)) (hdisj : Disjoint R N)
+    (hq : (q : ℤ) = (2 * (n : ℤ) - 1) ^ 2) :
+    IsSDS (n * (q + 1) - q) ((n : ℤ) * (q + 1) - 2 * q) (gMinusRMinusTwoN R N) := by
+===== isSDS_double
+lean/SignedDifferenceSets/Doubling/General.lean:68
+`D = (1 + u) Z + (1 − u) T`, `D g = Z g + Z (g + u) + T g − T (g + u)`, is an SDS `(k, λ)`. -/
+theorem isSDS_double {G H : Type*} [AddCommGroup G] [Fintype G] [DecidableEq G] [AddCommGroup H]
+    [Fintype H] {k k' : ℕ} {lam lam' k'' : ℤ} (hk' : 4 * (k' : ℤ) = k + lam)
+    (hl' : 2 * lam' = lam) (hk'' : 4 * k'' = k - lam) {u : G} (hu0 : u ≠ 0) (hu2 : u + u = 0)
+    (φ : G →+ H) (hφ : Function.Surjective φ) (hker : ∀ g, φ g = 0 ↔ g = 0 ∨ g = u)
+    {Z T : G → SignType}
+    (hdisj : ∀ g, (Z g = 0 ∨ Z (g + u) = 0) ∧ (Z g = 0 ∨ T g = 0) ∧
+      (Z g = 0 ∨ T (g + u) = 0) ∧ (Z (g + u) = 0 ∨ T g = 0) ∧
+      (Z (g + u) = 0 ∨ T (g + u) = 0) ∧ (T g = 0 ∨ T (g + u) = 0))
+    {Zbar : H → SignType} (hZbar : ∀ g, (Zbar (φ g) : ℤ) = Z g + Z (g + u))
+    (hZ : IsSDS k' lam' Zbar)
+    (hT : ∀ g, ∑ x, (T x : ℤ) * T (x + g) - ∑ x, (T x : ℤ) * T (x + (g + u)) =
+      k'' * ((if g = 0 then 1 else 0) - (if g = u then 1 else 0))) :
+    ∃ D : G → SignType, IsSDS k lam D ∧
+      ∀ g, (D g : ℤ) = Z g + Z (g + u) + T g - T (g + u) := by
+===== isSDS_double_quot
+lean/SignedDifferenceSets/Doubling/General.lean:178
+/-- The doubling with `ρ` the projection to the quotient `G ⧸ ⟨u⟩`. -/
+theorem isSDS_double_quot {G : Type*} [AddCommGroup G] [Fintype G] [DecidableEq G]
+    {k k' : ℕ} {lam lam' k'' : ℤ} (hk' : 4 * (k' : ℤ) = k + lam)
+    (hl' : 2 * lam' = lam) (hk'' : 4 * k'' = k - lam) {u : G} (hu0 : u ≠ 0) (hu2 : u + u = 0)
+    [Fintype (G ⧸ AddSubgroup.zmultiples u)] {Z T : G → SignType}
+    (hdisj : ∀ g, (Z g = 0 ∨ Z (g + u) = 0) ∧ (Z g = 0 ∨ T g = 0) ∧
+      (Z g = 0 ∨ T (g + u) = 0) ∧ (Z (g + u) = 0 ∨ T g = 0) ∧
+      (Z (g + u) = 0 ∨ T (g + u) = 0) ∧ (T g = 0 ∨ T (g + u) = 0))
+    {Zbar : G ⧸ AddSubgroup.zmultiples u → SignType}
+    (hZbar : ∀ g : G, (Zbar g : ℤ) = Z g + Z (g + u)) (hZ : IsSDS k' lam' Zbar)
+    (hT : ∀ g, ∑ x, (T x : ℤ) * T (x + g) - ∑ x, (T x : ℤ) * T (x + (g + u)) =
+      k'' * ((if g = 0 then 1 else 0) - (if g = u then 1 else 0))) :
+    ∃ D : G → SignType, IsSDS k lam D ∧
+      ∀ g, (D g : ℤ) = Z g + Z (g + u) + T g - T (g + u) := by
+===== isSDS_double_prod
+lean/SignedDifferenceSets/Doubling/General.lean:209
+`D(0, y) = Z y + T y` and `D(1, y) = Z y − T y`. -/
+theorem isSDS_double_prod {K : Type} [AddCommGroup K] [Fintype K]
+    {k k' k'' : ℕ} {lam lam' : ℤ}
+    (hk' : 4 * (k' : ℤ) = k + lam) (hl' : 2 * lam' = lam) (hk'' : 4 * (k'' : ℤ) = k - lam)
+    {Z T : K → SignType} (hZ : IsSDS k' lam' Z) (hT : IsSDS k'' 0 T)
+    (hdisj : ∀ y, Z y = 0 ∨ T y = 0) :
+    ∃ D : ZMod 2 × K → SignType, IsSDS k lam D ∧
+      ∀ y, (D (0, y) : ℤ) = Z y + T y ∧ (D (1, y) : ℤ) = Z y - T y := by
+===== hasSDS_prod_iff
+lean/SignedDifferenceSets/Doubling/General.lean:269
+exactly when `K` has disjointly supported SDSs `(k', λ')` and `(k'', 0)`. -/
+theorem hasSDS_prod_iff {K : Type} [AddCommGroup K] [Fintype K] {i k k' k'' : ℕ}
+    {lam lam' : ℤ} (hi : 0 < i) (hc : ∀ x : K, 2 ^ i • x = -x) (hk' : 4 * (k' : ℤ) = k + lam)
+    (hl' : 2 * lam' = lam) (hk'' : 4 * (k'' : ℤ) = k - lam) :
+    HasSDS (ZMod 2 × K) k lam ↔
+      ∃ Z T : K → SignType, IsSDS k' lam' Z ∧ IsSDS k'' 0 T ∧ ∀ y, Z y = 0 ∨ T y = 0 := by
+===== Doubling.N448.hasSDS
+lean/SignedDifferenceSets/Doubling/N448.lean:69
+/-- N448 (54, 38, 2) in `C₃ × C₃ × C₆`, from the doubling. -/
+theorem hasSDS : HasSDS (ZMod 3 × ZMod 3 × ZMod 6) 38 2 := by
+===== isSDS_skewMinus
+lean/SignedDifferenceSets/SkewPds.lean:108
+/-- **Remark skewpds.** A skew Hadamard difference set `Q` (`λ_Q`) minus a PDS `B` with
+`λ_B + 1 = μ_B` is an SDS with parameters (|G|, |Q|, λ_Q + μ_B − |B|). -/
+theorem isSDS_skewMinus {Q B : Finset G} {lamQ lamB muB : ℕ} (hQ : IsSkewHadamard Q lamQ)
+    (hB : IsPDS B lamB muB) (hdiff : lamB + 1 = muB) :
+    IsSDS Q.card ((lamQ : ℤ) + muB - B.card) (skewMinus Q B) := by
+===== skewMinus_params
+lean/SignedDifferenceSets/SkewPds.lean:187
+/-- The paper's parameters: `k = (v − 1)/2` and `n = (v + (r − s)²)/4`, where `r, s` are the
+PDS's nontrivial eigenvalues, given by `r + s = λ_B − μ_B = −1` and `r s = μ_B − |B|`. -/
+theorem skewMinus_params {Q B : Finset G} {lamQ muB : ℕ} (hQ : IsSkewHadamard Q lamQ)
+    (hG : 1 < Fintype.card G) {r s : ℤ} (hrs : r + s = -1) (hrs' : r * s = muB - B.card) :
+    2 * Q.card + 1 = Fintype.card G ∧
+      4 * ((Q.card : ℤ) - ((lamQ : ℤ) + muB - B.card)) = Fintype.card G + (r - s) ^ 2 := by
+===== hasSDS_skewMinus
+lean/SignedDifferenceSets/SkewPds.lean:201
+/-- Remark skewpds, existence form: `G` has an SDS (|G|, |Q|, λ_Q + μ_B − |B|). -/
+theorem hasSDS_skewMinus {Q B : Finset G} {lamQ lamB muB : ℕ} (hQ : IsSkewHadamard Q lamQ)
+    (hB : IsPDS B lamB muB) (hdiff : lamB + 1 = muB) :
+    HasSDS G Q.card ((lamQ : ℤ) + muB - B.card) :=
+===== Tests.SkewPdsO64.isSkewHadamard_q
+lean/SignedDifferenceSets/Tests/SkewPdsO64.lean:102
+theorem isSkewHadamard_q : IsSkewHadamard q 60 := by
+===== Tests.SkewPdsO64.isPDS_b
+lean/SignedDifferenceSets/Tests/SkewPdsO64.lean:154
+theorem isPDS_b : IsPDS b 1 2 := by
+===== Tests.SkewPdsO64.skewMinus_eq
+lean/SignedDifferenceSets/Tests/SkewPdsO64.lean:183
+theorem skewMinus_eq : skewMinus q b = Answer.N14597.sds := by
+===== Tests.SkewPdsO64.isSDS_sds
+lean/SignedDifferenceSets/Tests/SkewPdsO64.lean:193
+/-- O64 is an SDS (243, 121, 40), from Remark skewpds alone. -/
+theorem isSDS_sds : IsSDS 121 40 Answer.N14597.sds := by
+===== Tests.SkewPdsO64.params
+lean/SignedDifferenceSets/Tests/SkewPdsO64.lean:200
+/-- The paper's parameters at `r, s = 4, −5`: `k = (v − 1)/2 = 121`, `4 n = v + (r − s)² = 324`. -/
+theorem params : 2 * q.card + 1 = Fintype.card G ∧
+    4 * ((q.card : ℤ) - ((60 : ℕ) + (2 : ℕ) - b.card)) = Fintype.card G + (4 - (-5)) ^ 2 :=
+===== BeyondSets.O530.hasSDS
+lean/SignedDifferenceSets/BeyondSets/O530.lean:114
+/-- Object O530: C₆₀₁ has a signed difference set with
+parameters (601, 225, 9). -/
+theorem hasSDS :
+    HasSDS (ZMod 601) 225 9 :=
+===== BeyondSets.O531.hasSDS
+lean/SignedDifferenceSets/BeyondSets/O531.lean:378
+/-- Object O531: C₁₂₈₉ has a signed difference set with
+parameters (1289, 484, 20). -/
+theorem hasSDS :
+    HasSDS (ZMod 1289) 484 20 :=
+===== BeyondSets.O532.hasSDS
+lean/SignedDifferenceSets/BeyondSets/O532.lean:471
+/-- Object O532: C₄₂₀₁ has a signed difference set with
+parameters (4201, 2625, 65). -/
+theorem hasSDS :
+    HasSDS (ZMod 4201) 2625 65 :=
+===== Answer.N49.isSDS
+lean/SignedDifferenceSets/Answer/N49.lean:28
+theorem isSDS : IsSDS 12 1 sds := by decide
+===== Answer.N49.hasSDS
+lean/SignedDifferenceSets/Answer/N49.lean:31
+/-- N49: C₅ × C₅ has a signed difference set with parameters (25, 12, 1). -/
+theorem hasSDS : HasSDS (ZMod 5 × ZMod 5) 12 1 := ⟨sds, isSDS⟩
+===== IsSDS.false_of_planarZeros
+lean/SignedDifferenceSets/PlanarZeros.lean:93
+dividing 3 and no nonzero fixed point. -/
+theorem IsSDS.false_of_planarZeros (hD : IsSDS k lam D)
+    (hv : Odd (Fintype.card G)) (hlam : Even lam)
+    (hd : (Fintype.card G - k) * (Fintype.card G - k - 1) = Fintype.card G - 1)
+    (hd2 : 2 ≤ Fintype.card G - k) (hd3 : ¬ 3 ∣ Fintype.card G - k)
+    (hcop : IsCoprime (Fintype.card G : ℤ) (((Fintype.card G - k : ℕ) : ℤ) - 1))
+    (h2 : ∀ p : ℕ, p.Prime → (p : ℤ) ∣ ((Fintype.card G - k : ℕ) : ℤ) - 1 →
+      ∃ f : ℕ, ∀ x : G, 2 • x = p ^ f • x)
+    {j : ℕ} (hj3 : ∀ x : G, 2 ^ j • 2 ^ j • 2 ^ j • x = x)
+    (hj1 : ∀ x : G, 2 ^ j • x = x → x = 0) : False := by
+===== FullWeight.e_neg
+lean/SignedDifferenceSets/FullWeight.lean:151
+/-- With `4 ∣ λ − v + 2`, `E = −E`. -/
+theorem e_neg (hD : IsSDS (Fintype.card G - 1) lam D) (h0 : D 0 = 0)
+    (h4 : (4 : ℤ) ∣ lam - Fintype.card G + 2) (g : G) : e D (-g) = e D g := by
+===== FullWeight.e_add_N
+lean/SignedDifferenceSets/FullWeight.lean:163
+/-- With `4 ∣ λ − v + 2`, `4(e(g) + N(g)) = β`. -/
+theorem e_add_N (hD : IsSDS (Fintype.card G - 1) lam D) (h0 : D 0 = 0)
+    (h4 : (4 : ℤ) ∣ lam - Fintype.card G + 2) {g : G} (hg : g ≠ 0) :
+    4 * (e D g + N D g) = lam - Fintype.card G + 2 + 4 * ∑ x, e D x := by
+===== not_hasSDS_of_d2
+lean/SignedDifferenceSets/FullWeight.lean:262
+/-- D2 for `k = v − 1`, `v` odd, `4 ∣ λ − v + 2`: no SDS when every `t` with
+`(v − 1 − 2t)² = k + λ(v − 1)` has `β/4` odd and `2t ≠ v − 1`. -/
+theorem not_hasSDS_of_d2 {G : Type} [AddCommGroup G] [Fintype G] {lam : ℤ}
+    (hodd : Odd (Fintype.card G)) (h4 : (4 : ℤ) ∣ lam - Fintype.card G + 2)
+    (hkill : ∀ t : ℕ, t ≤ Fintype.card G →
+      ((Fintype.card G : ℤ) - 1 - 2 * t) ^ 2 =
+        ((Fintype.card G - 1 : ℕ) : ℤ) + lam * (Fintype.card G - 1) →
+      ¬ (2 : ℤ) ∣ (lam - Fintype.card G + 2 + 4 * t) / 4 ∧ 2 * t ≠ Fintype.card G - 1) :
+    ¬ HasSDS G (Fintype.card G - 1) lam := by
+===== not_hasSDS_of_d3
+lean/SignedDifferenceSets/FullWeight.lean:312
+/-- D3: no SDS `(243, 242, 161)` on a group of exponent dividing 27 with an element of order
+at least 9. -/
+theorem not_hasSDS_of_d3 {G : Type} [AddCommGroup G] [Fintype G]
+    (hcard : Fintype.card G = 243) (hexp : ∀ x : G, 27 • x = 0) (hy : ∃ y : G, 3 • y ≠ 0) :
+    ¬ HasSDS G 242 161 := by
+===== TwoTorsion.not_hasSDS
+lean/SignedDifferenceSets/TwoTorsion.lean:718
+/-- H2: no SDS (256, 246, 182) on a group of order 256 into which `(ZMod 2)⁴` embeds. -/
+theorem not_hasSDS {e : V →+ G} (he : Function.Injective e) (hG : Fintype.card G = 256) :
+    ¬ HasSDS G 246 182 := by
+===== not_hasSDS_of_marked
+lean/SignedDifferenceSets/MarkedCounts.lean:107
+/-- C7: no SDS when, under C5's hypotheses, every sign sum `s' = ±s` and residue
+`0 ≤ t₀ < p^j` fails C14's box test or has lower or upper weights. -/
+theorem not_hasSDS_of_marked (φ : G →+ H) (hφ : Function.Surjective φ) {c : ℕ}
+    (hcard : Fintype.card G = c * Fintype.card H) {p i j : ℕ} [Fact p.Prime] (hi : 0 < i)
+    (hc : ∀ h : H, p ^ i • h = -h) (hH : (Fintype.card H : ZMod p) ≠ 0) (hH1 : ∃ g : H, g ≠ 0)
+    {k : ℕ} {lam : ℤ} (hn : (p : ℤ) ^ (2 * j) ∣ k - lam) (hk : (k : ℤ) ≠ lam) {s : ℤ}
+    (hs : s ^ 2 = k + lam * ((c : ℤ) * Fintype.card H - 1))
+    (hfail : ∀ s' ∈ [s, -s], ∀ t0 ∈ Finset.Ico (0 : ℤ) ((p : ℤ) ^ j),
+      ¬ BoxOk (Fintype.card H) ((p : ℤ) ^ j) s' (k + lam * ((c : ℤ) - 1)) t0 c ∨
+        ∃ w : Weights,
+          w.Lower (Fintype.card H) ((p : ℤ) ^ j) s' (k + lam * ((c : ℤ) - 1)) t0 c k ∨
+            w.Upper (Fintype.card H) ((p : ℤ) ^ j) s' (k + lam * ((c : ℤ) - 1)) t0 c k) :
+    ¬ HasSDS G k lam := by
+===== not_hasSDS_of_counts
+lean/SignedDifferenceSets/MarkedCountsInt.lean:214
+/-- C7, integer form: no SDS when, under C5's hypotheses, `anyCounts` finds no counts for
+either sign sum `s' = ±s` and any residue `0 ≤ t₀ < p^j`. -/
+theorem not_hasSDS_of_counts (φ : G →+ H) (hφ : Function.Surjective φ) {c : ℕ}
+    (hcard : Fintype.card G = c * Fintype.card H) {p i j : ℕ} [Fact p.Prime] (hi : 0 < i)
+    (hc : ∀ h : H, p ^ i • h = -h) (hH : (Fintype.card H : ZMod p) ≠ 0) (hH1 : ∃ g : H, g ≠ 0)
+    {k : ℕ} {lam : ℤ} (hn : (p : ℤ) ^ (2 * j) ∣ k - lam) {s : ℤ}
+    (hs : s ^ 2 = k + lam * ((c : ℤ) * Fintype.card H - 1))
+    (hfail : ∀ s' ∈ [s, -s], ∀ t0 ∈ Finset.Ico (0 : ℤ) ((p : ℤ) ^ j),
+      anyCounts c (orderVals s' (classVals ((p : ℤ) ^ j) t0 c)) (Fintype.card H) s'
+        (k + lam * ((c : ℤ) - 1)) k = false) :
+    ¬ HasSDS G k lam := by
+===== IsSDS.false_of_cosetWeights
+lean/SignedDifferenceSets/MaCosetCounts.lean:287
+/-- I24 at level 0: on a C21 quotient `ZMod (r p) × K` (fibres `c`), weights passing the type
+check (values congruent mod `p^b`) whose weighted right sides add up to `< 0` leave no SDS. -/
+theorem IsSDS.false_of_cosetWeights {G K : Type} [AddCommGroup G] [Fintype G] [AddCommGroup K]
+    [Fintype K] {p r i e b c k : ℕ} {lam : ℤ} [hp : Fact p.Prime]
+    [NeZero (r * p)] [NeZero r] {φ : G →+ ZMod (r * p) × K} (hφ : Function.Surjective φ)
+    (hcard : Fintype.card G = c * Fintype.card (ZMod (r * p) × K)) (hr : 0 < r) (hi : 0 < i)
+    (hc : ∀ x : K, p ^ i • x = -x) (hn : (p : ℤ) ^ e ∣ (k : ℤ) - lam) (hb : 2 * b ≤ e)
+    (hcert : CycloFacts p r) {s : ℤ} (hs : s * s = k + lam * ((Fintype.card G : ℤ) - 1))
+    {w : CosetWeights} (hA : 0 ≤ w.wA) (hM : 0 ≤ w.wM)
+    (htypes : typesOk w p ((p : ℤ) ^ b) c
+      (p * (k + lam * ((c : ℤ) - 1)) - (k + lam * ((p : ℤ) * c - 1))) = true)
+    (htot : w.w0 * ((r * Fintype.card K : ℕ) : ℤ) + w.w1 * s +
+      w.w2 * (k + lam * ((p : ℤ) * c - 1)) + w.w3 * (k + lam * ((c : ℤ) - 1)) +
+      (w.wA - w.wM) * k < 0)
+    {D : G → SignType} (hD : IsSDS k lam D) : False := by
+===== MaCosetCert.not_hasSDS
+lean/SignedDifferenceSets/MaCosetCounts.lean:396
+/-- A row a coset-type certificate kills has no SDS, whatever `Fintype` instance its group
+carries. -/
+theorem MaCosetCert.not_hasSDS {w : Row} {c : MaCosetCert} (h : c.Kills w)
+    (inst : Fintype (Grp w.ms)) : ¬ @HasSDS (Grp w.ms) _ inst w.k w.lam := by
+===== MaTowerCert.not_hasSDS
+lean/SignedDifferenceSets/MaTower.lean:680
+/-- A row a Ma tower certificate kills has no SDS, whatever `Fintype` instance its group
+carries. -/
+theorem MaTowerCert.not_hasSDS {w : Row} {c : MaTowerCert} (h : c.Kills w)
+    (inst : Fintype (Grp w.ms)) : ¬ @HasSDS (Grp w.ms) _ inst w.k w.lam := by
+===== General.ma_exists_epattern
+lean/SignedDifferenceSets/General/EPattern.lean:40
+`(1 − [u]) E E^(−1) = n' (1 − [u])`. -/
+theorem ma_exists_epattern {φ : G →+ ZMod (p ^ J * p) × K} (hφ : Function.Surjective φ)
+    (hcard : Fintype.card G = c * Fintype.card (ZMod (p ^ J * p) × K)) (hi : 0 < i)
+    (hc : ∀ x : K, p ^ i • x = -x) (hn : (k : ℤ) - lam = (p : ℤ) ^ (2 * b) * n') (hb1 : 0 < b)
+    {D : G → SignType} (hD : IsSDS k lam D) {Z : ZMod (p ^ J) × K → ℤ}
+    (hZ : ∀ y, contract ((maQuot K (p ^ J) p).comp φ) D y = p * Z y) :
+    ∃ E : ZMod (p ^ J * p) × K → ℤ,
+      (∀ h, 0 ≤ E h) ∧ (∀ h, (p : ℤ) ^ b * E h ≤ 2 * c) ∧
+      (∀ h, ∃ x ∈ fibre (maQuot K (p ^ J) p) (maQuot K (p ^ J) p h), E x = 0) ∧
+      (∀ h, contract φ D h = Z (maQuot K (p ^ J) p h) -
+        (p : ℤ) ^ (b - 1) * ∑ x ∈ fibre (maQuot K (p ^ J) p) (maQuot K (p ^ J) p h), E x +
+        (p : ℤ) ^ b * E h) ∧
+      ∀ u, maQuot K (p ^ J) p u = 0 → ∀ g, autoCorr E g - autoCorr E (g - u) =
+        n' * ((if g = 0 then 1 else 0) - if g = u then 1 else 0) := by
+===== IsSDS.exists_epattern_root
+lean/SignedDifferenceSets/MaEPatternRoots.lean:27
+`p² C_ζ(g) = λ p c + (k − λ) [g = 0]`, and the box `|Y| ≤ c` holds. -/
+theorem IsSDS.exists_epattern_root {p r i b c k : ℕ} {lam n' : ℤ} [hp : Fact p.Prime]
+    [NeZero (r * p)] [NeZero r] {φ : G →+ ZMod (r * p) × K} (hφ : Function.Surjective φ)
+    (hcard : Fintype.card G = c * Fintype.card (ZMod (r * p) × K)) (hi : 0 < i)
+    (hc : ∀ x : K, p ^ i • x = -x) (hn : (k : ℤ) - lam = (p : ℤ) ^ (2 * b) * n') (hb : 0 < b)
+    (hcert : CycloFacts p r) {D : G → SignType} (hD : IsSDS k lam D) :
+    ∃ (ζ : ZMod r × K → ℤ) (E : ZMod (r * p) × K → ℤ),
+      (∀ h, contract φ D h = ζ (maQuot K r p h) -
+        (p : ℤ) ^ (b - 1) * cosetSum K r p E (maQuot K r p h) + (p : ℤ) ^ b * E h) ∧
+      (∀ h, 0 ≤ E h) ∧ (∀ h, ∃ x ∈ fibre (maQuot K r p) (maQuot K r p h), E x = 0) ∧
+      (∀ h, (p : ℤ) ^ b * E h ≤ 2 * c) ∧
+      (∀ g (d : ℕ), autoCorr E g - autoCorr E (g + d • maGen K r p) =
+        n' * ((if g = 0 then 1 else 0) - if g + d • maGen K r p = 0 then 1 else 0)) ∧
+      (∀ hb, contract ((maQuot K r p).comp φ) D hb = p * ζ hb) ∧
+      (∀ hb, |ζ hb| ≤ c) ∧ (p : ℤ) * ∑ hb, ζ hb = ∑ x, (D x : ℤ) ∧
+      (∀ g, (p : ℤ) ^ 2 * autoCorr ζ g = lam * (p * c) + if g = 0 then (k : ℤ) - lam else 0) ∧
+      ∀ h, |ζ (maQuot K r p h) - (p : ℤ) ^ (b - 1) * cosetSum K r p E (maQuot K r p h) +
+        (p : ℤ) ^ b * E h| ≤ c := by
+===== IsSDS.exists_epattern
+lean/SignedDifferenceSets/MaEPattern.lean:207
+`p^b E ≤ 2c` and (E1) `C_E(g) − C_E(g + d u) = n' ([g = 0] − [g + d u = 0])`. -/
+theorem IsSDS.exists_epattern {p r i b c k : ℕ} {lam n' : ℤ} [hp : Fact p.Prime]
+    [NeZero (r * p)] [NeZero r] {φ : G →+ ZMod (r * p) × K} (hφ : Function.Surjective φ)
+    (hcard : Fintype.card G = c * Fintype.card (ZMod (r * p) × K)) (hi : 0 < i)
+    (hc : ∀ x : K, p ^ i • x = -x) (hn : (k : ℤ) - lam = (p : ℤ) ^ (2 * b) * n')
+    (hcert : CycloFacts p r) {D : G → SignType} (hD : IsSDS k lam D) :
+    ∃ (a : ZMod r × K → ℤ) (E : ZMod (r * p) × K → ℤ),
+      (∀ h, contract φ D h = a (maQuot K r p h) + (p : ℤ) ^ b * E h) ∧ (∀ h, 0 ≤ E h) ∧
+      (∀ h, ∃ x ∈ fibre (maQuot K r p) (maQuot K r p h), E x = 0) ∧
+      (∀ h, (p : ℤ) ^ b * E h ≤ 2 * c) ∧
+      ∀ g (d : ℕ), autoCorr E g - autoCorr E (g + d • maGen K r p) =
+        n' * ((if g = 0 then 1 else 0) - if g + d • maGen K r p = 0 then 1 else 0) := by
+===== EOnlyCert.not_hasSDS
+lean/SignedDifferenceSets/MaEPatternCheck.lean:312
+/-- A row an E-only certificate kills has no SDS, whatever `Fintype` instance its group
+carries. -/
+theorem EOnlyCert.not_hasSDS {w : Row} {c : EOnlyCert} (h : c.Kills w)
+    (inst : Fintype (Grp w.ms)) : ¬ @HasSDS (Grp w.ms) _ inst w.k w.lam := by
+===== FibreBlock.false_of_blocking
+lean/SignedDifferenceSets/FibreRules.lean:115
+/-- Rule B as a pigeonhole: fibres with `p^(a+1) ∤ t_c` own distinct classes with `r = 1`. -/
+theorem false_of_blocking {p a k i J : ℕ} {lam : ℤ} [hp : Fact p.Prime] {D : G → SignType}
+    (hD : IsSDS k lam D) (hn : (k : ℤ) - lam = (p : ℤ) ^ (2 * a)) (hi : 0 < i)
+    (hc : ∀ x : V, p ^ i • x = -x) (cls : Fin J → Cls G V p) (hr : ∀ j, 0 < (cls j).r)
+    (hr1 : ∀ j, (cls j).r = 1 ∨ p ∣ (cls j).r) (hcert : ∀ j, CycloFacts p (cls j).r)
+    (hψ : ∀ j, Function.Surjective (cls j).ψ) (ρ : G →+ V) (hρ : ∀ j y, ((cls j).ψ y).2 = ρ y)
+    (hρs : Function.Surjective ρ) (hId : ∀ y, ρ y = 0 → (p : ℤ) ^ (a + 1) ∣ bracket cls y)
+    (hcount : (univ.filter fun j => (cls j).r = 1).card < Fintype.card V)
+    (ht : ∀ c, ¬ (p : ℤ) ^ (a + 1) ∣ contract ρ D c) : False := by
+===== FibreBlock.false_of_mass
+lean/SignedDifferenceSets/FibreRules.lean:166
+/-- Rule M1 at `p = 2`: a fibre of `1 − D` of mass `m = 2^a ≥ 4` forces a difference of weight
+`≥ m` in `1 − D`, so `μ = v − 2s + λ ≥ m`. -/
+theorem false_of_mass {a k i J : ℕ} {lam : ℤ} [Finite V] {D : G → SignType} (hD : IsSDS k lam D)
+    (hn : (k : ℤ) - lam = 2 ^ (2 * a)) (ha : 2 ≤ a) (hi : 0 < i) (hc : ∀ x : V, 2 ^ i • x = -x)
+    (cls : Fin J → Cls G V 2) (hr : ∀ j, 0 < (cls j).r) (hcert : ∀ j, CycloFacts 2 (cls j).r)
+    (hψ : ∀ j, Function.Surjective (cls j).ψ) (ρ : G →+ V) (hρ : ∀ j y, ((cls j).ψ y).2 = ρ y)
+    {N : ℤ} (hN : N ≠ 0) (hId : ∀ y, ρ y = 0 → bracket cls y = N * if y = 0 then 1 else 0)
+    (c₀ : V) (hT : ((fibre ρ c₀).card : ℤ) = contract ρ D c₀ + 2 ^ a)
+    (hμ : (Fintype.card G : ℤ) - 2 * ∑ x, (D x : ℤ) + lam < 2 ^ a) : False := by
+===== FibreBlock.false_of_count3
+lean/SignedDifferenceSets/FibreCount.lean:156
+/-- The class count on `U = (ZMod 3)³` (rule Z2's rows): see the module doc. -/
+theorem false_of_count3 {k i J : ℕ} {lam : ℤ} {D : G → SignType} (hD : IsSDS k lam D)
+    (hn : (k : ℤ) - lam = (3 : ℕ) ^ (2 * 2)) (hi : 0 < i) (hc : ∀ x : V, 3 ^ i • x = -x)
+    (cls : Fin J → Cls G V 3) (hr : ∀ j, (cls j).r = 1)
+    (hψ : ∀ j, Function.Surjective (cls j).ψ) (ρ : G →+ V) (hρ : ∀ j y, ((cls j).ψ y).2 = ρ y)
+    (hId : ∀ y, ρ y = 0 → bracket cls y = 27 * if y = 0 then 1 else 0)
+    (hψc : ∀ j z, (fibre (cls j).ψ z).card = 9) (hρc : ∀ c, (fibre ρ c).card = 27)
+    (c₀ : V) (hT : ∀ c, contract ρ D c = if c = c₀ then 9 else 18)
+    (hJ : Fintype.card V + 2 < J) : False := by
+===== FibreQuot.not_hasSDS_of_quot
+lean/SignedDifferenceSets/FibreQuot.lean:789
+fibre searches and the cover. -/
+theorem not_hasSDS_of_quot {k : ℕ} {lam : ℤ} {p a i J n np : ℕ} [hp : Fact p.Prime]
+    (data : Fin J → ClsData) (vA Pρ : List (List ℕ)) (hρ : MapOk ms (v :: vs) vA)
+    (hρs : SurjCert ms (v :: vs) vA Pρ) (hok : ∀ j, (data j).Ok ms v vs vA p)
+    (hn : (k : ℤ) - lam = (p : ℤ) ^ (2 * a)) (hi : 0 < i)
+    (hc : ∀ x : Grp (v :: vs), p ^ i • x = -x) {N W : ℤ} (hN : 0 ≤ N) (hW0 : 0 ≤ W)
+    (hId : ∀ y, linMap ms (v :: vs) vA hρ y = 0 →
+      bracket (fun j => (data j).toCls (hok j)) y =
+        N * if ∀ j, ((data j).toCls (hok j)).ψ y = 0 then 1 else 0)
+    (hW : ((univ.filter fun y => linMap ms (v :: vs) vA hρ y = 0 ∧
+      ∀ j, ((data j).toCls (hok j)).ψ y = 0).card : ℤ) ≤ W)
+    (pts : List (List ℕ)) (hlenp : pts.length = n)
+    (hpts : ∀ x ∈ pts, ModEqs (v :: vs) (evalMap ms x (v :: vs) vA) [])
+    (lvls : List Lvl) (hlen : lvls.length = J) (hlv : lvsOk N lvls = true)
+    (hsf : suffixFree lvls = true)
+    (hvec : ∀ j : Fin J, vecsOk ms pts p a (data j) (lvls.getD j Lvl.dflt).opts = true)
+    (hcop : IsCoprime (Fintype.card (Grp (v :: vs)) : ℤ) ((p ^ a : ℕ) : ℤ))
+    (hV : 2 ≤ Fintype.card (Grp (v :: vs))) (hnp : Fintype.card (Grp (v :: vs)) = np + 1)
+    (hcase : ∀ s b ε : ℤ, s ^ 2 = k + lam * ((Fintype.card (Grp ms) : ℤ) - 1) →
+      (ε = 1 ∨ ε = -1) → (Fintype.card (Grp (v :: vs)) : ℤ) * b + ε * (p ^ a : ℕ) = s →
+      0 ≤ s → ∃ Ls Lp : List (List Bool),
+        go N W Ls lvls (List.replicate n (b + ε * (p ^ a : ℕ))) [] = true ∧
+        go N W Lp lvls (List.replicate n b) [] = true ∧
+        coverNone (lvls.map fun l => !l.free) Ls Lp np = true) :
+    ¬ HasSDS (Grp ms) k lam := by
+===== FibreQuot.not_hasSDS_of_quotRes
+lean/SignedDifferenceSets/FibreQuot.lean:858
+/-- `not_hasSDS_of_quot` with residue checks only: the levels hold, for every class vector, one
+congruent to it mod `N` (`vecsOkMod`). -/
+theorem not_hasSDS_of_quotRes {k : ℕ} {lam : ℤ} {p a i J n np : ℕ} [hp : Fact p.Prime]
+    (data : Fin J → ClsData) (vA Pρ : List (List ℕ)) (hρ : MapOk ms (v :: vs) vA)
+    (hρs : SurjCert ms (v :: vs) vA Pρ) (hok : ∀ j, (data j).Ok ms v vs vA p)
+    (hn : (k : ℤ) - lam = (p : ℤ) ^ (2 * a)) (hi : 0 < i)
+    (hc : ∀ x : Grp (v :: vs), p ^ i • x = -x) {N W : ℤ} (hN : 0 ≤ N) (_hW0 : 0 ≤ W)
+    (hId : ∀ y, linMap ms (v :: vs) vA hρ y = 0 →
+      bracket (fun j => (data j).toCls (hok j)) y =
+        N * if ∀ j, ((data j).toCls (hok j)).ψ y = 0 then 1 else 0)
+    (hW : ((univ.filter fun y => linMap ms (v :: vs) vA hρ y = 0 ∧
+      ∀ j, ((data j).toCls (hok j)).ψ y = 0).card : ℤ) ≤ W)
+    (pts : List (List ℕ)) (hlenp : pts.length = n)
+    (hpts : ∀ x ∈ pts, ModEqs (v :: vs) (evalMap ms x (v :: vs) vA) [])
+    (lvls : List Lvl) (hlen : lvls.length = J) (hlv : lvsOk N lvls = true)
+    (hsf : suffixFree lvls = true) (hres : resOnly lvls = true)
+    (hvec : ∀ j : Fin J, vecsOkMod N ms pts p a (data j) (lvls.getD j Lvl.dflt).opts = true)
+    (hcop : IsCoprime (Fintype.card (Grp (v :: vs)) : ℤ) ((p ^ a : ℕ) : ℤ))
+    (hV : 2 ≤ Fintype.card (Grp (v :: vs))) (hnp : Fintype.card (Grp (v :: vs)) = np + 1)
+    (hcase : ∀ s b ε : ℤ, s ^ 2 = k + lam * ((Fintype.card (Grp ms) : ℤ) - 1) →
+      (ε = 1 ∨ ε = -1) → (Fintype.card (Grp (v :: vs)) : ℤ) * b + ε * (p ^ a : ℕ) = s →
+      0 ≤ s → ∃ Ls Lp : List (List Bool),
+        go N W Ls lvls (List.replicate n (b + ε * (p ^ a : ℕ))) [] = true ∧
+        go N W Lp lvls (List.replicate n b) [] = true ∧
+        coverNone (lvls.map fun l => !l.free) Ls Lp np = true) :
+    ¬ HasSDS (Grp ms) k lam := by
+===== IsSDS.two_dvd_sub_of_edge
+lean/SignedDifferenceSets/EdgeSplit.lean:27
+/-- A2: at the edge, `D(x + h) ≡ D(x)` mod 2, given A1 for the maps `φ`. -/
+theorem IsSDS.two_dvd_sub_of_edge {G K : Type} [AddCommGroup G] [Fintype G] [AddCommGroup K]
+    [Fintype K] [DecidableEq K] [DecidableEq G] {r i e b c m k n : ℕ} {lam : ℤ}
+    [NeZero (r * 2)] (φ : Fin n → G →+ ZMod (r * 2) × K) (hφ : ∀ w, Function.Surjective (φ w))
+    (hcard : Fintype.card G = c * Fintype.card (ZMod (r * 2) × K)) (hr : 0 < r) (hi : 0 < i)
+    (hc : ∀ x : K, 2 ^ i • x = -x) (hn : (2 : ℤ) ^ e ∣ (k : ℤ) - lam) (hb : 2 * b ≤ e)
+    (hcert : CycloFacts 2 r) (h : G) (hh : ∀ w, φ w h = ((r : ZMod (r * 2)), 0))
+    (hm : 2 ^ b = 2 * m)
+    (hid : ∀ t, ∑ w, ((if φ w t = 0 then 1 else 0) - (if φ w (t - h) = 0 then 1 else 0) : ℤ) =
+      m * ((if t = 0 then 1 else 0) - (if t = h then 1 else 0)))
+    {D : G → SignType} (hD : IsSDS k lam D) (x : G) :
+    (2 : ℤ) ∣ D (x + h) - D x := by
+===== HasSDS.add_le_sq
+lean/SignedDifferenceSets/EdgeSplit.lean:175
+/-- C1 with `|s| ≤ k`: an SDS has `k + λ(v − 1) ≤ k²`. -/
+theorem HasSDS.add_le_sq {H : Type} [AddCommGroup H] [Fintype H] {k : ℕ}
+    {lam : ℤ} (hS : HasSDS H k lam) : (k : ℤ) + lam * (Fintype.card H - 1) ≤ (k : ℤ) ^ 2 := by
+===== EdgeCert.not_hasSDS
+lean/SignedDifferenceSets/EdgeSplit.lean:382
+/-- E3: the halved row has no SDS, so the edge row has none. -/
+theorem EdgeCert.not_hasSDS {w : Row} {c : EdgeCert} (hok : c.Ok w)
+    (inst' : Fintype (Grp c.ms')) (hred : ¬ @HasSDS (Grp c.ms') _ inst' c.k' c.lam')
+    (inst : Fintype (Grp w.ms)) : ¬ @HasSDS (Grp w.ms) _ inst w.k w.lam :=
+===== EdgeBlocks.not_hasSDS_of_blocks
+lean/SignedDifferenceSets/EdgeBlocks.lean:97
+/-- E4c: no SDS when the coset sums along `χ` cannot vanish on `m` cells. -/
+theorem not_hasSDS_of_blocks [Fintype K] {r i b n k : ℕ} {lam : ℤ} [NeZero (r * 2)]
+    (φ : Fin n → G →+ ZMod (r * 2) × K) (hφ : ∀ w, Function.Surjective (φ w))
+    (hcard : Fintype.card G = n * Fintype.card (ZMod (r * 2) × K)) (hr : 0 < r) (hi : 0 < i)
+    (hc : ∀ x : K, 2 ^ i • x = -x) (hn : (k : ℤ) - lam = 2 ^ (2 * b))
+    (hcert : CycloFacts 2 r) (h : G) (hh0 : h ≠ 0) (hh : ∀ w, φ w h = pgen r 2)
+    (hm : 2 ^ b = 2 * n)
+    (hid : ∀ t, ∑ w, ((if φ w t = 0 then 1 else 0) - (if φ w (t - h) = 0 then 1 else 0) : ℤ) =
+      n * ((if t = 0 then 1 else 0) - (if t = h then 1 else 0)))
+    {H : Type} [AddCommGroup H] [Fintype H] (χ : G →+ H)
+    (hχ : Function.Surjective χ) (hcardH : Fintype.card G = (2 * n) * Fintype.card H)
+    (hker : ∀ w y, χ y = 0 ↔ (φ w y = 0 ∨ φ w y = pgen r 2))
+    (hkill : ((Fintype.card H : ℤ) - n) * (k + lam * (2 * n - 1)) <
+      k + lam * (Fintype.card G - 1)) :
+    ¬ HasSDS G k lam := by
+===== BlockCert.not_hasSDS
+lean/SignedDifferenceSets/EdgeBlocks.lean:357
+/-- E4c on a table row. -/
+theorem BlockCert.not_hasSDS {w : Row} {c : BlockCert} (hok : c.Ok w)
+    (inst : Fintype (Grp w.ms)) : ¬ @HasSDS (Grp w.ms) _ inst w.k w.lam := by
+===== RuleE.even_contract
+lean/SignedDifferenceSets/RuleE.lean:131
+/-- E1: with `G ↠ ZMod 4 × ZMod 8 × V`, `2` self-conjugate on `V` and `4 ∣ k − λ`, the coset
+sums on `(ZMod 2 × ZMod 2) × V` are even. -/
+theorem even_contract [Fintype V] [DecidableEq V] {i c k : ℕ} {lam : ℤ}
+    {φ : G →+ ZMod 4 × ZMod 8 × V}
+    (hφ : Function.Surjective φ) (hcard : Fintype.card G = c * Fintype.card (ZMod 4 × ZMod 8 × V))
+    (hi : 0 < i) (hc : ∀ x : V, 2 ^ i • x = -x) (hn : (2 : ℤ) ^ 2 ∣ (k : ℤ) - lam)
+    {D : G → SignType} (hD : IsSDS k lam D) (y : (ZMod 2 × ZMod 2) × V) :
+    (2 : ℤ) ∣ contract (red.comp φ) D y := by
+===== RuleECert.not_hasSDS
+lean/SignedDifferenceSets/RuleE.lean:319
+/-- A row Rule E kills has no SDS, whatever `Fintype` instance its group carries. -/
+theorem RuleECert.not_hasSDS {w : Row} {r : RuleECert} (h : r.Ok w)
+    (inst : Fintype (Grp w.ms)) : ¬ @HasSDS (Grp w.ms) _ inst w.k w.lam := by
+===== TwoPowerSlices.level_of_ac
+lean/SignedDifferenceSets/TwoPowerSlicesRow.lean:52
+theorem level_of_ac {m e : ℕ} {f : ℕ → ℤ} {μ : ℤ} (hper : ∀ t, f (t + 2 * 2 ^ m) = f t)
+    (hac : ∀ i < 2 * 2 ^ m, ∑ t ∈ range (2 * 2 ^ m), f t * f (t + i) =
+      (if i = 0 then 4 ^ e else 0) + μ) :
+    ∃ j0 < 2 ^ m, ∃ sg : ℤ, (sg = 1 ∨ sg = -1) ∧
+      ∀ t < 2 ^ m, f t - f (t + 2 ^ m) = if t = j0 then sg * 2 ^ e else 0 := by
+===== TwoPowerRing.two_pow_dvd_of_negacyclic
+lean/SignedDifferenceSets/TwoPowerRing.lean:344
+/-- 2 is totally ramified in `ℤ[ζ_{2K}]`, `K = 2^m`: an antiperiodic `d` (`d (t + K) = −d t`)
+with negacyclic autocorrelation `4^e·[i = 0]` (`i < K`) has `2^e ∣ d t`. -/
+theorem two_pow_dvd_of_negacyclic {m e : ℕ} {d : ℕ → ℤ} (hanti : ∀ t, d (t + 2 ^ m) = -d t)
+    (hac : ∀ i < 2 ^ m, ∑ u ∈ Finset.range (2 ^ m), d u * d (u + i) =
+      if i = 0 then 4 ^ e else 0) (t : ℕ) : (2 : ℤ) ^ e ∣ d t := by
+===== TwoPowerSlices.one_active
+lean/SignedDifferenceSets/TwoPowerSlices.lean:51
+theorem one_active {L e : ℕ} {x : ℕ → ℤ} (hd : ∀ j < L, (2 : ℤ) ^ e ∣ x j)
+    (hs : ∑ j ∈ range L, x j * x j = 4 ^ e) :
+    ((range L).filter fun j => x j ≠ 0).card = 1 ∧
+      ∀ j < L, x j = 0 ∨ x j = 2 ^ e ∨ x j = -2 ^ e := by
+===== TwoPowerSlices.not_hasSDS_of_sc2Row
+lean/SignedDifferenceSets/TwoPowerSlicesRow.lean:495
+every leaf fails (`rowCheck`). -/
+theorem not_hasSDS_of_sc2Row {ms aψ u0 : List ℕ} {aε us : List (List ℕ)} {r B c k e NN : ℕ}
+    {lam s0 : ℤ} {S : List (List ℤ)} {T : List (List ℕ)}
+    (hFψ : FormOk (2 ^ (B + 1)) aψ ms) (hFε : ∀ i : Fin r, FormOk 2 (aε.getD i []) ms)
+    (hprod : ms.prod = c * (2 ^ (B + 1) * 2 ^ r))
+    (h0ψ : (dotL ms aψ u0 : ZMod (2 ^ (B + 1))) = 1)
+    (h0ε : ∀ i : Fin r, (dotL ms (aε.getD i []) u0 : ZMod 2) = 0)
+    (hxψ : ∀ i : Fin r, (dotL ms aψ (us.getD i []) : ZMod (2 ^ (B + 1))) = 0)
+    (hxε : ∀ i j : Fin r, (dotL ms (aε.getD j []) (us.getD i []) : ZMod 2) =
+      if j = i then 1 else 0)
+    (hn : (k : ℤ) - lam = 4 ^ e) (hs0 : s0 * s0 = k + lam * ((ms.prod : ℤ) - 1))
+    (hNN : 2 * (NN : ℤ) = k - s0) (hnd : (ysOf r).Nodup)
+    (hS : S = (ysOf r).map fun y => (ysOf r).map fun a => chi a y)
+    (hsl : PrefOK (2 ^ r) c (2 ^ e) S T [])
+    {p : ℤ} {Gl : List ℤ}
+    (hrow : rowCheck T (2 ^ r) c (2 ^ e) s0 B NN p Gl = true) (inst : Fintype (Grp ms)) :
+    ¬ @HasSDS (Grp ms) _ inst k lam := by
+===== ModQSplit.not_hasSDS_of_modQ
+lean/SignedDifferenceSets/ModQSplit.lean:935
+/-- I17's split on a row: `RowOK` and every branch closed (`Concl`) leave no SDS. -/
+theorem not_hasSDS_of_modQ {v k : ℕ} [NeZero v] {lam : ℤ} {t q : ℕ} [hq : Fact q.Prime]
+    {labs exps reps : List ℕ} {fls rhos : List (List ℕ)} {prs : List (List ℕ × List ℕ)}
+    (h : RowOK v k lam t q labs exps reps fls rhos prs) (hc : Concl q reps.length prs []) :
+    ¬ HasSDS (ZMod v) k lam := by
+===== QuotSplit.not_hasSDS_of_quot
+lean/SignedDifferenceSets/QuotSplit.lean:983
+/-- A row from its quotient: no vector on `H` meets the demands with sum `s`. -/
+theorem not_hasSDS_of_quot {G H : Type*} [AddCommGroup G] [Fintype G] [AddCommGroup H]
+    [Fintype H] {k : ℕ} {lam : ℤ} (p : Proj G H) (c : ℕ) (s : ℤ)
+    (hc : Fintype.card G = c * Fintype.card H)
+    (hs : s * s = k + lam * ((Fintype.card G : ℤ) - 1))
+    (hno : ∀ b : H → ℤ, Demands c k lam b → ∑ x, b x = s → False) : ¬ HasSDS G k lam := by
+===== OrbitLattice.not_hasSDS_of_orbLat
+lean/SignedDifferenceSets/OrbitLattice.lean:1409
+/-- A row: `RowOK` (C9's `t`, the orbits, every pair's periods) and the tree below pair 0's
+`E` side close, for the sum `s` (`s² = k + λ (v − 1)`); then `ZMod v` has no SDS. -/
+theorem not_hasSDS_of_orbLat {v k : ℕ} [NeZero v] {lam : ℤ} {t q : ℕ} [hq : Fact q.Prime]
+    {labs exps reps : List ℕ} {fls rhos : List (List ℕ)} {p0 : List ℕ × List ℕ}
+    {prs : List (List ℕ × List ℕ)}
+    (h : ModQSplit.RowOK v k lam t q labs exps reps fls rhos (p0 :: prs)) {s : ℤ}
+    (hs : s * s = k + lam * ((v : ℤ) - 1)) {w : List ℤ} (hw : wts reps.length labs = w)
+    {gs : List ℕ}
+    (hT : TC q (fun y => y.length = reps.length ∧ okFull w k s (okRow v lam labs gs) y = true)
+      (prs.map fun p => (p.1.map (↑), p.2.map (↑))) [p0.1.map (↑)]) :
+    ¬ HasSDS (ZMod v) k lam := by
+===== Confinement.mul_le_of_confined
+lean/SignedDifferenceSets/Confinement.lean:514
+`p (p − 1) n ≤ (m / p) (p² − 1)`. -/
+theorem mul_le_of_confined {f : ZMod m → ℤ} {n : ℕ} {μ : ℤ}
+    (hf : ∀ g, ∑ h, f h * f (h + g) = (if g = 0 then (n : ℤ) else 0) + μ)
+    (hf1 : ∀ h, f h = -1 ∨ f h = 0 ∨ f h = 1)
+    {p : ℕ} (hp : p.Prime) (hp2 : p ≠ 2) (hpm : p * p ∣ m) (t : (ZMod m)ˣ) {y0 : ZMod m}
+    (hy0 : (p : ZMod m) * y0 = 0)
+    (hrel : ∀ u : ZMod m, ¬ p ∣ u.val →
+      Descent.chi (u * (t : ZMod m)) f = ZMod.stdAddChar (u * y0) * Descent.chi u f)
+    {b0 : ZMod m} (hTT : ((t : ZMod m) - 1) * ((t : ZMod m) - 1) = 0)
+    (hpT : (p : ZMod m) * ((t : ZMod m) - 1) = 0)
+    (hTP : ((t : ZMod m) - 1) * ((m / p : ℕ) : ZMod m) = 0)
+    (hb0 : ((t : ZMod m) - 1) * b0 = ((m / p : ℕ) : ZMod m))
+    (hgen : ∀ x : ZMod m, ¬ p ∣ x.val → ∀ k ∈ range p, ∃ i ∈ range p,
+      ((k * (m / p) : ℕ) : ZMod m) = (i : ZMod m) * (((t : ZMod m) - 1) * x))
+    (hP : (univ.filter fun z : ZMod m => (p : ZMod m) * z = 0).card = p)
+    (hA : (univ.filter fun x : ZMod m => p ∣ x.val).card = m / p) :
+    (p : ℤ) * (p - 1) * n ≤ ((m / p : ℕ) : ℤ) * ((p : ℤ) * p - 1) := by
+===== Confinement.not_hasSDS_of_confineRow
+lean/SignedDifferenceSets/Confinement.lean:795
+/-- A row meeting `ConfineRow` has no SDS on `ZMod m`: A1 at every level (`exists_level`),
+uniformity (`uniform`) and A2/A3 (`mul_le_of_confined`) bound `n`, against the last check. -/
+theorem not_hasSDS_of_confineRow {m : ℕ} [NeZero m] {k : ℕ} {lam : ℤ} {n p w t κ b0 : ℕ}
+    {R L : List (ℕ × ℕ × ℕ)} (h : ConfineRow m k lam n p w t κ b0 R L) :
+    ¬ HasSDS (ZMod m) k lam := by
+===== Confinement.exists_level
+lean/SignedDifferenceSets/Confinement.lean:214
+`p ∤ u` and `gcd(u, w) = g`. -/
+theorem exists_level {f : ZMod m → ℤ} {n : ℕ} {μ : ℤ} (hn : n ≠ 0)
+    (hf : ∀ g, ∑ h, f h * f (h + g) = (if g = 0 then (n : ℤ) else 0) + μ)
+    {p w : ℕ} (hp : p.Prime) (hm : m = p * p * w) (hq : Nat.Coprime (p * p) (2 * w))
+    (hpw : Nat.Coprime p (2 * w)) (t : (ZMod m)ˣ) (htp : (t : ZMod m) ^ p = 1)
+    (hS : ∑ l ∈ range p, (t : ZMod m) ^ l = p) {κ : ZMod m}
+    (hqκ : ((p * p : ℕ) : ZMod m) * κ = 0) (hwκ : (w : ZMod m) * (1 - κ) = 0)
+    {g : ℕ} (hg : g ∣ w) (hs : ∃ s : ZMod m, s * g * κ = κ)
+    (hinert : ∀ r : ℕ, r.Prime → r ∣ n → ∃ a e : ℕ, r ^ a ∣ m / g ∧
+      (t : ZMod m).val % (m / g) ≡ r ^ e [MOD m / g / r ^ a]) :
+    ∃ y : ZMod m, (p : ZMod m) * y = 0 ∧ ∀ u : ZMod m, ¬ p ∣ u.val → Nat.gcd u.val w = g →
+      Descent.chi (u * (t : ZMod m)) f = ZMod.stdAddChar (u * y) * Descent.chi u f := by
+===== Confinement.uniform
+lean/SignedDifferenceSets/Confinement.lean:362
+/-- Uniformity: if every level `g ∣ w` has `χ_(u t)(f) = ζ^(u Y_g) χ_u(f)` (`p Y_g = 0`) and the
+subset check holds for the level counts `ℓ_g`, `c_g`, then `Y_g = Y_1` for every `g`. -/
+theorem uniform {f : ZMod m → ℤ} {n : ℕ} {μ : ℤ}
+    (hf : ∀ g, ∑ h, f h * f (h + g) = (if g = 0 then (n : ℤ) else 0) + μ)
+    {p w : ℕ} (hp : p.Prime) (hm : m = p * p * w) (hpw : Nat.Coprime p w) (t : ZMod m)
+    (Y : ℕ → ZMod m)
+    (hY : ∀ g ∈ w.divisors, (p : ZMod m) * Y g = 0 ∧ ∀ u : ZMod m, ¬ p ∣ u.val →
+      Nat.gcd u.val w = g → Descent.chi (u * t) f = ZMod.stdAddChar (u * Y g) * Descent.chi u f)
+    (ℓ c : ℕ → ℕ)
+    (hℓ : ∀ g ∈ w.divisors,
+      ℓ g = (univ.filter fun u : ZMod m => ¬ p ∣ u.val ∧ Nat.gcd u.val w = g).card)
+    (hc : ∀ g ∈ w.divisors,
+      c g = (univ.filter fun u : ZMod m => p ∣ u.val ∧ Nat.gcd u.val w = g).card)
+    (hsub : ∀ S ∈ w.divisors.powerset, 1 ∈ S →
+      ((p * w : ℕ) : ℤ) ∣ n * ∑ g ∈ w.divisors, (if g ∈ S then (ℓ g : ℤ) else -(c g : ℤ)) →
+        S = w.divisors) :
+    ∀ g ∈ w.divisors, Y g = Y 1 := by
+===== IntegerChannel.exists_level_sign
+lean/SignedDifferenceSets/IntegerChannel.lean:248
+the level. -/
+theorem exists_level_sign {f : ZMod m → ℤ} {n : ℕ} {μ : ℤ} (hn : n ≠ 0)
+    (hf : ∀ g, ∑ h, f h * f (h + g) = (if g = 0 then (n : ℤ) else 0) + μ)
+    {p w : ℕ} (hp : p.Prime) (hm : m = p * w) (hpw : Nat.Coprime p w) (hpe : Even (p - 1))
+    (hgcd : Nat.gcd (p - 1) (2 * w) = 2)
+    (t : (ZMod m)ˣ) (htr : (t : ZMod m) ^ (p - 1) = 1) {κ : ZMod m}
+    (hS : ∑ l ∈ range (p - 1), (t : ZMod m) ^ l = ((p - 1 : ℕ) : ZMod m) * (1 - κ))
+    (hpκ : (p : ZMod m) * κ = 0) (hwκ : (w : ZMod m) * (1 - κ) = 0)
+    {g : ℕ} (hg : g ∣ w)
+    (hinert : ∀ r : ℕ, r.Prime → r ∣ n → ∃ a e : ℕ, r ^ a ∣ m / g ∧
+      (t : ZMod m).val % (m / g) ≡ r ^ e [MOD m / g / r ^ a]) :
+    ∃ (σ : ℤ) (y : ZMod m), (σ = 1 ∨ σ = -1) ∧ (p : ZMod m) * y = 0 ∧
+      ∀ u : ZMod m, ¬ p ∣ u.val → Nat.gcd u.val w = g →
+        Descent.chi (u * (t : ZMod m)) f = σ * ZMod.stdAddChar (u * y) * Descent.chi u f := by
+===== IntegerChannel.fixed_of_rel
+lean/SignedDifferenceSets/IntegerChannel.lean:823
+/-- If `χ_(u t)(f) = χ_u(f)` at every faithful `u` (`w u ≠ 0`) and `t` fixes `V`, then
+`f(t x) = f(x)`: `f(t ·) − f` is `U`-periodic and vanishes on `V`. -/
+theorem fixed_of_rel {f : ZMod m → ℤ} {p w : ℕ} (hm : m = p * w) (hw : 0 < w)
+    (t : (ZMod m)ˣ) (htV : ∀ z : ZMod m, (w : ZMod m) * z = 0 → (t : ZMod m) * z = z)
+    {κ : ZMod m} (hpκ : (p : ZMod m) * κ = 0) (hwκ : (w : ZMod m) * (1 - κ) = 0)
+    (hrel : ∀ u : ZMod m, (w : ZMod m) * u ≠ 0 →
+      Descent.chi (u * (t : ZMod m)) f = Descent.chi u f) :
+    ∀ x, f ((t : ZMod m) * x) = f x := by
+===== IntegerChannel.mul_le_of_fixed
+lean/SignedDifferenceSets/IntegerChannel.lean:870
+`∑ f(x)(f(x) − f(x + z)) = (p − 1) n`: `(p − 1) n ≤ 4 (p − 1) w`. -/
+theorem mul_le_of_fixed {f : ZMod m → ℤ} {n : ℕ} {μ : ℤ}
+    (hf : ∀ g, ∑ h, f h * f (h + g) = (if g = 0 then (n : ℤ) else 0) + μ)
+    (hf1 : ∀ h, f h = -1 ∨ f h = 0 ∨ f h = 1)
+    {p w : ℕ} (hm : m = p * w) (hp : 0 < p) (hw : 0 < w)
+    (t : ZMod m) (hfix : ∀ x, f (t * x) = f x)
+    (htV : ∀ z : ZMod m, (w : ZMod m) * z = 0 → t * z = z)
+    {κ : ZMod m} (hpκ : (p : ZMod m) * κ = 0) (hwκ : (w : ZMod m) * (1 - κ) = 0)
+    (hU : ∀ z : ZMod m, (p : ZMod m) * z = 0 → z ≠ 0 → ∃ i : ℕ, z = t ^ i * w)
+    (hP : (univ.filter fun z : ZMod m => (p : ZMod m) * z = 0).card = p)
+    (hV : (univ.filter fun z : ZMod m => (w : ZMod m) * z = 0).card = w) :
+    ((p : ℤ) - 1) * n ≤ 4 * ((p : ℤ) - 1) * w := by
+===== IntegerChannel.not_hasSDS_of_channelRow
+lean/SignedDifferenceSets/IntegerChannel.lean:1077
+(`fixed_of_rel`, `mul_le_of_fixed`) give `n ≤ 4 w`, against the last check. -/
+theorem not_hasSDS_of_channelRow {m : ℕ} [NeZero m] {k : ℕ} {lam : ℤ} {n p w t κ b0 : ℕ}
+    {R L : List (ℕ × ℕ × ℕ)} {Vs : List ℕ} (h : ChannelRow m k lam n p w t κ b0 R L Vs) :
+    ¬ HasSDS (ZMod m) k lam := by
+===== FibreResidue.false_of_resSearch_fixed
+lean/SignedDifferenceSets/FibreResidueSearch.lean:284
+/-- No SDS fixed by `t` (giving the ties) and by `t'` (giving the residues mod `f`) whose fibre
+sums `resSearch` rules out for `s` and `−s`. -/
+theorem false_of_resSearch_fixed {k : ℕ} {lam : ℤ} {D : G → SignType} (hD : IsSDS k lam D)
+    {t t' u : ℕ} (hu : ∀ x : G, (u * t) • x = x) (hfix : ∀ x : G, D (t • x) = D x)
+    (hfix' : ∀ x : G, D (t' • x) = D x)
+    {φ : G →+ H} (hφ : Function.Surjective φ) {ι : ZMod q →+ G} (hι : ∀ y, ι y = 0 → y = 0)
+    (hφι : ∀ y, φ (ι y) = 0) (hcard : Fintype.card G = q * Fintype.card H)
+    {a : ℕ} (haφ : ∀ x : G, φ (a • x) = φ x) (hat : ∀ x : G, t' • (a • x) = a • x)
+    {T : Finset (ZMod q)} {f : ℕ} (hT : OrbitCert q (t' : ZMod q) T f) {s : ℤ}
+    (hss : s * s = k + lam * ((Fintype.card G : ℤ) - 1)) {ord pos : List ℕ} {ts : List Bool}
+    (ho : OrderOK (Indexed.size H) (Indexed.addIdx H) t ord pos ts = true)
+    (hn : resSearch (Indexed.size H) (Indexed.addIdx H) q (k + lam * ((q : ℤ) - 1)) (lam * q) k
+      s f pos ts = true)
+    (hn' : resSearch (Indexed.size H) (Indexed.addIdx H) q (k + lam * ((q : ℤ) - 1)) (lam * q) k
+      (-s) f pos ts = true) : False := by
+===== FibreResidue.false_of_varCheck
+lean/SignedDifferenceSets/FibreResidue.lean:102
+/-- S2 and S3: no SDS fixed by `t` passes `varCheck`. -/
+theorem false_of_varCheck {k : ℕ} {lam : ℤ} {D : G → SignType} (hD : IsSDS k lam D) {t : ℕ}
+    (hfix : ∀ x : G, D (t • x) = D x)
+    {φ : G →+ H} (hφ : Function.Surjective φ) {ι : ZMod q →+ G} (hι : ∀ y, ι y = 0 → y = 0)
+    (hφι : ∀ y, φ (ι y) = 0) (hcard : Fintype.card G = q * Fintype.card H)
+    {a : ℕ} (haφ : ∀ x : G, φ (a • x) = φ x) (hat : ∀ x : G, t • (a • x) = a • x)
+    {T : Finset (ZMod q)} {f : ℕ} (hT : OrbitCert q (t : ZMod q) T f) {s : ℤ}
+    (hss : s * s = k + lam * ((Fintype.card G : ℤ) - 1))
+    (hchk : varCheck (Fintype.card H) q f (k + lam * ((q : ℤ) - 1)) s = true) : False := by
+===== CrossLink.not_hasSDS_of_linkRow
+lean/SignedDifferenceSets/CrossLink.lean:805
+/-- No SDS on a row meeting `LinkRow`: C9's translate (`exists_translate_fixed_list`) is fixed by
+every `u ∈ us` and `false_of_link` applies. -/
+theorem not_hasSDS_of_linkRow {ms : List ℕ} {k : ℕ} {lam : ℤ} {t m s0 gG qq : ℕ} {us : List ℕ}
+    {cls : List (List ℕ)} {quos : List Quo} {shifts : List ℕ}
+    (h : LinkRow ms k lam t m s0 gG qq us cls quos shifts) (inst : Fintype (Grp ms)) :
+    ¬ @HasSDS (Grp ms) _ inst k lam := by
+===== OrbitFibres.not_hasSDS_of_row
+lean/SignedDifferenceSets/OrbitFibres.lean:1041
+/-- R73's rules 1 and 2: a row meeting `OFRow` and `rowCheck` has no SDS. -/
+theorem not_hasSDS_of_row {ms es ds : List ℕ} {k : ℕ} {lam : ℤ} {q : ℕ} {s : ℤ} {qs : List ℕ}
+    {fixTs : List (ℕ × List ℕ)} {f : ℕ} {classes : List Cls} (h : OFRow ms es ds k lam q s qs)
+    (hc : rowCheck ms es ds k lam q s qs fixTs f classes = true) (inst : Fintype (Grp ms)) :
+    ¬ @HasSDS (Grp ms) _ inst k lam := by
+===== OrbitImage.not_hasSDS_of_f2Row
+lean/SignedDifferenceSets/OrbitImage.lean:841
+/-- Rule F2 (R81): a row meeting `F2Row` whose `f2Check` holds has no SDS. -/
+theorem not_hasSDS_of_f2Row {ms : List ℕ} {k : ℕ} {lam s : ℤ} {qs : List ℕ} {t : ℕ}
+    {fs : List ℕ} {dss : List (List ℕ)} (h : F2Row ms k lam s qs t fs)
+    (hc : f2Check ms k lam s t dss = true) (inst : Fintype (Grp ms)) :
+    ¬ @HasSDS (Grp ms) _ inst k lam := by
+===== PeriodPair.not_hasSDS_pair
+lean/SignedDifferenceSets/PeriodPair.lean:333
+/-- Q1–Q3: no SDS in `F × Z_r` (`3F = 0`, `n = p ≡ 1 mod 3` prime) when the class counts give
+the pair and Q3a or Q3b kills it. -/
+theorem not_hasSDS_pair (h3 : ∀ f : F, 3 • f = 0) {k : ℕ} {lam : ℤ} {p : ℕ}
+    (hp : p.Prime) (hn : (k : ℤ) - lam = p) (hp3 : p % 3 = 1)
+    (hcop : Nat.Coprime p (Fintype.card F * r)) (hr1 : 1 ≤ r)
+    (cls : ZMod r → Fin 3) (rep : Fin 3 → ZMod r)
+    (hP : ∀ a : ZMod r, ∃ i : ℕ, (p : ZMod r) ^ i * rep (cls a) = a)
+    {b₁ b₂ : ZMod r} (hb₁ : b₁ ≠ 0) (hb₂ : b₂ ≠ 0)
+    (hM : ∀ i j, 4 * clsCount cls 0 i j - 2 * clsCount cls b₁ i j - 2 * clsCount cls b₂ i j =
+      zc i * zc j + r * (vc i * vc j))
+    (hM' : ∀ i j, zc i * vc j - vc i * zc j = 2 * (clsCount cls b₁ i j - clsCount cls b₂ i j))
+    {c N X : ℕ} (hc : Fintype.card F = c) (hkill : PairKills p r c N X) :
+    ¬ HasSDS (F × ZMod r) k lam := by
+===== IndexQSplit.autocorr_split
+lean/SignedDifferenceSets/IndexQSplit.lean:91
+/-- `W = w ∘ ψ` has autocorrelation `n [h = 0]`. -/
+theorem autocorr_split {H : Type*} [AddCommGroup H] [Fintype H] [DecidableEq H]
+    (hD : IsSDS k lam D) {p : G} (hp2 : p + p = 0) (ψ : H →+ G) (hψ : Function.Injective ψ)
+    (hpψ : ∀ h, ψ h ≠ p) (hcov : ∀ x, D (x + p) = D x ∨ (∃ h, ψ h = x) ∨ ∃ h, ψ h + p = x)
+    (h : H) : ∑ z, shiftDiff D p (ψ z) * shiftDiff D p (ψ (z + h)) =
+      if h = 0 then (k : ℤ) - lam else 0 := by
+===== IndexQSplit.abs_shiftDiff_le
+lean/SignedDifferenceSets/IndexQSplit.lean:42
+theorem abs_shiftDiff_le (D : G → SignType) (p x : G) : |shiftDiff D p x| ≤ 2 := by
+===== IndexQSplit.shiftDiff_nsmul
+lean/SignedDifferenceSets/IndexQSplit.lean:134
+/-- `W` is fixed by a multiplier `t` of `D` with `t p = p`. -/
+theorem shiftDiff_nsmul {t : ℕ} (ht : ∀ x, D (t • x) = D x) {p : G} (htp : t • p = p) (x : G) :
+    shiftDiff D p (t • x) = shiftDiff D p x := by
+===== IndexQSplit.false_of_splitCheck
+lean/SignedDifferenceSets/IndexQSplit.lean:478
+/-- `splitCheck` rules out `W` on `L × K` in `[−c, c]`, fixed by `t` (`t` trivial on `K`), with
+autocorrelation `n [h = 0]`. -/
+theorem false_of_splitCheck [DecidableEq L] [DecidableEq K] {t : ℕ} {n c : ℤ} (hc : 0 ≤ c)
+    (h : splitCheck (Indexed.size L) (Indexed.size K) (Indexed.addIdx L)
+      (Indexed.addIdx (L × K)) t n c = true)
+    (W : L × K → ℤ) (hbox : ∀ z, |W z| ≤ c) (hinv : ∀ z, W (t • z) = W z)
+    (htK : ∀ a : K, t • a = a) (hcorr : ∀ h, ∑ z, W z * W (z + h) = if h = 0 then n else 0) :
+    False := by
+===== IndexQRows.not_hasSDS_z140
+NOT FOUND
+===== LineBudgets.not_hasSDS_data
+lean/SignedDifferenceSets/LineBudgets.lean:375
+the separation on `ker ρ`. -/
+theorem not_hasSDS_data {k i s : ℕ} {lam : ℤ} (a₀ a₁ : List ℕ) (vA P : List (List ℕ))
+    (h : MapOk ms (3 :: 3 :: v :: vs) (a₀ :: a₁ :: vA))
+    (hsurj : SurjCert ms (3 :: 3 :: v :: vs) (a₀ :: a₁ :: vA) P)
+    (hn : (3 : ℤ) ^ 2 ∣ (k : ℤ) - lam) (hi : 0 < i) (hvs : ∀ d ∈ v :: vs, d ∣ 3 ^ i + 1)
+    (hcard : ms.prod = 9 * (v :: vs).prod)
+    (hs : (s : ℤ) ^ 2 = k + lam * (9 * ((v :: vs).prod : ℕ) - 1))
+    (hex : excluded (v :: vs).prod k lam s = true) : ¬ HasSDS (Grp ms) k lam := by
+===== CosetOwnership.not_hasSDS_pigeon
+lean/SignedDifferenceSets/CosetOwnership.lean:629
+/-- S8 at `n = 4p²`, rule A: when every channel of `(p, W, n')` is one coset with lines of both
+signs, the `p + 1` directions need `p + 1` distinct cosets. -/
+theorem not_hasSDS_pigeon {k i n' : ℕ} {lam : ℤ} (hn : (k : ℤ) - lam = p ^ 2 * n')
+    (hn' : 0 < n') (hi : 0 < i) (hc : ∀ x : W, p ^ i • x = -x) (hcert : CycloFacts p 1)
+    (hsc : SupportCert p n' W) (hloc : LocalOk p n' (BothSigns p))
+    (hW : Fintype.card W < p + 1) : ¬ HasSDS ((ZMod p × ZMod p) × W) k lam := by
+===== CosetOwnership.not_hasSDS_of_not_dvd
+lean/SignedDifferenceSets/CosetOwnership.lean:709
+/-- Rule B: no SDS when `p² ∤ k`. -/
+theorem not_hasSDS_of_not_dvd {k i n' : ℕ} {lam : ℤ} (hn : (k : ℤ) - lam = p ^ 2 * n')
+    (hi : 0 < i) (hc : ∀ x : W, p ^ i • x = -x) (hcert : CycloFacts p 1)
+    (hsc : SupportCert p n' W) (hloc : LocalOk p n' (AllSigns p)) (hk : ¬ p ^ 2 ∣ k) :
+    ¬ HasSDS ((ZMod p × ZMod p) × W) k lam := by
+===== RuleD.not_hasSDS
+lean/SignedDifferenceSets/RuleD.lean:606
+/-- Rule D: no SDS when `ruleDCheck` holds. -/
+theorem not_hasSDS {m : ℕ} {s C : ℤ} (hn : (k : ℤ) - lam = p ^ 2 * m ^ 2) (hm0 : 0 < m)
+    (hpm : ¬ (p : ℤ) ∣ m) {i : ℕ} (hi : 0 < i) (hc : ∀ x : W, p ^ i • x = -x)
+    (hcert : CycloFacts p 1)
+    (hscW : ∀ r : ℕ, r.Prime → (r : ℤ) ∣ m → ∃ i, 0 < i ∧ ∀ x : W, r ^ i • x = -x)
+    (hcopW : IsCoprime (Fintype.card W : ℤ) ((p : ℤ) * m))
+    (hscP : ∀ r : ℕ, r.Prime → (r : ℤ) ∣ m → ∃ i, 0 < i ∧ ∀ x : ZMod p, r ^ i • x = -x)
+    (hW : 2 ≤ Fintype.card W)
+    (hchk : ruleDCheck p m (Fintype.card W) k lam s C = true) :
+    ¬ HasSDS ((ZMod p × ZMod p) × W) k lam := by
+===== RuleD.not_hasSDS_joint
+lean/SignedDifferenceSets/RuleDJoint.lean:218
+/-- Rule D with the joined columns of the special coset: no SDS when `jointCheck` holds. -/
+theorem not_hasSDS_joint {k : ℕ} {lam : ℤ} {m : ℕ} {s C : ℤ}
+    (hn : (k : ℤ) - lam = p ^ 2 * m ^ 2) (hm0 : 0 < m)
+    (hpm : ¬ (p : ℤ) ∣ m) {i : ℕ} (hi : 0 < i) (hc : ∀ x : W, p ^ i • x = -x)
+    (hcert : CycloFacts p 1)
+    (hscW : ∀ r : ℕ, r.Prime → (r : ℤ) ∣ m → ∃ i, 0 < i ∧ ∀ x : W, r ^ i • x = -x)
+    (hcopW : IsCoprime (Fintype.card W : ℤ) ((p : ℤ) * m))
+    (hscP : ∀ r : ℕ, r.Prime → (r : ℤ) ∣ m → ∃ i, 0 < i ∧ ∀ x : ZMod p, r ^ i • x = -x)
+    (hW : 2 ≤ Fintype.card W)
+    (hchk : jointCheck p m (Fintype.card W) k lam s C = true) :
+    ¬ HasSDS ((ZMod p × ZMod p) × W) k lam := by
+===== RuleD.not_hasSDS_vec
+lean/SignedDifferenceSets/RuleDVec.lean:246
+/-- Rule D with an enumerated contraction on `W = ZMod N`: no SDS when `vecCheck` holds. -/
+theorem not_hasSDS_vec {N : ℕ} [NeZero N] {k : ℕ} {lam : ℤ} {m : ℕ} {s C Q : ℤ}
+    [Fact p.Prime] (hn : (k : ℤ) - lam = p ^ 2 * m ^ 2) (hm0 : 0 < m)
+    (hpm : ¬ (p : ℤ) ∣ m) {i : ℕ} (hi : 0 < i) (hc : ∀ x : ZMod N, p ^ i • x = -x)
+    (hcert : CycloFacts p 1)
+    (hscP : ∀ r : ℕ, r.Prime → (r : ℤ) ∣ m → ∃ i, 0 < i ∧ ∀ x : ZMod p, r ^ i • x = -x)
+    (hchk : vecCheck p m N k lam s C Q = true) :
+    ¬ HasSDS ((ZMod p × ZMod p) × ZMod N) k lam := by
+===== CentreDichotomy.dichotomy
+lean/SignedDifferenceSets/CentreDichotomy.lean:256
+constant mod `p`. -/
+theorem dichotomy {k c : ℕ} {lam : ℤ} {D : G → SignType} (hD : IsSDS k lam D)
+    (hr : r.Prime) (hpr : p ≠ r) (ψ : G →+ ZMod p × ZMod r) (hψ : Function.Surjective ψ)
+    (hcard : Fintype.card G = c * (p * r)) (hn : 0 < (k : ℤ) - lam)
+    (hnr : ¬ (r : ℤ) ∣ (k : ℤ) - lam) (t : ℕ) (ht : Nat.Coprime t (p * r))
+    (hT : (r : ZMod (p * r)) * t = r)
+    (hq : ∀ q : ℕ, q.Prime → (q : ℤ) ∣ (k : ℤ) - lam →
+      ∃ a e : ℕ, q ^ a ∣ p * r ∧ t % (p * r) ≡ q ^ e [MOD (p * r) / q ^ a])
+    (hmul : ∀ q : ℕ, q.Prime → (q : ℤ) ∣ (k : ℤ) - lam →
+      ∃ f : ℕ, ∀ x : ZMod r, t • x = q ^ f • x)
+    (ht1 : (t : ZMod r) ≠ 1) :
+    (∃ z : ZMod r, ∀ a w, contract ψ D (a, (t : ZMod r) * w + z) = contract ψ D (a, w + z)) ∨
+      ∀ w, (p : ℤ) ∣ contractV ψ D w - contractV ψ D 0 := by
+===== CentreDichotomy.sq_dvd_of_const_mod
+lean/SignedDifferenceSets/CentreDichotomy.lean:229
+/-- Case II forces `p² ∣ n`: `F_V = F_V(0) + p E` turns the autocorrelation gap `n` into
+`p²` times that of `E`. -/
+theorem sq_dvd_of_const_mod (hr : r.Prime) (f : ZMod r → ℤ) {n μ : ℤ}
+    (hA : ∀ h, ∑ w, f w * f (w + h) = (if h = 0 then n else 0) + μ)
+    (hc : ∀ w, (p : ℤ) ∣ f w - f 0) : (p : ℤ) ^ 2 ∣ n := by
+===== CentreDichotomy.not_hasSDS_dich
+lean/SignedDifferenceSets/CentreDichotomy.lean:354
+(case II). -/
+theorem not_hasSDS_dich {k n c t t₂ : ℕ} {lam s : ℤ} (hr : r.Prime) (hpr : p ≠ r)
+    (ψ : G →+ ZMod p × ZMod r) (hψ : Function.Surjective ψ)
+    (hcard : Fintype.card G = c * (p * r)) (hn : (k : ℤ) - lam = n) (hn0 : 0 < n)
+    (hnr : ¬ (r : ℤ) ∣ (k : ℤ) - lam) (ht : Nat.Coprime t (p * r))
+    (hT : (r : ZMod (p * r)) * t = r) (htan : TanOK (p * r) t n) (hmul : MultOK r t n)
+    (ht1 : (t : ZMod r) ≠ 1) (hss : s * s = k + lam * ((c * (p * r) : ℕ) - 1))
+    (hI : cosetCheck (Indexed.size (ZMod p × ZMod r)) (Indexed.addIdx (ZMod p × ZMod r)) c k lam
+      t s = true)
+    (hII : n % p ^ 2 ≠ 0 ∨ (MultOK r t₂ n ∧ Nat.Coprime t₂ r ∧
+      ∀ res < p, cosetCheckR (Indexed.size (ZMod r)) (Indexed.addIdx (ZMod r)) (c * p) k lam t₂
+        s p res = true)) :
+    ¬ HasSDS G k lam := by
+===== KroneckerExempt.not_hasSDS_sc_exempt
+lean/SignedDifferenceSets/KroneckerExempt.lean:444
+/-- `RuleT.not_hasSDS_sc` (Ma's step, `q = p`, `B = 2`) with `ExemptOK` for `TanOK`. -/
+theorem not_hasSDS_sc_exempt {n' i M t : ℕ} {reps lab : List ℕ} (hr : r.Prime)
+    (hpr : p ≠ r) (hn : (k : ℤ) - lam = p ^ 2 * n') (hn' : 0 < n')
+    (hnr : ¬ (r : ℤ) ∣ (k : ℤ) - lam) (ht : Nat.Coprime t (p * r))
+    (hT : (r : ZMod (p * r)) * t = r) (htan : ExemptOK (p * r) t (p ^ 2 * n'))
+    (ht1 : (t : ZMod r) ≠ 1) (hi : 0 < i) (hc : ∀ x : ZMod r, p ^ i • x = -x)
+    (hcert : CycloFacts p 1) (hM : M = n') (hlab : LabOK r t reps lab)
+    (hs : SearchOK p r M 2 reps lab) :
+    ¬ HasSDS ((ZMod p × ZMod p) × ZMod r) k lam :=
+===== KleinTomography.klein_demands
+lean/SignedDifferenceSets/KleinTomography.lean:188
+/-- The three twists of the contraction to `K` meet `TwistDemands (k − λ)`, and with the
+contraction they add up to a multiple of `4`. -/
+theorem klein_demands {k : ℕ} {lam : ℤ} {D : G → SignType} (hD : IsSDS k lam D)
+    (φ : G →+ ZMod 2 × ZMod 2 × K) (hφ : Function.Surjective φ) :
+    TwistDemands ((k : ℤ) - lam) (contract (base φ) D) (twist (eps₁ φ) (base φ) D) ∧
+      TwistDemands ((k : ℤ) - lam) (contract (base φ) D) (twist (eps₂ φ) (base φ) D) ∧
+      TwistDemands ((k : ℤ) - lam) (contract (base φ) D)
+        (twist (eps₁ φ + eps₂ φ) (base φ) D) ∧
+      ∀ h, (4 : ℤ) ∣ contract (base φ) D h + twist (eps₁ φ) (base φ) D h +
+        twist (eps₂ φ) (base φ) D h + twist (eps₁ φ + eps₂ φ) (base φ) D h := by
+===== KleinTomography.not_hasSDS_of_kleinKills
+lean/SignedDifferenceSets/KleinTomography.lean:369
+/-- No SDS on a group onto `ZMod 2 × ZMod 2 × ZMod 3` with parameters that `KleinKills` rules
+out. -/
+theorem not_hasSDS_of_kleinKills {G : Type*} [AddCommGroup G] [Fintype G] {k : ℕ} {lam : ℤ}
+    (φ : G →+ ZMod 2 × ZMod 2 × ZMod 3) (hφ : Function.Surjective φ)
+    (h : KleinKills (Fintype.card G) k lam) : ¬ HasSDS G k lam := by
+===== KleinTomography.KleinCert.not_hasSDS
+lean/SignedDifferenceSets/KleinTomography.lean:422
+/-- A row with a valid quotient onto `Grp [2, 2, 3]` whose parameters `KleinKills` rules out has
+no SDS, whatever `Fintype` instance its group carries. -/
+theorem KleinCert.not_hasSDS {w : Row} {c : KleinCert} {v : ℕ} (h : c.Valid w)
+    (hv : w.ms.prod = v) (hk : KleinKills v w.k w.lam) (inst : Fintype (Grp w.ms)) :
+    ¬ @HasSDS (Grp w.ms) _ inst w.k w.lam := by
+===== TwistBox.not_hasSDS_90_18_2
+lean/SignedDifferenceSets/TwistSelfConj.lean:201
+/-- No SDS `(90, 18, 2)` on a group onto `ZMod 2 × ZMod 3 × ZMod 3`. -/
+theorem not_hasSDS_90_18_2 (φ : G →+ ZMod 2 × (ZMod 3 × ZMod 3)) (hφ : Function.Surjective φ)
+    (hcard : Fintype.card G = 90) : ¬ HasSDS G 18 2 := by
+===== TwistBox.not_hasSDS_90_72_8
+lean/SignedDifferenceSets/TwistSelfConj.lean:214
+/-- No SDS `(90, 72, 8)` on a group onto `ZMod 2 × ZMod 3 × ZMod 3`. -/
+theorem not_hasSDS_90_72_8 (φ : G →+ ZMod 2 × (ZMod 3 × ZMod 3)) (hφ : Function.Surjective φ)
+    (hcard : Fintype.card G = 90) : ¬ HasSDS G 72 8 := by
+===== not_hasSDS_of_join1Row
+lean/SignedDifferenceSets/ChannelJoin.lean:681
+`us ∈ ker`, `CosetRow` for `(n, 0, s₂)`) pass `cosetListCheck` and `join1` pairs none of them up. -/
+theorem not_hasSDS_of_join1Row {ms ds as us : List ℕ} {k n t : ℕ} {lam s s₂ : ℤ}
+    {Lc Lx : List (List ℕ)} (hdv : Dvds ds ms) (hF : FormOk 2 as ms)
+    (hu : quot ms ds hdv (Grp.ofList ms us) = 0) (hεu : form 2 as ms hF (Grp.ofList ms us) = 1)
+    (hn : (n : ℤ) = k - lam) (hlam : 0 ≤ lam) (hrow : CosetRow ms ds 2 k lam t s)
+    (hrow₂ : CosetRow ms ds 2 n 0 t s₂)
+    (hc : onGrp ds (fun v add => cosetListCheck v add 2 k lam t s Lc) = true)
+    (hx : onGrp ds (fun v add => cosetListCheck v add 2 n 0 t s₂ Lx) = true)
+    (hj : onGrp ds (fun v add => join1 v add t 2 k Lc Lx) = true)
+    (inst : Fintype (Grp ms)) : ¬ @HasSDS (Grp ms) _ inst k lam := by
+===== not_hasSDS_of_klein3Row
+lean/SignedDifferenceSets/Klein3.lean:433
+choice for any entry of `VL0`. -/
+theorem not_hasSDS_of_klein3Row {ms ds as₁ as₂ as₃ us₁ us₂ us₃ : List ℕ} {c k n t : ℕ}
+    {lam s s₂ : ℤ} {L0 L1 : List (List ℕ)} {VL0 VL1 : List (List ℤ)}
+    {Bk : List (ℕ × List (List ℤ))} (hdv : Dvds ds ms)
+    (hF₁ : FormOk 2 as₁ ms) (hF₂ : FormOk 2 as₂ ms) (hF₃ : FormOk 2 as₃ ms)
+    (hu₁ : quot ms ds hdv (Grp.ofList ms us₁) = 0) (hu₂ : quot ms ds hdv (Grp.ofList ms us₂) = 0)
+    (hu₃ : quot ms ds hdv (Grp.ofList ms us₃) = 0)
+    (h₁₁ : form 2 as₁ ms hF₁ (Grp.ofList ms us₁) = 1)
+    (h₂₁ : form 2 as₂ ms hF₂ (Grp.ofList ms us₁) = 0)
+    (h₃₁ : form 2 as₃ ms hF₃ (Grp.ofList ms us₁) = 0)
+    (h₁₂ : form 2 as₁ ms hF₁ (Grp.ofList ms us₂) = 0)
+    (h₂₂ : form 2 as₂ ms hF₂ (Grp.ofList ms us₂) = 1)
+    (h₃₂ : form 2 as₃ ms hF₃ (Grp.ofList ms us₂) = 0)
+    (h₁₃ : form 2 as₁ ms hF₁ (Grp.ofList ms us₃) = 0)
+    (h₂₃ : form 2 as₂ ms hF₂ (Grp.ofList ms us₃) = 0)
+    (h₃₃ : form 2 as₃ ms hF₃ (Grp.ofList ms us₃) = 1)
+    (hn : (n : ℤ) = k - lam) (hlam : 0 ≤ lam) (hrow : CosetRow ms ds (8 * c) k lam t s)
+    (hrow₂ : CosetRow ms ds (8 * c) n 0 t s₂)
+    (hc : onGrp ds (fun v add => cosetListCheck v add (8 * c) k lam t s L0) = true)
+    (hx : onGrp ds (fun v add => cosetListCheck v add (8 * c) n 0 t s₂ L1) = true)
+    (hv0 : onGrp ds (fun v add => decide (L0.map (vecOf v add t (8 * c)) = VL0)) = true)
+    (hv1 : onGrp ds (fun v add => decide (L1.map (vecOf v add t (8 * c)) = VL1)) = true)
+    {A : List (List ℤ)} (hA : onGrp ds (fun v add => decide (cands v add VL1 = A)) = true)
+    (hj : ∀ E₀ ∈ VL0, join3Grp ds c E₀ A Bk = true)
+    (inst : Fintype (Grp ms)) : ¬ @HasSDS (Grp ms) _ inst k lam := by
+===== not_hasSDS_of_z4z2Row
+lean/SignedDifferenceSets/Z4Z2Join.lean:755
+choice: no SDS. -/
+theorem not_hasSDS_of_z4z2Row {ms A₁ a₂ us₁ us₂ : List ℕ} {v M c k n t : ℕ} {lam s₀ s₂ : ℤ}
+    (hM : M = 4 * v) (hv : 0 < v) (hdv : v ∣ M) (h2 : 2 ∣ M) (hjM : M ∣ 2 * v * 2)
+    (hF₁ : FormOk M A₁ ms) (hF₂ : FormOk 2 a₂ ms)
+    (hu₁ : form M A₁ ms hF₁ (Grp.ofList ms us₁) = 1)
+    (hu₁' : form 2 a₂ ms hF₂ (Grp.ofList ms us₁) = 0)
+    (hu₂ : form M A₁ ms hF₁ (Grp.ofList ms us₂) = 0)
+    (hu₂' : form 2 a₂ ms hF₂ (Grp.ofList ms us₂) = 1)
+    (hprod : ms.prod = c * (2 * M))
+    (hK : ∀ d : ZMod M, ((ZMod.castHom hdv (ZMod v)) d = 0 ∧ (ZMod.castHom h2 (ZMod 2)) d = 0) ↔
+      d = 0 ∨ d = ((2 * v : ℕ) : ZMod M))
+    (hs0 : ((2 * v : ℕ) : ZMod M) ≠ 0)
+    (hj1 : zmodMul 2 M (2 * v) hjM 1 = ((2 * v : ℕ) : ZMod M))
+    (hpar : ∀ y : ZMod M, bitSign ((ZMod.castHom h2 (ZMod 2)) y) = sgY y.val)
+    (hπv : ∀ y : ZMod M, ((ZMod.castHom hdv (ZMod v)) y).val = y.val % v)
+    (hpp : ∀ e : ZMod 2, ∀ z : ZMod v,
+      ∃ y : ZMod M, (ZMod.castHom h2 (ZMod 2)) y = e ∧ (ZMod.castHom hdv (ZMod v)) y = z)
+    (hn : (n : ℤ) = k - lam) (hn0 : 0 < n) (hlam : 0 ≤ lam) (hcop : Nat.Coprime v n)
+    (htH : Nat.Coprime t v)
+    (hpf : ∀ p ∈ List.range (n + 1), n % p = 0 → IsPrimeTD p →
+      ∃ f ∈ List.range v, t % v = p ^ f % v)
+    (hs : s₀ * s₀ = k + lam * ((ms.prod : ℤ) - 1)) (hs₂ : s₂ * s₂ = n)
+    {L0 L1 : List (List ℕ)} {VL0 VL1 A : List (List ℤ)}
+    (hc : onGrp [v] (fun v add => cosetListCheck v add (8 * c) k lam t s₀ L0) = true)
+    (hx : onGrp [v] (fun v add => cosetListCheck v add (8 * c) n 0 t s₂ L1) = true)
+    (hv0 : onGrp [v] (fun v add => decide (L0.map (vecOf v add t (8 * c)) = VL0)) = true)
+    (hv1 : onGrp [v] (fun v add => decide (L1.map (vecOf v add t (8 * c)) = VL1)) = true)
+    (hA : onGrp [v] (fun v add => decide (cands v add VL1 = A)) = true)
+    {T₁ L₁ T₂ L₂ u : ℕ} {R₁ : List (ℕ × Bool)} {certs : List Cert} {LD : List (List ℕ)}
+    (hch : ChanList M k lam 2 1 v (2 * v) T₁ L₁ T₂ L₂ u R₁ certs)
+    (hcert : ∀ ct ∈ certs,
+      CertLOK M (2 * (2 * c)) ((k : ℤ) - lam).toNat (2 * v) T₁ T₂ (2 == 2) LD ct)
+    {CC : List (List ℤ)} (hCC : rots M (2 * (2 * c)) LD = CC) (hLD : ∀ d ∈ LD, d.length = M)
+    {BkR BkC BkD : List (ℕ × List (List ℤ))}
+    (hj : ∀ E₀ ∈ VL0, joinZ c v M E₀ A CC BkR BkC BkD = true)
+    (inst : Fintype (Grp ms)) : ¬ @HasSDS (Grp ms) _ inst k lam := by
+===== HalvedJoin.exists_halfPair
+lean/SignedDifferenceSets/HalvedJoin.lean:449
+`±m`, and `|Z₁| + |Z₂| ≤ c` pointwise. -/
+theorem exists_halfPair {r i c k : ℕ} {lam : ℤ} [NeZero (r * 2)] [NeZero r] {D : G → SignType}
+    (hD : IsSDS k lam D) {ψ : G →+ ZMod (r * 2) × K} (hψ : Function.Surjective ψ)
+    (hcard : Fintype.card G = c * Fintype.card (ZMod (r * 2) × K)) (hr : 0 < r) (hi : 0 < i)
+    (hc : ∀ x : K, 2 ^ i • x = -x) (hn : (2 : ℤ) ^ 2 ∣ (k : ℤ) - lam) (hcert : CycloFacts 2 r)
+    (ε : G →+ ZMod 2) {u : G} (hu : ψ u = 0) (hεu : ε u = 1) {s s₂ m Q t K₁ K₂ : ℤ}
+    (hs : s * s = k + lam * ((Fintype.card G : ℤ) - 1)) (hs₂ : s = 2 * s₂)
+    (hQ : 4 * Q = k + lam * (2 * c - 1)) (ht : 2 * t = lam * c) (hm : 4 * (m * m) = k - lam)
+    (hK₁ : (K₁ - s₂) % 2 = 0) (hK₁' : (k : ℤ) < 2 * K₁ + 4) (hK₂ : (K₂ - m) % 2 = 0)
+    (hK₂' : (k : ℤ) < 2 * K₂ + 4) :
+    ∃ Z₁ Z₂ : ZMod r × K → ℤ, VecDemands c Q t K₁ Z₁ ∧ (∑ y, Z₁ y = s₂ ∨ ∑ y, Z₁ y = -s₂) ∧
+      VecDemands c (m * m) 0 K₂ Z₂ ∧ (∑ y, Z₂ y = m ∨ ∑ y, Z₂ y = -m) ∧
+      ∀ y, |Z₁ y| + |Z₂ y| ≤ c := by
+===== HalfPairCert.not_hasSDS
+lean/SignedDifferenceSets/HalvedJoin.lean:713
+/-- A row the halved join kills has no SDS, whatever `Fintype` instance its group carries. -/
+theorem HalfPairCert.not_hasSDS {w : Row} {h : HalfPairCert} (hok : h.Ok w)
+    {L₁ L₂ : List (List ℕ)} {VL₁ VL₂ : List (List ℤ)} (h₁ : h.list₁ w L₁ = true)
+    (h₂ : h.list₂ (h.hv.ev.c w) L₂ = true) (hv₁ : h.vecs (h.hv.ev.c w) L₁ VL₁ = true)
+    (hv₂ : h.vecs (h.hv.ev.c w) L₂ VL₂ = true) (hj : h.join (h.hv.ev.c w) VL₁ VL₂ = true)
+    (inst : Fintype (Grp w.ms)) : ¬ @HasSDS (Grp w.ms) _ inst w.k w.lam := by
+===== OddFibre.not_hasSDS_of_liftJoinRow
+lean/SignedDifferenceSets/OddFibre.lean:252
+shift meeting every column and the count `k` (`join1`). -/
+theorem not_hasSDS_of_liftJoinRow {ms ds as us : List ℕ} {k n t : ℕ} {lam s r : ℤ}
+    {Lc Lx : List (List ℕ)} (hds : ∀ d ∈ ds, 0 < d) (hdv : Dvds ds ms) (hF : FormOk 2 as ms)
+    (hu : quot ms ds hdv (Grp.ofList ms us) = 0) (hεu : form 2 as ms hF (Grp.ofList ms us) = 1)
+    (hn : (n : ℤ) = k - lam) (hrow : CosetRow ms ds 2 k lam t s)
+    (hrow₂ : CosetRow ms ds 2 n 0 t r)
+    (hl : onGrp ds (fun v add => cycLabelsOK v add t) = true)
+    (hLc : @ListComplete (Grp ds) _ (Grp.fintype ds hds) (Grp.indexed ds hds) 2 (k + lam)
+      (2 * lam) k t s Lc)
+    (hLx : @ListComplete (Grp ds) _ (Grp.fintype ds hds) (Grp.indexed ds hds) 2 n 0 n t r Lx)
+    (hj : onGrp ds (fun v add => join1 v add t 2 k Lc Lx) = true)
+    (inst : Fintype (Grp ms)) : ¬ @HasSDS (Grp ms) _ inst k lam := by
+===== OddFibre.not_hasSDS_of_noTwistRow
+lean/SignedDifferenceSets/OddFibre.lean:224
+/-- A row `Grp ms` with fibres of size 2 onto `Grp ds`, `ε = as` nontrivial at `us ∈ ker`: no SDS
+when the complete list of `t`-fixed channels of order 2 is empty. -/
+theorem not_hasSDS_of_noTwistRow {ms ds as us : List ℕ} {k n t : ℕ} {lam r : ℤ}
+    (hds : ∀ d ∈ ds, 0 < d) (hdv : Dvds ds ms) (hF : FormOk 2 as ms)
+    (hu : quot ms ds hdv (Grp.ofList ms us) = 0) (hεu : form 2 as ms hF (Grp.ofList ms us) = 1)
+    (hn : (n : ℤ) = k - lam) (hrow : CosetRow ms ds 2 n 0 t r)
+    (hl : onGrp ds (fun v add => cycLabelsOK v add t) = true)
+    (hL : @ListComplete (Grp ds) _ (Grp.fintype ds hds) (Grp.indexed ds hds) 2 n 0 n t r [])
+    (inst : Fintype (Grp ms)) : ¬ @HasSDS (Grp ms) _ inst k lam := by
+===== TwoAdicJoin.exists_normal
+lean/SignedDifferenceSets/TwoAdicJoin.lean:727
+/-- The normal form: a translate of `±Y`, symmetric, constant on the classes of `⟨q⟩`, with
+contraction `β + q [u = 0]` to `U` and `r ∤ β`. -/
+theorem exists_normal [Indexed U] {q e : ℕ} (hq : q.Prime)
+    (hcop : Nat.Coprime (Indexed.size U * r) q) (hN : 2 ≤ Indexed.size U)
+    (hsc : ∀ x : U, q • x = -x) (he : ∀ x : U, q ^ e • x = -x) (her : q ^ e % r = 1)
+    {Y : U × ZMod r → ℤ} {μ : ℤ}
+    (hac : ∀ g, ∑ x, Y x * Y (x + g) = (if g = 0 then (q : ℤ) * q else 0) + μ)
+    (hb : ∀ b ε : ℤ, (ε = 1 ∨ ε = -1) → ∑ x, Y x = Indexed.size U * b + ε * q →
+      ¬ (r : ℤ) ∣ b) :
+    ∃ Z : U × ZMod r → ℤ, ∃ β : ℤ,
+      (∀ g, ∑ x, Z x * Z (x + g) = (if g = 0 then (q : ℤ) * q else 0) + μ) ∧
+      (∀ u j, Z (-u, j) = Z (u, j)) ∧ (∀ u j, Z (u, (q : ZMod r) * j) = Z (u, j)) ∧
+      (∀ u, ∑ j, Z (u, j) = β + if u = 0 then (q : ℤ) else 0) ∧ ¬ (r : ℤ) ∣ β := by
+===== TwoAdicJoin.not_hasSDS_of_row
+lean/SignedDifferenceSets/TwoAdicJoin.lean:960
+/-- No SDS on a row whose contraction onto `U × ZMod r` admits no channel join. -/
+theorem not_hasSDS_of_row {ms us : List ℕ} {r q e B rinv j2 k : ℕ} {lam s0 : ℤ}
+    {A : List (List ℕ)} {a : List ℕ} {P : List (List ℕ)} {p0 : List ℕ}
+    {cls ex negL ord : List ℕ} {T : List (List ℤ)} {tests : List (List Test)}
+    {CL WL : List (List ℤ)} (hA : MapOk ms us A) (ha : FormOk r a ms)
+    (hs : SurjCert2 ms us A a r P p0) (hrow : JoinRow ms us r q e k lam s0)
+    (hchk : onGrp us (fun N add => joinCheck N add r q B rinv j2 cls ex negL ord T tests CL WL) =
+      true)
+    (hdfs : dfs r [] (levels ord.length CL WL tests) = true) (inst : Fintype (Grp ms)) :
+    ¬ @HasSDS (Grp ms) _ inst k lam := by
+===== SpikeRule.even_of_spike
+lean/SignedDifferenceSets/SpikeRule.lean:150
+/-- S1–S5: under the spike test every fibre of `ψ` is even (`W ≡ 0 mod 2`). -/
+theorem even_of_spike (hD : IsSDS k lam D) (ψ : G →+ V) (hψ : Function.Surjective ψ)
+    (hcard : Fintype.card G = 2 * Fintype.card V) (ε : G →+ ZMod 2) {u : G} (hu : ψ u = 0)
+    (hεu : ε u = 1) (hn0 : (k : ℤ) - lam ≠ 0)
+    (hcop : IsCoprime (Fintype.card V : ℤ) ((k : ℤ) - lam)) {t : ℕ}
+    (htV : Nat.Coprime t (Fintype.card V))
+    (ht : ∀ p : ℕ, p.Prime → (p : ℤ) ∣ (k : ℤ) - lam → ∃ f : ℕ, ∀ x : V, t • x = p ^ f • x)
+    (πP : V →+ P) (hπP : Function.Surjective πP) (πQ : V →+ Q) (hπQ : Function.Surjective πQ)
+    {cP cQ : ℕ}
+    (hcP : Fintype.card V = cP * Fintype.card P) (hcQ : Fintype.card V = cQ * Fintype.card Q)
+    (hpP : (Fintype.card P).Prime) (hcQp : cQ.Prime) (hcQo : Odd cQ) (hQo : Odd (Fintype.card Q))
+    (hQ1 : ∃ y : Q, y ≠ 0) {R : ℤ} (hR : R * R = (k : ℤ) - lam) (hR2 : (2 : ℤ) ∣ R)
+    (hscP : ∀ p : ℕ, p.Prime → (p : ℤ) ∣ R → ∃ i : ℕ, 0 < i ∧ ∀ y : P, p ^ i • y = -y)
+    (hcopP : IsCoprime (Fintype.card P : ℤ) R) (htP : ∀ y : P, t • y = y → y = 0)
+    (hscQ : ∃ i : ℕ, 0 < i ∧ ∀ y : Q, 2 ^ i • y = -y) {M : ℕ} (hMP : ∀ y : P, M • y = y)
+    (hMQ : ∀ y : Q, M • y = 0) {s : ℤ} (hs : s * s = k + lam * (2 * Fintype.card V - 1))
+    (hspike : spikeOK (Fintype.card P) R s cP = true) :
+    ∀ x, (2 : ℤ) ∣ twist ε ψ D x := by
+===== SpikeRule.not_hasSDS_of_spikeNoTRow
+lean/SignedDifferenceSets/SpikeRuleRow.lean:261
+/-- A row closed by S5 and no `T` with `T T* = n/4 = p^e` (`Halving.halfCheck`). -/
+theorem not_hasSDS_of_spikeNoTRow {ms ds dp dq as us : List ℕ} {k t cP cQ M p e : ℕ}
+    {lam s R m s₂ : ℤ} (hds : ∀ d ∈ ds, 0 < d) (hdp : ∀ d ∈ dp, 0 < d)
+    (hdq : ∀ d ∈ dq, 0 < d) (hdv : Dvds ds ms) (hP : Dvds dp ds) (hQ : Dvds dq ds)
+    (hF : FormOk 2 as ms) (hu : quot ms ds hdv (Grp.ofList ms us) = 0)
+    (hεu : form 2 as ms hF (Grp.ofList ms us) = 1) (hrow : CosetRow ms ds 2 k lam t s)
+    (hnum : SpikeNum ds dp dq k lam t R cP cQ M) (hspike : spikeOK dp.prod R s cP = true)
+    (hm : 4 * m = (k : ℤ) - lam) (hp : IsPrimeTD p) (hpV : Nat.Coprime p ds.prod)
+    (hpe : m = (p : ℤ) ^ e) (hs₂ : s₂ * s₂ = m)
+    (hT : onGrp ds (fun v add => Halving.halfCheck v add 1 m 0 m p s₂) = true)
+    (inst : Fintype (Grp ms)) : ¬ @HasSDS (Grp ms) _ inst k lam := by
+===== CyclicSpectrum.prim_descent
+lean/SignedDifferenceSets/CyclicSpectrum.lean:193
+/-- Kronecker descent on `ZMod d`: for `g` with autocorrelation `n [x = 0] + μ` and `t` in the
+decomposition group of the primes over `n`, `prim g d (t e) = ε prim g d (e + j)`. -/
+theorem prim_descent {d : ℕ} [NeZero d] (hd1 : 1 < d) {g : ZMod d → ℤ} {n : ℕ} {μ : ℤ}
+    (hn : n ≠ 0) (hg : ∀ x, ∑ h, g h * g (h + x) = (if x = 0 then (n : ℤ) else 0) + μ)
+    (t : (ZMod d)ˣ)
+    (hq : ∀ q : ℕ, q.Prime → q ∣ n →
+      ∃ a e : ℕ, q ^ a ∣ d ∧ (t : ZMod d).val ≡ q ^ e [MOD d / q ^ a]) :
+    ∃ ε : ℤ, (ε = 1 ∨ ε = -1) ∧ ∃ j : ZMod d,
+      ∀ e, prim g d ((t : ZMod d) * e) = ε * prim g d (e + j) := by
+===== CyclicSearch.not_hasSDS_of_cycSearch
+lean/SignedDifferenceSets/CyclicSearch.lean:776
+/-- A cyclic row whose search holds has no SDS. -/
+theorem not_hasSDS_of_cycSearch {v k : ℕ} {lam s : ℤ} {d0 : ℕ} {levels : List (ℕ × ℕ)}
+    (h : CycRow v k lam s d0 levels) (hs : cycSearch v k lam s d0 levels = true)
+    (inst : Fintype (ZMod v)) : ¬ @HasSDS (ZMod v) _ inst k lam := by
+===== LiftSearch.not_hasSDS_of_lift
+lean/SignedDifferenceSets/LiftSearch.lean:1312
+/-- Contraction, then lift: no SDS on `Grp ms` when phase 1 lists the coset-sum vectors on
+`Grp ds` (up to translation and negation) and phase 2 rules out a lift of each. -/
+theorem not_hasSDS_of_lift {ms ds : List ℕ} {c k : ℕ} {lam s : ℤ} {maps : List (List ℕ)}
+    (E : List (List ℤ × List ℕ × ℕ)) (hrow : LiftRow ms ds c k lam s)
+    (hcov : coverRow ds c k lam s (E.map Prod.fst) = true) (hmaps : mapsRow ms ds maps = true)
+    (hE : LiftsOK ms ds maps k lam E) (inst : Fintype (Grp ms)) :
+    ¬ @HasSDS (Grp ms) _ inst k lam := by
+===== ScCert.not_hasSDS_of_boxKills
+lean/SignedDifferenceSets/BoxCheck.lean:29
+/-- A row C14 kills has no SDS, whatever `Fintype` instance its group carries. -/
+theorem ScCert.not_hasSDS_of_boxKills {r : Row} {c : ScCert} (h : c.BoxKills r)
+    (inst : Fintype (Grp r.ms)) : ¬ @HasSDS (Grp r.ms) _ inst r.k r.lam := by

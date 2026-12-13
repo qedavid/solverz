@@ -1,0 +1,13 @@
+MISMATCH p=73: found-not-predicted 32, predicted-not-found 96
+   found only: (-1, -1, -1, -1, -1, -1, -1, -1, 0) (64, 56)
+   found only: (-1, -1, -1, -1, -1, -1, -1, -1, 1) (73, 41)
+   found only: (-1, -1, -1, -1, -1, -1, -1, 0, -1) (64, 56)
+   found only: (-1, -1, -1, -1, -1, -1, -1, 1, -1) (73, 41)
+   found only: (-1, -1, -1, -1, -1, -1, 0, -1, -1) (64, 56)
+   found only: (-1, -1, -1, -1, -1, -1, 1, -1, -1) (73, 41)
+   predicted only: (-1, -1, -1, 1, 0, -1, 1, 1, 1)
+   predicted only: (-1, -1, 1, 0, -1, 1, 1, 1, -1)
+   predicted only: (-1, -1, 1, 1, 1, -1, -1, 1, 0)
+   predicted only: (-1, 0, -1, 1, 1, 1, -1, -1, 1)
+   predicted only: (-1, 1, -1, -1, 1, 0, -1, 1, 1)
+   predicted only: (-1, 1, 0, -1, 1, 1, 1, -1, -1)
