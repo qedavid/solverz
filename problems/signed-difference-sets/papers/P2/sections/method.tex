@@ -14,7 +14,7 @@ Definition~\ref{def:sds}:
 and \lean{IsSDS k lam D} says that $D\colon G\to\{0,\pm1\}$ has exactly $k$ nonzero values and
 $\sum_xD(x)D(x+g) = \lambda$ for every $g\neq0$.
 
-A case of the table (Section~\ref{sec:gordon-table}) with parameters $(v,k,\lambda)$ and invariant factors
+A case of the table (Section~\ref{sec:intro-table}) with parameters $(v,k,\lambda)$ and invariant factors
 $m_1\mid\dots\mid m_r$ is the proposition \lean{HasSDS (ZMod m₁ × ⋯ × ZMod mᵣ) k lam}, where \lean{ZMod m} is
 Mathlib's $\mathbb{Z}_m$. The library decides the case when it proves this proposition or its negation by a theorem
 without hypotheses or by one about every row of a list (Section~\ref{sec:method-case}); the case is then settled

@@ -48,3 +48,19 @@ Build: `python -I scratch/paper-build.py rework` from the problem folder, after 
 - Left as they are: 11.1 (home of the trust statement; already points to Section 2); 11.5 (R6); B.3's definition of
   exhaustive and of the labels (R7: B unchanged); the end matter "Use of AI" (the author's own words, kept in step with
   the release README); C.1's "computed (Section 2)" (already a pointer); the "(not formalized)" marks at statements.
+- Commit: f5a1ddc6.
+
+## R3 State of the table, one home each
+
+### R3a History in 10.1; "case" defined once
+
+- `sections/introduction.tex` 1.1: deleted the history (v1.2's \sourceOpen{} of \tableRows{} open; He and Wu's
+  \heWuSettled{} by four criteria and constructions; our start from \openSnapshot{}; v2.0 decides
+  \gordonVtwoDecidedAfterHeWu{}, \gordonSettledVtwo{} settled here too, \gordonDecidedOursFirst{} first in our
+  repository; v2.0 lists \openAfterHeWu{} as open). Every item is in 10.1 (and the last in the Introduction's head).
+  Replaced by one sentence: "Section 10.1 gives the history of the table up to version 2.0, against which we count."
+- `sections/census.tex` 10.1: the duplicate definition of "case" (and of what the table records, which 1.1 says) became
+  a reference to 1.1; kept what only 10.1 had: cases given by invariant factors, all counts are counts of cases, "a
+  set" means a signed difference set. Heading "The table and conventions" -> "The table and its versions" (its
+  conventions now live in 1.1 and Section 2; label `sec:gordon-table` kept).
+- `sections/method.tex` 11.1: "A case of the table (Section 10.1)" -> (Section 1.1), the home of the definition.
