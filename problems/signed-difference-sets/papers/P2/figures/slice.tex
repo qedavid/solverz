@@ -1,0 +1,45 @@
+% Figure: the slice lemma (Theorem thm:slice), a schematic: no set with p || n, p || v and |V| > 1 is known (figures2-log.md),
+% so it shows no values.
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[
+    slice/.style={draw,minimum width=.55cm,minimum height=2.4cm,inner sep=0pt},
+    slicei/.style={slice,pattern=north east lines,pattern color=black!55},
+    slicej/.style={slice,pattern=dots,pattern color=black!70},
+    cell/.style={draw,minimum width=.55cm,minimum height=.42cm,inner sep=0pt},
+    celli/.style={cell,pattern=north east lines,pattern color=black!55},
+    cellj/.style={cell,pattern=dots,pattern color=black!70},
+    lab/.style={font=\small}]
+  % (a) G = Z_p x V: the slices a_j = a(j, .) are the cosets {j} x V of V, one column per j in Z_p
+  \foreach \x/\j/\s in {0/0/slice,.8/1/slice,2.2/i/slicei,3.6/j/slicej,5.0/p-1/slice} {
+    \node[\s] (s\j) at (\x,0) {};
+    \node[lab,above,text height=1.6ex,text depth=.3ex] at (s\j.north) {$\j$};
+    \node[lab,below] at (s\j.south) {$z_{\j}$};
+  }
+  \foreach \x in {1.5,2.9,4.3} \node[lab] at (\x,0) {$\cdots$};
+  \draw[decorate,decoration={brace,amplitude=4pt}] (-.45,-1.2) -- (-.45,1.2) node[midway,left=4pt,lab] {$V$};
+  \node[lab] at (2.5,-1.95) {$z_j = \sum_ya_j(y)$};
+  \node[lab] at (2.5,-2.7) {(a) the slices $a_j$, $j\in\mathbb{Z}_p$, of $a$ on $\mathbb{Z}_p\times V$};
+  % (b) one pair of slices: slice i read at y+g against slice j at y
+  \begin{scope}[shift={(7.6,0)}]
+    \foreach \r in {0,...,4} {
+      \node[celli] (ci\r) at (0,.84-.42*\r) {};
+      \node[cellj] (cj\r) at (1.6,.84-.42*\r) {};
+      \draw[black!60] (ci\r.east) -- node[fill=white,inner sep=1pt,font=\scriptsize] {$\times$} (cj\r.west);
+    }
+    \node[lab,above] at (ci0.north) {$a_i(y+g)$};
+    \node[lab,above] at (cj0.north) {$a_j(y)$};
+    \draw[decorate,decoration={brace,amplitude=4pt}] (2.0,1.05) -- (2.0,-1.05)
+      node[midway,right=5pt,lab,align=left] {$\sum_y$\\[2pt]$= c_{ij}(g)$};
+    \node[lab] at (1.4,-1.55) {$|V|\,c_{ij}(g)\equiv z_iz_j\pmod p$};
+    \node[lab] at (1.4,-2.0) {for all $i,j\in\mathbb{Z}_p$, $g\in V$};
+    \node[lab] at (1.4,-2.7) {(b) one pair of slices};
+  \end{scope}
+\end{tikzpicture}
+\caption{The slice lemma (Theorem~\ref{thm:slice}), schematic. (a) $G = \mathbb{Z}_p\times V$ with $p\nmid|V|$; the slice
+$a_j$ is the restriction of $a$ to the coset $\{j\}\times V$, and $z_j$ is its sum. (b) The correlation $c_{ij}(g)$ of
+slice $i$, shifted by $g$ within $V$, with slice $j$. If $a$ has autocorrelation $n[g=0]+\mu$ with $p\,\|\,n$, then modulo
+$p$ every $c_{ij}(g)$ is $|V|^{-1}z_iz_j$: it does not depend on $g$ and is determined by the slice sums. The same holds
+with slice $i$ read at $\sigma^{-1}(y+g)$ for $\sigma\colon y\mapsto p^fy$.}
+\label{fig:slice}
+\end{figure}

@@ -1,0 +1,7 @@
+Paley Q: |Q| = 121 skew: True autocorrelation off 0: [60]
+generator polynomial of degree 5 dividing x^11 - 1 over F_3: [2, 0, 1, 2, 1, 1]
+the cyclic code has minimum distance >= 5 (so it is the ternary Golay code): True
+B: |B| = 22 symmetric, 0 not in B: True lambda_B [1] mu_B [2]
+Q - B: (243, 121, 40)  (expected (243, 121, 40)); 4n = 324 = 243 + 81: True
+Q - M(B) is a (243,121,40) signed difference set for 20 random invertible M: True
+O64: (243, 121, 40) |Q64| = 121 Q64 autocorr [60] |B64| = 22 lambda [1] mu [2] Q64 - B64 == O64: True

@@ -1,0 +1,35 @@
+== Z_140, n = 121 (after Prop split search)
+parameters (140,k,lambda) with n = 121: [(121, 0), (127, 6), (131, 10)]
+11^f mod 140: [1, 11, 51, 71, 81, 121] ; 71 = 11^3 mod 140: True
+71x = x+70 for odd x, 71x = x for even x: True
+11*70 = 70 mod 140: True ; S = 4Z_140 has 35 elements, 70 in S: False ; S u (S+70) = even elements: True
+images B on Z_5 with B B^(-1) = 121: 90 [(0, 0, 0, 0, 11), (1, 2, 4, 6, 8), (2, 3, 6, 6, 6)]
+W on Z_35 with |W| <= 2, W^(11) = W, W W^(-1) = 121: leaves with square sum 121: 160 solutions: 0
+
+== Thm coset counts on Z_3^2: all D_y in {0,+-1}^9 whose line sums are congruent mod 3 on each of the 4 lines
+{-3: [9], -2: [6], -1: [3, 5, 7, 9], 0: [0, 4, 6, 8], 1: [3, 5, 7, 9], 2: [6], 3: [9]}
+max support: Delta = 0: 8 ; |Delta| = 1: 9 ; |Delta| = 2: 6 ; |Delta| = 3: 9
+
+== Tomography mod 4, n = 169: X in Z[Z_3] with sum of squares 169 and sum +-13
+[(-13, 0, 0), (-12, -4, 3), (12, 4, -3), (13, 0, 0)] residues mod 4: [(0, 0, 1), (0, 0, 3)]
+
+== Example (90,18,2), (90,72,8)
+(90, 18, 2) n = 16 s = +- 14 4^j | n with j = 2 residue of z mod 2^j: {2} 2k = 36
+(90, 72, 8) n = 64 s = +- 28 4^j | n with j = 3 residue of z mod 2^j: {4} 2k = 144
+d with 4 | d and sum d^2 = 16: one coefficient +-4. min of sum 2 max(|z|,|d|) = 8*4 + 8 = 40 > 36
+(90,72,8): |z(h0)| >= 4, |d(h0)| >= 8, sum 12 > 10
+
+== Thm period pair: the hypotheses on the cases of PeriodPairRows
+N626 p = 37 prime True p mod 3 = 1 p | v: False powers = squares: True s^2: 10 admissible b: [0, 16] first condition: True second: False
+N634 p = 37 prime True p mod 3 = 1 p | v: False powers = squares: True s^2: 17 admissible b: [0, 16] first condition: True second: False
+N8400 p = 37 prime True p mod 3 = 1 p | v: False powers = squares: True s^2: 46 admissible b: [0, 16] first condition: True second: False
+N8466 p = 109 prime True p mod 3 = 1 p | v: False powers = squares: True s^2: 26 admissible b: [0, 16] first condition: True second: False
+N8496 p = 109 prime True p mod 3 = 1 p | v: False powers = squares: True s^2: 82 admissible b: [0, 16] first condition: True second: False
+N8511 p = 37 prime True p mod 3 = 1 p | v: False powers = squares: True s^2: 143 admissible b: [0, 16] first condition: True second: False
+N8580 p = 109 prime True p mod 3 = 1 p | v: False powers = squares: True s^2: 107 admissible b: [0, 16] first condition: True second: False
+N23729 p = 181 prime True p mod 3 = 1 p | v: False powers = squares: True s^2: 37 admissible b: [0, 9] first condition: False second: True
+N23768 p = 157 prime True p mod 3 = 1 p | v: False powers = squares: True s^2: 115 admissible b: [0, 9] first condition: False second: True
+N8568 p = 151 prime True p mod 3 = 1 p | v: False powers = squares: True s^2: 58 admissible b: [0, 4] first condition: False second: True
+
+== Fibre residues: the identity sum (N a - s)^2 = N (N Q - s^2), symbolic check on random data
+ok

@@ -1,0 +1,4 @@
+primes p = 7 mod 8 below 3000 checked: 109
+known class numbers h(-p) reproduced (7,23,...,239,2143)
+rigid by definition <=> ord[p] > t: confirmed for 14 primes, t = 1..15
+cases rigid although ord[p] <= 2t (the "exactly when ord > 2t" reading is false): 41 e.g. [(23, 2, 3), (31, 2, 3), (47, 3, 5), (47, 4, 5), (71, 4, 7), (71, 5, 7)]

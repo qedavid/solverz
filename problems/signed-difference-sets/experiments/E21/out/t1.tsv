@@ -1,0 +1,1418 @@
+key	status	rule	witness
+AH-[5]-4	none	C14	H=[5] q=2^1 c=1
+AH-[5]-4	none	C8	d=1
+AH-[5]-4	none	C91S	g=[1] m=5 groups=1 |M|=4
+AH-[9]-4	none	C14	H=[9] q=2^1 c=1
+AH-[9]-4	none	C91S	g=[1] m=9 groups=1 |M|=6
+AH-[9]-9	none	C21	H=[9] p=3 b=1 c=1
+AH-[9]-9	none	C32	m=9 F=3 c=1
+AH-[9]-9	none	C35	m=9 F=3 c=1
+AH-[9]-9	none	C72	p=3 w=1 t=4
+AH-[9]-9	none	C8	d=0
+AH-[3,3]-4	none	C14	H=[3,3] q=2^1 c=1
+AH-[3,3]-4	none	C91S	g=[0, 1] m=3 groups=2 |M|=2
+AH-[3,3]-9	none	C8	d=0
+AH-[10]-9	none	C14	H=[5] q=3^1 c=2
+AH-[10]-9	none	C5	H=[10] p=3 j=1 c=1
+AH-[10]-9	none	C91S	g=[1] m=10 groups=1 |M|=4
+AH-[11]-4	none	C14	H=[11] q=2^1 c=1
+AH-[11]-4	none	C91S	g=[1] m=11 groups=1 |M|=10
+AH-[11]-9	none	C8	d=2
+AH-[11]-9	none	C91S	g=[1] m=11 groups=1 |M|=5
+AH-[12]-9	none	C21	H=[12] p=3 b=1 c=1
+AH-[2,6]-9	none	C21	H=[2,6] p=3 b=1 c=1
+AH-[13]-4	none	C14	H=[13] q=2^1 c=1
+AH-[13]-4	none	C91S	g=[1] m=13 groups=1 |M|=12
+AH-[14]-9	none	C14	H=[7] q=3^1 c=2
+AH-[14]-9	none	C5	H=[14] p=3 j=1 c=1
+AH-[14]-9	none	C91S	g=[1] m=14 groups=1 |M|=6
+AH-[15]-4	none	C91S	g=[1] m=15 groups=1 |M|=4
+AH-[15]-9	none	C21	H=[15] p=3 b=1 c=1
+AH-[16]-9	none	C91S	g=[2] m=8 groups=2 |M|=4
+AH-[16]-16	none	C21	H=[16] p=2 b=2 c=1
+AH-[16]-16	none	C35	m=16 F=4 c=1
+AH-[4,4]-9	none	C14	H=[2,4] q=3^1 c=2
+AH-[4,4]-9	none	C5	H=[4,4] p=3 j=1 c=1
+AH-[2,8]-9	none	C14	H=[2,4] q=3^1 c=2
+AH-[2,2,4]-9	none	C14	H=[2,2,2] q=3^1 c=2
+AH-[2,2,4]-9	none	C5	H=[2,2,4] p=3 j=1 c=1
+AH-[2,2,2,2]-9	none	C14	H=[2,2,2] q=3^1 c=2
+AH-[2,2,2,2]-9	none	C5	H=[2,2,2,2] p=3 j=1 c=1
+AH-[17]-4	none	C14	H=[17] q=2^1 c=1
+AH-[17]-4	none	C91S	g=[1] m=17 groups=1 |M|=8
+AH-[17]-9	none	C14	H=[17] q=3^1 c=1
+AH-[17]-9	none	C5	H=[17] p=3 j=1 c=1
+AH-[17]-9	none	C91S	g=[1] m=17 groups=1 |M|=16
+AH-[17]-16	none	C14	H=[17] q=2^1 c=1
+AH-[17]-16	none	C5	H=[17] p=2 j=2 c=1
+AH-[17]-16	none	C8	d=1
+AH-[17]-16	none	C91S	g=[1] m=17 groups=1 |M|=8
+AH-[18]-9	none	C21	H=[18] p=3 b=1 c=1
+AH-[18]-9	none	C72	p=3 w=2 t=7
+AH-[18]-16	none	C14	H=[9] q=2^2 c=2
+AH-[18]-16	none	C21	H=[18] p=2 b=2 c=1
+AH-[2,3,3]-16	none	C14	H=[3,3] q=2^2 c=2
+AH-[2,3,3]-16	none	C21	H=[3,6] p=2 b=2 c=1
+AH-[19]-4	none	C14	H=[19] q=2^1 c=1
+AH-[19]-4	none	C91S	g=[1] m=19 groups=1 |M|=18
+AH-[19]-9	none	C14	H=[19] q=3^1 c=1
+AH-[19]-9	none	C5	H=[19] p=3 j=1 c=1
+AH-[19]-9	none	C91S	g=[1] m=19 groups=1 |M|=18
+AH-[19]-16	none	C14	H=[19] q=2^1 c=1
+AH-[19]-16	none	C5	H=[19] p=2 j=2 c=1
+AH-[19]-16	none	C8	d=3
+AH-[19]-16	none	C91S	g=[1] m=19 groups=1 |M|=18
+AH-[20]-9	none	C14	H=[10] q=3^1 c=2
+AH-[20]-9	none	C91S	g=[1] m=20 groups=1 |M|=4
+AH-[20]-16	none	C21	H=[20] p=2 b=2 c=1
+AH-[2,2,5]-9	none	C14	H=[10] q=3^1 c=2
+AH-[2,2,5]-9	none	C5	H=[2,10] p=3 j=1 c=1
+AH-[2,2,5]-9	none	C91S	g=[0, 1] m=10 groups=2 |M|=4
+AH-[21]-9	none	C21	H=[21] p=3 b=1 c=1
+AH-[22]-9	none	C91S	g=[1] m=22 groups=1 |M|=5
+AH-[22]-16	none	C14	H=[11] q=2^2 c=2
+AH-[22]-16	none	C21	H=[22] p=2 b=2 c=1
+AH-[23]-4	none	C91S	g=[1] m=23 groups=1 |M|=11
+AH-[23]-9	none	C91S	g=[1] m=23 groups=1 |M|=11
+AH-[23]-16	none	C91S	g=[1] m=23 groups=1 |M|=11
+AH-[24]-16	none	C21	H=[24] p=2 b=2 c=1
+AH-[2,3,4]-9	none	C21	H=[2,12] p=3 b=1 c=1
+AH-[2,2,2,3]-9	none	C21	H=[2,2,6] p=3 b=1 c=1
+AH-[25]-4	none	C14	H=[25] q=2^1 c=1
+AH-[25]-4	none	C91S	g=[1] m=25 groups=1 |M|=20
+AH-[25]-9	none	C14	H=[25] q=3^1 c=1
+AH-[25]-9	none	C27	m=25 F=5 c=1
+AH-[25]-9	none	C32	m=25 F=5 c=1
+AH-[25]-9	none	C35	m=25 F=5 c=1
+AH-[25]-9	none	C5	H=[25] p=3 j=1 c=1
+AH-[25]-9	none	C72	p=5 w=1 t=6
+AH-[25]-9	none	C91L0	g=[5] m=5 U=5 |M|=20
+AH-[25]-9	none	C91S	g=[1] m=25 groups=1 |M|=20
+AH-[25]-16	none	C14	H=[25] q=2^1 c=1
+AH-[25]-16	none	C27	m=25 F=5 c=1
+AH-[25]-16	none	C32	m=25 F=5 c=1
+AH-[25]-16	none	C35	m=25 F=5 c=1
+AH-[25]-16	none	C5	H=[25] p=2 j=2 c=1
+AH-[25]-16	none	C72	p=5 w=1 t=6
+AH-[25]-16	none	C91L0	g=[5] m=5 U=5 |M|=20
+AH-[25]-16	none	C91S	g=[1] m=25 groups=1 |M|=20
+AH-[25]-25	none	C21	H=[25] p=5 b=1 c=1
+AH-[25]-25	none	C32	m=25 F=5 c=1
+AH-[25]-25	none	C35	m=25 F=5 c=1
+AH-[25]-25	none	C72	p=5 w=1 t=6
+AH-[25]-25	none	C8	d=0
+AH-[5,5]-4	none	C14	H=[5,5] q=2^1 c=1
+AH-[5,5]-4	none	C91S	g=[0, 1] m=5 groups=2 |M|=4
+AH-[5,5]-9	none	C14	H=[5,5] q=3^1 c=1
+AH-[5,5]-9	none	C5	H=[5,5] p=3 j=1 c=1
+AH-[5,5]-9	none	C91S	g=[0, 1] m=5 groups=2 |M|=4
+AH-[5,5]-16	none	C14	H=[5,5] q=2^1 c=1
+AH-[5,5]-16	none	C5	H=[5,5] p=2 j=2 c=1
+AH-[5,5]-16	none	C91S	g=[0, 1] m=5 groups=2 |M|=4
+AH-[5,5]-25	none	C8	d=0
+AH-[26]-16	none	C14	H=[13] q=2^2 c=2
+AH-[26]-16	none	C21	H=[26] p=2 b=2 c=1
+AH-[26]-25	none	C14	H=[13] q=5^1 c=2
+AH-[26]-25	none	C5	H=[13] p=5 j=1 c=2
+AH-[26]-25	none	C91S	g=[1] m=26 groups=1 |M|=4
+AH-[27]-4	none	C14	H=[27] q=2^1 c=1
+AH-[27]-4	none	C91S	g=[1] m=27 groups=1 |M|=18
+AH-[27]-9	none	C21	H=[27] p=3 b=1 c=1
+AH-[27]-9	none	C35	m=27 F=3 c=1
+AH-[27]-16	none	C14	H=[9] q=2^2 c=3
+AH-[27]-16	none	C27	m=27 F=3 c=1
+AH-[27]-16	none	C32	m=27 F=9 c=1
+AH-[27]-16	none	C35	m=27 F=3 c=1
+AH-[27]-16	none	C5	H=[27] p=2 j=2 c=1
+AH-[27]-16	none	C91L0	g=[3] m=9 U=9 |M|=18
+AH-[27]-16	none	C91S	g=[1] m=27 groups=1 |M|=18
+AH-[27]-25	none	C14	H=[9] q=5^1 c=3
+AH-[27]-25	none	C27	m=27 F=3 c=1
+AH-[27]-25	none	C32	m=27 F=9 c=1
+AH-[27]-25	none	C35	m=27 F=3 c=1
+AH-[27]-25	none	C5	H=[27] p=5 j=1 c=1
+AH-[27]-25	none	C8	d=2
+AH-[27]-25	none	C91L0	g=[3] m=9 U=9 |M|=18
+AH-[27]-25	none	C91S	g=[1] m=27 groups=1 |M|=18
+AH-[3,9]-4	none	C14	H=[3,9] q=2^1 c=1
+AH-[3,9]-4	none	C91S	g=[0, 1] m=9 groups=2 |M|=6
+AH-[3,9]-16	none	C14	H=[3,3] q=2^2 c=3
+AH-[3,9]-16	none	C5	H=[3,9] p=2 j=2 c=1
+AH-[3,9]-16	none	C91L0	g=[0, 3] m=3 U=9 |M|=6
+AH-[3,9]-16	none	C91S	g=[0, 1] m=9 groups=2 |M|=6
+AH-[3,9]-25	none	C14	H=[3,3] q=5^1 c=3
+AH-[3,9]-25	none	C5	H=[3,9] p=5 j=1 c=1
+AH-[3,9]-25	none	C8	d=2
+AH-[3,9]-25	none	C91L0	g=[0, 3] m=3 U=9 |M|=6
+AH-[3,9]-25	none	C91S	g=[0, 3] m=3 groups=5 |M|=6
+AH-[3,3,3]-4	none	C14	H=[3,3,3] q=2^1 c=1
+AH-[3,3,3]-4	none	C91S	g=[0, 0, 1] m=3 groups=5 |M|=2
+AH-[3,3,3]-16	none	C14	H=[3,3] q=2^2 c=3
+AH-[3,3,3]-16	none	C5	H=[3,3,3] p=2 j=2 c=1
+AH-[3,3,3]-16	none	C91S	g=[0, 0, 1] m=3 groups=5 |M|=2
+AH-[3,3,3]-25	none	C14	H=[3,3] q=5^1 c=3
+AH-[3,3,3]-25	none	C5	H=[3,3,3] p=5 j=1 c=1
+AH-[3,3,3]-25	none	C8	d=2
+AH-[28]-9	none	C14	H=[14] q=3^1 c=2
+AH-[28]-9	none	C5	H=[28] p=3 j=1 c=1
+AH-[28]-9	none	C91S	g=[2] m=14 groups=2 |M|=6
+AH-[28]-25	none	C14	H=[7] q=5^1 c=4
+AH-[28]-25	none	C5	H=[14] p=5 j=1 c=2
+AH-[28]-25	none	C91S	g=[1] m=28 groups=1 |M|=6
+AH-[2,2,7]-9	none	C14	H=[14] q=3^1 c=2
+AH-[2,2,7]-9	none	C5	H=[2,14] p=3 j=1 c=1
+AH-[2,2,7]-9	none	C91S	g=[0, 1] m=14 groups=2 |M|=6
+AH-[2,2,7]-25	none	C14	H=[7] q=5^1 c=4
+AH-[2,2,7]-25	none	C5	H=[14] p=5 j=1 c=2
+AH-[2,2,7]-25	none	C91S	g=[0, 1] m=14 groups=2 |M|=6
+AH-[29]-4	none	C14	H=[29] q=2^1 c=1
+AH-[29]-4	none	C91S	g=[1] m=29 groups=1 |M|=28
+AH-[29]-9	none	C14	H=[29] q=3^1 c=1
+AH-[29]-9	none	C5	H=[29] p=3 j=1 c=1
+AH-[29]-9	none	C91S	g=[1] m=29 groups=1 |M|=28
+AH-[29]-16	none	C14	H=[29] q=2^1 c=1
+AH-[29]-16	none	C5	H=[29] p=2 j=2 c=1
+AH-[29]-16	none	C91S	g=[1] m=29 groups=1 |M|=28
+AH-[29]-25	none	C14	H=[29] q=5^1 c=1
+AH-[29]-25	none	C5	H=[29] p=5 j=1 c=1
+AH-[29]-25	none	C8	d=4
+AH-[29]-25	none	C91S	g=[1] m=29 groups=1 |M|=14
+AH-[30]-9	none	C21	H=[30] p=3 b=1 c=1
+AH-[30]-25	none	C21	H=[15] p=5 b=1 c=2
+AH-[31]-4	none	C91S	g=[1] m=31 groups=1 |M|=5
+AH-[31]-9	none	C14	H=[31] q=3^1 c=1
+AH-[31]-9	none	C5	H=[31] p=3 j=1 c=1
+AH-[31]-9	none	C91S	g=[1] m=31 groups=1 |M|=30
+AH-[32]-9	none	C91S	g=[4] m=8 groups=3 |M|=8
+AH-[32]-16	none	C21	H=[32] p=2 b=2 c=1
+AH-[32]-16	none	C35	m=32 F=4 c=1
+AH-[32]-25	none	C27	m=32 F=4 c=1
+AH-[32]-25	none	C35	m=32 F=4 c=1
+AH-[32]-25	none	C91S	g=[4] m=8 groups=4 |M|=8
+AH-[2,16]-25	open	C91S	g=[0, 4] m=4 groups=8 |M|=4
+AH-[2,4,4]-9	none	C14	H=[2,2,4] q=3^1 c=2
+AH-[2,4,4]-9	none	C5	H=[2,4,4] p=3 j=1 c=1
+AH-[2,4,4]-25	none	C14	H=[2,2,2] q=5^1 c=4
+AH-[2,2,2,4]-9	none	C14	H=[2,2,2,2] q=3^1 c=2
+AH-[2,2,2,4]-9	none	C5	H=[2,2,2,4] p=3 j=1 c=1
+AH-[2,2,2,4]-25	none	C14	H=[2,2,2] q=5^1 c=4
+AH-[2,2,2,4]-25	none	C5	H=[2,2,2,2] p=5 j=1 c=2
+AH-[2,2,2,2,2]-9	none	C14	H=[2,2,2,2] q=3^1 c=2
+AH-[2,2,2,2,2]-9	none	C5	H=[2,2,2,2,2] p=3 j=1 c=1
+AH-[2,2,2,2,2]-25	none	C14	H=[2,2,2] q=5^1 c=4
+AH-[2,2,2,2,2]-25	none	C5	H=[2,2,2,2] p=5 j=1 c=2
+AH-[2,2,8]-9	none	C14	H=[2,2,4] q=3^1 c=2
+AH-[2,2,8]-25	none	C14	H=[2,2,2] q=5^1 c=4
+AH-[4,8]-9	none	C14	H=[4,4] q=3^1 c=2
+AH-[33]-4	none	C14	H=[33] q=2^1 c=1
+AH-[33]-4	none	C91S	g=[1] m=33 groups=1 |M|=10
+AH-[33]-16	none	C14	H=[11] q=2^2 c=3
+AH-[33]-16	none	C5	H=[33] p=2 j=2 c=1
+AH-[33]-16	none	C91S	g=[1] m=33 groups=1 |M|=10
+AH-[34]-9	none	C14	H=[17] q=3^1 c=2
+AH-[34]-9	none	C5	H=[34] p=3 j=1 c=1
+AH-[34]-9	none	C91S	g=[1] m=34 groups=1 |M|=16
+AH-[34]-16	none	C14	H=[17] q=2^2 c=2
+AH-[34]-16	none	C21	H=[34] p=2 b=2 c=1
+AH-[34]-25	none	C14	H=[17] q=5^1 c=2
+AH-[34]-25	none	C5	H=[17] p=5 j=1 c=2
+AH-[34]-25	none	C91S	g=[1] m=34 groups=1 |M|=16
+AH-[35]-9	none	C91S	g=[1] m=35 groups=1 |M|=12
+AH-[35]-16	none	C91S	g=[1] m=35 groups=1 |M|=12
+AH-[35]-25	none	C21	H=[35] p=5 b=1 c=1
+AH-[36]-9	none	C21	H=[36] p=3 b=1 c=1
+AH-[36]-16	none	C21	H=[36] p=2 b=2 c=1
+AH-[36]-25	none	C14	H=[9] q=5^1 c=4
+AH-[36]-25	none	C5	H=[18] p=5 j=1 c=2
+AH-[36]-25	none	C72	p=3 w=4 t=13
+AH-[36]-25	none	C91L0	g=[12] m=3 U=12 |M|=6
+AH-[36]-25	none	C91S	g=[3] m=12 groups=2 |M|=6
+AH-[36]-36	none	C21	H=[36] p=3 b=1 c=1
+AH-[2,2,9]-9	none	C21	H=[2,18] p=3 b=1 c=1
+AH-[2,2,9]-25	none	C14	H=[9] q=5^1 c=4
+AH-[2,2,9]-25	none	C5	H=[18] p=5 j=1 c=2
+AH-[2,2,9]-25	none	C91L0	g=[0, 6] m=3 U=12 |M|=6
+AH-[2,2,9]-25	none	C91S	g=[0, 2] m=9 groups=4 |M|=6
+AH-[2,2,9]-36	none	C21	H=[2,18] p=3 b=1 c=1
+AH-[2,2,3,3]-25	none	C14	H=[3,3] q=5^1 c=4
+AH-[2,2,3,3]-25	none	C5	H=[3,6] p=5 j=1 c=2
+AH-[3,3,4]-16	none	C21	H=[3,12] p=2 b=2 c=1
+AH-[3,3,4]-25	none	C14	H=[3,3] q=5^1 c=4
+AH-[3,3,4]-25	none	C5	H=[3,6] p=5 j=1 c=2
+AH-[37]-4	none	C14	H=[37] q=2^1 c=1
+AH-[37]-4	none	C91S	g=[1] m=37 groups=1 |M|=36
+AH-[37]-9	none	C14	H=[37] q=3^1 c=1
+AH-[37]-9	none	C5	H=[37] p=3 j=1 c=1
+AH-[37]-9	none	C91S	g=[1] m=37 groups=1 |M|=18
+AH-[37]-16	none	C14	H=[37] q=2^1 c=1
+AH-[37]-16	none	C5	H=[37] p=2 j=2 c=1
+AH-[37]-16	none	C91S	g=[1] m=37 groups=1 |M|=36
+AH-[37]-25	none	C14	H=[37] q=5^1 c=1
+AH-[37]-25	none	C5	H=[37] p=5 j=1 c=1
+AH-[37]-25	none	C91S	g=[1] m=37 groups=1 |M|=36
+AH-[37]-36	none	C14	H=[37] q=2^1 c=1
+AH-[37]-36	none	C23	H=[37] q=2^1*3^1 c=1
+AH-[37]-36	none	C5	H=[37] p=3 j=1 c=1
+AH-[37]-36	none	C8	d=1
+AH-[37]-36	none	C91S	g=[1] m=37 groups=1 |M|=18
+AH-[38]-9	none	C14	H=[19] q=3^1 c=2
+AH-[38]-9	none	C5	H=[38] p=3 j=1 c=1
+AH-[38]-9	none	C91S	g=[1] m=38 groups=1 |M|=18
+AH-[38]-16	none	C14	H=[19] q=2^2 c=2
+AH-[38]-16	none	C21	H=[38] p=2 b=2 c=1
+AH-[38]-25	none	C91S	g=[1] m=38 groups=1 |M|=9
+AH-[38]-36	none	C14	H=[19] q=3^1 c=2
+AH-[38]-36	none	C23	H=[19] q=2^1*3^1 c=2
+AH-[38]-36	none	C29	H=[38] p=2 b=1 Q=3 c=1
+AH-[38]-36	none	C5	H=[38] p=3 j=1 c=1
+AH-[39]-4	none	C91S	g=[1] m=39 groups=1 |M|=12
+AH-[39]-16	none	C14	H=[13] q=2^2 c=3
+AH-[39]-16	none	C91S	g=[1] m=39 groups=1 |M|=12
+AH-[39]-25	none	C14	H=[13] q=5^1 c=3
+AH-[39]-25	none	C91S	g=[1] m=39 groups=1 |M|=4
+AH-[39]-36	none	C8	d=3
+AH-[40]-9	none	C91S	g=[5] m=8 groups=2 |M|=4
+AH-[40]-16	none	C21	H=[40] p=2 b=2 c=1
+AH-[2,4,5]-9	none	C14	H=[2,10] q=3^1 c=2
+AH-[2,4,5]-9	none	C91S	g=[0, 4] m=5 groups=6 |M|=4
+AH-[2,4,5]-25	none	C21	H=[2,10] p=5 b=1 c=2
+AH-[2,4,5]-36	none	C14	H=[2,10] q=3^1 c=2
+AH-[2,2,2,5]-9	none	C14	H=[2,10] q=3^1 c=2
+AH-[2,2,2,5]-9	none	C5	H=[2,2,10] p=3 j=1 c=1
+AH-[2,2,2,5]-9	none	C91S	g=[0, 0, 2] m=5 groups=8 |M|=4
+AH-[2,2,2,5]-25	none	C21	H=[2,10] p=5 b=1 c=2
+AH-[2,2,2,5]-36	none	C14	H=[2,10] q=3^1 c=2
+AH-[2,2,2,5]-36	none	C5	H=[2,2,10] p=3 j=1 c=1
+AH-[41]-4	none	C14	H=[41] q=2^1 c=1
+AH-[41]-4	none	C91S	g=[1] m=41 groups=1 |M|=20
+AH-[41]-9	none	C14	H=[41] q=3^1 c=1
+AH-[41]-9	none	C5	H=[41] p=3 j=1 c=1
+AH-[41]-9	none	C91S	g=[1] m=41 groups=1 |M|=8
+AH-[41]-16	none	C14	H=[41] q=2^1 c=1
+AH-[41]-16	none	C5	H=[41] p=2 j=2 c=1
+AH-[41]-16	none	C91S	g=[1] m=41 groups=1 |M|=20
+AH-[41]-25	none	C14	H=[41] q=5^1 c=1
+AH-[41]-25	none	C5	H=[41] p=5 j=1 c=1
+AH-[41]-25	none	C91S	g=[1] m=41 groups=1 |M|=20
+AH-[41]-36	none	C14	H=[41] q=2^1 c=1
+AH-[41]-36	none	C23	H=[41] q=2^1*3^1 c=1
+AH-[41]-36	none	C5	H=[41] p=3 j=1 c=1
+AH-[41]-36	none	C8	d=5
+AH-[41]-36	none	C91S	g=[1] m=41 groups=1 |M|=4
+AH-[42]-9	none	C21	H=[42] p=3 b=1 c=1
+AH-[42]-25	none	C14	H=[21] q=5^1 c=2
+AH-[42]-25	none	C5	H=[21] p=5 j=1 c=2
+AH-[42]-25	none	C91S	g=[1] m=42 groups=1 |M|=6
+AH-[42]-36	none	C21	H=[42] p=3 b=1 c=1
+AH-[43]-4	none	C14	H=[43] q=2^1 c=1
+AH-[43]-4	none	C91S	g=[1] m=43 groups=1 |M|=14
+AH-[43]-9	none	C14	H=[43] q=3^1 c=1
+AH-[43]-9	none	C5	H=[43] p=3 j=1 c=1
+AH-[43]-9	none	C91S	g=[1] m=43 groups=1 |M|=42
+AH-[43]-16	none	C14	H=[43] q=2^1 c=1
+AH-[43]-16	none	C5	H=[43] p=2 j=2 c=1
+AH-[43]-16	none	C91S	g=[1] m=43 groups=1 |M|=14
+AH-[43]-25	none	C14	H=[43] q=5^1 c=1
+AH-[43]-25	none	C5	H=[43] p=5 j=1 c=1
+AH-[43]-25	none	C91S	g=[1] m=43 groups=1 |M|=42
+AH-[43]-36	none	C14	H=[43] q=2^1 c=1
+AH-[43]-36	none	C23	H=[43] q=2^1*3^1 c=1
+AH-[43]-36	none	C5	H=[43] p=3 j=1 c=1
+AH-[43]-36	none	C91S	g=[1] m=43 groups=1 |M|=14
+AH-[44]-9	none	C91S	g=[2] m=22 groups=2 |M|=10
+AH-[44]-16	none	C21	H=[44] p=2 b=2 c=1
+AH-[2,2,11]-9	open	C91S	g=[0, 2] m=11 groups=4 |M|=5
+AH-[45]-4	none	C91S	g=[1] m=45 groups=1 |M|=12
+AH-[45]-9	none	C21	H=[45] p=3 b=1 c=1
+AH-[45]-16	none	C91S	g=[3] m=15 groups=2 |M|=12
+AH-[45]-25	none	C21	H=[45] p=5 b=1 c=1
+AH-[45]-36	none	C21	H=[45] p=3 b=1 c=1
+AH-[45]-36	none	C32	m=45 F=15 c=1
+AH-[45]-36	none	C35	m=45 F=15 c=1
+AH-[45]-36	none	C72	p=3 w=5 t=16
+AH-[3,3,5]-4	none	C91S	g=[0, 1] m=15 groups=2 |M|=4
+AH-[3,3,5]-16	open	C91S	g=[0, 3] m=5 groups=5 |M|=4
+AH-[3,3,5]-25	none	C21	H=[3,15] p=5 b=1 c=1
+AH-[46]-9	none	C91S	g=[1] m=46 groups=1 |M|=11
+AH-[46]-25	none	C14	H=[23] q=5^1 c=2
+AH-[46]-25	none	C5	H=[23] p=5 j=1 c=2
+AH-[46]-25	none	C91S	g=[1] m=46 groups=1 |M|=22
+AH-[47]-4	none	C91S	g=[1] m=47 groups=1 |M|=23
+AH-[47]-9	none	C91S	g=[1] m=47 groups=1 |M|=23
+AH-[47]-16	none	C91S	g=[1] m=47 groups=1 |M|=23
+AH-[47]-25	none	C14	H=[47] q=5^1 c=1
+AH-[47]-25	none	C5	H=[47] p=5 j=1 c=1
+AH-[47]-25	none	C91S	g=[1] m=47 groups=1 |M|=46
+AH-[47]-36	none	C91S	g=[1] m=47 groups=1 |M|=23
+AH-[48]-16	none	C21	H=[48] p=2 b=2 c=1
+AH-[2,3,8]-25	none	C14	H=[2,6] q=5^1 c=4
+AH-[2,2,3,4]-9	none	C21	H=[2,2,12] p=3 b=1 c=1
+AH-[2,2,3,4]-25	none	C14	H=[2,6] q=5^1 c=4
+AH-[2,2,3,4]-25	none	C5	H=[2,2,6] p=5 j=1 c=2
+AH-[2,2,3,4]-36	none	C21	H=[2,2,12] p=3 b=1 c=1
+AH-[2,2,2,2,3]-9	none	C21	H=[2,2,2,6] p=3 b=1 c=1
+AH-[2,2,2,2,3]-25	none	C14	H=[2,6] q=5^1 c=4
+AH-[2,2,2,2,3]-25	none	C5	H=[2,2,6] p=5 j=1 c=2
+AH-[2,2,2,2,3]-36	none	C21	H=[2,2,2,6] p=3 b=1 c=1
+AH-[3,4,4]-9	none	C21	H=[4,12] p=3 b=1 c=1
+AH-[3,4,4]-25	none	C14	H=[2,6] q=5^1 c=4
+AH-[3,4,4]-36	none	C21	H=[4,12] p=3 b=1 c=1
+AH-[49]-9	none	C14	H=[49] q=3^1 c=1
+AH-[49]-9	none	C27	m=49 F=7 c=1
+AH-[49]-9	none	C32	m=49 F=7 c=1
+AH-[49]-9	none	C35	m=49 F=7 c=1
+AH-[49]-9	none	C5	H=[49] p=3 j=1 c=1
+AH-[49]-9	none	C72	p=7 w=1 t=8
+AH-[49]-9	none	C91L0	g=[7] m=7 U=7 |M|=42
+AH-[49]-9	none	C91S	g=[1] m=49 groups=1 |M|=42
+AH-[49]-16	none	C27	m=49 F=7 c=1
+AH-[49]-16	none	C32	m=49 F=7 c=1
+AH-[49]-16	none	C35	m=49 F=7 c=1
+AH-[49]-16	none	C72	p=7 w=1 t=8
+AH-[49]-16	none	C91L0	g=[7] m=7 U=7 |M|=21
+AH-[49]-16	none	C91S	g=[1] m=49 groups=1 |M|=21
+AH-[49]-25	none	C14	H=[49] q=5^1 c=1
+AH-[49]-25	none	C27	m=49 F=7 c=1
+AH-[49]-25	none	C32	m=49 F=7 c=1
+AH-[49]-25	none	C35	m=49 F=7 c=1
+AH-[49]-25	none	C5	H=[49] p=5 j=1 c=1
+AH-[49]-25	none	C72	p=7 w=1 t=8
+AH-[49]-25	none	C91L0	g=[7] m=7 U=7 |M|=42
+AH-[49]-25	none	C91S	g=[1] m=49 groups=1 |M|=42
+AH-[49]-36	none	C14	H=[49] q=3^1 c=1
+AH-[49]-36	none	C27	m=49 F=7 c=1
+AH-[49]-36	none	C32	m=49 F=7 c=1
+AH-[49]-36	none	C35	m=49 F=7 c=1
+AH-[49]-36	none	C5	H=[49] p=3 j=1 c=1
+AH-[49]-36	none	C72	p=7 w=1 t=8
+AH-[49]-36	none	C91L0	g=[7] m=7 U=7 |M|=21
+AH-[49]-36	none	C91S	g=[1] m=49 groups=1 |M|=21
+AH-[49]-49	none	C21	H=[49] p=7 b=1 c=1
+AH-[49]-49	none	C32	m=49 F=7 c=1
+AH-[49]-49	none	C35	m=49 F=7 c=1
+AH-[49]-49	none	C72	p=7 w=1 t=8
+AH-[49]-49	none	C8	d=0
+AH-[7,7]-9	none	C14	H=[7,7] q=3^1 c=1
+AH-[7,7]-9	none	C5	H=[7,7] p=3 j=1 c=1
+AH-[7,7]-9	none	C91S	g=[0, 1] m=7 groups=2 |M|=6
+AH-[7,7]-25	none	C14	H=[7,7] q=5^1 c=1
+AH-[7,7]-25	none	C5	H=[7,7] p=5 j=1 c=1
+AH-[7,7]-25	none	C91S	g=[0, 1] m=7 groups=2 |M|=6
+AH-[7,7]-36	none	C14	H=[7,7] q=3^1 c=1
+AH-[7,7]-36	none	C5	H=[7,7] p=3 j=1 c=1
+AH-[7,7]-49	none	C8	d=0
+AH-[50]-9	none	C14	H=[25] q=3^1 c=2
+AH-[50]-9	none	C5	H=[50] p=3 j=1 c=1
+AH-[50]-9	none	C91S	g=[1] m=50 groups=1 |M|=20
+AH-[50]-16	none	C14	H=[25] q=2^2 c=2
+AH-[50]-16	none	C21	H=[50] p=2 b=2 c=1
+AH-[50]-25	none	C21	H=[25] p=5 b=1 c=2
+AH-[50]-25	none	C72	p=5 w=2 t=11
+AH-[50]-36	none	C14	H=[25] q=3^1 c=2
+AH-[50]-36	none	C23	H=[25] q=2^1*3^1 c=2
+AH-[50]-36	none	C27	m=25 F=5 c=2
+AH-[50]-36	none	C29	H=[50] p=2 b=1 Q=3 c=1
+AH-[50]-36	none	C32	m=25 F=5 c=2
+AH-[50]-36	none	C35	m=25 F=5 c=2
+AH-[50]-36	none	C5	H=[50] p=3 j=1 c=1
+AH-[50]-49	none	C14	H=[25] q=7^1 c=2
+AH-[50]-49	none	C5	H=[25] p=7 j=1 c=2
+AH-[2,5,5]-9	none	C14	H=[5,5] q=3^1 c=2
+AH-[2,5,5]-9	none	C5	H=[5,10] p=3 j=1 c=1
+AH-[2,5,5]-9	none	C91S	g=[0, 1] m=10 groups=2 |M|=4
+AH-[2,5,5]-16	none	C14	H=[5,5] q=2^2 c=2
+AH-[2,5,5]-16	none	C21	H=[5,10] p=2 b=2 c=1
+AH-[2,5,5]-36	none	C14	H=[5,5] q=3^1 c=2
+AH-[2,5,5]-36	none	C23	H=[5,5] q=2^1*3^1 c=2
+AH-[2,5,5]-36	none	C29	H=[5,10] p=2 b=1 Q=3 c=1
+AH-[2,5,5]-36	none	C5	H=[5,10] p=3 j=1 c=1
+AH-[2,5,5]-49	none	C14	H=[5,5] q=7^1 c=2
+AH-[2,5,5]-49	none	C5	H=[5,5] p=7 j=1 c=2
+AH-[51]-4	none	C91S	g=[1] m=51 groups=1 |M|=8
+AH-[51]-9	none	C21	H=[51] p=3 b=1 c=1
+AH-[51]-16	none	C14	H=[17] q=2^2 c=3
+AH-[51]-16	none	C91S	g=[1] m=51 groups=1 |M|=8
+AH-[51]-25	none	C14	H=[17] q=5^1 c=3
+AH-[51]-25	none	C91S	g=[1] m=51 groups=1 |M|=16
+AH-[51]-36	none	C21	H=[51] p=3 b=1 c=1
+AH-[51]-36	none	C23	H=[17] q=2^1*3^1 c=3
+AH-[51]-49	none	C14	H=[17] q=7^1 c=3
+AH-[51]-49	none	C5	H=[17] p=7 j=1 c=3
+AH-[51]-49	none	C8	d=2
+AH-[51]-49	none	C91S	g=[1] m=51 groups=1 |M|=16
+AH-[52]-16	none	C21	H=[52] p=2 b=2 c=1
+AH-[52]-25	none	C14	H=[13] q=5^1 c=4
+AH-[52]-25	none	C5	H=[26] p=5 j=1 c=2
+AH-[52]-25	none	C91S	g=[1] m=52 groups=1 |M|=4
+AH-[52]-49	none	C14	H=[13] q=7^1 c=4
+AH-[52]-49	none	C5	H=[26] p=7 j=1 c=2
+AH-[52]-49	none	C91S	g=[1] m=52 groups=1 |M|=12
+AH-[2,2,13]-25	none	C14	H=[13] q=5^1 c=4
+AH-[2,2,13]-25	none	C5	H=[26] p=5 j=1 c=2
+AH-[2,2,13]-25	none	C91S	g=[0, 1] m=26 groups=2 |M|=4
+AH-[2,2,13]-49	none	C14	H=[13] q=7^1 c=4
+AH-[2,2,13]-49	none	C5	H=[26] p=7 j=1 c=2
+AH-[2,2,13]-49	none	C91S	g=[0, 1] m=26 groups=2 |M|=12
+AH-[53]-4	none	C14	H=[53] q=2^1 c=1
+AH-[53]-4	none	C91S	g=[1] m=53 groups=1 |M|=52
+AH-[53]-9	none	C14	H=[53] q=3^1 c=1
+AH-[53]-9	none	C5	H=[53] p=3 j=1 c=1
+AH-[53]-9	none	C91S	g=[1] m=53 groups=1 |M|=52
+AH-[53]-16	none	C14	H=[53] q=2^1 c=1
+AH-[53]-16	none	C5	H=[53] p=2 j=2 c=1
+AH-[53]-16	none	C91S	g=[1] m=53 groups=1 |M|=52
+AH-[53]-25	none	C14	H=[53] q=5^1 c=1
+AH-[53]-25	none	C5	H=[53] p=5 j=1 c=1
+AH-[53]-25	none	C91S	g=[1] m=53 groups=1 |M|=52
+AH-[53]-36	none	C14	H=[53] q=2^1 c=1
+AH-[53]-36	none	C23	H=[53] q=2^1*3^1 c=1
+AH-[53]-36	none	C5	H=[53] p=3 j=1 c=1
+AH-[53]-36	none	C91S	g=[1] m=53 groups=1 |M|=52
+AH-[53]-49	none	C14	H=[53] q=7^1 c=1
+AH-[53]-49	none	C5	H=[53] p=7 j=1 c=1
+AH-[53]-49	none	C8	d=4
+AH-[53]-49	none	C91S	g=[1] m=53 groups=1 |M|=26
+AH-[54]-9	none	C21	H=[54] p=3 b=1 c=1
+AH-[54]-16	none	C14	H=[27] q=2^2 c=2
+AH-[54]-16	none	C21	H=[54] p=2 b=2 c=1
+AH-[54]-25	none	C14	H=[27] q=5^1 c=2
+AH-[54]-25	none	C27	m=27 F=3 c=2
+AH-[54]-25	none	C35	m=27 F=3 c=2
+AH-[54]-25	none	C5	H=[27] p=5 j=1 c=2
+AH-[54]-25	none	C91L0	g=[6] m=9 U=18 |M|=18
+AH-[54]-25	none	C91S	g=[1] m=54 groups=1 |M|=18
+AH-[54]-36	none	C21	H=[54] p=3 b=1 c=1
+AH-[54]-36	none	C29	H=[27] p=3 b=1 Q=2 c=2
+AH-[54]-36	none	C35	m=27 F=3 c=2
+AH-[54]-49	none	C27	m=27 F=3 c=2
+AH-[54]-49	none	C35	m=27 F=3 c=2
+AH-[54]-49	none	C91L0	g=[6] m=9 U=18 |M|=9
+AH-[54]-49	none	C91S	g=[6] m=9 groups=6 |M|=9
+AH-[2,3,3,3]-16	none	C14	H=[3,3,3] q=2^2 c=2
+AH-[2,3,3,3]-16	none	C21	H=[3,3,6] p=2 b=2 c=1
+AH-[2,3,3,3]-25	none	C14	H=[3,3,3] q=5^1 c=2
+AH-[2,3,3,3]-25	none	C5	H=[3,3,3] p=5 j=1 c=2
+AH-[2,3,9]-16	none	C14	H=[3,9] q=2^2 c=2
+AH-[2,3,9]-16	none	C21	H=[3,18] p=2 b=2 c=1
+AH-[2,3,9]-25	none	C14	H=[3,9] q=5^1 c=2
+AH-[2,3,9]-25	none	C5	H=[3,9] p=5 j=1 c=2
+AH-[2,3,9]-25	none	C91L0	g=[0, 6] m=3 U=18 |M|=6
+AH-[2,3,9]-25	none	C91S	g=[0, 6] m=3 groups=10 |M|=6
+AH-[2,3,9]-49	open	C91L0	g=[0, 6] m=3 U=18 |M|=3
+AH-[2,3,9]-49	open	C91S	g=[0, 6] m=3 groups=18 |M|=3
+AH-[55]-4	none	C91S	g=[1] m=55 groups=1 |M|=20
+AH-[55]-9	none	C91S	g=[1] m=55 groups=1 |M|=20
+AH-[55]-16	none	C91S	g=[1] m=55 groups=1 |M|=20
+AH-[55]-36	none	C91S	g=[5] m=11 groups=3 |M|=10
+AH-[55]-49	none	C14	H=[11] q=7^1 c=5
+AH-[55]-49	none	C8	d=6
+AH-[55]-49	none	C91S	g=[1] m=55 groups=1 |M|=20
+AH-[56]-9	none	C14	H=[28] q=3^1 c=2
+AH-[56]-9	none	C91S	g=[7] m=8 groups=2 |M|=6
+AH-[56]-25	none	C14	H=[14] q=5^1 c=4
+AH-[56]-25	none	C91S	g=[7] m=8 groups=2 |M|=6
+AH-[56]-36	none	C14	H=[28] q=3^1 c=2
+AH-[56]-49	none	C21	H=[28] p=7 b=1 c=2
+AH-[2,2,2,7]-9	none	C14	H=[2,14] q=3^1 c=2
+AH-[2,2,2,7]-9	none	C5	H=[2,2,14] p=3 j=1 c=1
+AH-[2,2,2,7]-9	none	C91S	g=[0, 0, 1] m=14 groups=4 |M|=6
+AH-[2,2,2,7]-25	none	C14	H=[14] q=5^1 c=4
+AH-[2,2,2,7]-25	none	C5	H=[2,14] p=5 j=1 c=2
+AH-[2,2,2,7]-25	none	C91S	g=[0, 0, 2] m=7 groups=8 |M|=6
+AH-[2,2,2,7]-36	none	C14	H=[2,14] q=3^1 c=2
+AH-[2,2,2,7]-36	none	C5	H=[2,2,14] p=3 j=1 c=1
+AH-[2,2,2,7]-49	none	C21	H=[2,14] p=7 b=1 c=2
+AH-[2,4,7]-9	none	C14	H=[2,14] q=3^1 c=2
+AH-[2,4,7]-9	none	C5	H=[2,28] p=3 j=1 c=1
+AH-[2,4,7]-9	none	C91S	g=[0, 2] m=14 groups=4 |M|=6
+AH-[2,4,7]-25	none	C14	H=[14] q=5^1 c=4
+AH-[2,4,7]-25	none	C5	H=[2,14] p=5 j=1 c=2
+AH-[2,4,7]-25	none	C91S	g=[0, 4] m=7 groups=8 |M|=6
+AH-[2,4,7]-36	none	C14	H=[2,14] q=3^1 c=2
+AH-[2,4,7]-36	none	C5	H=[2,28] p=3 j=1 c=1
+AH-[2,4,7]-49	none	C21	H=[2,14] p=7 b=1 c=2
+AH-[57]-4	none	C14	H=[57] q=2^1 c=1
+AH-[57]-4	none	C91S	g=[1] m=57 groups=1 |M|=18
+AH-[57]-9	none	C21	H=[57] p=3 b=1 c=1
+AH-[57]-16	none	C14	H=[19] q=2^2 c=3
+AH-[57]-16	none	C5	H=[57] p=2 j=2 c=1
+AH-[57]-16	none	C91S	g=[1] m=57 groups=1 |M|=18
+AH-[57]-25	none	C91S	g=[1] m=57 groups=1 |M|=18
+AH-[57]-36	none	C14	H=[57] q=2^1 c=1
+AH-[57]-36	none	C21	H=[57] p=3 b=1 c=1
+AH-[57]-36	none	C23	H=[19] q=2^1*3^1 c=3
+AH-[57]-36	none	C29	H=[57] p=3 b=1 Q=2 c=1
+AH-[58]-9	none	C14	H=[29] q=3^1 c=2
+AH-[58]-9	none	C5	H=[58] p=3 j=1 c=1
+AH-[58]-9	none	C91S	g=[1] m=58 groups=1 |M|=28
+AH-[58]-16	none	C14	H=[29] q=2^2 c=2
+AH-[58]-16	none	C21	H=[58] p=2 b=2 c=1
+AH-[58]-25	none	C14	H=[29] q=5^1 c=2
+AH-[58]-25	none	C5	H=[29] p=5 j=1 c=2
+AH-[58]-25	none	C91S	g=[1] m=58 groups=1 |M|=14
+AH-[58]-36	none	C14	H=[29] q=3^1 c=2
+AH-[58]-36	none	C23	H=[29] q=2^1*3^1 c=2
+AH-[58]-36	none	C29	H=[58] p=2 b=1 Q=3 c=1
+AH-[58]-36	none	C5	H=[58] p=3 j=1 c=1
+AH-[58]-49	none	C91S	g=[29] m=2 groups=5 |M|=7
+AH-[59]-4	none	C14	H=[59] q=2^1 c=1
+AH-[59]-4	none	C91S	g=[1] m=59 groups=1 |M|=58
+AH-[59]-9	none	C91S	g=[1] m=59 groups=1 |M|=29
+AH-[59]-16	none	C14	H=[59] q=2^1 c=1
+AH-[59]-16	none	C5	H=[59] p=2 j=2 c=1
+AH-[59]-16	none	C91S	g=[1] m=59 groups=1 |M|=58
+AH-[59]-25	none	C91S	g=[1] m=59 groups=1 |M|=29
+AH-[59]-36	none	C14	H=[59] q=2^1 c=1
+AH-[59]-36	none	C91S	g=[1] m=59 groups=1 |M|=29
+AH-[59]-49	none	C91S	g=[1] m=59 groups=1 |M|=29
+AH-[60]-25	none	C21	H=[30] p=5 b=1 c=2
+AH-[60]-49	none	C14	H=[10] q=7^1 c=6
+AH-[2,2,3,5]-9	none	C21	H=[2,30] p=3 b=1 c=1
+AH-[2,2,3,5]-25	none	C21	H=[30] p=5 b=1 c=2
+AH-[2,2,3,5]-36	none	C21	H=[2,30] p=3 b=1 c=1
+AH-[2,2,3,5]-49	none	C14	H=[10] q=7^1 c=6
+AH-[2,2,3,5]-49	none	C5	H=[2,10] p=7 j=1 c=3
+AH-[2,2,3,5]-49	none	C91S	g=[0, 6] m=5 groups=12 |M|=4
+AH-[61]-4	none	C14	H=[61] q=2^1 c=1
+AH-[61]-4	none	C91S	g=[1] m=61 groups=1 |M|=60
+AH-[61]-9	none	C14	H=[61] q=3^1 c=1
+AH-[61]-9	none	C5	H=[61] p=3 j=1 c=1
+AH-[61]-9	none	C91S	g=[1] m=61 groups=1 |M|=10
+AH-[61]-16	none	C14	H=[61] q=2^1 c=1
+AH-[61]-16	none	C5	H=[61] p=2 j=2 c=1
+AH-[61]-16	none	C91S	g=[1] m=61 groups=1 |M|=60
+AH-[61]-25	none	C14	H=[61] q=5^1 c=1
+AH-[61]-25	none	C5	H=[61] p=5 j=1 c=1
+AH-[61]-25	none	C91S	g=[1] m=61 groups=1 |M|=30
+AH-[61]-36	none	C14	H=[61] q=2^1 c=1
+AH-[61]-36	none	C23	H=[61] q=2^1*3^1 c=1
+AH-[61]-36	none	C5	H=[61] p=3 j=1 c=1
+AH-[61]-36	none	C91S	g=[1] m=61 groups=1 |M|=10
+AH-[61]-49	none	C14	H=[61] q=7^1 c=1
+AH-[61]-49	none	C5	H=[61] p=7 j=1 c=1
+AH-[61]-49	none	C91S	g=[1] m=61 groups=1 |M|=60
+AH-[62]-9	none	C14	H=[31] q=3^1 c=2
+AH-[62]-9	none	C5	H=[62] p=3 j=1 c=1
+AH-[62]-9	none	C91S	g=[1] m=62 groups=1 |M|=30
+AH-[62]-36	none	C14	H=[31] q=3^1 c=2
+AH-[62]-36	none	C5	H=[62] p=3 j=1 c=1
+AH-[62]-49	none	C91S	g=[1] m=62 groups=1 |M|=15
+AH-[63]-9	none	C21	H=[63] p=3 b=1 c=1
+AH-[63]-25	none	C14	H=[21] q=5^1 c=3
+AH-[63]-25	none	C5	H=[63] p=5 j=1 c=1
+AH-[63]-25	none	C91S	g=[1] m=63 groups=1 |M|=6
+AH-[63]-36	none	C21	H=[63] p=3 b=1 c=1
+AH-[63]-49	none	C32	m=63 F=21 c=1
+AH-[63]-49	none	C35	m=63 F=21 c=1
+AH-[3,3,7]-25	none	C14	H=[21] q=5^1 c=3
+AH-[3,3,7]-25	none	C5	H=[3,21] p=5 j=1 c=1
+AH-[3,3,7]-25	none	C91S	g=[0, 7] m=3 groups=5 |M|=6
+AH-[64]-9	none	C91S	g=[8] m=8 groups=5 |M|=16
+AH-[64]-16	none	C21	H=[64] p=2 b=2 c=1
+AH-[64]-16	none	C35	m=64 F=4 c=1
+AH-[64]-25	none	C27	m=64 F=4 c=1
+AH-[64]-25	none	C35	m=64 F=4 c=1
+AH-[64]-25	none	C91S	g=[8] m=8 groups=6 |M|=16
+AH-[64]-36	none	C35	m=64 F=8 c=1
+AH-[64]-49	none	C27	m=64 F=16 c=1
+AH-[64]-49	none	C35	m=64 F=16 c=1
+AH-[64]-49	none	C91S	g=[16] m=4 groups=9 |M|=8
+AH-[64]-64	none	C21	H=[32] p=2 b=3 c=2
+AH-[64]-64	none	C35	m=32 F=4 c=2
+AH-[2,32]-25	open	C91S	g=[0, 8] m=4 groups=12 |M|=8
+AH-[2,32]-49	none	C14	H=[2,8] q=7^1 c=4
+AH-[2,32]-64	open	C21	H=[32] p=2 b=3 c=2
+AH-[2,32]-64	open	C35	m=32 F=4 c=2
+AH-[2,2,16]-49	none	C14	H=[2,2,4] q=7^1 c=4
+AH-[2,2,16]-49	none	C5	H=[2,2,8] p=7 j=1 c=2
+AH-[2,2,2,8]-9	none	C14	H=[2,2,2,4] q=3^1 c=2
+AH-[2,2,2,8]-25	none	C14	H=[2,2,2,2] q=5^1 c=4
+AH-[2,2,2,8]-36	none	C14	H=[2,2,2,4] q=3^1 c=2
+AH-[2,2,2,8]-49	none	C14	H=[2,2,2,2] q=7^1 c=4
+AH-[2,2,2,8]-49	none	C5	H=[2,2,2,4] p=7 j=1 c=2
+AH-[2,2,2,2,4]-9	none	C14	H=[2,2,2,2,2] q=3^1 c=2
+AH-[2,2,2,2,4]-9	none	C5	H=[2,2,2,2,4] p=3 j=1 c=1
+AH-[2,2,2,2,4]-25	none	C14	H=[2,2,2,2] q=5^1 c=4
+AH-[2,2,2,2,4]-25	none	C5	H=[2,2,2,2,2] p=5 j=1 c=2
+AH-[2,2,2,2,4]-36	none	C14	H=[2,2,2,2,2] q=3^1 c=2
+AH-[2,2,2,2,4]-36	none	C5	H=[2,2,2,2,4] p=3 j=1 c=1
+AH-[2,2,2,2,4]-49	none	C14	H=[2,2,2,2] q=7^1 c=4
+AH-[2,2,2,2,4]-49	none	C5	H=[2,2,2,2,2] p=7 j=1 c=2
+AH-[2,2,2,2,2,2]-9	none	C14	H=[2,2,2,2,2] q=3^1 c=2
+AH-[2,2,2,2,2,2]-9	none	C5	H=[2,2,2,2,2,2] p=3 j=1 c=1
+AH-[2,2,2,2,2,2]-25	none	C14	H=[2,2,2,2] q=5^1 c=4
+AH-[2,2,2,2,2,2]-25	none	C5	H=[2,2,2,2,2] p=5 j=1 c=2
+AH-[2,2,2,2,2,2]-36	none	C14	H=[2,2,2,2,2] q=3^1 c=2
+AH-[2,2,2,2,2,2]-36	none	C5	H=[2,2,2,2,2,2] p=3 j=1 c=1
+AH-[2,2,2,2,2,2]-49	none	C14	H=[2,2,2,2] q=7^1 c=4
+AH-[2,2,2,2,2,2]-49	none	C5	H=[2,2,2,2,2] p=7 j=1 c=2
+AH-[2,2,4,4]-9	none	C14	H=[2,2,2,4] q=3^1 c=2
+AH-[2,2,4,4]-9	none	C5	H=[2,2,4,4] p=3 j=1 c=1
+AH-[2,2,4,4]-25	none	C14	H=[2,2,2,2] q=5^1 c=4
+AH-[2,2,4,4]-36	none	C14	H=[2,2,2,4] q=3^1 c=2
+AH-[2,2,4,4]-36	none	C5	H=[2,2,4,4] p=3 j=1 c=1
+AH-[2,2,4,4]-49	none	C14	H=[2,2,2,2] q=7^1 c=4
+AH-[2,2,4,4]-49	none	C5	H=[2,2,2,4] p=7 j=1 c=2
+AH-[4,4,4]-9	none	C14	H=[2,4,4] q=3^1 c=2
+AH-[4,4,4]-9	none	C5	H=[4,4,4] p=3 j=1 c=1
+AH-[4,4,4]-36	none	C14	H=[2,4,4] q=3^1 c=2
+AH-[4,4,4]-36	none	C5	H=[4,4,4] p=3 j=1 c=1
+AH-[4,4,4]-49	none	C14	H=[2,2,4] q=7^1 c=4
+AH-[4,4,4]-49	none	C5	H=[2,4,4] p=7 j=1 c=2
+AH-[4,16]-49	none	C14	H=[4,4] q=7^1 c=4
+AH-[4,16]-49	none	C5	H=[4,8] p=7 j=1 c=2
+AH-[2,4,8]-9	none	C14	H=[2,4,4] q=3^1 c=2
+AH-[2,4,8]-36	none	C14	H=[2,4,4] q=3^1 c=2
+AH-[2,4,8]-49	none	C14	H=[2,2,4] q=7^1 c=4
+AH-[2,4,8]-49	none	C5	H=[2,4,4] p=7 j=1 c=2
+AH-[8,8]-49	none	C14	H=[4,4] q=7^1 c=4
+AH-[8,8]-49	none	C5	H=[4,8] p=7 j=1 c=2
+AH-[65]-4	none	C14	H=[65] q=2^1 c=1
+AH-[65]-4	none	C91S	g=[1] m=65 groups=1 |M|=12
+AH-[65]-16	none	C14	H=[65] q=2^1 c=1
+AH-[65]-16	none	C5	H=[65] p=2 j=2 c=1
+AH-[65]-16	none	C91S	g=[1] m=65 groups=1 |M|=12
+AH-[65]-25	none	C21	H=[65] p=5 b=1 c=1
+AH-[65]-36	none	C14	H=[65] q=2^1 c=1
+AH-[65]-49	none	C14	H=[13] q=7^1 c=5
+AH-[65]-49	none	C5	H=[65] p=7 j=1 c=1
+AH-[65]-49	none	C91S	g=[1] m=65 groups=1 |M|=12
+AH-[65]-64	none	C14	H=[13] q=2^3 c=5
+AH-[65]-64	none	C5	H=[65] p=2 j=3 c=1
+AH-[65]-64	none	C8	d=1
+AH-[65]-64	none	C91S	g=[5] m=13 groups=2 |M|=12
+AH-[66]-16	none	C14	H=[33] q=2^2 c=2
+AH-[66]-16	none	C21	H=[66] p=2 b=2 c=1
+AH-[66]-49	none	C14	H=[11] q=7^1 c=6
+AH-[66]-49	none	C5	H=[22] p=7 j=1 c=3
+AH-[66]-49	none	C91S	g=[1] m=66 groups=1 |M|=10
+AH-[66]-64	none	C14	H=[11] q=2^3 c=6
+AH-[66]-64	none	C21	H=[22] p=2 b=3 c=3
+AH-[66]-64	none	C5	H=[33] p=2 j=3 c=2
+AH-[67]-4	none	C14	H=[67] q=2^1 c=1
+AH-[67]-4	none	C91S	g=[1] m=67 groups=1 |M|=66
+AH-[67]-9	none	C14	H=[67] q=3^1 c=1
+AH-[67]-9	none	C5	H=[67] p=3 j=1 c=1
+AH-[67]-9	none	C91S	g=[1] m=67 groups=1 |M|=22
+AH-[67]-16	none	C14	H=[67] q=2^1 c=1
+AH-[67]-16	none	C5	H=[67] p=2 j=2 c=1
+AH-[67]-16	none	C91S	g=[1] m=67 groups=1 |M|=66
+AH-[67]-25	none	C14	H=[67] q=5^1 c=1
+AH-[67]-25	none	C5	H=[67] p=5 j=1 c=1
+AH-[67]-25	none	C91S	g=[1] m=67 groups=1 |M|=22
+AH-[67]-36	none	C14	H=[67] q=2^1 c=1
+AH-[67]-36	none	C23	H=[67] q=2^1*3^1 c=1
+AH-[67]-36	none	C5	H=[67] p=3 j=1 c=1
+AH-[67]-36	none	C91S	g=[1] m=67 groups=1 |M|=22
+AH-[67]-49	none	C14	H=[67] q=7^1 c=1
+AH-[67]-49	none	C5	H=[67] p=7 j=1 c=1
+AH-[67]-49	none	C91S	g=[1] m=67 groups=1 |M|=66
+AH-[67]-64	none	C14	H=[67] q=2^1 c=1
+AH-[67]-64	none	C5	H=[67] p=2 j=3 c=1
+AH-[67]-64	none	C8	d=3
+AH-[67]-64	none	C91S	g=[1] m=67 groups=1 |M|=66
+AH-[68]-9	none	C14	H=[34] q=3^1 c=2
+AH-[68]-9	none	C91S	g=[1] m=68 groups=1 |M|=16
+AH-[68]-16	none	C21	H=[68] p=2 b=2 c=1
+AH-[68]-25	none	C14	H=[17] q=5^1 c=4
+AH-[68]-25	none	C5	H=[34] p=5 j=1 c=2
+AH-[68]-25	none	C91S	g=[1] m=68 groups=1 |M|=16
+AH-[68]-36	none	C14	H=[34] q=3^1 c=2
+AH-[68]-36	none	C23	H=[17] q=2^1*3^1 c=4
+AH-[68]-36	none	C29	H=[34] p=2 b=1 Q=3 c=2
+AH-[68]-49	none	C14	H=[17] q=7^1 c=4
+AH-[68]-49	none	C5	H=[34] p=7 j=1 c=2
+AH-[68]-49	none	C91S	g=[1] m=68 groups=1 |M|=16
+AH-[68]-64	none	C14	H=[17] q=2^3 c=4
+AH-[68]-64	none	C21	H=[34] p=2 b=3 c=2
+AH-[2,2,17]-9	none	C14	H=[34] q=3^1 c=2
+AH-[2,2,17]-9	none	C5	H=[2,34] p=3 j=1 c=1
+AH-[2,2,17]-9	none	C91S	g=[0, 1] m=34 groups=2 |M|=16
+AH-[2,2,17]-25	none	C14	H=[17] q=5^1 c=4
+AH-[2,2,17]-25	none	C5	H=[34] p=5 j=1 c=2
+AH-[2,2,17]-25	none	C91S	g=[0, 1] m=34 groups=2 |M|=16
+AH-[2,2,17]-36	open	C14	H=[34] q=3^1 c=2
+AH-[2,2,17]-36	open	C23	H=[17] q=2^1*3^1 c=4
+AH-[2,2,17]-36	open	C29	H=[34] p=2 b=1 Q=3 c=2
+AH-[2,2,17]-36	open	C5	H=[2,34] p=3 j=1 c=1
+AH-[2,2,17]-49	none	C14	H=[17] q=7^1 c=4
+AH-[2,2,17]-49	none	C5	H=[34] p=7 j=1 c=2
+AH-[2,2,17]-49	none	C91S	g=[0, 1] m=34 groups=2 |M|=16
+AH-[2,2,17]-64	none	C14	H=[17] q=2^3 c=4
+AH-[2,2,17]-64	none	C21	H=[34] p=2 b=3 c=2
+AH-[69]-4	none	C91S	g=[1] m=69 groups=1 |M|=22
+AH-[69]-16	none	C91S	g=[1] m=69 groups=1 |M|=22
+AH-[69]-25	none	C14	H=[23] q=5^1 c=3
+AH-[69]-25	none	C5	H=[69] p=5 j=1 c=1
+AH-[69]-25	none	C91S	g=[1] m=69 groups=1 |M|=22
+AH-[69]-49	none	C14	H=[23] q=7^1 c=3
+AH-[69]-49	none	C5	H=[23] p=7 j=1 c=3
+AH-[69]-49	none	C91S	g=[1] m=69 groups=1 |M|=22
+AH-[69]-64	none	C8	d=5
+AH-[69]-64	none	C91S	g=[1] m=69 groups=1 |M|=22
+AH-[70]-9	none	C91S	g=[1] m=70 groups=1 |M|=12
+AH-[70]-25	none	C21	H=[35] p=5 b=1 c=2
+AH-[70]-49	none	C21	H=[35] p=7 b=1 c=2
+AH-[71]-4	none	C91S	g=[1] m=71 groups=1 |M|=35
+AH-[71]-9	none	C91S	g=[1] m=71 groups=1 |M|=35
+AH-[71]-16	none	C91S	g=[1] m=71 groups=1 |M|=35
+AH-[71]-36	none	C91S	g=[1] m=71 groups=1 |M|=35
+AH-[71]-49	none	C14	H=[71] q=7^1 c=1
+AH-[71]-49	none	C5	H=[71] p=7 j=1 c=1
+AH-[71]-49	none	C91S	g=[1] m=71 groups=1 |M|=70
+AH-[71]-64	none	C8	d=7
+AH-[71]-64	none	C91S	g=[1] m=71 groups=1 |M|=35
+AH-[72]-16	none	C21	H=[72] p=2 b=2 c=1
+AH-[72]-25	none	C14	H=[18] q=5^1 c=4
+AH-[72]-49	none	C72	p=3 w=8 t=25
+AH-[72]-49	none	C91L0	g=[24] m=3 U=24 |M|=6
+AH-[72]-49	none	C91S	g=[24] m=3 groups=15 |M|=6
+AH-[72]-64	none	C21	H=[36] p=2 b=3 c=2
+AH-[72]-64	none	C35	m=72 F=12 c=1
+AH-[2,4,9]-9	none	C21	H=[2,36] p=3 b=1 c=1
+AH-[2,4,9]-25	none	C14	H=[18] q=5^1 c=4
+AH-[2,4,9]-25	none	C5	H=[2,18] p=5 j=1 c=2
+AH-[2,4,9]-36	none	C21	H=[2,36] p=3 b=1 c=1
+AH-[2,4,9]-49	open	C91L0	g=[0, 12] m=3 U=24 |M|=6
+AH-[2,4,9]-49	open	C91S	g=[0, 12] m=3 groups=18 |M|=6
+AH-[2,4,9]-64	none	C21	H=[36] p=2 b=3 c=2
+AH-[2,2,2,9]-9	none	C21	H=[2,2,18] p=3 b=1 c=1
+AH-[2,2,2,9]-25	none	C14	H=[18] q=5^1 c=4
+AH-[2,2,2,9]-25	none	C5	H=[2,18] p=5 j=1 c=2
+AH-[2,2,2,9]-36	none	C21	H=[2,2,18] p=3 b=1 c=1
+AH-[2,2,2,9]-49	open	C91L0	g=[0, 0, 6] m=3 U=24 |M|=3
+AH-[2,2,2,9]-49	open	C91S	g=[0, 0, 6] m=3 groups=24 |M|=3
+AH-[2,2,2,3,3]-25	none	C14	H=[3,6] q=5^1 c=4
+AH-[2,2,2,3,3]-25	none	C5	H=[6,6] p=5 j=1 c=2
+AH-[3,3,8]-16	none	C21	H=[3,24] p=2 b=2 c=1
+AH-[3,3,8]-25	none	C14	H=[3,6] q=5^1 c=4
+AH-[3,3,8]-64	none	C21	H=[3,12] p=2 b=3 c=2
+AH-[2,3,3,4]-25	none	C14	H=[3,6] q=5^1 c=4
+AH-[2,3,3,4]-25	none	C5	H=[6,6] p=5 j=1 c=2
+AH-[2,3,3,4]-64	none	C21	H=[3,12] p=2 b=3 c=2
+AH-[73]-4	none	C91S	g=[1] m=73 groups=1 |M|=9
+AH-[73]-9	none	C14	H=[73] q=3^1 c=1
+AH-[73]-9	none	C5	H=[73] p=3 j=1 c=1
+AH-[73]-9	none	C91S	g=[1] m=73 groups=1 |M|=12
+AH-[73]-16	none	C91S	g=[1] m=73 groups=1 |M|=9
+AH-[73]-25	none	C14	H=[73] q=5^1 c=1
+AH-[73]-25	none	C5	H=[73] p=5 j=1 c=1
+AH-[73]-25	none	C91S	g=[1] m=73 groups=1 |M|=72
+AH-[73]-36	none	C14	H=[73] q=3^1 c=1
+AH-[73]-36	none	C5	H=[73] p=3 j=1 c=1
+AH-[73]-49	none	C14	H=[73] q=7^1 c=1
+AH-[73]-49	none	C5	H=[73] p=7 j=1 c=1
+AH-[73]-49	none	C91S	g=[1] m=73 groups=1 |M|=24
+AH-[74]-9	none	C14	H=[37] q=3^1 c=2
+AH-[74]-9	none	C5	H=[74] p=3 j=1 c=1
+AH-[74]-9	none	C91S	g=[1] m=74 groups=1 |M|=18
+AH-[74]-16	none	C14	H=[37] q=2^2 c=2
+AH-[74]-16	none	C21	H=[74] p=2 b=2 c=1
+AH-[74]-25	none	C14	H=[37] q=5^1 c=2
+AH-[74]-25	none	C5	H=[37] p=5 j=1 c=2
+AH-[74]-25	none	C91S	g=[1] m=74 groups=1 |M|=36
+AH-[74]-36	none	C14	H=[37] q=3^1 c=2
+AH-[74]-36	none	C23	H=[37] q=2^1*3^1 c=2
+AH-[74]-36	none	C29	H=[74] p=2 b=1 Q=3 c=1
+AH-[74]-36	none	C5	H=[74] p=3 j=1 c=1
+AH-[74]-49	none	C91S	g=[1] m=74 groups=1 |M|=9
+AH-[74]-64	none	C14	H=[37] q=2^2 c=2
+AH-[74]-64	none	C21	H=[74] p=2 b=3 c=1
+AH-[74]-64	none	C5	H=[37] p=2 j=3 c=2
+AH-[75]-4	none	C91S	g=[1] m=75 groups=1 |M|=20
+AH-[75]-9	none	C21	H=[75] p=3 b=1 c=1
+AH-[75]-16	none	C14	H=[25] q=2^2 c=3
+AH-[75]-16	none	C91S	g=[1] m=75 groups=1 |M|=20
+AH-[75]-25	none	C21	H=[75] p=5 b=1 c=1
+AH-[75]-25	none	C72	p=5 w=3 t=16
+AH-[75]-36	none	C21	H=[75] p=3 b=1 c=1
+AH-[75]-36	none	C23	H=[25] q=2^1*3^1 c=3
+AH-[75]-36	none	C32	m=75 F=15 c=1
+AH-[75]-36	none	C35	m=75 F=15 c=1
+AH-[75]-49	none	C14	H=[25] q=7^1 c=3
+AH-[75]-49	none	C5	H=[25] p=7 j=1 c=3
+AH-[75]-64	none	C14	H=[25] q=2^2 c=3
+AH-[75]-64	none	C27	m=25 F=5 c=3
+AH-[75]-64	none	C32	m=25 F=5 c=3
+AH-[75]-64	none	C35	m=25 F=5 c=3
+AH-[75]-64	none	C5	H=[25] p=2 j=3 c=3
+AH-[75]-64	none	C72	p=5 w=3 t=16
+AH-[75]-64	none	C91L0	g=[15] m=5 U=15 |M|=20
+AH-[75]-64	none	C91S	g=[1] m=75 groups=1 |M|=20
+AH-[3,5,5]-4	none	C91S	g=[0, 1] m=15 groups=2 |M|=4
+AH-[3,5,5]-9	none	C21	H=[5,15] p=3 b=1 c=1
+AH-[3,5,5]-16	open	C14	H=[5,5] q=2^2 c=3
+AH-[3,5,5]-16	open	C91S	g=[0, 1] m=15 groups=2 |M|=4
+AH-[3,5,5]-36	none	C21	H=[5,15] p=3 b=1 c=1
+AH-[3,5,5]-36	none	C23	H=[5,5] q=2^1*3^1 c=3
+AH-[3,5,5]-49	none	C14	H=[5,5] q=7^1 c=3
+AH-[3,5,5]-49	none	C5	H=[5,5] p=7 j=1 c=3
+AH-[3,5,5]-64	none	C14	H=[5,5] q=2^2 c=3
+AH-[3,5,5]-64	none	C5	H=[5,5] p=2 j=3 c=3
+AH-[76]-9	none	C14	H=[38] q=3^1 c=2
+AH-[76]-9	none	C5	H=[76] p=3 j=1 c=1
+AH-[76]-9	none	C91S	g=[1] m=76 groups=1 |M|=18
+AH-[76]-16	none	C21	H=[76] p=2 b=2 c=1
+AH-[76]-25	none	C91S	g=[1] m=76 groups=1 |M|=9
+AH-[76]-36	none	C14	H=[38] q=3^1 c=2
+AH-[76]-36	none	C23	H=[19] q=2^1*3^1 c=4
+AH-[76]-36	none	C29	H=[38] p=2 b=1 Q=3 c=2
+AH-[76]-36	none	C5	H=[76] p=3 j=1 c=1
+AH-[76]-64	none	C14	H=[19] q=2^3 c=4
+AH-[76]-64	none	C21	H=[38] p=2 b=3 c=2
+AH-[2,2,19]-9	none	C14	H=[38] q=3^1 c=2
+AH-[2,2,19]-9	none	C5	H=[2,38] p=3 j=1 c=1
+AH-[2,2,19]-9	none	C91S	g=[0, 1] m=38 groups=2 |M|=18
+AH-[2,2,19]-25	open	C91S	g=[0, 1] m=38 groups=2 |M|=9
+AH-[2,2,19]-36	none	C14	H=[38] q=3^1 c=2
+AH-[2,2,19]-36	none	C23	H=[19] q=2^1*3^1 c=4
+AH-[2,2,19]-36	none	C29	H=[38] p=2 b=1 Q=3 c=2
+AH-[2,2,19]-36	none	C5	H=[2,38] p=3 j=1 c=1
+AH-[2,2,19]-64	none	C14	H=[19] q=2^3 c=4
+AH-[2,2,19]-64	none	C21	H=[38] p=2 b=3 c=2
+AH-[77]-9	none	C91S	g=[1] m=77 groups=1 |M|=30
+AH-[77]-16	none	C91S	g=[7] m=11 groups=3 |M|=30
+AH-[77]-25	none	C91S	g=[1] m=77 groups=1 |M|=30
+AH-[77]-49	none	C21	H=[77] p=7 b=1 c=1
+AH-[77]-64	none	C14	H=[11] q=2^3 c=7
+AH-[77]-64	none	C91S	g=[1] m=77 groups=1 |M|=30
+AH-[78]-25	none	C14	H=[26] q=5^1 c=3
+AH-[78]-25	none	C91S	g=[2] m=39 groups=2 |M|=4
+AH-[78]-49	none	C14	H=[13] q=7^1 c=6
+AH-[78]-49	none	C5	H=[26] p=7 j=1 c=3
+AH-[78]-49	none	C91S	g=[1] m=78 groups=1 |M|=12
+AH-[78]-64	none	C14	H=[13] q=2^3 c=6
+AH-[78]-64	none	C21	H=[26] p=2 b=3 c=3
+AH-[79]-4	none	C91S	g=[1] m=79 groups=1 |M|=39
+AH-[79]-9	none	C14	H=[79] q=3^1 c=1
+AH-[79]-9	none	C5	H=[79] p=3 j=1 c=1
+AH-[79]-9	none	C91S	g=[1] m=79 groups=1 |M|=78
+AH-[79]-16	none	C91S	g=[1] m=79 groups=1 |M|=39
+AH-[79]-25	none	C91S	g=[1] m=79 groups=1 |M|=39
+AH-[79]-36	none	C14	H=[79] q=3^1 c=1
+AH-[79]-36	none	C5	H=[79] p=3 j=1 c=1
+AH-[79]-36	none	C91S	g=[1] m=79 groups=1 |M|=39
+AH-[79]-49	none	C14	H=[79] q=7^1 c=1
+AH-[79]-49	none	C5	H=[79] p=7 j=1 c=1
+AH-[79]-49	none	C91S	g=[1] m=79 groups=1 |M|=78
+AH-[79]-64	none	C91S	g=[1] m=79 groups=1 |M|=39
+AH-[80]-9	none	C91S	g=[10] m=8 groups=4 |M|=4
+AH-[80]-16	none	C21	H=[80] p=2 b=2 c=1
+AH-[80]-64	none	C21	H=[40] p=2 b=3 c=2
+AH-[80]-64	none	C35	m=80 F=20 c=1
+AH-[2,5,8]-49	none	C14	H=[2,10] q=7^1 c=4
+AH-[2,5,8]-64	none	C21	H=[40] p=2 b=3 c=2
+AH-[2,2,4,5]-9	none	C14	H=[2,2,10] q=3^1 c=2
+AH-[2,2,4,5]-25	none	C21	H=[2,2,10] p=5 b=1 c=2
+AH-[2,2,4,5]-36	none	C14	H=[2,2,10] q=3^1 c=2
+AH-[2,2,4,5]-49	none	C14	H=[2,10] q=7^1 c=4
+AH-[2,2,4,5]-49	none	C5	H=[2,2,10] p=7 j=1 c=2
+AH-[2,2,2,2,5]-9	none	C14	H=[2,2,10] q=3^1 c=2
+AH-[2,2,2,2,5]-9	none	C5	H=[2,2,2,10] p=3 j=1 c=1
+AH-[2,2,2,2,5]-25	none	C21	H=[2,2,10] p=5 b=1 c=2
+AH-[2,2,2,2,5]-36	none	C14	H=[2,2,10] q=3^1 c=2
+AH-[2,2,2,2,5]-36	none	C5	H=[2,2,2,10] p=3 j=1 c=1
+AH-[2,2,2,2,5]-49	none	C14	H=[2,10] q=7^1 c=4
+AH-[2,2,2,2,5]-49	none	C5	H=[2,2,10] p=7 j=1 c=2
+AH-[2,2,2,2,5]-49	none	C91S	g=[0, 0, 0, 2] m=5 groups=16 |M|=4
+AH-[4,4,5]-49	none	C14	H=[2,10] q=7^1 c=4
+AH-[81]-4	none	C14	H=[81] q=2^1 c=1
+AH-[81]-4	none	C91S	g=[1] m=81 groups=1 |M|=54
+AH-[81]-9	none	C21	H=[81] p=3 b=1 c=1
+AH-[81]-9	none	C35	m=81 F=3 c=1
+AH-[81]-16	none	C14	H=[27] q=2^2 c=3
+AH-[81]-16	none	C27	m=81 F=3 c=1
+AH-[81]-16	none	C35	m=81 F=3 c=1
+AH-[81]-16	none	C5	H=[81] p=2 j=2 c=1
+AH-[81]-16	none	C91L0	g=[9] m=9 U=9 |M|=54
+AH-[81]-16	none	C91S	g=[1] m=81 groups=1 |M|=54
+AH-[81]-25	none	C14	H=[27] q=5^1 c=3
+AH-[81]-25	none	C27	m=81 F=3 c=1
+AH-[81]-25	none	C35	m=81 F=3 c=1
+AH-[81]-25	none	C5	H=[81] p=5 j=1 c=1
+AH-[81]-25	none	C91L0	g=[9] m=9 U=9 |M|=54
+AH-[81]-25	none	C91S	g=[1] m=81 groups=1 |M|=54
+AH-[81]-36	none	C14	H=[81] q=2^1 c=1
+AH-[81]-36	none	C21	H=[81] p=3 b=1 c=1
+AH-[81]-36	none	C29	H=[81] p=3 b=1 Q=2 c=1
+AH-[81]-36	none	C35	m=81 F=3 c=1
+AH-[81]-49	none	C27	m=27 F=3 c=3
+AH-[81]-49	none	C32	m=81 F=27 c=1
+AH-[81]-49	none	C35	m=27 F=3 c=3
+AH-[81]-49	none	C91L0	g=[3] m=27 U=27 |M|=27
+AH-[81]-49	none	C91S	g=[3] m=27 groups=3 |M|=27
+AH-[81]-64	none	C14	H=[27] q=2^2 c=3
+AH-[81]-64	none	C27	m=27 F=3 c=3
+AH-[81]-64	none	C32	m=81 F=27 c=1
+AH-[81]-64	none	C35	m=27 F=3 c=3
+AH-[81]-64	none	C5	H=[27] p=2 j=3 c=3
+AH-[81]-64	none	C91L0	g=[3] m=27 U=27 |M|=54
+AH-[81]-64	none	C91S	g=[1] m=81 groups=1 |M|=54
+AH-[81]-81	none	C21	H=[27] p=3 b=2 c=3
+AH-[81]-81	none	C32	m=81 F=27 c=1
+AH-[81]-81	none	C35	m=27 F=3 c=3
+AH-[81]-81	none	C8	d=0
+AH-[3,27]-4	none	C14	H=[3,27] q=2^1 c=1
+AH-[3,27]-4	none	C91S	g=[0, 1] m=27 groups=2 |M|=18
+AH-[3,27]-16	none	C14	H=[3,9] q=2^2 c=3
+AH-[3,27]-16	none	C5	H=[3,27] p=2 j=2 c=1
+AH-[3,27]-16	none	C91L0	g=[0, 9] m=3 U=9 |M|=18
+AH-[3,27]-16	none	C91S	g=[0, 1] m=27 groups=2 |M|=18
+AH-[3,27]-25	none	C14	H=[3,9] q=5^1 c=3
+AH-[3,27]-25	none	C5	H=[3,27] p=5 j=1 c=1
+AH-[3,27]-25	none	C91L0	g=[0, 9] m=3 U=9 |M|=18
+AH-[3,27]-25	none	C91S	g=[0, 9] m=3 groups=8 |M|=18
+AH-[3,27]-36	none	C14	H=[3,27] q=2^1 c=1
+AH-[3,27]-49	open	C27	m=27 F=3 c=3
+AH-[3,27]-49	open	C35	m=27 F=3 c=3
+AH-[3,27]-49	open	C91L0	g=[0, 3] m=9 U=27 |M|=9
+AH-[3,27]-49	open	C91S	g=[0, 3] m=9 groups=9 |M|=9
+AH-[3,27]-64	none	C14	H=[3,9] q=2^2 c=3
+AH-[3,27]-64	none	C27	m=27 F=3 c=3
+AH-[3,27]-64	none	C35	m=27 F=3 c=3
+AH-[3,27]-64	none	C5	H=[3,9] p=2 j=3 c=3
+AH-[3,27]-64	none	C91L0	g=[0, 3] m=9 U=27 |M|=18
+AH-[3,27]-64	none	C91S	g=[0, 1] m=27 groups=2 |M|=18
+AH-[3,27]-81	none	C21	H=[27] p=3 b=2 c=3
+AH-[3,27]-81	none	C35	m=27 F=3 c=3
+AH-[3,27]-81	none	C8	d=0
+AH-[3,3,9]-4	none	C14	H=[3,3,9] q=2^1 c=1
+AH-[3,3,9]-4	none	C91S	g=[0, 0, 1] m=9 groups=5 |M|=6
+AH-[3,3,9]-16	none	C14	H=[3,3,3] q=2^2 c=3
+AH-[3,3,9]-16	none	C5	H=[3,3,9] p=2 j=2 c=1
+AH-[3,3,9]-16	none	C91S	g=[0, 0, 3] m=3 groups=14 |M|=6
+AH-[3,3,9]-25	none	C14	H=[3,3,3] q=5^1 c=3
+AH-[3,3,9]-25	none	C5	H=[3,3,9] p=5 j=1 c=1
+AH-[3,3,9]-36	none	C14	H=[3,3,9] q=2^1 c=1
+AH-[3,3,9]-49	open	C91L0	g=[0, 0, 3] m=3 U=27 |M|=3
+AH-[3,3,9]-49	open	C91S	g=[0, 0, 3] m=3 groups=27 |M|=3
+AH-[3,3,9]-64	none	C14	H=[3,3,3] q=2^2 c=3
+AH-[3,3,9]-64	none	C5	H=[3,3,3] p=2 j=3 c=3
+AH-[3,3,9]-64	none	C91L0	g=[0, 0, 3] m=3 U=27 |M|=6
+AH-[3,3,9]-64	none	C91S	g=[0, 0, 3] m=3 groups=14 |M|=6
+AH-[3,3,9]-81	none	C8	d=0
+AH-[3,3,3,3]-4	none	C14	H=[3,3,3,3] q=2^1 c=1
+AH-[3,3,3,3]-4	none	C91S	g=[0, 0, 0, 1] m=3 groups=14 |M|=2
+AH-[3,3,3,3]-16	none	C14	H=[3,3,3] q=2^2 c=3
+AH-[3,3,3,3]-16	none	C5	H=[3,3,3,3] p=2 j=2 c=1
+AH-[3,3,3,3]-25	none	C14	H=[3,3,3] q=5^1 c=3
+AH-[3,3,3,3]-25	none	C5	H=[3,3,3,3] p=5 j=1 c=1
+AH-[3,3,3,3]-36	none	C14	H=[3,3,3,3] q=2^1 c=1
+AH-[3,3,3,3]-64	none	C14	H=[3,3,3] q=2^2 c=3
+AH-[3,3,3,3]-64	none	C5	H=[3,3,3] p=2 j=3 c=3
+AH-[3,3,3,3]-81	none	C8	d=0
+AH-[9,9]-4	none	C14	H=[9,9] q=2^1 c=1
+AH-[9,9]-4	none	C91S	g=[0, 1] m=9 groups=3 |M|=6
+AH-[9,9]-16	none	C14	H=[3,9] q=2^2 c=3
+AH-[9,9]-16	none	C5	H=[9,9] p=2 j=2 c=1
+AH-[9,9]-16	none	C91S	g=[0, 1] m=9 groups=3 |M|=6
+AH-[9,9]-25	none	C14	H=[3,9] q=5^1 c=3
+AH-[9,9]-25	none	C5	H=[9,9] p=5 j=1 c=1
+AH-[9,9]-25	none	C91S	g=[0, 3] m=3 groups=8 |M|=6
+AH-[9,9]-36	none	C14	H=[9,9] q=2^1 c=1
+AH-[9,9]-64	none	C14	H=[3,9] q=2^2 c=3
+AH-[9,9]-64	none	C5	H=[3,9] p=2 j=3 c=3
+AH-[9,9]-64	none	C91S	g=[0, 1] m=9 groups=3 |M|=6
+AH-[9,9]-81	none	C8	d=0
+AH-[82]-9	none	C14	H=[41] q=3^1 c=2
+AH-[82]-9	none	C5	H=[82] p=3 j=1 c=1
+AH-[82]-9	none	C91S	g=[1] m=82 groups=1 |M|=8
+AH-[82]-16	none	C14	H=[41] q=2^2 c=2
+AH-[82]-16	none	C21	H=[82] p=2 b=2 c=1
+AH-[82]-25	none	C14	H=[41] q=5^1 c=2
+AH-[82]-25	none	C5	H=[41] p=5 j=1 c=2
+AH-[82]-25	none	C91S	g=[1] m=82 groups=1 |M|=20
+AH-[82]-36	none	C14	H=[41] q=3^1 c=2
+AH-[82]-36	none	C23	H=[41] q=2^1*3^1 c=2
+AH-[82]-36	none	C29	H=[82] p=2 b=1 Q=3 c=1
+AH-[82]-36	none	C5	H=[82] p=3 j=1 c=1
+AH-[82]-49	none	C14	H=[41] q=7^1 c=2
+AH-[82]-49	none	C5	H=[41] p=7 j=1 c=2
+AH-[82]-49	none	C91S	g=[1] m=82 groups=1 |M|=40
+AH-[82]-64	none	C14	H=[41] q=2^2 c=2
+AH-[82]-64	none	C21	H=[82] p=2 b=3 c=1
+AH-[82]-64	none	C5	H=[41] p=2 j=3 c=2
+AH-[82]-81	none	C14	H=[41] q=3^1 c=2
+AH-[82]-81	none	C5	H=[41] p=3 j=2 c=2
+AH-[82]-81	none	C91S	g=[1] m=82 groups=1 |M|=8
+AH-[83]-4	none	C14	H=[83] q=2^1 c=1
+AH-[83]-4	none	C91S	g=[1] m=83 groups=1 |M|=82
+AH-[83]-9	none	C91S	g=[1] m=83 groups=1 |M|=41
+AH-[83]-16	none	C14	H=[83] q=2^1 c=1
+AH-[83]-16	none	C5	H=[83] p=2 j=2 c=1
+AH-[83]-16	none	C91S	g=[1] m=83 groups=1 |M|=82
+AH-[83]-25	none	C14	H=[83] q=5^1 c=1
+AH-[83]-25	none	C5	H=[83] p=5 j=1 c=1
+AH-[83]-25	none	C91S	g=[1] m=83 groups=1 |M|=82
+AH-[83]-36	none	C14	H=[83] q=2^1 c=1
+AH-[83]-36	none	C91S	g=[1] m=83 groups=1 |M|=41
+AH-[83]-49	none	C91S	g=[1] m=83 groups=1 |M|=41
+AH-[83]-64	none	C14	H=[83] q=2^1 c=1
+AH-[83]-64	none	C5	H=[83] p=2 j=3 c=1
+AH-[83]-64	none	C91S	g=[1] m=83 groups=1 |M|=82
+AH-[83]-81	none	C8	d=2
+AH-[83]-81	none	C91S	g=[1] m=83 groups=1 |M|=41
+AH-[84]-9	none	C21	H=[84] p=3 b=1 c=1
+AH-[84]-25	none	C14	H=[21] q=5^1 c=4
+AH-[84]-25	none	C5	H=[42] p=5 j=1 c=2
+AH-[84]-25	none	C91S	g=[7] m=12 groups=2 |M|=6
+AH-[84]-36	none	C21	H=[84] p=3 b=1 c=1
+AH-[84]-49	none	C21	H=[28] p=7 b=1 c=3
+AH-[84]-81	none	C14	H=[14] q=3^2 c=6
+AH-[84]-81	none	C21	H=[21] p=3 b=2 c=4
+AH-[84]-81	none	C5	H=[28] p=3 j=2 c=3
+AH-[2,2,3,7]-9	none	C21	H=[2,42] p=3 b=1 c=1
+AH-[2,2,3,7]-25	none	C14	H=[21] q=5^1 c=4
+AH-[2,2,3,7]-25	none	C5	H=[42] p=5 j=1 c=2
+AH-[2,2,3,7]-25	none	C91S	g=[0, 7] m=6 groups=4 |M|=6
+AH-[2,2,3,7]-36	none	C21	H=[2,42] p=3 b=1 c=1
+AH-[2,2,3,7]-49	none	C21	H=[2,14] p=7 b=1 c=3
+AH-[2,2,3,7]-81	none	C14	H=[14] q=3^2 c=6
+AH-[2,2,3,7]-81	none	C21	H=[21] p=3 b=2 c=4
+AH-[2,2,3,7]-81	none	C5	H=[2,14] p=3 j=2 c=3
+AH-[85]-4	none	C91S	g=[1] m=85 groups=1 |M|=8
+AH-[85]-9	none	C91S	g=[1] m=85 groups=1 |M|=16
+AH-[85]-16	none	C91S	g=[1] m=85 groups=1 |M|=8
+AH-[85]-25	none	C21	H=[85] p=5 b=1 c=1
+AH-[85]-36	none	C23	H=[17] q=2^1*3^1 c=5
+AH-[85]-49	none	C14	H=[17] q=7^1 c=5
+AH-[85]-49	none	C91S	g=[1] m=85 groups=1 |M|=16
+AH-[85]-64	none	C14	H=[17] q=2^3 c=5
+AH-[85]-64	none	C91S	g=[1] m=85 groups=1 |M|=8
+AH-[85]-81	none	C14	H=[17] q=3^2 c=5
+AH-[85]-81	none	C8	d=4
+AH-[85]-81	none	C91S	g=[1] m=85 groups=1 |M|=16
+AH-[86]-9	none	C14	H=[43] q=3^1 c=2
+AH-[86]-9	none	C5	H=[86] p=3 j=1 c=1
+AH-[86]-9	none	C91S	g=[1] m=86 groups=1 |M|=42
+AH-[86]-16	none	C14	H=[43] q=2^2 c=2
+AH-[86]-16	none	C21	H=[86] p=2 b=2 c=1
+AH-[86]-25	none	C14	H=[43] q=5^1 c=2
+AH-[86]-25	none	C5	H=[43] p=5 j=1 c=2
+AH-[86]-25	none	C91S	g=[1] m=86 groups=1 |M|=42
+AH-[86]-36	none	C14	H=[43] q=3^1 c=2
+AH-[86]-36	none	C23	H=[43] q=2^1*3^1 c=2
+AH-[86]-36	none	C29	H=[86] p=2 b=1 Q=3 c=1
+AH-[86]-36	none	C5	H=[86] p=3 j=1 c=1
+AH-[86]-49	none	C14	H=[43] q=7^1 c=2
+AH-[86]-49	none	C5	H=[43] p=7 j=1 c=2
+AH-[86]-49	none	C91S	g=[1] m=86 groups=1 |M|=6
+AH-[86]-64	none	C14	H=[43] q=2^2 c=2
+AH-[86]-64	none	C21	H=[86] p=2 b=3 c=1
+AH-[86]-64	none	C5	H=[43] p=2 j=3 c=2
+AH-[86]-81	none	C14	H=[43] q=3^1 c=2
+AH-[86]-81	none	C5	H=[43] p=3 j=2 c=2
+AH-[86]-81	none	C91S	g=[1] m=86 groups=1 |M|=42
+AH-[87]-4	none	C91S	g=[1] m=87 groups=1 |M|=28
+AH-[87]-9	none	C21	H=[87] p=3 b=1 c=1
+AH-[87]-16	none	C14	H=[29] q=2^2 c=3
+AH-[87]-16	none	C91S	g=[1] m=87 groups=1 |M|=28
+AH-[87]-25	none	C14	H=[29] q=5^1 c=3
+AH-[87]-25	none	C5	H=[87] p=5 j=1 c=1
+AH-[87]-25	none	C91S	g=[1] m=87 groups=1 |M|=14
+AH-[87]-36	none	C21	H=[87] p=3 b=1 c=1
+AH-[87]-36	none	C23	H=[29] q=2^1*3^1 c=3
+AH-[87]-64	none	C14	H=[29] q=2^2 c=3
+AH-[87]-64	none	C5	H=[29] p=2 j=3 c=3
+AH-[87]-64	none	C91S	g=[1] m=87 groups=1 |M|=28
+AH-[87]-81	none	C14	H=[29] q=3^2 c=3
+AH-[87]-81	none	C21	H=[87] p=3 b=2 c=1
+AH-[87]-81	none	C5	H=[29] p=3 j=2 c=3
+AH-[87]-81	none	C8	d=6
+AH-[88]-9	none	C91S	g=[4] m=22 groups=3 |M|=10
+AH-[88]-16	none	C21	H=[88] p=2 b=2 c=1
+AH-[88]-49	none	C14	H=[22] q=7^1 c=4
+AH-[88]-49	none	C5	H=[44] p=7 j=1 c=2
+AH-[88]-49	none	C91S	g=[1] m=88 groups=1 |M|=10
+AH-[88]-64	none	C21	H=[44] p=2 b=3 c=2
+AH-[88]-81	none	C91S	g=[44] m=2 groups=9 |M|=10
+AH-[2,4,11]-9	open	C91S	g=[0, 4] m=11 groups=6 |M|=10
+AH-[2,4,11]-49	none	C14	H=[22] q=7^1 c=4
+AH-[2,4,11]-49	none	C5	H=[2,22] p=7 j=1 c=2
+AH-[2,4,11]-49	none	C91S	g=[0, 1] m=44 groups=2 |M|=10
+AH-[2,4,11]-64	none	C21	H=[44] p=2 b=3 c=2
+AH-[2,4,11]-81	open	C91S	g=[0, 22] m=2 groups=12 |M|=10
+AH-[2,2,2,11]-9	open	C91S	g=[0, 0, 2] m=11 groups=8 |M|=5
+AH-[2,2,2,11]-49	none	C14	H=[22] q=7^1 c=4
+AH-[2,2,2,11]-49	none	C5	H=[2,22] p=7 j=1 c=2
+AH-[2,2,2,11]-49	none	C91S	g=[0, 0, 1] m=22 groups=4 |M|=10
+AH-[2,2,2,11]-81	open	C91S	g=[0, 0, 11] m=2 groups=12 |M|=5
+AH-[89]-4	none	C91S	g=[1] m=89 groups=1 |M|=11
+AH-[89]-9	none	C14	H=[89] q=3^1 c=1
+AH-[89]-9	none	C5	H=[89] p=3 j=1 c=1
+AH-[89]-9	none	C91S	g=[1] m=89 groups=1 |M|=88
+AH-[89]-16	none	C91S	g=[1] m=89 groups=1 |M|=11
+AH-[89]-25	none	C14	H=[89] q=5^1 c=1
+AH-[89]-25	none	C5	H=[89] p=5 j=1 c=1
+AH-[89]-25	none	C91S	g=[1] m=89 groups=1 |M|=44
+AH-[89]-36	none	C14	H=[89] q=3^1 c=1
+AH-[89]-36	none	C5	H=[89] p=3 j=1 c=1
+AH-[89]-36	none	C91S	g=[1] m=89 groups=1 |M|=11
+AH-[89]-49	none	C14	H=[89] q=7^1 c=1
+AH-[89]-49	none	C5	H=[89] p=7 j=1 c=1
+AH-[89]-49	none	C91S	g=[1] m=89 groups=1 |M|=88
+AH-[89]-64	none	C91S	g=[1] m=89 groups=1 |M|=11
+AH-[89]-81	none	C14	H=[89] q=3^1 c=1
+AH-[89]-81	none	C5	H=[89] p=3 j=2 c=1
+AH-[89]-81	none	C8	d=8
+AH-[89]-81	none	C91S	g=[1] m=89 groups=1 |M|=88
+AH-[90]-9	none	C21	H=[90] p=3 b=1 c=1
+AH-[90]-25	none	C21	H=[45] p=5 b=1 c=2
+AH-[90]-36	none	C21	H=[90] p=3 b=1 c=1
+AH-[90]-49	none	C72	p=3 w=10 t=31
+AH-[90]-49	none	C91L0	g=[30] m=3 U=30 |M|=12
+AH-[90]-49	none	C91S	g=[6] m=15 groups=6 |M|=12
+AH-[90]-81	none	C21	H=[45] p=3 b=2 c=2
+AH-[90]-81	none	C72	p=3 w=10 t=31
+AH-[2,3,3,5]-25	none	C21	H=[3,15] p=5 b=1 c=2
+AH-[2,3,3,5]-49	open	C91S	g=[0, 6] m=5 groups=18 |M|=4
+AH-[2,3,3,5]-81	none	C21	H=[30] p=3 b=2 c=3
+AH-[91]-16	none	C91S	g=[1] m=91 groups=1 |M|=12
+AH-[91]-25	none	C91S	g=[1] m=91 groups=1 |M|=12
+AH-[91]-49	none	C21	H=[91] p=7 b=1 c=1
+AH-[91]-64	none	C14	H=[13] q=2^3 c=7
+AH-[91]-64	none	C91S	g=[7] m=13 groups=3 |M|=12
+AH-[92]-9	none	C91S	g=[1] m=92 groups=1 |M|=22
+AH-[92]-25	none	C14	H=[23] q=5^1 c=4
+AH-[92]-25	none	C5	H=[46] p=5 j=1 c=2
+AH-[92]-25	none	C91S	g=[1] m=92 groups=1 |M|=22
+AH-[92]-49	none	C14	H=[23] q=7^1 c=4
+AH-[92]-49	none	C5	H=[46] p=7 j=1 c=2
+AH-[92]-49	none	C91S	g=[1] m=92 groups=1 |M|=22
+AH-[92]-81	none	C91S	g=[2] m=46 groups=2 |M|=22
+AH-[2,2,23]-9	open	C91S	g=[0, 1] m=46 groups=2 |M|=11
+AH-[2,2,23]-25	none	C14	H=[23] q=5^1 c=4
+AH-[2,2,23]-25	none	C5	H=[46] p=5 j=1 c=2
+AH-[2,2,23]-25	none	C91S	g=[0, 1] m=46 groups=2 |M|=22
+AH-[2,2,23]-49	none	C14	H=[23] q=7^1 c=4
+AH-[2,2,23]-49	none	C5	H=[46] p=7 j=1 c=2
+AH-[2,2,23]-49	none	C91S	g=[0, 1] m=46 groups=2 |M|=22
+AH-[2,2,23]-81	open	C91S	g=[0, 2] m=23 groups=4 |M|=11
+AH-[93]-4	none	C91S	g=[1] m=93 groups=1 |M|=10
+AH-[93]-9	none	C21	H=[93] p=3 b=1 c=1
+AH-[93]-36	none	C21	H=[93] p=3 b=1 c=1
+AH-[93]-49	none	C91S	g=[1] m=93 groups=1 |M|=15
+AH-[93]-64	none	C91S	g=[1] m=93 groups=1 |M|=10
+AH-[93]-81	none	C14	H=[31] q=3^2 c=3
+AH-[93]-81	none	C21	H=[93] p=3 b=2 c=1
+AH-[93]-81	none	C5	H=[31] p=3 j=2 c=3
+AH-[94]-9	none	C91S	g=[1] m=94 groups=1 |M|=23
+AH-[94]-25	none	C14	H=[47] q=5^1 c=2
+AH-[94]-25	none	C5	H=[47] p=5 j=1 c=2
+AH-[94]-25	none	C91S	g=[1] m=94 groups=1 |M|=46
+AH-[94]-49	none	C91S	g=[1] m=94 groups=1 |M|=23
+AH-[94]-81	none	C91S	g=[1] m=94 groups=1 |M|=23
+AH-[95]-4	none	C91S	g=[1] m=95 groups=1 |M|=36
+AH-[95]-9	none	C91S	g=[1] m=95 groups=1 |M|=36
+AH-[95]-16	none	C91S	g=[1] m=95 groups=1 |M|=36
+AH-[95]-36	none	C23	H=[19] q=2^1*3^1 c=5
+AH-[95]-36	none	C91S	g=[1] m=95 groups=1 |M|=36
+AH-[95]-49	none	C91S	g=[5] m=19 groups=2 |M|=12
+AH-[95]-64	none	C14	H=[19] q=2^3 c=5
+AH-[95]-64	none	C91S	g=[1] m=95 groups=1 |M|=36
+AH-[95]-81	none	C14	H=[19] q=3^2 c=5
+AH-[95]-81	none	C91S	g=[1] m=95 groups=1 |M|=36
+AH-[96]-16	none	C21	H=[96] p=2 b=2 c=1
+AH-[96]-64	none	C21	H=[48] p=2 b=3 c=2
+AH-[96]-64	none	C35	m=96 F=12 c=1
+AH-[96]-81	none	C35	m=96 F=24 c=1
+AH-[2,3,16]-49	open	C14	H=[2,8] q=7^1 c=6
+AH-[2,3,16]-64	none	C21	H=[48] p=2 b=3 c=2
+AH-[2,3,16]-81	none	C21	H=[2,12] p=3 b=2 c=4
+AH-[2,2,3,8]-25	none	C14	H=[2,2,6] q=5^1 c=4
+AH-[2,2,3,8]-49	none	C14	H=[2,2,4] q=7^1 c=6
+AH-[2,2,3,8]-49	none	C5	H=[2,2,8] p=7 j=1 c=3
+AH-[2,2,3,8]-81	none	C14	H=[2,2,4] q=3^2 c=6
+AH-[2,2,3,8]-81	none	C21	H=[2,2,6] p=3 b=2 c=4
+AH-[2,2,2,3,4]-9	none	C21	H=[2,2,2,12] p=3 b=1 c=1
+AH-[2,2,2,3,4]-25	none	C14	H=[2,2,6] q=5^1 c=4
+AH-[2,2,2,3,4]-25	none	C5	H=[2,2,2,6] p=5 j=1 c=2
+AH-[2,2,2,3,4]-36	none	C21	H=[2,2,2,12] p=3 b=1 c=1
+AH-[2,2,2,3,4]-49	none	C14	H=[2,2,2,2] q=7^1 c=6
+AH-[2,2,2,3,4]-49	none	C5	H=[2,2,2,4] p=7 j=1 c=3
+AH-[2,2,2,3,4]-81	none	C14	H=[2,2,2,2] q=3^2 c=6
+AH-[2,2,2,3,4]-81	none	C21	H=[2,2,6] p=3 b=2 c=4
+AH-[2,2,2,3,4]-81	none	C5	H=[2,2,2,4] p=3 j=2 c=3
+AH-[2,2,2,2,2,3]-9	none	C21	H=[2,2,2,2,6] p=3 b=1 c=1
+AH-[2,2,2,2,2,3]-25	none	C14	H=[2,2,6] q=5^1 c=4
+AH-[2,2,2,2,2,3]-25	none	C5	H=[2,2,2,6] p=5 j=1 c=2
+AH-[2,2,2,2,2,3]-36	none	C21	H=[2,2,2,2,6] p=3 b=1 c=1
+AH-[2,2,2,2,2,3]-49	none	C14	H=[2,2,2,2] q=7^1 c=6
+AH-[2,2,2,2,2,3]-49	none	C5	H=[2,2,2,2,2] p=7 j=1 c=3
+AH-[2,2,2,2,2,3]-81	none	C14	H=[2,2,2,2] q=3^2 c=6
+AH-[2,2,2,2,2,3]-81	none	C21	H=[2,2,6] p=3 b=2 c=4
+AH-[2,2,2,2,2,3]-81	none	C5	H=[2,2,2,2,2] p=3 j=2 c=3
+AH-[3,4,8]-49	none	C14	H=[4,4] q=7^1 c=6
+AH-[3,4,8]-49	none	C5	H=[4,8] p=7 j=1 c=3
+AH-[3,4,8]-81	none	C14	H=[4,4] q=3^2 c=6
+AH-[3,4,8]-81	none	C21	H=[2,12] p=3 b=2 c=4
+AH-[2,3,4,4]-9	none	C21	H=[2,4,12] p=3 b=1 c=1
+AH-[2,3,4,4]-25	none	C14	H=[2,2,6] q=5^1 c=4
+AH-[2,3,4,4]-36	none	C21	H=[2,4,12] p=3 b=1 c=1
+AH-[2,3,4,4]-49	none	C14	H=[2,2,4] q=7^1 c=6
+AH-[2,3,4,4]-49	none	C5	H=[2,4,4] p=7 j=1 c=3
+AH-[2,3,4,4]-81	none	C14	H=[2,2,4] q=3^2 c=6
+AH-[2,3,4,4]-81	none	C21	H=[2,2,6] p=3 b=2 c=4
+AH-[2,3,4,4]-81	none	C5	H=[2,4,4] p=3 j=2 c=3
+AH-[97]-4	none	C14	H=[97] q=2^1 c=1
+AH-[97]-4	none	C91S	g=[1] m=97 groups=1 |M|=48
+AH-[97]-9	none	C14	H=[97] q=3^1 c=1
+AH-[97]-9	none	C5	H=[97] p=3 j=1 c=1
+AH-[97]-9	none	C91S	g=[1] m=97 groups=1 |M|=48
+AH-[97]-16	none	C14	H=[97] q=2^1 c=1
+AH-[97]-16	none	C5	H=[97] p=2 j=2 c=1
+AH-[97]-16	none	C91S	g=[1] m=97 groups=1 |M|=48
+AH-[97]-25	none	C14	H=[97] q=5^1 c=1
+AH-[97]-25	none	C5	H=[97] p=5 j=1 c=1
+AH-[97]-25	none	C91S	g=[1] m=97 groups=1 |M|=96
+AH-[97]-36	none	C14	H=[97] q=2^1 c=1
+AH-[97]-36	none	C23	H=[97] q=2^1*3^1 c=1
+AH-[97]-36	none	C5	H=[97] p=3 j=1 c=1
+AH-[97]-36	none	C91S	g=[1] m=97 groups=1 |M|=48
+AH-[97]-49	none	C14	H=[97] q=7^1 c=1
+AH-[97]-49	none	C5	H=[97] p=7 j=1 c=1
+AH-[97]-49	none	C91S	g=[1] m=97 groups=1 |M|=96
+AH-[97]-64	none	C14	H=[97] q=2^1 c=1
+AH-[97]-64	none	C5	H=[97] p=2 j=3 c=1
+AH-[97]-64	none	C91S	g=[1] m=97 groups=1 |M|=48
+AH-[97]-81	none	C14	H=[97] q=3^1 c=1
+AH-[97]-81	none	C5	H=[97] p=3 j=2 c=1
+AH-[97]-81	none	C91S	g=[1] m=97 groups=1 |M|=48
+AH-[98]-9	none	C14	H=[49] q=3^1 c=2
+AH-[98]-9	none	C5	H=[98] p=3 j=1 c=1
+AH-[98]-9	none	C91S	g=[1] m=98 groups=1 |M|=42
+AH-[98]-25	none	C14	H=[49] q=5^1 c=2
+AH-[98]-25	none	C5	H=[49] p=5 j=1 c=2
+AH-[98]-25	none	C72	p=7 w=2 t=15
+AH-[98]-25	none	C91L0	g=[14] m=7 U=14 |M|=42
+AH-[98]-25	none	C91S	g=[1] m=98 groups=1 |M|=42
+AH-[98]-36	none	C14	H=[49] q=3^1 c=2
+AH-[98]-36	none	C27	m=49 F=7 c=2
+AH-[98]-36	none	C32	m=49 F=7 c=2
+AH-[98]-36	none	C35	m=49 F=7 c=2
+AH-[98]-36	none	C5	H=[98] p=3 j=1 c=1
+AH-[98]-49	none	C21	H=[49] p=7 b=1 c=2
+AH-[98]-49	none	C32	m=49 F=7 c=2
+AH-[98]-49	none	C35	m=49 F=7 c=2
+AH-[98]-49	none	C72	p=7 w=2 t=15
+AH-[98]-64	none	C27	m=49 F=7 c=2
+AH-[98]-64	none	C32	m=49 F=7 c=2
+AH-[98]-64	none	C35	m=49 F=7 c=2
+AH-[98]-81	none	C14	H=[49] q=3^1 c=2
+AH-[98]-81	none	C27	m=49 F=7 c=2
+AH-[98]-81	none	C32	m=49 F=7 c=2
+AH-[98]-81	none	C35	m=49 F=7 c=2
+AH-[98]-81	none	C5	H=[49] p=3 j=2 c=2
+AH-[98]-81	none	C72	p=7 w=2 t=15
+AH-[98]-81	none	C91L0	g=[14] m=7 U=14 |M|=42
+AH-[98]-81	none	C91S	g=[1] m=98 groups=1 |M|=42
+AH-[2,7,7]-9	none	C14	H=[7,7] q=3^1 c=2
+AH-[2,7,7]-9	none	C5	H=[7,14] p=3 j=1 c=1
+AH-[2,7,7]-9	none	C91S	g=[0, 1] m=14 groups=2 |M|=6
+AH-[2,7,7]-25	none	C14	H=[7,7] q=5^1 c=2
+AH-[2,7,7]-25	none	C5	H=[7,7] p=5 j=1 c=2
+AH-[2,7,7]-25	none	C91S	g=[0, 1] m=14 groups=2 |M|=6
+AH-[2,7,7]-36	none	C14	H=[7,7] q=3^1 c=2
+AH-[2,7,7]-36	none	C5	H=[7,14] p=3 j=1 c=1
+AH-[2,7,7]-81	none	C14	H=[7,7] q=3^1 c=2
+AH-[2,7,7]-81	none	C5	H=[7,7] p=3 j=2 c=2
+AH-[2,7,7]-81	none	C91S	g=[0, 1] m=14 groups=2 |M|=6
+AH-[99]-4	none	C14	H=[99] q=2^1 c=1
+AH-[99]-4	none	C91S	g=[1] m=99 groups=1 |M|=30
+AH-[99]-16	none	C14	H=[33] q=2^2 c=3
+AH-[99]-16	none	C5	H=[99] p=2 j=2 c=1
+AH-[99]-16	none	C91S	g=[3] m=33 groups=2 |M|=30
+AH-[99]-36	none	C14	H=[99] q=2^1 c=1
+AH-[99]-49	none	C72	p=3 w=11 t=34
+AH-[99]-49	none	C91L0	g=[33] m=3 U=33 |M|=30
+AH-[99]-49	none	C91S	g=[1] m=99 groups=1 |M|=30
+AH-[99]-64	none	C14	H=[33] q=2^2 c=3
+AH-[99]-64	none	C27	m=99 F=33 c=1
+AH-[99]-64	none	C32	m=99 F=33 c=1
+AH-[99]-64	none	C35	m=99 F=33 c=1
+AH-[99]-64	none	C5	H=[33] p=2 j=3 c=3
+AH-[99]-64	none	C72	p=3 w=11 t=34
+AH-[99]-64	none	C91L0	g=[33] m=3 U=33 |M|=30
+AH-[99]-64	none	C91S	g=[1] m=99 groups=1 |M|=30
+AH-[99]-81	none	C32	m=99 F=33 c=1
+AH-[99]-81	none	C35	m=99 F=33 c=1
+AH-[99]-81	none	C72	p=3 w=11 t=34
+AH-[3,3,11]-4	none	C14	H=[3,33] q=2^1 c=1
+AH-[3,3,11]-4	none	C91S	g=[0, 1] m=33 groups=2 |M|=10
+AH-[3,3,11]-16	none	C14	H=[33] q=2^2 c=3
+AH-[3,3,11]-16	none	C5	H=[3,33] p=2 j=2 c=1
+AH-[3,3,11]-16	none	C91S	g=[0, 1] m=33 groups=2 |M|=10
+AH-[3,3,11]-36	none	C14	H=[3,33] q=2^1 c=1
+AH-[3,3,11]-49	open	C91S	g=[0, 1] m=33 groups=3 |M|=10
+AH-[3,3,11]-64	none	C14	H=[33] q=2^2 c=3
+AH-[3,3,11]-64	none	C5	H=[33] p=2 j=3 c=3
+AH-[3,3,11]-64	none	C91S	g=[0, 1] m=33 groups=2 |M|=10
+AH-[100]-9	none	C14	H=[50] q=3^1 c=2
+AH-[100]-9	none	C91S	g=[1] m=100 groups=1 |M|=20
+AH-[100]-16	none	C21	H=[100] p=2 b=2 c=1
+AH-[100]-25	none	C21	H=[50] p=5 b=1 c=2
+AH-[100]-25	none	C72	p=5 w=4 t=21
+AH-[100]-36	none	C14	H=[50] q=3^1 c=2
+AH-[100]-36	none	C23	H=[25] q=2^1*3^1 c=4
+AH-[100]-36	none	C29	H=[50] p=2 b=1 Q=3 c=2
+AH-[100]-49	none	C14	H=[25] q=7^1 c=4
+AH-[100]-49	none	C5	H=[50] p=7 j=1 c=2
+AH-[100]-64	none	C14	H=[25] q=2^3 c=4
+AH-[100]-64	none	C21	H=[50] p=2 b=3 c=2
+AH-[100]-64	none	C32	m=100 F=20 c=1
+AH-[100]-64	none	C35	m=100 F=20 c=1
+AH-[100]-81	none	C14	H=[25] q=3^2 c=4
+AH-[100]-81	none	C27	m=100 F=20 c=1
+AH-[100]-81	none	C32	m=100 F=20 c=1
+AH-[100]-81	none	C35	m=100 F=20 c=1
+AH-[100]-81	none	C5	H=[25] p=3 j=2 c=4
+AH-[100]-81	none	C72	p=5 w=4 t=21
+AH-[100]-81	none	C91L0	g=[20] m=5 U=20 |M|=20
+AH-[100]-81	none	C91S	g=[1] m=100 groups=1 |M|=20
+AH-[100]-100	none	C21	H=[50] p=5 b=1 c=2
+AH-[100]-100	none	C29	H=[25] p=5 b=1 Q=2 c=4
+AH-[100]-100	none	C32	m=100 F=20 c=1
+AH-[100]-100	none	C35	m=100 F=20 c=1
+AH-[2,2,25]-9	none	C14	H=[50] q=3^1 c=2
+AH-[2,2,25]-9	none	C5	H=[2,50] p=3 j=1 c=1
+AH-[2,2,25]-9	none	C91S	g=[0, 1] m=50 groups=2 |M|=20
+AH-[2,2,25]-25	none	C21	H=[50] p=5 b=1 c=2
+AH-[2,2,25]-36	none	C14	H=[50] q=3^1 c=2
+AH-[2,2,25]-36	none	C23	H=[25] q=2^1*3^1 c=4
+AH-[2,2,25]-36	none	C29	H=[50] p=2 b=1 Q=3 c=2
+AH-[2,2,25]-36	none	C5	H=[2,50] p=3 j=1 c=1
+AH-[2,2,25]-49	none	C14	H=[25] q=7^1 c=4
+AH-[2,2,25]-49	none	C5	H=[50] p=7 j=1 c=2
+AH-[2,2,25]-64	none	C14	H=[25] q=2^3 c=4
+AH-[2,2,25]-64	none	C21	H=[50] p=2 b=3 c=2
+AH-[2,2,25]-81	none	C14	H=[25] q=3^2 c=4
+AH-[2,2,25]-81	none	C5	H=[25] p=3 j=2 c=4
+AH-[2,2,25]-81	none	C91L0	g=[0, 10] m=5 U=20 |M|=20
+AH-[2,2,25]-81	none	C91S	g=[0, 1] m=50 groups=2 |M|=20
+AH-[2,2,25]-100	none	C21	H=[50] p=5 b=1 c=2
+AH-[2,2,25]-100	none	C29	H=[25] p=5 b=1 Q=2 c=4
+AH-[2,2,5,5]-9	none	C14	H=[5,10] q=3^1 c=2
+AH-[2,2,5,5]-9	none	C5	H=[10,10] p=3 j=1 c=1
+AH-[2,2,5,5]-9	none	C91S	g=[0, 1] m=10 groups=4 |M|=4
+AH-[2,2,5,5]-36	none	C14	H=[5,10] q=3^1 c=2
+AH-[2,2,5,5]-36	none	C23	H=[5,5] q=2^1*3^1 c=4
+AH-[2,2,5,5]-36	none	C29	H=[5,10] p=2 b=1 Q=3 c=2
+AH-[2,2,5,5]-36	none	C5	H=[10,10] p=3 j=1 c=1
+AH-[2,2,5,5]-49	none	C14	H=[5,5] q=7^1 c=4
+AH-[2,2,5,5]-49	none	C5	H=[5,10] p=7 j=1 c=2
+AH-[2,2,5,5]-64	none	C14	H=[5,5] q=2^3 c=4
+AH-[2,2,5,5]-64	none	C21	H=[5,10] p=2 b=3 c=2
+AH-[2,2,5,5]-81	none	C14	H=[5,5] q=3^2 c=4
+AH-[2,2,5,5]-81	none	C5	H=[5,5] p=3 j=2 c=4
+AH-[4,5,5]-9	none	C14	H=[5,10] q=3^1 c=2
+AH-[4,5,5]-9	none	C91S	g=[0, 1] m=20 groups=2 |M|=4
+AH-[4,5,5]-16	none	C21	H=[5,20] p=2 b=2 c=1
+AH-[4,5,5]-36	none	C14	H=[5,10] q=3^1 c=2
+AH-[4,5,5]-36	none	C23	H=[5,5] q=2^1*3^1 c=4
+AH-[4,5,5]-36	none	C29	H=[5,10] p=2 b=1 Q=3 c=2
+AH-[4,5,5]-49	none	C14	H=[5,5] q=7^1 c=4
+AH-[4,5,5]-49	none	C5	H=[5,10] p=7 j=1 c=2
+AH-[4,5,5]-64	none	C14	H=[5,5] q=2^3 c=4
+AH-[4,5,5]-64	none	C21	H=[5,10] p=2 b=3 c=2
+AH-[4,5,5]-81	none	C14	H=[5,5] q=3^2 c=4
+AH-[4,5,5]-81	none	C5	H=[5,5] p=3 j=2 c=4

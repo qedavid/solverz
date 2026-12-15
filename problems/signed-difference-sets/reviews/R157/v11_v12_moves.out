@@ -1,0 +1,7 @@
+v1.2-new decisions among open in v2.0: 89 Counter({'ours': 80, 'not-settled': 9})
+  not settled, now Johnson-decided: 9 of them decided by no other source: 9
+  their evidence in v1.2: Counter({'claim': 9})
+not settled: v1.1 evidence -> v1.2 evidence Counter({('', 'claim'): 9, ('sketch', 'replay'): 2})
+all open in v2.0: v1.1 -> v1.2 evidence changes Counter({('sketch', 'replay'): 151, ('', 'claim'): 45, ('', 'replay'): 44})
+first_version changes Counter({('', 'v1.2'): 89})
+verdict changes Counter({('open', 'none'): 89})

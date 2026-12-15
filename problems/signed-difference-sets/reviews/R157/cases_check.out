@@ -1,0 +1,38 @@
+rows 70543 cols ['id', 'key', 'gordon_v1.2', 'gordon_v2.0', 'status', 'lean', 'solution', 'sieve_family', 'sieve_criterion', 'first_public', 'first_public_date', 'claims', 'compiled_here', 'census']
+v1.2 x v2.0 [(('Open', 'No'), 45467), (('Open', 'Open'), 22325), (('No', 'No'), 2574), (('Yes', 'Yes'), 86), (('All', 'All'), 51), (('Open', 'Yes'), 30), (('All', 'Yes'), 8), (('Open', 'All'), 1), (('Yes', 'No'), 1)]
+open in v2.0 22325
+status among ref Counter({'none': 18558, 'open': 3061, 'exists': 706})
+solution among ref Counter({'Z8': 3852, '': 3306, 'Z15': 2596, 'Z9': 2213, 'Z27': 1616, 'Z24': 1452, 'Z10': 1381, 'Z28': 699, 'Z11': 369, 'Z56': 350, 'Z18': 296, 'Z29': 271, 'Z44': 263, 'Z30': 242, 'Z96': 241, 'Z16': 236, 'Z25': 222, 'Z17': 212, 'Z50': 162, 'Z35': 151, 'Z57': 148, 'Z19': 144, 'Z92': 132, 'Z22': 132, 'Z55': 117, 'Z51': 117, 'Z36': 83, 'Z46': 77, 'Z83': 75, 'Z43': 66, 'Z102': 62, 'Z47': 60, 'Z87': 52, 'Z89': 48, 'Z66': 45, 'Z81': 45, 'Z77': 44, 'Z80': 41, 'Z78': 35, 'Z42': 32, 'Z52': 31, 'Z65': 26, 'Z31': 26, 'Z74': 26, 'Z68': 25, 'Z69': 23, 'Z95': 23, 'Z88': 23, 'Z71': 23, 'Z103': 23, 'Z39': 22, 'Z91': 21, 'Z23': 19, 'Z45': 17, 'Z49': 16, 'Z63': 15, 'Z84': 14, 'Z82': 14, 'Z116': 14, 'Z73': 13, 'Z90': 12, 'Z76': 11, 'Z48': 11, 'Z54': 11, 'Z72': 11, 'Z58': 10, 'Z53': 10, 'Z75': 9, 'Z85': 8, 'Z32': 7, 'Z14': 7, 'Z70': 7, 'Z86': 7, 'Z117': 7, 'Z93': 6, 'Z101': 6, 'Z67': 6, 'Z94': 6, 'Z105': 6, 'Z60': 6, 'Z61': 6, 'Z110': 4, 'Z112': 4, 'Z13': 3, 'Z114': 3, 'Z59': 3, 'Z106': 3, 'Z97': 3, 'Z98': 2, 'Z104': 2, 'Z99': 2, 'Z109': 2, 'Z34': 2, 'Z118': 2, 'Z121': 2, 'Z113': 2, 'Z64': 2, 'Z40': 1, 'Z41': 1, 'Z108': 1, 'Z62': 1, 'Z21': 1, 'Z38': 1, 'Z111': 1, 'Z120': 1, 'Z115': 1, 'Z7': 1, 'Z119': 1, 'Z107': 1, 'Z20': 1, 'Z79': 1, 'Z37': 1})
+lean nonempty among ref Counter({True: 19264, False: 3061})
+settled (solution & lean) 19019 Counter({'none': 18555, 'exists': 464})
+lean, not solution (verified?) 245 Counter({'exists': 242, 'none': 3})
+no lean 3061 Counter({'open': 3061})
+solution but no lean: 0
+first_public among settled Counter({'ours': 13834, 'gokanakonda': 2966, 'johnson': 2156, '4ndrxxs': 36, 'proofxiv-a': 10, 'literature': 7, 'masselot': 5, 'proofxiv-b': 5})
+sets first among settled exists Counter({'johnson': 394, 'ours': 51, 'proofxiv-a': 10, 'literature': 7, 'gokanakonda': 2})
+v1.2 open, v2.0 decided 45498 Counter({(False, False, 'none'): 45367, (True, True, 'none'): 87, (True, True, 'exists'): 18, (False, True, 'none'): 13, (False, True, 'exists'): 10, (False, False, 'exists'): 3})
+   N67 SDS(27,14,5,[3,3,3]) exists Yes literature SignedDifferenceSets.Answer.N67.hasSDS | gordon-v2.0:exists:set;masselot:exists:set-verified;proofxiv-a:exists:lean
+   N73 SDS(27,17,8,[3,3,3]) exists Yes literature SignedDifferenceSets.Answer.N73.hasSDS | gordon-v2.0:exists:set;masselot:exists:set-verified;proofxiv-a:exists:lean
+   N207 SDS(39,23,11,[39]) none No gordon-v2.0 SignedDifferenceSets.DichotomyRows.n207_not_hasSDS | gordon-v2.0:none:computed;4ndrxxs:none:lean
+   N319 SDS(48,24,8,[2,2,2,6]) exists Yes gordon-v2.0 SignedDifferenceSets.SetRows.N319.hasSDS | gordon-v2.0:exists:set;proofxiv-a:exists:lean
+   N320 SDS(48,24,8,[2,2,12]) exists Yes gordon-v2.0 SignedDifferenceSets.SetRows.N320.hasSDS | gordon-v2.0:exists:set;proofxiv-a:exists:lean
+   N491 SDS(55,46,35,[55]) none No gordon-v2.0 SignedDifferenceSets.InertiaRows.n491_not_hasSDS | gordon-v2.0:none:computed;4ndrxxs:none:lean
+   N2996 SDS(120,51,2,[120]) exists Yes gordon-v2.0 SignedDifferenceSets.SetRows.N2996.hasSDS | gordon-v2.0:exists:set
+   N6435 SDS(165,33,2,[165]) none No gordon-v2.0 SignedDifferenceSets.RuleQ2Rows.n6435_not_hasSDS | gordon-v2.0:none:computed
+   N7156 SDS(174,117,68,[174]) none No gordon-v2.0 SignedDifferenceSets.OrbitFibreRows.Part02.N7156.not_hasSDS | gordon-v2.0:none:computed
+   N29863 SDS(331,301,270,[331]) exists Yes gordon-v2.0 SignedDifferenceSets.SetRows.N29863.hasSDS | gordon-v2.0:exists:set
+   N32504 SDS(345,225,14,[345]) none No gordon-v2.0 SignedDifferenceSets.OrbitImageRows.Part06.N32504.not_hasSDS | gordon-v2.0:none:computed
+   N32514 SDS(345,236,25,[345]) none No gordon-v2.0 SignedDifferenceSets.OrbitImageRows.Part06.N32514.not_hasSDS | gordon-v2.0:none:computed
+   N32521 SDS(345,264,53,[345]) none No gordon-v2.0 SignedDifferenceSets.OrbitImageRows.Part03.N32521.not_hasSDS | gordon-v2.0:none:computed
+   N32530 SDS(345,273,2,[345]) none No gordon-v2.0 SignedDifferenceSets.OrbitImageRows.Part07.N32530.not_hasSDS | gordon-v2.0:none:computed
+   N32537 SDS(345,281,10,[345]) none No gordon-v2.0 SignedDifferenceSets.OrbitImageRows.Part07.N32537.not_hasSDS | gordon-v2.0:none:computed
+   N32571 SDS(345,332,61,[345]) none No gordon-v2.0 SignedDifferenceSets.OrbitImageRows.Part08.N32571.not_hasSDS | gordon-v2.0:none:computed
+   N44062 SDS(399,158,37,[399]) exists Yes gordon-v2.0 SignedDifferenceSets.SetRows.N44062.hasSDS | gordon-v2.0:exists:set
+   N44153 SDS(399,313,192,[399]) exists Yes literature SignedDifferenceSets.SetRows.N44153.hasSDS | gordon-v2.0:exists:set
+   N51459 SDS(429,369,2,[429]) none No gordon-v2.0 SignedDifferenceSets.QuotSplitRows.Part29.n51459_not_hasSDS | gordon-v2.0:none:computed
+   N51489 SDS(429,408,41,[429]) none No gordon-v2.0 SignedDifferenceSets.QuotSplitRows.Part29.n51489_not_hasSDS | gordon-v2.0:none:computed
+   N51497 SDS(429,420,53,[429]) none No gordon-v2.0 SignedDifferenceSets.QuotSplitRows.Part29.n51497_not_hasSDS | gordon-v2.0:none:computed
+   N62263 SDS(469,433,396,[469]) exists Yes gordon-v2.0 SignedDifferenceSets.SetRows.N62263.hasSDS | gordon-v2.0:exists:set
+   N63319 SDS(475,241,120,[5,95]) exists Yes literature SignedDifferenceSets.Answer.N63319.hasSDS | gordon-v2.0:exists:set
+census col [('ours', 19012), ('not-settled', 3061), ('johnson', 231), ('published', 21)]
+compiled_here [('', 22234), ('johnson:R131', 70), ('4ndrxxs:R130', 21)]

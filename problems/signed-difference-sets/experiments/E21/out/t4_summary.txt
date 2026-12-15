@@ -1,0 +1,33 @@
+t4 Gordon DS table: exists + open (all v) + No with v <= 3000; 198.4s, 6 threads
+cases exists: 31551, hit by some rule: 0
+cases open: 102719, hit by some rule: 21536
+cases none: 3472, hit by some rule: 1476
+C13    open   14858
+C13    none   871
+C14    open   14858
+C14    none   871
+C21    open   3122
+C21    none   389
+C23    open   9475
+C23    none   77
+C27    open   7
+C27    none   145
+C29    open   808
+C29    none   35
+C32    open   5
+C32    none   107
+C35    open   11
+C35    none   217
+C5     open   313
+C5     none   322
+C59    open   162
+C59    none   119
+C64    open   118
+C64    none   5
+C72    none   121
+C91L0  open   7
+C91L0  none   24
+C91S   open   49
+C91S   none   201
+C96    open   573
+C96    none   7

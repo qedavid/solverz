@@ -1,0 +1,5 @@
+O40.txt [5, 25] (125, 28, 3)  [('1x5', 2, True), ('1x25', 10, True)] ALL-PRESENT CUT RuntimeError('fcap')
+O44.txt [5, 25] (125, 97, 72)  [('1x5', 2, True), ('1x25', 5, True)] ALL-PRESENT CUT RuntimeError('fcap')
+O31.txt [16, 16] (256, 106, 42)  [('1x2', 1, True), ('1x4', 2, True), ('1x8', 8, True), ('1x16', 64, True), ('2x16', 32381, True)] ALL-PRESENT 
+O42.txt [7, 49] (343, 54, 5)  [('1x7', 2, True), ('1x49', 14, True)] ALL-PRESENT CUT RuntimeError('fcap')
+O81.txt [2, 2, 2, 2, 2, 2, 2] (128, 68, 4)  [('2x1x1x1x1x1x1', 1, True), ('2x2x1x1x1x1x1', 2, True), ('2x2x2x1x1x1x1', 16, True), ('2x2x2x2x1x1x1', 2047, True)] ALL-PRESENT CUT RuntimeError('cap')

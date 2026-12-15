@@ -1,0 +1,11 @@
+row (69,13,1) on Z_69; n=12; quotient Z_23, fibre size 3; |M|=11; orbits [1, 11, 11]
+orbit-constant contraction vectors tested: 343; valid: 4
+   [-2, 0, 0, 0, 0, 1, 0, 1, 0, 0, 1, 1, 0, 0, 1, 1, 0, 1, 0, 1, 1, 1, 1]
+   [-2, 1, 1, 1, 1, 0, 1, 0, 1, 1, 0, 0, 1, 1, 0, 0, 1, 0, 1, 0, 0, 0, 0]
+   [2, -1, -1, -1, -1, 0, -1, 0, -1, -1, 0, 0, -1, -1, 0, 0, -1, 0, -1, 0, 0, 0, 0]
+   [2, 0, 0, 0, 0, -1, 0, -1, 0, 0, -1, -1, 0, 0, -1, -1, 0, -1, 0, -1, -1, -1, -1]
+  contraction [-2, 0, 0, 0, 0, 1]...: lifts with support 13: 531441
+  contraction [-2, 1, 1, 1, 1, 0]...: lifts with support 13: 531441
+  contraction [2, -1, -1, -1, -1, 0]...: lifts with support 13: 531441
+  contraction [2, 0, 0, 0, 0, -1]...: lifts with support 13: 531441
+candidates checked: 2125764; SDS found: 0; seconds 54.4

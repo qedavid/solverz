@@ -1,0 +1,12 @@
+N10153 e=34 h=68 c=3 q'=2 s'=+128 t0=0: S1=64 S2=76 y in [-1,1] C14 needs S2 <= 68: KILL
+N10153 e=34 h=68 c=3 q'=2 s'=-128 t0=0: S1=-64 S2=76 y in [-1,1] C14 needs S2 <= 68: KILL
+N25247 e=34 h=34 c=9 q'=8 s'=+52 t0=2: S1=-2 S2=4 y in [-1,0] C14 needs S2 <= 2: KILL
+N25247 e=34 h=34 c=9 q'=8 s'=-52 t0=6: S1=-32 S2=34 y in [-1,0] C14 needs S2 <= 32: KILL
+N25248 e=34 h=34 c=9 q'=8 s'=+52 t0=2: S1=-2 S2=4 y in [-1,0] C14 needs S2 <= 2: KILL
+N25248 e=34 h=34 c=9 q'=8 s'=-52 t0=6: S1=-32 S2=34 y in [-1,0] C14 needs S2 <= 32: KILL
+N33149 e=10 h=50 c=7 q'=6 s'=+138 t0=3: S1=-2 S2=4 y in [-1,0] C14 needs S2 <= 2: KILL
+N33149 e=10 h=50 c=7 q'=6 s'=-138 t0=3: S1=-48 S2=50 y in [-1,0] C14 needs S2 <= 48: KILL
+N33150 e=50 h=50 c=7 q'=6 s'=+138 t0=3: S1=-2 S2=4 y in [-1,0] C14 needs S2 <= 2: KILL
+N33150 e=50 h=50 c=7 q'=6 s'=-138 t0=3: S1=-48 S2=50 y in [-1,0] C14 needs S2 <= 48: KILL
+N39732 e=38 h=76 c=5 q'=4 s'=+136 t0=2: S1=-4 S2=16 y in [-1,0] C14 needs S2 <= 4: KILL
+N39732 e=38 h=76 c=5 q'=4 s'=-136 t0=2: S1=-72 S2=84 y in [-1,0] C14 needs S2 <= 72: KILL

@@ -1,0 +1,88 @@
+F:/WIN_DATA/Documents/Coding/solverz/.worktrees/signed-difference-sets/problems/signed-difference-sets/reviews/R140/axioms.lean:22:31: error: unsolved goals
+⊢ 47 = ?m.14
+F:/WIN_DATA/Documents/Coding/solverz/.worktrees/signed-difference-sets/problems/signed-difference-sets/reviews/R140/axioms.lean:22:44: error: Expected type must not contain metavariables
+  SupportParity ?m.14 41 20
+@IsSDS.sum_sq : ∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G] {k : ℕ} {lam : ℤ} {D : G → SignType},
+  IsSDS k lam D → (∑ x, ↑(D x)) ^ 2 = ↑k + lam * (↑(Fintype.card G) - 1)
+@IsSDS.translate : ∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G] {k : ℕ} {lam : ℤ} {D : G → SignType},
+  IsSDS k lam D → ∀ (t : G), IsSDS k lam fun x => D (x + t)
+@IsSDS.neg : ∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G] {k : ℕ} {lam : ℤ} {D : G → SignType},
+  IsSDS k lam D → IsSDS k lam fun x => -D x
+@IsSDS.contract_autocorr : ∀ {G : Type u_1} {H : Type u_2} [inst : AddCommGroup G] [inst_1 : Fintype G]
+  [inst_2 : AddCommGroup H] [inst_3 : Fintype H] [inst_4 : DecidableEq H] {k : ℕ} {lam : ℤ} {D : G → SignType},
+  IsSDS k lam D →
+    ∀ (φ : G →+ H) (g' : H), g' ≠ 0 → ∑ h, contract φ D h * contract φ D (h + g') = lam * ↑(fibre φ g').card
+@IsSDS.contract_sq : ∀ {G : Type u_1} {H : Type u_2} [inst : AddCommGroup G] [inst_1 : Fintype G]
+  [inst_2 : AddCommGroup H] [inst_3 : Fintype H] [inst_4 : DecidableEq H] {k : ℕ} {lam : ℤ} {D : G → SignType},
+  IsSDS k lam D → ∀ (φ : G →+ H), ∑ h, contract φ D h * contract φ D h = ↑k + lam * ↑((fibre φ 0).card - 1)
+@IsSDS.sum_abs_contract_parity : ∀ {G : Type u_1} {H : Type u_2} [inst : AddCommGroup G] [inst_1 : Fintype G]
+  [inst_2 : AddCommGroup H] [inst_3 : Fintype H] [inst_4 : DecidableEq H] {k : ℕ} {lam : ℤ} {D : G → SignType},
+  IsSDS k lam D → ∀ (φ : G →+ H), (↑k - ∑ h, |contract φ D h|) % 2 = 0
+@IsDS.isSDS_fold : ∀ {H : Type u_1} [inst : AddCommGroup H] [inst_1 : Fintype H] {k : ℕ} {lam : ℤ}
+  {D : ZMod 2 × H → SignType}, IsDS k lam D → IsSDS (↑k - lam).toNat 0 (fold D)
+@HasDS.hasSDS_fold_of_addEquiv : ∀ {H : Type u_1} [inst : AddCommGroup H] [inst_1 : Fintype H] {k : ℕ} {lam : ℤ}
+  {G : Type u_2} [inst_2 : AddCommGroup G] [inst_3 : Fintype G] (e : G ≃+ ZMod 2 × H),
+  HasDS G k lam → HasSDS H (↑k - lam).toNat 0
+@IsPDS.isSDS_minusZero : ∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G] [inst_2 : DecidableEq G]
+  {P : Finset G} {lam' mu : ℕ}, IsPDS P lam' mu → lam' = mu + 2 → IsSDS (P.card + 1) (↑mu) (minusZero P)
+@exists_translate_fixed_of_autocorr' : ∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G]
+  [inst_2 : DecidableEq G] {a : G → ℤ} {n μ : ℤ},
+  (∀ (g : G), ∑ h, a h * a (h + g) = (if g = 0 then n else 0) + μ) →
+    n ≠ 0 →
+      IsCoprime (↑(Fintype.card G)) n →
+        ∃ c,
+          ∀ (t : ℕ),
+            t.Coprime (Fintype.card G) →
+              (∀ (p : ℕ), Nat.Prime p → ↑p ∣ n → ∃ f, ∀ (x : G), t • x = p ^ f • x) →
+                ∀ (x : G), a (t • x + c) = a (x + c)
+@IsSDS.exists_translate_fixed' : ∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G] {k : ℕ} {lam : ℤ}
+  {D : G → SignType},
+  IsSDS k lam D →
+    ↑k - lam ≠ 0 →
+      IsCoprime (↑(Fintype.card G)) (↑k - lam) →
+        ∃ a,
+          ∀ (t : ℕ),
+            t.Coprime (Fintype.card G) →
+              (∀ (p : ℕ), Nat.Prime p → ↑p ∣ ↑k - lam → ∃ f, ∀ (x : G), t • x = p ^ f • x) →
+                ∀ (x : G), D (t • x + a) = D (x + a)
+@IsSDS.exists_translate_fixed_contract' : ∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G] {k : ℕ}
+  {lam : ℤ} {D : G → SignType} {H : Type u_2} [inst_2 : AddCommGroup H] [inst_3 : Fintype H] [inst_4 : DecidableEq H],
+  IsSDS k lam D →
+    ∀ (φ : G →+ H),
+      Function.Surjective ⇑φ →
+        ∀ {c : ℕ},
+          Fintype.card G = c * Fintype.card H →
+            ↑k - lam ≠ 0 →
+              IsCoprime (↑(Fintype.card H)) (↑k - lam) →
+                ∃ b,
+                  ∀ (t : ℕ),
+                    t.Coprime (Fintype.card H) →
+                      (∀ (p : ℕ), Nat.Prime p → ↑p ∣ ↑k - lam → ∃ f, ∀ (x : H), t • x = p ^ f • x) →
+                        ∀ (h : H), contract φ D (t • h + b) = contract φ D (h + b)
+@IsMultiplier : {G : Type u_1} → [AddCommGroup G] → (G → SignType) → ℕ → Prop
+@IsSDS.exists_zeros_of_parity : ∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G] {k : ℕ} {lam : ℤ}
+  {D : G → SignType}, IsSDS k lam D → Odd (Fintype.card G) → Even lam → ∀ {g : G}, g ≠ 0 → ∃ x, D x = 0 ∧ D (x + g) = 0
+@IsSDS.odd_card_zeros_pairs : ∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G] {k : ℕ} {lam : ℤ}
+  {D : G → SignType},
+  IsSDS k lam D → Odd (Fintype.card G) → Even lam → ∀ {g : G}, g ≠ 0 → Odd {x | D x = 0 ∧ D (x + g) = 0}.card
+@IsSDS.zeros_autocorr : ∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G] {k : ℕ} {lam : ℤ}
+  {D : G → SignType} [inst_2 : DecidableEq G],
+  IsSDS k lam D →
+    Odd (Fintype.card G) →
+      Even lam →
+        (Fintype.card G - k) * (Fintype.card G - k - 1) = Fintype.card G - 1 →
+          ∀ (g : G),
+            (∑ h, (if D h = 0 then 1 else 0) * if D (h + g) = 0 then 1 else 0) =
+              (if g = 0 then ↑(Fintype.card G - k) - 1 else 0) + 1
+@General.complement_bounds : ∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G] {k : ℕ} {lam : ℤ}
+  {D : G → SignType},
+  IsSDS k lam D →
+    ∀ (E : AddSubgroup G),
+
+real	0m30.394s
+user	0m0.046s
+sys	0m0.185s
+
+real	0m32.155s
+user	0m0.319s
+sys	0m0.396s

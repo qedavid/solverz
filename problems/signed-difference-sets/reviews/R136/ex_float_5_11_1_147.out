@@ -1,0 +1,8 @@
+MODE float
+(v,k,lam)=(49686,1046,22) t=5 w=24843 quotient Z_147; level order [1, 3, 7, 21, 49, 147]
+    level 3: orbits 2, r=1; W calls/sol 1/1, X calls/sol 1/1, pairs 1
+    level 7: orbits 3, r=2; W calls/sol 1/11, X calls/sol 1/11, pairs 83
+    level 21: orbits 6, r=2; W calls/sol 11/31, X calls/sol 11/30, pairs 436
+    level 49: orbits 5, r=2; W calls/sol 11/11, X calls/sol 9/8, pairs 96
+    level 147: orbits 10, r=2; W calls/sol 27/25, X calls/sol 8/0, pairs 0
+  RESULT Z_147: 0 pairs (0.0s)

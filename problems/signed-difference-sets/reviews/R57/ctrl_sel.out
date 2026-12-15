@@ -1,0 +1,15 @@
+O105 [1,3,3,3,3] q=7 P=40 yok=true nodes=200000001 gserr=5.8e-16 CUT | ctrl pinned=True
+O106 [1,7,7] q=11 P=8 yok=true nodes=200000001 gserr=3.2e-16 CUT | ctrl pinned=False
+O126 [4,8] q=3 P=4 yok=true nodes=200000001 gserr=2.0e-16 CUT | ctrl pinned=False
+O130 [2,20] q=3 P=2 yok=true nodes=200000001 gserr=3.0e-16 CUT | ctrl pinned=False
+O130 [4,10] q=3 P=2 yok=true nodes=200000001 gserr=3.9e-16 CUT | ctrl pinned=False
+O149 [20] q=7 P=1 yok=true nodes=249 gserr=2.0e-16 FOUND same=false | ctrl pinned=False
+O149 [24] q=7 P=5 yok=true nodes=6046 gserr=3.4e-16 FOUND same=false | ctrl pinned=False
+O149 [30] q=7 P=4 yok=true nodes=55953 gserr=3.4e-16 FOUND same=false | ctrl pinned=False
+O149 [40] q=7 P=3 yok=true nodes=41713 gserr=4.1e-16 FOUND same=false | ctrl pinned=True
+O149 [60] q=7 P=8 yok=true nodes=200000001 gserr=5.8e-16 CUT | ctrl pinned=True
+O215 [1,80] q=3 P=9 yok=true nodes=200000001 gserr=4.7e-16 CUT | ctrl pinned=False
+O215 [2,40] q=3 P=8 yok=true nodes=200000001 gserr=5.9e-16 CUT | ctrl pinned=False
+O272 [67] q=37 P=11 yok=true nodes=200000001 gserr=5.8e-16 CUT | ctrl pinned=True
+O273 [52] q=5 P=4 yok=true nodes=200000001 gserr=8.5e-16 CUT | ctrl pinned=False
+O282 [7] q=67 P=1 yok=true nodes=20223 gserr=2.1e-16 FOUND same=false | ctrl pinned=True

@@ -1,0 +1,55 @@
+== 1. planar zero sets
+ d(d-1) = v-1: True  3 | d: False  gcd(v, d-1): 1
+ exp 7: 2 a power of 3: True; sigma = 2^1 = 2, sigma^3 = 1, sigma - 1 prime to 7
+ exp 49: 2 a power of 3: True; sigma = 2^7 = 30, sigma^3 = 1, sigma - 1 prime to 7
+ exp 343: 2 a power of 3: True; sigma = 2^49 = 324, sigma^3 = 1, sigma - 1 prime to 7
+ admissible (v,k,lam) = (343,324,0), s = 18, n = 324
+ admissible (v,k,lam) = (343,324,26), s = 96, n = 298
+ admissible (v,k,lam) = (343,324,50), s = 132, n = 274
+ admissible (v,k,lam) = (343,324,128), s = 210, n = 196
+ admissible (v,k,lam) = (343,324,176), s = 246, n = 148
+ admissible (v,k,lam) = (343,324,306), s = 324, n = 18
+ orders q < 200 with the hypotheses in Z_(q^2+q+1): [18, 72, 162]
+== 2. k = v-1: E = -E, the partial difference set, Corollary fullweight
+ (3,) lam=-1: 2 sets, E=-E in 0, lam=v-2 mod 4: False, |E| in [1], Cor. fullweight hypothesis: False
+ (3,) lam=1: 2 sets, E=-E in 2, lam=v-2 mod 4: True, PDS (v,|E|,mu-1,mu) in 2, |E| in [0, 2], Cor. fullweight hypothesis: False
+ (4,) lam=2: 2 sets, E=-E in 2, lam=v-2 mod 4: True, PDS (v,|E|,mu-1,mu) in 2, |E| in [0, 3], Cor. fullweight hypothesis: False
+ (2, 2) lam=2: 2 sets, E=-E in 2, lam=v-2 mod 4: True, PDS (v,|E|,mu-1,mu) in 2, |E| in [0, 3], Cor. fullweight hypothesis: False
+ (5,) lam=-1: 2 sets, E=-E in 2, lam=v-2 mod 4: True, PDS (v,|E|,mu-1,mu) in 2, |E| in [2], Cor. fullweight hypothesis: False
+ (5,) lam=3: 2 sets, E=-E in 2, lam=v-2 mod 4: True, PDS (v,|E|,mu-1,mu) in 2, |E| in [0, 4], Cor. fullweight hypothesis: False
+ (2, 3) lam=4: 2 sets, E=-E in 2, lam=v-2 mod 4: True, PDS (v,|E|,mu-1,mu) in 2, |E| in [0, 5], Cor. fullweight hypothesis: False
+ (7,) lam=-1: 2 sets, E=-E in 0, lam=v-2 mod 4: False, |E| in [3], Cor. fullweight hypothesis: False
+ (7,) lam=5: 2 sets, E=-E in 2, lam=v-2 mod 4: True, PDS (v,|E|,mu-1,mu) in 2, |E| in [0, 6], Cor. fullweight hypothesis: False
+ (8,) lam=6: 2 sets, E=-E in 2, lam=v-2 mod 4: True, PDS (v,|E|,mu-1,mu) in 2, |E| in [0, 7], Cor. fullweight hypothesis: False
+ (4, 2) lam=6: 2 sets, E=-E in 2, lam=v-2 mod 4: True, PDS (v,|E|,mu-1,mu) in 2, |E| in [0, 7], Cor. fullweight hypothesis: False
+ (2, 2, 2) lam=6: 2 sets, E=-E in 2, lam=v-2 mod 4: True, PDS (v,|E|,mu-1,mu) in 2, |E| in [0, 7], Cor. fullweight hypothesis: False
+ (9,) lam=7: 2 sets, E=-E in 2, lam=v-2 mod 4: True, PDS (v,|E|,mu-1,mu) in 2, |E| in [0, 8], Cor. fullweight hypothesis: False
+ (3, 3) lam=-1: 6 sets, E=-E in 6, lam=v-2 mod 4: True, PDS (v,|E|,mu-1,mu) in 6, |E| in [4], Cor. fullweight hypothesis: False
+ (3, 3) lam=7: 2 sets, E=-E in 2, lam=v-2 mod 4: True, PDS (v,|E|,mu-1,mu) in 2, |E| in [0, 8], Cor. fullweight hypothesis: False
+ (2, 5) lam=8: 2 sets, E=-E in 2, lam=v-2 mod 4: True, PDS (v,|E|,mu-1,mu) in 2, |E| in [0, 9], Cor. fullweight hypothesis: False
+ (11,) lam=-1: 2 sets, E=-E in 0, lam=v-2 mod 4: False, |E| in [5], Cor. fullweight hypothesis: False
+ (11,) lam=9: 2 sets, E=-E in 2, lam=v-2 mod 4: True, PDS (v,|E|,mu-1,mu) in 2, |E| in [0, 10], Cor. fullweight hypothesis: False
+ (4, 3) lam=10: 2 sets, E=-E in 2, lam=v-2 mod 4: True, PDS (v,|E|,mu-1,mu) in 2, |E| in [0, 11], Cor. fullweight hypothesis: False
+ (2, 2, 3) lam=10: 2 sets, E=-E in 2, lam=v-2 mod 4: True, PDS (v,|E|,mu-1,mu) in 2, |E| in [0, 11], Cor. fullweight hypothesis: False
+ (13,) lam=-1: 2 sets, E=-E in 2, lam=v-2 mod 4: True, PDS (v,|E|,mu-1,mu) in 2, |E| in [6], Cor. fullweight hypothesis: False
+ (13,) lam=11: 2 sets, E=-E in 2, lam=v-2 mod 4: True, PDS (v,|E|,mu-1,mu) in 2, |E| in [0, 12], Cor. fullweight hypothesis: False
+ (2, 7) lam=12: 2 sets, E=-E in 2, lam=v-2 mod 4: True, PDS (v,|E|,mu-1,mu) in 2, |E| in [0, 13], Cor. fullweight hypothesis: False
+ (3, 5) lam=13: 2 sets, E=-E in 2, lam=v-2 mod 4: True, PDS (v,|E|,mu-1,mu) in 2, |E| in [0, 14], Cor. fullweight hypothesis: False
+ (16,) lam=14: 2 sets, E=-E in 2, lam=v-2 mod 4: True, PDS (v,|E|,mu-1,mu) in 2, |E| in [0, 15], Cor. fullweight hypothesis: False
+ (8, 2) lam=14: 2 sets, E=-E in 2, lam=v-2 mod 4: True, PDS (v,|E|,mu-1,mu) in 2, |E| in [0, 15], Cor. fullweight hypothesis: False
+ (4, 4) lam=14: 2 sets, E=-E in 2, lam=v-2 mod 4: True, PDS (v,|E|,mu-1,mu) in 2, |E| in [0, 15], Cor. fullweight hypothesis: False
+ (4, 2, 2) lam=14: 2 sets, E=-E in 2, lam=v-2 mod 4: True, PDS (v,|E|,mu-1,mu) in 2, |E| in [0, 15], Cor. fullweight hypothesis: False
+ (2, 2, 2, 2) lam=14: 2 sets, E=-E in 2, lam=v-2 mod 4: True, PDS (v,|E|,mu-1,mu) in 2, |E| in [0, 15], Cor. fullweight hypothesis: False
+ (17,) lam=-1: 2 sets, E=-E in 2, lam=v-2 mod 4: True, PDS (v,|E|,mu-1,mu) in 2, |E| in [8], Cor. fullweight hypothesis: False
+ (17,) lam=15: 2 sets, E=-E in 2, lam=v-2 mod 4: True, PDS (v,|E|,mu-1,mu) in 2, |E| in [0, 16], Cor. fullweight hypothesis: False
+ v odd < 400, lam = v-2 mod 4, s^2 a square with integer t: 433 parameter sets; excluded by Cor. fullweight: 40 ; excluded by AJMP + Thm pdsconverse: 134
+ excluded by AJMP but not by the corollary: [(19, 1, [6, 12]), (33, 7, [8, 24]), (37, 3, [12, 24]), (51, 1, [20, 30]), (51, 17, [10, 40]), (55, 5, [18, 36]), (65, 15, [16, 48]), (73, 7, [24, 48]), (73, 31, [12, 60]), (91, 9, [30, 60]), (97, 23, [24, 72]), (99, 1, [42, 56]), (99, 17, [28, 70]), (99, 49, [14, 84]), (101, 3, [40, 60]), (101, 35, [20, 80]), (109, 11, [36, 72]), (127, 13, [42, 84]), (129, 7, [48, 80]), (129, 31, [32, 96])]
+ excluded by the corollary but allowed by AJMP: []
+== 3. (243, 242, 161)
+ s = 198 True  |E| = 22  beta/4 = 2  2 primitive mod 9, 27: True True
+ other sign: |E| = 220  beta/4 = 200
+== 4. (256, 246, 182)
+ s = 216 True  d = 10  k- = 15  mu' = 6
+ (w, sorted z_C over the 15 cosets) with sum w and square sum 16w - w^2: [(0, (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)), (8, (8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0))]
+ inequality route: (w, M) with M^2 <= 16w-w^2 <= min(wM, M^2+(w-M)^2), M <= w <= 10: [(0, 0), (8, 8)]
+ case w = M = 8: pairs (S, y0) in Z_2^4 satisfying the group ring equation (brute force): 0

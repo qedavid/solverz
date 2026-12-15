@@ -1,0 +1,25 @@
+engine A, no box: w0 = -39, sum S = 36, allowed S -> |T| = {9: 9, 10: 10, 13: 5}, 0 S-vectors
+engine A, no box: w0 = -34, sum S = 35, allowed S -> |T| = {8: 9, 9: 10, 12: 5}, 0 S-vectors
+engine A, no box: w0 = -29, sum S = 34, allowed S -> |T| = {7: 9, 8: 10, 11: 5}, 0 S-vectors
+engine A, no box: w0 = -24, sum S = 33, allowed S -> |T| = {6: 9, 7: 10, 10: 5}, 0 S-vectors
+engine A, no box: w0 = -19, sum S = 32, allowed S -> |T| = {5: 9, 6: 10, 9: 5}, 0 S-vectors
+engine A, no box: w0 = -14, sum S = 31, allowed S -> |T| = {4: 9, 5: 10, 8: 5}, 0 S-vectors
+engine A, no box: w0 = -9, sum S = 30, allowed S -> |T| = {3: 9, 4: 10, 7: 5}, 0 S-vectors
+engine A, no box: w0 = -4, sum S = 29, allowed S -> |T| = {2: 9, 3: 10, 6: 5}, 924 S-vectors
+engine A, no box: w0 = 1, sum S = 28, allowed S -> |T| = {1: 9, 2: 10, 5: 5}, 31185 S-vectors
+engine A, no box: w0 = 6, sum S = 27, allowed S -> |T| = {0: 9, 1: 10, 4: 5}, 19272 S-vectors
+engine A, no box: w0 = 11, sum S = 26, allowed S -> |T| = {-1: 9, 0: 10, 3: 5}, 660 S-vectors
+engine A, no box: w0 = 16, sum S = 25, allowed S -> |T| = {-2: 9, -1: 10, 2: 5}, 0 S-vectors
+engine A, no box: w0 = 21, sum S = 24, allowed S -> |T| = {-3: 9, -2: 10, 1: 5}, 0 S-vectors
+engine A, no box: w0 = 26, sum S = 23, allowed S -> |T| = {-4: 9, -3: 10, 0: 5}, 0 S-vectors
+engine A, no box: w0 = 31, sum S = 22, allowed S -> |T| = {-5: 9, -4: 10, -1: 5}, 0 S-vectors
+engine A, no box: w0 = 36, sum S = 21, allowed S -> |T| = {-6: 9, -5: 10, -2: 5}, 0 S-vectors
+engine A, no box: 880 integral W in all; 880 with every line contraction in the list
+  max |W| over these: 6
+engine B: 880 distinct W from the integral tuples
+engine A set == engine B set: True
+W(0) histogram: {6: 880}
+
+real	4m23.595s
+user	0m0.031s
+sys	0m0.015s

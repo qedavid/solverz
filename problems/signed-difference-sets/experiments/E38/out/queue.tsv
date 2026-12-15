@@ -1,0 +1,30 @@
+# UNVERIFIED (2026-12-01 21:30): no generated row has elaborated. A skeleton check (every `decide +kernel` replaced by a
+# scratch axiom, so no kernel work) of the first N3042/N3066 rows found generator errors (tactic indentation, missing
+# maxHeartbeats on the p = 19 literals, a `simp` closing the hR range case). The generator was fixed and N3042, N3066
+# regenerated (the other 15 rows still carry the old errors: regenerate them all with `python solver/tomolat.py write`).
+# The skeleton check of the fixed N3042 ran 3 h 10 min at 5.8 GB without finishing (stopped by the coordinator): the
+# cost is elaboration, not kernel work. Cause not identified; candidates: `simp only [front/subN, List.mem_append] at hq`
+# unfolding the large literal fronts in `hb`/`big*`, or `maxHeartbeats 0` letting a literal elaboration run unbounded.
+# FIRST STEP of the next quiet night: fix that (e.g. membership by `List.mem_append` rewriting without unfolding, smaller
+# fronts, packed literals as quotsplitrows.py does), then rerun the skeleton check on N3066 (smallest) and N3042 before
+# any real build.
+# module (SignedDifferenceSets.TomographyLatRows.*)	route	list nodes	closing nodes (reduced)	RAM estimate	note
+N3066	orbit t=3	134	27,369	> 4.5 GB, ~8 GB likely	a try reached 4.48 GB at 205 s and was still growing (the p = 11 TomographyRows took 7.84 GB)
+N6692	orbit t=3	910	60,802	~8 GB?	p = 13 certificate
+N6718	orbit t=3	6,693	60,775	~8 GB?
+N3042	lattice q=23	1,056	251,316	~8 GB?	42+ tomoGoL batches of <= 6000 nodes
+N3070	lattice q=67	1,056	250,022	~8 GB?
+N3102	lattice q=89	1,056	250,311	~8 GB?
+N35638	orbit t=7	467,800	1,070	4-6 GB (unknown)	orbSearch in one kernel check (~10 min?)
+N35686	orbit t=7	1,844,197	1,070	4-6 GB (unknown)	orbSearch one check, ~40 min at 1.3 ms/node
+N35752	orbit t=7	842,085	1,070	4-6 GB (unknown)
+N35704	orbit t=7	2,876,481	1,070	4-6 GB (unknown)	~1 h orbSearch
+N35730	orbit t=7	3,307,110	1,070	4-6 GB (unknown)	~1.2 h orbSearch
+N35832	orbit t=7	7,508,579	1,070	> 6 GB? (unknown)	~2.7 h orbSearch in one check: heavy, next night
+N35642	orbit t=4	277	419,805	> 6 GB? (unknown)	p = 19 tomoGoL 420k nodes: next night
+N35624	orbit t=7	465,730	451,331	> 6 GB? (unknown)	next night
+N35688	orbit t=7	1,846,219	450,745	> 6 GB? (unknown)	next night
+N35716	orbit t=7	3,080,399	451,481	> 6 GB? (unknown)	next night
+N35788	orbit t=7	6,166,190	450,537	> 6 GB? (unknown)	next night
+# Run next night, one at a time, on a quiet machine: FREEMIN=12000 DECL=8 sh scratch/tomo-lists/lane2.sh N3066 N6692 ...
+# (results in scratch/tomo-lists/build_lane.out; the lane retries a build the watchdog killed). Then axioms, then the root.

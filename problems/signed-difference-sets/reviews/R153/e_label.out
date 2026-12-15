@@ -1,0 +1,7 @@
+open cases 3061 with records 2006 E 532
+E cases by strongest reduction support: [('lean/published', 394), ('review only', 95), ('reviewed (R77)', 13), ('reviewed (R76)', 7), ('reviewed (R82)', 5), ('reviewed (R78)', 5), ('reviewed (R88)', 4), ('reviewed (R85)', 3), ('reviewed (R86)', 2), ('R68, R71, R55 SURVIVE', 1), ('reviewed (R84)', 1), ('reviewed (R80)', 1), ('reviewed (R89)', 1)]
+E cases whose every exhaustive record says "validated, no Review": 138
+review-only reduction 138 | no-Review evidence 138 | overlap 0 | union 276
+E cases whose every exhaustive record is an E32 exact run: 138
+reduction texts of review-only cases: [('spectral decision; R54 SURVIVES', 50), ('as the source it checks', 50), ('Tan Thm 3.4, C10; R58 SURVIVES', 24), ('R61 SURVIVES', 20), ('reviewed (R77)', 13)]
+refined: E cases with no record whose reduction is Lean or published: 114 [('spectral decision; R54 SURVIVES', 50), ('as the source it checks', 50), ('R61 SURVIVES', 20), ('reviewed (R77)', 13), ('reviewed (R76)', 7), ('reviewed (R82)', 5), ('reviewed (R78)', 5), ('reviewed (R88)', 4)]

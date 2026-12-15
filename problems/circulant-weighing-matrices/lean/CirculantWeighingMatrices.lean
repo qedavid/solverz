@@ -1,0 +1,5 @@
+module
+
+/-!
+# Circulant weighing matrices
+-/

@@ -1,0 +1,94 @@
+id	key	O3 route	MILP	independent (this review)	verdict
+N1038	SDS(75,53,22,[5,15])	locate:dfs309466920 long_general:dfs342693528	not	-	unconfirmed
+N1228	SDS(81,20,1,[3,3,9])	general1:dfs25380828 locate:dfs25380828	UNCLEAR	qimg TIMEOUT Q=[3,3,9] nodes=146575360	unconfirmed
+N1255	SDS(81,41,4,[9,9])	long_general:dfs1196932572	not	-	unconfirmed
+N1821	SDS(96,66,30,[2,2,24])	locate:Q[2,2,12] long_general:dfs2311037	UNCLEAR	qimg NO-IMAGE [2,2,12] nodes=2972417	confirmed
+N2396	SDS(108,69,20,[3,3,12])	general1:Q[3,12]	CONFIRMED	qimg NO-IMAGE [3,12] nodes=196531	confirmed
+N2397	SDS(108,69,20,[3,6,6])	long_general:dfs371889672	not	-	unconfirmed
+N2399	SDS(108,69,20,[6,18])	general1:Q[2,18]	CONFIRMED	qimg NO-IMAGE [2,18] nodes=11800	confirmed
+N2414	SDS(108,83,34,[3,3,12])	general1:Q[3,12]	CONFIRMED	qimg NO-IMAGE [3,12] nodes=138461	confirmed
+N2415	SDS(108,83,34,[3,6,6])	long_general:dfs145683788	not	-	unconfirmed
+N2417	SDS(108,83,34,[6,18])	general1:Q[2,18]	CONFIRMED	qimg NO-IMAGE [2,18] nodes=11044	confirmed
+N2447	SDS(108,92,56,[6,18])	open_p2:dfs0	CONFIRMED	qimg NO-IMAGE [2,18] nodes=61982	confirmed
+N4086	SDS(135,37,6,[3,3,15])	locate:Q[3,15] long_general:dfs326324760	UNCLEAR	qimg NO-IMAGE [3,15] nodes=17971676	confirmed
+N4212	SDS(135,114,83,[3,3,15])	general1:Q[3,15]	UNCLEAR	qimg NO-IMAGE [3,15] nodes=461276	confirmed
+N4236	SDS(135,126,65,[3,3,15])	general1:Q[3,3,3]	CONFIRMED	qimg NO-IMAGE [3,3,3] nodes=1037116	confirmed
+N6058	SDS(160,150,50,[2,2,40])	partial1:dfs0	CONFIRMED	qimg NO-IMAGE [2,2,10] nodes=163139	confirmed
+N6059	SDS(160,150,50,[2,4,20])	partial1:dfs0	CONFIRMED	qimg NO-IMAGE [2,2,10] nodes=163139	confirmed
+N9791	SDS(200,139,18,[2,10,10])	locate:Q[2,2,10] long_general:dfs11002180	UNCLEAR	qimg NO-IMAGE [2,2,10] nodes=11437229	confirmed
+N11274	SDS(216,59,10,[2,6,18])	general1:Q[2,18]	CONFIRMED	qimg NO-IMAGE [2,18] nodes=19576	confirmed
+N11278	SDS(216,59,10,[3,72])	general1:Q[3,12]	CONFIRMED	qimg NO-IMAGE [3,12] nodes=214675	confirmed
+N11280	SDS(216,59,10,[6,36])	general1:Q[2,18]	CONFIRMED	qimg NO-IMAGE [2,18] nodes=19576	confirmed
+N11508	SDS(216,181,132,[2,6,18])	general1:Q[2,18]	CONFIRMED	qimg NO-IMAGE [2,18] nodes=11044	confirmed
+N11512	SDS(216,181,132,[3,72])	general1:Q[3,12]	CONFIRMED	qimg NO-IMAGE [3,12] nodes=138461	confirmed
+N11514	SDS(216,181,132,[6,36])	general1:Q[2,18]	CONFIRMED	qimg NO-IMAGE [2,18] nodes=11044	confirmed
+N14422	SDS(243,45,2,[3,3,3,3,3])	general3:dfs9118684	not	C43 origin kill (origin_all.txt); qimg TIMEOUT Q=[3,3,3,3] nodes=32002048	confirmed
+N14423	SDS(243,45,2,[3,3,3,9])	general1:Q[3,9]	CONFIRMED	qimg NO-IMAGE [3,9] nodes=8604; C43 origin kill (origin_all.txt)	confirmed
+N14506	SDS(243,93,14,[3,3,3,3,3])	general3:dfs9118684	not	C43 origin kill (origin_all.txt)	confirmed
+N14507	SDS(243,93,14,[3,3,3,9])	general1:Q[3,9]	CONFIRMED	qimg NO-IMAGE [3,9] nodes=8604; C43 origin kill (origin_all.txt)	confirmed
+N14583	SDS(243,121,12,[3,3,3,3,3])	general3:dfs9118684	not	C43 origin kill (origin_all.txt)	confirmed
+N14751	SDS(243,158,1,[3,3,3,3,3])	general3:dfs9118684	not	C43 origin kill (origin_all.txt)	confirmed
+N14772	SDS(243,166,39,[3,3,3,3,3])	general3:dfs9118684	not	C43 origin kill (origin_all.txt)	confirmed
+N14884	SDS(243,190,27,[3,3,3,3,3])	general3:dfs9118684	not	C43 origin kill (origin_all.txt)	confirmed
+N14926	SDS(243,201,20,[3,3,3,3,3])	general3:dfs9118684	not	C43 origin kill (origin_all.txt)	confirmed
+N14989	SDS(243,210,113,[3,3,3,3,3])	general3:dfs9118684	not	C43 origin kill (origin_all.txt)	confirmed
+N14990	SDS(243,210,113,[3,3,3,9])	general1:Q[3,9]	CONFIRMED	qimg NO-IMAGE [3,9] nodes=8604; C43 origin kill (origin_all.txt)	confirmed
+N15022	SDS(243,213,86,[9,27])	general1:Q[3,9]	UNCLEAR	qimg NO-IMAGE [3,9] nodes=461916	confirmed
+N15024	SDS(243,214,15,[3,3,3,3,3])	general3:dfs9118684	not	C43 origin kill (origin_all.txt)	confirmed
+N16153	SDS(250,244,144,[5,50])	open_p2:dfs0	CONFIRMED	qimg NO-IMAGE [50] nodes=2183	confirmed
+N18749	SDS(264,249,24,[2,2,66])	partial1:dfs0	CONFIRMED	qimg NO-IMAGE [2,2,6] nodes=483	confirmed
+N20854	SDS(280,133,12,[2,2,70])	general1:Q[2,2,14]	UNCLEAR	qimg NO-IMAGE [2,2,14] nodes=25219	confirmed
+N20878	SDS(280,163,42,[2,2,70])	general1:Q[2,2,14]	CONFIRMED	qimg NO-IMAGE [2,2,14] nodes=24967	confirmed
+N20932	SDS(280,225,104,[2,2,70])	general1:Q[2,2,14]	CONFIRMED	qimg NO-IMAGE [2,2,14] nodes=21943	confirmed
+N21696	SDS(288,51,2,[2,2,2,2,18])	general1:Q[2,18]	CONFIRMED	qimg NO-IMAGE [2,18] nodes=19576	confirmed
+N21697	SDS(288,51,2,[2,2,2,6,6])	general1:Q[2,2,6]	CONFIRMED	qimg NO-IMAGE [2,2,6] nodes=12439	confirmed
+N21698	SDS(288,51,2,[2,2,2,36])	general1:Q[2,18]	CONFIRMED	qimg NO-IMAGE [2,18] nodes=19576	confirmed
+N21699	SDS(288,51,2,[2,2,6,12])	general1:Q[2,12]	CONFIRMED	qimg NO-IMAGE [2,12] nodes=4330	confirmed
+N21702	SDS(288,51,2,[2,6,24])	general1:Q[2,12]	CONFIRMED	qimg NO-IMAGE [2,12] nodes=4330	confirmed
+N21703	SDS(288,51,2,[2,12,12])	general1:Q[2,12]	CONFIRMED	qimg NO-IMAGE [2,12] nodes=4330	confirmed
+N21707	SDS(288,51,2,[6,48])	general1:Q[2,12]	CONFIRMED	qimg NO-IMAGE [2,12] nodes=4330	confirmed
+N21708	SDS(288,51,2,[12,24])	general1:Q[2,12]	CONFIRMED	qimg NO-IMAGE [2,12] nodes=4330	confirmed
+N22058	SDS(288,200,100,[12,24])	general2b:Q[12,12]	not	qimg TIMEOUT [12,12] nodes=16101376; qimg TIMEOUT Q=[12,12] nodes=123564032	unconfirmed
+N27410	SDS(320,223,102,[8,40])	general1:Q[8,8]	UNCLEAR	qimg NO-IMAGE [8,8] nodes=2000028	confirmed
+N33316	SDS(351,109,30,[3,117])	general1:Q[3,9]	CONFIRMED	qimg NO-IMAGE [3,9] nodes=8604	confirmed
+N33322	SDS(351,116,8,[3,117])	general1:Q[3,9]	CONFIRMED	qimg NO-IMAGE [3,9] nodes=296526	confirmed
+N33328	SDS(351,119,11,[3,117])	general1:Q[3,9]	CONFIRMED	qimg NO-IMAGE [3,9] nodes=296526	confirmed
+N33415	SDS(351,191,83,[3,117])	general1:Q[3,9]	CONFIRMED	qimg NO-IMAGE [3,9] nodes=296526	confirmed
+N33436	SDS(351,200,92,[3,117])	general1:Q[3,9]	CONFIRMED	qimg NO-IMAGE [3,9] nodes=296526	confirmed
+N33541	SDS(351,254,175,[3,117])	general1:Q[3,9]	CONFIRMED	qimg NO-IMAGE [3,9] nodes=8604	confirmed
+N35215	SDS(360,55,6,[2,6,30])	general1:Q[2,2,6]	CONFIRMED	qimg NO-IMAGE [2,2,6] nodes=12439	confirmed
+N35218	SDS(360,55,6,[6,60])	general1:Q[2,12]	CONFIRMED	qimg NO-IMAGE [2,12] nodes=4330	confirmed
+N42283	SDS(390,150,50,[390])	general1:Q[130]	CONFIRMED	qimg NO-IMAGE [130] nodes=51283	confirmed
+N42304	SDS(390,260,160,[390])	general1:Q[130]	CONFIRMED	qimg NO-IMAGE [130] nodes=237183	confirmed
+N42590	SDS(392,151,30,[2,14,14])	general1:Q[2,2,14]	CONFIRMED	qimg NO-IMAGE [2,2,14] nodes=28999	confirmed
+N42878	SDS(392,325,204,[2,14,14])	general1:Q[2,2,14]	CONFIRMED	qimg NO-IMAGE [2,2,14] nodes=21943	confirmed
+N44369	SDS(400,169,48,[2,2,10,10])	general3b:dfs11026180	not	qimg NO-IMAGE Q=[2,2,10] nodes=11437229	confirmed
+N44719	SDS(400,291,170,[2,2,10,10])	general3:dfs11026180	not	qimg NO-IMAGE Q=[2,2,10] nodes=11437229	confirmed
+N44802	SDS(400,310,210,[2,200])	general1:Q[2,50]	CONFIRMED	qimg NO-IMAGE [2,50] nodes=277488	confirmed
+N44803	SDS(400,310,210,[4,100])	general1:Q[2,50]	CONFIRMED	qimg NO-IMAGE [2,50] nodes=277488	confirmed
+N44862	SDS(400,340,240,[2,200])	general1:Q[2,50]	CONFIRMED	qimg NO-IMAGE [2,50] nodes=75448	confirmed
+N44863	SDS(400,340,240,[4,100])	general1:Q[2,50]	CONFIRMED	qimg NO-IMAGE [2,50] nodes=75448	confirmed
+N44979	SDS(400,372,272,[2,2,10,10])	open_p1:dfs1138304 open_p2:dfs698575	UNCLEAR	qimg TIMEOUT Q=[2,2,10,10] nodes=30658560; qimg TIMEOUT Q=[2,2,10,10] nodes=48443392; qimg NO-IMAGE Q=[2,2,2,10] nodes=24801978	confirmed
+N45034	SDS(400,387,162,[5,80])	general1:Q[5,10]	CONFIRMED	qimg NO-IMAGE [5,10] nodes=2624297	confirmed
+N45692	SDS(405,33,2,[3,3,45])	general1:Q[3,9]	CONFIRMED	qimg NO-IMAGE [3,9] nodes=8604	confirmed
+N45694	SDS(405,33,2,[9,45])	general1:Q[3,9]	CONFIRMED	qimg NO-IMAGE [3,9] nodes=8604	confirmed
+N45787	SDS(405,125,1,[3,3,45])	general1:Q[3,9]	CONFIRMED	qimg NO-IMAGE [3,9] nodes=8604	confirmed
+N45788	SDS(405,125,1,[3,135])	general1:Q[3,9]	CONFIRMED	qimg NO-IMAGE [3,9] nodes=8604	confirmed
+N45789	SDS(405,125,1,[9,45])	general1:Q[3,9]	CONFIRMED	qimg NO-IMAGE [3,9] nodes=8604	confirmed
+N45792	SDS(405,132,8,[3,3,45])	general1:Q[3,9]	CONFIRMED	qimg NO-IMAGE [3,9] nodes=8604	confirmed
+N45794	SDS(405,132,8,[9,45])	general1:Q[3,9]	CONFIRMED	qimg NO-IMAGE [3,9] nodes=8604	confirmed
+N46547	SDS(405,388,327,[3,3,45])	general1:Q[3,9]	CONFIRMED	qimg NO-IMAGE [3,9] nodes=8604	confirmed
+N52655	SDS(432,363,2,[2,2,2,54])	general1:Q[2,2,2,6]	UNCLEAR	qimg NO-IMAGE [2,2,2,6] nodes=1067666	confirmed
+N52656	SDS(432,363,2,[2,2,6,18])	general1:Q[2,2,2,6]	UNCLEAR	qimg NO-IMAGE [2,2,2,6] nodes=1067666	confirmed
+N52657	SDS(432,363,2,[2,2,108])	general1:Q[2,2,12]	UNCLEAR	qimg NO-IMAGE [2,2,12] nodes=166613	confirmed
+N52659	SDS(432,363,2,[2,6,36])	general1:Q[3,12]	UNCLEAR	qimg NO-IMAGE [3,12] nodes=214675	confirmed
+N52661	SDS(432,363,2,[3,3,48])	general1:Q[3,12]	UNCLEAR	qimg NO-IMAGE [3,12] nodes=214675	confirmed
+N52662	SDS(432,363,2,[3,6,24])	general1:Q[3,12]	UNCLEAR	qimg NO-IMAGE [3,12] nodes=214675	confirmed
+N52663	SDS(432,363,2,[3,12,12])	general1:Q[3,12]	UNCLEAR	qimg NO-IMAGE [3,12] nodes=214675	confirmed
+N52664	SDS(432,363,2,[3,144])	general1:Q[3,12]	UNCLEAR	qimg NO-IMAGE [3,12] nodes=214675	confirmed
+N52665	SDS(432,363,2,[4,108])	general1:Q[4,12]	UNCLEAR	qimg NO-IMAGE [4,12] nodes=56248	confirmed
+N52666	SDS(432,363,2,[6,6,12])	general3b:Q[3,12]	UNCLEAR	qimg NO-IMAGE [3,12] nodes=214675	confirmed
+N52667	SDS(432,363,2,[6,72])	general1:Q[3,12]	UNCLEAR	qimg NO-IMAGE [3,12] nodes=214675	confirmed
+N52668	SDS(432,363,2,[12,36])	general1:Q[3,12]	UNCLEAR	qimg NO-IMAGE [3,12] nodes=214675	confirmed
+N56157	SDS(448,127,6,[2,2,112])	general1:Q[2,2,14]	UNCLEAR	qimg NO-IMAGE [2,2,14] nodes=28999	confirmed
+N56162	SDS(448,127,6,[8,56])	general1:Q[8,8]	UNCLEAR	qimg NO-IMAGE [8,8] nodes=2000028	confirmed

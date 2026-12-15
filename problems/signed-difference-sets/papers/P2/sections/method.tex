@@ -1,0 +1,154 @@
+\section{The Lean formalization}\label{sec:method}
+
+We state what the proof assistant Lean~4~\cite{lean4} with Mathlib~\cite{mathlib} checks and on what trusted base,
+follow one case through Lean's kernel, and report the size and limits of the formalization.
+
+\subsection{The formal statement and the trusted base}
+
+The statement file of the library has two definitions, all a reader has to compare with
+Definition~\ref{def:sds}:
+
+\VerbatimInput[fontsize=\footnotesize]{build/method-statement.lean}
+
+\noindent Here $G$ is a finite abelian group, written additively, \lean{SignType} has the values $0$, $1$, $-1$,
+and \lean{IsSDS k lam D} says that $D\colon G\to\{0,\pm1\}$ has exactly $k$ nonzero values and
+$\sum_xD(x)D(x+g) = \lambda$ for every $g\neq0$.
+
+A case of the table (Section~\ref{sec:intro-table}) with parameters $(v,k,\lambda)$ and invariant factors
+$m_1\mid\dots\mid m_r$ is the proposition \lean{HasSDS (ZMod m₁ × ⋯ × ZMod mᵣ) k lam}, where \lean{ZMod m} is
+Mathlib's $\mathbb{Z}_m$. The library decides the case when it proves this proposition or its negation by a theorem
+without hypotheses or by one about every row of a list (Section~\ref{sec:method-case}); the case is then settled
+or verified here (Section~\ref{sec:intro}).
+
+A statement counts as formalized only if the library builds with \texttt{lake build --wfail}, which turns every warning
+into an error; no proof contains \lean{sorry} or uses \lean{native\_decide}, which would add Lean's compiler to what
+must be trusted; the library declares no axiom; and \lean{\#print axioms} shows for every theorem only
+\lean{propext}, \lean{Classical.choice} and \lean{Quot.sound}, the three axioms of Lean's logic that Mathlib itself
+uses. The sources at the tag given below contain no \lean{sorry}, no \lean{native\_decide} and
+no axiom declaration, and the last scan of all constants, at the tag \texttt{\axiomScanTag}, found no other axiom
+among \axiomScanConstants{} constants in \axiomScanModules{} modules.
+A reader therefore has to trust Lean's kernel, including its arithmetic on numerals, the two definitions above and
+the Mathlib definitions they use, and that each case's statement names the group and parameters of its table entry
+(Section~\ref{sec:method-keys}); the programs that search and write the case
+files are not trusted.
+
+Section~\ref{sec:conventions} states what is formalized and what is computed.
+
+\subsection{How a case is certified}\label{sec:method-case}
+
+A criterion is proved once, in general. For the cases it settles it becomes a \emph{test}: a decidable
+property of a \emph{row} (the case's number in our copy of the table, its invariant factors, $k$ and $\lambda$) and a
+\emph{certificate}, with a theorem that a row passing the test has no signed difference set. We follow the case
+$(45,37,21)$ in $G = \mathbb{Z}_3\times\mathbb{Z}_{15}$, with $n = 16$ and $s = 31$.
+
+\paragraph{The certificate.}
+The criterion is the theorem \lean{not\_hasSDS\_of\_box}. It has the hypotheses of Corollary~\ref{thm:turyn} and
+Lemma~\ref{prop:box}, with $p^i\equiv-1\pmod{\exp H}$, $i\ge1$, for the self-conjugacy of $p$, and excludes a signed
+difference set if for both signs $s'=\pm s$ and every residue $0\le t_0<q = p^j$ the test \lean{BoxOk} fails: $S_1$
+or $S_2$ is not an integer, or the bound of the lemma fails (the test also checks two elementary conditions:
+$S_2\equiv S_1\pmod 2$, and the least second moment of $N$ integers with sum $S_1$). The
+case file \lean{BoxRows/Part01.lean}, written by a script, holds \certExRows{} rows; our entry, a row and its
+certificate, and the file's two theorems are
+\begin{Verbatim}[fontsize=\small]
+  (⟨290, [3, 15], 37, 21⟩, ⟨2, 2, 1, [3, 3], 31⟩),
+
+theorem part01_kills : ∀ x ∈ part01, x.2.BoxKills x.1 := by decide +kernel
+
+theorem part01_not_hasSDS {x : Row × ScCert} (hx : x ∈ part01)
+    (inst : Fintype (Grp x.1.ms)) : ¬ @HasSDS (Grp x.1.ms) _ inst x.1.k x.1.lam :=
+  ScCert.not_hasSDS_of_boxKills (part01_kills x hx) inst
+\end{Verbatim}
+\noindent The certificate names $p = 2$, $j = 2$, $i = 1$, the quotient $H = \mathbb{Z}_3\times\mathbb{Z}_3$ of order
+$N = 9$, and $s$; so $c = 5$ and $q = 4$.
+
+\paragraph{The check.}
+The tactic \lean{decide +kernel} asks Lean's kernel to evaluate the test \lean{BoxKills} on all \certExRows{} rows;
+the file is checked in \certExSeconds~s. For our row the kernel verifies the hypotheses by arithmetic ($2$ is prime by
+trial division, $3\mid 2^1+1$ and $31^2 = 37+21\cdot44$, among others) and finds that
+\lean{BoxOk} fails for all eight pairs $(s',t_0)$: six fail $q\mid s'-Nt_0$, and two fail the bound of
+Lemma~\ref{prop:box}, as $(31,3)$ with $S_1 = S_2 = 1$, $\ell_- = -2$ and $\ell_+ = 0$, where the bound is $-2$. The
+theorem \lean{ScCert.not\_hasSDS\_of\_boxKills}, proved once for all rows, then supplies the hypotheses of
+\lean{not\_hasSDS\_of\_box}.
+
+\paragraph{The axioms.}
+For the last theorem of the file, Lean answers \lean{\#print axioms} with
+\VerbatimInput[fontsize=\scriptsize]{build/method-axioms.txt}
+\noindent At the entry of our case the theorem reads \lean{¬ HasSDS (ZMod 3 × ZMod 15) 37 21}, since the row's group
+\lean{Grp [3, 15]} unfolds by definition to \lean{ZMod 3 × ZMod 15}, a step Lean checks in the file
+\texttt{papers/P2/data/method/example.lean}.
+
+Signed difference sets are checked in the same way, as tables of signs on which the kernel evaluates \lean{IsSDS};
+for criteria that need a search, the certificate is the search tree, cut into parts that the kernel checks one by
+one (Appendix~\ref{app:searches}).
+
+\subsection{The size of the formalization and errors detected by the check}\label{sec:method-size}
+
+At the tag below the library has \leanFiles{} Lean files (\leanMB~MB). The build checks
+the \leanRootFiles{} files its root imports, with \leanRootLines{} lines and \leanRootTheorems{} theorems:
+\leanTheoryFiles{} files of definitions and general theorems and \leanCaseFiles{} case files, most of them generated.
+Nothing in this paper rests on the other \leanOutsideFiles{} files. The \keyCases{} cases with a Lean theorem cite
+\keyTheorems{} distinct theorems. The last logged builds of \buildTimedModules{} of the modules took \buildHours{}
+hours of single-process time on one desktop machine, a lower bound for the whole; the largest peak memory measured for
+one module is \buildPeakGB~GB.
+
+A wrong output of a generator cannot become a false theorem: its file does not compile; a theorem about the wrong
+case is caught by the check of Section~\ref{sec:method-keys}. Lean rejected generated files twice: for some cases of
+Theorem~\ref{thm:halving} a generator cited an orbit search by its number of leaves without the search, and for
+Proposition~\ref{prop:join8}(a) one took a multiplier that does not meet the hypothesis of
+Corollary~\ref{thm:contracted}; the cases concerned are not settled here.
+
+\subsection{Matching statements to table entries}\label{sec:method-keys}
+
+One step is outside Lean: a true theorem could speak of the wrong group or parameters. A script
+(\texttt{keycheck.py}) therefore compares, for each case with a Lean theorem, the key of the case in our copy of the
+table, such as \texttt{SDS(45,37,21,[3,15])}, with the theorem's statement in the Lean source: the factors of the
+group in order, $k$, $\lambda$, and the negation against the recorded answer, or, for a list, the row with the case's
+number. It also checks that $v = m_1\cdots m_r$, that each factor divides the next, that the statement has no further
+hypotheses and that the root imports the theorem's file; it finds \keyMismatches{} mismatches. As a control, it
+rejects every case after $k$ or $\lambda$ is changed by one or the answer is reversed, and every case in a non-cyclic
+group after the group is replaced by the cyclic one. Reading the source text, not Lean's terms, it checks our
+transcription and is not a proof.
+
+\subsection{Limitations}
+
+The statements with a dagger are not formalized: Results~\ref{res:ajmp}
+and~\ref{rem:leungschmidtAB}, Proposition~\ref{rem:c7c49}, Corollary~\ref{rem:nl}, and
+Propositions~\ref{prop:lehmer} and~\ref{prop:amnoncyclic}. None of them settles a case:
+the cases with $n = 196$ in $\mathbb{Z}_7\times\mathbb{Z}_{49}$ that Proposition~\ref{rem:c7c49} excludes, and those
+that Proposition~\ref{prop:amnoncyclic} would exclude, are not settled here; nor is $(198,150,50)$ in
+$\mathbb{Z}_3\times\mathbb{Z}_{66}$, which Theorem~\ref{thm:johnsonA} decides only together with an orbit search that is
+not formalized (for $(341,21,1)$ in $\mathbb{Z}_{341}$ the search is formalized, and the case is settled here). The
+cases labelled E or E$'$ have no Lean certificate, and Baumert's method
+(Appendix~\ref{app:searches}) is a Lean theorem only for cyclic groups.
+For \openLeanOutside{} cases not settled here the repository has a Lean file that the library root does
+not import (not built, or not compiling); they are not settled here.
+For \openClaimLeanCompiled{} cases not settled here another source has a formal proof, and we compiled it in
+its author's environment. For Johnson's proofs~\cite{johnson-sds} we derived our statement from his in Lean; for
+those of 4ndrxxs~\cite{4ndrxxs} the last step to our definition was checked by reading. These cases count as neither
+settled nor verified here. We have not run the scripts of other sources.
+
+\subsection{Code and data availability}\label{sec:availability}
+
+Everything behind this paper is in the repository~\repo{} at the tag \texttt{\baselineTag}, folder
+\texttt{problems/signed-difference-sets}: the library (\texttt{lean}); the programs that search and write the case
+files (\texttt{solver}); the sets (\texttt{objects}); our copy of the table with the Lean theorem of each case we settle (\texttt{instances.csv});
+the data for every case and the scripts behind every number of this paper (\texttt{papers/P2}; the axiom scan and the script of
+Section~\ref{sec:method-keys} in its folder \texttt{data/method}); and the recorded computations behind the computed
+claims (\texttt{experiments}; \texttt{papers/P2/data/open/e-audit.tsv} names the output that shows each search
+labelled E or E$'$ complete). The computations of Section~\ref{sec:beyond} are the experiments \texttt{E20} and
+\texttt{E21} (the other tables), \texttt{E23} with \texttt{papers/P2/census.py} (the parameters $(4606,3070,2046)$) and
+\texttt{E36} (the divisible design graphs), and those of Problem~\ref{prob:lander} the reviews \texttt{R135} and
+\texttt{R136} (folder \texttt{reviews}). \texttt{papers/P2/zenodo/our-records.tsv} gives, for each case we settle, the date and commit
+of the first pushed state of the repository that names its answer. The Lean library and the sets are archived at
+Zenodo, \zenodoDOI. Lean~\leanVersion{}
+and Mathlib~\mathlibRev{} are pinned there, and from the repository root
+\begin{Verbatim}[fontsize=\small]
+lake exe cache get
+lake build --wfail SignedDifferenceSets
+\end{Verbatim}
+\noindent fetches the compiled Mathlib and checks every formalized statement and every case settled or verified here
+(about \buildHours{} hours of single-process time and up to \buildPeakGB~GB of memory for one module,
+Section~\ref{sec:method-size}).
+\lean{\#print axioms} gives the axioms of any theorem;
+Appendix~\ref{app:lean} gives the Lean name of every formalized statement, and \texttt{papers/P2/data/cases.tsv}
+that of every case with a Lean theorem, including the \sieveElsewhere{} cases we verify.

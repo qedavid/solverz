@@ -1,0 +1,9 @@
+O100 [1,2] q=3 P=0 yok=true nodes=2 gserr=0.0e0 FOUND same=true | ctrl pinned=False
+O101 [1,2] q=3 P=0 yok=true nodes=2 gserr=0.0e0 FOUND same=true | ctrl pinned=False
+O104 [1,2] q=3 P=0 yok=true nodes=2 gserr=0.0e0 FOUND same=true | ctrl pinned=False
+O104 [1,4] q=3 P=0 yok=true nodes=25 gserr=0.0e0 FOUND same=false | ctrl pinned=False
+O104 [1,8] q=3 P=1 yok=true nodes=26065 gserr=0.0e0 FOUND same=false | ctrl pinned=False
+O105 [1,1,1,1,3] q=7 P=1 yok=true nodes=22 gserr=9.6e-19 FOUND same=false | ctrl pinned=False
+O105 [1,1,1,3,1] q=7 P=1 yok=true nodes=22 gserr=9.6e-19 FOUND same=true | ctrl pinned=False
+O105 [1,1,1,3,3] q=7 P=4 yok=true nodes=50000001 gserr=1.3e-16 CUT | ctrl pinned=False
+O105 [1,1,3,1,1] q=7 P=1 yok=true nodes=22 gserr=9.6e-19 FOUND same=false | ctrl pinned=False

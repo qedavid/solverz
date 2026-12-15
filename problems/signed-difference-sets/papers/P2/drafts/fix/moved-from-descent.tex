@@ -1,0 +1,28 @@
+% Cut from sections/descent.tex when Results 6.7, 6.9 and Remark 6.8 moved to Section 2.4 (St3). Not built.
+% The count sentences (rows settled) are in Table tab:reach; the Lean names in the index.
+
+\begin{result}[McFarland~{\cite[Thm.~9.1]{mcfarland-thesis}}; stated for {$\mathbb{Z}[G]$} in {\cite[Thm.~5.1]{gordon}}, {\cite[Result~3.2]{tan}}]\label{thm:mcfarland} % C9, C15
+Let $D$ be a signed difference set on $G$ with $n\neq0$ and $\gcd(v,n)=1$. Then some translate of $D$ is fixed by every
+integer $t$ prime to $v$ with $t\equiv p^{f_p}\pmod{\exp G}$ for every prime $p\mid n$.
+\end{result}
+
+\begin{remark}[proved in~{\cite[Thm.~9.1]{mcfarland-thesis}}; see {\cite[Thm.~5.10]{lander}}]\label{rem:mcfarland}
+McFarland's theorem holds for every $D\in\mathbb{Z}[G]$ with $DD^{(-1)}\equiv n\pmod G$ and $\gcd(v,n)=1$: each such $t$ is a
+multiplier. One translate is fixed by all of them at once because $\gcd(s,v)=1$, which follows from $s^2 = n+\mu v$: it is
+the translate with $\sum_x D(x)\,x = 0$ (Lander~\cite[Thm.~5.10]{lander}; cf.\ McFarland and Rice~\cite{mcfarland-rice}).
+This integer form, with the common translate, is also a Lean theorem (\lean{exists\_translate\_fixed\_of\_autocorr'}).
+\end{remark}
+
+With an exhaustion over the orbits of these multipliers (Section~\ref{sec:method}), the result settles
+$\zrows{Z15}+\zrows{Z27}+\zrows{Z108}$ cases. The same holds for the coset sums on a quotient.
+
+\begin{result}[the contracted multiplier theorem; Lander~{\cite[Thm.~5.6]{lander}}; for weighing matrices {\cite[Thm.~4.1]{agz}}]\label{thm:contracted} % C10, C16
+Let $a$ be the contraction of a signed difference set to a quotient $H$ with $n\neq0$ and $\gcd(|H|,n)=1$. Then some
+translate of $a$ is fixed by every integer $t$ prime to $|H|$ with $t\equiv p^{f_p}\pmod{\exp H}$ for every prime
+$p\mid n$.
+\end{result}
+
+This is the integer form of Result~\ref{thm:mcfarland} (Remark~\ref{rem:mcfarland}) applied to the coset sums, whose
+autocorrelation is $n[g=0]+\lambda c$ by Result~\ref{lem:contraction}
+(\lean{IsSDS.exists\_translate\_fixed\_contract'}). With a search over the coset sums that the multipliers fix
+(Section~\ref{sec:method}), it settles $\zrows{Z28}+\zrows{Z51}$ cases. 

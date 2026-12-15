@@ -1,0 +1,28 @@
+'SignedDifferenceSets.Transfer.card_sq_mul_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.Transfer.isSDS_comp_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.Transfer.hasSDS_of_quotientEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.Transfer.hasSDS_of_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.Transfer.Tests.hasSDS_klein' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.Transfer.Tests.crossConst_cw44' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.Transfer.Tests.not_crossConst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.General.ma_dvd_lam_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.IsSDS.dvd_lam_mul_of_ma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.IndexQ.not_hasSDS_of_forcedRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.IndexQ.not_hasSDS_of_forcedSignRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SignedDifferenceSets.IndexQ.not_hasSDS_of_forcedRow : ∀ {ms : List ℕ} {k : ℕ} {lam : ℤ} {ts : List ℕ} {p : ℕ},
+  SignedDifferenceSets.IndexQ.ForcedRow ms k lam ts p →
+    ∀ (inst : Fintype (SignedDifferenceSets.Grp ms)), ¬SignedDifferenceSets.HasSDS (SignedDifferenceSets.Grp ms) k lam
+@SignedDifferenceSets.IndexQ.not_hasSDS_of_forcedSignRow : ∀ {ms : List ℕ} {k : ℕ} {lam : ℤ} {ts : List ℕ} {p s : ℕ},
+  SignedDifferenceSets.IndexQ.ForcedSignRow ms k lam ts p s →
+    ∀ (inst : Fintype (SignedDifferenceSets.Grp ms)), ¬SignedDifferenceSets.HasSDS (SignedDifferenceSets.Grp ms) k lam
+@SignedDifferenceSets.Transfer.hasSDS_of_flat : ∀ {G : Type u_1} {H : Type u_2} [inst : AddCommGroup G]
+  [inst_1 : Fintype G] [inst_2 : AddCommGroup H] [inst_3 : Fintype H] {N : AddSubgroup G}
+  [inst_4 : DecidablePred fun x => x ∈ N] {k : ℕ} {lam : ℤ} {D : G → SignType},
+  SignedDifferenceSets.IsSDS k lam D →
+    SignedDifferenceSets.Transfer.CrossConst N D →
+      ∀ (N' : AddSubgroup H) (φ : ↥N ≃+ ↥N'),
+        Fintype.card G = Fintype.card H →
+          ∀ (x₀ : G) (b : ℤ),
+            (∀ (x : G), x - x₀ ∉ N → SignedDifferenceSets.Transfer.cosetSum N D x = b) →
+              SignedDifferenceSets.HasSDS H k lam
+exit=0

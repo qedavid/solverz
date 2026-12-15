@@ -1,0 +1,6 @@
+156786 sieve rules from primes <= 1000000
+(a) 156786 rules checked, unsound: 0
+(b) mode plus, s = 0 mod 4, s <= 100000: hits [484, 13504]
+(b) mode minus, s = 0 mod 4, s <= 100000: hits [164, 27908]
+(b) mode both, s = 0 mod 4, s <= 100000: hits []
+(c) mode both, s in [137434153472, 137438953456] step 16: hits [] (2s)

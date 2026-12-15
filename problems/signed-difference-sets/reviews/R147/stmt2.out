@@ -1,0 +1,86 @@
+===== JohnsonA.IsSDS.exists_fixed_of_johnsonM
+lean/SignedDifferenceSets/JohnsonA.lean:893
+translate of `D` is fixed by `x ↦ t x`. -/
+theorem IsSDS.exists_fixed_of_johnsonM (hD : IsSDS k lam D) {t : ℕ}
+    (htv : Nat.Coprime t (Fintype.card G))
+    (hM : beta (Fintype.card G) k lam (∑ x, (D x : ℤ)) <
+      johnsonM (Fintype.card G) (AddMonoid.exponent G) ((k : ℤ) - lam).toNat t) :
+    (∃ g : G, (∃ x₀ : G, g = t • x₀ - x₀) ∧ ∀ x, D x = D (t • x - g)) ∧
+      ∃ c : G, ∀ x, D (t • x + c) = D (x + c) := by
+===== JohnsonA.neg_beta_le
+lean/SignedDifferenceSets/JohnsonA.lean:58
+gives the bound `2|s| − v` of `G − D`. -/
+theorem neg_beta_le (D : G → SignType) {k : ℕ} {lam : ℤ}
+    (hk : ∑ x, |(D x : ℤ)| = k) {σ : G → G} (hσ : Function.Bijective σ) :
+    -beta (Fintype.card G) k lam (∑ x, (D x : ℤ)) ≤ ∑ x, (D x : ℤ) * D (σ x) - lam := by
+===== JohnsonA.johnsonM_dvd_W
+lean/SignedDifferenceSets/JohnsonA.lean:873
+/-- The divisibility step of Gordon and Schmidt: `M_t` divides every coefficient of
+`a^(t) a^(−1) − μ G`. -/
+theorem johnsonM_dvd_W {a : G → ℤ} {n : ℕ} {μ : ℤ}
+    (ha : ∀ g, ∑ h, a h * a (h + g) = (if g = 0 then (n : ℤ) else 0) + μ) (hn : n ≠ 0) {t : ℕ}
+    (htv : Nat.Coprime t (Fintype.card G)) (g : G) :
+    (johnsonM (Fintype.card G) (AddMonoid.exponent G) n t : ℤ) ∣
+      ∑ x, a x * a (t • x - g) - μ := by
+===== IndexQ.two_mul_le_forced
+lean/SignedDifferenceSets/IndexQ.lean:49
+/-- The forced-zero bound: `2 n ≤ 4 · #{x : t x ≠ x + p₀ for every t ∈ T}`. -/
+theorem two_mul_le_forced [DecidableEq G] (hD : IsSDS k lam D) {p : G} (hp : p ≠ 0)
+    (ts : List ℕ) (hfix : ∀ t ∈ ts, ∀ x, D (t • x) = D x) :
+    2 * ((k : ℤ) - lam) ≤
+      4 * ((Finset.univ.filter fun x : G => ∀ t ∈ ts, t • x ≠ x + p).card : ℤ) := by
+===== IndexQ.two_mul_le_forced_minus
+lean/SignedDifferenceSets/IndexQSign.lean:32
+/-- The signed forced-zero bound: `2 n ≤ #{x free} + 3 (k − ∑ D)`. -/
+theorem two_mul_le_forced_minus [DecidableEq G] (hD : IsSDS k lam D) {p : G} (hp : p ≠ 0)
+    (ts : List ℕ) (hfix : ∀ t ∈ ts, ∀ x, D (t • x) = D x) :
+    2 * ((k : ℤ) - lam) ≤
+      ((Finset.univ.filter fun x : G => ∀ t ∈ ts, t • x ≠ x + p).card : ℤ) +
+        3 * ((k : ℤ) - ∑ x, (D x : ℤ)) := by
+===== IsSDS.totient_mul_le
+lean/SignedDifferenceSets/UnramifiedDescent.lean:200
+`φ(m) n ≤ m F c²`. -/
+theorem IsSDS.totient_mul_le {G : Type*} [AddCommGroup G] [Fintype G] {k : ℕ}
+    {lam : ℤ} {D : G → SignType} (hD : IsSDS k lam D) {m c F d : ℕ} [NeZero m] (hm : 1 < m)
+    (φ : G →+ ZMod m) (hφ : Function.Surjective φ) (hcard : Fintype.card G = c * m)
+    (hn0 : (k : ℤ) - lam ≠ 0) (hcop : IsCoprime (m : ℤ) ((k : ℤ) - lam)) (hFd : F * d = m)
+    (hmul : ∀ u < d, Nat.Coprime (1 + F * u) m ∧ ∀ p : ℕ, p.Prime → (p : ℤ) ∣ (k : ℤ) - lam →
+      ∃ e : ℕ, (1 + F * u) % m = p ^ e % m) :
+    (Nat.totient m : ℤ) * ((k : ℤ) - lam) ≤ m * F * c ^ 2 := by
+===== SelfConjValue.exists_prim_eq_ram
+lean/SignedDifferenceSets/SelfConjValue.lean:54
+/-- The self-conjugate value lemma: `prim f d = ε m · ram d i`. -/
+theorem exists_prim_eq_ram (hd : 1 < d) {f : ZMod d → ℤ} {m : ℕ} {μ : ℤ} (hm : m ≠ 0)
+    (hf : ∀ g, ∑ h, f h * f (h + g) = (if g = 0 then ((m * m : ℕ) : ℤ) else 0) + μ)
+    (hq : ∀ q : ℕ, q.Prime → q ∣ m * m →
+      ∃ a e : ℕ, q ^ a ∣ d ∧ d - 1 ≡ q ^ e [MOD d / q ^ a]) :
+    ∃ ε : ℤ, (ε = 1 ∨ ε = -1) ∧ ∃ i : ZMod d, ∀ z, prim f d z = ε * m * ram d i z := by
+===== ImageSearch.exists_tv_eq
+lean/SignedDifferenceSets/ImageSearch.lean:837
+/-- The value lemma for a class: `tv c Y = ε m c_d(ψ · − i)`. -/
+theorem exists_tv_eq {D : G → SignType} (hD : IsSDS k lam D) (π : G →+ Q)
+    (hπ : Function.Surjective π) {m : ℕ} (hm : ((m * m : ℕ) : ℤ) = k - lam) (hm0 : m ≠ 0)
+    {c : Cls} [NeZero c.d] (hc1 : 1 < c.d)
+    (hh : HomOK (Indexed.size Q) c.d (Indexed.addIdx Q) c.tab = true)
+    (hone : c.one < Indexed.size Q) (h1 : c.tab.getD c.one 0 = 1) (hct : c.ct = cTab c.d)
+    (hdec : CyclicSearch.DecompTD (m * m) c.d (c.d - 1)) :
+    ∃ ε : ℤ, (ε = 1 ∨ ε = -1) ∧ ∃ i : ZMod c.d, ∀ x,
+      tvF c (contract π D) x = ε * m * ram c.d i (psiHom c.d c.tab hh x) := by
+===== exists_translate_fixed_of_autocorr'
+lean/SignedDifferenceSets/MultiplierWitt.lean:462
+/-- C9 with a fixed translate (integer vectors): one translate `x ↦ a (x + c)` is fixed by
+every multiplier `t` of `exists_multiplier_of_autocorr'` at once. -/
+theorem exists_translate_fixed_of_autocorr' {a : G → ℤ} {n μ : ℤ}
+    (ha : ∀ g, ∑ h, a h * a (h + g) = (if g = 0 then n else 0) + μ)
+    (hn0 : n ≠ 0) (hcop : IsCoprime (Fintype.card G : ℤ) n) :
+    ∃ c : G, ∀ t : ℕ, Nat.Coprime t (Fintype.card G) →
+      (∀ p : ℕ, p.Prime → (p : ℤ) ∣ n → ∃ f : ℕ, ∀ x : G, t • x = p ^ f • x) →
+        ∀ x, a (t • x + c) = a (x + c) := by
+===== IsSDS.translate
+lean/SignedDifferenceSets/Symmetry.lean:18
+/-- C2: a translate of an SDS is an SDS with the same parameters. -/
+theorem IsSDS.translate (h : IsSDS k lam D) (t : G) : IsSDS k lam (fun x => D (x + t)) := by
+===== IsSDS.neg
+lean/SignedDifferenceSets/Symmetry.lean:28
+/-- C2: the negation of an SDS is an SDS with the same parameters. -/
+theorem IsSDS.neg (h : IsSDS k lam D) : IsSDS k lam (fun x => -D x) := by

@@ -1,0 +1,21 @@
+row N60164: v=461 k=185 lam=4 n=181 t=14 q=181 r=21
+  arithmetic ok=True; s^2 = n + lam v = 2025 square=True
+  labels ok=True; classes are the t-orbits=True; orbit sizes=[1, 23]
+  pairs=10, every pairOK and negRow ok=True; ps chain ok=True
+  parts=8 slices=64 leaves checked=1024 closed=1024 fails=[] ranks over Q (sample)=[20]
+  join: 63 concl_cons steps; top j = (181, 21, 0, []); final theorem ('n60164_not_hasSDS', '461', '185', '4'); fails=[]
+  instances.csv: SDS(461,185,4,[461]) status=open; statement matches the key=True
+row N49202: v=419 k=229 lam=30 n=199 t=7 q=199 r=23
+  arithmetic ok=True; s^2 = n + lam v = 12769 square=True
+  labels ok=True; classes are the t-orbits=True; orbit sizes=[1, 19]
+  pairs=11, every pairOK and negRow ok=True; ps chain ok=True
+  parts=16 slices=128 leaves checked=2048 closed=2048 fails=[] ranks over Q (sample)=[22]
+  join: 127 concl_cons steps; top j = (199, 23, 0, []); final theorem ('n49202_not_hasSDS', '419', '229', '30'); fails=[]
+  instances.csv: SDS(419,229,30,[419]) status=open; statement matches the key=True
+row N26085: v=313 k=105 lam=2 n=103 t=27 q=103 r=25
+  arithmetic ok=True; s^2 = n + lam v = 729 square=True
+  labels ok=True; classes are the t-orbits=True; orbit sizes=[1, 13]
+  pairs=12, every pairOK and negRow ok=True; ps chain ok=True
+  parts=32 slices=256 leaves checked=4096 closed=4096 fails=[] ranks over Q (sample)=[24]
+  join: 255 concl_cons steps; top j = (103, 25, 0, []); final theorem ('n26085_not_hasSDS', '313', '105', '2'); fails=[]
+  instances.csv: SDS(313,105,2,[313]) status=open; statement matches the key=True

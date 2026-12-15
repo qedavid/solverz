@@ -1,0 +1,530 @@
+object	v	k	lam	n	group	valid	plus	minus	s	kind	support	plus_part	units	M_size	M_plus_size	M_minus_t	minus1_mult	M_gens	fixed_translates_M+	gcd_v_n	mcf_size	mcf_ok	primes_n_coprime_v	primes_mult	primes_not_mult	p_gt_abs_lam_not_mult
+O1	7	3	1	2	C7	1	3	0	3	ordinary DS	other	DS(3;[1],[1])	6	3	3	-	0	2	1	1	3	True	2	2	-	-
+O2	7	4	0	4	C7	1	3	1	2	weighing (lam=0)	other	DS(3;[1],[1])	6	3	3	-	0	2	1	1	3	True	2	2	-	-
+O3	4	4	0	4	C4	1	3	1	2	weighing (lam=0)	full	DS(3;[2],[])	2	2	2	-	1	3	2	4	0		-	-	-	-
+O4	5	4	-1	5	C5	1	2	2	0	signed	G - coset of H (|H|=1)	-	4	4	2	2,3	1	4	1	5	0		-	-	-	-
+O5	9	8	-1	9	C3xC3	1	4	4	0	signed	G - coset of H (|H|=1)	-	2	2	2	-	1	2	1	9	0		-	-	-	-
+O6	25	12	1	11	C5xC5	1	9	3	6	signed	other	-	4	1	1	-	0	-	25	1	1	True	11	11	-	-
+O7	27	10	1	9	C3xC3xC3	1	8	2	6	signed	other	-	2	1	1	-	0	-	27	9	0		-	-	-	-
+O8	27	10	1	9	C3xC9	1	8	2	6	signed	other	-	6	1	1	-	0	-	27	9	0		-	-	-	-
+O9	27	14	5	9	C3xC3xC3	1	13	1	12	signed	other	-	2	1	1	-	0	-	27	9	0		-	-	-	-
+O10	27	14	5	9	C3xC9	1	13	1	12	signed	other	-	6	1	1	-	0	-	27	9	0		-	-	-	-
+O11	27	17	8	9	C3xC3xC3	1	16	1	15	signed	other	-	2	1	1	-	0	-	27	9	0		-	-	-	-
+O12	361	316	141	175	C19xC19	1	271	45	226	signed	other	-	18	9	9	-	0	4	1	1	3	True	5,7	5,7	-	-
+O13	32	20	4	16	C2xC16	1	16	4	12	signed	union of cosets	-	8	1	1	-	0	-	32	16	0		-	-	-	-
+O14	32	20	4	16	C2xC2xC2xC2xC2	1	16	4	12	signed	union of cosets	-	1	1	1	-	trivial	-	32	16	0		-	-	-	-
+O15	32	20	4	16	C2xC2xC2xC4	1	16	4	12	signed	other	-	2	1	1	-	0	-	32	16	0		-	-	-	-
+O16	32	20	4	16	C2xC2xC8	1	16	4	12	signed	other	-	4	1	1	-	0	-	32	16	0		-	-	-	-
+O17	32	20	4	16	C2xC4xC4	1	16	4	12	signed	other	-	2	1	1	-	0	-	32	16	0		-	-	-	-
+O18	32	20	4	16	C4xC8	1	16	4	12	signed	other	-	4	1	1	-	0	-	32	16	0		-	-	-	-
+O19	32	28	12	16	C2xC4xC4	1	24	4	20	signed	G - coset of H (|H|=4)	-	2	1	1	-	0	-	32	16	0		-	-	-	-
+O20	32	28	12	16	C4xC8	1	24	4	20	signed	G - coset of H (|H|=4)	-	4	2	2	-	0	5	16	16	0		-	-	-	-
+O21	36	11	2	9	C3xC12	1	10	1	9	signed	other	-	4	1	1	-	0	-	36	9	0		-	-	-	-
+O22	36	11	2	9	C6xC6	1	10	1	9	signed	other	-	2	2	2	-	1	5	4	9	0		-	-	-	-
+O23	45	37	1	36	C3xC15	1	23	14	9	signed	other	-	8	4	4	-	0	2	1	9	0		2	2	-	-
+O24	49	33	1	32	C7xC7	1	21	12	9	signed	other	-	6	3	3	-	0	2	1	1	3	True	2	2	-	-
+O25	63	47	11	36	C3xC21	1	37	10	27	signed	other	-	12	6	6	-	0	2	1	9	0		2	2	-	-
+O26	64	22	6	16	C2xC2xC4xC4	1	21	1	20	signed	other	PDS(21;[8],[6])	2	2	2	-	1	3	16	16	0		-	-	-	-
+O27	64	22	6	16	C8xC8	1	21	1	20	signed	other	PDS(21;[8],[6])	4	4	4	-	1	3,5	4	16	0		-	-	-	-
+O28	64	46	30	16	C2xC2xC2xC2xC2xC2	1	45	1	44	signed	other	PDS(45;[32],[30])	1	1	1	-	trivial	-	64	16	0		-	-	-	-
+O29	64	46	30	16	C2xC2xC4xC4	1	45	1	44	signed	other	PDS(45;[32],[30])	2	2	2	-	1	3	16	16	0		-	-	-	-
+O30	64	46	30	16	C8xC8	1	45	1	44	signed	other	PDS(45;[32],[30])	4	4	4	-	1	3,5	4	16	0		-	-	-	-
+O31	256	106	42	64	C16xC16	1	105	1	104	signed	other	PDS(105;[44],[42])	8	8	8	-	1	3,5	4	64	0		-	-	-	-
+O32	256	154	90	64	C2xC2xC2xC2xC2xC2xC2xC2	1	153	1	152	signed	other	PDS(153;[92],[90])	1	1	1	-	trivial	-	256	64	0		-	-	-	-
+O33	4096	2146	1122	1024	C2xC2xC2xC2xC2xC2xC2xC2xC2xC2xC2xC2	1	2145	1	2144	signed	other	PDS(2145;[1124],[1122])	1	1	1	-	trivial	-	4096	1024	0		-	-	-	-
+O34	79	61	38	23	C79	1	58	3	55	signed	other	-	78	3	3	-	0	23	1	1	3	True	23	23	-	-
+O35	127	109	90	19	C127	1	108	1	107	signed	other	-	126	3	3	-	0	19	1	1	3	True	19	19	-	-
+O36	217	193	168	25	C217	1	192	1	191	signed	other	-	180	6	6	-	0	5	1	1	6	True	5	5	-	-
+O37	222	69	20	49	C222	1	68	1	67	signed	other	-	72	18	18	-	0	7,47	2	1	9	True	7	7	-	-
+O38	455	71	7	64	C455	1	64	7	57	signed	other	-	288	12	12	-	0	2	1	1	12	True	2	2	-	-
+O39	300	55	6	49	C300	1	49	6	43	signed	other	-	80	4	4	-	0	7	6	1	4	True	7	7	-	-
+O40	125	28	3	25	C5xC25	1	24	4	20	signed	other	-	20	1	1	-	0	-	125	25	0		-	-	-	-
+O41	343	54	5	49	C7xC7xC7	1	48	6	42	signed	other	-	6	1	1	-	0	-	343	49	0		-	-	-	-
+O42	343	54	5	49	C7xC49	1	48	6	42	signed	other	-	42	1	1	-	0	-	343	49	0		-	-	-	-
+O43	125	97	72	25	C5xC5xC5	1	96	1	95	signed	other	-	4	1	1	-	0	-	125	25	0		-	-	-	-
+O44	125	97	72	25	C5xC25	1	96	1	95	signed	other	-	20	1	1	-	0	-	125	25	0		-	-	-	-
+O45	343	289	240	49	C7xC7xC7	1	288	1	287	signed	other	-	6	1	1	-	0	-	343	49	0		-	-	-	-
+O46	343	289	240	49	C7xC49	1	288	1	287	signed	other	-	42	1	1	-	0	-	343	49	0		-	-	-	-
+O47	64	18	2	16	C2xC2xC2xC2xC2xC2	1	15	3	12	signed	other	-	1	1	1	-	trivial	-	64	16	0		-	-	-	-
+O48	64	18	2	16	C2xC2xC2xC2xC4	1	15	3	12	signed	other	-	2	1	1	-	0	-	64	16	0		-	-	-	-
+O49	64	18	2	16	C2xC2xC2xC8	1	15	3	12	signed	other	-	4	1	1	-	0	-	64	16	0		-	-	-	-
+O50	64	18	2	16	C2xC2xC4xC4	1	15	3	12	signed	other	-	2	1	1	-	0	-	64	16	0		-	-	-	-
+O51	64	18	2	16	C2xC4xC8	1	15	3	12	signed	other	-	4	1	1	-	0	-	64	16	0		-	-	-	-
+O52	64	18	2	16	C4xC4xC4	1	15	3	12	signed	other	-	2	1	1	-	0	-	64	16	0		-	-	-	-
+O53	64	46	30	16	C2xC2xC2xC2xC4	1	45	1	44	signed	other	-	2	1	1	-	0	-	64	16	0		-	-	-	-
+O54	64	46	30	16	C2xC2xC2xC8	1	45	1	44	signed	other	-	4	1	1	-	0	-	64	16	0		-	-	-	-
+O55	64	46	30	16	C2xC4xC8	1	45	1	44	signed	other	-	4	1	1	-	0	-	64	16	0		-	-	-	-
+O56	64	46	30	16	C4xC4xC4	1	45	1	44	signed	other	-	2	1	1	-	0	-	64	16	0		-	-	-	-
+O57	312	300	200	100	C312	1	275	25	250	signed	G - coset of H (|H|=12)	-	96	4	4	-	0	5	4	4	0		5	5	-	-
+O58	410	329	248	81	C410	1	324	5	319	signed	other	-	160	8	8	-	0	3	2	1	8	True	3	3	-	-
+O59	78	53	28	25	C78	1	50	3	47	signed	other	-	24	4	4	-	0	5	2	1	4	True	5	5	-	-
+O60	200	151	102	49	C200	1	147	4	143	signed	other	-	80	4	4	-	0	7	2	1	4	True	7	7	-	-
+O61	42	18	2	16	C42	1	4	14	-10	signed	union of cosets	-	12	6	6	-	0	11	2	2	0		-	-	-	-
+O62	75	26	1	25	C5xC15	1	18	8	10	signed	other	-	8	4	4	-	0	4,7	3	25	0		-	-	-	-
+O63	217	112	12	100	C217	1	82	30	52	signed	union of cosets	-	180	30	30	-	0	5,8	1	1	1	True	2,5	5	2	-
+O64	243	121	40	81	C3xC3xC3xC3xC3	1	110	11	99	signed	other	-	2	1	1	-	0	-	243	81	0		-	-	-	-
+O65	243	177	96	81	C3xC3xC3xC3xC3	1	12	165	-153	signed	other	-	2	1	1	-	0	-	243	81	0		-	-	-	-
+O66	343	199	3	196	C7xC7xC7	1	82	117	-35	signed	other	-	6	3	3	-	0	2	1	49	0		2	2	-	-
+O67	343	247	51	196	C7xC7xC7	1	190	57	133	signed	other	-	6	1	1	-	0	-	343	49	0		2	-	2	-
+O68	182	101	20	81	C182	1	81	20	61	signed	other	-	72	6	6	-	0	3	2	1	6	True	3	3	-	-
+O69	51	19	3	16	C51	1	3	16	-13	signed	other	-	32	8	8	-	0	2	1	1	8	True	2	2	-	-
+O70	111	66	17	49	C111	1	55	11	44	signed	other	-	72	18	18	-	0	7,26	1	1	9	True	7	7	-	-
+O71	211	106	51	55	C211	1	1	105	-104	signed	other	DS(105;[52],[52])	210	105	105	-	0	4	1	1	35	True	5,11	5,11	-	-
+O72	251	126	61	65	C251	1	1	125	-124	signed	other	DS(125;[62],[62])	250	125	125	-	0	3	1	1	25	True	5,13	5,13	-	-
+O73	271	136	66	70	C271	1	1	135	-134	signed	other	DS(135;[67],[67])	270	135	135	-	0	2	1	1	27	True	2,5,7	2,5,7	-	-
+O74	419	210	103	107	C419	1	1	209	-208	signed	other	DS(209;[104],[104])	418	209	209	-	0	3	1	1	19	True	107	107	-	-
+O75	223	112	54	58	C223	1	111	1	110	signed	other	DS(111;[55],[55])	222	111	111	-	0	2,9	1	1	37	True	2,29	2,29	-	-
+O76	239	120	58	62	C239	1	119	1	118	signed	other	DS(119;[59],[59])	238	119	119	-	0	2	1	1	119	True	2,31	2,31	-	-
+O77	263	132	64	68	C263	1	131	1	130	signed	other	DS(131;[65],[65])	262	131	131	-	0	2	1	1	131	True	2,17	2,17	-	-
+O78	421	316	25	291	C421	1	210	106	104	signed	other	PDS(210;[104],[105])	420	105	105	-	0	3	1	1	105	True	3,97	3,97	-	-
+O79	54	38	2	36	C3xC3xC6	1	25	13	12	signed	union of cosets	-	2	1	1	-	0	-	54	18	0		-	-	-	-
+O80	54	46	10	36	C3xC3xC6	1	11	35	-24	signed	union of cosets	-	2	1	1	-	0	-	54	18	0		-	-	-	-
+O81	128	68	4	64	C2xC2xC2xC2xC2xC2xC2	1	46	22	24	signed	union of cosets	-	1	1	1	-	trivial	-	128	64	0		-	-	-	-
+O82	72	40	4	36	C3xC24	1	29	11	18	signed	union of cosets	-	8	1	1	-	0	-	72	36	0		-	-	-	-
+O83	72	40	4	36	C6xC12	1	29	11	18	signed	union of cosets	-	4	1	1	-	0	-	72	36	0		-	-	-	-
+O84	72	40	4	36	C2xC6xC6	1	29	11	18	signed	union of cosets	-	2	1	1	-	0	-	72	36	0		-	-	-	-
+O85	167	84	40	44	C167	1	1	83	-82	signed	other	DS(83;[41],[41])	166	83	83	-	0	2	1	1	83	True	2,11	2,11	-	-
+O86	191	96	46	50	C191	1	1	95	-94	signed	other	DS(95;[47],[47])	190	95	95	-	0	2	1	1	19	True	2,5	2,5	-	-
+O87	199	100	48	52	C199	1	1	99	-98	signed	other	DS(99;[49],[49])	198	99	99	-	0	2	1	1	99	True	2,13	2,13	-	-
+O88	347	174	85	89	C347	1	1	173	-172	signed	other	DS(173;[86],[86])	346	173	173	-	0	3	1	1	173	True	89	89	-	-
+O89	379	190	93	97	C379	1	1	189	-188	signed	other	DS(189;[94],[94])	378	189	189	-	0	4	1	1	189	True	97	97	-	-
+O90	443	222	109	113	C443	1	1	221	-220	signed	other	DS(221;[110],[110])	442	221	221	-	0	3	1	1	221	True	113	113	-	-
+O91	491	246	121	125	C491	1	1	245	-244	signed	other	DS(245;[122],[122])	490	245	245	-	0	3,4	1	1	245	True	5	5	-	-
+O92	499	250	123	127	C499	1	1	249	-248	signed	other	DS(249;[124],[124])	498	249	249	-	0	4,5	1	1	83	True	127	127	-	-
+O93	181	136	11	125	C181	1	91	45	46	signed	other	PDS(91;[46],[45])	180	45	45	-	0	3	1	1	15	True	5	5	-	-
+O94	277	208	17	191	C277	1	139	69	70	signed	other	PDS(139;[70],[69])	276	69	69	-	0	3	1	1	69	True	191	191	-	-
+O95	20	11	2	9	C20	1	9	2	7	signed	other	-	8	4	4	-	0	3	2	1	4	True	3	3	-	-
+O96	35	21	10	11	C35	1	20	1	19	signed	other	-	24	3	3	-	0	11	5	1	3	True	11	11	-	-
+O97	61	49	36	13	C61	1	48	1	47	signed	other	-	60	3	3	-	0	13	1	1	3	True	13	13	-	-
+O98	104	29	4	25	C104	1	25	4	21	signed	other	-	48	4	4	-	0	5	4	1	4	True	5	5	-	-
+O99	247	127	63	64	C247	1	126	1	125	signed	other	-	216	36	36	-	0	2	1	1	36	True	2	2	-	-
+O100	18	13	4	9	C3xC6	1	11	2	9	signed	other	-	2	1	1	-	0	-	18	9	0		-	-	-	-
+O101	54	38	2	36	C3xC18	1	25	13	12	signed	union of cosets	-	6	1	1	-	0	-	54	18	0		-	-	-	-
+O102	243	82	1	81	C3xC3xC3xC3xC3	1	50	32	18	signed	other	-	2	1	1	-	0	-	243	81	0		-	-	-	-
+O103	243	82	1	81	C3xC3xC3xC9	1	50	32	18	signed	other	-	6	1	1	-	0	-	243	81	0		-	-	-	-
+O104	72	48	12	36	C3xC24	1	39	9	30	signed	union of cosets	-	8	1	1	-	0	-	72	36	0		-	-	-	-
+O105	243	122	59	63	C3xC3xC3xC3xC3	1	121	1	120	signed	other	DS(121;[60],[60])	2	1	1	-	0	-	243	9	0		7	7	-	-
+O106	343	172	84	88	C7xC7xC7	1	171	1	170	signed	other	DS(171;[85],[85])	6	3	3	-	0	2	1	1	3	True	2,11	2,11	-	-
+O107	475	241	120	121	C5xC95	1	240	1	239	signed	other	-	72	36	36	-	0	4,7	1	1	3	True	11	11	-	-
+O108	39	30	3	27	C39	1	21	9	12	signed	other	-	24	3	3	-	0	16	3	3	0		-	-	-	-
+O109	48	24	8	16	C2xC2xC2xC6	1	22	2	20	signed	other	-	2	1	1	-	0	-	48	16	0		-	-	-	-
+O110	48	24	8	16	C2xC2xC12	1	22	2	20	signed	other	-	4	1	1	-	0	-	48	16	0		-	-	-	-
+O111	48	24	8	16	C4xC12	1	22	2	20	signed	other	-	4	1	1	-	0	-	48	16	0		-	-	-	-
+O112	48	32	16	16	C2xC2xC2xC6	1	30	2	28	signed	other	-	2	1	1	-	0	-	48	16	0		-	-	-	-
+O113	48	32	16	16	C2xC2xC12	1	30	2	28	signed	other	-	4	1	1	-	0	-	48	16	0		-	-	-	-
+O114	48	32	16	16	C4xC12	1	30	2	28	signed	other	-	4	1	1	-	0	-	48	16	0		-	-	-	-
+O115	50	29	4	25	C5xC10	1	22	7	15	signed	other	-	4	1	1	-	0	-	50	25	0		-	-	-	-
+O116	63	39	3	36	C3xC21	1	27	12	15	signed	other	-	12	2	2	-	0	8	7	9	0		2	-	2	-
+O117	64	18	2	16	C2xC2xC16	1	15	3	12	signed	other	-	8	1	1	-	0	-	64	16	0		-	-	-	-
+O118	64	18	2	16	C4xC16	1	15	3	12	signed	other	-	8	1	1	-	0	-	64	16	0		-	-	-	-
+O119	64	18	2	16	C8xC8	1	15	3	12	signed	other	-	4	2	2	-	0	5	16	16	0		-	-	-	-
+O120	64	22	6	16	C2xC2xC2xC2xC4	1	21	1	20	signed	other	-	2	1	1	-	0	-	64	16	0		-	-	-	-
+O121	64	22	6	16	C2xC2xC2xC8	1	21	1	20	signed	other	-	4	1	1	-	0	-	64	16	0		-	-	-	-
+O122	64	22	6	16	C2xC2xC16	1	21	1	20	signed	other	-	8	1	1	-	0	-	64	16	0		-	-	-	-
+O123	64	22	6	16	C2xC4xC8	1	21	1	20	signed	other	-	4	1	1	-	0	-	64	16	0		-	-	-	-
+O124	64	22	6	16	C4xC4xC4	1	21	1	20	signed	other	-	2	1	1	-	0	-	64	16	0		-	-	-	-
+O125	64	22	6	16	C4xC16	1	21	1	20	signed	other	-	8	1	1	-	0	-	64	16	0		-	-	-	-
+O126	64	46	10	36	C8xC8	1	36	10	26	signed	other	-	4	2	2	-	0	3	4	4	0		3	3	-	-
+O127	64	46	30	16	C4xC16	1	45	1	44	signed	other	-	8	1	1	-	0	-	64	16	0		-	-	-	-
+O128	72	48	12	36	C2xC6xC6	1	39	9	30	signed	other	-	2	1	1	-	0	-	72	36	0		-	-	-	-
+O129	72	48	12	36	C6xC12	1	39	9	30	signed	other	-	4	1	1	-	0	-	72	36	0		-	-	-	-
+O130	80	50	14	36	C4xC20	1	42	8	34	signed	other	-	8	4	4	-	0	3	4	4	0		3	3	-	-
+O131	84	68	4	64	C2xC42	1	44	24	20	signed	union of cosets	-	12	1	1	-	0	-	84	4	0		-	-	-	-
+O132	90	42	6	36	C3xC30	1	33	9	24	signed	other	-	8	2	2	-	0	19	18	18	0		-	-	-	-
+O133	90	50	14	36	C3xC30	1	43	7	36	signed	other	-	8	2	2	-	0	19	18	18	0		-	-	-	-
+O134	96	54	18	36	C2xC48	1	48	6	42	signed	other	-	16	2	2	-	0	41	16	12	0		-	-	-	-
+O135	96	80	16	64	C2xC2xC2xC2xC6	1	60	20	40	signed	G - coset of H (|H|=16)	-	2	1	1	-	0	-	96	32	0		-	-	-	-
+O136	96	80	16	64	C2xC2xC2xC12	1	60	20	40	signed	G - coset of H (|H|=16)	-	4	1	1	-	0	-	96	32	0		-	-	-	-
+O137	96	80	16	64	C2xC4xC12	1	60	20	40	signed	G - coset of H (|H|=16)	-	4	1	1	-	0	-	96	32	0		-	-	-	-
+O138	98	53	4	49	C7xC14	1	37	16	21	signed	other	-	6	1	1	-	0	-	98	49	0		-	-	-	-
+O139	99	30	3	27	C3xC33	1	24	6	18	signed	other	-	20	1	1	-	0	-	99	9	0		-	-	-	-
+O140	100	27	2	25	C5xC20	1	21	6	15	signed	other	-	8	1	1	-	0	-	100	25	0		-	-	-	-
+O141	100	27	2	25	C10xC10	1	21	6	15	signed	other	-	4	1	1	-	0	-	100	25	0		-	-	-	-
+O142	100	31	6	25	C5xC20	1	28	3	25	signed	other	-	8	1	1	-	0	-	100	25	0		-	-	-	-
+O143	100	31	6	25	C10xC10	1	28	3	25	signed	other	-	4	1	1	-	0	-	100	25	0		-	-	-	-
+O144	108	44	8	36	C3xC6xC6	1	37	7	30	signed	other	-	2	1	1	-	0	-	108	36	0		-	-	-	-
+O145	108	52	16	36	C3xC6xC6	1	47	5	42	signed	other	-	2	1	1	-	0	-	108	36	0		-	-	-	-
+O146	108	76	40	36	C3xC6xC6	1	71	5	66	signed	other	-	2	1	1	-	0	-	108	36	0		-	-	-	-
+O147	108	87	6	81	C3xC3xC12	1	57	30	27	signed	other	-	4	2	2	-	0	5	4	27	0		-	-	-	-
+O148	108	87	6	81	C3xC6xC6	1	57	30	27	signed	other	-	2	2	2	-	1	5	4	27	0		-	-	-	-
+O149	120	51	2	49	C120	1	34	17	17	signed	other	-	32	4	4	-	0	7	6	1	4	True	7	7	-	-
+O150	120	72	8	64	C2xC2xC30	1	52	20	32	signed	other	-	8	1	1	-	0	-	120	8	0		-	-	-	-
+O151	120	72	8	64	C2xC60	1	52	20	32	signed	other	-	16	1	1	-	0	-	120	8	0		-	-	-	-
+O152	125	32	7	25	C5xC5xC5	1	31	1	30	signed	other	-	4	1	1	-	0	-	125	25	0		-	-	-	-
+O153	126	46	10	36	C3xC42	1	41	5	36	signed	other	-	12	1	1	-	0	-	126	18	0		-	-	-	-
+O154	126	54	18	36	C3xC42	1	51	3	48	signed	other	-	12	1	1	-	0	-	126	18	0		-	-	-	-
+O155	126	94	30	64	C126	1	78	16	62	signed	union of cosets	-	36	3	3	-	0	67	6	2	0		-	-	-	-
+O156	128	68	4	64	C2xC2xC2xC2xC2xC4	1	46	22	24	signed	union of cosets	-	2	1	1	-	0	-	128	64	0		-	-	-	-
+O157	128	68	4	64	C2xC2xC2xC2xC8	1	46	22	24	signed	union of cosets	-	4	2	2	-	0	5	64	64	0		-	-	-	-
+O158	128	68	4	64	C2xC2xC2xC4xC4	1	46	22	24	signed	other	-	2	1	1	-	0	-	128	64	0		-	-	-	-
+O159	128	68	4	64	C2xC2xC2xC16	1	46	22	24	signed	union of cosets	-	8	1	1	-	0	-	128	64	0		-	-	-	-
+O160	128	68	4	64	C2xC2xC4xC8	1	46	22	24	signed	other	-	4	1	1	-	0	-	128	64	0		-	-	-	-
+O161	128	68	4	64	C2xC2xC32	1	46	22	24	signed	union of cosets	-	16	1	1	-	0	-	128	64	0		-	-	-	-
+O162	128	68	4	64	C2xC4xC4xC4	1	46	22	24	signed	other	-	2	1	1	-	0	-	128	64	0		-	-	-	-
+O163	128	68	4	64	C2xC4xC16	1	46	22	24	signed	union of cosets	-	8	2	2	-	0	9	64	64	0		-	-	-	-
+O164	128	68	4	64	C2xC8xC8	1	46	22	24	signed	other	-	4	2	2	-	0	5	32	64	0		-	-	-	-
+O165	128	68	4	64	C4xC4xC8	1	46	22	24	signed	other	-	4	1	1	-	0	-	128	64	0		-	-	-	-
+O166	128	68	4	64	C4xC32	1	46	22	24	signed	union of cosets	-	16	2	2	-	0	17	64	64	0		-	-	-	-
+O167	128	68	4	64	C8xC16	1	46	22	24	signed	union of cosets	-	8	8	8	-	1	3,5	4	64	0		-	-	-	-
+O168	128	76	12	64	C2xC2xC2xC2xC2xC2xC2	1	58	18	40	signed	union of cosets	-	1	1	1	-	trivial	-	128	64	0		-	-	-	-
+O169	128	76	12	64	C2xC2xC2xC2xC2xC4	1	58	18	40	signed	other	-	2	2	2	-	1	3	64	64	0		-	-	-	-
+O170	128	76	12	64	C2xC2xC2xC2xC8	1	58	18	40	signed	other	-	4	1	1	-	0	-	128	64	0		-	-	-	-
+O171	128	76	12	64	C2xC2xC2xC4xC4	1	58	18	40	signed	other	-	2	1	1	-	0	-	128	64	0		-	-	-	-
+O172	128	76	12	64	C2xC2xC2xC16	1	58	18	40	signed	other	-	8	1	1	-	0	-	128	64	0		-	-	-	-
+O173	128	76	12	64	C2xC2xC4xC8	1	58	18	40	signed	union of cosets	-	4	2	2	-	0	5	64	64	0		-	-	-	-
+O174	128	76	12	64	C2xC4xC4xC4	1	58	18	40	signed	other	-	2	1	1	-	0	-	128	64	0		-	-	-	-
+O175	128	76	12	64	C2xC4xC16	1	58	18	40	signed	other	-	8	1	1	-	0	-	128	64	0		-	-	-	-
+O176	128	76	12	64	C2xC8xC8	1	58	18	40	signed	other	-	4	1	1	-	0	-	128	64	0		-	-	-	-
+O177	128	76	12	64	C4xC4xC8	1	58	18	40	signed	union of cosets	-	4	2	2	-	0	5	64	64	0		-	-	-	-
+O178	128	76	12	64	C8xC16	1	58	18	40	signed	other	-	8	1	1	-	0	-	128	64	0		-	-	-	-
+O179	128	88	24	64	C2xC2xC2xC2xC2xC2xC2	1	72	16	56	signed	union of cosets	-	1	1	1	-	trivial	-	128	64	0		-	-	-	-
+O180	128	88	24	64	C2xC2xC2xC2xC2xC4	1	72	16	56	signed	union of cosets	-	2	2	2	-	1	3	64	64	0		-	-	-	-
+O181	128	88	24	64	C2xC2xC2xC2xC8	1	72	16	56	signed	other	-	4	1	1	-	0	-	128	64	0		-	-	-	-
+O182	128	88	24	64	C2xC2xC2xC4xC4	1	72	16	56	signed	other	-	2	2	2	-	1	3	32	64	0		-	-	-	-
+O183	128	88	24	64	C2xC2xC2xC16	1	72	16	56	signed	other	-	8	1	1	-	0	-	128	64	0		-	-	-	-
+O184	128	88	24	64	C2xC2xC4xC8	1	72	16	56	signed	other	-	4	1	1	-	0	-	128	64	0		-	-	-	-
+O185	128	88	24	64	C2xC4xC4xC4	1	72	16	56	signed	union of cosets	-	2	2	2	-	1	3	16	64	0		-	-	-	-
+O186	128	88	24	64	C2xC4xC16	1	72	16	56	signed	other	-	8	1	1	-	0	-	128	64	0		-	-	-	-
+O187	128	88	24	64	C2xC8xC8	1	72	16	56	signed	other	-	4	2	2	-	0	5	32	64	0		-	-	-	-
+O188	128	88	24	64	C4xC4xC8	1	72	16	56	signed	other	-	4	4	4	-	1	3,5	8	64	0		-	-	-	-
+O189	128	88	24	64	C8xC16	1	72	16	56	signed	union of cosets	-	8	2	2	-	0	9	64	64	0		-	-	-	-
+O190	128	104	40	64	C2xC2xC2xC2xC2xC2xC2	1	88	16	72	signed	union of cosets	-	1	1	1	-	trivial	-	128	64	0		-	-	-	-
+O191	128	104	40	64	C2xC2xC2xC2xC2xC4	1	88	16	72	signed	union of cosets	-	2	2	2	-	1	3	64	64	0		-	-	-	-
+O192	128	104	40	64	C2xC2xC2xC2xC8	1	88	16	72	signed	union of cosets	-	4	2	2	-	0	5	64	64	0		-	-	-	-
+O193	128	104	40	64	C2xC2xC2xC4xC4	1	88	16	72	signed	union of cosets	-	2	1	1	-	0	-	128	64	0		-	-	-	-
+O194	128	104	40	64	C2xC2xC2xC16	1	16	88	-72	signed	union of cosets	-	8	1	1	-	0	-	128	64	0		-	-	-	-
+O195	128	104	40	64	C2xC2xC4xC8	1	88	16	72	signed	union of cosets	-	4	2	2	-	0	5	64	64	0		-	-	-	-
+O196	128	104	40	64	C2xC4xC4xC4	1	88	16	72	signed	union of cosets	-	2	2	2	-	1	3	16	64	0		-	-	-	-
+O197	128	104	40	64	C2xC4xC16	1	88	16	72	signed	union of cosets	-	8	1	1	-	0	-	128	64	0		-	-	-	-
+O198	128	104	40	64	C2xC8xC8	1	88	16	72	signed	other	-	4	1	1	-	0	-	128	64	0		-	-	-	-
+O199	128	104	40	64	C4xC4xC8	1	88	16	72	signed	other	-	4	1	1	-	0	-	128	64	0		-	-	-	-
+O200	135	90	9	81	C3xC3xC15	1	63	27	36	signed	other	-	8	1	1	-	0	-	135	27	0		-	-	-	-
+O201	135	102	21	81	C3xC3xC15	1	78	24	54	signed	other	-	8	1	1	-	0	-	135	27	0		-	-	-	-
+O202	144	38	2	36	C2xC2xC6xC6	1	28	10	18	signed	other	-	2	1	1	-	0	-	144	36	0		-	-	-	-
+O203	144	38	2	36	C2xC6xC12	1	28	10	18	signed	other	-	4	1	1	-	0	-	144	36	0		-	-	-	-
+O204	144	38	2	36	C6xC24	1	28	10	18	signed	other	-	8	1	1	-	0	-	144	36	0		-	-	-	-
+O205	144	38	2	36	C12xC12	1	28	10	18	signed	other	-	4	2	2	-	0	7	36	36	0		-	-	-	-
+O206	144	42	6	36	C2xC2xC6xC6	1	36	6	30	signed	other	-	2	2	2	-	1	5	16	36	0		-	-	-	-
+O207	144	42	6	36	C2xC6xC12	1	36	6	30	signed	other	-	4	2	2	-	0	5	16	36	0		-	-	-	-
+O208	147	50	1	49	C7xC21	1	32	18	14	signed	other	-	12	6	6	-	0	4,10	3	49	0		-	-	-	-
+O209	147	54	5	49	C7xC21	1	41	13	28	signed	other	-	12	1	1	-	0	-	147	49	0		-	-	-	-
+O210	147	57	8	49	C7xC21	1	46	11	35	signed	other	-	12	1	1	-	0	-	147	49	0		-	-	-	-
+O211	147	70	21	49	C7xC21	1	63	7	56	signed	other	-	12	1	1	-	0	-	147	49	0		-	-	-	-
+O212	147	105	56	49	C7xC21	1	98	7	91	signed	other	-	12	1	1	-	0	-	147	49	0		-	-	-	-
+O213	147	114	65	49	C7xC21	1	106	8	98	signed	other	-	12	1	1	-	0	-	147	49	0		-	-	-	-
+O214	155	130	5	125	C155	1	80	50	30	signed	other	-	120	6	6	-	0	36,94	1	5	0		-	-	-	-
+O215	160	40	4	36	C2xC80	1	33	7	26	signed	other	-	32	4	4	-	0	3	4	4	0		3	3	-	-
+O216	160	96	32	64	C2xC2xC2xC2xC10	1	84	12	72	signed	other	-	4	1	1	-	0	-	160	32	0		-	-	-	-
+O217	160	96	32	64	C2xC2xC2xC20	1	84	12	72	signed	other	-	8	1	1	-	0	-	160	32	0		-	-	-	-
+O218	160	96	32	64	C2xC4xC20	1	84	12	72	signed	other	-	8	1	1	-	0	-	160	32	0		-	-	-	-
+O219	160	112	48	64	C2xC2xC2xC2xC10	1	100	12	88	signed	other	-	4	1	1	-	0	-	160	32	0		-	-	-	-
+O220	160	112	48	64	C2xC2xC2xC20	1	100	12	88	signed	other	-	8	1	1	-	0	-	160	32	0		-	-	-	-
+O221	160	112	48	64	C2xC4xC20	1	100	12	88	signed	other	-	8	1	1	-	0	-	160	32	0		-	-	-	-
+O222	162	85	4	81	C3xC3xC3xC6	1	56	29	27	signed	other	-	2	1	1	-	0	-	162	81	0		-	-	-	-
+O223	162	85	4	81	C3xC3xC18	1	56	29	27	signed	other	-	6	1	1	-	0	-	162	81	0		-	-	-	-
+O224	162	85	4	81	C9xC18	1	56	29	27	signed	other	-	6	1	1	-	0	-	162	81	0		-	-	-	-
+O225	162	93	12	81	C3xC3xC3xC6	1	69	24	45	signed	other	-	2	1	1	-	0	-	162	81	0		-	-	-	-
+O226	162	93	12	81	C3xC3xC18	1	69	24	45	signed	other	-	6	1	1	-	0	-	162	81	0		-	-	-	-
+O227	162	93	12	81	C9xC18	1	69	24	45	signed	other	-	6	1	1	-	0	-	162	81	0		-	-	-	-
+O228	162	105	24	81	C3xC3xC3xC6	1	84	21	63	signed	other	-	2	1	1	-	0	-	162	81	0		-	-	-	-
+O229	162	105	24	81	C3xC3xC18	1	84	21	63	signed	other	-	6	1	1	-	0	-	162	81	0		-	-	-	-
+O230	162	105	24	81	C9xC18	1	84	21	63	signed	other	-	6	1	1	-	0	-	162	81	0		-	-	-	-
+O231	162	121	40	81	C3xC3xC3xC6	1	101	20	81	signed	other	-	2	1	1	-	0	-	162	81	0		-	-	-	-
+O232	162	121	40	81	C9xC18	1	101	20	81	signed	other	-	6	1	1	-	0	-	162	81	0		-	-	-	-
+O233	168	88	24	64	C2xC2xC42	1	76	12	64	signed	other	-	12	3	3	-	0	25	24	8	0		-	-	-	-
+O234	168	88	24	64	C2xC84	1	76	12	64	signed	other	-	24	3	3	-	0	25	24	8	0		-	-	-	-
+O235	175	111	11	100	C5xC35	1	78	33	45	signed	other	-	24	4	4	-	0	8	7	25	0		2	-	2	-
+O236	182	38	2	36	C182	1	29	9	20	signed	union of cosets	-	72	6	6	-	0	3	2	2	0		3	3	-	-
+O237	189	96	15	81	C3xC3xC21	1	75	21	54	signed	other	-	12	1	1	-	0	-	189	27	0		-	-	-	-
+O238	189	108	27	81	C3xC3xC21	1	90	18	72	signed	other	-	12	1	1	-	0	-	189	27	0		-	-	-	-
+O239	192	72	8	64	C2xC2xC2xC2xC2xC6	1	56	16	40	signed	other	-	2	1	1	-	0	-	192	64	0		-	-	-	-
+O240	192	72	8	64	C2xC2xC2xC2xC12	1	56	16	40	signed	union of cosets	-	4	2	2	-	0	7	96	64	0		-	-	-	-
+O241	192	72	8	64	C2xC2xC2xC24	1	56	16	40	signed	other	-	8	1	1	-	0	-	192	64	0		-	-	-	-
+O242	192	72	8	64	C2xC2xC4xC12	1	56	16	40	signed	union of cosets	-	4	1	1	-	0	-	192	64	0		-	-	-	-
+O243	192	72	8	64	C2xC4xC24	1	56	16	40	signed	other	-	8	1	1	-	0	-	192	64	0		-	-	-	-
+O244	192	72	8	64	C4xC4xC12	1	56	16	40	signed	union of cosets	-	4	1	1	-	0	-	192	64	0		-	-	-	-
+O245	192	72	8	64	C8xC24	1	56	16	40	signed	other	-	8	1	1	-	0	-	192	64	0		-	-	-	-
+O246	192	80	16	64	C2xC2xC2xC2xC2xC6	1	68	12	56	signed	other	-	2	1	1	-	0	-	192	64	0		-	-	-	-
+O247	192	80	16	64	C2xC2xC2xC2xC12	1	68	12	56	signed	other	-	4	1	1	-	0	-	192	64	0		-	-	-	-
+O248	192	80	16	64	C2xC2xC2xC24	1	68	12	56	signed	other	-	8	1	1	-	0	-	192	64	0		-	-	-	-
+O249	192	80	16	64	C2xC2xC4xC12	1	68	12	56	signed	other	-	4	1	1	-	0	-	192	64	0		-	-	-	-
+O250	192	80	16	64	C2xC4xC24	1	68	12	56	signed	other	-	8	1	1	-	0	-	192	64	0		-	-	-	-
+O251	192	80	16	64	C4xC4xC12	1	68	12	56	signed	other	-	4	1	1	-	0	-	192	64	0		-	-	-	-
+O252	192	80	16	64	C8xC24	1	68	12	56	signed	other	-	8	2	2	-	0	13	48	64	0		-	-	-	-
+O253	192	104	40	64	C2xC2xC2xC2xC2xC6	1	96	8	88	signed	other	-	2	1	1	-	0	-	192	64	0		-	-	-	-
+O254	192	104	40	64	C2xC2xC2xC2xC12	1	96	8	88	signed	other	-	4	1	1	-	0	-	192	64	0		-	-	-	-
+O255	192	104	40	64	C2xC2xC2xC24	1	96	8	88	signed	other	-	8	1	1	-	0	-	192	64	0		-	-	-	-
+O256	192	104	40	64	C2xC2xC4xC12	1	96	8	88	signed	other	-	4	1	1	-	0	-	192	64	0		-	-	-	-
+O257	192	104	40	64	C2xC4xC24	1	96	8	88	signed	other	-	8	1	1	-	0	-	192	64	0		-	-	-	-
+O258	192	104	40	64	C4xC4xC12	1	96	8	88	signed	other	-	4	1	1	-	0	-	192	64	0		-	-	-	-
+O259	192	104	40	64	C8xC24	1	96	8	88	signed	other	-	8	1	1	-	0	-	192	64	0		-	-	-	-
+O260	192	120	56	64	C2xC2xC2xC2xC2xC6	1	112	8	104	signed	other	-	2	1	1	-	0	-	192	64	0		-	-	-	-
+O261	192	120	56	64	C2xC2xC2xC2xC12	1	112	8	104	signed	other	-	4	1	1	-	0	-	192	64	0		-	-	-	-
+O262	192	120	56	64	C2xC2xC2xC24	1	112	8	104	signed	other	-	8	1	1	-	0	-	192	64	0		-	-	-	-
+O263	192	120	56	64	C2xC2xC4xC12	1	112	8	104	signed	other	-	4	1	1	-	0	-	192	64	0		-	-	-	-
+O264	192	120	56	64	C2xC4xC24	1	112	8	104	signed	other	-	8	1	1	-	0	-	192	64	0		-	-	-	-
+O265	192	120	56	64	C4xC4xC12	1	112	8	104	signed	other	-	4	1	1	-	0	-	192	64	0		-	-	-	-
+O266	192	120	56	64	C8xC24	1	112	8	104	signed	other	-	8	1	1	-	0	-	192	64	0		-	-	-	-
+O267	192	184	120	64	C2xC2xC4xC12	1	168	16	152	signed	G - coset of H (|H|=8)	-	4	1	1	-	0	-	192	64	0		-	-	-	-
+O268	196	51	2	49	C7xC28	1	36	15	21	signed	other	-	12	1	1	-	0	-	196	49	0		-	-	-	-
+O269	196	51	2	49	C14xC14	1	36	15	21	signed	other	-	6	1	1	-	0	-	196	49	0		-	-	-	-
+O270	196	55	6	49	C7xC28	1	45	10	35	signed	other	-	12	1	1	-	0	-	196	49	0		-	-	-	-
+O271	196	55	6	49	C14xC14	1	45	10	35	signed	other	-	6	1	1	-	0	-	196	49	0		-	-	-	-
+O272	201	169	132	37	C201	1	166	3	163	signed	other	-	132	3	3	-	0	37	3	1	3	True	37	37	-	-
+O273	208	108	8	100	C208	1	75	33	42	signed	union of cosets	-	96	4	4	-	0	5	4	4	0		5	5	-	-
+O274	216	99	18	81	C3xC3xC24	1	81	18	63	signed	other	-	8	1	1	-	0	-	216	27	0		-	-	-	-
+O275	216	99	18	81	C3xC6xC12	1	81	18	63	signed	other	-	4	1	1	-	0	-	216	27	0		-	-	-	-
+O276	216	99	18	81	C3xC72	1	81	18	63	signed	other	-	24	1	1	-	0	-	216	27	0		-	-	-	-
+O277	216	99	18	81	C6xC6xC6	1	81	18	63	signed	other	-	2	2	2	-	1	5	8	27	0		-	-	-	-
+O278	216	111	30	81	C3xC3xC24	1	96	15	81	signed	other	-	8	1	1	-	0	-	216	27	0		-	-	-	-
+O279	216	111	30	81	C3xC6xC12	1	96	15	81	signed	other	-	4	1	1	-	0	-	216	27	0		-	-	-	-
+O280	216	111	30	81	C3xC72	1	96	15	81	signed	other	-	24	1	1	-	0	-	216	27	0		-	-	-	-
+O281	216	111	30	81	C6xC6xC6	1	96	15	81	signed	other	-	2	2	2	-	1	5	8	27	0		-	-	-	-
+O282	217	169	102	67	C217	1	159	10	149	signed	other	-	180	3	3	-	0	67	1	1	3	True	67	67	-	-
+O283	224	112	48	64	C2xC2xC2xC2xC14	1	108	4	104	signed	other	-	6	1	1	-	0	-	224	32	0		-	-	-	-
+O284	224	112	48	64	C2xC2xC2xC28	1	108	4	104	signed	other	-	12	1	1	-	0	-	224	32	0		-	-	-	-
+O285	224	112	48	64	C2xC2xC56	1	108	4	104	signed	other	-	24	1	1	-	0	-	224	32	0		-	-	-	-
+O286	224	112	48	64	C2xC4xC28	1	108	4	104	signed	other	-	12	1	1	-	0	-	224	32	0		-	-	-	-
+O287	224	128	64	64	C2xC2xC2xC2xC14	1	4	124	-120	signed	other	-	6	1	1	-	0	-	224	32	0		-	-	-	-
+O288	224	128	64	64	C2xC2xC2xC28	1	4	124	-120	signed	other	-	12	1	1	-	0	-	224	32	0		-	-	-	-
+O289	224	128	64	64	C2xC4xC28	1	124	4	120	signed	other	-	12	1	1	-	0	-	224	32	0		-	-	-	-
+O290	225	105	5	100	C15xC15	1	70	35	35	signed	other	-	8	1	1	-	0	-	225	25	0		2	-	2	-
+O291	225	161	17	144	C15xC15	1	112	49	63	signed	other	-	8	1	1	-	0	-	225	9	0		2	-	2	-
+O292	242	125	4	121	C11xC22	1	46	79	-33	signed	other	-	10	1	1	-	0	-	242	121	0		-	-	-	-
+O293	243	82	1	81	C3xC9xC9	1	50	32	18	signed	other	-	6	3	3	-	0	4	27	81	0		-	-	-	-
+O294	243	82	1	81	C9xC27	1	50	32	18	signed	other	-	18	1	1	-	0	-	243	81	0		-	-	-	-
+O295	243	86	5	81	C3xC3xC3xC3xC3	1	61	25	36	signed	other	-	2	1	1	-	0	-	243	81	0		-	-	-	-
+O296	243	89	8	81	C3xC3xC3xC3xC3	1	67	22	45	signed	other	-	2	1	1	-	0	-	243	81	0		-	-	-	-
+O297	243	102	21	81	C3xC3xC3xC3xC3	1	15	87	-72	signed	other	-	2	1	1	-	0	-	243	81	0		-	-	-	-
+O298	243	102	21	81	C3xC3xC3xC9	1	15	87	-72	signed	other	-	6	1	1	-	0	-	243	81	0		-	-	-	-
+O299	243	102	21	81	C3xC3xC27	1	15	87	-72	signed	other	-	18	1	1	-	0	-	243	81	0		-	-	-	-
+O300	243	102	21	81	C3xC9xC9	1	15	87	-72	signed	other	-	6	1	1	-	0	-	243	81	0		-	-	-	-
+O301	243	114	33	81	C3xC3xC3xC3xC3	1	102	12	90	signed	other	-	2	1	1	-	0	-	243	81	0		-	-	-	-
+O302	243	114	33	81	C3xC3xC3xC9	1	102	12	90	signed	other	-	6	1	1	-	0	-	243	81	0		-	-	-	-
+O303	243	114	33	81	C3xC3xC27	1	102	12	90	signed	other	-	18	1	1	-	0	-	243	81	0		-	-	-	-
+O304	243	114	33	81	C3xC9xC9	1	102	12	90	signed	other	-	6	1	1	-	0	-	243	81	0		-	-	-	-
+O305	243	146	65	81	C3xC3xC3xC3xC3	1	136	10	126	signed	other	-	2	1	1	-	0	-	243	81	0		-	-	-	-
+O306	243	166	85	81	C3xC3xC3xC3xC3	1	155	11	144	signed	other	-	2	1	1	-	0	-	243	81	0		-	-	-	-
+O307	243	177	96	81	C3xC3xC3xC9	1	12	165	-153	signed	other	-	6	1	1	-	0	-	243	81	0		-	-	-	-
+O308	245	52	3	49	C7xC35	1	40	12	28	signed	other	-	24	6	6	-	0	6,11	5	49	0		-	-	-	-
+O309	252	80	16	64	C2xC126	1	72	8	64	signed	other	-	36	1	1	-	0	-	252	4	0		-	-	-	-
+O310	256	66	2	64	C2xC2xC2xC2xC2xC2xC2xC2	1	45	21	24	signed	other	-	1	1	1	-	trivial	-	256	64	0		-	-	-	-
+O311	256	66	2	64	C2xC2xC2xC2xC2xC2xC4	1	45	21	24	signed	other	-	2	2	2	-	1	3	128	64	0		-	-	-	-
+O312	256	66	2	64	C2xC2xC2xC2xC2xC8	1	45	21	24	signed	other	-	4	4	4	-	1	3,5	64	64	0		-	-	-	-
+O313	256	66	2	64	C2xC2xC2xC2xC4xC4	1	45	21	24	signed	other	-	2	2	2	-	1	3	64	64	0		-	-	-	-
+O314	256	66	2	64	C2xC2xC2xC2xC16	1	45	21	24	signed	other	-	8	2	2	-	0	9	128	64	0		-	-	-	-
+O315	256	66	2	64	C2xC2xC2xC4xC8	1	45	21	24	signed	other	-	4	1	1	-	0	-	256	64	0		-	-	-	-
+O316	256	66	2	64	C2xC2xC2xC32	1	45	21	24	signed	other	-	16	1	1	-	0	-	256	64	0		-	-	-	-
+O317	256	66	2	64	C2xC2xC4xC4xC4	1	45	21	24	signed	other	-	2	2	2	-	1	3	32	64	0		-	-	-	-
+O318	256	66	2	64	C2xC2xC4xC16	1	45	21	24	signed	other	-	8	2	2	-	0	9	128	64	0		-	-	-	-
+O319	256	66	2	64	C2xC2xC8xC8	1	45	21	24	signed	other	-	4	4	4	-	1	3,5	16	64	0		-	-	-	-
+O320	256	66	2	64	C2xC4xC4xC8	1	45	21	24	signed	other	-	4	4	4	-	1	3,5	16	64	0		-	-	-	-
+O321	256	66	2	64	C2xC4xC32	1	45	21	24	signed	other	-	16	1	1	-	0	-	256	64	0		-	-	-	-
+O322	256	66	2	64	C2xC8xC16	1	45	21	24	signed	other	-	8	2	2	-	0	9	128	64	0		-	-	-	-
+O323	256	66	2	64	C4xC4xC4xC4	1	45	21	24	signed	other	-	2	1	1	-	0	-	256	64	0		-	-	-	-
+O324	256	66	2	64	C4xC4xC16	1	45	21	24	signed	other	-	8	4	4	-	0	5	64	64	0		-	-	-	-
+O325	256	66	2	64	C4xC8xC8	1	45	21	24	signed	other	-	4	1	1	-	0	-	256	64	0		-	-	-	-
+O326	256	66	2	64	C8xC32	1	45	21	24	signed	other	-	16	1	1	-	0	-	256	64	0		-	-	-	-
+O327	256	66	2	64	C16xC16	1	45	21	24	signed	other	-	8	4	4	-	0	5	16	64	0		-	-	-	-
+O328	256	70	6	64	C2xC2xC2xC2xC2xC2xC2xC2	1	55	15	40	signed	other	-	1	1	1	-	trivial	-	256	64	0		-	-	-	-
+O329	256	70	6	64	C2xC2xC2xC2xC2xC2xC4	1	55	15	40	signed	other	-	2	1	1	-	0	-	256	64	0		-	-	-	-
+O330	256	70	6	64	C2xC2xC2xC2xC2xC8	1	55	15	40	signed	other	-	4	1	1	-	0	-	256	64	0		-	-	-	-
+O331	256	70	6	64	C2xC2xC2xC2xC4xC4	1	55	15	40	signed	other	-	2	2	2	-	1	3	64	64	0		-	-	-	-
+O332	256	70	6	64	C2xC2xC2xC2xC16	1	55	15	40	signed	other	-	8	2	2	-	0	9	128	64	0		-	-	-	-
+O333	256	70	6	64	C2xC2xC2xC4xC8	1	55	15	40	signed	other	-	4	1	1	-	0	-	256	64	0		-	-	-	-
+O334	256	70	6	64	C2xC2xC4xC4xC4	1	55	15	40	signed	other	-	2	1	1	-	0	-	256	64	0		-	-	-	-
+O335	256	70	6	64	C2xC2xC4xC16	1	55	15	40	signed	other	-	8	2	2	-	0	9	128	64	0		-	-	-	-
+O336	256	70	6	64	C2xC2xC8xC8	1	55	15	40	signed	other	-	4	4	4	-	1	3,5	16	64	0		-	-	-	-
+O337	256	70	6	64	C2xC4xC4xC8	1	55	15	40	signed	other	-	4	2	2	-	0	5	128	64	0		-	-	-	-
+O338	256	70	6	64	C2xC8xC16	1	55	15	40	signed	other	-	8	1	1	-	0	-	256	64	0		-	-	-	-
+O339	256	70	6	64	C4xC4xC4xC4	1	55	15	40	signed	other	-	2	2	2	-	1	3	16	64	0		-	-	-	-
+O340	256	70	6	64	C4xC4xC16	1	55	15	40	signed	other	-	8	2	2	-	0	9	128	64	0		-	-	-	-
+O341	256	70	6	64	C4xC8xC8	1	55	15	40	signed	other	-	4	1	1	-	0	-	256	64	0		-	-	-	-
+O342	256	70	6	64	C8xC32	1	55	15	40	signed	other	-	16	1	1	-	0	-	256	64	0		-	-	-	-
+O343	256	70	6	64	C16xC16	1	55	15	40	signed	other	-	8	8	8	-	1	3,5	4	64	0		-	-	-	-
+O344	256	76	12	64	C2xC2xC2xC2xC2xC2xC2xC2	1	66	10	56	signed	other	-	1	1	1	-	trivial	-	256	64	0		-	-	-	-
+O345	256	76	12	64	C2xC2xC2xC2xC2xC2xC4	1	66	10	56	signed	other	-	2	1	1	-	0	-	256	64	0		-	-	-	-
+O346	256	76	12	64	C2xC2xC2xC2xC2xC8	1	66	10	56	signed	other	-	4	1	1	-	0	-	256	64	0		-	-	-	-
+O347	256	76	12	64	C2xC2xC2xC2xC4xC4	1	66	10	56	signed	other	-	2	2	2	-	1	3	64	64	0		-	-	-	-
+O348	256	76	12	64	C2xC2xC2xC2xC16	1	66	10	56	signed	other	-	8	1	1	-	0	-	256	64	0		-	-	-	-
+O349	256	76	12	64	C2xC2xC2xC4xC8	1	66	10	56	signed	other	-	4	1	1	-	0	-	256	64	0		-	-	-	-
+O350	256	76	12	64	C2xC2xC4xC4xC4	1	66	10	56	signed	other	-	2	1	1	-	0	-	256	64	0		-	-	-	-
+O351	256	76	12	64	C2xC2xC4xC16	1	66	10	56	signed	other	-	8	1	1	-	0	-	256	64	0		-	-	-	-
+O352	256	76	12	64	C2xC2xC8xC8	1	66	10	56	signed	other	-	4	2	2	-	0	5	64	64	0		-	-	-	-
+O353	256	76	12	64	C2xC4xC4xC8	1	66	10	56	signed	other	-	4	1	1	-	0	-	256	64	0		-	-	-	-
+O354	256	76	12	64	C2xC8xC16	1	66	10	56	signed	other	-	8	1	1	-	0	-	256	64	0		-	-	-	-
+O355	256	76	12	64	C4xC4xC4xC4	1	66	10	56	signed	other	-	2	2	2	-	1	3	16	64	0		-	-	-	-
+O356	256	76	12	64	C4xC4xC16	1	66	10	56	signed	other	-	8	1	1	-	0	-	256	64	0		-	-	-	-
+O357	256	76	12	64	C4xC8xC8	1	66	10	56	signed	other	-	4	2	2	-	0	5	64	64	0		-	-	-	-
+O358	256	76	12	64	C8xC32	1	66	10	56	signed	other	-	16	1	1	-	0	-	256	64	0		-	-	-	-
+O359	256	76	12	64	C16xC16	1	66	10	56	signed	other	-	8	4	4	-	0	5	16	64	0		-	-	-	-
+O360	256	84	20	64	C2xC2xC2xC2xC2xC2xC2xC2	1	78	6	72	signed	other	-	1	1	1	-	trivial	-	256	64	0		-	-	-	-
+O361	256	84	20	64	C2xC2xC2xC2xC2xC2xC4	1	78	6	72	signed	other	-	2	1	1	-	0	-	256	64	0		-	-	-	-
+O362	256	84	20	64	C2xC2xC2xC2xC2xC8	1	78	6	72	signed	other	-	4	1	1	-	0	-	256	64	0		-	-	-	-
+O363	256	84	20	64	C2xC2xC2xC2xC4xC4	1	78	6	72	signed	other	-	2	2	2	-	1	3	64	64	0		-	-	-	-
+O364	256	84	20	64	C2xC2xC2xC2xC16	1	78	6	72	signed	other	-	8	1	1	-	0	-	256	64	0		-	-	-	-
+O365	256	84	20	64	C2xC2xC2xC4xC8	1	78	6	72	signed	other	-	4	1	1	-	0	-	256	64	0		-	-	-	-
+O366	256	84	20	64	C2xC2xC4xC4xC4	1	78	6	72	signed	other	-	2	1	1	-	0	-	256	64	0		-	-	-	-
+O367	256	84	20	64	C2xC2xC4xC16	1	78	6	72	signed	other	-	8	1	1	-	0	-	256	64	0		-	-	-	-
+O368	256	84	20	64	C2xC2xC8xC8	1	78	6	72	signed	other	-	4	1	1	-	0	-	256	64	0		-	-	-	-
+O369	256	84	20	64	C2xC4xC4xC8	1	78	6	72	signed	other	-	4	1	1	-	0	-	256	64	0		-	-	-	-
+O370	256	84	20	64	C2xC8xC16	1	78	6	72	signed	other	-	8	1	1	-	0	-	256	64	0		-	-	-	-
+O371	256	84	20	64	C4xC4xC4xC4	1	78	6	72	signed	other	-	2	2	2	-	1	3	16	64	0		-	-	-	-
+O372	256	84	20	64	C4xC8xC8	1	78	6	72	signed	other	-	4	1	1	-	0	-	256	64	0		-	-	-	-
+O373	256	84	20	64	C8xC32	1	78	6	72	signed	other	-	16	1	1	-	0	-	256	64	0		-	-	-	-
+O374	256	84	20	64	C16xC16	1	78	6	72	signed	other	-	8	8	8	-	1	3,5	4	64	0		-	-	-	-
+O375	256	94	30	64	C2xC2xC2xC2xC2xC2xC2xC2	1	91	3	88	signed	other	-	1	1	1	-	trivial	-	256	64	0		-	-	-	-
+O376	256	94	30	64	C2xC2xC2xC2xC2xC2xC4	1	91	3	88	signed	other	-	2	1	1	-	0	-	256	64	0		-	-	-	-
+O377	256	94	30	64	C2xC2xC2xC2xC2xC8	1	91	3	88	signed	other	-	4	1	1	-	0	-	256	64	0		-	-	-	-
+O378	256	94	30	64	C2xC2xC2xC2xC4xC4	1	91	3	88	signed	other	-	2	2	2	-	1	3	64	64	0		-	-	-	-
+O379	256	94	30	64	C2xC2xC2xC4xC8	1	91	3	88	signed	other	-	4	1	1	-	0	-	256	64	0		-	-	-	-
+O380	256	94	30	64	C2xC2xC4xC4xC4	1	91	3	88	signed	other	-	2	1	1	-	0	-	256	64	0		-	-	-	-
+O381	256	94	30	64	C2xC2xC4xC16	1	91	3	88	signed	other	-	8	1	1	-	0	-	256	64	0		-	-	-	-
+O382	256	94	30	64	C2xC2xC8xC8	1	91	3	88	signed	other	-	4	4	4	-	1	3,5	16	64	0		-	-	-	-
+O383	256	94	30	64	C2xC4xC4xC8	1	91	3	88	signed	other	-	4	1	1	-	0	-	256	64	0		-	-	-	-
+O384	256	94	30	64	C2xC8xC16	1	91	3	88	signed	other	-	8	1	1	-	0	-	256	64	0		-	-	-	-
+O385	256	94	30	64	C4xC4xC4xC4	1	91	3	88	signed	other	-	2	1	1	-	0	-	256	64	0		-	-	-	-
+O386	256	94	30	64	C4xC8xC8	1	91	3	88	signed	other	-	4	1	1	-	0	-	256	64	0		-	-	-	-
+O387	256	94	30	64	C8xC32	1	91	3	88	signed	other	-	16	1	1	-	0	-	256	64	0		-	-	-	-
+O388	256	94	30	64	C16xC16	1	91	3	88	signed	other	-	8	8	8	-	1	3,5	4	64	0		-	-	-	-
+O389	256	106	42	64	C2xC2xC2xC2xC2xC2xC4	1	105	1	104	signed	other	-	2	1	1	-	0	-	256	64	0		-	-	-	-
+O390	256	106	42	64	C2xC2xC2xC2xC2xC8	1	105	1	104	signed	other	-	4	1	1	-	0	-	256	64	0		-	-	-	-
+O391	256	106	42	64	C2xC2xC2xC2xC4xC4	1	105	1	104	signed	other	-	2	2	2	-	1	3	64	64	0		-	-	-	-
+O392	256	106	42	64	C2xC2xC2xC2xC16	1	105	1	104	signed	other	-	8	1	1	-	0	-	256	64	0		-	-	-	-
+O393	256	106	42	64	C2xC2xC2xC4xC8	1	105	1	104	signed	other	-	4	1	1	-	0	-	256	64	0		-	-	-	-
+O394	256	106	42	64	C2xC2xC2xC32	1	105	1	104	signed	other	-	16	1	1	-	0	-	256	64	0		-	-	-	-
+O395	256	106	42	64	C2xC2xC4xC4xC4	1	105	1	104	signed	other	-	2	1	1	-	0	-	256	64	0		-	-	-	-
+O396	256	106	42	64	C2xC2xC4xC16	1	105	1	104	signed	other	-	8	1	1	-	0	-	256	64	0		-	-	-	-
+O397	256	106	42	64	C2xC2xC8xC8	1	105	1	104	signed	other	-	4	4	4	-	1	3,5	16	64	0		-	-	-	-
+O398	256	106	42	64	C2xC4xC4xC8	1	105	1	104	signed	other	-	4	1	1	-	0	-	256	64	0		-	-	-	-
+O399	256	106	42	64	C2xC4xC32	1	105	1	104	signed	other	-	16	1	1	-	0	-	256	64	0		-	-	-	-
+O400	256	106	42	64	C2xC8xC16	1	105	1	104	signed	other	-	8	1	1	-	0	-	256	64	0		-	-	-	-
+O401	256	106	42	64	C4xC4xC4xC4	1	105	1	104	signed	other	-	2	1	1	-	0	-	256	64	0		-	-	-	-
+O402	256	106	42	64	C4xC4xC16	1	105	1	104	signed	other	-	8	1	1	-	0	-	256	64	0		-	-	-	-
+O403	256	106	42	64	C4xC8xC8	1	105	1	104	signed	other	-	4	2	2	-	0	5	64	64	0		-	-	-	-
+O404	256	106	42	64	C8xC32	1	105	1	104	signed	other	-	16	1	1	-	0	-	256	64	0		-	-	-	-
+O405	256	154	54	100	C2xC2xC8xC8	1	136	18	118	signed	other	-	4	2	2	-	0	5	64	4	0		5	5	-	-
+O406	256	154	54	100	C4xC8xC8	1	136	18	118	signed	other	-	4	2	2	-	0	5	64	4	0		5	5	-	-
+O407	256	154	90	64	C2xC2xC2xC2xC2xC2xC4	1	153	1	152	signed	other	-	2	1	1	-	0	-	256	64	0		-	-	-	-
+O408	256	154	90	64	C2xC2xC2xC2xC2xC8	1	153	1	152	signed	other	-	4	1	1	-	0	-	256	64	0		-	-	-	-
+O409	256	154	90	64	C2xC2xC2xC2xC4xC4	1	153	1	152	signed	other	-	2	2	2	-	1	3	64	64	0		-	-	-	-
+O410	256	154	90	64	C2xC2xC2xC4xC8	1	153	1	152	signed	other	-	4	1	1	-	0	-	256	64	0		-	-	-	-
+O411	256	154	90	64	C2xC2xC4xC4xC4	1	153	1	152	signed	other	-	2	1	1	-	0	-	256	64	0		-	-	-	-
+O412	256	154	90	64	C2xC2xC4xC16	1	153	1	152	signed	other	-	8	1	1	-	0	-	256	64	0		-	-	-	-
+O413	256	154	90	64	C2xC2xC8xC8	1	153	1	152	signed	other	PDS(153;[92],[90])	4	4	4	-	1	3,5	16	64	0		-	-	-	-
+O414	256	154	90	64	C2xC4xC4xC8	1	153	1	152	signed	other	-	4	1	1	-	0	-	256	64	0		-	-	-	-
+O415	256	154	90	64	C2xC8xC16	1	153	1	152	signed	other	-	8	1	1	-	0	-	256	64	0		-	-	-	-
+O416	256	154	90	64	C4xC4xC4xC4	1	153	1	152	signed	other	PDS(153;[92],[90])	2	2	2	-	1	3	16	64	0		-	-	-	-
+O417	256	154	90	64	C4xC8xC8	1	153	1	152	signed	other	-	4	2	2	-	0	5	64	64	0		-	-	-	-
+O418	256	174	74	100	C2xC2xC8xC8	1	156	18	138	signed	other	-	4	2	2	-	0	5	64	4	0		5	5	-	-
+O419	256	174	74	100	C4xC8xC8	1	156	18	138	signed	other	-	4	2	2	-	0	5	64	4	0		5	5	-	-
+O420	256	174	110	64	C2xC2xC2xC2xC2xC2xC2xC2	1	171	3	168	signed	other	-	1	1	1	-	trivial	-	256	64	0		-	-	-	-
+O421	256	174	110	64	C2xC2xC2xC2xC2xC2xC4	1	171	3	168	signed	other	-	2	1	1	-	0	-	256	64	0		-	-	-	-
+O422	256	174	110	64	C2xC2xC2xC2xC2xC8	1	171	3	168	signed	other	-	4	1	1	-	0	-	256	64	0		-	-	-	-
+O423	256	174	110	64	C2xC2xC2xC2xC4xC4	1	171	3	168	signed	other	-	2	1	1	-	0	-	256	64	0		-	-	-	-
+O424	256	174	110	64	C2xC2xC2xC4xC8	1	171	3	168	signed	other	-	4	1	1	-	0	-	256	64	0		-	-	-	-
+O425	256	174	110	64	C2xC2xC4xC4xC4	1	171	3	168	signed	other	-	2	1	1	-	0	-	256	64	0		-	-	-	-
+O426	256	174	110	64	C2xC4xC4xC8	1	171	3	168	signed	other	-	4	1	1	-	0	-	256	64	0		-	-	-	-
+O427	256	174	110	64	C4xC4xC4xC4	1	171	3	168	signed	other	-	2	1	1	-	0	-	256	64	0		-	-	-	-
+O428	256	196	132	64	C2xC2xC2xC2xC2xC2xC2xC2	1	190	6	184	signed	other	-	1	1	1	-	trivial	-	256	64	0		-	-	-	-
+O429	256	196	132	64	C2xC2xC2xC2xC2xC2xC4	1	190	6	184	signed	other	-	2	1	1	-	0	-	256	64	0		-	-	-	-
+O430	256	196	132	64	C2xC2xC2xC2xC2xC8	1	190	6	184	signed	other	-	4	1	1	-	0	-	256	64	0		-	-	-	-
+O431	256	196	132	64	C2xC2xC2xC2xC4xC4	1	190	6	184	signed	other	-	2	2	2	-	1	3	64	64	0		-	-	-	-
+O432	256	196	132	64	C2xC2xC2xC2xC16	1	190	6	184	signed	other	-	8	1	1	-	0	-	256	64	0		-	-	-	-
+O433	256	196	132	64	C2xC2xC2xC4xC8	1	190	6	184	signed	other	-	4	1	1	-	0	-	256	64	0		-	-	-	-
+O434	256	196	132	64	C2xC2xC4xC4xC4	1	190	6	184	signed	other	-	2	1	1	-	0	-	256	64	0		-	-	-	-
+O435	256	196	132	64	C2xC4xC4xC8	1	190	6	184	signed	other	-	4	1	1	-	0	-	256	64	0		-	-	-	-
+O436	256	196	132	64	C4xC4xC4xC4	1	190	6	184	signed	other	-	2	2	2	-	1	3	16	64	0		-	-	-	-
+O437	256	220	156	64	C2xC2xC2xC2xC2xC2xC2xC2	1	210	10	200	signed	other	-	1	1	1	-	trivial	-	256	64	0		-	-	-	-
+O438	256	220	156	64	C2xC2xC2xC2xC2xC2xC4	1	210	10	200	signed	other	-	2	1	1	-	0	-	256	64	0		-	-	-	-
+O439	256	220	156	64	C2xC2xC2xC2xC2xC8	1	210	10	200	signed	other	-	4	1	1	-	0	-	256	64	0		-	-	-	-
+O440	256	220	156	64	C2xC2xC2xC2xC4xC4	1	210	10	200	signed	other	-	2	1	1	-	0	-	256	64	0		-	-	-	-
+O441	256	220	156	64	C2xC2xC2xC4xC8	1	210	10	200	signed	other	-	4	1	1	-	0	-	256	64	0		-	-	-	-
+O442	256	220	156	64	C2xC2xC4xC4xC4	1	210	10	200	signed	other	-	2	1	1	-	0	-	256	64	0		-	-	-	-
+O443	256	220	156	64	C2xC4xC4xC8	1	210	10	200	signed	other	-	4	1	1	-	0	-	256	64	0		-	-	-	-
+O444	256	220	156	64	C4xC4xC4xC4	1	210	10	200	signed	other	-	2	2	2	-	1	3	16	64	0		-	-	-	-
+O445	270	105	24	81	C3xC3xC30	1	93	12	81	signed	other	-	8	1	1	-	0	-	270	27	0		-	-	-	-
+O446	270	117	36	81	C3xC3xC30	1	9	108	-99	signed	other	-	8	1	1	-	0	-	270	27	0		-	-	-	-
+O447	273	84	3	81	C273	1	57	27	30	signed	other	-	144	12	12	-	0	61,92	1	3	0		-	-	-	-
+O448	285	213	17	196	C285	1	142	71	71	signed	other	-	144	36	36	-	0	4,17	1	1	6	True	2,7	-	2,7	-
+O449	291	241	180	61	C291	1	235	6	229	signed	other	-	192	3	3	-	0	61	3	1	3	True	61	61	-	-
+O450	297	108	27	81	C3xC3xC33	1	99	9	90	signed	other	-	20	1	1	-	0	-	297	27	0		-	-	-	-
+O451	297	108	27	81	C3xC99	1	99	9	90	signed	other	-	60	1	1	-	0	-	297	27	0		-	-	-	-
+O452	297	120	39	81	C3xC3xC33	1	6	114	-108	signed	other	-	20	1	1	-	0	-	297	27	0		-	-	-	-
+O453	297	201	120	81	C3xC3xC33	1	6	195	-189	signed	other	-	20	1	1	-	0	-	297	27	0		-	-	-	-
+O454	301	241	162	79	C301	1	231	10	221	signed	other	-	252	3	3	-	0	79	1	1	3	True	79	79	-	-
+O455	315	187	43	144	C3xC105	1	152	35	117	signed	other	-	48	4	4	-	0	8	7	9	0		2	-	2	-
+O456	320	80	16	64	C2xC2xC2xC2xC2xC10	1	4	76	-72	signed	other	-	4	1	1	-	0	-	320	64	0		-	-	-	-
+O457	320	80	16	64	C2xC2xC2xC2xC20	1	76	4	72	signed	other	-	8	1	1	-	0	-	320	64	0		-	-	-	-
+O458	320	80	16	64	C2xC2xC4xC20	1	76	4	72	signed	other	-	8	1	1	-	0	-	320	64	0		-	-	-	-
+O459	320	256	192	64	C2xC2xC2xC2xC2xC10	1	252	4	248	signed	other	-	4	1	1	-	0	-	320	64	0		-	-	-	-
+O460	320	256	192	64	C2xC2xC2xC2xC20	1	252	4	248	signed	other	-	8	1	1	-	0	-	320	64	0		-	-	-	-
+O461	320	256	192	64	C2xC2xC4xC20	1	252	4	248	signed	other	-	8	1	1	-	0	-	320	64	0		-	-	-	-
+O462	324	83	2	81	C3xC3xC3xC12	1	28	55	-27	signed	other	-	4	1	1	-	0	-	324	81	0		-	-	-	-
+O463	324	83	2	81	C3xC3xC6xC6	1	28	55	-27	signed	other	-	2	1	1	-	0	-	324	81	0		-	-	-	-
+O464	324	83	2	81	C3xC3xC36	1	55	28	27	signed	other	-	12	1	1	-	0	-	324	81	0		-	-	-	-
+O465	324	83	2	81	C3xC6xC18	1	55	28	27	signed	other	-	6	1	1	-	0	-	324	81	0		-	-	-	-
+O466	324	83	2	81	C9xC36	1	55	28	27	signed	other	-	12	1	1	-	0	-	324	81	0		-	-	-	-
+O467	324	83	2	81	C18xC18	1	55	28	27	signed	other	-	6	1	1	-	0	-	324	81	0		-	-	-	-
+O468	324	87	6	81	C3xC3xC3xC12	1	66	21	45	signed	other	-	4	1	1	-	0	-	324	81	0		-	-	-	-
+O469	324	87	6	81	C3xC3xC6xC6	1	66	21	45	signed	other	-	2	1	1	-	0	-	324	81	0		-	-	-	-
+O470	324	87	6	81	C9xC36	1	66	21	45	signed	other	-	12	1	1	-	0	-	324	81	0		-	-	-	-
+O471	324	87	6	81	C18xC18	1	66	21	45	signed	other	-	6	1	1	-	0	-	324	81	0		-	-	-	-
+O472	324	93	12	81	C3xC3xC3xC12	1	15	78	-63	signed	other	-	4	1	1	-	0	-	324	81	0		-	-	-	-
+O473	324	93	12	81	C3xC3xC6xC6	1	15	78	-63	signed	other	-	2	1	1	-	0	-	324	81	0		-	-	-	-
+O474	324	93	12	81	C9xC36	1	78	15	63	signed	other	-	12	1	1	-	0	-	324	81	0		-	-	-	-
+O475	324	93	12	81	C18xC18	1	78	15	63	signed	other	-	6	1	1	-	0	-	324	81	0		-	-	-	-
+O476	324	101	20	81	C3xC3xC3xC12	1	91	10	81	signed	other	-	4	1	1	-	0	-	324	81	0		-	-	-	-
+O477	324	101	20	81	C3xC3xC6xC6	1	91	10	81	signed	other	-	2	1	1	-	0	-	324	81	0		-	-	-	-
+O478	324	101	20	81	C3xC3xC36	1	91	10	81	signed	other	-	12	1	1	-	0	-	324	81	0		-	-	-	-
+O479	324	101	20	81	C3xC6xC18	1	91	10	81	signed	other	-	6	1	1	-	0	-	324	81	0		-	-	-	-
+O480	324	111	30	81	C3xC3xC3xC12	1	105	6	99	signed	other	-	4	1	1	-	0	-	324	81	0		-	-	-	-
+O481	324	111	30	81	C3xC3xC6xC6	1	105	6	99	signed	other	-	2	1	1	-	0	-	324	81	0		-	-	-	-
+O482	324	111	30	81	C3xC3xC36	1	105	6	99	signed	other	-	12	1	1	-	0	-	324	81	0		-	-	-	-
+O483	324	111	30	81	C3xC6xC18	1	105	6	99	signed	other	-	6	1	1	-	0	-	324	81	0		-	-	-	-
+O484	324	111	30	81	C9xC36	1	105	6	99	signed	other	-	12	1	1	-	0	-	324	81	0		-	-	-	-
+O485	324	111	30	81	C18xC18	1	105	6	99	signed	other	-	6	1	1	-	0	-	324	81	0		-	-	-	-
+O486	324	123	42	81	C3xC3xC3xC12	1	120	3	117	signed	other	-	4	1	1	-	0	-	324	81	0		-	-	-	-
+O487	324	123	42	81	C3xC3xC6xC6	1	120	3	117	signed	other	-	2	1	1	-	0	-	324	81	0		-	-	-	-
+O488	324	123	42	81	C3xC3xC36	1	120	3	117	signed	other	-	12	1	1	-	0	-	324	81	0		-	-	-	-
+O489	324	123	42	81	C3xC6xC18	1	120	3	117	signed	other	-	6	1	1	-	0	-	324	81	0		-	-	-	-
+O490	324	123	42	81	C9xC36	1	120	3	117	signed	other	-	12	1	1	-	0	-	324	81	0		-	-	-	-
+O491	324	123	42	81	C18xC18	1	120	3	117	signed	other	-	6	1	1	-	0	-	324	81	0		-	-	-	-
+O492	324	213	132	81	C3xC3xC3xC12	1	210	3	207	signed	other	-	4	1	1	-	0	-	324	81	0		-	-	-	-
+O493	324	213	132	81	C3xC3xC6xC6	1	210	3	207	signed	other	-	2	1	1	-	0	-	324	81	0		-	-	-	-
+O494	324	213	132	81	C3xC3xC36	1	210	3	207	signed	other	-	12	1	1	-	0	-	324	81	0		-	-	-	-
+O495	324	213	132	81	C3xC6xC18	1	210	3	207	signed	other	-	6	1	1	-	0	-	324	81	0		-	-	-	-
+O496	324	213	132	81	C9xC36	1	210	3	207	signed	other	-	12	1	1	-	0	-	324	81	0		-	-	-	-
+O497	324	213	132	81	C18xC18	1	210	3	207	signed	other	-	6	1	1	-	0	-	324	81	0		-	-	-	-
+O498	331	301	270	31	C331	1	300	1	299	signed	other	-	330	3	3	-	0	31	1	1	3	True	31	31	-	-
+O499	338	173	4	169	C13xC26	1	67	106	-39	signed	other	-	12	1	1	-	0	-	338	169	0		-	-	-	-
+O500	343	99	1	98	C7xC49	1	60	39	21	signed	other	-	42	1	1	-	0	-	343	49	0		2	-	2	2
+O501	343	100	2	98	C7xC49	1	64	36	28	signed	other	-	42	1	1	-	0	-	343	49	0		2	-	2	-
+O502	343	115	17	98	C7xC7xC7	1	96	19	77	signed	other	-	6	1	1	-	0	-	343	49	0		2	-	2	-
+O503	351	114	33	81	C3xC3xC39	1	3	111	-108	signed	other	-	24	1	1	-	0	-	351	27	0		-	-	-	-
+O504	363	122	1	121	C11xC33	1	72	50	22	signed	other	-	20	10	10	-	0	4,7	3	121	0		-	-	-	-
+O505	363	282	39	243	C363	1	201	81	120	signed	other	-	220	5	5	-	0	124	3	3	0		-	-	-	-
+O506	367	301	218	83	C367	1	292	9	283	signed	other	-	366	3	3	-	0	83	1	1	3	True	83	83	-	-
+O507	384	68	4	64	C2xC2xC2xC2xC2xC2xC6	1	54	14	40	signed	other	-	2	1	1	-	0	-	384	64	0		-	-	-	-
+O508	384	68	4	64	C2xC2xC2xC2xC2xC12	1	54	14	40	signed	other	-	4	1	1	-	0	-	384	64	0		-	-	-	-
+O509	384	72	8	64	C2xC2xC2xC2xC2xC2xC6	1	8	64	-56	signed	other	-	2	1	1	-	0	-	384	64	0		-	-	-	-
+O510	384	72	8	64	C2xC2xC2xC2xC2xC12	1	8	64	-56	signed	other	-	4	1	1	-	0	-	384	64	0		-	-	-	-
+O511	399	158	37	121	C399	1	140	18	122	signed	other	-	216	6	6	-	0	11	1	1	6	True	11	11	-	-
+O512	399	313	192	121	C399	1	295	18	277	signed	other	-	216	6	6	-	0	11	1	1	6	True	11	11	-	-
+O513	399	350	7	343	C399	1	203	147	56	signed	other	-	216	9	9	-	0	58,64	3	7	0		-	-	-	-
+O514	405	84	3	81	C3xC3xC3xC15	1	24	60	-36	signed	other	-	8	1	1	-	0	-	405	81	0		-	-	-	-
+O515	405	84	3	81	C9xC45	1	60	24	36	signed	other	-	24	6	6	-	0	11	5	81	0		-	-	-	-
+O516	405	105	24	81	C9xC45	1	102	3	99	signed	other	-	24	1	1	-	0	-	405	81	0		-	-	-	-
+O517	409	361	308	53	C409	1	358	3	355	signed	other	-	408	3	3	-	0	53	1	1	3	True	53	53	-	-
+O518	459	299	155	144	C3xC3xC51	1	283	16	267	signed	other	-	32	4	4	-	0	4	27	9	0		2	-	2	-
+O519	469	433	396	37	C469	1	432	1	431	signed	other	-	396	3	3	-	0	37	1	1	3	True	37	37	-	-
+O520	484	123	2	121	C11xC44	1	45	78	-33	signed	other	-	20	1	1	-	0	-	484	121	0		-	-	-	-
+O521	484	123	2	121	C22xC22	1	45	78	-33	signed	other	-	10	1	1	-	0	-	484	121	0		-	-	-	-
+O522	484	127	6	121	C11xC44	1	36	91	-55	signed	other	-	20	1	1	-	0	-	484	121	0		-	-	-	-
+O523	484	127	6	121	C22xC22	1	36	91	-55	signed	other	-	10	1	1	-	0	-	484	121	0		-	-	-	-
+O524	499	397	258	139	C499	1	378	19	359	signed	other	-	498	3	3	-	0	139	1	1	3	True	139	139	-	-
+O525	243	121	40	81	C3xC3xC3xC9	1	110	11	99	signed	other	-	6	1	1	-	0	-	243	81	0		-	-	-	-
+O526	243	121	40	81	C3xC9xC9	1	110	11	99	signed	other	-	6	1	1	-	0	-	243	81	0		-	-	-	-
+O527	243	121	40	81	C9xC27	1	110	11	99	signed	other	-	18	1	1	-	0	-	243	81	0		-	-	-	-
+O528	243	121	40	81	C3xC3xC27	1	110	11	99	signed	other	-	18	1	1	-	0	-	243	81	0		-	-	-	-
+O529	324	137	56	81	C3xC3xC6xC6	1	136	1	135	signed	other	PDS(136;[58],[56])	2	2	2	-	1	5	4	81	0		-	-	-	-

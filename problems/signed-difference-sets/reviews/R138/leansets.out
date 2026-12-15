@@ -1,0 +1,13 @@
+def sds :
+    ZMod 7 × ZMod 49 → SignType :=
+7.4(a) printed == Lean N31752: True
+7.4(b) printed == Lean CW91: True
+def sds :
+    ZMod 285 → SignType :=
+7.5 printed == Lean N21455: False
+   equivalent (sign, t, g): (1, 1, (95,))
+def sds : ZMod 217 → SignType :=
+  fun x => ofMasks plus minus (Indexed.equiv x)
+7.6 printed == Lean N11602: True
+7.7(a) printed == Lean N170: True
+7.7(b) printed == Lean N672: True

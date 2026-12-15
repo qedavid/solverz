@@ -1,0 +1,11 @@
+gaps: 1066 (case, rule) runs on 650 cases; KILL 0 []; undecided (timeout, node cap, error) 10
+  ('C91Q2', 'N24490'): ('TIMEOUT', 'over 60 s', '60.18')
+  ('C91Q2', 'N35840'): ('TIMEOUT', 'over 60 s', '60.18')
+  ('C91Q2', 'N36846'): ('TIMEOUT', 'over 60 s', '60.2')
+  ('C91Q2', 'N62263'): ('TIMEOUT', 'over 60 s', '60.24')
+  ('C91Q2', 'N70459'): ('TIMEOUT', 'over 60 s', '60.23')
+  ('C91S', 'N35840'): ('TIMEOUT', 'over 60 s', '60.02')
+  ('C91S', 'N36846'): ('TIMEOUT', 'over 60 s', '60.04')
+  ('C91S', 'N70459'): ('TIMEOUT', 'over 60 s', '60.24')
+  ('RuleT', 'N44181'): ('ERR', "Capped('search over the node cap')", '16.02')
+  ('RuleT', 'N5644'): ('ERR', "Capped('search over the node cap')", '19.39')
