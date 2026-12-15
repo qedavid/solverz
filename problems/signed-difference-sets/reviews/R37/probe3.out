@@ -1,0 +1,10 @@
+R37/Probe3.lean:23:33: error: failed to synthesize
+  Decidable (IsSDS 4 0 ![1, -1, -1, 0, -1, 0, 0])
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+'cw195_100_not_hasSDS'' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m30.526s
+user	0m0.140s
+sys	0m0.232s
+done

@@ -1,0 +1,11 @@
+== the five open cases
+N25493 (308, 187, 66) p = 11 (a): t exists True hypotheses True | n square True n <= 4|H|: 121 <= 112 ; (p-4)(n-|H|) <= 3 lambda: 651 <= 198 | conclusion holds: False
+N25503 (308, 209, 88) p = 11 (a): t exists True hypotheses True | n square True n <= 4|H|: 121 <= 112 ; (p-4)(n-|H|) <= 3 lambda: 651 <= 264 | conclusion holds: False
+N54221 (440, 245, 20) p = 5 (a): t exists True hypotheses True | n square True n <= 4|H|: 225 <= 352 ; (p-4)(n-|H|) <= 3 lambda: 137 <= 60 | conclusion holds: False
+N43541 (396, 231, 6) p = 3 (b): t exists True | p(p-1)n <= (v/p)(p^2-1): 1350 <= 1056 | conclusion holds: False
+N54604 (441, 224, 28) p = 7 (b): t exists True | p(p-1)n <= (v/p)(p^2-1): 8232 <= 3024 | conclusion holds: False
+== stored sets
+(a): (set, p) pairs in the printed hypotheses: 3 violations: 0 | (b): pairs 0 violations 0
+== the hypothesis on delta in group terms: a character of order 2 with theta(delta) = -1 exists iff delta is not in 2H;
+   one of order dividing 4 exists iff delta is not in 4H
+pairs (H, delta) tested: 204 disagreements: 0

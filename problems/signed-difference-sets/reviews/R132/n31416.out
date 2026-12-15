@@ -1,0 +1,17 @@
+validate is_sds fano (7,3,1): True  CW(7,4) (7,4,0): True  Singer (13,4,1): True  broken fano {1,2,5}: False
+validate exhaust (7,3,1) t=2 s=3: [(0, 0, 0, 1, 0, 1, 1), (0, 1, 1, 0, 1, 0, 0)]
+validate exhaust (13,4,1) t=3 s=4: [(1, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 1, 0), (1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 1), (1, 0, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0)]
+validate exhaust (7,4,0) t=2 s=2: [(-1, 0, 0, 1, 0, 1, 1), (-1, 1, 1, 0, 1, 0, 0)]
+v k lam n: 341 21 1 20  factor v: {11: 1, 31: 1}  factor n: {2: 2, 5: 1}  admissible s: [-19, 19]
+  beta(s=-19) = 3  old bound v-2|s|+lam = 304
+  beta(s=19) = 3  old bound v-2|s|+lam = 304
+M_5 = 5  M_2 = 4  good primes for t=5: [5]
+units t != 1 with M_t > beta: 23 [2, 4, 5, 8, 16, 25, 32, 36, 56, 64, 67, 125, 128, 171, 180, 191, 218, 256, 273, 280, 284, 311, 335]  same without q^0: True
+W divisible by 5 needs 5 | n: True  5 > beta: True
+orbits of x->5x: 33  sizes: [1, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 5, 5, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15]
+exhaust t=5 s=-19: candidates 544, SDS found 0
+exhaust t=5 s=19: candidates 544, SDS found 0
+E35 group <2,5>: orbit sizes [1, 10, 15, 15, 150, 150]
+|<2,5>| = 150  firing units generate it: True
+exhaust <2,5> s=-19: candidates 0, SDS found 0
+exhaust <2,5> s=19: candidates 0, SDS found 0

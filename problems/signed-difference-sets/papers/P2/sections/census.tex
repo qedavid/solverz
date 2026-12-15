@@ -1,0 +1,279 @@
+\section{Application to Gordon's table}\label{sec:census}\label{sec:tables}
+
+We apply the nonexistence criteria of Sections~\ref{sec:family3}--\ref{sec:family7} and the constructions of
+Section~\ref{sec:family8} to the cases open in version~2.0 of Gordon's table. They settle most of these cases, each
+by a formalized theorem. We then give the state of the table after this paper, classify the cases not settled here by
+the first hypothesis of our criteria that fails, and apply the criteria to tables of difference sets and weighing
+matrices.
+
+\subsection{The table and its versions}\label{sec:gordon-table}
+
+The cases of Gordon's table~\cite{gordon-db,gordon-db-0363d5b} (Section~\ref{sec:intro-table}) are given by the
+invariant factors of their group, and all counts here are counts of cases. From here on, \emph{a set} means a signed
+difference set.
+
+Version~1.2 of the table (24 April 2026) has \tableRows{} cases with $\tableVmin\le v\le\tableVmax$ and $\lambda$
+between \tableLamMin{} and \tableLamMax; \sourceOpen{} of them are listed as open, \sourceNo{} as having no signed
+difference set, and the others as having one. He and Wu~\cite{he-wu} decided \heWuSettled{} of the open cases:
+\heWuNone{} by four nonexistence criteria, above all their self-conjugate prime obstruction~\cite[Thm.~3.2]{he-wu},
+and \heWuExists{} by constructions; our work began from the \openSnapshot{}
+cases they leave open. Version~2.0 of the table (12 November 2026)~\cite{gordon-db-0363d5b} adds their results, Gordon's own searches and constructions, and corrections of entries, some of them
+sent by us on 9 November 2026. It decides \gordonVtwoDecidedAfterHeWu{} of these \openSnapshot{} cases. We settle
+\gordonSettledVtwo{} of them as well, and verify \gordonVerified{} more, which published results decide. For
+\gordonDecidedOursFirst{} of the \gordonSettledVtwo{} our repository was the first public record. Version~2.0 agrees with our result on each, and we count none of them as ours. The \gordonVtwoOpen{} cases
+that version~2.0 lists as open are the reference of every count (Section~\ref{sec:intro}).
+
+\subsection{Results by family}\label{sec:settling}
+
+We assign each case that we settle to the first family of results, in the order of the sections, that settles it: by
+the criterion of its formal proof, or by a test of one of its criteria run on every case. The direct searches of
+Appendix~\ref{app:searches} come after Section~\ref{sec:family7}, and a case with a set goes to the constructions.
+Figure~\ref{fig:sieve} shows this assignment. Appendix~\ref{app:reach} gives, as supplementary data, the cases that each
+family and each criterion settles wherever it stands, and the overlaps of the families.
+
+\input{figures/sieve}
+
+\subsection{The signed difference sets of this paper}\label{sec:setsfound}
+
+The \ourExists{} cases settled here with a set have \exTriples{} parameter sets $(v,k,\lambda)$ (Table~\ref{tab:triples}
+in Appendix~\ref{app:triples}). For \exTriplesNew{} of the \exTriples{} parameter sets, no set with these parameters
+on another group is in version~2.0 of Gordon's table or in a published result (Table~\ref{tab:corrections});
+Appendix~\ref{app:others} gives the first public records of these sets. All have
+$\lambda>0$ and both signs, which the parameters force: none of them satisfies $k(k-1) = \lambda(v-1)$, so none admits a
+difference set or the negative of one. Table~\ref{tab:methods} counts the sets by the method that produced them; the
+searches are described in Appendix~\ref{app:searches}, and Lean checks each set.
+
+\begin{example}\label{ex:n49}
+The smallest set that our searches found, with parameters $(25,12,1)$ in $\mathbb{Z}_5\times\mathbb{Z}_5$ (a case
+that version~2.0 and Masselot's dataset~\cite{masselot} also decide, so not among the \ourExists{} cases), is
+\[
+  D = \{(0,0),(1,4),(2,1),(3,0),(3,1),(3,3),(4,1),(4,3),(4,4)\}-\{(2,3),(2,4),(4,2)\},
+\]
+the first nine elements with coefficient $1$ and the last three with coefficient $-1$; here $s = 6$. Up to an affine
+map it is a signed union of four cyclotomic classes of order~$8$ in $\mathrm{GF}(25)$
+(Section~\ref{sec:cyclotomy}).
+\end{example}
+
+\needspace{0.62\textheight}
+\input{build/existence-methods}
+
+\subsection{The state of the table}\label{sec:state}\label{sec:sources}\label{sec:corrections}
+
+Table~\ref{tab:tiers} gives the state of the \gordonVtwoOpen{} cases open in version~2.0 after this paper, by the kind
+of evidence that decides them (\emph{settled}, \emph{verified} and \emph{not settled here} as defined in
+Section~\ref{sec:intro}); Table~\ref{tab:state} in Appendix~\ref{app:tables} gives it by source. For the evidence of other
+sources on the cases not settled here we record its kind and do not vouch for it.
+
+\begin{table}[ht]\small
+\caption{The cases open in version~2.0 of Gordon's table after this paper.}\label{tab:tiers}
+\begin{tabular}{@{}p{0.8\textwidth}r@{}}
+\toprule
+Settled here: \ourExists{} with a set, \ourNone{} without & \ourRows\\
+Verified here, decided elsewhere: & \sieveElsewhere\\
+\quad by published results (Table~\ref{tab:corrections}) & \correctionsOpen\\
+\quad by sets of Johnson's dataset~\cite{johnson-sds} & \johnsonCertified\\
+Not settled here: & \stillOpen\\
+\quad a formal proof of nonexistence in another source, compiled here & \openClaimLean\\
+\quad a script that recomputes the case, not run here & \openClaimReplay\\
+\quad a written proof, not checked here & \openClaimWritten\\
+\quad an answer claimed without public evidence & \openClaimClaim\\
+\quad decided in no source we know (\emph{open}) & \unionOpen\\
+\midrule
+Open in version~2.0 & \gordonVtwoOpen\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Version~2.0 lists as open \correctionsOpen{} cases that published results decide (Table~\ref{tab:corrections}): sets
+of Gordon~\cite{gordon}, of He, Chen and Ge~\cite{hcg} and, for the cyclic cases \literatureOpenList, of Feng,
+Momihara and Xiang~\cite[Table~1]{fmx}, given as three-valued Gauss periods, and a remark of Delsarte, Goethals
+and Seidel~\cite[\S2, remark~(ii)]{dgs71} on matrices with zero diagonal (Proposition~\ref{res:onezero}). We
+verify these results formally, as we do Johnson's sets; for several of his sets his preprint~\cite{johnson-p2b} gives the
+construction (Appendix~\ref{app:tables}).
+
+\begin{table}[!ht]\small
+\caption{Cases open in version~2.0 of Gordon's table that published results decide.}\label{tab:corrections}
+\begin{tabular}{@{}p{0.52\textwidth}p{0.42\textwidth}@{}}
+\toprule
+Cases & Construction or result\\
+\midrule
+\raggedright $(211,106,51)$, $(223,112,54)$, $(239,120,58)$, $(251,126,61)$, $(263,132,64)$, $(271,136,66)$,
+$(419,210,103)$, cyclic; $(243,122,59)$ in $\mathbb{Z}_3^5$; $(343,172,84)$ in $\mathbb{Z}_7^3$ & a set: Paley sets
+with zero~\cite[Prop.~2.3]{gordon}\tabularnewline
+$(421,316,25)$, cyclic & \raggedright a set: quartic residue classes~\cite[Prop.~5.5(2)]{hcg}\tabularnewline
+$(243,82,1)$ in $\mathbb{Z}_3^5$ & \raggedright a set: \cite[Thm.~4.1]{hcg} at $m = 2$ with $x_1 = 0$ (the printed
+Example~4.2 is not a signed set)\tabularnewline
+\raggedright \literatureOpenList, cyclic & \raggedright a set: three-valued Gauss periods~\cite[Table~1]{fmx}\tabularnewline
+\raggedright $(243,242,49)$ in $\mathbb{Z}_3^5$; $(244,243,74)$ in $\mathbb{Z}_2\times\mathbb{Z}_{122}$ and in
+$\mathbb{Z}_{244}$ & \raggedright no set:~\cite[\S2, remark~(ii)]{dgs71}, after Bridges and Ryser (Proposition~\ref{res:onezero})\tabularnewline
+\bottomrule
+\end{tabular}
+\end{table}
+
+The formal proofs of other sources we compiled in their authors' environments (Section~\ref{sec:method}). The written
+proofs are those of Johnson's preprint~\cite[Thms.~A--D]{johnson-135} for the cases with $v = 135$ and $n = 36$ in
+$\mathbb{Z}_3^3\times\mathbb{Z}_5$ and $\mathbb{Z}_3\times\mathbb{Z}_9\times\mathbb{Z}_5$ that are not settled here.
+The \unionOpen{} open cases have \unionOpenTriples{} parameter sets;
+the smallest is \unionOpenSmallest, and all \openBelowUnionMin{} cases not settled here with $v<\unionOpenMinV$ are
+claimed as decided in~\cite{johnson-sds}.
+
+Our computer searches found no set for \openSearched{} of the cases not settled here, among them all \openCoprime{}
+with $\gcd(v,n) = 1$. For \openSearchExhStrict{} of these the search is exhaustive and every reduction it uses is
+published or formalized (label E), and for \openSearchExhReviewOnly{} more it is exhaustive, but one reduction is
+proved only in our notes, reviewed by an AI agent (label E$'$, Appendix~\ref{app:opensearch}). Lean does not check these searches, so none of these cases counts
+as settled here. Of the \unionOpen{} cases decided in no source we know, \unionOpenSearchExh{} have an
+exhaustive search of ours.
+
+\FloatBarrier
+\subsection{The cases not settled here}\label{sec:open}
+
+The \stillOpen{} cases not settled here have \openTriples{} parameter sets and $v\le\openVmax$; \openNonCyclic{} are
+in non-cyclic and \openCyclic{} in cyclic groups, and for \openSquare{} the order $n$ is a square.
+
+\paragraph{Types.}\label{sec:open-why}
+Table~\ref{tab:opentypes} sorts the cases not settled here by the first hypothesis of our criteria that fails. If $\gcd(v,n) = 1$, a
+translate of $D$ is fixed by $M(n,e)$, $e = \exp G$ (Corollary~\ref{thm:mcfarland}), and the other criteria need a prime
+divisor of $n$ self-conjugate modulo a divisor $w>2$ of $e$. Either $M(n,e)$ is trivial modulo $e$ (in
+\openTrivialMultFixed{} cases because a prime $q\mid n$ has $q\equiv1\pmod e$, in \openTrivialMultMeet{} because the
+groups $\langle q\rangle$ meet only in $1$), or no prime divisor of $n$ is self-conjugate, or the self-conjugate ones
+all divide $n$ to an even power, so that the congruences of Corollary~\ref{thm:turyn} can be met; an odd power is
+excluded by~\cite[Thm.~3.2]{he-wu} and occurs in no case here. What is left is a search over the orbits of $M(n,e)$, in the last type a lift from
+the self-conjugate quotient.
+
+If a prime $p$ divides both $v$ and $n$, no multiplier theorem that we know applies to $G$ itself
+(Result~\ref{res:mcfarland} needs $\gcd(v,n) = 1$); Corollary~\ref{thm:contracted} gives a
+nontrivial multiplier of the contraction to $G/U$, $U$ the product of the Sylow subgroups at the primes dividing
+$\gcd(v,n)$, in \openGcdQuotientMult{} of these cases, but the lift to $G$ is not decided. Ma's lemma, the criteria
+built on it and the lines of Section~\ref{sec:family7} need the $p$-part of $n$ to be large against the Sylow
+$p$-subgroup. For $p\parallel n$, the cases that Section~\ref{sec:family5} leaves, Ma's lemma gives no condition; for
+$p^2\parallel n$ it gives congruences modulo $p$ only, on one chain of cyclic quotients or, if the Sylow $p$-subgroup
+is not cyclic, on many, where the line criteria apply without deciding; for $p^e\parallel n$, $e\ge3$, the tests of
+its congruences modulo $p^{\lfloor e/2\rfloor}$ and of the criteria built on them (Appendix~\ref{app:reach}) exclude
+none of these cases. Where two primes divide $\gcd(v,n)$, we settle \twoPrimesSettled{} cases, most of them by criteria
+that treat one prime at a time, such as Ma's lemma, but \opentype{TwoPrimes}{cases} are not settled here, and \opentype{TwoPrimes}{union} of them are decided in
+no source we know, the most of any type (Table~\ref{tab:opentypes}).
+In \openSamePrime{} of the cases not settled here $G$ is a $p$-group and $n$ is a power of $p$. There the
+criteria have no second prime to work with, and several of the constructions of Section~\ref{sec:family8}
+are of this kind; for these cases the question is rather one of construction.
+
+\begin{table}[!ht]\small
+\caption{The cases not settled here, by type. In the lower block $p$ is a prime dividing $\gcd(v,n)$.}\label{tab:opentypes}
+\begin{tabular}{@{}lrrrl@{}}
+\toprule
+Type & Cases & Cyclic & Open & Smallest case\\
+\midrule
+\multicolumn{5}{@{}l}{$\gcd(v,n) = 1$}\\
+\quad trivial multiplier group & \opentype{TrivialMult}{cases} & \opentype{TrivialMult}{cyclic} & \opentype{TrivialMult}{union} & \opentype{TrivialMult}{smallest}\\
+\quad no self-conjugate prime & \opentype{NoSelfConj}{cases} & \opentype{NoSelfConj}{cyclic} & \opentype{NoSelfConj}{union} & \opentype{NoSelfConj}{smallest}\\
+\quad self-conjugate, even exponents & \opentype{SelfConjEven}{cases} & \opentype{SelfConjEven}{cyclic} & \opentype{SelfConjEven}{union} & \opentype{SelfConjEven}{smallest}\\
+\multicolumn{5}{@{}l}{$\gcd(v,n) > 1$}\\
+\quad two primes divide $\gcd(v,n)$ & \opentype{TwoPrimes}{cases} & \opentype{TwoPrimes}{cyclic} & \opentype{TwoPrimes}{union} & \opentype{TwoPrimes}{smallest}\\
+\quad $p\parallel n$ & \opentype{PSimple}{cases} & \opentype{PSimple}{cyclic} & \opentype{PSimple}{union} & \opentype{PSimple}{smallest}\\
+\quad $p^2\parallel n$, Sylow cyclic & \opentype{PSquareCyclic}{cases} & \opentype{PSquareCyclic}{cyclic} & \opentype{PSquareCyclic}{union} & \opentype{PSquareCyclic}{smallest}\\
+\quad $p^2\parallel n$, Sylow not cyclic & \opentype{PSquareRank}{cases} & \opentype{PSquareRank}{cyclic} & \opentype{PSquareRank}{union} & \opentype{PSquareRank}{smallest}\\
+\quad $p^{2b}\parallel n$, $b\ge2$ & \opentype{PHighEven}{cases} & \opentype{PHighEven}{cyclic} & \opentype{PHighEven}{union} & \opentype{PHighEven}{smallest}\\
+\quad $p^e\parallel n$, $e\ge3$ odd & \opentype{PHighOdd}{cases} & \opentype{PHighOdd}{cyclic} & \opentype{PHighOdd}{union} & \opentype{PHighOdd}{smallest}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{\texorpdfstring{An example: $(\wkV,\wkK,\wkLam)$ in $\wkGroup$.}{An example.}}\label{sec:open-worked}
+In this smallest case not settled here (Table~\ref{tab:smallest}), $n = \wkN$ is prime, $e = \exp G = \wkExp$ and $\gcd(v,n) = 1$. Since $\wkN\equiv1\pmod{\wkExp}$,
+$M(n,e)$ is trivial modulo $e$, and $\wkN$ is self-conjugate modulo no divisor $w>2$ of $e$. So Corollary~\ref{thm:turyn}, Lemma~\ref{prop:box} and Theorem~\ref{thm:rigid}, which need a self-conjugate prime, do
+not apply, nor does Corollary~\ref{thm:selfconjvalue}, which needs $n$ to be a square. No prime divides both $v$ and
+$n$, so Ma's lemma and the results built on such a prime do not apply; Theorem~\ref{thm:wilbrink} needs
+$n\equiv2\pmod4$, and the quotients of exponent $2$ and $4$ of Theorem~\ref{thm:smallexp} need $v$ even. The quotients
+$\wkQuotThree$, $\wkQuotFive$ and $\wkQuotNine$ carry \wkImgThree, \wkImgFive{} and \wkImgNine{} integer vectors with the
+properties of Result~\ref{lem:contraction} and $s = \wkS$ (the sign of $s$ is fixed by replacing $D$ with $-D$); our
+tests of the criteria of Appendix~\ref{app:reach} find no contradiction. What is left is a search on $G$, and ours are not exhaustive; our form of
+Baumert's method needs $G$ cyclic. The case $(\wkV,\wkTwinK,\wkTwinLam)$ in the same group, with the same
+$n$, has the same structure and is not settled either.
+
+\paragraph{Local and global conditions.}
+Tests on two quotients $G/K_1$ and $G/K_2$ at a time add little: such a pair can exclude a case that no single
+quotient excludes only if $K_1\cap K_2 = 0$ and $K_1+K_2\neq G$, and on \localGlobalCases{} cases in which every
+proper quotient carries a vector with the properties of Result~\ref{lem:contraction}, a computation finds for each
+pair two such vectors that agree on $G/(K_1+K_2)$. The $p+1$ lines of $\mathbb{Z}_p^2$ together
+(Lemma~\ref{thm:ils}), by contrast, exclude $(49,33,4)$ in $\mathbb{Z}_7^2$ and $(361,145,8)$ in $\mathbb{Z}_{19}^2$.
+Proposition~\ref{rem:c7c49}, which is not formalized, excludes the \sevenFortyNineCases{} cases with $n = 196$ in
+$\mathbb{Z}_7\times\mathbb{Z}_{49}$ by an argument on all quotients at once; they remain among the cases not settled
+here.
+
+\begin{table}[ht]\scriptsize\setlength{\tabcolsep}{3pt}
+\caption{The \smallestOpenCount{} smallest cases not settled here. Search: the labels E, E$'$ and N of
+Appendix~\ref{app:opensearch}.}\label{tab:smallest}
+\input{build/tab-smallest-open}
+\end{table}
+
+\FloatBarrier
+\subsection{Gordon's other tables}\label{sec:beyond}\label{sec:dscw}
+
+Difference sets and group-developed weighing matrices are signed difference sets (Section~\ref{sec:beside}), and a
+difference set in $\mathbb{Z}_2\times H = \langle u\rangle\times H$ maps to one with $\lambda = 0$ in $H$ under
+$[u]\mapsto-1$ (Lemma~\ref{rem:fold}). So a criterion of
+Sections~\ref{sec:family3}--\ref{sec:family7} that excludes the signed difference set excludes the object. For
+circulant weighing matrices, Theorem~\ref{thm:cw195} excludes $\mathrm{CW}(195,100)$, which is listed as open
+in~\cite[Table~10]{agz} and in Gordon's table of circulant weighing matrices~\cite{gordon-cw-db}.
+
+\paragraph{Relative difference sets.}
+Gordon's table of relative difference sets~\cite{gordon-rds-db} lists $(m,\allowbreak n,\allowbreak k,\allowbreak\lambda) = (469,\allowbreak n,\allowbreak 208,\allowbreak 92/n)$ for
+$n = 2,4,46,92$ as open. They do not exist, in any group: for $m$ odd and $n$ even, $k$ must be a square by the theorem
+of Bose and Connor~\cite{bose-connor}, \cite[Result~1.1.5(b)]{pott}, as these designs are regular
+($208^2>469\cdot92$); in an abelian group, as $m$ is odd, a character $\chi$ of order $2$ is nontrivial on $N$, so
+$\chi(R)^2 = k$~\cite[Prop.~2.4.2(a)]{pott}. And $208$ is not a square. The argument is formalized for the
+cyclic group only (Appendix~\ref{app:lean}).
+
+\paragraph{Weighing matrices and difference sets.}
+We applied the criteria to the open entries of three tables: the group-developed weighing matrices on abelian groups
+of order below $100$ of Arasu and Hollon~\cite[Table~14]{arasu-hollon}, less those that Tan
+decides~\cite[Table~4]{tan}; Gordon's circulant weighing matrices; and Gordon's difference sets~\cite{gordon-ds-db}
+with $v\le\xt{t4.vmax}$, directly and through the image under $[u]\mapsto-1$ (the four rows of Table~\ref{tab:crosstables}). These exclusions
+are computed (Section~\ref{sec:conventions}), not checked in Lean entry by entry: a program checked the
+hypotheses of the formalized criterion for each entry; a second program, written from the formal statements alone, implements part of the criteria and
+checked them again where it applies, and entries that only one program excludes are given as counts only (computed, not formalized;
+Section~\ref{sec:availability}). Most follow from published theorems, above all
+Turyn's self-conjugacy theorem~\cite{turyn} applied to a quotient, and we claim none as new. Table~\ref{tab:crosstables}
+gives the counts, lower bounds since the scans are partial. Gordon's tables are those of 12 November 2026; each entry of
+the last row stands for one open entry of the table of difference sets in a group $\mathbb{Z}_2\times H$.
+
+\begin{table}[ht]\small
+\caption{Open entries of other tables that the criteria exclude.}\label{tab:crosstables}
+\begin{tabular}{@{}p{0.4\textwidth}rrrr@{}}
+\toprule
+Table & Open & Both programs & First only & Second only\\
+\midrule
+Weighing matrices, abelian groups~\cite{arasu-hollon,tan} & \xt{t1.rows.open} & \xt{t1.both} & \xt{t1.pyOnly} &
+\xt{t1.rsOnly}\\
+Circulant weighing matrices~\cite{gordon-cw-db} & \xt{t2.rows.open} & \xt{t2.both} & \xt{t2.pyOnly} & \xt{t2.rsOnly}\\
+Difference sets~\cite{gordon-ds-db}, $v\le\xt{t4.vmax}$ & \xt{t4.rows.open} & \xt{t4.both} & \xt{t4.pyOnly} &
+\xt{t4.rsOnly}\\
+Difference sets in $\mathbb{Z}_2\times H$, image under $[u]\mapsto-1$ & \xt{t5.rows.open} & \xt{t5.both} & \xt{t5.pyOnly} &
+\xt{t5.rsOnly}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{The parameters $(4606,1536,512)$.}
+Gordon's table of difference sets lists $(4606,\allowbreak 1536,\allowbreak 512)$, the case $t = 5$ of the parameters in Leung, Ma and
+Schmidt's~\cite[Thm.~1.3(ii)]{lms10}, as open in
+$G = \mathbb{Z}_7\times\mathbb{Z}_{658}\cong\mathbb{Z}_2\times\mathbb{Z}_7^2\times\mathbb{Z}_{47}$. Let $D$ be a
+difference set in $G$ with the complementary parameters $(4606,3070,2046)$, so $n = \landerN$. Replacing $D$ by a
+translate, its contraction to $G/\mathbb{Z}_2$ is fixed by $2$ (Corollary~\ref{thm:contracted}), so its contraction $A$ to the
+quotient $\mathbb{Z}_7\times\mathbb{Z}_{47}$, whose kernel has order $\landerKernel$, is constant on the
+\landerOrbits{} orbits of $y\mapsto 2y$, of sizes \landerOrbitSizes. By Result~\ref{lem:contraction} the coefficients
+of $A$ sum to $k = 3070$ and their squares to $n+\landerKernel\lambda = \landerSquares$, and as $D$ is a set, each
+coefficient lies in $[0,\landerKernel]$. No vector with entries in $[0,\landerKernel]$ that is constant on the orbits
+reaches both targets (Appendix~\ref{app:opensearch}). So no such difference set exists in $G$ (computed, not
+formalized; Section~\ref{sec:availability}).
+
+\paragraph{Divisible design graphs.}
+Panasenko and Shalaginov~\cite{panasenko-shalaginov} enumerated all proper connected divisible design graphs on at most $39$
+vertices except for three parameter sets; two of them are $(32,15,6,7,4,8)$, for which two graphs are known, both
+Cayley graphs of a non-abelian group of order~$32$ (labelled $(C_4\times C_4):C_2$
+in~\cite{goryainov-shalaginov}),
+and $(32,17,8,9,4,8)$, for which no graph is known. By the enumeration of Cayley--Deza graphs on fewer than $60$
+vertices~\cite{goryainov-shalaginov}, no Cayley graph has the latter parameters. An independent exhaustive computer
+search confirms the abelian case: no abelian group of order $32$ has a divisible difference set with parameters
+$(32,15,6,7)$ or $(32,17,8,9)$ relative to a subgroup of order $8$, so no divisible design graph with either parameter
+set is a Cayley graph of an abelian group (computed, not formalized; Section~\ref{sec:availability}).
+\FloatBarrier

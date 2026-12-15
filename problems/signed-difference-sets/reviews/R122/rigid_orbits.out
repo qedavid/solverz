@@ -1,0 +1,8 @@
+m=2: groups Z_v, v<=130, with gcd(v,M(m))=1: 55 cumulative; violations 0
+m=3: groups Z_v, v<=130, with gcd(v,M(m))=1: 90 cumulative; violations 0
+  m=4 v=5: M-cond True; knapsack-feasible H-invariant X 1; nontrivial 0
+  m=4 v=25: M-cond True; knapsack-feasible H-invariant X 1; nontrivial 0
+  m=4 v=55: M-cond True; knapsack-feasible H-invariant X 1; nontrivial 0
+  m=4 v=125: M-cond True; knapsack-feasible H-invariant X 1; nontrivial 0
+  m=4 v=127: M-cond True; knapsack-feasible H-invariant X 19; nontrivial 0
+m=4: groups Z_v, v<=130, with gcd(v,M(m))=1: 125 cumulative; violations 0

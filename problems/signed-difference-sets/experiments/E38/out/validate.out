@@ -1,0 +1,25 @@
+N346 route orbit t 2 |W| 2 lean |w| 2 equal True subset True
+N348 route orbit t 2 |W| 4 lean |w| 4 equal True subset True
+N354 route lattice t 1 |W| 8 lean |w| 8 equal True subset True
+N3044 route orbit t 3 |W| 2 lean |w| 2 equal True subset True
+N3058 route orbit t 3 |W| 2 lean |w| 2 equal True subset True
+N3068 route orbit t 3 |W| 2 lean |w| 2 equal True subset True
+N3072 route orbit t 3 |W| 2 lean |w| 2 equal True subset True
+N3074 route orbit t 3 |W| 2 lean |w| 2 equal True subset True
+N3104 route orbit t 3 |W| 2 lean |w| 2 equal True subset True
+N6724 route orbit t 3 |W| 4 lean |w| 4 equal True subset True
+N6742 route orbit t 3 |W| 4 lean |w| 4 equal True subset True
+N6744 route orbit t 3 |W| 4 lean |w| 4 equal True subset True
+N3 lattice q 7 |W| 2 DFS |W| 2 equal True
+N49 lattice q 11 |W| 4 DFS |W| 4 equal True
+N354 lattice q 29 |W| 8 DFS |W| 8 equal True
+N3090 lattice q 23 |W| 32 (no DFS reference)
+N6710 lattice q 5 |W| 4 (no DFS reference)
+N3042 lattice |W| 32 vlat |W| 32 equal True
+N3070 lattice |W| 32 vlat |W| 32 equal True
+N3102 lattice |W| 32 vlat |W| 32 equal True
+N6698 lattice |W| 64 vlat |W| 64 equal True
+N6720 lattice |W| 64 vlat |W| 64 equal True
+N6790 lattice |W| 64 vlat |W| 64 equal True
+N49 exists route lattice |W| 4 sym total FOUND
+N352 exists route orbit |W| 6 sym total FOUND

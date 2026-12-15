@@ -1,0 +1,21 @@
+import SignedDifferenceSets.Transfer.Basic
+import SignedDifferenceSets.Tests.Transfer
+import SignedDifferenceSets.General.Ma
+import SignedDifferenceSets.MaEdge
+import SignedDifferenceSets.IndexQ
+import SignedDifferenceSets.IndexQSign
+
+#print axioms SignedDifferenceSets.Transfer.card_sq_mul_sum
+#print axioms SignedDifferenceSets.Transfer.isSDS_comp_symm
+#print axioms SignedDifferenceSets.Transfer.hasSDS_of_quotientEquiv
+#print axioms SignedDifferenceSets.Transfer.hasSDS_of_flat
+#print axioms SignedDifferenceSets.Transfer.Tests.hasSDS_klein
+#print axioms SignedDifferenceSets.Transfer.Tests.crossConst_cw44
+#print axioms SignedDifferenceSets.Transfer.Tests.not_crossConst
+#print axioms SignedDifferenceSets.General.ma_dvd_lam_mul
+#print axioms SignedDifferenceSets.IsSDS.dvd_lam_mul_of_ma
+#print axioms SignedDifferenceSets.IndexQ.not_hasSDS_of_forcedRow
+#print axioms SignedDifferenceSets.IndexQ.not_hasSDS_of_forcedSignRow
+#check @SignedDifferenceSets.IndexQ.not_hasSDS_of_forcedRow
+#check @SignedDifferenceSets.IndexQ.not_hasSDS_of_forcedSignRow
+#check @SignedDifferenceSets.Transfer.hasSDS_of_flat

@@ -1,0 +1,150 @@
+
+// ---------------------------------------------------------------- 3b. join by columns, level by level (--levels)
+// Images of D on (U/K) x V for a chain of subgroups K of U, one prime-index step at a time. At each step every
+// column's image is split (each coefficient into p parts within [-|K'|, |K'|]); the classes that become defined
+// at that step must take, column by column, the values of one surviving entry of their list. A DFS over the
+// columns picks the children; a complete step recurses to the next. The last level is D itself (exact check).
+// Only the sign symmetry (s > 0) is used here.
+struct LStep { fi: usize, p: usize, pg: Grp, cg: Grp, kids: Vec<Vec<usize>>, kchild: i64, splits: HashMap<i8, Vec<Vec<i8>>>, newc: Vec<usize>, exmaps: Vec<Vec<usize>> }
+fn build_steps(cx: &Ctx, cls: &[(&Class, &Cyc, &HashMap<Vec<i64>, u32>)]) -> Vec<LStep> {
+    let ug = &cx.ug; let r = ug.dims.len(); let nu = ug.size as i64; let ncl = cls.len();
+    let mut dcur = vec![1usize; r]; let mut checked = vec![false; ncl]; let mut out = vec![];
+    let checkable = |dd: &Vec<usize>, c: &Class| -> bool { (0..r).all(|i| (ug.co[c.rep][i] * dd[i]) % ug.dims[i] == 0) };
+    while dcur != ug.dims {
+        let mut best: Option<(usize, usize, usize)> = None;
+        for i in 0..r { if dcur[i] == ug.dims[i] { continue; }
+            let p = primes_of((ug.dims[i] / dcur[i]) as i64)[0] as usize;
+            let mut dd = dcur.clone(); dd[i] *= p;
+            let cnt = cls.iter().enumerate().filter(|(ci, c)| !checked[*ci] && checkable(&dd, c.0)).count();
+            if best.map_or(true, |b| cnt > b.2) { best = Some((i, p, cnt)); } }
+        let (fi, p, _) = best.unwrap();
+        let mut dn = dcur.clone(); dn[fi] *= p;
+        let pg = Grp::new(dcur.clone()); let cg = Grp::new(dn.clone());
+        let kchild = nu / cg.size as i64; let kpar = nu / pg.size as i64;
+        let mut kids = vec![vec![0usize; p]; pg.size];
+        for ci in 0..cg.size { let c = &cg.co[ci]; let mut pc = c.clone(); pc[fi] = c[fi] % dcur[fi]; let j = c[fi] / dcur[fi]; kids[pg.idx(&pc)][j] = ci; }
+        let mut splits: HashMap<i8, Vec<Vec<i8>>> = HashMap::new();
+        for a in -kpar..=kpar {
+            let mut o = vec![]; let mut cur = vec![-kchild; p];
+            loop { if cur.iter().sum::<i64>() == a { o.push(cur.iter().map(|&x| x as i8).collect()); }
+                let mut j = 0; while j < p && cur[j] == kchild { cur[j] = -kchild; j += 1; } if j == p { break; } cur[j] += 1; }
+            splits.insert(a as i8, o);
+        }
+        let newc: Vec<usize> = (0..ncl).filter(|&ci| !checked[ci] && checkable(&dn, cls[ci].0)).collect();
+        let exmaps: Vec<Vec<usize>> = newc.iter().map(|&ci| { let c = cls[ci].0; (0..cg.size).map(|y| c.ex[ug.idx(&cg.co[y])]).collect() }).collect();
+        for &ci in &newc { checked[ci] = true; }
+        out.push(LStep { fi, p, pg, cg, kids, kchild, splits, newc, exmaps });
+        dcur = dn;
+    }
+    assert!(checked.iter().all(|&c| c));
+    out
+}
+/// Children of one column image at a step: (child images, ids of the step's new classes), new-class values allowed.
+fn lchildren(parent: &[i8], st: &LStep, cls: &[(&Class, &Cyc, &HashMap<Vec<i64>, u32>)], allowed: &[Vec<bool>], kmax: i64, cap: usize) -> Option<(Vec<Vec<i8>>, Vec<Vec<u32>>)> {
+    let _ = (st.fi, st.p, st.kchild, st.pg.size);
+    let mut imgs = vec![]; let mut ids = vec![];
+    let mut child = vec![0i8; st.cg.size];
+    fn gen(pos: usize, supp: i64, kmax: i64, parent: &[i8], st: &LStep, child: &mut Vec<i8>, f: &mut dyn FnMut(&Vec<i8>) -> bool) -> bool {
+        if pos == parent.len() { return f(child); }
+        for sp in &st.splits[&parent[pos]] {
+            let sa: i64 = sp.iter().map(|&x| (x as i64).abs()).sum();
+            if supp + sa > kmax { continue; }
+            for (j, &x) in sp.iter().enumerate() { child[st.kids[pos][j]] = x; }
+            if !gen(pos + 1, supp + sa, kmax, parent, st, child, f) { return false; } }
+        true
+    }
+    let mut over = false;
+    gen(0, 0, kmax, parent, st, &mut child, &mut |ch: &Vec<i8>| {
+        let mut nid = Vec::with_capacity(st.newc.len());
+        for (k2, &ci) in st.newc.iter().enumerate() {
+            let (cy, map) = (cls[ci].1, cls[ci].2);
+            let mut raw = vec![0i64; cy.u];
+            for (y, &x) in ch.iter().enumerate() { if x != 0 { raw[st.exmaps[k2][y]] += x as i64; } }
+            match map.get(&cy.reduce(&raw)) { Some(&id) => { if !allowed[k2][id as usize] { return true; } nid.push(id) } None => return true }
+        }
+        imgs.push(ch.clone()); ids.push(nid);
+        if imgs.len() > cap { over = true; return false; }
+        true
+    });
+    if over { None } else { Some((imgs, ids)) }
+}
+struct LJ<'a> { cx: &'a Ctx, steps: &'a [LStep], cls: &'a [(&'a Class, &'a Cyc, &'a HashMap<Vec<i64>, u32>)], ent: Vec<&'a Vec<Vec<u32>>>, nvid: &'a [usize],
+    nodes: u64, nsol: u64, all: bool, partial: bool, word: String, bad: u64, cut: bool, why: String, cap: usize, maxc: usize }
+fn lstage(l: &mut LJ, si: usize, img: &Vec<Vec<i8>>, alive: &Vec<Vec<u32>>) {
+    if l.cut || (!l.all && l.nsol > 0) { return; }
+    let nv = img.len();
+    if si == l.steps.len() {
+        if l.partial { l.nsol += 1; return; }
+        if exact_sds(l.cx, img) { l.nsol += 1; if l.word.is_empty() { l.word = to_word(l.cx, img); } } else { l.bad += 1; }
+        return;
+    }
+    let st = &l.steps[si];
+    let psupp: Vec<i64> = img.iter().map(|f| f.iter().map(|&x| (x as i64).abs()).sum()).collect();
+    let ptot: i64 = psupp.iter().sum();
+    // children per column, new classes restricted to the values of their alive entries at that column
+    let mut cands: Vec<(Vec<Vec<i8>>, Vec<Vec<u32>>, Vec<i64>)> = Vec::with_capacity(nv);
+    for h in 0..nv {
+        let allowed: Vec<Vec<bool>> = st.newc.iter().map(|&a| { let mut fl = vec![false; l.nvid[a]]; for &e in &alive[a] { fl[l.ent[a][e as usize][h] as usize] = true; } fl }).collect();
+        match lchildren(&img[h], st, l.cls, &allowed, l.cx.k - (ptot - psupp[h]), l.cap) {
+            Some((ims, ids)) => { if ims.is_empty() { return; } l.maxc = l.maxc.max(ims.len()); let sp = ims.iter().map(|f| f.iter().map(|&x| (x as i64).abs()).sum()).collect(); cands.push((ims, ids, sp)); }
+            None => { l.cut = true; l.why = format!("children of one column above {} at step {}", l.cap, si); return; }
+        }
+        if l.cx.timeout() { l.cut = true; l.why = "join timeout".into(); return; }
+    }
+    // DFS over the columns for this step
+    fn cdfs(l: &mut LJ, si: usize, cands: &Vec<(Vec<Vec<i8>>, Vec<Vec<u32>>, Vec<i64>)>, psupp: &Vec<i64>, alive: &Vec<Vec<u32>>, chosen: &mut Vec<Option<usize>>, supp: i64) {
+        if l.cut || (!l.all && l.nsol > 0) { return; }
+        l.nodes += 1;
+        if l.nodes & 0xff == 0 && l.cx.timeout() { l.cut = true; l.why = "join timeout".into(); return; }
+        let st = &l.steps[si];
+        let nv = chosen.len();
+        let rem: Vec<usize> = (0..nv).filter(|&h| chosen[h].is_none()).collect();
+        if rem.is_empty() {
+            let next: Vec<Vec<i8>> = (0..nv).map(|h| cands[h].0[chosen[h].unwrap()].clone()).collect();
+            lstage(l, si + 1, &next, alive);
+            return;
+        }
+        // flags per remaining column and new class; pick the column with the fewest passing candidates
+        let mut best: Option<(usize, usize, Vec<usize>)> = None;
+        for &h in &rem {
+            let flags: Vec<Vec<bool>> = st.newc.iter().map(|&a| { let mut fl = vec![false; l.nvid[a]]; for &e in &alive[a] { fl[l.ent[a][e as usize][h] as usize] = true; } fl }).collect();
+            let pass: Vec<usize> = (0..cands[h].0.len()).filter(|&i| cands[h].1[i].iter().enumerate().all(|(k2, &id)| flags[k2][id as usize])).collect();
+            if pass.is_empty() { return; }
+            if best.as_ref().map_or(true, |b| pass.len() < b.1) { best = Some((h, pass.len(), pass)); }
+        }
+        let (h, _, pass) = best.unwrap();
+        let rest_min: i64 = rem.iter().filter(|&&x| x != h).map(|&x| psupp[x]).sum();
+        for i in pass {
+            let s2 = supp + cands[h].2[i];
+            if s2 + rest_min > l.cx.k { continue; }
+            let mut nal = alive.clone(); let mut ok = true;
+            for (k2, &a) in st.newc.iter().enumerate() {
+                let id = cands[h].1[i][k2];
+                nal[a].retain(|&e| l.ent[a][e as usize][h] == id);
+                if nal[a].is_empty() { ok = false; break; }
+            }
+            if !ok { continue; }
+            chosen[h] = Some(i);
+            cdfs(l, si, cands, psupp, &nal, chosen, s2);
+            chosen[h] = None;
+            if l.cut || (!l.all && l.nsol > 0) { return; }
+        }
+    }
+    let mut chosen = vec![None; nv];
+    cdfs(l, si, &cands, &psupp, alive, &mut chosen, 0);
+}
+fn join_levels(cx: &Ctx, clist: &[Vec<i64>], cls: &[(&Class, &Cyc, &HashMap<Vec<i64>, u32>)], ent: Vec<&Vec<Vec<u32>>>, nvid: &[usize], partial: bool, all: bool, cap: usize) -> (String, String, String) {
+    let steps = build_steps(cx, cls);
+    let mut l = LJ { cx, steps: &steps, cls, ent, nvid, nodes: 0, nsol: 0, all, partial, word: String::new(), bad: 0, cut: false, why: String::new(), cap, maxc: 0 };
+    for c in clist {
+        let img: Vec<Vec<i8>> = c.iter().map(|&x| vec![x as i8]).collect();
+        let alive: Vec<Vec<u32>> = l.ent.iter().map(|e| (0..e.len() as u32).collect()).collect();
+        lstage(&mut l, 0, &img, &alive);
+        if l.cut || (!l.all && l.nsol > 0) { break; }
+    }
+    let stat = format!("levels {} nodes {} maxchildren {} sols {}{}", steps.len(), l.nodes, l.maxc, l.nsol, if l.bad > 0 { format!(" ASSERT: {} leaves failed the exact check", l.bad) } else { String::new() });
+    if l.cut { return ("undecided".into(), l.why.clone(), stat); }
+    if l.nsol == 0 { return ("none".into(), if partial { "partial join empty (levels)".into() } else { "join empty (levels)".into() }, stat); }
+    if partial { return ("undecided".into(), "partial join not empty (levels)".into(), stat); }
+    ("exists".into(), "set found, exact check passed (levels)".into(), format!("{}; set {}", stat, l.word))
+}

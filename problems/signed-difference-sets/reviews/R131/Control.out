@@ -1,0 +1,10 @@
+F:\WIN_DATA\Documents\Coding\solverz\.worktrees\signed-difference-sets\problems\signed-difference-sets\reviews\R131\Control.lean:36:45: error: Application type mismatch: The argument
+  Screens.OrbitSearch.ForcedRows.row_71_50_5_g71
+has type
+  ∀ (d : ZMod 71 → ℤ), ¬RoundSix.PQ.SignedSet 50 5 d
+but is expected to have type
+  ∀ (d : ZMod 71 → ℤ), ¬RoundSix.PQ.SignedSet (↑51) 5 d
+in the application
+  bridge Screens.OrbitSearch.ForcedRows.row_71_50_5_g71
+exit 1
+elapsed 13 s, peak 1138 MB

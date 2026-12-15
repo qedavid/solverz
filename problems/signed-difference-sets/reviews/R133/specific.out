@@ -1,0 +1,43 @@
+== (b) (940050, 4114, 18), t = 6, m = 9
+v = 940050 k = 4114 w = 470025 = {3: 2, 5: 2, 2089: 1}
+  ord_3(2) = 2 ord_9(2) = 6
+  ord_5(2) = 4 ord_25(2) = 20
+  ord_2089(2) = 29 ord_4363921(2) = 60581
+  H=[9, 25, 2089] F=1740 j=F/29=60 |K|=225 kappa(kappa-1)=8082 disc 1+4*8082=32329 isqrt^2=32041
+  H=[9, 5, 5, 2089] F=348 j=F/29=12 |K|=225 kappa(kappa-1)=8082 disc 1+4*8082=32329 isqrt^2=32041
+  H=[3, 3, 25, 2089] F=580 j=F/29=20 |K|=225 kappa(kappa-1)=8082 disc 1+4*8082=32329 isqrt^2=32041
+  H=[3, 3, 5, 5, 2089] F=116 j=F/29=4 |K|=225 kappa(kappa-1)=8082 disc 1+4*8082=32329 isqrt^2=32041
+== (c) (919886364978, 16777522, 306), t = 12, m = 153
+v = 919886364978 k = 16777522 w = 459943182489 = {3: 1, 7: 3, 29: 1, 1439: 1, 10711: 1}
+  ord_3(2) = 2 = {2: 1} ; ord mod p^2: 6
+  ord_7(2) = 3 = {3: 1} ; ord mod p^2: 21
+  ord_29(2) = 28 = {2: 2, 7: 1} ; ord mod p^2: 812
+  ord_1439(2) = 719 = {719: 1} ; ord mod p^2: 1034641
+  ord_10711(2) = 1071 = {3: 2, 7: 1, 17: 1} ; ord mod p^2: 11471481
+  H=[3, 343, 29, 1439, 10711] F=21561372={2: 2, 3: 2, 7: 2, 17: 1, 719: 1} j=29988 |K|=319626951 w/|K|=1439 kappa(kappa-1)=195611693706: square disc? False
+  H=[3, 49, 7, 29, 1439, 10711] F=3080196={2: 2, 3: 2, 7: 1, 17: 1, 719: 1} j=4284 |K|=319626951 w/|K|=1439 kappa(kappa-1)=195611693706: square disc? False
+  H=[3, 7, 7, 7, 29, 1439, 10711] F=3080196={2: 2, 3: 2, 7: 1, 17: 1, 719: 1} j=4284 |K|=319626951 w/|K|=1439 kappa(kappa-1)=195611693706: square disc? False
+== (d) (279620266, 111848106, 44739242), t = 13, m = (4^13-1)/3
+v = 279620266 k = 111848106 lambda = 44739242 w = 139810133 = {6827: 1, 20479: 1}
+  6827 prime: True, ord_p(2) = 6826 = {2: 1, 3413: 1}
+  20479 prime: True, ord_p(2) = 10239 = {3: 1, 3413: 1}
+  F = 20478 {2: 1, 3: 1, 3413: 1} ; 2^(F/3413) - 1 coprime to w: True ; 2m mod 3413 = 1638
+== R1 / R2 arithmetic, t = 2..60
+  identities, mod 3/5, steps (2) and (3) fail for t in []
+  s = 0 mod 4 with both (s^2 +- s + 2)/2 = +-1 mod 8 <=> s = 0 mod 16, s < 10^5: True
+  P(s) odd <=> s = 0 mod 4, s < 10^4: True  4P(s) = s^4+3s^2+4 exact for even s: True
+  s_max(t): largest s with s^2 < n and P(s)(n+1-s^2) <= P(2^t); also check no s with s^2 in the upper branch
+   t=20: s_max=1023 (2^(t/2)=1024.0), largest s=0 mod 16: 1008; s=2^t-1 allowed: False
+   t=24: s_max=4095 (2^(t/2)=4096.0), largest s=0 mod 16: 4080; s=2^t-1 allowed: False
+   t=28: s_max=16383 (2^(t/2)=16384.0), largest s=0 mod 16: 16368; s=2^t-1 allowed: False
+   t=32: s_max=65535 (2^(t/2)=65536.0), largest s=0 mod 16: 65520; s=2^t-1 allowed: False
+   t=36: s_max=262143 (2^(t/2)=262144.0), largest s=0 mod 16: 262128; s=2^t-1 allowed: False
+   t=40: s_max=1048575 (2^(t/2)=1048576.0), largest s=0 mod 16: 1048560; s=2^t-1 allowed: False
+   t=44: s_max=4194303 (2^(t/2)=4194304.0), largest s=0 mod 16: 4194288; s=2^t-1 allowed: False
+   t=48: s_max=16777215 (2^(t/2)=16777216.0), largest s=0 mod 16: 16777200; s=2^t-1 allowed: False
+   t=52: s_max=67108863 (2^(t/2)=67108864.0), largest s=0 mod 16: 67108848; s=2^t-1 allowed: False
+   t=55: s_max=189812531 (2^(t/2)=189812531.2), largest s=0 mod 16: 189812528; s=2^t-1 allowed: False
+   t=56: s_max=268435455 (2^(t/2)=268435456.0), largest s=0 mod 16: 268435440; s=2^t-1 allowed: False
+   t=57: s_max=379625062 (2^(t/2)=379625062.5), largest s=0 mod 16: 379625056; s=2^t-1 allowed: False
+   t=60: s_max=1073741823 (2^(t/2)=1073741824.0), largest s=0 mod 16: 1073741808; s=2^t-1 allowed: False
+  max over t <= 56 of the largest admissible s = 0 mod 16: 268435440 <= 2.7e8: True

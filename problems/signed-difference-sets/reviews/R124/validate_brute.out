@@ -1,0 +1,12 @@
+tally exists,verdict,regime(j=1,c<p^b),nprime>1 (False, 'KILL', False, False) 33
+tally exists,verdict,regime(j=1,c<p^b),nprime>1 (False, 'KILL', False, True) 5
+tally exists,verdict,regime(j=1,c<p^b),nprime>1 (False, 'KILL', True, False) 8
+tally exists,verdict,regime(j=1,c<p^b),nprime>1 (False, 'KILL-E', False, False) 2
+tally exists,verdict,regime(j=1,c<p^b),nprime>1 (False, 'KILL-E', False, True) 11
+tally exists,verdict,regime(j=1,c<p^b),nprime>1 (False, 'KILL-E', True, False) 2
+tally exists,verdict,regime(j=1,c<p^b),nprime>1 (False, 'KILL-ROOT', False, False) 14
+tally exists,verdict,regime(j=1,c<p^b),nprime>1 (False, 'KILL-ROOT', False, True) 13
+tally exists,verdict,regime(j=1,c<p^b),nprime>1 (True, 'FOUND', False, False) 77
+tally exists,verdict,regime(j=1,c<p^b),nprime>1 (True, 'FOUND', False, True) 25
+tally exists,verdict,regime(j=1,c<p^b),nprime>1 (True, 'FOUND', True, False) 7
+agree 197 disagree 0 skipped 4 time 122

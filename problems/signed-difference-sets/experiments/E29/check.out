@@ -1,0 +1,7 @@
+rows 70543; disagreements with noloss.analyse (no-loss form fires): 0 []
+cases with a set the no-loss form excludes: 445 (\noLossExists)
+  of them without a Lean hasSDS theorem in instances.csv: 15 ['N2', 'N19', 'N53', 'N74', 'N360', 'N669', 'N1327', 'N3106', 'N3242', 'N3377', 'N6796', 'N15234', 'N16937', 'N22648', 'N35872']
+control: cases with a set the cyclic form (thm:ma) excludes: 0 []
+hand N3 SDS(9,8,1,[3,3]) none: (p, b, |S|, exp S, |K'|, cyc, full) = []
+hand N2554 SDS(111,66,17,[111]) exists: (p, b, |S|, exp S, |K'|, cyc, full) = []
+hand N14598 SDS(243,121,40,[3,3,3,9]) exists: (p, b, |S|, exp S, |K'|, cyc, full) = [(3, 2, 243, 9, 1, False, True)]

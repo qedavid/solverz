@@ -1,0 +1,89 @@
+code	family	name	credit	paper_label
+parity	Counting conditions	Support parity	Schneider, in preparation; for λ = 0 Wallis and Whiteman 1975 (who credit Geramita, Geramita and Wallis), Arasu and Seberry 1998; part of the case d = 1 He and Wu 2026; also in ProofXiv 2026b, the case d = 2 in ProofXiv 2026a	thm:parity
+complement	Counting conditions	Complement bounds	Schneider, in preparation	thm:complement
+onezero	Counting conditions	Signed difference sets with one zero	after Delsarte, Goethals and Seidel 1971	res:onezero
+planar	Counting conditions	Planar zero sets	Schneider, in preparation; the counting argument of Hall and Mann (see Baumert 1971); the case v = 343, d = 19 in ProofXiv 2026b	thm:planar
+fullweight	Counting conditions	Full weight	Schneider, in preparation; uses Arasu, Jungnickel, Ma and Pott 1994	cor:fullweight
+twotorsion	Counting conditions	The (256,246,182) case	Schneider, in preparation	thm:twotorsion
+turyn	Self-conjugacy and character values	Turyn's congruence	Turyn 1965; the weakening to p | n for j = 1 and H = G is in Gokanakonda 2026	thm:turyn
+composite	Self-conjugacy and character values	Turyn's congruences combined	Turyn 1965	thm:turyn
+box	Self-conjugacy and character values	Interval bound	Schneider, in preparation; the inequality is Bhatia and Davis 2000	prop:box
+selfconjvalue	Self-conjugacy and character values	Self-conjugate values	Kronecker's theorem; see Tan 2018	thm:selfconjvalue
+descent	Self-conjugacy and character values	McFarland's sub-difference set theorem	McFarland 1990	thm:descent
+rigid	Self-conjugacy and character values	Rigidity	Schneider, in preparation	thm:rigid
+ma	Self-conjugacy and character values	Ma's lemma	Ma 1985	thm:ma
+maedge	Self-conjugacy and character values	Divisibility p | lambda c	Schneider, in preparation; the argument is Turyn's (Turyn 1965)	prop:maedge
+macomb	Self-conjugacy and character values	Several self-conjugate primes	Turyn 1965	cor:macomb
+halving	Self-conjugacy and character values	Halving	Schneider, in preparation; for circulant weighing matrices Arasu 1998	thm:halving
+halvingother	Self-conjugacy and character values	Halving, with a pair or orbit search	Schneider, in preparation; for circulant weighing matrices Arasu 1998	thm:halving
+mod8	Self-conjugacy and character values	The condition modulo 8	Schneider, in preparation	cor:mod8
+divided	Self-conjugacy and character values	Divided contraction	Schneider, in preparation; for difference sets and weighing matrices Ma and Schmidt 1995a, Arasu and Ma 2001a; for p = 2, c = 1 Arasu 1998	prop:divided
+dividedcounts	Self-conjugacy and character values	Divided contraction, value counts	Schneider, in preparation; for difference sets and weighing matrices Ma and Schmidt 1995a, Arasu and Ma 2001a; for p = 2, c = 1 Arasu 1998	prop:divided
+even	Self-conjugacy and character values	Divided contraction, the even case	Schneider, in preparation; for difference sets and weighing matrices Ma and Schmidt 1995a, Arasu and Ma 2001a; for p = 2, c = 1 Arasu 1998	prop:divided
+smallexp2	Self-conjugacy and character values	Quotients of exponent 2	Schneider, in preparation; the case r = 1 is He and Wu 2026, for difference sets Turyn 1965	thm:smallexp
+smallexp4	Self-conjugacy and character values	Quotients of exponent 4	Schneider, in preparation; extends Turyn 1965	thm:smallexp
+smallexp3	Self-conjugacy and character values	Quotients of exponent 3	Schneider, in preparation	thm:smallexp
+sylow	Self-conjugacy and character values	Sylow divisibility	Schneider, in preparation; extends Turyn 1965	thm:sylow
+cube	Self-conjugacy and character values	Cube rule	Schneider, in preparation	thm:cube
+marked	Self-conjugacy and character values	Marked counts	Schneider, in preparation	prop:marked
+defect	Self-conjugacy and character values	Coset-type weights	Schneider, in preparation	thm:defect
+block	Self-conjugacy and character values	Block structure	Schneider, in preparation; the identity is Arasu, Davis and Jedwab 1995 for Hadamard difference sets, in another form He and Wu 2026 and Gordon 2023; the case λ = 0, c = 1 Arasu and Ma 2001a	thm:block
+rulee	Self-conjugacy and character values	Even coset sums	Schneider, in preparation; follows Ma and Schmidt 1995b	thm:rulee
+edge	Self-conjugacy and character values	Parity from cyclic quotients	Schneider, in preparation	thm:edge
+sc2	Self-conjugacy and character values	One nonzero difference	Schneider, in preparation	prop:sc2
+matower	Self-conjugacy and character values	Ma's lemma along the tower	Schneider, in preparation; applies Ma 1985	rem:matower
+epattern	Self-conjugacy and character values	Normal form along P	Schneider, in preparation; a step for circulant weighing matrices is in Arasu and Ma 2001a	thm:epattern
+modqsplit	Primes dividing n exactly once	Alternatives modulo p	Schneider, in preparation	prop:modqsplit
+wilbrink	Primes dividing n exactly once	Wilbrink's theorem	Arasu 1987; Wilbrink 1985 for planar difference sets	thm:wilbrink
+ruleP	Primes dividing n exactly once	Large primes	4ndrxxs 2026 (in their bound p < w); independently Schneider, in preparation	cor:ruleP
+ruleW	Primes dividing n exactly once	Slice weights	Schneider, in preparation; part of the slice lemma it uses is also in 4ndrxxs 2026	cor:ruleW
+ruleR	Primes dividing n exactly once	Multipliers for p || n	4ndrxxs 2026 (a multiplier theorem of this form); independently Schneider, in preparation	thm:ruleR
+fboundstep	Field descent and multipliers	Schmidt's bound, one step	Schmidt 2002	thm:fbound
+fboundchain	Field descent and multipliers	Schmidt's bound, chains	Schmidt 2002	thm:fbound
+unram	Field descent and multipliers	The F-bound from multipliers	Schneider, in preparation	thm:unram
+kronecker	Field descent and multipliers	Kronecker descent	Arasu and Ma 1998; Leung and Schmidt 2005	thm:kronecker
+inertia	Field descent and multipliers	Inertia	Schneider, in preparation	thm:inertia
+baumert	Field descent and multipliers	Baumert's method	Baumert 1971	app:searches
+mcfarland	Field descent and multipliers	McFarland's multipliers	McFarland 1970; this form for difference sets Lander 1983	thm:mcfarland
+contracted	Field descent and multipliers	Contracted multipliers	McFarland 1970	thm:contracted
+exempt	Field descent and multipliers	Self-conjugate exemption	Gordon and Schmidt 2016	thm:exempt
+partial	Field descent and multipliers	Partial multipliers	Gordon and Schmidt 2016	thm:partial
+defectmult	Field descent and multipliers	Multiplier theorem with a size condition	Schneider, in preparation; for difference sets the Second Multiplier Theorem of Hall and Menon (see Leung, Ma and Schmidt 2014)	thm:defectmult
+ramified	Field descent and multipliers	Multipliers at a prime dividing n and dividing v exactly once	Schneider, in preparation	thm:ramified
+johnsonA	Field descent and multipliers	Johnson's theorem	Johnson 2026; extends Gordon and Schmidt 2016; for difference sets the argument is Miller 2025	thm:johnsonA
+ruleqplain	Field descent and multipliers	Forced cosets, the bound alone	Schneider, in preparation; the coset count is Gordon 2023, the counts over pairs of orbits Arasu 1989 and Gordon 2022	prop:ruleq
+ruleq	Field descent and multipliers	Forced cosets	Schneider, in preparation; the coset count is Gordon 2023, the counts over pairs of orbits Arasu 1989 and Gordon 2022	prop:ruleq
+forcedzeros	Field descent and multipliers	Forced zeros	Schneider, in preparation; for difference sets a count of this kind is Arasu and Ma 2001b and Miller 2025	prop:forced
+splitsearch	Field descent and multipliers	Differences along an involution	Schneider, in preparation	prop:splitsearch
+confinement	Field descent and multipliers	Confinement	Schneider, in preparation	thm:confinement
+intchannel	Field descent and multipliers	Integer-valued twisted contractions	Schneider, in preparation	thm:intchannel
+fibreres	Field descent and multipliers	Fibre residues	Schneider, in preparation	prop:fibreres
+crosslink	Field descent and multipliers	Restriction to the fixed subgroup	Schneider, in preparation	prop:crosslink
+orbitfibres	Field descent and multipliers	Orbit fibres	Schneider, in preparation	prop:orbitfibres
+periodpair	Field descent and multipliers	Quadratic Gaussian periods	Schneider, in preparation; the decomposition along the orbits of a multiplier goes back to Mann (see Baumert 1971)	thm:periodpair
+ils	Several quotients and twisted contractions	Line-sum test	Iiams, Liebler and Smith 1996; Iiams 1999	thm:ils
+klein	Several quotients and twisted contractions	Line sums modulo 4	Schneider, in preparation; for difference sets the relations of part (a) are in Iiams 1999; the congruences go back to Turyn 1965	prop:klein
+tomosq	Several quotients and twisted contractions	Line sums at n = p^2	Schneider, in preparation; for difference sets the congruence is Turyn 1965	thm:tomosq
+twist	Several quotients and twisted contractions	The Z_2-twist	Schneider, in preparation	ex:twist
+lineblocks	Several quotients and twisted contractions	Line blocks	Schneider, in preparation; the method of Turyn and Ma in the form of Ma and Schmidt 1995b; for difference sets the congruence between parallel lines is in Iiams, Liebler and Smith 1996	thm:lineblocks
+z3z3	Several quotients and twisted contractions	Z_3^2 coset counts	Schneider, in preparation	thm:z3z3
+ownership	Several quotients and twisted contractions	One non-constant coset per line	Schneider, in preparation	prop:ownership
+ruleD	Several quotients and twisted contractions	Line signs	Schneider, in preparation	prop:ruleD
+tan	Several quotients and twisted contractions	Tan's twisted contractions	Tan 2018	thm:tan
+signedam	Several quotients and twisted contractions	Twisted contraction of order p	Schneider, in preparation; the case λ = 0 is Arasu and Ma 2001a	thm:signedam
+dichotomy	Several quotients and twisted contractions	Fixed translate or constant residues	Schneider, in preparation	thm:dichotomy
+ruleT	Several quotients and twisted contractions	Differences of twisted contractions on Z_p x Z_r	Schneider, in preparation	prop:ruleT
+join2	Several quotients and twisted contractions	Join, kernel of order 2	Schneider, in preparation	prop:join2
+join4	Several quotients and twisted contractions	Join, kernel Z_2^2	Schneider, in preparation	prop:join4
+join8	Several quotients and twisted contractions	Joins, kernels of order 8	Schneider, in preparation	prop:join8
+halvedjoin	Several quotients and twisted contractions	Halved join	Schneider, in preparation	prop:halvedjoin
+oddfibre	Several quotients and twisted contractions	Kernel of order 2, lambda of either sign	Schneider, in preparation	prop:oddfibre
+twoadic	Several quotients and twisted contractions	Normal form over a 2-group	Schneider, in preparation	prop:twoadic
+spike	Several quotients and twisted contractions	Even differences on Z_2 x V	Schneider, in preparation	prop:spike
+exhaustive	Direct search	Exhaustive search	Schneider, in preparation, computer search; uses the normal form of Gordon 2023	lem:translate
+contraction	Direct search	Contraction, then a search	Gordon 2023, after Arasu, Gordon and Zhang 2021; computer search	lem:contraction
+lift	Direct search	Contraction, then a lift	Gordon 2023, after Arasu, Gordon and Zhang 2021; computer search	app:searches
+pds	Constructions	P-[0] of a partial difference set	He and Wu 2026	thm:pds
+rdsminus	Constructions	Affine R-N	Schneider, in preparation	thm:rdsminus
+rdscomb	Constructions	Signed combinations of a relative difference set	Schneider, in preparation; for n = 2^m the two sets of part (a) are in Gokanakonda 2026	thm:rdscomb
+sets	Constructions	The sets found	per case: column first_public	sec:family8

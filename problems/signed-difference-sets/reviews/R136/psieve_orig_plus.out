@@ -1,0 +1,5 @@
+78393 sieve rules from primes <= 1000000
+hit s=484
+hit s=13504
+chunk s in [4, 100000]: 5624 sieve survivors; hits so far 2; 0s
+MODE plus, s = 4..100000 step 4: 5624 sieve survivors, hits: [484, 13504]

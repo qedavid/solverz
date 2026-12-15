@@ -1,0 +1,650 @@
+N1 SDS(5,4,-1,[5]) skip trivial-F |A|=0
+N2 SDS(9,8,-1,[3,3]) skip trivial-F |A|=0
+N6 SDS(11,6,1,[11]) 5 1 3 4 4 4 5 5 3
+N8 SDS(13,12,-1,[13]) skip trivial-F |A|=0
+N16 SDS(17,16,-1,[17]) skip trivial-F |A|=0
+N19 SDS(18,13,4,[3,6]) skip trivial-F |A|=0
+N24 SDS(19,10,3,[19]) 9 1 5 6 2 2 3 3 11
+N25 SDS(19,13,2,[19]) 10 3 7 7 2 2 3 3 11
+N26 SDS(19,13,6,[19]) 12 1 3 3 2 2 3 3 11
+N31 SDS(20,11,2,[20]) 9 2 6 8 3 3 4 4 3
+N40 SDS(23,12,4,[23]) 11 1 6 7 10 10 11 11 2
+N49 SDS(25,12,1,[5,5]) skip trivial-F |A|=0
+N53 SDS(25,24,-1,[5,5]) skip trivial-F |A|=0
+N61 SDS(27,10,1,[3,3,3]) skip trivial-F |A|=0
+N62 SDS(27,10,1,[3,9]) skip trivial-F |A|=0
+N67 SDS(27,14,5,[3,3,3]) skip trivial-F |A|=0
+N68 SDS(27,14,5,[3,9]) skip trivial-F |A|=0
+N73 SDS(27,17,8,[3,3,3]) skip trivial-F |A|=0
+N74 SDS(27,17,8,[3,9]) skip trivial-F |A|=0
+N101 SDS(29,8,1,[29]) 7 1 3 18 6 6 7 7 7
+N107 SDS(29,28,-1,[29]) skip trivial-F |A|=0
+N113 SDS(31,16,6,[31]) skip trivial-F |A|=0
+N116 SDS(31,19,9,[31]) skip trivial-F |A|=0
+N118 SDS(31,24,4,[31]) skip trivial-F |A|=0
+N127 SDS(32,20,4,[2,2,2,2,2]) skip trivial-F |A|=0
+N128 SDS(32,20,4,[2,2,2,4]) skip trivial-F |A|=0
+N129 SDS(32,20,4,[2,2,8]) skip trivial-F |A|=0
+N130 SDS(32,20,4,[2,4,4]) skip trivial-F |A|=0
+N131 SDS(32,20,4,[2,16]) skip trivial-F |A|=0
+N132 SDS(32,20,4,[4,8]) skip trivial-F |A|=0
+N137 SDS(32,28,12,[2,4,4]) skip trivial-F |A|=0
+N139 SDS(32,28,12,[4,8]) skip trivial-F |A|=0
+N157 SDS(35,19,3,[35]) 15 4 11 16 11 11 12 12 32
+N159 SDS(35,21,10,[35]) 20 1 7 7 2 2 3 3 16
+N169 SDS(36,11,2,[3,12]) skip trivial-F |A|=0
+N170 SDS(36,11,2,[6,6]) skip trivial-F |A|=0
+N192 SDS(37,36,-1,[37]) skip trivial-F |A|=0
+N212 SDS(39,30,3,[39]) skip trivial-F |A|=0
+N234 SDS(41,40,-1,[41]) skip trivial-F |A|=0
+N236 SDS(42,18,2,[42]) skip trivial-F |A|=0
+N246 SDS(43,22,9,[43]) 21 1 11 12 20 20 21 21 9
+N286 SDS(45,37,1,[3,15]) skip trivial-F |A|=0
+N306 SDS(47,24,10,[47]) 23 1 12 13 22 22 23 23 2
+N319 SDS(48,24,8,[2,2,2,6]) skip trivial-F |A|=0
+N320 SDS(48,24,8,[2,2,12]) skip trivial-F |A|=0
+N322 SDS(48,24,8,[4,12]) skip trivial-F |A|=0
+N329 SDS(48,32,16,[2,2,2,6]) skip trivial-F |A|=0
+N330 SDS(48,32,16,[2,2,12]) skip trivial-F |A|=0
+N332 SDS(48,32,16,[4,12]) skip trivial-F |A|=0
+N352 SDS(49,33,1,[7,7]) 21 12 25 32 2 2 3 3 2
+N360 SDS(49,48,-1,[7,7]) skip trivial-F |A|=0
+N369 SDS(50,29,4,[5,10]) skip trivial-F |A|=0
+N388 SDS(51,19,3,[51]) 16 3 9 28 7 7 8 8 32
+N435 SDS(53,40,27,[53]) 39 1 4 4 12 12 13 13 36
+N443 SDS(53,52,-1,[53]) skip trivial-F |A|=0
+N448 SDS(54,38,2,[3,3,6]) skip trivial-F |A|=0
+N449 SDS(54,38,2,[3,18]) skip trivial-F |A|=0
+N463 SDS(54,46,10,[3,3,6]) skip trivial-F |A|=0
+N472 SDS(55,10,1,[55]) 9 1 3 40 19 19 20 20 3
+N479 SDS(55,31,15,[55]) 30 1 12 12 19 19 20 20 2
+N546 SDS(59,30,13,[59]) 29 1 15 16 28 28 29 29 3
+N584 SDS(61,16,3,[61]) 15 1 5 36 2 2 3 3 13
+N597 SDS(61,49,36,[61]) 48 1 3 3 2 2 3 3 13
+N598 SDS(61,60,-1,[61]) skip trivial-F |A|=0
+N628 SDS(63,39,3,[3,21]) skip trivial-F |A|=0
+N638 SDS(63,47,11,[3,21]) skip trivial-F |A|=0
+N658 SDS(64,18,2,[2,2,2,2,2,2]) skip trivial-F |A|=0
+N659 SDS(64,18,2,[2,2,2,2,4]) skip trivial-F |A|=0
+N660 SDS(64,18,2,[2,2,2,8]) skip trivial-F |A|=0
+N661 SDS(64,18,2,[2,2,4,4]) skip trivial-F |A|=0
+N662 SDS(64,18,2,[2,2,16]) skip trivial-F |A|=0
+N663 SDS(64,18,2,[2,4,8]) skip trivial-F |A|=0
+N665 SDS(64,18,2,[4,4,4]) skip trivial-F |A|=0
+N666 SDS(64,18,2,[4,16]) skip trivial-F |A|=0
+N667 SDS(64,18,2,[8,8]) skip trivial-F |A|=0
+N669 SDS(64,22,6,[2,2,2,2,2,2]) skip trivial-F |A|=0
+N670 SDS(64,22,6,[2,2,2,2,4]) skip trivial-F |A|=0
+N671 SDS(64,22,6,[2,2,2,8]) skip trivial-F |A|=0
+N672 SDS(64,22,6,[2,2,4,4]) skip trivial-F |A|=0
+N673 SDS(64,22,6,[2,2,16]) skip trivial-F |A|=0
+N674 SDS(64,22,6,[2,4,8]) skip trivial-F |A|=0
+N676 SDS(64,22,6,[4,4,4]) skip trivial-F |A|=0
+N677 SDS(64,22,6,[4,16]) skip trivial-F |A|=0
+N678 SDS(64,22,6,[8,8]) skip trivial-F |A|=0
+N733 SDS(64,46,10,[8,8]) skip trivial-F |A|=0
+N735 SDS(64,46,30,[2,2,2,2,2,2]) skip trivial-F |A|=0
+N736 SDS(64,46,30,[2,2,2,2,4]) skip trivial-F |A|=0
+N737 SDS(64,46,30,[2,2,2,8]) skip trivial-F |A|=0
+N738 SDS(64,46,30,[2,2,4,4]) skip trivial-F |A|=0
+N740 SDS(64,46,30,[2,4,8]) skip trivial-F |A|=0
+N742 SDS(64,46,30,[4,4,4]) skip trivial-F |A|=0
+N743 SDS(64,46,30,[4,16]) skip trivial-F |A|=0
+N744 SDS(64,46,30,[8,8]) skip trivial-F |A|=0
+N818 SDS(67,34,15,[67]) 33 1 17 18 32 32 33 33 4
+N827 SDS(67,49,12,[67]) 39 10 21 21 2 2 3 3 37
+N828 SDS(67,49,20,[67]) 43 6 13 13 2 2 3 3 37
+N902 SDS(71,36,16,[71]) 35 1 18 19 4 4 5 5 5
+N913 SDS(71,51,1,[71]) 31 20 41 50 4 4 5 5 5
+N931 SDS(72,40,4,[2,6,6]) skip trivial-F |A|=0
+N933 SDS(72,40,4,[3,24]) skip trivial-F |A|=0
+N934 SDS(72,40,4,[6,12]) skip trivial-F |A|=0
+N937 SDS(72,48,12,[2,6,6]) skip trivial-F |A|=0
+N939 SDS(72,48,12,[3,24]) skip trivial-F |A|=0
+N940 SDS(72,48,12,[6,12]) skip trivial-F |A|=0
+N970 SDS(73,36,4,[73]) 27 9 22 41 8 8 9 9 32
+N982 SDS(73,64,0,[73]) 36 28 56 57 8 8 9 9 32
+N985 SDS(73,72,-1,[73]) skip trivial-F |A|=0
+N1008 SDS(75,26,1,[5,15]) skip trivial-F |A|=0
+N1134 SDS(78,53,28,[78]) 50 3 12 12 3 3 4 4 5
+N1148 SDS(79,40,18,[79]) 39 1 20 21 38 38 39 39 2
+N1164 SDS(79,61,38,[79]) 58 3 7 7 2 2 3 3 55
+N1181 SDS(80,44,8,[80]) skip trivial-F |A|=0
+N1190 SDS(80,50,14,[4,20]) skip trivial-F |A|=0
+N1216 SDS(80,72,36,[80]) 63 9 8 8 3 3 4 4 27
+N1327 SDS(81,80,-1,[3,3,3,3]) skip trivial-F |A|=0
+N1369 SDS(83,42,19,[83]) 41 1 21 22 40 40 41 41 3
+N1414 SDS(84,68,4,[2,42]) skip trivial-F |A|=0
+N1549 SDS(89,33,1,[89]) 22 11 23 68 10 10 11 11 32
+N1573 SDS(89,88,-1,[89]) skip trivial-F |A|=0
+N1577 SDS(90,42,6,[3,30]) skip trivial-F |A|=0
+N1583 SDS(90,50,14,[3,30]) skip trivial-F |A|=0
+N1623 SDS(91,49,24,[91]) 48 1 21 21 11 11 12 12 5
+N1640 SDS(91,76,60,[91]) 75 1 3 3 11 11 12 12 32
+N1690 SDS(93,32,7,[93]) 29 3 13 48 5 5 6 6 5
+N1706 SDS(93,73,48,[93]) 70 3 7 7 5 5 6 6 5
+N1788 SDS(96,54,18,[2,48]) skip trivial-F |A|=0
+N1833 SDS(96,80,16,[2,2,2,2,6]) skip trivial-F |A|=0
+N1834 SDS(96,80,16,[2,2,2,12]) skip trivial-F |A|=0
+N1836 SDS(96,80,16,[2,4,12]) skip trivial-F |A|=0
+N1877 SDS(97,96,-1,[97]) skip trivial-F |A|=0
+N1887 SDS(98,53,4,[7,14]) skip trivial-F |A|=0
+N1927 SDS(99,30,3,[3,33]) skip trivial-F |A|=0
+N2020 SDS(100,27,2,[5,20]) skip trivial-F |A|=0
+N2021 SDS(100,27,2,[10,10]) skip trivial-F |A|=0
+N2024 SDS(100,31,6,[5,20]) skip trivial-F |A|=0
+N2025 SDS(100,31,6,[10,10]) skip trivial-F |A|=0
+N2139 SDS(101,100,-1,[101]) skip trivial-F |A|=0
+N2176 SDS(103,52,24,[103]) 51 1 26 27 50 50 51 51 2
+N2215 SDS(104,29,4,[104]) 25 4 12 66 3 3 4 4 21
+N2327 SDS(107,54,25,[107]) 53 1 27 28 52 52 53 53 3
+N2379 SDS(108,44,8,[3,6,6]) skip trivial-F |A|=0
+N2385 SDS(108,52,16,[3,6,6]) skip trivial-F |A|=0
+N2409 SDS(108,76,40,[3,6,6]) skip trivial-F |A|=0
+N2432 SDS(108,87,6,[3,3,12]) skip trivial-F |A|=0
+N2433 SDS(108,87,6,[3,6,6]) skip trivial-F |A|=0
+N2495 SDS(109,81,6,[109]) 54 27 60 61 26 26 27 27 3
+N2512 SDS(109,108,-1,[109]) skip trivial-F |A|=0
+N2554 SDS(111,66,17,[111]) 55 11 39 40 8 8 9 9 34
+N2707 SDS(113,112,-1,[113]) skip trivial-F |A|=0
+N2996 SDS(120,51,2,[120]) 34 17 36 88 3 3 4 4 103
+N3009 SDS(120,72,8,[2,2,30]) skip trivial-F |A|=0
+N3010 SDS(120,72,8,[2,60]) skip trivial-F |A|=0
+N3106 SDS(121,120,-1,[11,11]) skip trivial-F |A|=0
+N3242 SDS(125,28,3,[5,5,5]) skip trivial-F |A|=0
+N3243 SDS(125,28,3,[5,25]) skip trivial-F |A|=0
+N3245 SDS(125,32,7,[5,5,5]) skip trivial-F |A|=0
+N3314 SDS(125,97,72,[5,5,5]) skip trivial-F |A|=0
+N3315 SDS(125,97,72,[5,25]) skip trivial-F |A|=0
+N3377 SDS(125,124,-1,[5,5,5]) skip trivial-F |A|=0
+N3387 SDS(126,46,10,[3,42]) skip trivial-F |A|=0
+N3389 SDS(126,54,18,[3,42]) skip trivial-F |A|=0
+N3406 SDS(126,94,30,[126]) skip trivial-F |A|=0
+N3408 SDS(126,96,32,[126]) 80 16 30 30 5 5 6 6 65
+N3450 SDS(127,64,30,[127]) 63 1 32 33 6 6 7 7 32
+N3486 SDS(127,109,90,[127]) 108 1 3 3 2 2 3 3 107
+N3539 SDS(128,68,4,[2,2,2,2,2,2,2]) skip trivial-F |A|=0
+N3540 SDS(128,68,4,[2,2,2,2,2,4]) skip trivial-F |A|=0
+N3541 SDS(128,68,4,[2,2,2,2,8]) skip trivial-F |A|=0
+N3542 SDS(128,68,4,[2,2,2,4,4]) skip trivial-F |A|=0
+N3543 SDS(128,68,4,[2,2,2,16]) skip trivial-F |A|=0
+N3544 SDS(128,68,4,[2,2,4,8]) skip trivial-F |A|=0
+N3545 SDS(128,68,4,[2,2,32]) skip trivial-F |A|=0
+N3546 SDS(128,68,4,[2,4,4,4]) skip trivial-F |A|=0
+N3547 SDS(128,68,4,[2,4,16]) skip trivial-F |A|=0
+N3548 SDS(128,68,4,[2,8,8]) skip trivial-F |A|=0
+N3550 SDS(128,68,4,[4,4,8]) skip trivial-F |A|=0
+N3551 SDS(128,68,4,[4,32]) skip trivial-F |A|=0
+N3552 SDS(128,68,4,[8,16]) skip trivial-F |A|=0
+N3614 SDS(128,76,12,[2,2,2,2,2,2,2]) skip trivial-F |A|=0
+N3615 SDS(128,76,12,[2,2,2,2,2,4]) skip trivial-F |A|=0
+N3616 SDS(128,76,12,[2,2,2,2,8]) skip trivial-F |A|=0
+N3617 SDS(128,76,12,[2,2,2,4,4]) skip trivial-F |A|=0
+N3618 SDS(128,76,12,[2,2,2,16]) skip trivial-F |A|=0
+N3619 SDS(128,76,12,[2,2,4,8]) skip trivial-F |A|=0
+N3621 SDS(128,76,12,[2,4,4,4]) skip trivial-F |A|=0
+N3622 SDS(128,76,12,[2,4,16]) skip trivial-F |A|=0
+N3623 SDS(128,76,12,[2,8,8]) skip trivial-F |A|=0
+N3625 SDS(128,76,12,[4,4,8]) skip trivial-F |A|=0
+N3627 SDS(128,76,12,[8,16]) skip trivial-F |A|=0
+N3674 SDS(128,88,24,[2,2,2,2,2,2,2]) skip trivial-F |A|=0
+N3675 SDS(128,88,24,[2,2,2,2,2,4]) skip trivial-F |A|=0
+N3676 SDS(128,88,24,[2,2,2,2,8]) skip trivial-F |A|=0
+N3677 SDS(128,88,24,[2,2,2,4,4]) skip trivial-F |A|=0
+N3678 SDS(128,88,24,[2,2,2,16]) skip trivial-F |A|=0
+N3679 SDS(128,88,24,[2,2,4,8]) skip trivial-F |A|=0
+N3681 SDS(128,88,24,[2,4,4,4]) skip trivial-F |A|=0
+N3682 SDS(128,88,24,[2,4,16]) skip trivial-F |A|=0
+N3683 SDS(128,88,24,[2,8,8]) skip trivial-F |A|=0
+N3685 SDS(128,88,24,[4,4,8]) skip trivial-F |A|=0
+N3687 SDS(128,88,24,[8,16]) skip trivial-F |A|=0
+N3704 SDS(128,104,40,[2,2,2,2,2,2,2]) skip trivial-F |A|=0
+N3705 SDS(128,104,40,[2,2,2,2,2,4]) skip trivial-F |A|=0
+N3706 SDS(128,104,40,[2,2,2,2,8]) skip trivial-F |A|=0
+N3707 SDS(128,104,40,[2,2,2,4,4]) skip trivial-F |A|=0
+N3708 SDS(128,104,40,[2,2,2,16]) skip trivial-F |A|=0
+N3709 SDS(128,104,40,[2,2,4,8]) skip trivial-F |A|=0
+N3711 SDS(128,104,40,[2,4,4,4]) skip trivial-F |A|=0
+N3712 SDS(128,104,40,[2,4,16]) skip trivial-F |A|=0
+N3713 SDS(128,104,40,[2,8,8]) skip trivial-F |A|=0
+N3715 SDS(128,104,40,[4,4,8]) skip trivial-F |A|=0
+N3910 SDS(131,66,31,[131]) 65 1 33 34 64 64 65 65 129
+N4161 SDS(135,90,9,[3,3,15]) skip trivial-F |A|=0
+N4179 SDS(135,102,21,[3,3,15]) skip trivial-F |A|=0
+N4396 SDS(137,136,-1,[137]) skip trivial-F |A|=0
+N4438 SDS(139,70,33,[139]) 69 1 35 36 68 68 69 69 4
+N4642 SDS(143,98,23,[143]) 78 20 50 50 4 4 5 5 14
+N4669 SDS(144,38,2,[2,2,6,6]) skip trivial-F |A|=0
+N4671 SDS(144,38,2,[2,6,12]) skip trivial-F |A|=0
+N4675 SDS(144,38,2,[6,24]) skip trivial-F |A|=0
+N4676 SDS(144,38,2,[12,12]) skip trivial-F |A|=0
+N4679 SDS(144,42,6,[2,2,6,6]) skip trivial-F |A|=0
+N4681 SDS(144,42,6,[2,6,12]) skip trivial-F |A|=0
+N4989 SDS(147,50,1,[7,21]) skip trivial-F |A|=0
+N4991 SDS(147,54,5,[7,21]) skip trivial-F |A|=0
+N4995 SDS(147,57,8,[7,21]) skip trivial-F |A|=0
+N5005 SDS(147,70,21,[7,21]) skip trivial-F |A|=0
+N5049 SDS(147,105,56,[7,21]) skip trivial-F |A|=0
+N5063 SDS(147,114,65,[7,21]) skip trivial-F |A|=0
+N5218 SDS(149,112,81,[149]) 111 1 10 10 36 36 37 37 129
+N5248 SDS(149,148,-1,[149]) skip trivial-F |A|=0
+N5326 SDS(151,76,36,[151]) 75 1 38 39 14 14 15 15 2
+N5644 SDS(155,130,5,[155]) skip trivial-F |A|=0
+N5780 SDS(157,156,-1,[157]) skip trivial-F |A|=0
+N5885 SDS(160,40,4,[2,80]) skip trivial-F |A|=0
+N5951 SDS(160,96,32,[2,2,2,2,10]) skip trivial-F |A|=0
+N5952 SDS(160,96,32,[2,2,2,20]) skip trivial-F |A|=0
+N5954 SDS(160,96,32,[2,4,20]) skip trivial-F |A|=0
+N5972 SDS(160,112,48,[2,2,2,2,10]) skip trivial-F |A|=0
+N5973 SDS(160,112,48,[2,2,2,20]) skip trivial-F |A|=0
+N5975 SDS(160,112,48,[2,4,20]) skip trivial-F |A|=0
+N6158 SDS(162,85,4,[3,3,3,6]) skip trivial-F |A|=0
+N6159 SDS(162,85,4,[3,3,18]) skip trivial-F |A|=0
+N6161 SDS(162,85,4,[9,18]) skip trivial-F |A|=0
+N6163 SDS(162,93,12,[3,3,3,6]) skip trivial-F |A|=0
+N6164 SDS(162,93,12,[3,3,18]) skip trivial-F |A|=0
+N6166 SDS(162,93,12,[9,18]) skip trivial-F |A|=0
+N6168 SDS(162,105,24,[3,3,3,6]) skip trivial-F |A|=0
+N6169 SDS(162,105,24,[3,3,18]) skip trivial-F |A|=0
+N6171 SDS(162,105,24,[9,18]) skip trivial-F |A|=0
+N6188 SDS(162,121,40,[3,3,3,6]) skip trivial-F |A|=0
+N6191 SDS(162,121,40,[9,18]) skip trivial-F |A|=0
+N6302 SDS(163,82,39,[163]) 81 1 41 42 80 80 81 81 4
+N6547 SDS(167,84,40,[167]) 83 1 42 43 82 82 83 83 2
+N6625 SDS(168,88,24,[2,2,42]) skip trivial-F |A|=0
+N6626 SDS(168,88,24,[2,84]) skip trivial-F |A|=0
+N6796 SDS(169,168,-1,[13,13]) skip trivial-F |A|=0
+N7144 SDS(173,172,-1,[173]) skip trivial-F |A|=0
+N7242 SDS(175,111,11,[5,35]) skip trivial-F |A|=0
+N7619 SDS(179,90,43,[179]) 89 1 45 46 88 88 89 89 3
+N7858 SDS(181,136,11,[181]) 91 45 100 100 14 14 15 15 5
+N7885 SDS(181,180,-1,[181]) skip trivial-F |A|=0
+N7891 SDS(182,38,2,[182]) skip trivial-F |A|=0
+N7898 SDS(182,101,20,[182]) 81 20 60 80 5 5 6 6 3
+N8246 SDS(187,97,48,[187]) 96 1 45 45 79 79 80 80 6
+N8442 SDS(189,96,15,[3,3,21]) skip trivial-F |A|=0
+N8463 SDS(189,108,27,[3,3,21]) skip trivial-F |A|=0
+N8667 SDS(191,96,46,[191]) 95 1 48 49 18 18 19 19 5
+N8740 SDS(192,72,8,[2,2,2,2,2,6]) skip trivial-F |A|=0
+N8741 SDS(192,72,8,[2,2,2,2,12]) skip trivial-F |A|=0
+N8742 SDS(192,72,8,[2,2,2,24]) skip trivial-F |A|=0
+N8743 SDS(192,72,8,[2,2,4,12]) skip trivial-F |A|=0
+N8745 SDS(192,72,8,[2,4,24]) skip trivial-F |A|=0
+N8747 SDS(192,72,8,[4,4,12]) skip trivial-F |A|=0
+N8749 SDS(192,72,8,[8,24]) skip trivial-F |A|=0
+N8784 SDS(192,80,16,[2,2,2,2,2,6]) skip trivial-F |A|=0
+N8785 SDS(192,80,16,[2,2,2,2,12]) skip trivial-F |A|=0
+N8786 SDS(192,80,16,[2,2,2,24]) skip trivial-F |A|=0
+N8787 SDS(192,80,16,[2,2,4,12]) skip trivial-F |A|=0
+N8789 SDS(192,80,16,[2,4,24]) skip trivial-F |A|=0
+N8791 SDS(192,80,16,[4,4,12]) skip trivial-F |A|=0
+N8793 SDS(192,80,16,[8,24]) skip trivial-F |A|=0
+N8806 SDS(192,104,40,[2,2,2,2,2,6]) skip trivial-F |A|=0
+N8807 SDS(192,104,40,[2,2,2,2,12]) skip trivial-F |A|=0
+N8808 SDS(192,104,40,[2,2,2,24]) skip trivial-F |A|=0
+N8809 SDS(192,104,40,[2,2,4,12]) skip trivial-F |A|=0
+N8811 SDS(192,104,40,[2,4,24]) skip trivial-F |A|=0
+N8813 SDS(192,104,40,[4,4,12]) skip trivial-F |A|=0
+N8815 SDS(192,104,40,[8,24]) skip trivial-F |A|=0
+N8839 SDS(192,120,56,[2,2,2,2,2,6]) skip trivial-F |A|=0
+N8840 SDS(192,120,56,[2,2,2,2,12]) skip trivial-F |A|=0
+N8841 SDS(192,120,56,[2,2,2,24]) skip trivial-F |A|=0
+N8842 SDS(192,120,56,[2,2,4,12]) skip trivial-F |A|=0
+N8844 SDS(192,120,56,[2,4,24]) skip trivial-F |A|=0
+N8846 SDS(192,120,56,[4,4,12]) skip trivial-F |A|=0
+N8848 SDS(192,120,56,[8,24]) skip trivial-F |A|=0
+N9051 SDS(192,184,120,[2,2,4,12]) skip trivial-F |A|=0
+N9118 SDS(193,192,-1,[193]) skip trivial-F |A|=0
+N9262 SDS(196,51,2,[7,28]) skip trivial-F |A|=0
+N9263 SDS(196,51,2,[14,14]) skip trivial-F |A|=0
+N9266 SDS(196,55,6,[7,28]) skip trivial-F |A|=0
+N9267 SDS(196,55,6,[14,14]) skip trivial-F |A|=0
+N9495 SDS(197,196,-1,[197]) skip trivial-F |A|=0
+N9609 SDS(199,100,48,[199]) 99 1 50 51 98 98 99 99 2
+N9807 SDS(200,151,102,[200]) 147 4 16 16 3 3 4 4 143
+N9959 SDS(201,169,132,[201]) 166 3 7 7 2 2 3 3 163
+N10557 SDS(208,108,8,[208]) skip trivial-F |A|=0
+N10864 SDS(211,106,51,[211]) 105 1 53 54 34 34 35 35 5
+N11303 SDS(216,99,18,[3,3,24]) skip trivial-F |A|=0
+N11304 SDS(216,99,18,[3,6,12]) skip trivial-F |A|=0
+N11305 SDS(216,99,18,[3,72]) skip trivial-F |A|=0
+N11306 SDS(216,99,18,[6,6,6]) skip trivial-F |A|=0
+N11330 SDS(216,111,30,[3,3,24]) skip trivial-F |A|=0
+N11331 SDS(216,111,30,[3,6,12]) skip trivial-F |A|=0
+N11332 SDS(216,111,30,[3,72]) skip trivial-F |A|=0
+N11333 SDS(216,111,30,[6,6,6]) skip trivial-F |A|=0
+N11602 SDS(217,112,12,[217]) skip trivial-F |A|=0
+N11635 SDS(217,169,102,[217]) 159 10 21 21 2 2 3 3 67
+N11650 SDS(217,193,168,[217]) 192 1 3 3 5 5 6 6 5
+N11718 SDS(219,83,19,[219]) 74 9 37 108 17 17 18 18 32
+N11766 SDS(219,172,108,[219]) 163 9 19 19 17 17 18 18 32
+N11991 SDS(222,69,20,[222]) 68 1 22 108 8 8 9 9 7
+N12056 SDS(223,112,54,[223]) 111 1 56 57 36 36 37 37 128
+N12196 SDS(224,112,48,[2,2,2,2,14]) skip trivial-F |A|=0
+N12197 SDS(224,112,48,[2,2,2,28]) skip trivial-F |A|=0
+N12198 SDS(224,112,48,[2,2,56]) skip trivial-F |A|=0
+N12199 SDS(224,112,48,[2,4,28]) skip trivial-F |A|=0
+N12217 SDS(224,128,64,[2,2,2,2,14]) skip trivial-F |A|=0
+N12218 SDS(224,128,64,[2,2,2,28]) skip trivial-F |A|=0
+N12220 SDS(224,128,64,[2,4,28]) skip trivial-F |A|=0
+N12517 SDS(225,105,5,[15,15]) skip trivial-F |A|=0
+N12617 SDS(225,161,17,[15,15]) skip trivial-F |A|=0
+N12850 SDS(227,114,55,[227]) 113 1 57 58 112 112 113 113 3
+N13075 SDS(229,172,13,[229]) 114 58 129 130 18 18 19 19 16
+N13116 SDS(229,228,-1,[229]) skip trivial-F |A|=0
+N13496 SDS(233,232,-1,[233]) skip trivial-F |A|=0
+N13963 SDS(239,120,58,[239]) 119 1 60 61 118 118 119 119 2
+N14312 SDS(241,240,-1,[241]) skip trivial-F |A|=0
+N14334 SDS(242,125,4,[11,22]) skip trivial-F |A|=0
+N14471 SDS(243,82,1,[3,3,3,3,3]) skip trivial-F |A|=0
+N14472 SDS(243,82,1,[3,3,3,9]) skip trivial-F |A|=0
+N14474 SDS(243,82,1,[3,9,9]) skip trivial-F |A|=0
+N14476 SDS(243,82,1,[9,27]) skip trivial-F |A|=0
+N14478 SDS(243,86,5,[3,3,3,3,3]) skip trivial-F |A|=0
+N14485 SDS(243,89,8,[3,3,3,3,3]) skip trivial-F |A|=0
+N14520 SDS(243,102,21,[3,3,3,3,3]) skip trivial-F |A|=0
+N14521 SDS(243,102,21,[3,3,3,9]) skip trivial-F |A|=0
+N14522 SDS(243,102,21,[3,3,27]) skip trivial-F |A|=0
+N14523 SDS(243,102,21,[3,9,9]) skip trivial-F |A|=0
+N14555 SDS(243,114,33,[3,3,3,3,3]) skip trivial-F |A|=0
+N14556 SDS(243,114,33,[3,3,3,9]) skip trivial-F |A|=0
+N14557 SDS(243,114,33,[3,3,27]) skip trivial-F |A|=0
+N14558 SDS(243,114,33,[3,9,9]) skip trivial-F |A|=0
+N14597 SDS(243,121,40,[3,3,3,3,3]) skip trivial-F |A|=0
+N14598 SDS(243,121,40,[3,3,3,9]) skip trivial-F |A|=0
+N14599 SDS(243,121,40,[3,3,27]) skip trivial-F |A|=0
+N14600 SDS(243,121,40,[3,9,9]) skip trivial-F |A|=0
+N14602 SDS(243,121,40,[9,27]) skip trivial-F |A|=0
+N14604 SDS(243,122,59,[3,3,3,3,3]) skip trivial-F |A|=0
+N14702 SDS(243,146,65,[3,3,3,3,3]) skip trivial-F |A|=0
+N14779 SDS(243,166,85,[3,3,3,3,3]) skip trivial-F |A|=0
+N14828 SDS(243,177,96,[3,3,3,3,3]) skip trivial-F |A|=0
+N14829 SDS(243,177,96,[3,3,3,9]) skip trivial-F |A|=0
+N15234 SDS(243,242,161,[3,3,3,3,3]) skip trivial-F |A|=0
+N15370 SDS(245,52,3,[7,35]) skip trivial-F |A|=0
+N15663 SDS(247,127,63,[247]) 126 1 60 60 35 35 36 36 128
+N16190 SDS(251,126,61,[251]) 125 1 63 64 24 24 25 25 4
+N16295 SDS(252,80,16,[2,126]) skip trivial-F |A|=0
+N16761 SDS(256,66,2,[2,2,2,2,2,2,2,2]) skip trivial-F |A|=0
+N16762 SDS(256,66,2,[2,2,2,2,2,2,4]) skip trivial-F |A|=0
+N16763 SDS(256,66,2,[2,2,2,2,2,8]) skip trivial-F |A|=0
+N16764 SDS(256,66,2,[2,2,2,2,4,4]) skip trivial-F |A|=0
+N16765 SDS(256,66,2,[2,2,2,2,16]) skip trivial-F |A|=0
+N16766 SDS(256,66,2,[2,2,2,4,8]) skip trivial-F |A|=0
+N16767 SDS(256,66,2,[2,2,2,32]) skip trivial-F |A|=0
+N16768 SDS(256,66,2,[2,2,4,4,4]) skip trivial-F |A|=0
+N16769 SDS(256,66,2,[2,2,4,16]) skip trivial-F |A|=0
+N16770 SDS(256,66,2,[2,2,8,8]) skip trivial-F |A|=0
+N16772 SDS(256,66,2,[2,4,4,8]) skip trivial-F |A|=0
+N16773 SDS(256,66,2,[2,4,32]) skip trivial-F |A|=0
+N16774 SDS(256,66,2,[2,8,16]) skip trivial-F |A|=0
+N16776 SDS(256,66,2,[4,4,4,4]) skip trivial-F |A|=0
+N16777 SDS(256,66,2,[4,4,16]) skip trivial-F |A|=0
+N16778 SDS(256,66,2,[4,8,8]) skip trivial-F |A|=0
+N16780 SDS(256,66,2,[8,32]) skip trivial-F |A|=0
+N16781 SDS(256,66,2,[16,16]) skip trivial-F |A|=0
+N16805 SDS(256,70,6,[2,2,2,2,2,2,2,2]) skip trivial-F |A|=0
+N16806 SDS(256,70,6,[2,2,2,2,2,2,4]) skip trivial-F |A|=0
+N16807 SDS(256,70,6,[2,2,2,2,2,8]) skip trivial-F |A|=0
+N16808 SDS(256,70,6,[2,2,2,2,4,4]) skip trivial-F |A|=0
+N16809 SDS(256,70,6,[2,2,2,2,16]) skip trivial-F |A|=0
+N16810 SDS(256,70,6,[2,2,2,4,8]) skip trivial-F |A|=0
+N16812 SDS(256,70,6,[2,2,4,4,4]) skip trivial-F |A|=0
+N16813 SDS(256,70,6,[2,2,4,16]) skip trivial-F |A|=0
+N16814 SDS(256,70,6,[2,2,8,8]) skip trivial-F |A|=0
+N16816 SDS(256,70,6,[2,4,4,8]) skip trivial-F |A|=0
+N16818 SDS(256,70,6,[2,8,16]) skip trivial-F |A|=0
+N16820 SDS(256,70,6,[4,4,4,4]) skip trivial-F |A|=0
+N16821 SDS(256,70,6,[4,4,16]) skip trivial-F |A|=0
+N16822 SDS(256,70,6,[4,8,8]) skip trivial-F |A|=0
+N16824 SDS(256,70,6,[8,32]) skip trivial-F |A|=0
+N16825 SDS(256,70,6,[16,16]) skip trivial-F |A|=0
+N16849 SDS(256,76,12,[2,2,2,2,2,2,2,2]) skip trivial-F |A|=0
+N16850 SDS(256,76,12,[2,2,2,2,2,2,4]) skip trivial-F |A|=0
+N16851 SDS(256,76,12,[2,2,2,2,2,8]) skip trivial-F |A|=0
+N16852 SDS(256,76,12,[2,2,2,2,4,4]) skip trivial-F |A|=0
+N16853 SDS(256,76,12,[2,2,2,2,16]) skip trivial-F |A|=0
+N16854 SDS(256,76,12,[2,2,2,4,8]) skip trivial-F |A|=0
+N16856 SDS(256,76,12,[2,2,4,4,4]) skip trivial-F |A|=0
+N16857 SDS(256,76,12,[2,2,4,16]) skip trivial-F |A|=0
+N16858 SDS(256,76,12,[2,2,8,8]) skip trivial-F |A|=0
+N16860 SDS(256,76,12,[2,4,4,8]) skip trivial-F |A|=0
+N16862 SDS(256,76,12,[2,8,16]) skip trivial-F |A|=0
+N16864 SDS(256,76,12,[4,4,4,4]) skip trivial-F |A|=0
+N16865 SDS(256,76,12,[4,4,16]) skip trivial-F |A|=0
+N16866 SDS(256,76,12,[4,8,8]) skip trivial-F |A|=0
+N16868 SDS(256,76,12,[8,32]) skip trivial-F |A|=0
+N16869 SDS(256,76,12,[16,16]) skip trivial-F |A|=0
+N16871 SDS(256,84,20,[2,2,2,2,2,2,2,2]) skip trivial-F |A|=0
+N16872 SDS(256,84,20,[2,2,2,2,2,2,4]) skip trivial-F |A|=0
+N16873 SDS(256,84,20,[2,2,2,2,2,8]) skip trivial-F |A|=0
+N16874 SDS(256,84,20,[2,2,2,2,4,4]) skip trivial-F |A|=0
+N16875 SDS(256,84,20,[2,2,2,2,16]) skip trivial-F |A|=0
+N16876 SDS(256,84,20,[2,2,2,4,8]) skip trivial-F |A|=0
+N16878 SDS(256,84,20,[2,2,4,4,4]) skip trivial-F |A|=0
+N16879 SDS(256,84,20,[2,2,4,16]) skip trivial-F |A|=0
+N16880 SDS(256,84,20,[2,2,8,8]) skip trivial-F |A|=0
+N16882 SDS(256,84,20,[2,4,4,8]) skip trivial-F |A|=0
+N16884 SDS(256,84,20,[2,8,16]) skip trivial-F |A|=0
+N16886 SDS(256,84,20,[4,4,4,4]) skip trivial-F |A|=0
+N16888 SDS(256,84,20,[4,8,8]) skip trivial-F |A|=0
+N16890 SDS(256,84,20,[8,32]) skip trivial-F |A|=0
+N16891 SDS(256,84,20,[16,16]) skip trivial-F |A|=0
+N16915 SDS(256,94,30,[2,2,2,2,2,2,2,2]) skip trivial-F |A|=0
+N16916 SDS(256,94,30,[2,2,2,2,2,2,4]) skip trivial-F |A|=0
+N16917 SDS(256,94,30,[2,2,2,2,2,8]) skip trivial-F |A|=0
+N16918 SDS(256,94,30,[2,2,2,2,4,4]) skip trivial-F |A|=0
+N16920 SDS(256,94,30,[2,2,2,4,8]) skip trivial-F |A|=0
+N16922 SDS(256,94,30,[2,2,4,4,4]) skip trivial-F |A|=0
+N16923 SDS(256,94,30,[2,2,4,16]) skip trivial-F |A|=0
+N16924 SDS(256,94,30,[2,2,8,8]) skip trivial-F |A|=0
+N16926 SDS(256,94,30,[2,4,4,8]) skip trivial-F |A|=0
+N16928 SDS(256,94,30,[2,8,16]) skip trivial-F |A|=0
+N16930 SDS(256,94,30,[4,4,4,4]) skip trivial-F |A|=0
+N16932 SDS(256,94,30,[4,8,8]) skip trivial-F |A|=0
+N16934 SDS(256,94,30,[8,32]) skip trivial-F |A|=0
+N16935 SDS(256,94,30,[16,16]) skip trivial-F |A|=0
+N16937 SDS(256,106,42,[2,2,2,2,2,2,2,2]) skip trivial-F |A|=0
+N16938 SDS(256,106,42,[2,2,2,2,2,2,4]) skip trivial-F |A|=0
+N16939 SDS(256,106,42,[2,2,2,2,2,8]) skip trivial-F |A|=0
+N16940 SDS(256,106,42,[2,2,2,2,4,4]) skip trivial-F |A|=0
+N16941 SDS(256,106,42,[2,2,2,2,16]) skip trivial-F |A|=0
+N16942 SDS(256,106,42,[2,2,2,4,8]) skip trivial-F |A|=0
+N16943 SDS(256,106,42,[2,2,2,32]) skip trivial-F |A|=0
+N16944 SDS(256,106,42,[2,2,4,4,4]) skip trivial-F |A|=0
+N16945 SDS(256,106,42,[2,2,4,16]) skip trivial-F |A|=0
+N16946 SDS(256,106,42,[2,2,8,8]) skip trivial-F |A|=0
+N16948 SDS(256,106,42,[2,4,4,8]) skip trivial-F |A|=0
+N16949 SDS(256,106,42,[2,4,32]) skip trivial-F |A|=0
+N16950 SDS(256,106,42,[2,8,16]) skip trivial-F |A|=0
+N16952 SDS(256,106,42,[4,4,4,4]) skip trivial-F |A|=0
+N16953 SDS(256,106,42,[4,4,16]) skip trivial-F |A|=0
+N16954 SDS(256,106,42,[4,8,8]) skip trivial-F |A|=0
+N16956 SDS(256,106,42,[8,32]) skip trivial-F |A|=0
+N16957 SDS(256,106,42,[16,16]) skip trivial-F |A|=0
+N17188 SDS(256,154,54,[2,2,8,8]) skip trivial-F |A|=0
+N17196 SDS(256,154,54,[4,8,8]) skip trivial-F |A|=0
+N17201 SDS(256,154,90,[2,2,2,2,2,2,2,2]) skip trivial-F |A|=0
+N17202 SDS(256,154,90,[2,2,2,2,2,2,4]) skip trivial-F |A|=0
+N17203 SDS(256,154,90,[2,2,2,2,2,8]) skip trivial-F |A|=0
+N17204 SDS(256,154,90,[2,2,2,2,4,4]) skip trivial-F |A|=0
+N17206 SDS(256,154,90,[2,2,2,4,8]) skip trivial-F |A|=0
+N17208 SDS(256,154,90,[2,2,4,4,4]) skip trivial-F |A|=0
+N17209 SDS(256,154,90,[2,2,4,16]) skip trivial-F |A|=0
+N17210 SDS(256,154,90,[2,2,8,8]) skip trivial-F |A|=0
+N17212 SDS(256,154,90,[2,4,4,8]) skip trivial-F |A|=0
+N17214 SDS(256,154,90,[2,8,16]) skip trivial-F |A|=0
+N17216 SDS(256,154,90,[4,4,4,4]) skip trivial-F |A|=0
+N17218 SDS(256,154,90,[4,8,8]) skip trivial-F |A|=0
+N17364 SDS(256,174,74,[2,2,8,8]) skip trivial-F |A|=0
+N17372 SDS(256,174,74,[4,8,8]) skip trivial-F |A|=0
+N17377 SDS(256,174,110,[2,2,2,2,2,2,2,2]) skip trivial-F |A|=0
+N17378 SDS(256,174,110,[2,2,2,2,2,2,4]) skip trivial-F |A|=0
+N17379 SDS(256,174,110,[2,2,2,2,2,8]) skip trivial-F |A|=0
+N17380 SDS(256,174,110,[2,2,2,2,4,4]) skip trivial-F |A|=0
+N17382 SDS(256,174,110,[2,2,2,4,8]) skip trivial-F |A|=0
+N17384 SDS(256,174,110,[2,2,4,4,4]) skip trivial-F |A|=0
+N17388 SDS(256,174,110,[2,4,4,8]) skip trivial-F |A|=0
+N17392 SDS(256,174,110,[4,4,4,4]) skip trivial-F |A|=0
+N17509 SDS(256,196,132,[2,2,2,2,2,2,2,2]) skip trivial-F |A|=0
+N17510 SDS(256,196,132,[2,2,2,2,2,2,4]) skip trivial-F |A|=0
+N17511 SDS(256,196,132,[2,2,2,2,2,8]) skip trivial-F |A|=0
+N17512 SDS(256,196,132,[2,2,2,2,4,4]) skip trivial-F |A|=0
+N17513 SDS(256,196,132,[2,2,2,2,16]) skip trivial-F |A|=0
+N17514 SDS(256,196,132,[2,2,2,4,8]) skip trivial-F |A|=0
+N17516 SDS(256,196,132,[2,2,4,4,4]) skip trivial-F |A|=0
+N17520 SDS(256,196,132,[2,4,4,8]) skip trivial-F |A|=0
+N17524 SDS(256,196,132,[4,4,4,4]) skip trivial-F |A|=0
+N17641 SDS(256,220,156,[2,2,2,2,2,2,2,2]) skip trivial-F |A|=0
+N17642 SDS(256,220,156,[2,2,2,2,2,2,4]) skip trivial-F |A|=0
+N17643 SDS(256,220,156,[2,2,2,2,2,8]) skip trivial-F |A|=0
+N17644 SDS(256,220,156,[2,2,2,2,4,4]) skip trivial-F |A|=0
+N17646 SDS(256,220,156,[2,2,2,4,8]) skip trivial-F |A|=0
+N17648 SDS(256,220,156,[2,2,4,4,4]) skip trivial-F |A|=0
+N17652 SDS(256,220,156,[2,4,4,8]) skip trivial-F |A|=0
+N17656 SDS(256,220,156,[4,4,4,4]) skip trivial-F |A|=0
+N17930 SDS(257,256,-1,[257]) skip trivial-F |A|=0
+N18527 SDS(263,132,64,[263]) 131 1 66 67 130 130 131 131 2
+N19221 SDS(269,201,16,[269]) 134 67 150 151 66 66 67 67 256
+N19280 SDS(269,268,-1,[269]) skip trivial-F |A|=0
+N19303 SDS(270,105,24,[3,3,30]) skip trivial-F |A|=0
+N19306 SDS(270,117,36,[3,3,30]) skip trivial-F |A|=0
+N19488 SDS(271,136,66,[271]) 135 1 68 69 26 26 27 27 259
+N19854 SDS(273,84,3,[273]) skip trivial-F |A|=0
+N20453 SDS(277,208,17,[277]) 139 69 154 154 68 68 69 69 3
+N20500 SDS(277,276,-1,[277]) skip trivial-F |A|=0
+N21088 SDS(281,280,-1,[281]) skip trivial-F |A|=0
+N21178 SDS(283,142,69,[283]) 141 1 71 72 140 140 141 141 6
+N21455 SDS(285,213,17,[285]) 142 71 159 160 5 5 6 6 64
+N22648 SDS(289,288,-1,[17,17]) skip trivial-F |A|=0
+N22837 SDS(291,241,180,[291]) 235 6 13 13 2 2 3 3 61
+N23140 SDS(293,292,-1,[293]) skip trivial-F |A|=0
+N23627 SDS(297,108,27,[3,3,33]) skip trivial-F |A|=0
+N23628 SDS(297,108,27,[3,99]) skip trivial-F |A|=0
+N23636 SDS(297,120,39,[3,3,33]) skip trivial-F |A|=0
+N23774 SDS(297,201,120,[3,3,33]) skip trivial-F |A|=0
+N24177 SDS(300,55,6,[300]) 49 6 18 220 3 3 4 4 43
+N24490 SDS(301,241,162,[301]) 231 10 21 21 2 2 3 3 221
+N25327 SDS(307,154,75,[307]) 153 1 77 78 50 50 51 51 256
+N25804 SDS(311,156,76,[311]) 155 1 78 79 154 154 155 155 2
+N26075 SDS(312,300,200,[312]) 275 25 12 12 3 3 4 4 125
+N26191 SDS(313,312,-1,[313]) skip trivial-F |A|=0
+N26369 SDS(315,187,43,[3,105]) skip trivial-F |A|=0
+N26851 SDS(317,316,-1,[317]) skip trivial-F |A|=0
+N27082 SDS(320,80,16,[2,2,2,2,2,10]) skip trivial-F |A|=0
+N27083 SDS(320,80,16,[2,2,2,2,20]) skip trivial-F |A|=0
+N27085 SDS(320,80,16,[2,2,4,20]) skip trivial-F |A|=0
+N27489 SDS(320,256,192,[2,2,2,2,2,10]) skip trivial-F |A|=0
+N27490 SDS(320,256,192,[2,2,2,2,20]) skip trivial-F |A|=0
+N27492 SDS(320,256,192,[2,2,4,20]) skip trivial-F |A|=0
+N28116 SDS(324,83,2,[3,3,3,12]) skip trivial-F |A|=0
+N28117 SDS(324,83,2,[3,3,6,6]) skip trivial-F |A|=0
+N28118 SDS(324,83,2,[3,3,36]) skip trivial-F |A|=0
+N28119 SDS(324,83,2,[3,6,18]) skip trivial-F |A|=0
+N28122 SDS(324,83,2,[9,36]) skip trivial-F |A|=0
+N28123 SDS(324,83,2,[18,18]) skip trivial-F |A|=0
+N28126 SDS(324,87,6,[3,3,3,12]) skip trivial-F |A|=0
+N28127 SDS(324,87,6,[3,3,6,6]) skip trivial-F |A|=0
+N28132 SDS(324,87,6,[9,36]) skip trivial-F |A|=0
+N28133 SDS(324,87,6,[18,18]) skip trivial-F |A|=0
+N28136 SDS(324,93,12,[3,3,3,12]) skip trivial-F |A|=0
+N28137 SDS(324,93,12,[3,3,6,6]) skip trivial-F |A|=0
+N28142 SDS(324,93,12,[9,36]) skip trivial-F |A|=0
+N28143 SDS(324,93,12,[18,18]) skip trivial-F |A|=0
+N28146 SDS(324,101,20,[3,3,3,12]) skip trivial-F |A|=0
+N28147 SDS(324,101,20,[3,3,6,6]) skip trivial-F |A|=0
+N28148 SDS(324,101,20,[3,3,36]) skip trivial-F |A|=0
+N28149 SDS(324,101,20,[3,6,18]) skip trivial-F |A|=0
+N28166 SDS(324,111,30,[3,3,3,12]) skip trivial-F |A|=0
+N28167 SDS(324,111,30,[3,3,6,6]) skip trivial-F |A|=0
+N28168 SDS(324,111,30,[3,3,36]) skip trivial-F |A|=0
+N28169 SDS(324,111,30,[3,6,18]) skip trivial-F |A|=0
+N28172 SDS(324,111,30,[9,36]) skip trivial-F |A|=0
+N28173 SDS(324,111,30,[18,18]) skip trivial-F |A|=0
+N28206 SDS(324,123,42,[3,3,3,12]) skip trivial-F |A|=0
+N28207 SDS(324,123,42,[3,3,6,6]) skip trivial-F |A|=0
+N28208 SDS(324,123,42,[3,3,36]) skip trivial-F |A|=0
+N28209 SDS(324,123,42,[3,6,18]) skip trivial-F |A|=0
+N28212 SDS(324,123,42,[9,36]) skip trivial-F |A|=0
+N28213 SDS(324,123,42,[18,18]) skip trivial-F |A|=0
+N28346 SDS(324,213,132,[3,3,3,12]) skip trivial-F |A|=0
+N28347 SDS(324,213,132,[3,3,6,6]) skip trivial-F |A|=0
+N28348 SDS(324,213,132,[3,3,36]) skip trivial-F |A|=0
+N28349 SDS(324,213,132,[3,6,18]) skip trivial-F |A|=0
+N28352 SDS(324,213,132,[9,36]) skip trivial-F |A|=0
+N28353 SDS(324,213,132,[18,18]) skip trivial-F |A|=0
+N29762 SDS(331,166,81,[331]) 165 1 83 84 164 164 165 165 5
+N29863 SDS(331,301,270,[331]) 300 1 3 3 2 2 3 3 299
+N30947 SDS(337,336,-1,[337]) skip trivial-F |A|=0
+N30977 SDS(338,173,4,[13,26]) skip trivial-F |A|=0
+N31721 SDS(343,54,5,[7,7,7]) skip trivial-F |A|=0
+N31722 SDS(343,54,5,[7,49]) skip trivial-F |A|=0
+N31751 SDS(343,99,1,[7,7,7]) skip trivial-F |A|=0
+N31752 SDS(343,99,1,[7,49]) skip trivial-F |A|=0
+N31757 SDS(343,100,2,[7,7,7]) skip trivial-F |A|=0
+N31758 SDS(343,100,2,[7,49]) skip trivial-F |A|=0
+N31766 SDS(343,115,17,[7,7,7]) skip trivial-F |A|=0
+N31832 SDS(343,172,84,[7,7,7]) 171 1 86 87 2 2 3 3 2
+N31880 SDS(343,199,3,[7,7,7]) skip trivial-F |A|=0
+N31994 SDS(343,247,51,[7,7,7]) skip trivial-F |A|=0
+N32087 SDS(343,289,240,[7,7,7]) skip trivial-F |A|=0
+N32088 SDS(343,289,240,[7,49]) skip trivial-F |A|=0
+N32701 SDS(347,174,85,[347]) 173 1 87 88 172 172 173 173 3
+N32978 SDS(349,88,21,[349]) 87 1 23 198 28 28 29 29 257
+N33113 SDS(349,348,-1,[349]) skip trivial-F |A|=0
+N33318 SDS(351,114,33,[3,3,39]) skip trivial-F |A|=0
+N34419 SDS(353,352,-1,[353]) skip trivial-F |A|=0
+N35085 SDS(359,180,88,[359]) 179 1 90 91 178 178 179 179 2
+N35840 SDS(361,316,141,[19,19]) 271 45 50 50 2 2 3 3 11
+N35872 SDS(361,360,-1,[19,19]) skip trivial-F |A|=0
+N35993 SDS(363,122,1,[11,33]) skip trivial-F |A|=0
+N36168 SDS(363,282,39,[363]) skip trivial-F |A|=0
+N36763 SDS(367,184,90,[367]) 183 1 92 93 60 60 61 61 258
+N36846 SDS(367,301,218,[367]) 292 9 19 19 2 2 3 3 283
+N38097 SDS(373,280,207,[373]) 279 1 24 24 92 92 93 93 9
+N38164 SDS(373,372,-1,[373]) skip trivial-F |A|=0
+N39499 SDS(379,190,93,[379]) 189 1 95 96 188 188 189 189 4
+N40069 SDS(383,192,94,[383]) 191 1 96 97 190 190 191 191 2
+N40200 SDS(384,68,4,[2,2,2,2,2,2,6]) skip trivial-F |A|=0
+N40201 SDS(384,68,4,[2,2,2,2,2,12]) skip trivial-F |A|=0
+N40215 SDS(384,72,8,[2,2,2,2,2,2,6]) skip trivial-F |A|=0
+N40216 SDS(384,72,8,[2,2,2,2,2,12]) skip trivial-F |A|=0
+N42271 SDS(389,388,-1,[389]) skip trivial-F |A|=0
+N42406 SDS(391,199,99,[391]) 198 1 96 96 87 87 88 88 2
+N43941 SDS(397,396,-1,[397]) skip trivial-F |A|=0
+N44062 SDS(399,158,37,[399]) 140 18 73 192 5 5 6 6 11
+N44153 SDS(399,313,192,[399]) 295 18 37 37 5 5 6 6 11
+N44181 SDS(399,350,7,[399]) skip trivial-F |A|=0
+N45211 SDS(401,400,-1,[401]) skip trivial-F |A|=0
+N45721 SDS(405,84,3,[3,3,3,15]) skip trivial-F |A|=0
+N45724 SDS(405,84,3,[9,45]) skip trivial-F |A|=0
+N45754 SDS(405,105,24,[9,45]) skip trivial-F |A|=0
+N47229 SDS(409,361,308,[409]) 358 3 7 7 2 2 3 3 355
+N47257 SDS(409,408,-1,[409]) skip trivial-F |A|=0
+N47314 SDS(410,329,248,[410]) 324 5 20 20 7 7 8 8 3
+N49190 SDS(419,210,103,[419]) 209 1 105 106 18 18 19 19 7
+N49624 SDS(421,316,25,[421]) 210 106 237 238 104 104 105 105 3
+N49690 SDS(421,420,-1,[421]) skip trivial-F |A|=0
+N51635 SDS(431,216,106,[431]) 215 1 108 109 42 42 43 43 128
+N53134 SDS(433,432,-1,[433]) skip trivial-F |A|=0
+N53994 SDS(439,220,108,[439]) 219 1 110 111 72 72 73 73 128
+N55268 SDS(443,222,109,[443]) 221 1 111 112 220 220 221 221 3
+N57327 SDS(449,448,-1,[449]) skip trivial-F |A|=0
+N58470 SDS(455,71,7,[455]) 64 7 21 348 11 11 12 12 32
+N59137 SDS(457,456,-1,[457]) skip trivial-F |A|=0
+N59534 SDS(459,299,155,[3,3,51]) skip trivial-F |A|=0
+N60331 SDS(461,460,-1,[461]) skip trivial-F |A|=0
+N60485 SDS(463,232,114,[463]) 231 1 116 117 230 230 231 231 2
+N61500 SDS(467,234,115,[467]) 233 1 117 118 232 232 233 233 3
+N62263 SDS(469,433,396,[469]) 432 1 3 3 2 2 3 3 37
+N63319 SDS(475,241,120,[5,95]) 240 1 117 117 2 2 3 3 26
+N64414 SDS(479,240,118,[479]) 239 1 120 121 238 238 239 239 2
+N65744 SDS(484,123,2,[11,44]) skip trivial-F |A|=0
+N65745 SDS(484,123,2,[22,22]) skip trivial-F |A|=0
+N65748 SDS(484,127,6,[11,44]) skip trivial-F |A|=0
+N65749 SDS(484,127,6,[22,22]) skip trivial-F |A|=0
+N67249 SDS(487,244,120,[487]) 243 1 122 123 242 242 243 243 2
+N68249 SDS(491,246,121,[491]) 245 1 123 124 244 244 245 245 4
+N70360 SDS(499,250,123,[499]) 249 1 125 126 82 82 83 83 4
+N70459 SDS(499,397,258,[499]) 378 19 39 39 2 2 3 3 139
+N70543 SDS(883,442,219,[883]) 441 1 221 222 146 146 147 147 515

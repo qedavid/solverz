@@ -1,0 +1,23 @@
+t=3 done
+t=4 done
+t=5 done
+t=6 done
+t=7 done
+t=8 done
+t=9 done
+t=10 done
+t=11 done
+t=12 done
+t = 3..12: 262 parameter sets, 355 (set, group) rows mine, 355 in status.tsv
+rows in one list only: [] 0
+verdict differences: [] 0
+3 {'Q': 6}
+4 {'Q': 9, 'OU': 1, 'other': 3}
+5 {'OU': 4, 'Q': 4, 'other': 9}
+6 {'Q': 16, 'OU': 9, 'other': 8}
+7 {'OU': 3, 'Q': 5}
+8 {'Q': 16, 'OU': 2, 'other': 2}
+9 {'Q': 30, 'OU': 6, 'other': 3}
+10 {'Q': 47, 'OU': 6, 'other': 8}
+11 {'Q': 16, 'OU': 2, 'other': 2}
+12 {'Q': 96, 'OU': 27, 'other': 15}

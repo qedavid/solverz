@@ -1,0 +1,553 @@
+\section{Multipliers}\label{sec:multipliers}
+
+McFarland's theorem (Result~\ref{res:mcfarland}) holds for signed difference sets because its proof uses only the
+character values of the element $W$ of~\eqref{eq:w}. The First and Second Multiplier Theorems use in addition that
+$D^{(t)}D^{(-1)}\ge0$, and their analogues for signed difference sets do not hold, nor do those of the multiplier
+conjecture and of two of Johnsen's conditions on the multiplier $-1$, as explicit sets show. Multiplier theorems with
+a size condition hold again with $G-D$ in place of $D$ (Section~\ref{sec:basics}), and counting over the orbits of
+multipliers bounds $n$.
+
+\subsection{Results that carry over}\label{sec:carry}
+
+The following theorem contains the earlier multiplier theorems for difference sets. It asks the congruences of
+McFarland's theorem only for the primes of a divisor $n_1$ of $n$, and none at a self-conjugate prime.
+
+\begin{result}[Gordon and Schmidt~{\cite[Thm.~3.1]{gordon-schmidt}}]\label{res:partial}\label{res:exempt}
+Let $D$ be a difference set with parameters $(v,k,\lambda)$ in an abelian group $G$, let $n_1$ be a divisor of $n$,
+and let $t$ be an integer prime to $v$ such that every prime divisor $p$ of $n_1$ satisfies
+$t\equiv p^f\pmod{\exp G}$ for some positive integer $f$, or is self-conjugate modulo $\exp G$. If
+\[
+  \frac{n_1}{\gcd(v,n_1)}>\lambda\qquad\text{or}\qquad
+  \gcd\Bigl(v,\ \mathcal{M}\Bigl(\frac{n\gcd(v,n_1)}{n_1},\frac{k\gcd(v,n_1)}{n_1}\Bigr)\Bigr) = 1 ,
+\]
+then $t$ is a multiplier of $D$. Here $\mathcal{M}(m,b)$ is the function defined in~\cite[\S2.3]{gordon-schmidt},
+and $\mathcal{M}(1,b) = 1$ for all $b$.
+\end{result}
+
+For $\gcd(v,n_1) = 1$ and without self-conjugate primes, the second alternative is the theorem of Leung, Ma and
+Schmidt~\cite[Thm.~1.4]{leung-ma-schmidt14}. For $n_1 = n$ prime to $v$ it holds trivially.
+
+Its proof first shows that $N = n_1/\gcd(v,n_1)$ divides $W$, using only the character values of $D$, and then that
+$W/N$ is a multiple of a group element, which under both alternatives uses $D^{(t)}D^{(-1)}\ge0$. The first step
+carries over to signed difference sets and to their contractions. If $n_1 = n$ is prime to the order of the group,
+nothing else is needed.
+
+\begin{corollary}[self-conjugate primes]\label{thm:exempt} % C25
+Let $a$ be the contraction of a signed difference set $D$ to a quotient $H$ of $G$, with $n\neq0$ and
+$\gcd(|H|,n) = 1$. Then some translate of $a$ is fixed by every integer $t$ prime to $|H|$ such that every prime
+divisor $p$ of $n$ satisfies $t\equiv p^f\pmod{\exp H}$ for some $f\ge0$, or is self-conjugate modulo $\exp H$.
+\end{corollary}
+
+\begin{proof}
+Let $t$ be such an integer, let $c$ be the size of the fibres, let $W = a^{(t)}a^{(-1)}-\lambda cH$, and let
+$\sigma_t$ be the automorphism $\zeta\mapsto\zeta^t$, so that $\chi(W) = \sigma_t(\chi(a))\,\overline{\chi(a)}$ for
+$\chi\neq\chi_0$ and $\chi_0(W) = n$. Let $p^i\,\|\,n$ with $i\ge1$. Then $p^i$ divides $\chi(W)$ for every character
+$\chi$ of $H$. For $p$ of the first kind, $\sigma_t$ fixes every prime ideal $\mathfrak P$ above $p$, so
+\begin{equation}\label{eq:valuation}
+  v_{\mathfrak P}(\chi(W)) = v_{\mathfrak P}\bigl(\sigma_t(\chi(a))\bigr)+v_{\mathfrak P}\bigl(\overline{\chi(a)}\bigr)
+  = v_{\mathfrak P}(\chi(a))+v_{\mathfrak P}\bigl(\overline{\chi(a)}\bigr) = v_{\mathfrak P}(n)
+  \qquad\text{for } \chi\neq\chi_0 ,
+\end{equation}
+and for self-conjugate $p$ the divisibility is Result~\ref{res:turyn}, since $|\chi(W)|^2 = n^2$. By Fourier
+inversion $n$ divides $|H|\,W$, hence $W$. Since $WW^{(-1)} = n^2$ and the
+coefficient sum of $W$ is $n$, we get $W = n[g]$ and $a^{(t)} = [g]\,a$ for some $g\in H$. One translate of $a$ is
+fixed by all these $t$, as in the proof of Corollary~\ref{thm:mcfarland}.
+\end{proof}
+
+For $\lambda = 0$ the corollary is contained in the multiplier theorem of Arasu and Xiang~\cite{arasu-xiang}, as
+quoted in~\cite[Thm.~12]{arasu-seberry}. Johnson~\cite[Thm.~8.2]{johnson-p3} extends it to a quotient
+$H = H_r\times H_u$ whose part $H_r$ at the primes of $n$ is not trivial, for $t\equiv1\pmod{\exp H_r}$: $t$ is a
+multiplier of $a$ if every prime dividing $|H_r|$ divides $n$ exactly once, and if exactly one of them divides $n$
+more often, either $t$ is a multiplier or $a$ has a period modulo that prime; see also~\cite[Props.~8.5, 8.6,
+Cor.~8.7]{johnson-p3}.
+
+Such a prime divides $n$ to an even power: if $H\neq0$ and $p\nmid|H|$ is self-conjugate modulo $\exp H$, then
+every prime ideal above $p$ is unramified and fixed by complex conjugation, so $\chi(a)\overline{\chi(a)} = n$ shows
+that $p$ divides $n$ exactly to an even power; see~\cite[Results~2.2, 2.3]{gordon-schmidt}, and for signed
+difference sets this is~\cite[Thm.~3.2]{he-wu}. Corollary~\ref{thm:exempt} can take the place of Corollary~\ref{thm:contracted}, for instance
+in Proposition~\ref{rem:wilbrinkquot}.
+
+For $n_1<n$ the lower bound for the coefficients comes from the nonnegative element $cH-a$
+of~\eqref{eq:complementquot}, and we state what remains of the second step as a hypothesis.
+
+\begin{corollary}[a partial multiplier theorem]\label{thm:partial} % C50, C87
+Let $H$ be a finite abelian group, and let $a\in\mathbb{Z}[H]$ satisfy $aa^{(-1)} = n+\mu H$ for integers $n\neq0$
+and $\mu$ with $\gcd(|H|,n) = 1$. Let $s$ be the coefficient sum of $a$, and let $c\ge0$ be an integer with
+$|a(h)|\le c$ for all $h\in H$. Let $n = n_1n_2$ with $n_1>0$, and let $t$ be an integer prime to $|H|$ with
+$t\in M(n_1,\exp H)$. Suppose that for some integer $L$
+\begin{itemize}
+\item[\textup{(a)}] $c^2|H|-2cs+\mu<n_1(L+1)$, and
+\item[\textup{(b)}] every $w\in\mathbb{Z}[H]$ with $ww^{(-1)} = n_2^2$, coefficient sum $n_2$ and all coefficients
+  at least $-L$ equals $n_2[g]$ for some $g\in H$.
+\end{itemize}
+Then $t$ is a multiplier of $a$.
+\end{corollary}
+
+\begin{proof}
+Let $W = a^{(t)}a^{(-1)}-\mu H$. As in the first step above, $n_1$ divides $W$, because $\gcd(|H|,n_1) = 1$.
+Since $cH-a\ge0$,
+\[
+  0\le(cH-a)^{(t)}(cH-a)^{(-1)} = W+(c^2|H|-2cs+\mu)\,H ,
+\]
+so by~(a) every coefficient of $S = W/n_1$ is greater than $-(L+1)$. Moreover $SS^{(-1)} = n_2^2$, because
+$WW^{(-1)} = n^2$, and the coefficient sum of $S$ is $n/n_1 = n_2$. By~(b), $S = n_2[g]$, that is,
+$a^{(t)}a^{(-1)} = n[g]+\mu H$. Multiplying by $a$ gives $n\,a^{(t)} = n[g]\,a$.
+\end{proof}
+
+In our applications $a$ is a contraction of a signed difference set with fibres of size $c$, so that
+$\mu = \lambda c$ and the left side of~(a) is $c\mu'$, and (b) is a finite check
+(Appendix~\ref{app:searches}). Its analogue for $D$ itself is Johnson's~\cite[Thm.~7.4(c),
+Prop.~7.6(iii)]{johnson-p3}; see also~\cite{johnson-sds}.
+
+McFarland's multiplier theorem~\cite[Thm.~6]{mcfarland-thesis} in the form quoted
+in~\cite[Result~1.4]{gordon-schmidt}, \cite[Result~1.3]{leung-ma-schmidt14} also carries over; its case $\lambda = 0$
+is contained in the multiplier theorem of Arasu and Xiang~\cite{arasu-xiang} for elements $R$ of $\mathbb{Z}[G]$ with
+$RR^{(-1)}$ an integer, as quoted in~\cite[Thm.~12]{arasu-seberry}. Let $D$
+be a signed difference set in $G$, let $n = n_1n_2$ with $n_1,n_2\ge1$ and $\gcd(v,n_1) = 1$, and suppose that
+$\gcd(v,M'(n_2)) = 1$ for McFarland's function $M'$~\cite[\S5]{leung-ma-schmidt14}. Then $\gcd(v,n) = 1$, because
+every prime divisor of $n_2$ divides $M'(n_2)$, and every $X\in\mathbb{Z}[G]$ with $XX^{(-1)} = n_2^2$ is $\pm n_2[g]$ for some $g\in G$
+(McFarland~\cite{mcfarland-thesis}; see~\cite[Thm.~6]{miller}). So hypothesis~(b) of Corollary~\ref{thm:partial}
+holds for every $L$ and hypothesis~(a) for large $L$. Hence every $t\in M(n_1,\exp G)$ prime to $v$ is a multiplier
+of $D$, and one translate of $D$ is fixed by all of them, as in the proof of Corollary~\ref{thm:mcfarland}. This last
+step is formalized from the property of the $X$ with $XX^{(-1)} = n_2^2$; McFarland's theorem that $M'$ gives this
+property is not.
+
+\subsection{The First and Second Multiplier Theorems fail for signed difference sets}\label{sec:fmtsmt}
+
+The first alternative of Result~\ref{res:partial} contains the two classical theorems. For $\gcd(v,n_1) = 1$ and
+without self-conjugate primes it is the Second Multiplier Theorem of Hall and
+Menon~\cite[Result~1.3]{gordon-schmidt}: if $n_1$ is a divisor of $n$ with $\gcd(v,n_1) = 1$ and $n_1>\lambda$,
+then every $t\in M(n_1,\exp G)$ prime to $v$ is a multiplier of $D$. For a prime $n_1 = t = p$ it is the First
+Multiplier Theorem of Hall and Ryser~\cite{hall-ryser51} (for cyclic groups; in the abelian
+form~\cite[Result~1.1]{gordon-schmidt}): every prime
+$p\mid n$ with $p\nmid v$ and $p>\lambda$ is a multiplier of $D$. The multiplier conjecture~\cite[Conj.~1.2]{gordon-schmidt} asserts the same for
+every prime $p\mid n$ with $p\nmid v$.
+
+We use two facts. A signed difference set $D$ with $n\neq0$ has no period: if $[h]D = D$, then the coefficients of
+$[h]$ and $[0]$ in $DD^{(-1)}$ agree, so $h = 0$. And since $D^{(t)}$ and $D$ have the same coefficient sum $s$, an
+equation $D^{(t)} = -[g]D$ forces $s = 0$. All sets of this section have $s\neq0$, so for them a multiplier up to
+sign is a multiplier.
+
+\begin{proposition}\label{ex:fmt} % C108
+The analogue of the First Multiplier Theorem does not hold for signed difference sets.
+\begin{itemize}
+\item[\textup{(a)}] The element $D$ of $\mathbb{Z}[\mathbb{Z}_7\times\mathbb{Z}_{49}]$ in Table~\ref{tab:fmt} is a
+  signed difference set with parameters $(343,99,1)$. The prime $2$ divides $n = 98$, does not divide $v$ and
+  exceeds $\lambda$, and $2$ is not a multiplier up to sign of $D$. Here $\gcd(v,n) = 49$.
+\item[\textup{(b)}] Let
+  \begin{align*}
+    A &= [1]+[2]+[4]-[0]\in\mathbb{Z}[\mathbb{Z}_7],\\
+    B &= [0]+[1]+[3]+[4]+[5]+[10]-[2]-[7]-[9]\in\mathbb{Z}[\mathbb{Z}_{13}] .
+  \end{align*}
+  Then $D = \sum_{i,j}A(i)B(j)\,[(i,j)]$ is a signed difference set with parameters $(91,36,0)$ in
+  $\mathbb{Z}_7\times\mathbb{Z}_{13}$, with $\gcd(v,n) = 1$, and neither $2$ nor $3$ is a multiplier up to sign
+  of $D$.
+\end{itemize}
+\end{proposition}
+
+\begin{table}[ht]
+\centering\small
+\caption{The signed difference set $D$ of Proposition~\ref{ex:fmt}\,(a), with parameters $(343,99,1)$ in
+  $\mathbb{Z}_7\times\mathbb{Z}_{49}$: for each $i\in\mathbb{Z}_7$, the $j\in\mathbb{Z}_{49}$ with $D(i,j) = 1$ and
+  with $D(i,j) = -1$.}\label{tab:fmt}
+\begin{tabular}{@{}cll@{}}
+\toprule
+$i$ & $D(i,j) = 1$ & $D(i,j) = -1$\\
+\midrule
+0 & 10, 12, 13, 20, 27, 40, 41, 45 & 5, 6, 7, 14, 17, 28, 34, 48\\
+1 & 3, 12, 17, 26, 27, 41 & 14, 21, 24, 33, 35, 48\\
+2 & 20, 31, 38, 40, 41, 47 & 17, 21, 26, 28, 34, 42\\
+3 & 3, 7, 13, 14, 19, 20, 21, 24, 26, 33, 42, 47 & 5, 12, 17, 40, 48\\
+4 & 5, 12, 17, 20, 24, 27, 31, 45 & 3, 6, 7, 10, 35, 38, 40, 42\\
+5 & 5, 7, 13, 17, 21, 28, 35, 38, 40, 41 & 6, 12, 31\\
+6 & 5, 10, 13, 14, 17, 27, 28, 33, 35, 42 & 34, 45, 47\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{proof}
+(a) A direct computation gives $DD^{(-1)} = 98+G$ and $s = 21$. Let $b$ be the contraction of $D$ to
+$\mathbb{Z}_{49}$. By Table~\ref{tab:fmt},
+\[
+  b(j) = \begin{cases}
+    1 & \text{if } j\equiv3 \text{ or } 5\pmod 7,\\
+    -3 & \text{if } j\in\{6,34,48\},\\
+    4 & \text{if } j\in\{13,20,27,41\},\\
+    0 & \text{otherwise.}
+  \end{cases}
+\]
+If $D^{(2)} = [g]D$, then $b^{(2)} = [h]\,b$ for the image $h$ of $g$. The support of $b$ and that of $b^{(2)}$ are
+the classes $3$, $5$ and $6$ modulo $7$, so $7\mid h$. But the coefficients other than $0$ and $1$ lie in the class
+$6$ for $[h]\,b$ and in the class $5$ for $b^{(2)}$.
+
+(b) Here $AA^{(-1)} = 4$ and $BB^{(-1)} = 9$, and $D$ is the product of the images of $A$ and $B$ in
+$\mathbb{Z}[\mathbb{Z}_7\times\mathbb{Z}_{13}]$, so $DD^{(-1)} = 36$. The contractions of $D$ to $\mathbb{Z}_7$ and
+to $\mathbb{Z}_{13}$ are $3A$ and $2B$, so a multiplier of $D$ is a multiplier of $A$ and of $B$. Now $A$ vanishes
+exactly on $\{3,5,6\}$ and $A^{(3)}$ on $\{1,2,4\}$, which is not a translate of $\{3,5,6\}$. Likewise $B$ vanishes
+exactly on $\{6,8,11,12\}$ and $B^{(2)}$ on $\{3,9,11,12\}$; in each of these sets $\{11,12\}$ is the only pair of
+consecutive elements, so the second is not a translate of the first.
+\end{proof}
+
+The set of~(b) is the circulant weighing matrix $\mathrm{CW}(91,36) = \mathrm{CW}(7,4)\otimes\mathrm{CW}(13,9)$ of
+Arasu and Seberry~\cite[Cor.~1]{arasu-seberry}. Its factors have the multipliers $2$ and $3$: $A^{(2)} = A$ and
+$B^{(3)} = [12]\,B$. An example with $\lambda\neq0$ and $\gcd(v,n) = 1$ is Johnson's~\cite[Ex.~7.5(ii)]{johnson-p3}:
+for the difference set $E = \{0,1,4,6\}$ in $\mathbb{Z}_{13}$, the element $G-2E$ is a signed difference set with
+parameters $(13,13,1)$, and the prime $2$ of $n = 12$, which exceeds $\lambda$, is not a multiplier up to sign.
+
+In the next two propositions the set is a union of orbits of a multiplier. For a unit $u$ of $\mathbb{Z}_v$ and
+$x\in\mathbb{Z}_v$ let $O_u(x) = \{u^ix : i\ge0\}$.
+
+\begin{proposition}\label{ex:smt} % C108
+The analogue of the Second Multiplier Theorem does not hold for signed difference sets. In $\mathbb{Z}_{285}$ let
+\[
+  P = \bigcup_{x\in\{0,1,6,10,13,15,95,133\}}O_{17}(x),\qquad N = \bigcup_{x\in\{5,7,19,30,57\}}O_{17}(x) .
+\]
+Then $D = P-N$ is a signed difference set with parameters $(285,213,17)$. Here $n = 196 = 2^2\cdot7^2$ is prime to
+$v$, the divisor $n_1 = 49$ of $n$ exceeds $\lambda$, and $7\in M(49,285)$, but $7$ is not a multiplier up to sign
+of $D$. Neither is $2$.
+\end{proposition}
+
+\begin{proof}
+A direct computation gives $DD^{(-1)} = 196+17\,G$ and $s = 71$. By construction $D^{(17)} = D$. Let $t$ be $7$
+or $2$, and suppose that $D^{(t)} = [g]D$. Applying $x\mapsto17x$ gives $[17g]D = [g]D$, so $16g = 0$ and $g = 0$.
+Hence $D(tx) = D(x)$ for all $x$. But $D(1) = 1$, while $D(7) = -1$ and $D(2) = 0$.
+\end{proof}
+
+\begin{proposition}\label{ex:multconj} % C108
+The analogue of the multiplier conjecture for signed difference sets is false. In $\mathbb{Z}_{217}$ let
+\[
+  P = \bigcup_{x\in\{0,6,12,21,31\}}O_{38}(x),\qquad N = O_{38}(3) .
+\]
+Then $D = P-N$ is a signed difference set with parameters $(217,112,12)$. Here $n = 100$ is prime to $v$, the prime
+$5$ is a multiplier of $D$, and the prime $2$ is not a multiplier up to sign of $D$. For the set of
+Proposition~\ref{ex:smt}, neither of the primes $2$ and $7$ that divide $n$ is a multiplier up to sign.
+\end{proposition}
+
+\begin{proof}
+A direct computation gives $DD^{(-1)} = 100+12\,G$ and $s = 52$. By construction $D^{(38)} = D$, and
+$5\equiv38^5\pmod{217}$, so $D^{(5)} = D$. If $D^{(2)} = [g]D$, then applying $x\mapsto5x$ gives $4g = 0$ as in the proof of
+Proposition~\ref{ex:smt}, so $g = 0$. But $D(3) = -1$ and $D(6) = 1$.
+\end{proof}
+
+Johnson's set $G-2E$ in $\mathbb{Z}_{13}$ above is a smaller counterexample to the conjecture, with $n = 12$ and
+the prime $2$.
+
+These sets do not contradict Corollary~\ref{thm:mcfarland}, which asks that $t$ be a power of every prime divisor
+of $n$: the integers $2$ and $7$ are not in $M(196,285)$, $2$ is not in $M(100,217)$ (nor is $5$, although $5$ is
+a multiplier), and for the set of Proposition~\ref{ex:fmt}\,(b), $2$ and $3$ are not in $M(36,91)$.
+
+These sets are not isolated. A computation over the \exStored{} stored signed difference sets of
+Section~\ref{sec:setsfound} (the two sets on $\mathbb{Z}_7^3$ exist only as Lean terms) finds \exMultPop{} that have a prime $p\mid n$ with $p\nmid v$ and
+$p\not\equiv1\pmod{\exp G}$, and in \exMultFail{} of them such a prime is not a multiplier up to sign
+(Table~\ref{tab:nonmult}). Among these, $\gcd(v,n) = 1$ only for \exMultFailCoprimeList, the sets of
+Propositions~\ref{ex:multconj} and~\ref{ex:smt}, and the prime exceeds $|\lambda|$ only for \exFMTFailList, the set
+of Proposition~\ref{ex:fmt}\,(a).
+
+\input{build/existence-nonmult}
+
+\subsection{The multiplier \texorpdfstring{$-1$}{-1}}\label{sec:minusone}
+
+For an abelian difference set with $0<\lambda<k<v-1$ of which $-1$ is a multiplier, Johnsen~\cite{johnsen64} proves
+that $v$ and $\lambda$ are even (Thm.~3.1), that the Sylow $2$-subgroup of $G$ is not cyclic (Cor.~3.6), that
+$n = m^2$ with $m\mid\gcd(v,k,\lambda)$ (Thm.~3.4), and that $2^{s_1}\ge k/\lambda+1$, where $2^{s_1}$ is the number
+of $x\in G$ with $2x = 0$ (Thm.~3.5). His proofs of the last two conditions count with nonnegative coefficients.
+
+\begin{proposition}\label{ex:johnsen} % C109
+The analogues of Johnsen's conditions $m\mid\gcd(v,k,\lambda)$ and $2^{s_1}\ge k/\lambda+1$ do not hold for signed
+difference sets.
+\begin{itemize}
+\item[\textup{(a)}] In $G = \mathbb{Z}_6\times\mathbb{Z}_6$ let $A$ be the subgroup generated by $(1,5)$ and
+  $B = \{5\}\times\mathbb{Z}_6$. Then $D = A+B-3[(5,1)]$ is a signed difference set with parameters $(36,11,2)$, and
+  $D^{(-1)} = [(2,4)]\,D$. Here $n = 3^2$, while $\gcd(v,k,\lambda) = 1$ and $2^{s_1} = 4<11/2+1$.
+\item[\textup{(b)}] In $G = \mathbb{Z}_2^2\times\mathbb{Z}_4^2$ let $L_1$, $L_2$, $L_3$ be the subgroups generated
+  by $(0,0,0,1)$, $(0,0,1,0)$ and $(0,0,1,1)$, and let $u_1 = (1,0,0,0)$ and $u_2 = (0,1,0,0)$. Then
+  \[
+    D = (1+[u_2])\,L_1+(1+[u_1])\,L_2+(1+[u_1+u_2])\,L_3-4
+  \]
+  is a signed difference set with parameters $(64,22,6)$, and $D^{(-1)} = D$. Here $n = 4^2$, while
+  $\gcd(v,k,\lambda) = 2$ and $2^{s_1} = 16\ge22/6+1$.
+\end{itemize}
+In both cases $0<\lambda<k<v-1$.
+\end{proposition}
+
+\begin{proof}
+(a) Let $B_0 = \{0\}\times\mathbb{Z}_6$ and $e = (5,1)$. Then $A^2 = 6A$, $BB^{(-1)} = 6B_0$ and
+$AB = AB^{(-1)} = G$, while $[-e]A = A$ and $[-e]B = [e]B^{(-1)} = B_0$. Hence
+\[
+  DD^{(-1)} = 6A+2G+6B_0-6A-6B_0+9 = 9+2G .
+\]
+Moreover $[(2,4)]A = A$, $[(2,4)]B = \{1\}\times\mathbb{Z}_6 = B^{(-1)}$ and $(2,4)+e = -e$.
+
+(b) Write $w_1 = u_2$, $w_2 = u_1$ and $w_3 = u_1+u_2$, and let $U$ and $V$ be the subgroups $\mathbb{Z}_2^2$ and
+$\mathbb{Z}_4^2$ of $G$. Then $(1+[w_i])^2 = 2(1+[w_i])$ and $L_i^2 = 4L_i$, while $(1+[w_i])(1+[w_j]) = U$ and
+$L_iL_j = V$ for $i\neq j$. Since $D^{(-1)} = D$,
+\[
+  DD^{(-1)} = 8\sum_i(1+[w_i])L_i+6\,UV-8\sum_i(1+[w_i])L_i+16 = 16+6G . \qedhere
+\]
+\end{proof}
+
+In~(b) the condition on $\gcd(v,k,\lambda)$ is violated although the bound on $2^{s_1}$ holds. A computation
+over the \exStored{} stored sets of Section~\ref{sec:setsfound} (the two sets on $\mathbb{Z}_7^3$ exist only as Lean
+terms) finds \exMinusOne{} of which $-1$ is a multiplier,
+\exMinusOneIdentity{} of them in elementary abelian $2$-groups. All of them have $v$ and $\lambda$ even and a
+non-cyclic Sylow $2$-subgroup; \exJohnsenGcd{} violate $m\mid\gcd(v,k,\lambda)$, and \exJohnsenRank{} of these
+also violate $2^{s_1}\ge k/\lambda+1$.
+
+With $s$ in place of $k$, the first of the two conditions holds for signed difference sets.
+
+\begin{proposition}[the multiplier $-1$]\label{prop:johnsensigned} % C109
+Let $D$ be a signed difference set in $G$ with $n = m^2$ for an integer $m\ge0$, and suppose that $-1$ is a
+multiplier up to sign of $D$. Then $m$ divides $v\,D(x)-s$ for every $x\in G$. If moreover $0<k<v$, then
+$m\mid\gcd(v,s)$.
+\end{proposition}
+
+\begin{proof}
+Let $D^{(-1)} = \varepsilon[g]D$ with $\varepsilon = \pm1$, and let $\chi\neq\chi_0$. Then
+$\overline{\chi(D)} = \varepsilon\chi(g)\chi(D)$, and $\chi(D)\overline{\chi(D)} = m^2$ gives
+\[
+  \varepsilon\,\chi(g)\,\chi(D)^2 = m^2 .
+\]
+If $m = 0$, then $\chi(D) = 0$ for every $\chi\neq\chi_0$, and Fourier inversion gives $v\,D(x) = s$. Otherwise
+$\eta_\chi = \chi(D)/m$ satisfies $\eta_\chi^{4v} = 1$, so it is an algebraic integer. By Fourier inversion
+\[
+  v\,D(x)-s = m\sum_{\chi\neq\chi_0}\eta_\chi\,\overline{\chi(x)} ,
+\]
+and the sum is an algebraic integer and rational, hence an integer. If $0<k<v$, some $x$ has $D(x) = 0$, which
+gives $m\mid s$, and some $x$ has $D(x) = \pm1$, which then gives $m\mid v$.
+\end{proof}
+
+For a difference set $s = k$ and $\lambda = k-m^2$, so the conclusion is Johnsen's
+$m\mid\gcd(v,k,\lambda)$~\cite[Thm.~3.4]{johnsen64}. For $\lambda = 0$ and $D^{(-1)} = D$, a symmetric group
+weighing matrix, Ang and Ma~\cite[Thm.~2.5]{ang-ma05} prove $2m\mid v$ for $m\ge2$ by the same Fourier inversion.
+The sets of Proposition~\ref{ex:johnsen} have $s = 9$ and $s = 20$, and $3\mid\gcd(36,9)$ and $4\mid\gcd(64,20)$.
+For difference sets with the multiplier $-1$, $n$ is a square by Johnsen's theorem; for signed difference sets the
+hypothesis is needed, as the set $2P-G+[0]$ of Result~\ref{rem:pds} for the Paley partial difference set $P$ of the
+squares in $\mathbb{Z}_p$, $p\equiv1\pmod 4$, has $D^{(-1)} = D$ and $n = p$.
+
+\subsection{Multiplier theorems via \texorpdfstring{$G-D$}{G - D}}\label{sec:viacomplement}
+
+The second step of the Second Multiplier Theorem needs a lower bound for the coefficients of $W$: $W\ge-\lambda G$
+for a difference set, and $W\ge-\mu'G$ for a signed difference set, from $G-D\ge0$ and~\eqref{eq:complement}.
+
+\begin{lemma}\label{lem:pointmass} % C65, C92 (the positivity step)
+Let $D$ be a signed difference set in $G$, let $n = n_1n_2$ with integers $n_1$ and $n_2$, and let $t$ be an
+integer prime to $v$ such that $n_1$ divides every coefficient of $W = D^{(t)}D^{(-1)}-\lambda G$. If
+\[
+  n_1>v-2s+\lambda ,
+\]
+then $D^{(t)} = [g]D$ for some $g\in(t-1)G$, and some translate of $D$ is fixed by $t$.
+\end{lemma}
+
+\begin{proof}
+If $D$ is constant, there is nothing to prove; otherwise $n>0$. Let $X = G-D$ and $\mu' = v-2s+\lambda$. Then
+$X\ge0$, and since $GD^{(t)} = sG = GD^{(-1)}$,
+\[
+  X^{(t)}X^{(-1)} = (v-2s)\,G+D^{(t)}D^{(-1)} = W+\mu'G .
+\]
+So every coefficient of $W$ is at least $-\mu'>-n_1$. Moreover $\mu'\ge0$, because by~\eqref{eq:complement} it is
+a coefficient of $XX^{(-1)}$. Hence $n_1>0$, and $R = W/n_1$ has nonnegative integer coefficients. Its coefficient sum is $n/n_1 = n_2$, and $RR^{(-1)} = WW^{(-1)}/n_1^2 = n_2^2$, so
+\[
+  \sum_gR(g)^2 = n_2^2 = \Bigl(\sum_gR(g)\Bigr)^2 .
+\]
+Therefore $R = n_2[g]$ for some $g\in G$, that is, $D^{(t)}D^{(-1)} = n[g]+\lambda G$. Multiplying by $D$ and using
+$D^{(-1)}D = n+\lambda G$ and $GD = sG = GD^{(t)}$ gives $D^{(t)} = [g]D$.
+
+Let $Q = G/(t-1)G$, and let $b$ be the contraction of $D$ to $Q$, with fibres of size $c$. Since $t$ acts trivially
+on $Q$, we have $b = [\bar g]\,b$ for the image $\bar g$ of $g$. If $\bar g\neq0$, the coefficient of $[\bar g]$ in
+$bb^{(-1)}$ equals that of $[0]$, which is $n+\lambda c$, while Result~\ref{lem:contraction} gives $\lambda c$. So
+$g = (t-1)x_0$ for some $x_0\in G$, and $[-x_0]D$ is fixed by $t$.
+\end{proof}
+
+The divisibility of $W$ also holds at a prime that divides $n$ and divides $v$ exactly once, with one power of the
+prime lost.
+
+\begin{theorem}[multipliers at a prime dividing $n$ and dividing $v$ exactly once]\label{thm:ramified} % C92
+Let $a\in\mathbb{Z}[G]$ satisfy $aa^{(-1)} = n+\mu G$ for integers $n$ and $\mu$. Let $q$ be a prime dividing $n$
+with $|G| = qv'$ and $q\nmid v'$, and write $n = q^En'$ with $q\nmid n'$. Let $t$ be an integer prime to $|G|$ with
+$t\equiv q^f\pmod{v'}$ for some $f\ge0$. Then $q^{E-1}$ divides every coefficient of $a^{(t)}a^{(-1)}-\mu G$. In
+particular, if $D$ is a signed difference set in $G$ and
+\[
+  q^{E-1}>v-2s+\lambda ,
+\]
+then $t$ is a multiplier of $D$, and some translate of $D$ is fixed by $t$.
+\end{theorem}
+
+\begin{proof}
+Let $W = a^{(t)}a^{(-1)}-\mu G$, let $\mathfrak Q$ be a prime ideal above $q$ in $\mathbb{Z}[\zeta_{qv'}]$, and let
+$\sigma_t$ be the automorphism $\zeta\mapsto\zeta^t$. On $\mathbb{Q}(\zeta_{v'})$ it acts as a power of the Frobenius
+automorphism at $q$, which fixes every prime ideal above $q$ there, and $q$ is totally ramified in
+$\mathbb{Q}(\zeta_q)$. So $\sigma_t$ fixes $\mathfrak Q$. For $\chi\neq\chi_0$ we have
+$\chi(W) = \sigma_t(\chi(a))\,\overline{\chi(a)}$, hence $v_{\mathfrak Q}(\chi(W)) = v_{\mathfrak Q}(n)$ as
+in~\eqref{eq:valuation}, and $\chi_0(W) = n$. By Fourier inversion, $|G|\,W(g) = \sum_\chi\chi(W)\overline{\chi(g)}$ lies in
+$\mathfrak Q^{v_{\mathfrak Q}(n)}$ for every $\mathfrak Q$, so $q^E$ divides $qv'\,W(g)$, and $q^{E-1}$ divides
+$W(g)$ because $q\nmid v'$. The last statement is Lemma~\ref{lem:pointmass} with $n_1 = q^{E-1}$.
+\end{proof}
+
+The lower bound for the coefficients of $W$ in Lemma~\ref{lem:pointmass} can be sharpened by counting in $D$ itself,
+which gives a signed form of the theorem of Gordon and Schmidt (Result~\ref{res:partial}). This is Johnson's theorem, the
+general statement of this section; Corollary~\ref{thm:defectmult} and Proposition~\ref{rem:ramified} below are special cases of it,
+with shorter proofs from Lemma~\ref{lem:pointmass}.
+
+\begin{theorem}[Johnson~{\cite{johnson-sds}; \cite[Thm.~7.4(a)]{johnson-p3}}]\label{thm:johnsonA} % C116
+Let $D$ be a signed difference set with parameters $(v,k,\lambda)$ in $G$, let $s$ be its coefficient sum, and let
+\[
+  \beta = \lambda+\min(k,\,v-|s|)-|s| .
+\]
+For an integer $t$ prime to $v$ let $M_t$ be the product of the prime powers $q^{\max(0,\,v_q(n)-v_q(v))}$ over the
+primes $q\mid n$ such that $t$ or $-1$ is a power of $q$ modulo the part of $\exp G$ prime to $q$. If $M_t>\beta$, then
+$t$ is a multiplier of $D$, and some translate of $D$ is fixed by $t$.
+\end{theorem}
+
+\begin{proof}
+The coefficient of $[x]$ in $D^{(t)}D^{(-1)}$ is $\sum_yD^{(t)}(x+y)\,D(y)$, and a product in this sum is $-1$ only if
+one factor is $1$ and the other is $-1$. As $D$ and $D^{(t)}$ have the same numbers of coefficients $1$ and $-1$, at
+most $k-|s|$ products are $-1$, so every coefficient of $W = D^{(t)}D^{(-1)}-\lambda G$ is at least
+$-(\lambda+k-|s|)$; with the bound $-(v-2|s|+\lambda)$ from $G-D$ or $G+D$, it is at least $-\beta$. For each prime
+$q$ in the product, $q^{\max(0,\,v_q(n)-v_q(v))}$ divides every coefficient of $W$: by the divisibility step in the
+proof of~\cite[Thm.~3.1]{gordon-schmidt}, which uses only $DD^{(-1)} = n+\lambda G$, for the self-conjugate primes
+and for $q\nmid v$, and by the argument of Theorem~\ref{thm:ramified}, which loses $v_q(v)$ powers of $q$, for $q\mid v$; cf.~\cite[Thm.~7]{miller}. So $M_t$ divides $W$, and $M_t$
+divides $n$. The proof of Lemma~\ref{lem:pointmass} with $n_1 = M_t$ and the lower bound $-\beta$ in place of
+$-(v-2s+\lambda)$ gives the conclusion.
+\end{proof}
+
+Theorem~\ref{thm:johnsonA} contains Corollary~\ref{thm:defectmult} and Proposition~\ref{rem:ramified} below and the last
+statement of Theorem~\ref{thm:ramified}, since their divisors divide $M_t$ and $\beta\le v-2|s|+\lambda$. For $n = 0$, where
+$v_q(n)$ is not defined, $D$ is $0$ or $\pm G$ and every $t$ is a multiplier. Here $\beta<v-2|s|+\lambda$ exactly when
+$k<v-|s|$, so the theorem is sharper than Lemma~\ref{lem:pointmass} for sets
+with many zeros. With an exhaustive search over the sets fixed by the multipliers it gives, it excludes further cases
+of the table (Appendix~\ref{app:searches}); only those whose search is formalized count as settled here.
+
+Johnson states the theorem for every positive integer $B$ that divides all coefficients of $W$ in place of $M_t$,
+with two further clauses: $t$ is a multiplier also if $k = v>1$ and $\mathrm{lcm}(4,B)>\beta$, or if every
+$Y\in\mathbb{Z}[G]$ with $YY^{(-1)} = (n/B)^2$ and coefficient sum $n/B$ is $\pm(n/B)[g]$ for some
+$g\in G$~\cite[Thm.~7.4(b), (c)]{johnson-p3}; see also~\cite[Lemma~7.2(I), (M), Prop.~7.6]{johnson-p3}.
+
+\begin{corollary}[a multiplier theorem with a size condition]\label{thm:defectmult} % C65
+Let $D$ be a signed difference set with parameters $(v,k,\lambda)$ in $G$, let $n = n_1n_2$ with $n_1,n_2>0$ and
+$\gcd(v,n_1) = 1$, and let $t$ be an integer prime to $v$ with $t\in M(n_1,\exp G)$. If
+\[
+  n_1>v-2|s|+\lambda ,
+\]
+then $G$ has a signed difference set with parameters $(v,k,\lambda)$ that is fixed by $t$.
+\end{corollary}
+
+\begin{proof}
+Replacing $D$ by $-D$ if necessary, we may assume $s\ge0$. As in the proof of Corollary~\ref{thm:exempt}, the
+automorphism $\zeta\mapsto\zeta^t$ fixes every prime ideal $\mathfrak P$ above a prime $p\mid n_1$,
+so~\eqref{eq:valuation} holds with $D$ in place of $a$, and $\chi_0(W) = n$. By Fourier inversion and $\gcd(v,n_1) = 1$, $n_1$ divides $W$. Lemma~\ref{lem:pointmass}
+gives a translate of $D$ that is fixed by $t$.
+\end{proof}
+
+For difference sets the same proof, with $W\ge-\lambda G$ in place of $W\ge-\mu'G$, gives the Second Multiplier
+Theorem of Hall and Menon~\cite[Result~1.3]{gordon-schmidt}. Unlike Corollary~\ref{thm:mcfarland}, the theorem
+asks $\gcd(v,n_1) = 1$ only for the divisor $n_1$ of $n$, but its size condition holds only when $|s|$ is large.
+For the set of Proposition~\ref{ex:smt}, $v-2s+\lambda = 160$ exceeds $n_1 = 49$.
+
+The argument of Theorem~\ref{thm:ramified} applies at a second prime.
+
+\begin{proposition}\label{rem:ramified}
+Under the hypotheses of Theorem~\ref{thm:ramified} on $a$, let $r$ be
+a prime with $r\nmid|G|$ and $r^e\mid n'$, and let $t\equiv r^{f'}\pmod{\exp G}$ for some $f'\ge0$. Then
+$q^{E-1}r^e$ divides every coefficient of $a^{(t)}a^{(-1)}-\mu G$. If $D$ is a signed difference set in $G$ that
+satisfies these hypotheses and $q^{E-1}r^e>v-2|s|+\lambda$, then $t$ is a multiplier of $D$, and some translate of
+$D$ is fixed by $t$, by Lemma~\ref{lem:pointmass} for $D$ or for $-D$.
+\end{proposition}
+
+Lemma~\ref{lem:pointmass} is a weaker form of Johnson's~\cite[Lemma~7.3, Thm.~7.4(a)]{johnson-p3}, and the divisibility
+in Theorem~\ref{thm:ramified} is the case $v_q(v) = 1$ of his divisibility lemma~\cite[Lemma~7.2(L)]{johnson-p3};
+see also~\cite{johnson-sds}.
+
+For difference sets, Gordon and Schmidt's theorem allows a prime that divides both $v$ and $n$ if it is
+self-conjugate, and Miller's multiplier theorem~\cite[Thm.~7]{miller} also allows one of which $t$ is a power modulo
+the part of $\exp G$ prime to it, with the size condition $n_1/\gcd(n_1,v)>\lambda$; this is the same argument with
+$D\ge0$ in place of $G-D\ge0$.
+When $q\,\|\,n$, Theorem~\ref{thm:ruleR} gives a multiplier without a size condition.
+
+\subsection{Orbit counting}\label{sec:orbits}
+
+The multiplier theorems give a translate of $D$ that is fixed by a set $T$ of multipliers, and so is constant on
+the orbits of $T$. Counting modulo the orbit lengths gives congruences for the restriction of $D$ to the elements
+fixed by a multiplier (cf.~\cite[Lemma~1]{gordon20}), and the orbits of the coset sums on a quotient are the basis
+of the searches of Arasu, Gordon and Zhang~\cite[\S2]{agz} and Gordon~\cite[\S5]{gordon}. Two counts bound $n$
+without a search.
+
+\begin{definition}\label{def:forced}
+Let $T$ be a set of integers and $g\in G$. An element $x\in G$ is \emph{free at} $g$ if $tx\neq x+g$ for every
+$t\in T$. It is \emph{forced along} $\langle g\rangle$ if it is free at no element of $\langle g\rangle$.
+\end{definition}
+
+\begin{proposition}[forced cosets]\label{prop:ruleq} % C91
+Let $D$ be a signed difference set in $G$, let $T$ be a finite set of integers with $D(tx) = D(x)$ for all $t\in T$
+and $x\in G$, and let $g\in G$ have odd order $\ell$. Then
+\[
+  \ell(\ell-1)\,n\le U\,(\ell^2-1),
+\]
+where $U$ is the number of elements of $G$ that are not forced along $\langle g\rangle$.
+\end{proposition}
+
+\begin{proof}
+Let $S(x) = \sum_{i=0}^{\ell-1}D(x+ig)$. Summing the coefficients of $DD^{(-1)}$ over $\langle g\rangle$ gives
+\begin{equation}\label{eq:cosetcount}
+  \sum_xD(x)\,S(x) = k+(\ell-1)\lambda = n+\ell\lambda ,
+\end{equation}
+so $f(x) = \ell D(x)^2-D(x)S(x)$ satisfies $\sum_xf(x) = \ell k-n-\ell\lambda = (\ell-1)\,n$. On a coset $C$ of
+$\langle g\rangle$ let $M_C$ be the number of nonzero coefficients of $D$ and $S_C$ their sum. Then
+\[
+  \sum_{x\in C}f(x) = \ell M_C-S_C^2 .
+\]
+This is $0$ if $D$ is constant on $C$, and at most $\ell^2-1$ otherwise, since $S_C\equiv M_C\pmod 2$ and $\ell$ is
+odd. A coset with a forced element $x$ is constant, because every $x+ig$ equals $tx$ for some $t\in T$. So at most
+$U/\ell$ cosets contribute, and $(\ell-1)\,n\le(U/\ell)(\ell^2-1)$.
+\end{proof}
+
+Identity~\eqref{eq:cosetcount} is the count of~\cite[(8) in Lemma~5.2]{gordon}. Counts over pairs of orbits are
+Arasu's~\cite{arasu89}, in general form~\cite[Thm.~2]{gordon20}.
+
+The second count compares $D$ with one of its translates. Where a multiplier maps $x$ to $x+p_0$, the fixed set has
+the same coefficient at both points.
+
+\begin{proposition}[forced zeros]\label{prop:forced} % C104, C105
+Let $D$ be a signed difference set in $G$, let $T$ be a finite set of integers with $D(tx) = D(x)$ for all $t\in T$
+and $x\in G$, and let $p_0\neq0$ in $G$. Let $F$ be the number of elements of $G$ that are free at $p_0$. Then
+\[
+  n\le 2F \qquad\text{and}\qquad 2n\le F+3\,(k-s) .
+\]
+\end{proposition}
+
+\begin{proof}
+Expanding the square gives
+\[
+  \sum_x\bigl(D(x)-D(x+p_0)\bigr)^2 = 2k-2\lambda = 2n .
+\]
+If $x$ is not free at $p_0$, then $x+p_0 = tx$ for some $t\in T$ and $D(x+p_0) = D(x)$. So only the free $x$
+contribute, each at most $4$. For the second bound let $\nu(a) = 1$ for $a = -1$ and $\nu(a) = 0$ for
+$a\in\{0,1\}$. Then
+\[
+  (a-b)^2\le1+3\nu(a)+3\nu(b)\qquad\text{for all } a,b\in\{0,\pm1\} .
+\]
+Summing over the free $x$ with $a = D(x)$ and $b = D(x+p_0)$ gives $2n\le F+6M$, where $M$ is the number of $x$
+with $D(x) = -1$, and $2M = k-s$.
+\end{proof}
+
+Let $\gcd(v,n) = 1$ and $n\neq0$, and let $T$ be the set of the integers $0<t<\exp G$ in $M(n,\exp G)$ that are
+prime to $v$. By Corollary~\ref{thm:mcfarland} some translate of $D$ is fixed by every $t\in T$. Applying
+Proposition~\ref{prop:forced} to it, or to its negative if $s<0$, shows that there is no signed difference set if
+$2F<n$ or $F+3(k-|s|)<2n$ for some $p_0\neq0$.
+
+\begin{example}\label{ex:forced}
+There is no signed difference set with parameters $(475,238,117)$ in $\mathbb{Z}_{475}$. Here $n = 121$ is prime to
+$v$ and $s = \pm236$. The elements of $T$ are powers of $11$ modulo $475$, so they are congruent to $1$ modulo
+$5$. At $p_0 = 95$ the free elements are the $95$ multiples of $5$. So $F+3(k-|s|) = 101<242 = 2n$,
+while $2F = 190$.
+\end{example}
+
+For difference sets a count of this kind is known in one situation. Let $G = \mathbb{Z}_{q^j}\times H$ with $q$ an
+odd prime, $j\ge2$ and $q\nmid\exp H$, let $P$ be the subgroup of order $q$ and $K$ the subgroup of index $q$, and
+let $t\equiv1+q^{j-1}\pmod{q^j}$ and $t\equiv1\pmod{\exp H}$. If $n$ is prime to $\exp H$ and $\zeta\mapsto\zeta^t$
+fixes the prime ideals above $n$, then an element $A$ of $\mathbb{Z}[G]$ with $|\chi(A)|^2 = n$ for the characters nontrivial on $P$ has a
+translate that is fixed by $t$, and so is a union of cosets of $P$ outside $K$~\cite[Prop.~2.3]{arasu-ma01}. For a
+difference set the coefficients of $DD^{(-1)}$ on $P$ then give $|D\cap K|\ge n$; see~\cite[Thm.~2]{arasu-ma-jspi01}
+and~\cite[proof of Thm.~1]{miller}. That count uses nonnegative coefficients. Proposition~\ref{prop:forced} uses
+only $D(tx) = D(x)$, for any set $T$ and any $p_0$, and so applies for $q = 2$ as well.
+
+Further criteria that use a fixed translate or the orbits of a multiplier are in Appendix~\ref{app:technical}.

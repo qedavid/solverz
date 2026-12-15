@@ -1,0 +1,12 @@
+sets: 534 all signed difference sets
+Thm coset counts on Z_3^2 (and 6|s|+k <= 3v+4 lambda): sets 21 violations 0
+Prop ownership (proof steps): configurations 43 of them lines with |S_L| = n' 243 lines with |S_L| = 1 179 violations 0
+Prop line signs (proof steps): configurations 23 violations 0
+Setting (C): (set, quotient Z_p x Z_r, t) triples 837 first alternative 535 second only 302 violations of (A.prchannel)/dichotomy 0 | no channel: tested 837 violations 0
+Prop tomography modulo 4 (a): (set, quotient) pairs 2401 violations 0
+Prop split search (S of index 2): (set, p0) pairs 842 violations 0
+Prop spike rule: (set, P) pairs in the setting 0 with the hypothesis on beta 0 violations 0
+Prop two-adic normal form: (set, quotient U x Z_r) pairs 0 without a normal form 0
+Prop halved join: (set, H, epsilon) triples 3232 violations 0
+Fixed translates: sets with gcd(v,n) = 1 and a multiplier 56 ; (set, t) pairs with g > 1: 228 violations of (A.orbitsum) for D, D^2, D(x)D(x+y) or of (c) 0
+Prop non-cyclic complements: (a) sets in the hypotheses (with gcd(p-1,|H|) = 1) 3 violations 0 | (b) sets 0 violations 0

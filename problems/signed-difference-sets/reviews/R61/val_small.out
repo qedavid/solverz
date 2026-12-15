@@ -1,0 +1,153 @@
+case [2] 1 1 0 brute 1 sym 1 nosym 2
+case [2] 1 4 -2 brute 1 sym 1 nosym 2
+case [2] 2 1 0 brute 1 sym 1 nosym 2
+case [2] 2 1 2 brute 1 sym 1 nosym 2
+case [2] 2 4 0 brute 1 sym 1 nosym 2
+case [2] 3 1 0 brute 1 sym 1 nosym 2
+case [2] 3 1 4 brute 1 sym 1 nosym 2
+case [2] 3 4 0 brute 1 sym 1 nosym 2
+case [2] 3 4 2 brute 1 sym 1 nosym 2
+case [3] 1 1 0 brute 1 sym 1 nosym 3
+case [3] 1 1 1 brute 1 sym 1 nosym 3
+case [3] 1 3 -1 brute 2 sym 2 nosym 6
+case [3] 1 4 -1 brute 1 sym 1 nosym 3
+case [3] 2 1 0 brute 1 sym 1 nosym 3
+case [3] 2 1 4 brute 1 sym 1 nosym 3
+case [3] 2 4 0 brute 1 sym 1 nosym 3
+case [3] 2 4 2 brute 1 sym 1 nosym 3
+case [3] 3 1 0 brute 1 sym 1 nosym 3
+case [3] 3 1 7 brute 1 sym 1 nosym 3
+case [3] 3 4 0 brute 1 sym 1 nosym 3
+case [3] 3 4 5 brute 1 sym 1 nosym 3
+case [3] 3 7 1 brute 2 sym 2 nosym 6
+case [3] 3 7 2 brute 0 sym 0 nosym 0
+case [3] 3 9 -1 brute 2 sym 2 nosym 6
+case [3] 3 9 0 brute 0 sym 0 nosym 0
+case [3] 3 10 -1 brute 0 sym 0 nosym 0
+case [4] 1 1 0 brute 1 sym 1 nosym 4
+case [4] 1 1 2 brute 1 sym 1 nosym 4
+case [4] 1 4 0 brute 1 sym 1 nosym 4
+case [4] 2 1 0 brute 1 sym 1 nosym 4
+case [4] 2 1 6 brute 1 sym 1 nosym 4
+case [4] 2 4 0 brute 2 sym 2 nosym 8
+case [4] 2 4 4 brute 1 sym 1 nosym 4
+case [4] 3 1 0 brute 1 sym 1 nosym 4
+case [4] 3 1 2 brute 0 sym 0 nosym 0
+case [4] 3 1 4 brute 0 sym 0 nosym 0
+case [4] 3 4 0 brute 2 sym 2 nosym 8
+case [4] 3 9 0 brute 1 sym 1 nosym 4
+case [2, 2] 1 1 0 brute 1 sym 1 nosym 4
+case [2, 2] 1 1 2 brute 1 sym 1 nosym 4
+case [2, 2] 1 4 0 brute 1 sym 1 nosym 4
+case [2, 2] 2 1 0 brute 1 sym 1 nosym 4
+case [2, 2] 2 1 6 brute 1 sym 1 nosym 4
+case [2, 2] 2 4 0 brute 2 sym 2 nosym 8
+case [2, 2] 2 4 4 brute 1 sym 1 nosym 4
+case [2, 2] 3 1 0 brute 1 sym 1 nosym 4
+case [2, 2] 3 1 2 brute 0 sym 0 nosym 0
+case [2, 2] 3 1 4 brute 0 sym 0 nosym 0
+case [2, 2] 3 4 0 brute 2 sym 2 nosym 8
+case [2, 2] 3 9 0 brute 1 sym 1 nosym 4
+case [5] 1 1 0 brute 1 sym 1 nosym 5
+case [5] 1 1 3 brute 1 sym 1 nosym 5
+case [5] 1 4 0 brute 0 sym 0 nosym 0
+case [5] 1 4 1 brute 1 sym 1 nosym 5
+case [5] 1 5 -1 brute 2 sym 2 nosym 10
+case [5] 1 6 -1 brute 0 sym 0 nosym 0
+case [5] 2 1 0 brute 1 sym 1 nosym 5
+case [5] 2 4 0 brute 1 sym 1 nosym 5
+case [5] 2 4 6 brute 1 sym 1 nosym 5
+case [5] 2 5 2 brute 2 sym 2 nosym 10
+case [5] 2 9 0 brute 0 sym 0 nosym 0
+case [5] 3 1 0 brute 1 sym 1 nosym 5
+case [5] 3 1 1 brute 0 sym 0 nosym 0
+case [5] 3 4 0 brute 1 sym 1 nosym 5
+case [5] 3 4 3 brute 1 sym 1 nosym 5
+case [5] 3 4 4 brute 1 sym 1 nosym 5
+case [5] 3 6 2 brute 0 sym 0 nosym 0
+case [5] 3 6 5 brute 0 sym 0 nosym 0
+case [5] 3 9 0 brute 1 sym 1 nosym 5
+case [5] 3 10 1 brute 0 sym 0 nosym 0
+case [6] 1 1 0 brute 1 sym 1 nosym 6
+case [6] 1 1 4 brute 1 sym 1 nosym 6
+case [6] 1 4 0 brute 2 sym 2 nosym 12
+case [6] 1 4 2 brute 1 sym 1 nosym 6
+case [6] 2 1 0 brute 1 sym 1 nosym 6
+case [6] 2 1 2 brute 0 sym 0 nosym 0
+case [6] 2 1 4 brute 0 sym 0 nosym 0
+case [6] 2 4 0 brute 3 sym 3 nosym 18
+case [6] 2 9 0 brute 1 sym 1 nosym 6
+case [6] 3 1 0 brute 1 sym 1 nosym 6
+case [6] 3 4 0 brute 3 sym 3 nosym 18
+case [6] 3 9 0 brute 4 sym 4 nosym 24
+case [6] 3 9 4 brute 3 sym 3 nosym 18
+case [6] 3 13 2 brute 0 sym 0 nosym 0
+case [7] 1 1 0 brute 1 sym 1 nosym 7
+case [7] 1 1 5 brute 1 sym 1 nosym 7
+case [7] 1 2 1 brute 2 sym 2 nosym 14
+case [7] 1 2 2 brute 2 sym 2 nosym 14
+case [7] 1 4 0 brute 2 sym 2 nosym 14
+case [7] 1 4 3 brute 1 sym 1 nosym 7
+case [7] 1 7 -1 brute 2 sym 2 nosym 14
+case [7] 1 8 -1 brute 2 sym 2 nosym 14
+case [7] 2 1 0 brute 1 sym 1 nosym 7
+case [7] 2 4 0 brute 3 sym 3 nosym 21
+case [7] 2 8 2 brute 2 sym 2 nosym 14
+case [7] 2 8 4 brute 2 sym 2 nosym 14
+case [7] 2 9 0 brute 0 sym 0 nosym 0
+case [8] 1 1 0 brute 1 sym 1 nosym 8
+case [8] 1 1 6 brute 1 sym 1 nosym 8
+case [8] 1 4 0 brute 3 sym 3 nosym 24
+case [8] 1 4 4 brute 1 sym 1 nosym 8
+case [8] 2 1 0 brute 1 sym 1 nosym 8
+case [8] 2 4 0 brute 4 sym 4 nosym 32
+case [8] 2 4 2 brute 3 sym 3 nosym 24
+case [8] 2 4 6 brute 3 sym 3 nosym 24
+case [8] 2 9 0 brute 2 sym 2 nosym 16
+case [2, 4] 1 1 0 brute 1 sym 1 nosym 8
+case [2, 4] 1 1 6 brute 1 sym 1 nosym 8
+case [2, 4] 1 4 0 brute 7 sym 7 nosym 56
+case [2, 4] 1 4 4 brute 1 sym 1 nosym 8
+case [2, 4] 2 1 0 brute 1 sym 1 nosym 8
+case [2, 4] 2 4 0 brute 8 sym 8 nosym 64
+case [2, 4] 2 4 2 brute 7 sym 7 nosym 56
+case [2, 4] 2 4 6 brute 7 sym 7 nosym 56
+case [2, 4] 2 9 0 brute 0 sym 0 nosym 0
+case [2, 2, 2] 1 1 0 brute 1 sym 1 nosym 8
+case [2, 2, 2] 1 1 6 brute 1 sym 1 nosym 8
+case [2, 2, 2] 1 4 0 brute 7 sym 7 nosym 56
+case [2, 2, 2] 1 4 4 brute 1 sym 1 nosym 8
+case [2, 2, 2] 2 1 0 brute 1 sym 1 nosym 8
+case [2, 2, 2] 2 4 0 brute 8 sym 8 nosym 64
+case [2, 2, 2] 2 4 2 brute 7 sym 7 nosym 56
+case [2, 2, 2] 2 4 6 brute 7 sym 7 nosym 56
+case [2, 2, 2] 2 9 0 brute 0 sym 0 nosym 0
+case [9] 1 1 0 brute 1 sym 1 nosym 9
+case [9] 1 1 7 brute 1 sym 1 nosym 9
+case [9] 1 4 0 brute 0 sym 0 nosym 0
+case [9] 1 4 5 brute 1 sym 1 nosym 9
+case [9] 1 7 1 brute 0 sym 0 nosym 0
+case [9] 1 7 2 brute 0 sym 0 nosym 0
+case [9] 1 9 -1 brute 0 sym 0 nosym 0
+case [9] 1 9 0 brute 0 sym 0 nosym 0
+case [9] 1 10 -1 brute 0 sym 0 nosym 0
+case [9] 2 1 0 brute 1 sym 1 nosym 9
+case [9] 2 4 0 brute 1 sym 1 nosym 9
+case [9] 2 9 0 brute 5 sym 5 nosym 45
+case [9] 2 9 4 brute 0 sym 0 nosym 0
+case [9] 2 13 2 brute 0 sym 0 nosym 0
+case [3, 3] 1 1 0 brute 1 sym 1 nosym 9
+case [3, 3] 1 1 7 brute 1 sym 1 nosym 9
+case [3, 3] 1 4 0 brute 0 sym 0 nosym 0
+case [3, 3] 1 4 5 brute 1 sym 1 nosym 9
+case [3, 3] 1 7 1 brute 0 sym 0 nosym 0
+case [3, 3] 1 7 2 brute 0 sym 0 nosym 0
+case [3, 3] 1 9 -1 brute 6 sym 6 nosym 54
+case [3, 3] 1 9 0 brute 0 sym 0 nosym 0
+case [3, 3] 1 10 -1 brute 0 sym 0 nosym 0
+case [3, 3] 2 1 0 brute 1 sym 1 nosym 9
+case [3, 3] 2 4 0 brute 1 sym 1 nosym 9
+case [3, 3] 2 9 0 brute 44 sym 44 nosym 396
+case [3, 3] 2 9 4 brute 30 sym 30 nosym 270
+case [3, 3] 2 13 2 brute 0 sym 0 nosym 0
+cases 152 with images 118 bad 0

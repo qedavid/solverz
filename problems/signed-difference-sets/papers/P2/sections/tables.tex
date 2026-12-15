@@ -1,0 +1,154 @@
+\section{Tables}\label{app:tables}
+
+This appendix collects the reference tables of the paper.
+
+\subsection{The criteria by family}\label{app:reach}
+
+As supplementary data to Section~\ref{sec:settling}, Table~\ref{tab:overlap} gives for each family the cases assigned
+to it there (\emph{assigned}), the cases that it reaches wherever it stands in the order, by the criterion of a
+formal proof or by a test of one of its criteria (\emph{reached by its tests}), and those of them that no other family
+reaches (\emph{reached by no other}).
+
+\begin{table}[ht]\small
+\caption{Cases assigned to each family, reached by its tests, and reached by no other family, in the order of
+Figure~\ref{fig:sieve}.}\label{tab:overlap}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Family & Assigned
+  & \begin{tabular}[b]{@{}r@{}}Reached by\\its tests\end{tabular}
+  & \begin{tabular}[b]{@{}r@{}}Reached by\\no other\end{tabular}\\
+\midrule
+Counting (\S\ref{sec:family3}) & \sieveCounting & \sieveReachCounting & \sieveOnlyCounting\\
+Self-conjugacy and character values (\S\ref{sec:family4}) & \sieveCharacters & \sieveReachCharacters & \sieveOnlyCharacters\\
+Primes dividing $n$ exactly once (\S\ref{sec:family5}) & \sievePrimeOnce & \sieveReachPrimeOnce & \sieveOnlyPrimeOnce\\
+Field descent and multipliers (\S\S\ref{sec:family6}, \ref{sec:multipliers}) & \sieveDescent & \sieveReachDescent & \sieveOnlyDescent\\
+Several quotients and twisted contractions (\S\ref{sec:family7}) & \sieveLines & \sieveReachLines & \sieveOnlyLines\\
+Direct search (App.~\ref{app:searches}) & \sieveSearch & \sieveReachSearch & \sieveOnlySearch\\
+Constructions (\S\ref{sec:family8}) & \sieveConstructions & \sieveReachConstructions & \sieveOnlyConstructions\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The families overlap little: of the \ourRows{} cases settled here, \sieveOnlyOne{} are reached by one family only and
+\sieveSeveral{} by several, \sieveThree{} of these by three; the largest overlap, of
+\sieveBothCharactersDescent{} cases, is between characters and field descent with multipliers. A criterion that is
+only a search reaches only the cases of its own proofs, so the overlaps are lower bounds; like the assignment, they
+are computed, not formally verified.
+
+Table~\ref{tab:reach} lists the criteria by family, in the order of Sections~\ref{sec:family3}--\ref{sec:family8} with
+the direct searches of Appendix~\ref{app:searches} before the constructions; within a family the criteria of the
+section come before those of Appendix~\ref{app:technical}. Each row gives three counts: \emph{settled by proof}, the
+cases settled here whose formal proof uses the criterion, each case counted once, under one criterion; \emph{excluded by
+its test}, the cases without a set that a test of the
+criterion rules out; and \emph{excluded by no other}, those of them that the test of no other criterion rules out. Each test
+reproduces every case whose formal proof uses its criterion, with one exception marked in the table, and rules out
+none of the \tableExists{} cases with a set in our copy of the table (Johnson's \johnsonCertified{} sets not
+among them) where its run finished; the note to the table
+counts the runs that did not. The three counts are computed (Section~\ref{sec:conventions}). Summed over a family,
+the counts settled by proof differ from the assignment of Table~\ref{tab:overlap}, which follows the order of
+Figure~\ref{fig:sieve}.
+
+\input{build/reach}
+
+\subsection{The parameters of the sets}\label{app:triples}
+
+Table~\ref{tab:triples} lists the parameter sets of the signed difference sets of Section~\ref{sec:setsfound} with the
+groups that carry them; \exTriplesCyclic{} of them have a cyclic group among these.
+
+\input{build/existence-triples}
+
+\subsection{Sources for the sets}
+
+Table~\ref{tab:credits} lists the \exCredited{} sets of this paper behind which a construction or a framework in print
+stands, with what this paper adds. The sets of Feng, Momihara and Xiang's Table~1~\cite{fmx} that we verify are published, and
+not among the sets of this paper (Section~\ref{sec:corrections}); the sets $(127,109,90)$ and $(217,193,168)$ of
+Table~\ref{tab:triples} are of the kind of~\cite[\S4.3]{fmx} (Section~\ref{sec:cyclotomy}). Theorem~\ref{thm:rdscomb}(a) gives by construction the $(64,18,2)$ sets of the
+ProofXiv note~\cite{proofxiv-a} on six groups and its $(64,46,30)$ sets on four. He and Wu's Theorem~5.3~\cite{he-wu} builds sets with parameters $(64,22,6)$ from $(64,21,8,6)$ partial difference
+sets; our \exHeWuOther{} sets with these parameters come from the methods of
+Table~\ref{tab:methods}, not from that theorem.
+
+\input{build/existence-credits}
+
+\subsection{Other public sources}\label{app:others}
+
+Table~\ref{tab:state} gives, for this paper and for each public source named in Section~\ref{sec:intro-table}, the cases open in
+version~2.0 that it decides, split as in Table~\ref{tab:tiers} into those settled here, those verified here (decided by
+published results or by Johnson's sets) and those not settled here, its evidence by kind (\emph{checked here}: by a
+program of ours; the formal proofs of other sources for the cases not settled here (Section~\ref{sec:state}) we
+compiled in their authors' environments), and the cases settled here, and the sets among them, for which it is, as far
+as we know, the first public record of the answer: the earliest public statement of the answer, where ours is the
+first state of our public repository that states it, in the table of cases or in a Lean theorem. A source decides
+a case if it states the answer or proves a theorem whose hypotheses the case satisfies. The file
+\texttt{papers/P2/data/cases.tsv} names the first public record of each case, with its date; for our own records
+\texttt{papers/P2/zenodo/our-records.tsv} (Section~\ref{sec:availability}) also gives the commit. Wherever a source and our results both decide a case, they
+agree.
+
+\begin{table}[ht]\footnotesize\setlength{\tabcolsep}{3pt}
+\caption{First public records of the answers for the \ourRows{} cases settled here, and the cases open in version~2.0
+of Gordon's table that each public source decides. \emph{First record}: the cases settled here, and the sets among
+them, for which the source holds the earliest public statement of the answer known to us; the date under the source
+is that of its first such record. \emph{Decides}: the cases for which the source states an answer or proves a theorem
+whose hypotheses the case satisfies, with any evidence or none; \emph{claimed only}: those of them with no public
+evidence. The next three columns split Decides as in Table~\ref{tab:tiers}. This paper first, then the other sources
+by date.}\label{tab:state}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.18\textwidth}rrrrrrr>{\raggedright\arraybackslash}p{0.255\textwidth}@{}}
+\toprule
+& \multicolumn{2}{c}{First record} & & & & & &\\\cmidrule(lr){2-3}
+Source & Cases & Sets & Decides & \begin{tabular}[b]{@{}r@{}}Claimed\\only\end{tabular}
+  & \begin{tabular}[b]{@{}r@{}}Settled\\here\end{tabular} & \begin{tabular}[b]{@{}r@{}}Verified\\here\end{tabular}
+  & \begin{tabular}[b]{@{}r@{}}Not\\settled\\here\end{tabular} & Evidence\\
+\midrule
+This paper\newline \oursDate & \oursFirst & \oursSetsFirst & \ourRows & -- & \ourRows & -- & -- & formal proofs
+  (Lean)\tabularnewline
+Masselot~\cite{masselot}\newline \masselotDate & \masselotFirst & \masselotSetsFirst & \masselotDecides & \masselotClaim
+  & \masselotOverlap & \masselotVerified & \masselotNotSettled & searches and SAT proofs (\masselotComputed)\tabularnewline
+Gokanakonda~\cite{gokanakonda}\newline \gokanakondaDate & \gokanakondaFirst & \gokanakondaSetsFirst & \gokanakondaDecides
+  & \gokanakondaClaim & \gokanakondaOverlap & \gokanakondaVerified & \gokanakondaNotSettled & a theorem with proof,
+  applied here (\gokanakondaPaper); sets, checked here (\gokanakondaSetVerified)\tabularnewline
+ProofXiv note~\cite{proofxiv-a}\newline \proofxivADate & \proofxivAFirst & \proofxivASetsFirst & \proofxivADecides
+  & \proofxivAClaim & \proofxivAOverlap & \proofxivAVerified & \proofxivANotSettled & formal proofs
+  (\proofxivALean); searches (\proofxivAComputed)\tabularnewline
+ProofXiv note~\cite{proofxiv-b}\newline \proofxivBDate & \proofxivBFirst & \proofxivBSetsFirst & \proofxivBDecides
+  & \proofxivBClaim & \proofxivBOverlap & \proofxivBVerified & \proofxivBNotSettled & formal proofs
+  (\proofxivBLean); published results (\proofxivBPaper)\tabularnewline
+Johnson~\cite{johnson-sds,johnson-135,johnson-p3}\newline \johnsonDate & \johnsonFirst & \johnsonSetsFirst & \johnsonDecides
+  & \johnsonClaim & \johnsonOverlap & \johnsonVerified & \johnsonNotSettled & sets, checked here
+  (\johnsonSetVerified); formal proofs (\johnsonLean); scripts that recompute the case, not run here
+  (\johnsonReplay); written proofs, not checked here (\johnsonWritten)\tabularnewline
+4ndrxxs~\cite{4ndrxxs}\newline \fourndrxxsDate & \fourndrxxsFirst & \fourndrxxsSetsFirst & \fourndrxxsDecides
+  & \fourndrxxsClaim & \fourndrxxsOverlap & \fourndrxxsVerified & \fourndrxxsNotSettled & formal proofs
+  (\fourndrxxsLean)\tabularnewline
+\midrule
+All sources & \ourRows & \ourExists & & & & & &\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Our answers have been public in our repository since \ourRecordsStart, most of them since \ourRecordsMostSince;
+Table~\ref{tab:state} dates each source by its first record among the cases settled here. Masselot's dataset
+(\masselotDate) and Gokanakonda's preprint (\gokanakondaDate) are earlier; the ProofXiv notes (\proofxivADate{} and
+\proofxivBDate), Johnson's dataset (\johnsonDate; his preprints \johnsonPreprintsDate) and the repository of 4ndrxxs
+(\fourndrxxsDate) are later. Formal certificates for cases of the table are also in these sources: SAT proofs with
+DRAT certificates for groups of order up to $36$ in Masselot's dataset, formal proofs in the two ProofXiv notes, and
+Lean proofs in Johnson's dataset and in the repository of 4ndrxxs (for the cases with $p\mid v$, $p\,\|\,n$ and
+$n/p\le 30$). What this paper adds to them is one library that proves each criterion once and applies it to all
+the cases it settles. Johnson's preprints~\cite{johnson-method,johnson-p3,johnson-135,johnson-p2b} cite our
+repository; the one on his dataset dates our results on Gordon's table to 5 to 7 November 2026 and states that no
+case of the dataset is claimed to be new~\cite[\S7]{johnson-method}.
+
+Of the \exTriplesNew{} parameter sets of Section~\ref{sec:setsfound} with no set on another group in version~2.0 or in
+a published result, our record of a set is the first public one for \exTriplesFirstOurs; for \exTriplesFirstJohnson{}
+it is Johnson's dataset, for \exTriplesFirstGokanakonda{} Gokanakonda's preprint (\exTriplesFirstGokanakondaList) and
+for \exTriplesFirstA{} the ProofXiv note~\cite{proofxiv-a} (\exTriplesFirstAList). Johnson's dataset gives an answer
+for \openSearchExhJohnsonNone{} of the \openSearchExh{} cases not settled here whose search of ours is exhaustive
+(label E or E$'$, Appendix~\ref{app:opensearch}), each time that no set exists, as our search finds.
+
+The ProofXiv notes, Johnson's dataset and his preprints~\cite{johnson-p3,johnson-135,johnson-p2b} were generated with
+AI tools, as their deposits state; Gokanakonda's preprint was produced with ChatGPT and Masselot's archive with OpenAI
+Codex as an assistant, as each states; this paper, too, was produced with AI tools (Use of AI). Johnson describes the
+evidence and provenance of his dataset in~\cite{johnson-method}.
+Johnson's preprint~\cite{johnson-p2b} gives constructions for several sets of his dataset: $(125,32,7)$ in
+$\mathbb{Z}_5^3$ and $(343,58,9)$ in $\mathbb{Z}_7^3$~\cite[Thm.~5.5]{johnson-p2b}, $(63,39,3)$ in
+$\mathbb{Z}_3\times\mathbb{Z}_{21}$ and the $(432,360,36)$ sets~\cite[Thm.~6.1]{johnson-p2b}, and $(208,108,8)$ in
+$\mathbb{Z}_{208}$ and $(312,112,12)$ in $\mathbb{Z}_{312}$~\cite[Cor.~6.8]{johnson-p2b}.
+

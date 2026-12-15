@@ -1,0 +1,325 @@
+===== page 4 (label ) =====
+4.01 y=81: 2
+4.02 y=86: • If  n  =  pm with a prime  p  ≡ 1 ( mod 3)  and every prime factor of  m  congruent to  2
+4.03 y=101: ( mod 3) , then the 3 -rank of every elementary abelian quotient of G is bounded by
+4.04 y=115: a number that depends only on p (Theorem 4.24); neither k nor λ enters.
+4.05 y=141: The 482 signed difference sets are given explicitly (Section 9), with the construction
+4.06 y=155: or search that found each.
+4.07 y=185: What is verified
+4.08 y=207: Each nonexistence criterion is proved once in Lean for every finite abelian group, and
+4.09 y=222: each settled case is a Lean theorem whose statement names its group and parameters,
+4.10 y=235: for example ¬ HasSDS (ZMod 140) 80 16 . Lean checks the proofs and the certificates; the
+4.11 y=250: only axioms used are the three standard ones of Lean’s logic. Section 11 explains what
+4.12 y=265: this covers and what it does not, and the appendix maps every statement of this paper
+4.13 y=279: to its Lean name.
+4.14 y=309: Organization
+4.15 y=331: Section 2 fixes notation and collects the known results we use. Sections 3–8 prove the
+4.16 y=346: new criteria. Section 11 describes the searches and how Lean checks a case, Section 9 the
+4.17 y=360: new sets, and Section 10 the counts per criterion. Section 10.5 lists what remains open.
+4.18 y=397: 2 Preliminaries
+4.19 y=423: We fix the notation and recall the facts about group rings, characters, contractions and
+4.20 y=437: multipliers that are used throughout the paper.
+4.21 y=467: 2.1 Group rings and characters
+4.22 y=486: Throughout,  G  is a finite abelian group of order  v , written additively, and  Z
+4.23 y=489: m is the cyclic
+4.24 y=500: group of order m . The group ring Z [ G ] has the basis [ x ] , x ∈ G , and [ x ][ y ] = [ x  +  y ] .
+4.25 y=515: We identify a map A : G  → Z with the element ∑︁ A ( x )[ x ] of Z [ G ] , a subset S ⊆ G with
+4.26 y=520: x
+4.27 y=527: ∑︁ ( t )
+4.28 y=532: x ∈ S [ x ] , and an integer m with m [0] . For an integer t we write A = x A ( x )[ tx ] , and
+4.29 y=540: ⩾  ∑︁ ( − 1)
+4.30 y=546: A 0 means that every coefficient of A is nonnegative. The coefficient of [ g ] in AB
+4.31 y=560: is ∑︁ A ( x  +  g ) B ( x ) .
+4.32 y=563: x
+4.33 y=585: Definition 2.1 (Gordon [38]) . A signed difference set with parameters ( v, k, λ ) in G is
+4.34 y=597: an element D of Z [ G ] with coefficients in { 0 ,  ± 1 } such that
+4.35 y=620: ( − 1)
+4.36 y=626: DD =  n  +  λG, n  =  k  − λ. (2.1)
+4.37 y=652: Comparing the coefficients of [0] in (2.1) shows that D has exactly k nonzero coef-
+4.38 y=666: ficients. We write s = ∑︁ D ( x ) for the sum of the coefficients of D . More generally,
+4.39 y=669: x
+4.40 y=727: 4
+===== page 5 (label ) =====
+5.01 y=84: for a finite abelian group H , an element a of Z [ H ] and integers n and µ , the equation
+5.02 y=96: ( − 1)
+5.03 y=101: aa =  n  +  µH says that
+5.04 y=126: ∑︂ a ( h )  a ( h  +  g ) =  n δ  µ g ∈ H ;
+5.05 y=130: g, 0  + for all
+5.06 y=142: h
+5.07 y=166: we call the left side the autocorrelation of a . The constant µ is λ for a signed difference
+5.08 y=181: set and takes other values for the elements derived from it below.
+5.09 y=189: C ×
+5.10 y=194: A character of G is a homomorphism χ : G → ; its values are roots of unity of
+5.11 y=206: order dividing exp  G , and χ A ∈ Z [ G ] χ ( A ) =
+5.12 y=210: 0 denotes the trivial character. For let
+5.13 y=218: ( − 1)
+5.14 y=223: ∑︁ A ( x ) χ ( x ) . Then χ ( AB ) = χ ( A ) χ ( B ) and χ ( A ) = χ ( A ) , while χ 0 ( G ) = v and
+5.15 y=226: x
+5.16 y=238: χ ( G ) = 0 for χ  = ̸  χ 0 . By Fourier inversion,
+5.17 y=261: 1
+5.18 y=267: A ( x ) = ∑︂ χ ( A )  χ ( x ) ,
+5.19 y=278: v
+5.20 y=282: χ
+5.21 y=305: so two elements of Z [ G ] are equal if all their character values agree. Hence (2.1) is
+5.22 y=323: equivalent to
+5.23 y=343: 2 2 2
+5.24 y=349: | χ ( D ) | =  n for all χ  = ̸  χ 0 , χ 0 ( D ) =  s =  n  +  λv. (2.2)
+5.25 y=370: ′
+5.26 y=375: Let q be a prime, e a positive integer and e the largest divisor of e prime to q . An
+5.27 y=384: f ′ ⩾
+5.28 y=390: integer t lies in the decomposition group of q modulo e if t  ≡ q ( mod e ) for some f 0 ,
+5.29 y=404: and q is self-conjugate modulo e if − 1 does.
+5.30 y=435: 2.2 Basic identities and contractions
+5.31 y=456: Result 2.2 ([38, Lemma 1.1]) . If D is a signed difference set with parameters ( v, k, λ ) ,
+5.32 y=465: 2
+5.33 y=471: then s =  k  +  λ ( v  − 1) .
+5.34 y=495: Result 2.3 ([38, §1]; see the proof of [44, Thm. 4.4]) . If D is a signed difference set, then
+5.35 y=509: so are [ g ] D for every g ∈ G and − D .
+5.36 y=534: The elements  [ g ] D  are the  translates  of  D . By Result 2.3 the sign of  s  is not determined
+5.37 y=546: by the parameters, and we may take s  ⩾ 0 .
+5.38 y=573: Definition 2.4. Let π : G → H be a surjective homomorphism, extended to a ring
+5.39 y=585: homomorphism Z [ G ] → Z [ H ] . The image π ( D ) of D ∈ Z [ G ] is the contraction of D to
+5.40 y=602: H . Its coefficients are the coset sums
+5.41 y=625: π ( D )( h ) = ∑︂ D ( x ) , h  ∈ H.
+5.42 y=642: π ( x )= h
+5.43 y=668: We write c  =  v / | H | for the size of the fibres of π .
+5.44 y=727: 5
+===== page 6 (label ) =====
+6.01 y=87: Result 2.5  (the contraction lemma; [44, Lemma 4.1], [38, Lemma 5.2]) . Let  D be a signed
+6.02 y=101: difference set with parameters ( v, k, λ ) in G , let π : G  → H be a surjective homomorphism
+6.03 y=115: with fibres of size c , and let a  =  π ( D ) . Then
+6.04 y=136: ( − 1) ∑︂  ⩽
+6.05 y=142: aa =  n  +  λc H, a ( h ) =  s, | a ( h ) | c for all h  ∈ H,
+6.06 y=155: h
+6.07 y=175: and ∑︁ | a ( h ) |  ⩽ k with k  − ∑︁ | a ( h ) | even.
+6.08 y=180: h h
+6.09 y=201: Most of our nonexistence proofs end in the same way: the conditions of Result 2.5,
+6.10 y=215: together with those of a criterion from the later sections, are shown to have no solution
+6.11 y=226: a  ∈ Z [ H ] .
+6.12 y=243: A signed difference set is not nonnegative, but  G − D and  G + D are: their coefficients
+6.13 y=252: ( − 1)
+6.14 y=258: lie in { 0 ,  1 ,  2 } . Since GD =  sG  =  GD , equation (2.1) gives
+6.15 y=276: ( − 1) ′ ′
+6.16 y=282: ( G  ∓ D )( G  ∓ D ) =  n  +  µ G, µ =  v  ∓ 2 s  +  λ. (2.3)
+6.17 y=307: In the same way, a contraction  a  to a quotient  H with fibres of size  c  gives the nonnegative
+6.18 y=321: elements cH ∓ a , and
+6.19 y=329: ( − 1) ′
+6.20 y=335: ( cH ∓ a )( cH ∓ a ) =  n  +  cµ H. (2.4)
+6.21 y=356: These elements take the place of a difference set and its complement in the arguments
+6.22 y=371: that need nonnegativity (Section 7).
+6.23 y=400: 2.3 Difference sets, weighing matrices and partial difference sets
+6.24 y=422: Three classical objects are, or give, signed difference sets.
+6.25 y=446: Difference sets. A difference set with parameters ( v, k, λ ) is a subset D of G with k
+6.26 y=460: elements such that every g ̸ = 0 is a difference of two elements of D in exactly λ ways. In
+6.27 y=476: the group ring this is equation (2.1). So the difference sets are the signed difference sets
+6.28 y=489: without the coefficient − 1 [38, §1], and for them s  =  k .
+6.29 y=514: Weighing matrices. A weighing matrix of order v and weight k is a v  ×  v matrix W
+6.30 y=524: { 0 ,  ± 1 } WW T = kI G
+6.31 y=529: with entries in and . It is -invariant if its rows and columns are
+6.32 y=543: indexed by G and
+6.33 y=567: W x,y =  D ( y  − x ) for some D : G  →{ 0 ,  ± 1 } ;
+6.34 y=592: for cyclic G it is a circulant weighing matrix CW ( v, k ) . Such a matrix W is a weighing
+6.35 y=606: matrix of weight  k exactly if  D is a signed difference set with parameters  ( v, k,  0)  [38, §1];
+6.36 y=615: 2
+6.37 y=621: see also [10, 78]. In this case k =  s by Result 2.2.
+6.38 y=632: A difference set in a group with a direct factor Z
+6.39 y=636: 2 gives a signed difference set with
+6.40 y=649: λ  = 0 , and so a weighing matrix, in the complementary factor.
+6.41 y=672: Lemma 2.6 (folding) . Let G  =  ⟨ u ⟩×  H with u of order 2 , and let D =  D 0  + [ u ] D 1 with
+6.42 y=686: D 0 , D 1 ⊆ H be a difference set in G with parameters ( v, k, λ ) . Then D 0  − D 1 is a signed
+6.43 y=701: difference set in H with parameters ( v /2 , n,  0) .
+6.44 y=727: 6
+===== page 7 (label ) =====
+7.01 y=84: Proof. Let  ρ : Z [ G ]  → Z [ H ]  be the ring homomorphism with ρ ([ u ]) =  − 1  and  ρ ([ h ]) = [ h ]
+7.02 y=101: for h  ∈ H . Then
+7.03 y=127: ρ ( D ) =  D 0  − D 1 and ρ ( G ) =  H  − H = 0 ,
+7.04 y=148: ( − 1) ( − 1)
+7.05 y=153: and ρ commutes with A  ↦→ A because − u  =  u . Applying ρ to DD =  n  +  λG gives
+7.06 y=162: ( − 1)
+7.07 y=168: ( D 0  − D 1 )( D 0  − D 1 ) =  n . The coefficients of D 0  − D 1 lie in { 0 ,  ± 1 } since D 0 and D 1
+7.08 y=183: are sets.
+7.09 y=206: We call D 0  − D 1 the fold of D . The same homomorphism takes a relative difference
+7.10 y=220: set in G whose forbidden subgroup contains u to a group-invariant weighing matrix on
+7.11 y=234: H ; see [71, Lemma 3.3.1] and [13, Thm. 2.1].
+7.12 y=259: Partial difference sets. A partial difference set with parameters ( v, k P , λ P , µ P ) is a
+7.13 y=273: subset  P of  G  with  k P elements such that every  g ̸ = 0  is a difference of two elements of  P
+7.14 y=288: in exactly λ P ways if g ∈ P and in exactly µ P ways otherwise. For two values of λ P − µ P
+7.15 y=303: it gives a signed difference set.
+7.16 y=327: Result 2.7  ([44, proof of Thm. 5.3]) . Let  P be a partial difference set in  G  with parameters
+7.17 y=336: ( − 1)
+7.18 y=341: ( v, k P , λ P , µ P ) such that P = P and 0 ∈ / P . If λ P − µ P = 2 , then P − [0] is a signed
+7.19 y=356: difference set with parameters ( v, k P + 1 , µ P ) .
+7.20 y=375: †
+7.21 y=380: Result 2.8 (Hollon, Rangaswamy and Setlur [45, Thm. 4]; [43, Lemma 3.1]) . Let P be
+7.22 y=394: as in Result 2.7. If  λ P  − µ P =  − 1 , then  2 P  − G +[0] , which is  1  on  P and  − 1  on the other
+7.23 y=408: nonzero elements of  G , is a signed difference set with parameters  ( v, v − 1 , v − 4 k P  +4 µ P  − 2) .
+7.24 y=433: A converse of Result 2.8 for k =  v  − 1 is Theorem A.2.
+7.25 y=464: 2.4 Multipliers
+7.26 y=482: Definition 2.9. Let D ∈ Z [ G ] and let t be an integer prime to v . Then t is a multiplier
+7.27 y=494: ( t ) ( t )
+7.28 y=499: of D if D = [ g ] D for some g ∈ G , and a multiplier up to sign if D =  ± [ g ] D for some
+7.29 y=508: ′ ′ ( t ) ′
+7.30 y=514: g ∈ G . A translate D of D is fixed by t if D =  D .
+7.31 y=538: McFarland’s multiplier theorem produces multipliers from the prime divisors of  n . For
+7.32 y=552: a nonzero integer n and a positive integer e let
+7.33 y=573: Z ⩾ f
+7.34 y=578: M ( n, e ) =  {  t  ∈  :  each prime p  |  n has an f 0 with t  ≡ p ( mod e )  } . (2.5)
+7.35 y=602: Result 2.10 (McFarland [65]; see [38, Thm. 5.1], [78, Result 3.2]) . Let D ∈ Z [ G ] satisfy
+7.36 y=614: ( − 1)  ⩾
+7.37 y=619: DD =  n + µG  for integers  n 1  and  µ  with  gcd ( v, n ) = 1 . Then every  t  ∈ M ( n,  exp  G )
+7.38 y=634: prime to v is a multiplier of D , and some translate of D is fixed by t .
+7.39 y=658: The theorem is stated for all elements of the group ring that satisfy an equation of
+7.40 y=673: the form (2.1), so it holds for signed difference sets and for their contractions. We use it
+7.41 y=687: in the following two forms, in which one translate is fixed by all these multipliers at once;
+7.42 y=702: for difference sets this is [53, Thm. 5.10].
+7.43 y=727: 7
+===== page 8 (label ) =====
+8.01 y=86: Corollary 2.11. Let D be a signed difference set in G with n ̸ = 0 and gcd ( v, n ) = 1 .
+8.02 y=101: Then some translate of D is fixed by every t  ∈ M ( n,  exp  G ) prime to v .
+8.03 y=123: Proof. Here n ⩾ 1 by (2.2), so by Result 2.10 every such t is a multiplier of D . Since
+8.04 y=135: 2
+8.05 y=140: s = n  +  λv , the integers s and v are coprime, so g ↦→ sg is a bijection of G . For the
+8.06 y=149: ′
+8.07 y=154: translate D = [ g ] D ,
+8.08 y=165: ∑︂ ′ ∑︂
+8.09 y=171: D ( x )  x  = D ( x )  x  +  sg,
+8.10 y=184: x x
+8.11 y=198: ′ ′ ′ ( t )
+8.12 y=203: so exactly one translate  D of  D  satisfies ∑︁ D ( x )  x  = 0 . If  t  is a multiplier of  D , then  D
+8.13 y=206: x
+8.14 y=213: ′ ( t ) ′ ′ ( t ) ′
+8.15 y=218: is again a translate of D , and ∑︁ D ( x )  x  =  t D ( x )  x  = 0 . Hence D =  D .
+8.16 y=221: x x
+8.17 y=227:  ∑︁
+8.18 y=242: Corollary 2.12 (contractions; cf. [53, Thm. 5.6], [9, Thm. 4.1]) . Let a be the contraction
+8.19 y=257: of a signed difference set D to a quotient H of G , with n  = 0 ̸ and gcd ( | H | , n ) = 1 . Then
+8.20 y=271: some translate of a is fixed by every t  ∈ M ( n,  exp  H ) prime to | H | .
+8.21 y=290: ( − 1)
+8.22 y=296: Proof. By Result 2.5, aa = n  +  λcH , and the coefficient sum s of a is prime to | H | .
+8.23 y=308: Apply Result 2.10 to a  ∈ Z [ H ] and argue as in the proof of Corollary 2.11.
+8.24 y=333: For a signed difference set D with n ̸ = 0 and an integer t prime to v , multiplier
+8.25 y=349: theorems are proved through the element
+8.26 y=369: ( t ) ( − 1)
+8.27 y=374: W =  D D − λG, (2.6)
+8.28 y=401: for which t is a multiplier of D exactly if W = n [ g ] for some g ∈ G . Result 2.10 obtains
+8.29 y=415: this from the character values of W alone. The First and Second Multiplier Theorems
+8.30 y=430: for difference sets put their condition on a divisor of n only, and use in addition that
+8.31 y=439: ( t ) ( − 1) ⩾
+8.32 y=444: D D 0 ; what becomes of them for signed difference sets is the subject of Section 7.
+8.33 y=482: 3 Counting conditions
+8.34 y=506: The criteria of this section use no characters: they count the pairs ( x, x + g ) by the
+8.35 y=521: coefficients of a signed difference set D at x and at x  +  g . For v odd and λ even, parity
+8.36 y=535: makes every g ̸ = 0 a difference of two zeros of D . The nonnegativity of G  − D bounds
+8.37 y=550: the number of coefficients − 1 , and for k =  v  − 1 and n  ≡ 1 ( mod 4) either s  = 0 or n is
+8.38 y=565: a square.
+8.39 y=579: For a signed difference set D with parameters ( v, k, λ ) let Z be the set of its zeros,
+8.40 y=593: d  =  v − k =  | Z | , and  k − = ( k − s )/2  the number of its  minus points , the  x  with  D ( x ) =  − 1 .
+8.41 y=624: 3.1 Support parity
+8.42 y=645: Theorem 3.1 (support parity) . Let  D be a signed difference set with parameters  ( v, k, λ ) ,
+8.43 y=659: where v is odd and λ is even. Then every g ̸ = 0 is a difference of two elements of Z . In
+8.44 y=671: particular, d ( d  − 1)  ⩾ v  − 1 .
+8.45 y=727: 8
+===== page 9 (label ) =====
+9.01 y=86: Proof. For g ∈ G let u ( g ) be the number of x with x, x  +  g ∈ Z , which is the coefficient
+9.02 y=96: ( − 1)
+9.03 y=101: of [ g ] in ZZ . Let g ̸ = 0 . The product D ( x ) D ( x  +  g ) is odd exactly when x and x  +  g
+9.04 y=115: both lie outside Z , and by inclusion and exclusion this holds for v  − 2 d  +  u ( g ) elements
+9.05 y=130: x . Hence
+9.06 y=142: λ  = ∑︂ D ( x ) D ( x  +  g )  ≡ v  − 2 d  +  u ( g )  ≡ 1 +  u ( g ) ( mod 2) ,
+9.07 y=157: x
+9.08 y=173: so u ( g ) is odd, hence at least 1 . Therefore d ( d  − 1) = ∑︁ u ( g )  ⩾ v  − 1 .
+9.09 y=178: g ̸ =0
+9.10 y=199: For λ = 0 this is the classical bound for weighing matrices of odd order (Wallis and
+9.11 y=214: Whiteman [82, §2], who credit Geramita, Geramita and Wallis; Arasu and Seberry [17,
+9.12 y=228: Thm. 1(iii)]), and part of the case d = 1 is due to He and Wu [44, Cor. 4.5]. The
+9.13 y=242: hypothesis says only that v and λ have opposite parities, because λ is even whenever v
+9.14 y=257: is: if g has order 2 , then x  ↦→ x  +  g pairs up the x with x, x  +  g ∈ Z , so u ( g ) is even, and
+9.15 y=271: λ  ≡ v  − 2 d  +  u ( g ) is even. The theorem and Corollary 3.2 below are also in [73, Thm. 1],
+9.16 y=286: and the case d  = 2 is in [72, Prop. 5.1].
+9.17 y=310: Corollary 3.2 (the equality case) . Let D be a signed difference set with parameters
+9.18 y=325: ( v, k, λ ) , where v is odd and λ is even. Then every g ̸ = 0 is a difference of two elements
+9.19 y=339: of Z in an odd number of ways. If d ( d  − 1) =  v  − 1 , then Z is a planar difference set:
+9.20 y=360: ( − 1)
+9.21 y=365: ZZ = ( d  − 1) +  G.
+9.22 y=392: Proof. In the proof of Theorem 3.1, u ( g ) is odd for every g ̸ = 0 . If d ( d  − 1) = v − 1 ,
+9.23 y=406: then these v  − 1 positive integers have the sum v  − 1 , so u ( g ) = 1 for every g ̸ = 0 , while
+9.24 y=421: u (0) =  d .
+9.25 y=434: √
+9.26 y=442: For λ = 0 and v > 1 the bound of Theorem 3.1 reads v ⩾ k  + k  + 1 . For weighing
+9.27 y=459: matrices of odd order, equality is known to hold only if there is a projective plane of order √
+9.28 y=473: k =  d  − 1 ; see [22, p. 1].
+9.29 y=495: Example 3.3. There is no signed difference set with parameters (47 ,  41 ,  20) in Z
+9.30 y=498: 47 : here
+9.31 y=512: d  = 6 and d ( d  − 1) = 30  <  46 .
+9.32 y=543: 3.2 Complement bounds
+9.33 y=564: Theorem 3.4 (complement bounds) . Let D be a signed difference set with parameters
+9.34 y=573: ′
+9.35 y=578: ( v, k, λ ) , let µ =  v  − 2 s  +  λ , and let E be a subgroup of G of order e with 2 x  = 0 for all
+9.36 y=593: x  ∈ E . Then
+9.37 y=598: ′ ′
+9.38 y=603: ⌊︂ µ ⌋︂ ⌊︂ µ ⌋︂
+9.39 y=609: k ( k − 1)  ⩽ ( v  − e ) + 2( e  − 1)
+9.40 y=612: − − (3.1)
+9.41 y=619: 4 8
+9.42 y=635: and, for every integer r ,
+9.43 y=654: ′
+9.44 y=660: ⌊︂ µ ⌋︂
+9.45 y=665: 2 r e k −  ⩽  −
+9.46 y=668: − v r ( r  + 1) 2 e ( e 1) . (3.2)
+9.47 y=676: 8
+9.48 y=727: 9
+===== page 10 (label ) =====
+10.01 y=86: Proof. For g ∈ G let c − ( g ) be the number of x such that x and x  +  g are minus points.
+10.02 y=101: The coefficients of X = G  − D are 1  − D ( x ) ∈{ 0 ,  1 ,  2 } , and they are 2 exactly at the
+10.03 y=115: minus points. By (2.3), for g ̸ = 0 ,
+10.04 y=137: ∑︂ ′
+10.05 y=143: X ( x ) X ( x  +  g ) =  µ ,
+10.06 y=155: x
+10.07 y=176: where every term is nonnegative and exactly c ( g ) 4 4 c ( g )  ⩽
+10.08 y=179: − terms are equal to . Hence −
+10.09 y=187: ′ ⩽ ′
+10.10 y=192: µ , that is, c − ( g ) ⌊ µ /4 ⌋ . If 2 g = 0 , then x ↦→ x  +  g pairs up the x counted by c − ( g ) ,
+10.11 y=202:  ⩽ ′
+10.12 y=207: so c − ( g ) is even and c − ( g ) 2 ⌊ µ /8 ⌋ . Since ∑︁ c − ( g ) =  k − ( k − − 1) , splitting this sum
+10.13 y=210: g ̸ =0
+10.14 y=221: into g ∈ / E and g ∈ E  \ { 0 } gives (3.1).
+10.15 y=236: For (3.2), let f y be the number of minus points in y +  E , so that ∑︁ ∈ f y = e k − .
+10.16 y=239: y G
+10.17 y=246: ⩾ 2 ⩾
+10.18 y=251: Since f y − r is an integer, ( f y − r )( f y − r  − 1) 0 , that is, f (2 r  + 1) f y − r ( r  + 1) .
+10.19 y=254: y
+10.20 y=266: Counting the pairs of minus points with difference in E in two ways therefore gives
+10.21 y=287: ∑︂ ∑︂ 2 ⩾
+10.22 y=292: e c − ( g ) = f (2 r  + 1)  e k − − v r ( r  + 1) .
+10.23 y=295: y
+10.24 y=306: g ∈ E y ∈ G
+10.25 y=324:  ⩽ ′
+10.26 y=330: On the other side,  c − (0) =  k − and  c − ( g ) 2 ⌊ µ /8 ⌋ for  g ∈ E  \ { 0 } , which gives (3.2).
+10.27 y=348:  ⩾ ′
+10.28 y=353: The theorem does not assume s 0 , and it is strong when s >  0 is large, so that µ is
+10.29 y=368: small. A related counting argument is the proof of Arasu, Bayes and Nabavi [6, Thm. 3.4]
+10.30 y=379: that there is no CW (88 ,  81) : it contracts to Z and counts how the zeros pair up under
+10.31 y=383: 44
+10.32 y=396: the multiplier orbits, and it does not use G  − D .
+10.33 y=414: Z 2
+10.34 y=419: Example 3.5. There is no signed difference set with parameters (9 ,  8 ,  1) in 3 . Here
+10.35 y=429: 2 ′
+10.36 y=434: s = 16 , and we may take s  = 4 . Then k − = 2 and µ = 2 , so that (3.1) with E = 0 reads
+10.37 y=446: 2  ⩽ 0 .
+10.38 y=479: 3.3 Signed difference sets with one zero
+10.39 y=501: Proposition 3.6 (after Delsarte, Goethals and Seidel, and Arasu, Jungnickel, Ma and
+10.40 y=514: Pott) . Let  D be a signed difference set with parameters  ( v, v − 1 , λ )  such that  n  =  v − 1 − λ
+10.41 y=524: 2
+10.42 y=529: is positive and n  ≡ 1 ( mod 4) . Then s  = 0 , or n  =  m for an integer m that divides s .
+10.43 y=552: Such a D has one zero. For n ≡ 1 ( mod 4) it is symmetric up to a translate [25,
+10.44 y=568: Thm. 2.1 and §2, remark (ii)], its minus points form a partial difference set [11], and the
+10.45 y=582: integrality of the eigenvalue multiplicities gives the conclusion.
+10.46 y=596: Further criteria of this kind are in Appendix A: for the equality case of Corollary 3.2
+10.47 y=610: (Theorem A.1), for k =  v  − 1 (Theorem A.2, Corollary A.3, Proposition A.4) and for the
+10.48 y=625: parameters (256 ,  246 ,  182) (Theorem A.5).
+10.49 y=662: 4 Self-conjugacy and character values
+10.50 y=681: 2
+10.51 y=686: For a contraction  a  of a signed difference set and a prime  p  with  p |  n , the criteria of this
+10.52 y=696: 2
+10.53 y=701: section read the equation  | χ ( a ) | =  n  in a ring of cyclotomic integers. If  p  is self-conjugate,
+10.54 y=727: 10

@@ -1,0 +1,82 @@
+def SignedDifferenceSets.IsRDS.{u_1} : {G : Type u_1} →
+  [AddCommGroup G] → [DecidableEq G] → Finset G → Finset G → ℕ → Prop :=
+fun {G} [AddCommGroup G] [DecidableEq G] R N lam =>
+  IsSubgroupSet N ∧ ∀ (g : G), g ≠ 0 → {p ∈ R ×ˢ R | p.1 - p.2 = g}.card = if g ∈ N then 0 else lam
+def SignedDifferenceSets.IsSubgroupSet.{u_1} : {G : Type u_1} → [AddCommGroup G] → Finset G → Prop :=
+fun {G} [AddCommGroup G] N => 0 ∈ N ∧ ∀ x ∈ N, ∀ y ∈ N, x - y ∈ N
+@IsRDS.isSDS_rMinusN_semiregular : ∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G]
+  [inst_2 : DecidableEq G] {R N : Finset G} {n : ℕ},
+  IsRDS R N n →
+    R.card = n ^ 2 → N.card = n → Fintype.card G = n ^ 3 → R ∩ N = {0} → IsSDS (n ^ 2 + n - 2) (↑n - 2) (rMinusN R N)
+@IsRDS.isSDS_gMinusRMinusN_semiregular : ∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G]
+  [inst_2 : DecidableEq G] {R N : Finset G} {n : ℕ},
+  IsRDS R N n →
+    R.card = n ^ 2 →
+      N.card = n →
+        Fintype.card G = n ^ 3 →
+          R ∩ N = {0} → IsSDS (n ^ 3 + 2 - n ^ 2 - n) (↑n ^ 3 - 2 * ↑n ^ 2 - ↑n + 2) (gMinusRMinusN R N)
+@IsRDS.isSDS_rMinusN_affine : ∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G] [inst_2 : DecidableEq G]
+  {R N : Finset G} {lam q n : ℕ},
+  IsRDS R N lam →
+    R.card = q →
+      N.card = n → Fintype.card G = n * (q + 1) → Disjoint R N → lam = n + 2 → IsSDS (q + n) (↑n) (rMinusN R N)
+@IsRDS.exists_isSDS_rMinusN_affine_iff : ∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G]
+  [inst_2 : DecidableEq G] {R N : Finset G} {lam q n : ℕ},
+  IsRDS R N lam →
+    R.card = q →
+      N.card = n →
+        Fintype.card G = n * (q + 1) →
+          Disjoint R N → 2 ≤ n → 0 < q → ((∃ mu, IsSDS (q + n) mu (rMinusN R N)) ↔ lam = n + 2)
+@IsRDS.exists_isSDS_rMinusN_affine_iff_sq : ∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G]
+  [inst_2 : DecidableEq G] {R N : Finset G} {lam q n : ℕ},
+  IsRDS R N lam →
+    R.card = q →
+      N.card = n →
+        Fintype.card G = n * (q + 1) →
+          Disjoint R N → 2 ≤ n → 0 < q → ((∃ mu, IsSDS (q + n) mu (rMinusN R N)) ↔ q = (n + 1) ^ 2)
+@IsRDS.isSDS_rMinusN_affine_sq : ∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G] [inst_2 : DecidableEq G]
+  {R N : Finset G} {lam n : ℕ},
+  IsRDS R N lam →
+    R.card = (n + 1) ^ 2 →
+      N.card = n →
+        Fintype.card G = n * ((n + 1) ^ 2 + 1) → Disjoint R N → 2 ≤ n → IsSDS ((n + 1) ^ 2 + n) (↑n) (rMinusN R N)
+@IsRDS.isSDS_gMinusTwoRMinusN : ∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G] [inst_2 : DecidableEq G]
+  {R N : Finset G} {lam q n : ℕ},
+  IsRDS R N lam →
+    R.card = q →
+      N.card = n →
+        Fintype.card G = n * (q + 1) →
+          Disjoint R N → n = 4 * (lam + 1) → IsSDS (n * q) (↑q * (↑n - 4)) (gMinusTwoRMinusN R N)
+@IsRDS.isSDS_gMinusTwoRMinusN_sq : ∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G]
+  [inst_2 : DecidableEq G] {R N : Finset G} {lam q n : ℕ},
+  IsRDS R N lam →
+    R.card = q →
+      N.card = n →
+        Fintype.card G = n * (q + 1) →
+          Disjoint R N → 0 < q → 4 * ↑q = (↑n - 2) ^ 2 → IsSDS (n * q) (↑q * (↑n - 4)) (gMinusTwoRMinusN R N)
+@IsRDS.isSDS_gMinusRMinusTwoN : ∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G] [inst_2 : DecidableEq G]
+  {R N : Finset G} {lam q n : ℕ},
+  IsRDS R N lam →
+    R.card = q →
+      N.card = n →
+        Fintype.card G = n * (q + 1) →
+          Disjoint R N → lam + 4 = 4 * n → IsSDS (n * (q + 1) - q) (↑n * (↑q + 1) - 2 * ↑q) (gMinusRMinusTwoN R N)
+@IsRDS.isSDS_gMinusRMinusTwoN_sq : ∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G]
+  [inst_2 : DecidableEq G] {R N : Finset G} {lam q n : ℕ},
+  IsRDS R N lam →
+    R.card = q →
+      N.card = n →
+        Fintype.card G = n * (q + 1) →
+          Disjoint R N → ↑q = (2 * ↑n - 1) ^ 2 → IsSDS (n * (q + 1) - q) (↑n * (↑q + 1) - 2 * ↑q) (gMinusRMinusTwoN R N)
+'SignedDifferenceSets.IsRDS.isSDS_rMinusN_semiregular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.IsRDS.isSDS_gMinusRMinusN_semiregular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.IsRDS.isSDS_rMinusN_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.IsRDS.exists_isSDS_rMinusN_affine_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.IsRDS.exists_isSDS_rMinusN_affine_iff_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SignedDifferenceSets.IsRDS.isSDS_rMinusN_affine_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.IsRDS.isSDS_gMinusTwoRMinusN' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.IsRDS.isSDS_gMinusTwoRMinusN_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.IsRDS.isSDS_gMinusRMinusTwoN' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedDifferenceSets.IsRDS.isSDS_gMinusRMinusTwoN_sq' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,122 @@
+definitions named SignedSet in the package: [('formal-round6/PQ.lean', 'structure SignedSet {G : Type*} [Fintype G] [AddCommGroup G] (k lam : ℤ) (d : G → ℤ) : Prop where')]
+70 citations
+N912    SDS(71,50,5,[71])            Screens.OrbitSearch.ForcedRows.row_71_50_5_g71                 G=ZMod 71 k=50 λ=5                       OK
+N915    SDS(71,51,21,[71])           Screens.OrbitSearch.ForcedRows.row_71_51_21_g71                G=ZMod 71 k=51 λ=21                      OK
+N2999   SDS(120,53,4,[120])          Screens.Tower.Rows.row_120_53_4_g120                           G=ZMod 120 k=53 λ=4                      OK
+N3246   SDS(125,32,7,[5,25])         RoundSix.RouteRows.row_125                                     G=ZMod 5 × ZMod 25 k=32 λ=7              OK
+N3254   SDS(125,40,9,[5,5,5])        Hardening.CenteredOrigin.Rows.row_125_40_9_g5_5_5              G=ZMod 5 × ZMod 5 × ZMod 5 k=40 λ=9      OK
+N3269   SDS(125,64,23,[5,5,5])       Hardening.CenteredOrigin.Rows.row_125_64_23_g5_5_5             G=ZMod 5 × ZMod 5 × ZMod 5 k=64 λ=23     OK
+N3278   SDS(125,72,1,[5,5,5])        Hardening.CenteredOrigin.Rows.row_125_72_1_g5_5_5              G=ZMod 5 × ZMod 5 × ZMod 5 k=72 λ=1      OK
+N3287   SDS(125,76,15,[5,5,5])       Hardening.CenteredOrigin.Rows.row_125_76_15_g5_5_5             G=ZMod 5 × ZMod 5 × ZMod 5 k=76 λ=15     OK
+N3299   SDS(125,81,40,[5,5,5])       Hardening.CenteredOrigin.Rows.row_125_81_40_g5_5_5             G=ZMod 5 × ZMod 5 × ZMod 5 k=81 λ=40     OK
+N3311   SDS(125,97,66,[5,5,5])       Hardening.CenteredOrigin.Rows.row_125_97_66_g5_5_5             G=ZMod 5 × ZMod 5 × ZMod 5 k=97 λ=66     OK
+N6468   SDS(165,125,1,[165])         Screens.OrbitSearch.SweepMultipleRows.row_165_125_1_g165       G=ZMod 165 k=125 λ=1                     OK
+N6471   SDS(165,128,4,[165])         Screens.OrbitSearch.SweepMultipleRows.row_165_128_4_g165       G=ZMod 165 k=128 λ=4                     OK
+N6474   SDS(165,132,8,[165])         Screens.OrbitSearch.SweepMultipleRows.row_165_132_8_g165       G=ZMod 165 k=132 λ=8                     OK
+N7307   SDS(175,154,3,[175])         RoundTen.G1.Rows.row_175_154_3_175                             G=ZMod 175 k=154 λ=3                     OK
+N7694   SDS(180,61,12,[3,60])        Screens.Tower.Rows.row_180_61_12_g3_60                         G=ZMod 3 × ZMod 60 k=61 λ=12             OK
+N7710   SDS(180,87,38,[3,60])        Screens.Tower.Rows.row_180_87_38_g3_60                         G=ZMod 3 × ZMod 60 k=87 λ=38             OK
+N10823  SDS(210,169,48,[210])        Screens.Tower.Rows.row_210_169_48_g210                         G=ZMod 210 k=169 λ=48                    OK
+N13057  SDS(229,153,24,[229])        Screens.OrbitSearch.ForcedRows.row_229_153_24_g229             G=ZMod 229 k=153 λ=24                    OK
+N14106  SDS(240,135,14,[240])        Screens.Tower.Rows.row_240_135_14_g240                         G=ZMod 240 k=135 λ=14                    OK
+N14618  SDS(243,125,58,[3,3,3,3,3])  Hardening.CenteredOrigin.Rows.row_243_125_58_g3_3_3_3_3        G=ZMod 3 × ZMod 3 × ZMod 3 × ZMod 3 × ZMod 3 k=125 λ=58 OK
+N14639  SDS(243,130,57,[3,3,3,3,3])  Hardening.CenteredOrigin.Rows.row_243_130_57_g3_3_3_3_3        G=ZMod 3 × ZMod 3 × ZMod 3 × ZMod 3 × ZMod 3 k=130 λ=57 OK
+N14646  SDS(243,130,63,[3,3,3,3,3])  Hardening.CenteredOrigin.Rows.row_243_130_63_g3_3_3_3_3        G=ZMod 3 × ZMod 3 × ZMod 3 × ZMod 3 × ZMod 3 k=130 λ=63 OK
+N14681  SDS(243,137,64,[3,3,3,3,3])  Hardening.CenteredOrigin.Rows.row_243_137_64_g3_3_3_3_3        G=ZMod 3 × ZMod 3 × ZMod 3 × ZMod 3 × ZMod 3 k=137 λ=64 OK
+N14682  SDS(243,137,64,[3,3,3,9])    Hardening.CenteredOrigin.Rows.row_243_137_64_g3_3_3_9          G=ZMod 3 × ZMod 3 × ZMod 3 × ZMod 9 k=137 λ=64 OK
+N14737  SDS(243,157,54,[3,3,3,3,3])  Hardening.CenteredOrigin.Rows.row_243_157_54_g3_3_3_3_3        G=ZMod 3 × ZMod 3 × ZMod 3 × ZMod 3 × ZMod 3 k=157 λ=54 OK
+N14940  SDS(243,202,51,[3,3,3,3,3])  Hardening.CenteredOrigin.Rows.row_243_202_51_g3_3_3_3_3        G=ZMod 3 × ZMod 3 × ZMod 3 × ZMod 3 × ZMod 3 k=202 λ=51 OK
+N19940  SDS(273,256,177,[273])       Screens.OrbitSearch.SweepMultipleRows.row_273_256_177_g273     G=ZMod 273 k=256 λ=177                   OK
+N20096  SDS(275,155,31,[275])        Screens.OrbitSearch.SweepRows.row_275_155_31_g275              G=ZMod 275 k=155 λ=31                    OK
+N20758  SDS(279,245,178,[3,93])      Screens.OrbitSearch.SweepRows.row_279_245_178_g3_93            G=ZMod 3 × ZMod 93 k=245 λ=178           OK
+N20759  SDS(279,245,178,[279])       Screens.OrbitSearch.SweepRows.row_279_245_178_g279             G=ZMod 279 k=245 λ=178                   OK
+N20934  SDS(280,225,104,[280])       Screens.Tower.Rows.row_280_225_104_g280                        G=ZMod 280 k=225 λ=104                   OK
+N20949  SDS(280,235,114,[280])       Screens.Tower.Rows.row_280_235_114_g280                        G=ZMod 280 k=235 λ=114                   OK
+N23218  SDS(294,237,116,[7,42])      Screens.Tower.Rows.row_294_237_116_g7_42                       G=ZMod 7 × ZMod 42 k=237 λ=116           OK
+N23804  SDS(297,232,129,[3,3,33])    Screens.OrbitSearch.SweepMultipleRows.row_297_232_129_g3_3_33  G=ZMod 3 × ZMod 3 × ZMod 33 k=232 λ=129  OK
+N26314  SDS(315,138,17,[315])        Screens.Tower.Rows.row_315_138_17_g315                         G=ZMod 315 k=138 λ=17                    OK
+N30838  SDS(337,105,1,[337])         Screens.OrbitSearch.SweepMultipleRows.row_337_105_1_g337       G=ZMod 337 k=105 λ=1                     OK
+N31537  SDS(341,305,238,[341])       Screens.OrbitSearch.SweepRows.row_341_305_238_g341             G=ZMod 341 k=305 λ=238                   OK
+N31728  SDS(343,58,9,[7,49])         RoundSix.RouteRows.row_343                                     G=ZMod 7 × ZMod 49 k=58 λ=9              OK
+N32141  SDS(343,313,264,[7,7,7])     RoundSeven.Y.row_343_313_264                                   G=ZMod 7 × ZMod 7 × ZMod 7 k=313 λ=264   OK
+N33283  SDS(351,50,1,[3,117])        Screens.OrbitSearch.SweepMultipleRows.row_351_50_1_g3_117      G=ZMod 3 × ZMod 117 k=50 λ=1             OK
+N35519  SDS(360,303,14,[360])        Screens.Tower.Rows.row_360_303_14_g360                         G=ZMod 360 k=303 λ=14                    OK
+N38258  SDS(375,66,5,[5,5,15])       Hardening.CenteredOrigin.Rows.row_375_66_5_g5_5_15             G=ZMod 5 × ZMod 5 × ZMod 15 k=66 λ=5     OK
+N38330  SDS(375,157,6,[5,5,15])      Hardening.CenteredOrigin.Rows.row_375_157_6_g5_5_15            G=ZMod 5 × ZMod 5 × ZMod 15 k=157 λ=6    OK
+N38336  SDS(375,166,15,[5,5,15])     Hardening.CenteredOrigin.Rows.row_375_166_15_g5_5_15           G=ZMod 5 × ZMod 5 × ZMod 15 k=166 λ=15   OK
+N38366  SDS(375,185,4,[5,5,15])      Hardening.CenteredOrigin.Rows.row_375_185_4_g5_5_15            G=ZMod 5 × ZMod 5 × ZMod 15 k=185 λ=4    OK
+N38438  SDS(375,223,99,[5,5,15])     Hardening.CenteredOrigin.Rows.row_375_223_99_g5_5_15           G=ZMod 5 × ZMod 5 × ZMod 15 k=223 λ=99   OK
+N38477  SDS(375,246,5,[5,5,15])      Hardening.CenteredOrigin.Rows.row_375_246_5_g5_5_15            G=ZMod 5 × ZMod 5 × ZMod 15 k=246 λ=5    OK
+N38483  SDS(375,247,3,[5,5,15])      Hardening.CenteredOrigin.Rows.row_375_247_3_g5_5_15            G=ZMod 5 × ZMod 5 × ZMod 15 k=247 λ=3    OK
+N38510  SDS(375,254,73,[5,5,15])     Hardening.CenteredOrigin.Rows.row_375_254_73_g5_5_15           G=ZMod 5 × ZMod 5 × ZMod 15 k=254 λ=73   OK
+N38606  SDS(375,297,116,[5,5,15])    Hardening.CenteredOrigin.Rows.row_375_297_116_g5_5_15          G=ZMod 5 × ZMod 5 × ZMod 15 k=297 λ=116  OK
+N38696  SDS(375,342,71,[5,5,15])     Hardening.CenteredOrigin.Rows.row_375_342_71_g5_5_15           G=ZMod 5 × ZMod 5 × ZMod 15 k=342 λ=71   OK
+N39735  SDS(380,305,80,[380])        Screens.OrbitSearch.SweepRows.row_380_305_80_g380              G=ZMod 380 k=305 λ=80                    OK
+N39765  SDS(380,335,110,[380])       Screens.OrbitSearch.SweepRows.row_380_335_110_g380             G=ZMod 380 k=335 λ=110                   OK
+N42880  SDS(392,325,204,[7,56])      Screens.Tower.Rows.row_392_325_204_g7_56                       G=ZMod 7 × ZMod 56 k=325 λ=204           OK
+N44066  SDS(399,175,3,[399])         Screens.OrbitSearch.SweepRows.row_399_175_3_g399               G=ZMod 399 k=175 λ=3                     OK
+N44069  SDS(399,180,8,[399])         Screens.OrbitSearch.SweepRows.row_399_180_8_g399               G=ZMod 399 k=180 λ=8                     OK
+N44105  SDS(399,244,72,[399])        Screens.OrbitSearch.SweepRows.row_399_244_72_g399              G=ZMod 399 k=244 λ=72                    OK
+N44120  SDS(399,263,91,[399])        Screens.OrbitSearch.SweepRows.row_399_263_91_g399              G=ZMod 399 k=263 λ=91                    OK
+N44130  SDS(399,280,108,[399])       Screens.OrbitSearch.SweepRows.row_399_280_108_g399             G=ZMod 399 k=280 λ=108                   OK
+N44145  SDS(399,303,131,[399])       Screens.OrbitSearch.SweepRows.row_399_303_131_g399             G=ZMod 399 k=303 λ=131                   OK
+N45445  SDS(403,328,4,[403])         Screens.LocalMultiplier.Rows.row_403_328_4_g403                G=ZMod 403 k=328 λ=4                     OK
+N45811  SDS(405,153,2,[3,3,3,15])    Hardening.CenteredOrigin.Rows.row_405_153_2_g3_3_3_15          G=ZMod 3 × ZMod 3 × ZMod 3 × ZMod 15 k=153 λ=2 OK
+N45901  SDS(405,193,42,[3,3,3,15])   Hardening.CenteredOrigin.Rows.row_405_193_42_g3_3_3_15         G=ZMod 3 × ZMod 3 × ZMod 3 × ZMod 15 k=193 λ=42 OK
+N46316  SDS(405,336,185,[3,3,3,15])  Hardening.CenteredOrigin.Rows.row_405_336_185_g3_3_3_15        G=ZMod 3 × ZMod 3 × ZMod 3 × ZMod 15 k=336 λ=185 OK
+N47953  SDS(414,198,2,[3,138])       Screens.OrbitSearch.SweepRows.row_414_198_2_g3_138             G=ZMod 3 × ZMod 138 k=198 λ=2            OK
+N51446  SDS(429,357,249,[429])       Screens.OrbitSearch.SweepRows.row_429_357_249_g429             G=ZMod 429 k=357 λ=249                   OK
+N58771  SDS(456,261,36,[456])        Screens.OrbitSearch.SweepRows.row_456_261_36_g456              G=ZMod 456 k=261 λ=36                    OK
+N60368  SDS(462,297,72,[462])        Screens.OrbitSearch.SweepRows.row_462_297_72_g462              G=ZMod 462 k=297 λ=72                    OK
+N64824  SDS(480,293,4,[480])         Screens.Tower.Rows.row_480_293_4_g480                          G=ZMod 480 k=293 λ=4                     OK
+N69157  SDS(495,308,184,[3,165])     Screens.OrbitSearch.SweepMultipleRows.row_495_308_184_g3_165   G=ZMod 3 × ZMod 165 k=308 λ=184          OK
+citations failing: 0
+
+[closure: 102 files] construct counts (comments stripped):
+  'instance': 18 in 10 files
+  'set_option': 124 in 48 files
+  'decide +kernel': 7428 in 56 files
+  'Decidable': 3 in 3 files ['formal-forced-orbits/ForcedOrbits.lean', 'formal-g1-prime-n/ScreenRow.lean', 'formal-moments/Moments.lean']
+  set_option names: {'linter.unnecessarySeqFocus': 9, 'maxRecDepth': 16, 'maxHeartbeats': 96, 'backward.isDefEq.respectTransparency': 2, 'synthInstance.maxHeartbeats': 1}
+  instance declarations (13 distinct lines):
+    instance (T : Tab) (t : ℕ) (n mu : ℤ) : Decidable (T.ok t n mu) := by
+    instance (n lam h u M x0 top S1 S2 : ℤ) : Decidable (Fails n lam h u M x0 top S1 S2) := by
+    instance (v t : ℕ) (cl : List (ℕ × ℕ × ℕ)) : Decidable (Valid v t cl) := by
+    instance : NeZero T0.N := ⟨by decide⟩
+    instance : NeZero T0.a := ⟨by decide⟩
+    instance : NeZero T0.b := ⟨by decide⟩
+    instance : NeZero T1.N := ⟨by decide⟩
+    instance : NeZero T1.a := ⟨by decide⟩
+    instance : NeZero T1.b := ⟨by decide⟩
+    instance : NeZero T2.N := ⟨by decide⟩
+    instance : NeZero T2.a := ⟨by decide⟩
+    instance : NeZero T2.b := ⟨by decide⟩
+    local instance : Fact (Nat.Prime 7) := ⟨by decide⟩
+  attribute commands (0): []
+
+[package: 609 files] construct counts (comments stripped):
+  'instance': 27 in 16 files
+  'set_option': 478 in 246 files
+  'decide +kernel': 136332 in 519 files
+  'Decidable': 4 in 4 files ['Mathmine/SDS/Checker.lean', 'formal-forced-orbits/ForcedOrbits.lean', 'formal-g1-prime-n/ScreenRow.lean', 'formal-moments/Moments.lean']
+  set_option names: {'linter.unusedSectionVars': 18, 'linter.unnecessarySeqFocus': 14, 'linter.unusedVariables': 2, 'maxRecDepth': 176, 'maxHeartbeats': 207, 'synthInstance.maxSize': 43, 'synthInstance.maxHeartbeats': 15, 'backward.isDefEq.respectTransparency': 2, 'linter.unusedSimpArgs': 1}
+  instance declarations (18 distinct lines):
+    instance (T : Tab) (t : ℕ) (n mu : ℤ) : Decidable (T.ok t n mu) := by
+    instance (n lam h u M x0 top S1 S2 : ℤ) : Decidable (Fails n lam h u M x0 top S1 S2) := by
+    instance (v k lam : ℤ) (d : G → ℤ) : Decidable (IsSDS v k lam d) :=
+    instance (v t : ℕ) (cl : List (ℕ × ℕ × ℕ)) : Decidable (Valid v t cl) := by
+    instance : Fact (Nat.Prime 2) := ⟨Nat.prime_two⟩
+    instance : Fact (Nat.Prime 3) := ⟨Nat.prime_three⟩
+    instance : NeZero T0.N := ⟨by decide⟩
+    instance : NeZero T0.a := ⟨by decide⟩
+    instance : NeZero T0.b := ⟨by decide⟩
+    instance : NeZero T1.N := ⟨by decide⟩
+    instance : NeZero T1.a := ⟨by decide⟩
+    instance : NeZero T1.b := ⟨by decide⟩
+    instance : NeZero T2.N := ⟨by decide⟩
+    instance : NeZero T2.a := ⟨by decide⟩
+    instance : NeZero T2.b := ⟨by decide⟩
+    instance codeProd (G H : Type*) [AddCommGroup G] [Fintype G] [AddCommGroup H] [Fintype H]
+    instance codeZMod (n : ℕ) : Code (ZMod (n + 1)) where
+    local instance : Fact (Nat.Prime 7) := ⟨by decide⟩
+  attribute commands (0): []

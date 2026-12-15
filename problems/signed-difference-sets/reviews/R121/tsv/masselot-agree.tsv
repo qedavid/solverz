@@ -1,0 +1,69 @@
+id	key	our_status	their_status	their_result	class	our_solution	our_lean	our_first_push	their_date	first	my_check_vector	my_check_PN_sets	witness_file
+N3	SDS(9,8,1,[3,3])	none	none	NONEXISTENT_BY_EXHAUSTION	agree	Z1	SignedDifferenceSets.Answer.N3.not_hasSDS	2026-11-05T12:45:37Z	2026-08-12	theirs			
+N21	SDS(18,15,2,[3,6])	none	none	NONEXISTENT_BY_EXHAUSTION	agree			2026-11-05T12:45:37Z	2026-08-12	theirs			
+N30	SDS(20,11,2,[2,10])	none	none	NONEXISTENT_BY_EXHAUSTION	agree	Z8	SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS	2026-11-07T12:24:30Z	2026-08-12	theirs			
+N32	SDS(20,17,8,[2,10])	none	none	NONEXISTENT_BY_EXHAUSTION	agree	Z2	SignedDifferenceSets.Answer.N32.not_hasSDS	2026-11-05T12:45:37Z	2026-08-12	theirs			
+N47	SDS(24,18,2,[2,12])	none	none	NONEXISTENT_BY_CHECKED_SAT_PROOFS	agree	Z18	SignedDifferenceSets.gaussCharsRows1_not_hasSDS	2026-11-07T12:24:30Z	2026-08-12	theirs			
+N46	SDS(24,18,2,[2,2,6])	none	none	NONEXISTENT_BY_EXHAUSTIVE_CHARACTER_OBSTRUCTION	agree	Z17	SignedDifferenceSets.realCharsRows_not_hasSDS	2026-11-07T12:24:30Z	2026-08-12	theirs			
+N49	SDS(25,12,1,[5,5])	exists	exists	EXISTS	agree	Z3	SignedDifferenceSets.Answer.N49.hasSDS	2026-11-05T12:45:37Z	2026-08-12	theirs	ok	ok	raw/masselot/repo/artifacts/witnesses/sds_25_12_1_c5xc5.json
+N51	SDS(25,16,2,[5,5])	none	none	NONEXISTENT_BY_EXHAUSTIVE_CHARACTER_OBSTRUCTION	agree			2026-11-05T12:45:37Z	2026-08-12	theirs			
+N54	SDS(25,24,5,[5,5])	none	none	NONEXISTENT_BY_EXHAUSTIVE_CHARACTER_OBSTRUCTION	agree			2026-11-05T12:45:37Z	2026-08-12	theirs			
+N61	SDS(27,10,1,[3,3,3])	exists	exists	EXISTS	agree	Z4	SignedDifferenceSets.Answer.N61.hasSDS	2026-11-05T12:45:37Z	2026-08-12	theirs	ok	ok	raw/masselot/repo/artifacts/witnesses/sds_27_10_1_3_3_3.json
+N62	SDS(27,10,1,[3,9])	exists	exists	EXISTS	agree	Z5	SignedDifferenceSets.Answer.N62.hasSDS	2026-11-05T12:45:37Z	2026-08-12	theirs	ok	ok	raw/masselot/repo/artifacts/witnesses/sds_27_10_1_3_9.json
+N64	SDS(27,12,2,[3,3,3])	none	none	NONEXISTENT_BY_EXHAUSTIVE_CHARACTER_OBSTRUCTION	agree			2026-11-05T12:45:37Z	2026-08-12	theirs			
+N65	SDS(27,12,2,[3,9])	none	none	NONEXISTENT_BY_EXHAUSTIVE_CHARACTER_OBSTRUCTION	agree			2026-11-05T12:45:37Z	2026-08-12	theirs			
+N67	SDS(27,14,5,[3,3,3])	exists	exists	EXISTS	agree		SignedDifferenceSets.Answer.N67.hasSDS	2026-11-05T12:45:37Z	2026-08-12	theirs	ok	ok	raw/masselot/repo/artifacts/witnesses/sds_27_14_5_3_3_3.json
+N68	SDS(27,14,5,[3,9])	exists	exists	EXISTS	agree	Z6	SignedDifferenceSets.Answer.N68.hasSDS	2026-11-05T12:45:37Z	2026-08-12	theirs	ok	ok	raw/masselot/repo/artifacts/witnesses/sds_27_14_5_3_9.json
+N70	SDS(27,17,4,[3,3,3])	none	none	NONEXISTENT_BY_EXHAUSTIVE_CHARACTER_REDUCTION	agree	Z33	SignedDifferenceSets.LiftRows.n70_not_hasSDS	2026-11-07T12:24:30Z	2026-08-12	theirs			
+N71	SDS(27,17,4,[3,9])	none	none	NONEXISTENT_BY_EXHAUSTIVE_CHARACTER_REDUCTION	agree	Z15	SignedDifferenceSets.OrbitRows.n71_not_hasSDS	2026-11-07T12:24:30Z	2026-08-12	theirs			
+N75	SDS(27,17,8,[27])	none	none	NONEXISTENT_BY_CHECKED_SAT_PROOFS	agree	Z24	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01	2026-11-07T12:24:30Z	2026-08-12	theirs			
+N73	SDS(27,17,8,[3,3,3])	exists	exists	EXISTS	agree		SignedDifferenceSets.Answer.N73.hasSDS	2026-11-05T12:45:37Z	2026-08-12	theirs	ok	ok	raw/masselot/repo/artifacts/witnesses/sds_27_17_8_3_3_3.json
+N76	SDS(27,22,3,[3,3,3])	none	none	NONEXISTENT_BY_EXHAUSTIVE_CHARACTER_REDUCTION	agree	Z33	SignedDifferenceSets.LiftRows.n76_not_hasSDS	2026-11-07T12:24:30Z	2026-08-12	theirs			
+N77	SDS(27,22,3,[3,9])	none	none	NONEXISTENT_BY_EXHAUSTIVE_CHARACTER_REDUCTION	agree	Z33	SignedDifferenceSets.LiftRows.n77_not_hasSDS	2026-11-07T12:24:30Z	2026-08-12	theirs			
+N79	SDS(27,22,9,[3,3,3])	none	none	NONEXISTENT_BY_EXHAUSTIVE_CHARACTER_REDUCTION	agree	Z26	SignedDifferenceSets.Answer.N79.not_hasSDS	2026-11-07T12:24:30Z	2026-08-12	theirs			
+N80	SDS(27,22,9,[3,9])	none	none	NONEXISTENT_BY_EXHAUSTIVE_CHARACTER_REDUCTION	agree	Z26	SignedDifferenceSets.Answer.N80.not_hasSDS	2026-11-07T12:24:30Z	2026-08-12	theirs			
+N82	SDS(27,23,1,[3,3,3])	none	none	NONEXISTENT_BY_EXHAUSTIVE_CHARACTER_OBSTRUCTION	agree			2026-11-05T12:45:37Z	2026-08-12	theirs			
+N83	SDS(27,23,1,[3,9])	none	none	NONEXISTENT_BY_EXHAUSTIVE_CHARACTER_OBSTRUCTION	agree			2026-11-05T12:45:37Z	2026-08-12	theirs			
+N85	SDS(27,23,13,[3,3,3])	none	none	NONEXISTENT_BY_EXHAUSTIVE_CHARACTER_OBSTRUCTION	agree			2026-11-05T12:45:37Z	2026-08-12	theirs			
+N86	SDS(27,23,13,[3,9])	none	none	NONEXISTENT_BY_EXHAUSTIVE_CHARACTER_OBSTRUCTION	agree			2026-11-05T12:45:37Z	2026-08-12	theirs			
+N90	SDS(27,25,16,[27])	none	none	NONEXISTENT_BY_CHECKED_SAT_PROOFS	agree	Z11	SignedDifferenceSets.ParityRows.parityRows_not_hasSDS	2026-11-07T12:24:30Z	2026-08-12	theirs			
+N88	SDS(27,25,16,[3,3,3])	none	none	NONEXISTENT_BY_CHECKED_SAT_PROOFS	agree			2026-11-05T12:45:37Z	2026-08-12	theirs			
+N89	SDS(27,25,16,[3,9])	none	none	NONEXISTENT_BY_CHECKED_SAT_PROOFS	agree	Z11	SignedDifferenceSets.ParityRows.parityRows_not_hasSDS	2026-11-07T12:24:30Z	2026-08-12	theirs			
+N91	SDS(28,10,2,[2,14])	none	none	NONEXISTENT_BY_REAL_CHARACTER_SQUARE_OBSTRUCTION	agree			2026-11-05T12:45:37Z	2026-08-12	theirs			
+N93	SDS(28,13,4,[2,14])	none	none	NONEXISTENT_BY_CHECKED_SAT_PROOFS	agree	Z8	SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS	2026-11-07T12:24:30Z	2026-08-12	theirs			
+N95	SDS(28,19,10,[2,14])	none	none	NONEXISTENT_BY_CHECKED_SAT_PROOFS	agree	Z8	SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS	2026-11-07T12:24:30Z	2026-08-12	theirs			
+N97	SDS(28,22,14,[2,14])	none	none	NONEXISTENT_BY_REAL_CHARACTER_SQUARE_OBSTRUCTION	agree			2026-11-05T12:45:37Z	2026-08-12	theirs			
+N99	SDS(28,27,2,[2,14])	none	none	NONEXISTENT_BY_CHECKED_SAT_PROOFS	agree	Z8	SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS	2026-11-07T12:24:30Z	2026-08-12	theirs			
+N124	SDS(32,19,2,[2,16])	none	none	NONEXISTENT_BY_REAL_CHARACTER_SQUARE_OBSTRUCTION	agree			2026-11-05T12:45:37Z	2026-08-12	theirs			
+N120	SDS(32,19,2,[2,2,2,2,2])	none	none	NONEXISTENT_BY_REAL_CHARACTER_SQUARE_OBSTRUCTION	agree			2026-11-05T12:45:37Z	2026-08-12	theirs			
+N121	SDS(32,19,2,[2,2,2,4])	none	none	NONEXISTENT_BY_REAL_CHARACTER_SQUARE_OBSTRUCTION	agree			2026-11-05T12:45:37Z	2026-08-12	theirs			
+N122	SDS(32,19,2,[2,2,8])	none	none	NONEXISTENT_BY_REAL_CHARACTER_SQUARE_OBSTRUCTION	agree			2026-11-05T12:45:37Z	2026-08-12	theirs			
+N123	SDS(32,19,2,[2,4,4])	none	none	NONEXISTENT_BY_REAL_CHARACTER_SQUARE_OBSTRUCTION	agree			2026-11-05T12:45:37Z	2026-08-12	theirs			
+N126	SDS(32,19,2,[32])	none	none	NONEXISTENT_BY_REAL_CHARACTER_SQUARE_OBSTRUCTION	agree			2026-11-05T12:45:37Z	2026-08-12	theirs			
+N125	SDS(32,19,2,[4,8])	none	none	NONEXISTENT_BY_REAL_CHARACTER_SQUARE_OBSTRUCTION	agree			2026-11-05T12:45:37Z	2026-08-12	theirs			
+N131	SDS(32,20,4,[2,16])	exists	exists	EXISTS	agree	Z12	SignedDifferenceSets.Answer.N131.hasSDS	2026-11-07T12:24:30Z	2026-08-12	theirs	ok	ok	raw/masselot/repo/artifacts/witnesses/sds_32_20_4_2_16.json
+N127	SDS(32,20,4,[2,2,2,2,2])	exists	exists	EXISTS	agree	Z12	SignedDifferenceSets.Answer.N127.hasSDS	2026-11-07T12:24:30Z	2026-08-12	theirs	ok	ok	raw/masselot/repo/artifacts/witnesses/sds_32_20_4_2_2_2_2_2.json
+N128	SDS(32,20,4,[2,2,2,4])	exists	exists	EXISTS	agree	Z12	SignedDifferenceSets.Answer.N128.hasSDS	2026-11-07T12:24:30Z	2026-08-12	theirs	ok	ok	raw/masselot/repo/artifacts/witnesses/sds_32_20_4_2_2_2_4.json
+N129	SDS(32,20,4,[2,2,8])	exists	exists	EXISTS	agree	Z12	SignedDifferenceSets.Answer.N129.hasSDS	2026-11-07T12:24:30Z	2026-08-12	theirs	ok	ok	raw/masselot/repo/artifacts/witnesses/sds_32_20_4_2_2_8.json
+N130	SDS(32,20,4,[2,4,4])	exists	exists	EXISTS	agree	Z12	SignedDifferenceSets.Answer.N130.hasSDS	2026-11-07T12:24:30Z	2026-08-12	theirs	ok	ok	raw/masselot/repo/artifacts/witnesses/sds_32_20_4_2_4_4.json
+N133	SDS(32,20,4,[32])	none	none	NONEXISTENT_BY_EXHAUSTIVE_CHARACTER_REDUCTION	agree	Z24	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01	2026-11-07T12:24:30Z	2026-08-12	theirs			
+N132	SDS(32,20,4,[4,8])	exists	exists	EXISTS	agree	Z12	SignedDifferenceSets.Answer.N132.hasSDS	2026-11-07T12:24:30Z	2026-08-12	theirs	ok	ok	raw/masselot/repo/artifacts/witnesses/sds_32_20_4_4_8.json
+N138	SDS(32,28,12,[2,16])	none	none	NONEXISTENT_BY_EXHAUSTIVE_CHARACTER_REDUCTION	agree	Z33	SignedDifferenceSets.LiftRows.n138_not_hasSDS	2026-11-07T12:24:30Z	2026-08-12	theirs			
+N134	SDS(32,28,12,[2,2,2,2,2])	none	none	NONEXISTENT_BY_EXHAUSTIVE_CHARACTER_REDUCTION	agree	Z33	SignedDifferenceSets.LiftRows.n134_not_hasSDS	2026-11-07T12:24:30Z	2026-08-12	theirs			
+N135	SDS(32,28,12,[2,2,2,4])	none	none	NONEXISTENT_BY_EXHAUSTIVE_CHARACTER_REDUCTION	agree	Z33	SignedDifferenceSets.LiftRows.n135_not_hasSDS	2026-11-07T12:24:30Z	2026-08-12	theirs			
+N136	SDS(32,28,12,[2,2,8])	none	none	NONEXISTENT_BY_EXHAUSTIVE_CHARACTER_REDUCTION	agree	Z33	SignedDifferenceSets.LiftRows.n136_not_hasSDS	2026-11-07T12:24:30Z	2026-08-12	theirs			
+N137	SDS(32,28,12,[2,4,4])	exists	exists	EXISTS	agree	Z12	SignedDifferenceSets.Answer.N137.hasSDS	2026-11-07T12:24:30Z	2026-08-12	theirs	ok	ok	raw/masselot/repo/artifacts/witnesses/sds_32_28_12_2_4_4.json
+N140	SDS(32,28,12,[32])	none	none	NONEXISTENT_BY_EXHAUSTIVE_CHARACTER_REDUCTION	agree	Z24	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01	2026-11-07T12:24:30Z	2026-08-12	theirs			
+N139	SDS(32,28,12,[4,8])	exists	exists	EXISTS	agree	Z12	SignedDifferenceSets.Answer.N139.hasSDS	2026-11-07T12:24:30Z	2026-08-12	theirs	ok	ok	raw/masselot/repo/artifacts/witnesses/sds_32_28_12_4_8.json
+N168	SDS(36,11,2,[2,18])	none	none	NONEXISTENT_BY_CHECKED_SAT_PROOFS	agree	Z24	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01	2026-11-07T12:24:30Z	2026-08-12	theirs			
+N169	SDS(36,11,2,[3,12])	exists	exists	EXISTS	agree	Z12	SignedDifferenceSets.Answer.N169.hasSDS	2026-11-07T12:24:30Z	2026-08-12	theirs	ok	ok	raw/masselot/repo/artifacts/witnesses/sds_36_11_2_3_12.json
+N170	SDS(36,11,2,[6,6])	exists	exists	EXISTS	agree	Z12	SignedDifferenceSets.Answer.N170.hasSDS	2026-11-07T12:24:30Z	2026-08-12	theirs	ok	ok	raw/masselot/repo/artifacts/witnesses/sds_36_11_2_6_6.json
+N172	SDS(36,29,4,[2,18])	none	none	NONEXISTENT_BY_EXHAUSTIVE_CHARACTER_REDUCTION	agree	Z8	SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS	2026-11-07T12:24:30Z	2026-08-12	theirs			
+N173	SDS(36,29,4,[3,12])	none	none	NONEXISTENT_BY_EXHAUSTIVE_CHARACTER_REDUCTION	agree	Z8	SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS	2026-11-07T12:24:30Z	2026-08-12	theirs			
+N174	SDS(36,29,4,[6,6])	none	none	NONEXISTENT_BY_CHECKED_SAT_PROOFS	agree	Z8	SignedDifferenceSets.SelfConjugacyRows.part01_not_hasSDS	2026-11-07T12:24:30Z	2026-08-12	theirs			
+N176	SDS(36,29,20,[2,18])	none	none	NONEXISTENT_BY_CHECKED_SAT_PROOFS	agree	Z24	SignedDifferenceSets.MaRows.not_hasSDS_of_mem_part01	2026-11-07T12:24:30Z	2026-08-12	theirs			
+N177	SDS(36,29,20,[3,12])	none	none	NONEXISTENT_BY_CHECKED_SAT_PROOFS	agree	Z33	SignedDifferenceSets.LiftRows.n177_not_hasSDS	2026-11-07T12:24:30Z	2026-08-12	theirs			
+N178	SDS(36,29,20,[6,6])	none	none	NONEXISTENT_BY_CHECKED_SAT_PROOFS	agree	Z33	SignedDifferenceSets.LiftRows.n178_not_hasSDS	2026-11-07T12:24:30Z	2026-08-12	theirs			
+N180	SDS(36,30,2,[2,18])	none	none	NONEXISTENT_BY_REAL_CHARACTER_SQUARE_OBSTRUCTION	agree			2026-11-05T12:45:37Z	2026-08-12	theirs			
+N181	SDS(36,30,2,[3,12])	none	none	NONEXISTENT_BY_REAL_CHARACTER_SQUARE_OBSTRUCTION	agree			2026-11-05T12:45:37Z	2026-08-12	theirs			
+N182	SDS(36,30,2,[6,6])	none	none	NONEXISTENT_BY_REAL_CHARACTER_SQUARE_OBSTRUCTION	agree			2026-11-05T12:45:37Z	2026-08-12	theirs			

@@ -1,0 +1,172 @@
+\section{Counting conditions}\label{sec:family3}
+
+The criteria of Sections~\ref{sec:parity} and~\ref{sec:complement} use no characters: they count the pairs
+$(x,x+g)$ by the coefficients of a signed difference set $D$ at $x$ and at $x+g$. For $v$ odd and $\lambda$ even,
+parity makes every $g\neq0$ a difference of two zeros of $D$. The nonnegativity of $G-D$ bounds the number of
+coefficients $-1$, and for $k = v-1$ either $s = 0$ or $n$ is a square when $n\equiv1\pmod4$, while $D$ is skew with
+$\lambda = -1$ when $n\equiv3\pmod 4$.
+
+For a signed difference set $D$ with parameters $(v,k,\lambda)$ let $Z$ be the set of its zeros, $d = v-k = |Z|$, and
+$k_- = (k-s)/2$ the number of its \emph{minus points}, the $x$ with $D(x) = -1$.
+
+\subsection{Support parity}\label{sec:parity}
+
+\begin{theorem}[support parity]\label{thm:parity} % C8
+Let $D$ be a signed difference set with parameters $(v,k,\lambda)$, where $v$ is odd and $\lambda$ is even. Then every
+$g\neq0$ is a difference of two elements of $Z$. In particular, $d(d-1)\ge v-1$.
+\end{theorem}
+
+\begin{proof}
+For $g\in G$ let $u(g)$ be the number of $x$ with $x,x+g\in Z$, which is the coefficient of $[g]$ in $ZZ^{(-1)}$. Let
+$g\neq0$. The product $D(x)D(x+g)$ is odd exactly when $x$ and $x+g$ both lie outside $Z$, and by inclusion and
+exclusion this holds for $v-2d+u(g)$ elements $x$. Hence
+\[
+  \lambda = \sum_x D(x)D(x+g)\equiv v-2d+u(g)\equiv 1+u(g)\pmod 2 ,
+\]
+so $u(g)$ is odd, hence at least $1$. Therefore $d(d-1) = \sum_{g\neq0}u(g)\ge v-1$.
+\end{proof}
+
+For $\lambda = 0$ this is the classical bound for weighing matrices of odd order (Wallis and
+Whiteman~\cite[\S2]{wallis-whiteman}, who credit Geramita, Geramita and Wallis; Arasu and
+Seberry~\cite[Thm.~1(iii)]{arasu-seberry}), and part of the case $d = 1$ is due to He and
+Wu~\cite[Cor.~4.5]{he-wu}. The hypothesis says only that $v$ and $\lambda$ have opposite parities, because $\lambda$
+is even whenever $v$ is: if $g$ has order $2$, then $x\mapsto x+g$ pairs up the $x$ with $x,x+g\in Z$, so $u(g)$ is
+even, and $\lambda\equiv v-2d+u(g)$ is even. The theorem and Corollary~\ref{rem:parity} below are also
+in~\cite[Thm.~1]{proofxiv-b}; the parity step is~\cite[Lemma~2.2(3)]{proofxiv-a}, and the case $d = 2$
+is~\cite[Prop.~5.1]{proofxiv-a}.
+
+\begin{corollary}[the equality case]\label{rem:parity}
+Let $D$ be a signed difference set with parameters $(v,k,\lambda)$, where $v$ is odd and $\lambda$ is even. Then every
+$g\neq0$ is a difference of two elements of $Z$ in an odd number of ways. If $d(d-1) = v-1$, then $Z$ is a planar
+difference set:
+\[
+  ZZ^{(-1)} = (d-1)+G .
+\]
+\end{corollary}
+
+\begin{proof}
+In the proof of Theorem~\ref{thm:parity}, $u(g)$ is odd for every $g\neq0$. If $d(d-1) = v-1$, then these $v-1$
+positive integers have the sum $v-1$, so $u(g) = 1$ for every $g\neq0$, while $u(0) = d$.
+\end{proof}
+
+For $\lambda = 0$ and $v>1$ the bound of Theorem~\ref{thm:parity} reads $v\ge k+\sqrt k+1$. For all weighing
+matrices of odd order, equality needs a projective plane of order $\sqrt k = d-1$~\cite[\S2]{wallis-whiteman},
+\cite[Thm.~1(iv)]{arasu-seberry}; see also~\cite[p.~1]{christian-shader}. For $G$-invariant ones
+Corollary~\ref{rem:parity} gives more: the zeros form a planar difference set of order $d-1$ in $G$.
+
+\begin{example}\label{ex:parity}
+There is no signed difference set with parameters $(47,41,20)$ in $\mathbb{Z}_{47}$: here $d = 6$ and
+$d(d-1) = 30 < 46$.
+\end{example}
+
+\subsection{Complement bounds}\label{sec:complement}
+
+\begin{theorem}[complement bounds]\label{thm:complement} % C48
+Let $D$ be a signed difference set with parameters $(v,k,\lambda)$, let $\mu' = v-2s+\lambda$, and let $E$ be a
+subgroup of $G$ of order $e$ with $2x = 0$ for all $x\in E$. Then
+\begin{equation}\label{eq:comp1}
+  k_-(k_--1)\le (v-e)\Big\lfloor\frac{\mu'}{4}\Big\rfloor + 2(e-1)\Big\lfloor\frac{\mu'}{8}\Big\rfloor
+\end{equation}
+and, for every integer $r$,
+\begin{equation}\label{eq:comp2}
+  2r\,e\,k_- - v\,r(r+1) \le 2e(e-1)\Big\lfloor\frac{\mu'}{8}\Big\rfloor .
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+For $g\in G$ let $c_-(g)$ be the number of $x$ such that $x$ and $x+g$ are minus points. The coefficients of
+$X = G-D$ are $1-D(x)\in\{0,1,2\}$, and they are $2$ exactly at the minus points. By~\eqref{eq:complement}, for
+$g\neq0$,
+\[
+  \sum_x X(x)X(x+g) = \mu' ,
+\]
+where every term is nonnegative and exactly $c_-(g)$ terms are equal to $4$. Hence $4c_-(g)\le\mu'$, that is,
+$c_-(g)\le\lfloor\mu'/4\rfloor$. If $2g = 0$, then $x\mapsto x+g$ pairs up the $x$ counted by $c_-(g)$, so $c_-(g)$ is
+even and $c_-(g)\le2\lfloor\mu'/8\rfloor$.
+Since $\sum_{g\neq0}c_-(g) = k_-(k_--1)$, splitting this sum into $g\notin E$ and $g\in E\setminus\{0\}$
+gives~\eqref{eq:comp1}.
+
+For~\eqref{eq:comp2}, let $f_y$ be the number of minus points in $y+E$, so that
+$\sum_{y\in G}f_y = e\,k_-$. Since $f_y-r$ is an integer, $(f_y-r)(f_y-r-1)\ge0$, that is,
+$f_y^2\ge(2r+1)f_y-r(r+1)$. Counting the pairs of minus points with difference in $E$ in two ways therefore gives
+\[
+  e\sum_{g\in E}c_-(g) = \sum_{y\in G}f_y^2 \ge (2r+1)\,e\,k_- - v\,r(r+1) .
+\]
+On the other side, $c_-(0) = k_-$ and $c_-(g)\le2\lfloor\mu'/8\rfloor$ for $g\in E\setminus\{0\}$, which
+gives~\eqref{eq:comp2}.
+\end{proof}
+
+The theorem does not assume $s\ge0$, and it is strong when $s>0$ is large, so that $\mu'$ is small. A related
+counting argument is the proof of Arasu, Bayes and Nabavi~\cite[Thm.~3.4]{abn} that there is no
+$\mathrm{CW}(88,81)$: it contracts to $\mathbb{Z}_{44}$, counts how the seven zeros meet the fibres, and then fits
+the coefficients to the orbits of the multiplier $3$; it does not use $G-D$.
+
+The case $\mu'<8$, $r = 1$ of~\eqref{eq:comp2}, with $E$ the subgroup of all $x$ with $2x = 0$, reads $k_-\le v/e$.
+It is also in Johnson's dataset~\cite{johnson-sds}; see also~\cite[Prop.~6.2, Lemma~6.4, Prop.~6.5,
+Thm.~6.6]{johnson-p3}.
+
+\begin{example}\label{ex:complement}
+There is no signed difference set with parameters $(54,52,16)$ in $\mathbb{Z}_3\times\mathbb{Z}_{18}$, nor in any
+other group of order $54$. Here $s^2 = 900$, and we
+may take $s = 30$. Then $k_- = 11$ and $\mu' = 10$, so that~\eqref{eq:comp1} with $E = 0$ reads $110\le106$.
+\end{example}
+
+\subsection{Signed difference sets with one zero}\label{sec:onezero}
+
+\begin{proposition}[one zero]\label{res:onezero} % C107
+Let $D$ be a signed difference set with parameters $(v,v-1,\lambda)$ such that $v\ge2$ and $n = v-1-\lambda$ is
+positive.
+\begin{enumerate}
+\item[(a)] If $n\equiv1\pmod4$, then $s = 0$ or $n$ is a square, and if $n = m^2$ for an integer $m$, then $m$
+  divides $s$ and $v$.
+\item[(b)] If $n\equiv3\pmod4$, then $v$ is odd, $\lambda = -1$, and the translate $D'$ of $D$ with $D'(0) = 0$
+  satisfies $D'^{(-1)} = -D'$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Such a $D$ has one zero; translating $D$, we may assume that it is $0$. The coefficients of $X = G-D$ are $1$ at $0$,
+$2$ at the minus points and $0$ elsewhere. For $g\neq0$ the coefficient of $[g]$ in $XX^{(-1)}$ is therefore
+congruent to $X(g)+X(-g)$ modulo $4$, as its other terms are $0$ or $4$, and by~\eqref{eq:complement} it is
+$\mu' = v-2s+\lambda$. As $s\equiv k = n+\lambda\pmod 2$, we get $\mu'\equiv1-n\pmod 4$.
+
+(a) Here $X(g)+X(-g)$, a sum of two elements of $\{0,2\}$, is divisible by $4$, so $D = D^{(-1)}$. Then every
+$\chi(D)$ is real, and
+$\chi(D) = \pm\sqrt n$ for $\chi\neq\chi_0$ by~\eqref{eq:sdschar}. If $f_+$ of these values are $\sqrt n$ and $f_-$
+are $-\sqrt n$, Fourier inversion at $0$ gives $0 = v\,D(0) = s+(f_+-f_-)\sqrt n$. So $s = 0$, or
+$\sqrt n = -s/(f_+-f_-)$ is rational, hence an integer. If $n = m^2$, then $\chi(D) = \varepsilon_\chi m$ with
+$\varepsilon_\chi = \pm1$ for $\chi\neq\chi_0$, and Fourier inversion at $x$ gives
+\[
+  v\,D(x)-s = m\sum_{\chi\neq\chi_0}\varepsilon_\chi\,\overline{\chi(x)} .
+\]
+The sum is an algebraic integer and rational, hence an integer, so $m$ divides $v\,D(x)-s$ for every $x$. At $x = 0$
+this gives $m\mid s$, and at any $x\neq0$, where $D(x) = \pm1$, it gives $m\mid v$.
+
+(b) Here $X(g)+X(-g)\equiv2\pmod 4$, so exactly one of $g$ and $-g$ is a minus point. Hence $g\neq-g$ for every
+$g\neq0$, so $v$ is odd, and $D^{(-1)} = -D$. Then $s = 0$, and $s^2 = (v-1)(1+\lambda)$ with $v\ge2$ gives
+$\lambda = -1$.
+\end{proof}
+
+For $\lambda\neq0$ the symmetry in~(a) is~\cite[Thm.~2.1]{dgs71}, and part~(b) is the skew case
+of~\cite[\S2, remark~(ii)]{dgs71}. In~(a) the minus points form a partial difference set by
+Theorem~\ref{thm:pdsconverse}, and the abelian partial difference sets of this kind are classified.
+
+\begin{resultd}[Arasu, Jungnickel, Ma and Pott~{\cite[Lemma~2.1, Thm.~1.1]{ajmp}}]\label{res:ajmp}
+Let $P$ be a partial difference set with parameters $(v,k_P,\lambda_P,\mu_P)$ in an abelian group $G$ such that
+$P = P^{(-1)}$, $0\notin P$, $P\neq\emptyset$, $P\neq G\setminus\{0\}$ and $\lambda_P-\mu_P = -1$, and let
+$\Delta = 1+4(k_P-\mu_P)$. Then $v$ is odd, $\Delta$ divides $v$, and every prime divisor of $v$ divides $\Delta$.
+Up to complementation in $G\setminus\{0\}$, $P$ is of Paley type, with parameters
+$(v,(v-1)/2,(v-5)/4,(v-1)/4)$, or has parameters $(243,22,1,2)$.
+\end{resultd}
+
+The other direction, from such a partial difference set to a signed difference set, is Result~\ref{rem:pds};
+see also~\cite[Thm.~4]{hrs} and~\cite[\S3]{hcg}. For a signed difference set $D$ with parameters $(v,v-1,\lambda)$ in
+an abelian group with $v\ge2$ and $n\equiv1\pmod4$, the minus points $E$ of the translate with $D(0) = 0$ have
+$\lambda_E-\mu_E = -1$ and $\Delta = n$ by Theorem~\ref{thm:pdsconverse}. If $E$ is empty or $G\setminus\{0\}$, then
+$D = \pm(G-[0])$ and $n = 1$. Otherwise Result~\ref{res:ajmp} leaves $n = v$ and $\lambda = -1$ (Paley type) or
+$(v,v-1,\lambda) = (243,242,161)$ (not formalized).
+
+Further criteria of this kind are in Appendix~\ref{app:technical}: for the equality case of
+Corollary~\ref{rem:parity} (Theorem~\ref{thm:planar}), for $k = v-1$ (Theorem~\ref{thm:pdsconverse},
+Corollary~\ref{cor:fullweight}, Proposition~\ref{prop:exp27}) and for the parameters $(256,246,182)$
+(Theorem~\ref{thm:twotorsion}).

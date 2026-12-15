@@ -1,0 +1,42 @@
+== Prop 7.4(a): (343,99,1) in Z7 x Z49
+ params (v,k,s): (343, 99, 21)  DD^-1 = 98+G: True
+ contraction b as printed: True
+ support classes of b mod 7: [3, 5, 6]  of b^(2): [3, 5, 6]
+ classes of coefficients not in {0,1}: b: [6]  b^(2): [5]
+ 2 multiplier up to sign (brute force): []
+ all multipliers up to sign t (units mod lcm 49): [1]
+== Prop 7.4(b): (91,36,0) in Z7 x Z13
+ AA^-1=4: True  BB^-1=9: True
+ params: (91, 36, 6)  DD^-1=36: True
+ contraction to Z7 == 3A: True  to Z13 == 2B: True
+ 2 mult up to sign of D: []  3: []
+ zeros of A: [3, 5, 6]  zeros of A^(3): [1, 2, 4]
+ zeros of B: [6, 8, 11, 12]  zeros of B^(2): [3, 9, 11, 12]
+ A^(2)==A: True  B^(3)==[12]B: True
+ 2 mult of A: [(1, (0,))] 3 of A: [] 2 of B: [] 3 of B: [(1, (12,))]
+ all t (unit mod 91) mult up to sign of D: [1, 9, 16, 22, 29, 53, 74, 79, 81]
+== Prop 7.5: (285,213,17) in Z285
+ params: (285, 213, 71)  DD^-1=196+17G: True
+ D(1),D(7),D(2): 1 -1 0
+ 7 mult up to sign: []  2: []
+ 7 in M(49,285): True  2 in M(196,285): False  7 in M(196,285): False
+ M(196,285) units: [1, 49, 64, 106, 121, 229]
+ v-2s+lam: 160  gcd(16,285): 1
+ all mult up to sign: [1, 4, 16, 17, 23, 47, 49, 61, 62, 64, 68, 77, 83, 92, 106, 121, 137, 139, 158, 169, 182, 188, 196, 197, 199, 214, 218, 226, 229, 233, 244, 248, 256, 263, 271, 272]
+== Prop 7.6: (217,112,12) in Z217
+ params: (217, 112, 52)  DD^-1=100+12G: True
+ 38^5 mod 217: 5  D^(5)==D: True
+ 2 mult up to sign: []  D(3),D(6): -1 1  gcd(4,217): 1
+ 2,5 in M(100,217): False False
+ all mult up to sign: [1, 5, 8, 9, 25, 38, 40, 45, 51, 59, 64, 72, 78, 81, 82, 87, 97, 103, 125, 132, 142, 143, 173, 188, 190, 191, 193, 200, 202, 214]
+== Prop 7.7(a): (36,11,2) in Z6 x Z6
+ coefficients: [-1, 1]  params: (36, 11, 9)  DD^-1=9+2G: True
+ D^(-1)==[(2,4)]D: True  -1 mult: [(1, (2, 4))]
+== Prop 7.7(b): (64,22,6) in Z2^2 x Z4^2
+ coefficients: [-1, 1]  params: (64, 22, 20)  DD^-1=16+6G: True
+ D^(-1)==D: True  #2-torsion: 16
+== Example 7.17: (475,238,117) in Z475
+ n: 121  s^2: 55696  s: 236 True  gcd(v,n): 1
+ |T|: 15  T mod 5: [1]  T == powers of 11: True
+ p0=95: F = 95  free == multiples of 5: True  F+3(k-|s|): 101  4F: 380  2n: 242
+ min F over p0: (95, 95)
